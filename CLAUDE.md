@@ -28,6 +28,7 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - Al menos 1 de los 2 cortos del día sale de un largo (tráiler, con `largo_relacionado`).
 - Producción con 2 días de anticipación: el pedido de un largo se sube como mínimo 48 h antes de su horario.
 - Reparto por nicho y razones: `research/r001_estrategia_inicial.md`.
+- Calendario concreto: `data/calendar.json` (fuente de verdad; el Director lo mantiene 7 días hacia adelante). Un Short que dice "video completo en el canal" solo sale después de su largo.
 
 ## Flujo de una pieza
 1. Investigador de temas elige del banco (`ideas/banco.json`, mayor puntaje que respete el reparto por nicho y que no repita nicho en dos largos seguidos).
