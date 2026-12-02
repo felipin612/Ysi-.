@@ -1,0 +1,73 @@
+[
+ {
+  "id": "L002",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/L002.mp4",
+  "sha256": "38cb42608095ab7f83271f278ecaaf5c016d3cbc16212e8da9081c8c7df6f922",
+  "fecha": "2026-12-02T12:44:56-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1920x1080 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "358.7s (permitido 300-1200)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "tema cine / anterior None"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-16.7 LUFS, pico -4.4 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": false,
+    "detalle": "negro ['1.4', '0.6', '0.8', '1.2', '0.866667', '0.5', '2.8', '0.866667', '2.533333', '0.733333', '0.666667', '1.2', '1.866667', '1.133333', '0.533333', '0.666667', '1.833333'] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "primera escena titulo 2.2s, 6 palabras (máx 4.5 s y 8 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 7.25s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/L002/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 63 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 358.72s vs escenas 358.57s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "38cb42608095ab7f"
+   }
+  ],
+  "duracion": 358.72,
+  "lufs": -16.7
+ }
+]

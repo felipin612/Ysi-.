@@ -55,6 +55,11 @@
 {"t": "2026-12-02T10:02:47-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Programados: S001, S004, S003", "100"]}
 {"t": "2026-12-02T10:02:47-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Programados: S001 (hoy 21:00), S004 (jue 13:00), S003 (vie 21:00)", "100"]}
 {"t": "2026-12-02T11:31:35-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L001, S001-S005 GATE PASS", "100"]}
-{"t": "2026-12-02T11:32:57-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Programados: L001 (hoy 18:00), S001 (hoy 19:30), S004 y S002 (jue), S005 y S003 (vie)", "100"]}
-{"t": "2026-12-02T11:32:57-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Reels programados: S001, S004, S002, S005, S003", "100"]}
-{"t": "2026-12-02T11:32:57-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Programados: S001, S004, S002, S005, S003", "100"]}
+{"t": "2026-12-02T11:34:12-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L002", "10"]}
+{"t": "2026-12-02T12:30:43-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L002"]}
+{"t": "2026-12-02T12:30:45-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L002 (358s)", "40"]}
+{"t": "2026-12-02T12:44:17-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L002"]}
+{"t": "2026-12-02T12:44:17-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura L002", "50"]}
+{"t": "2026-12-02T12:44:21-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L002"]}
+{"t": "2026-12-02T12:44:21-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L002", "50"]}
+{"t": "2026-12-02T12:44:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L002: GATE FAIL", "100", "L002 no pasó el control (ver data/qc/L002.json)"]}

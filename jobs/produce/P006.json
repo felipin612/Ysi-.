@@ -3,9 +3,12 @@
  "piezas": [
   "L002"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-02T10:10:00-03:00",
  "creado_por": "director",
- "nota": "Largo del viernes 04/12 18:00: L002 ¿Y si no pudieras sentir miedo? (I030, psicología, tema cine). Subido ≥ 48 h antes."
+ "nota": "Largo del viernes 04/12 18:00: L002 ¿Y si no pudieras sentir miedo? (I030, psicología, tema cine). Subido ≥ 48 h antes.",
+ "inicio": "2026-12-02T11:34:12-03:00",
+ "resultados": {},
+ "error": "RuntimeError: GATE FAIL L002"
 }
