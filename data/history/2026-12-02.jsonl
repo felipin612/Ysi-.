@@ -50,3 +50,4 @@
 {"t": "2026-12-02T09:59:44-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L002 verificado (Current Biology 2011, Nature 2013, NatGeo 2010); S003-S005 verificados", "100"]}
 {"t": "2026-12-02T09:59:44-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía", "100"]}
 {"t": "2026-12-02T09:59:44-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Subiendo P006 (L002) y revisando pedidos listos", "70"]}
+{"t": "2026-12-02T10:01:30-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S001-S004 PASS (reconstruido del log); L001 y S005 en reintento", "100"]}

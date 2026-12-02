@@ -3,11 +3,21 @@
  "piezas": [
   "S004"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short jueves 03/12 12:30: prueba de tema I030 (psicología) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido.",
- "inicio": "2026-12-02T08:15:50-03:00",
- "resultados": {}
+ "nota": "Short jueves 03/12 12:30: prueba de tema I030 (psicología) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. · Resultado reconstruido desde el log de Actions (run 46873516542).",
+ "inicio": "2026-12-02T09:48:02-03:00",
+ "resultados": {
+  "S004": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S004.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S004_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S004/S004.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S004/S004_qc.jpg",
+   "duracion": 44.59,
+   "formato": "9:16"
+  }
+ },
+ "fin": "2026-12-02T09:48:02-03:00"
 }

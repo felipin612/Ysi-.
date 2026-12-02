@@ -4,10 +4,11 @@
   "S005"
  ],
  "estado": "pendiente",
- "intentos": 0,
+ "intentos": 1,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido.",
+ "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. · Intento 1 falló por ritmo; Director dividió la escena de la segunda bomba y unió 'En Nagasaki' a la pregunta. Último intento permitido.",
  "inicio": "2026-12-02T08:27:44-03:00",
- "resultados": {}
+ "resultados": {},
+ "error": "RuntimeError: Ritmo S005: escena s07 > 6 s"
 }

@@ -48,15 +48,8 @@
   },
   {
    "tipo": "pregunta",
-   "texto": "¿Y adónde *volvió*?",
-   "narracion": "Al día siguiente volvió a casa. ¿Sabes dónde vivía?"
-  },
-  {
-   "tipo": "texto",
-   "lineas": [
-    "*Nagasaki*"
-   ],
-   "narracion": "En Nagasaki."
+   "texto": "¿Y adónde volvió? *Nagasaki*",
+   "narracion": "Al día siguiente volvió a su casa. ¿Sabes dónde? En Nagasaki."
   },
   {
    "tipo": "texto",

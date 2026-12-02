@@ -3,10 +3,21 @@
  "piezas": [
   "S003"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short viernes 04/12 19:30: tráiler de L001 (después del estreno) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido.",
- "inicio": "2026-12-02T08:37:20-03:00"
+ "nota": "Short viernes 04/12 19:30: tráiler de L001 (después del estreno) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. · Resultado reconstruido desde el log de Actions (run 46873516542).",
+ "inicio": "2026-12-02T09:58:55-03:00",
+ "fin": "2026-12-02T09:58:55-03:00",
+ "resultados": {
+  "S003": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S003.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S003_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S003/S003.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S003/S003_qc.jpg",
+   "duracion": 29.95,
+   "formato": "9:16"
+  }
+ }
 }

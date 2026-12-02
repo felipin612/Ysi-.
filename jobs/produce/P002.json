@@ -6,10 +6,28 @@
   "L001"
  ],
  "estado": "pendiente",
- "intentos": 0,
+ "intentos": 1,
  "creado": "2026-12-02T07:45:00-03:00",
  "creado_por": "director",
- "nota": "Reemplaza a P001 (fallo por ritmo de la primera escena: la primera generación de la voz salía lenta). Arreglo: calentamiento del modelo y regeneración de audios lentos. | Cancelado a mano para corregir números que se salían de pantalla; se repite. | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. | ganchos acortados",
+ "nota": "Intento 1 (run 46873516542): S001 y S002 PASS; L001 falló R02 por 4,5 s. Director agregó 3 escenas verificadas a L001 (Hungría 1946). Último intento permitido.",
  "inicio": "2026-12-02T08:08:35-03:00",
- "resultados": {}
+ "resultados": {
+  "S001": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S001.mp4",
+   "miniatura_url": null,
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S001/S001.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S001/S001_qc.jpg",
+   "duracion": 25.71,
+   "formato": "9:16"
+  },
+  "S002": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S002.mp4",
+   "miniatura_url": null,
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S002/S002.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S002/S002_qc.jpg",
+   "duracion": 29.8,
+   "formato": "9:16"
+  }
+ },
+ "error": "RuntimeError: GATE FAIL L001 (R02: 295,5 s, mínimo 300 s)"
 }

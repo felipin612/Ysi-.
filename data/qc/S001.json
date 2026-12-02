@@ -69,5 +69,13 @@
   ],
   "duracion": 37.65,
   "lufs": -16.5
+ },
+ {
+  "id": "S001",
+  "sha256": "28e84189a4c909dd584d040af55a513b5640282e2babf7b8fb11bee0be600d5b",
+  "fecha": "2026-12-02T09:00:30-03:00",
+  "resultado": "PASS",
+  "duracion": 25.71,
+  "nota": "Reconstruido por el Director desde el log de Actions run 46873516542 (el commit de resultados del bot no pudo subirse por un conflicto). Reglas R01-R12 OK según el log; sha256 calculado sobre el archivo de la rama publicar y coincide con R12."
  }
 ]
