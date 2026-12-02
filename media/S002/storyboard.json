@@ -7,8 +7,8 @@
  "escenas": [
   {
    "tipo": "pregunta",
-   "texto": "¿Y si tu sueldo valiera la *mitad* en 4 días?",
-   "narracion": "¿Tu sueldo, a la mitad en cuatro días?",
+   "texto": "¿Y si tu sueldo se *evaporara*?",
+   "narracion": "¿Y si tu sueldo se evaporara?",
    "id": "s01"
   },
   {
