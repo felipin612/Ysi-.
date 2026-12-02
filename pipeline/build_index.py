@@ -29,7 +29,7 @@ def main():
     qc = {}
     for f in sorted((d / "qc").glob("*.json")) if (d / "qc").exists() else []:
         last = json.loads(f.read_text())[-1]
-        qc[f.stem] = {"resultado": last["resultado"], "fecha": last["fecha"], "fallas": [r["regla"] for r in last["reglas"] if not r["ok"]]}
+        qc[f.stem] = {"resultado": last["resultado"], "fecha": last["fecha"], "fallas": [r["regla"] for r in last.get("reglas", []) if not r["ok"]]}
     titles = {}
     for m in (ROOT / "media").glob("*/meta.json"):
         try:
