@@ -40,11 +40,13 @@ def main(job_path):
         if ref:
             kw["audio_prompt_path"] = ref
         wav = model.generate(it["text"], **kw)
-        # Si sale demasiado lenta (< 1,9 palabras/s), se regenera una vez con algo más de energía.
+        # Si sale demasiado lenta (< 1,9 palabras/s, señal de relleno o balbuceo), se regenera hasta 2 veces y se queda la más corta.
         words = len(it["text"].split())
-        if words >= 4 and wav.shape[-1] / model.sr > words / 1.9:
-            print(f"{it['name']}: lenta ({wav.shape[-1] / model.sr:.1f}s para {words} palabras), regenerando", flush=True)
-            kw2 = dict(kw, exaggeration=min(0.9, kw["exaggeration"] + 0.15), cfg_weight=max(0.25, kw["cfg_weight"] - 0.1))
+        for intento in range(2):
+            if words < 4 or wav.shape[-1] / model.sr <= words / 1.9:
+                break
+            print(f"{it['name']}: lenta ({wav.shape[-1] / model.sr:.1f}s para {words} palabras), regenerando ({intento + 1}/2)", flush=True)
+            kw2 = dict(kw, exaggeration=min(0.9, kw["exaggeration"] + 0.15 * (intento + 1)), cfg_weight=max(0.25, kw["cfg_weight"] - 0.1))
             wav2 = model.generate(it["text"], **kw2)
             if wav2.shape[-1] < wav.shape[-1]:
                 wav = wav2
