@@ -23,7 +23,7 @@ def tts(sb_path):
             items.append({"name": s["id"], "text": s["narracion"].replace("*", ""),
                           "exaggeration": s.get("emocion", sb.get("emocion", 0.55))})
     sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
-    job = {"id": sid, "out_dir": f"media/{sid}/voz", "items": items, "done": False}
+    job = {"id": sid, "formato": sb.get("formato", "16:9"), "out_dir": f"media/{sid}/voz", "items": items, "done": False}
     jp = ROOT / f"jobs/tts/{sid}.json"
     jp.parent.mkdir(parents=True, exist_ok=True)
     jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))

@@ -11,7 +11,7 @@
    "sufijo": " billones",
    "etiqueta": "de dólares en *un solo billete*",
    "fuente": "RNZ / Reuters, 17/01/2009",
-   "narracion": "Este billete decía cien billones de dólares.",
+   "narracion": "Este billete: cien billones de dólares.",
    "id": "s01",
    "audio": "media/S001/voz/s01.wav",
    "dur": 5.94
@@ -30,7 +30,7 @@
    "prefijo": "US$ ",
    "etiqueta": "en el mercado negro, enero de 2009",
    "fuente": "RNZ / Reuters, 17/01/2009",
-   "narracion": "Unos treinta y tres dólares estadounidenses en el mercado negro.",
+   "narracion": "Unos treinta y tres dólares en el mercado negro.",
    "id": "s03",
    "audio": "media/S001/voz/s03.wav",
    "dur": 5.42
@@ -41,7 +41,7 @@
     "Zimbabue, *2008*",
     "los precios se duplicaban *cada día*"
    ],
-   "narracion": "Pasó en Zimbabue. En noviembre de dos mil ocho, los precios se duplicaban más o menos cada veinticuatro horas.",
+   "narracion": "Zimbabue, dos mil ocho. Los precios se duplicaban cada día.",
    "fuente": "Hanke y Kwok (2009), Cato Journal",
    "id": "s04",
    "audio": "media/S001/voz/s04.wav",
@@ -71,10 +71,16 @@
    "tipo": "pregunta",
    "texto": "¿Y si *todos* fuéramos millonarios mañana?",
    "etiqueta": "VIDEO COMPLETO",
-   "narracion": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios? Te lo explico en el video completo del canal.",
+   "narracion": "¿Y si mañana todos fuéramos millonarios?",
    "id": "s07",
    "audio": "media/S001/voz/s07.wav",
    "dur": 7.06
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Video completo en el canal",
+   "narracion": "Te lo explico en el video completo.",
+   "id": "s08"
   }
  ],
  "duracion_total": 37.62,

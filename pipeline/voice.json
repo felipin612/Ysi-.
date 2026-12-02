@@ -6,5 +6,9 @@
  "exaggeration": 0.55,
  "cfg_weight": 0.45,
  "temperature": 0.8,
- "notas": "Voz por defecto de Chatterbox en español. Para fijar una voz propia de marca, dejar un audio limpio de 10-20 s (sin música, voz con licencia o propia) en brand/voz_referencia.wav y poner su ruta en 'referencia'. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.45."
+ "notas": "Voz por defecto de Chatterbox en español. Para fijar una voz propia de marca, dejar un audio limpio de 10-20 s (sin música, voz con licencia o propia) en brand/voz_referencia.wav y poner su ruta en 'referencia'. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.45.",
+ "tempo": {
+  "9:16": 1.12,
+  "16:9": 1.06
+ }
 }

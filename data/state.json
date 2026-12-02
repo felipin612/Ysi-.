@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:28:49-03:00",
+ "actualizado": "2026-12-02T07:34:03-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -27,9 +27,9 @@
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guiones L001, S001, S002",
+   "tarea": "S001/S002 acortados tras control de calidad",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:04:55-03:00",
+   "ultima_actividad": "2026-12-02T07:34:03-03:00",
    "errores": [],
    "pendientes": []
   },

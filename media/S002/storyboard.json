@@ -31,7 +31,7 @@
    "tipo": "personaje",
    "pose": "camina",
    "globo": "Cobrar y *correr* a gastar",
-   "narracion": "La gente cobraba y salía corriendo a gastar, antes de que el dinero perdiera valor.",
+   "narracion": "La gente cobraba y salía corriendo a gastar.",
    "id": "s04"
   },
   {
@@ -40,7 +40,7 @@
    "sufijo": " millones",
    "etiqueta": "de marcos: medio kilo de pan, nov. 1923",
    "fuente": "Smithsonian Magazine (2023)",
-   "narracion": "En noviembre, medio kilo de pan costaba más de cien mil millones de marcos.",
+   "narracion": "Medio kilo de pan: más de cien mil millones de marcos.",
    "id": "s05"
   },
   {
@@ -56,8 +56,14 @@
    "tipo": "pregunta",
    "texto": "¿Y si *todos* fuéramos millonarios?",
    "etiqueta": "VIDEO COMPLETO",
-   "narracion": "Por eso, que todos seamos millonarios no te haría rico. El video completo está en el canal.",
+   "narracion": "Por eso, que todos seamos millonarios no te haría rico.",
    "id": "s07"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Video completo en el canal",
+   "narracion": "El video completo está en el canal.",
+   "id": "s08"
   }
  ]
 }

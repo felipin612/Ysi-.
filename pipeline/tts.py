@@ -27,6 +27,7 @@ def main(job_path):
     ref = str(ROOT / ref) if ref and (ROOT / ref).exists() else None
     out = ROOT / job["out_dir"]; out.mkdir(parents=True, exist_ok=True)
     results = []
+    tempo = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
     t0 = time.time()
     for it in job["items"]:
         wav_path = out / f"{it['name']}.wav"
@@ -41,7 +42,7 @@ def main(job_path):
         # Recorta silencio inicial y normaliza a -16 LUFS (voz de YouTube).
         tmp = wav_path.with_suffix(".tmp.wav")
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav_path), "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,loudnorm=I=-16:TP=-1.5:LRA=11",
+                        f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,atempo={tempo},loudnorm=I=-16:TP=-1.5:LRA=11",
                         "-ar", "48000", str(tmp)], check=True)
         tmp.replace(wav_path)
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav_path)]).decode().strip())
