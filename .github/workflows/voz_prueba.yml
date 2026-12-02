@@ -20,7 +20,7 @@ jobs:
           ffmpeg -hide_banner -filters | grep rubberband
           pip install -q -r pipeline/requirements.txt librosa
       - name: Generar variantes
-        run: for f in $(git diff --name-only HEAD~1 HEAD -- jobs/voz_prueba | head -1) ; do python pipeline/voice_test.py $f; done
+        run: python pipeline/voice_test.py $(ls jobs/voz_prueba/*.json | sort | tail -1)
       - name: Publicar muestras
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
