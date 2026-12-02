@@ -72,3 +72,5 @@
 {"t": "2026-12-02T14:14:29-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L002"]}
 {"t": "2026-12-02T14:14:29-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L002", "50"]}
 {"t": "2026-12-02T14:15:09-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L002: GATE PASS"]}
+{"t": "2026-12-02T14:16:56-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Programados: L001 (hoy 18:00), L002 (vie 18:00) y Shorts S001-S005", "100"]}
+{"t": "2026-12-02T14:16:56-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Ciclo 02/12: guiones verificados S003-S005 y L002; L001 alargado (R02) y S005/L002 corregidos; 7 piezas con GATE PASS; 17 publicaciones en Buffer cubren mié-vie (L001 hoy 18:00, L002 vie 18:00, 2 Shorts/día)", "100"]}

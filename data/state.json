@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T14:15:09-03:00",
+ "actualizado": "2026-12-02T14:16:56-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Subiendo P006 (L002) y revisando pedidos listos",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-02T09:59:44-03:00",
+   "estado": "completado",
+   "tarea": "Ciclo 02/12: guiones verificados S003-S005 y L002; L001 alargado (R02) y S005/L002 corregidos; 7 piezas con GATE PASS; 17 publicaciones en Buffer cubren mié-vie (L001 hoy 18:00, L002 vie 18:00, 2 Shorts/día)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T14:16:56-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "Programados: L001 (hoy 18:00), S001 (hoy 19:30), S004 y S002 (jue), S005 y S003 (vie)",
+   "tarea": "Programados: L001 (hoy 18:00), L002 (vie 18:00) y Shorts S001-S005",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T11:32:57-03:00",
+   "ultima_actividad": "2026-12-02T14:16:56-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
