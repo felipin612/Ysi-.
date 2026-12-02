@@ -73,12 +73,16 @@
     "serie": 7
    },
    "puntaje_total": 79.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Probada en Short S004 (verificado); si rinde, pasa a largo.",
+   "nota": "Largo L002 (vie 04/12) y Short S004 (jue 03/12) verificados.",
    "pruebas_short": [
+    "S004"
+   ],
+   "piezas": [
+    "L002",
     "S004"
    ]
   },

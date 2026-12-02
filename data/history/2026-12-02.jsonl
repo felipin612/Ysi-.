@@ -38,7 +38,15 @@
 {"t": "2026-12-02T08:27:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S005", "10"]}
 {"t": "2026-12-02T08:37:19-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S005"]}
 {"t": "2026-12-02T08:37:20-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S003", "10"]}
+{"t": "2026-12-02T08:53:42-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guion L002 (¿Y si no pudieras sentir miedo?) y S003-S005", "100"]}
+{"t": "2026-12-02T08:53:42-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L002 verificado (Current Biology 2011, Nature 2013, NatGeo 2010); S003-S005 verificados", "100"]}
+{"t": "2026-12-02T08:53:42-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía", "100"]}
+{"t": "2026-12-02T08:53:42-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Esperando que termine la producción en curso para subir P006 (L002)", "60"]}
 {"t": "2026-12-02T09:11:31-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S001 programado en Buffer: Short 02/12 19:30"]}
 {"t": "2026-12-02T09:11:31-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S001 programado: Reel 02/12 19:30"]}
 {"t": "2026-12-02T09:11:31-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S001 programado: 02/12 21:00"]}
 {"t": "2026-12-02T09:11:31-03:00", "trabajador": "youtube", "accion": "pend", "datos": ["Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"]}
+{"t": "2026-12-02T09:59:44-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guion L002 (¿Y si no pudieras sentir miedo?) y S003-S005", "100"]}
+{"t": "2026-12-02T09:59:44-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L002 verificado (Current Biology 2011, Nature 2013, NatGeo 2010); S003-S005 verificados", "100"]}
+{"t": "2026-12-02T09:59:44-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía", "100"]}
+{"t": "2026-12-02T09:59:44-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Subiendo P006 (L002) y revisando pedidos listos", "70"]}

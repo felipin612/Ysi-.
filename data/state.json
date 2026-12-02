@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T09:11:31-03:00",
+ "actualizado": "2026-12-02T09:59:44-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
-   "tarea": "Ciclo de producción 08:00: revisando pedidos y calendario",
-   "progreso": 10,
-   "ultima_actividad": "2026-12-02T07:49:00-03:00",
+   "tarea": "Subiendo P006 (L002) y revisando pedidos listos",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-02T09:59:44-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -27,25 +27,25 @@
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guiones S003, S004, S005 (Shorts jue/vie)",
+   "tarea": "Guion L002 (¿Y si no pudieras sentir miedo?) y S003-S005",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:52:36-03:00",
+   "ultima_actividad": "2026-12-02T09:59:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S003-S005 verificados (Hanke-Krus, Guinness, Current Biology/NatGeo, Japan Times, ABC)",
+   "tarea": "L002 verificado (Current Biology 2011, Nature 2013, NatGeo 2010); S003-S005 verificados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:52:36-03:00",
+   "ultima_actividad": "2026-12-02T09:59:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Estilos: S003 stickman, S004 cine, S005 infografía",
+   "tarea": "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:52:36-03:00",
+   "ultima_actividad": "2026-12-02T09:59:44-03:00",
    "errores": [],
    "pendientes": []
   },
