@@ -51,3 +51,6 @@
 {"t": "2026-12-02T09:59:44-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía", "100"]}
 {"t": "2026-12-02T09:59:44-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Subiendo P006 (L002) y revisando pedidos listos", "70"]}
 {"t": "2026-12-02T10:01:30-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S001-S004 PASS (reconstruido del log); L001 y S005 en reintento", "100"]}
+{"t": "2026-12-02T10:02:47-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Programados: S001 (hoy 19:30), S004 (jue 12:30), S003 (vie 19:30)", "100"]}
+{"t": "2026-12-02T10:02:47-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Programados: S001, S004, S003", "100"]}
+{"t": "2026-12-02T10:02:47-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Programados: S001 (hoy 21:00), S004 (jue 13:00), S003 (vie 21:00)", "100"]}
