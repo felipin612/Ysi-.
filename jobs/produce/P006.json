@@ -3,11 +3,11 @@
  "piezas": [
   "L002"
  ],
- "estado": "reintentar",
+ "estado": "pendiente",
  "intentos": 1,
  "creado": "2026-12-02T10:10:00-03:00",
  "creado_por": "director",
- "nota": "Largo del viernes 04/12 18:00: L002 ¿Y si no pudieras sentir miedo? (I030, psicología, tema cine). Subido ≥ 48 h antes.",
+ "nota": "Largo del viernes 04/12 18:00: L002 ¿Y si no pudieras sentir miedo? (I030, psicología, tema cine). Subido ≥ 48 h antes. · Intento 1 falló R05 (fondo del tema 'cine' #07070C se detecta como negro en transiciones de 16:9). Creativo cambia L002 a 'stickman' (fondo claro; R03 sigue OK frente a infografía). Último intento.",
  "inicio": "2026-12-02T11:34:12-03:00",
  "resultados": {},
  "error": "RuntimeError: GATE FAIL L002"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:44:56-03:00",
+ "actualizado": "2026-12-02T12:45:42-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -43,9 +43,9 @@
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "L002 cine (L001 fue infografía); S003 stickman, S004 cine, S005 infografía",
+   "tarea": "L002 pasa de cine a stickman (R05: el fondo de 'cine' en 16:9 cuenta como negro)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T09:59:44-03:00",
+   "ultima_actividad": "2026-12-02T12:45:42-03:00",
    "errores": [],
    "pendientes": []
   },
