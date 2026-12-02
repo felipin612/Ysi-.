@@ -15,13 +15,19 @@
   {
    "tipo": "titulo",
    "texto": "¿Y si no pudieras sentir *miedo*?",
-   "narracion": "¿Y si no pudieras sentir miedo?"
+   "narracion": "¿Y si no pudieras sentir miedo?",
+   "id": "s01",
+   "audio": "media/L002/voz/s01.wav",
+   "dur": 3.37
   },
   {
    "tipo": "personaje",
    "pose": "piensa",
    "globo": "¿Nada me *asusta*?",
-   "narracion": "Imagina que mañana te despiertas y el miedo desapareció. Nada te asusta. Ni las alturas, ni la oscuridad, ni hablar en público."
+   "narracion": "Imagina que mañana te despiertas y el miedo desapareció. Nada te asusta. Ni las alturas, ni la oscuridad, ni hablar en público.",
+   "id": "s02",
+   "audio": "media/L002/voz/s02.wav",
+   "dur": 6.44
   },
   {
    "tipo": "texto",
@@ -29,12 +35,18 @@
     "Cruzarías sin *dudar*",
     "dirías que sí a todo"
    ],
-   "narracion": "Cruzarías una avenida sin pensarlo dos veces. Te subirías a cualquier montaña rusa. Dirías que sí a cualquier desafío."
+   "narracion": "Cruzarías una avenida sin pensarlo dos veces. Te subirías a cualquier montaña rusa. Dirías que sí a cualquier desafío.",
+   "id": "s03",
+   "audio": "media/L002/voz/s03.wav",
+   "dur": 5.84
   },
   {
    "tipo": "pregunta",
    "texto": "¿Superpoder o *condena*?",
-   "narracion": "Suena a superpoder, ¿no? Pero antes de pedirlo, conviene conocer a alguien que lo vive de verdad."
+   "narracion": "Suena a superpoder, ¿no? Pero antes de pedirlo, conviene conocer a alguien que lo vive de verdad.",
+   "id": "s04",
+   "audio": "media/L002/voz/s04.wav",
+   "dur": 5.19
   },
   {
    "tipo": "lista",
@@ -45,12 +57,18 @@
     "Qué hace el miedo por ti",
     "El giro que nadie esperaba"
    ],
-   "narracion": "Vamos a ver quién es ella, cómo los científicos intentaron asustarla, qué hace el miedo por ti, y un giro que nadie esperaba."
+   "narracion": "Vamos a ver quién es ella, cómo los científicos intentaron asustarla, qué hace el miedo por ti, y un giro que nadie esperaba.",
+   "id": "s05",
+   "audio": "media/L002/voz/s05.wav",
+   "dur": 6.48
   },
   {
    "tipo": "titulo",
    "texto": "Primero: ¿qué es el *miedo*?",
-   "narracion": "Primero, una pregunta básica. ¿Qué es el miedo?"
+   "narracion": "Primero, una pregunta básica. ¿Qué es el miedo?",
+   "id": "s06",
+   "audio": "media/L002/voz/s06.wav",
+   "dur": 4.44
   },
   {
    "tipo": "texto",
@@ -58,7 +76,10 @@
     "El miedo es una *alarma*",
     "detecta el peligro y te prepara"
    ],
-   "narracion": "Piénsalo como una alarma. Algo en tu cerebro detecta un peligro y te prepara para reaccionar."
+   "narracion": "Piénsalo como una alarma. Algo en tu cerebro detecta un peligro y te prepara para reaccionar.",
+   "id": "s07",
+   "audio": "media/L002/voz/s07.wav",
+   "dur": 5.29
   },
   {
    "tipo": "texto",
@@ -67,29 +88,44 @@
     "dos estructuras con forma de almendra"
    ],
    "fuente": "National Geographic (Ed Yong, 16/12/2010)",
-   "narracion": "En esa alarma tiene un papel clave la amígdala: dos pequeñas estructuras con forma de almendra dentro del cerebro."
+   "narracion": "En esa alarma tiene un papel clave la amígdala: dos pequeñas estructuras con forma de almendra dentro del cerebro.",
+   "id": "s08",
+   "audio": "media/L002/voz/s08.wav",
+   "dur": 5.97
   },
   {
    "tipo": "cita",
    "texto": "La amígdala humana tiene un papel fundamental en desencadenar un estado de miedo.",
    "autor": "Feinstein y colegas, Current Biology (2011) · traducción",
-   "narracion": "Un estudio publicado en Current Biology lo resumió así: la amígdala humana tiene un papel fundamental en desencadenar el miedo."
+   "narracion": "Un estudio publicado en Current Biology lo resumió así: la amígdala humana tiene un papel fundamental en desencadenar el miedo.",
+   "id": "s09",
+   "audio": "media/L002/voz/s09.wav",
+   "dur": 6.76
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si te faltaran *las dos*?",
-   "narracion": "Entonces la pregunta es obvia. ¿Qué pasa si una persona no tiene amígdalas que funcionen?"
+   "narracion": "Entonces la pregunta es obvia. ¿Qué pasa si una persona no tiene amígdalas que funcionen?",
+   "id": "s10",
+   "audio": "media/L002/voz/s10.wav",
+   "dur": 3.55
   },
   {
    "tipo": "titulo",
    "texto": "Paciente *S.M.*",
-   "narracion": "Esa persona existe. La ciencia la conoce solo por sus iniciales: S.M."
+   "narracion": "Esa persona existe. La ciencia la conoce solo por sus iniciales: S.M.",
+   "id": "s11",
+   "audio": "media/L002/voz/s11.wav",
+   "dur": 4.5
   },
   {
    "tipo": "personaje",
    "pose": "neutral",
    "globo": "44 años, madre de *tres*",
-   "narracion": "Cuando se publicó el estudio, tenía cuarenta y cuatro años y era madre de tres hijos."
+   "narracion": "Cuando se publicó el estudio, tenía cuarenta y cuatro años y era madre de tres hijos.",
+   "id": "s12",
+   "audio": "media/L002/voz/s12.wav",
+   "dur": 5.65
   },
   {
    "tipo": "texto",
@@ -98,13 +134,19 @@
     "genética y muy rara"
    ],
    "fuente": "National Geographic (Ed Yong, 16/12/2010)",
-   "narracion": "Tiene una enfermedad genética muy rara, que lleva el nombre de los dos médicos que la describieron."
+   "narracion": "Tiene una enfermedad genética muy rara, que lleva el nombre de los dos médicos que la describieron.",
+   "id": "s13",
+   "audio": "media/L002/voz/s13.wav",
+   "dur": 5.99
   },
   {
    "tipo": "personaje",
    "pose": "triste",
    "globo": "Amígdalas *destruidas*",
-   "narracion": "Con los años, esa enfermedad endureció y destruyó sus dos amígdalas."
+   "narracion": "Con los años, esa enfermedad endureció y destruyó sus dos amígdalas.",
+   "id": "s14",
+   "audio": "media/L002/voz/s14.wav",
+   "dur": 4.33
   },
   {
    "tipo": "texto",
@@ -113,23 +155,35 @@
     "daño en las dos amígdalas, y solo ahí"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Para la ciencia es un caso rarísimo: personas con daño en las dos amígdalas, y solo ahí, son muy difíciles de encontrar."
+   "narracion": "Para la ciencia es un caso rarísimo: personas con daño en las dos amígdalas, y solo ahí, son muy difíciles de encontrar.",
+   "id": "s15",
+   "audio": "media/L002/voz/s15.wav",
+   "dur": 6.65
   },
   {
    "tipo": "personaje",
    "pose": "señala",
    "globo": "Universidad de *Iowa*",
-   "narracion": "Un equipo de la Universidad de Iowa la estudió durante más de diez años."
+   "narracion": "Un equipo de la Universidad de Iowa la estudió durante más de diez años.",
+   "id": "s16",
+   "audio": "media/L002/voz/s16.wav",
+   "dur": 4.27
   },
   {
    "tipo": "pregunta",
    "texto": "¿Cómo se asusta a alguien *así*?",
-   "narracion": "Hasta que el investigador Justin Feinstein y sus colegas se propusieron algo muy directo: intentar asustarla."
+   "narracion": "Hasta que el investigador Justin Feinstein y sus colegas se propusieron algo muy directo: intentar asustarla.",
+   "id": "s17",
+   "audio": "media/L002/voz/s17.wav",
+   "dur": 5.69
   },
   {
    "tipo": "titulo",
    "texto": "Prueba 1: la tienda de *mascotas*",
-   "narracion": "Prueba uno: una tienda de mascotas."
+   "narracion": "Prueba uno: una tienda de mascotas.",
+   "id": "s18",
+   "audio": "media/L002/voz/s18.wav",
+   "dur": 2.81
   },
   {
    "tipo": "texto",
@@ -137,13 +191,19 @@
     "Serpientes y *arañas* vivas"
    ],
    "fuente": "National Geographic (Ed Yong, 16/12/2010)",
-   "narracion": "La llevaron a una tienda de animales exóticos, con serpientes y arañas vivas. Ella decía que no le gustaban."
+   "narracion": "La llevaron a una tienda de animales exóticos, con serpientes y arañas vivas. Ella decía que no le gustaban.",
+   "id": "s19",
+   "audio": "media/L002/voz/s19.wav",
+   "dur": 6.51
   },
   {
    "tipo": "personaje",
    "pose": "feliz",
    "globo": "¡Esto es *genial*!",
-   "narracion": "Pero apenas entró, fue directo a las serpientes. Tomó una en las manos y dijo: esto es genial."
+   "narracion": "Pero apenas entró, fue directo a las serpientes. Tomó una en las manos y dijo: esto es genial.",
+   "id": "s20",
+   "audio": "media/L002/voz/s20.wav",
+   "dur": 5.14
   },
   {
    "tipo": "numero",
@@ -152,7 +212,10 @@
    "sufijo": " min",
    "etiqueta": "sosteniendo la serpiente",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "La sostuvo durante más de tres minutos."
+   "narracion": "La sostuvo durante más de tres minutos.",
+   "id": "s21",
+   "audio": "media/L002/voz/s21.wav",
+   "dur": 2.8
   },
   {
    "tipo": "numero",
@@ -160,7 +223,10 @@
    "sufijo": " veces",
    "etiqueta": "pidió tocar una serpiente *más grande*",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Y pidió quince veces tocar una serpiente más grande. Hubo que decirle que no."
+   "narracion": "Y pidió quince veces tocar una serpiente más grande. Hubo que decirle que no.",
+   "id": "s22",
+   "audio": "media/L002/voz/s22.wav",
+   "dur": 4.8
   },
   {
    "tipo": "texto",
@@ -169,7 +235,10 @@
     "una *tarántula*"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "También intentó tocar una tarántula."
+   "narracion": "También intentó tocar una tarántula.",
+   "id": "s23",
+   "audio": "media/L002/voz/s23.wav",
+   "dur": 2.5
   },
   {
    "tipo": "numero",
@@ -177,17 +246,26 @@
    "sufijo": " / 10",
    "etiqueta": "su miedo máximo en la tienda",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Le pedían que calificara su miedo de cero a diez. Nunca pasó de dos."
+   "narracion": "Le pedían que calificara su miedo de cero a diez. Nunca pasó de dos.",
+   "id": "s24",
+   "audio": "media/L002/voz/s24.wav",
+   "dur": 5.2
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si solo le gustan los *animales*?",
-   "narracion": "Bien. Quizás simplemente le gustan los animales. ¿Qué pasa con algo diseñado para asustar?"
+   "narracion": "Bien. Quizás simplemente le gustan los animales. ¿Qué pasa con algo diseñado para asustar?",
+   "id": "s25",
+   "audio": "media/L002/voz/s25.wav",
+   "dur": 4.62
   },
   {
    "tipo": "titulo",
    "texto": "Prueba 2: una casa *embrujada*",
-   "narracion": "Prueba dos: una casa embrujada."
+   "narracion": "Prueba dos: una casa embrujada.",
+   "id": "s26",
+   "audio": "media/L002/voz/s26.wav",
+   "dur": 3.4
   },
   {
    "tipo": "texto",
@@ -196,13 +274,19 @@
     "un antiguo sanatorio convertido en casa del terror"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "La llevaron a Waverly Hills, un antiguo sanatorio convertido en casa del terror, con monstruos preparados para asustar."
+   "narracion": "La llevaron a Waverly Hills, un antiguo sanatorio convertido en casa del terror, con monstruos preparados para asustar.",
+   "id": "s27",
+   "audio": "media/L002/voz/s27.wav",
+   "dur": 7.04
   },
   {
    "tipo": "personaje",
    "pose": "camina",
    "globo": "Ella iba *adelante*",
-   "narracion": "¿Y ella? Encabezó al grupo entero, por delante de todos."
+   "narracion": "¿Y ella? Encabezó al grupo entero, por delante de todos.",
+   "id": "s28",
+   "audio": "media/L002/voz/s28.wav",
+   "dur": 4.54
   },
   {
    "tipo": "numero",
@@ -210,12 +294,18 @@
    "sufijo": " / 10",
    "etiqueta": "miedo durante *todo* el recorrido",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Su miedo, de principio a fin: cero. Lo que sí reportó fue mucha emoción, como quien se divierte."
+   "narracion": "Su miedo, de principio a fin: cero. Lo que sí reportó fue mucha emoción, como quien se divierte.",
+   "id": "s29",
+   "audio": "media/L002/voz/s29.wav",
+   "dur": 4.81
   },
   {
    "tipo": "titulo",
    "texto": "Prueba 3: películas de *terror*",
-   "narracion": "Prueba tres: películas de terror."
+   "narracion": "Prueba tres: películas de terror.",
+   "id": "s30",
+   "audio": "media/L002/voz/s30.wav",
+   "dur": 3.22
   },
   {
    "tipo": "texto",
@@ -224,7 +314,10 @@
     "El resplandor, Seven, El aro"
    ],
    "fuente": "National Geographic (Ed Yong, 16/12/2010)",
-   "narracion": "Le mostraron diez escenas de películas de terror, entre ellas El resplandor y El aro."
+   "narracion": "Le mostraron diez escenas de películas de terror, entre ellas El resplandor y El aro.",
+   "id": "s31",
+   "audio": "media/L002/voz/s31.wav",
+   "dur": 6.46
   },
   {
    "tipo": "texto",
@@ -233,12 +326,18 @@
     "de miedo"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Resultado: poco o nada de miedo."
+   "narracion": "Resultado: poco o nada de miedo.",
+   "id": "s32",
+   "audio": "media/L002/voz/s32.wav",
+   "dur": 2.5
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y en la vida *diaria*?",
-   "narracion": "Pero un laboratorio no es la vida real. ¿Cómo se siente ella un martes cualquiera?"
+   "narracion": "Pero un laboratorio no es la vida real. ¿Cómo se siente ella un martes cualquiera?",
+   "id": "s33",
+   "audio": "media/L002/voz/s33.wav",
+   "dur": 4.78
   },
   {
    "tipo": "texto",
@@ -247,7 +346,10 @@
     "3 veces por día, durante 3 meses"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Durante tres meses, un aparato le preguntaba tres veces por día cómo se sentía."
+   "narracion": "Durante tres meses, un aparato le preguntaba tres veces por día cómo se sentía.",
+   "id": "s34",
+   "audio": "media/L002/voz/s34.wav",
+   "dur": 4.33
   },
   {
    "tipo": "numero",
@@ -255,7 +357,10 @@
    "sufijo": " registros",
    "etiqueta": "eligiendo entre *50* emociones",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "En total, ciento cincuenta y seis registros, eligiendo entre cincuenta emociones posibles."
+   "narracion": "En total, ciento cincuenta y seis registros, eligiendo entre cincuenta emociones posibles.",
+   "id": "s35",
+   "audio": "media/L002/voz/s35.wav",
+   "dur": 6.01
   },
   {
    "tipo": "numero",
@@ -263,7 +368,10 @@
    "sufijo": " %",
    "etiqueta": "su nivel promedio de *miedo*",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "¿Su nivel promedio de miedo? Cero por ciento."
+   "narracion": "¿Su nivel promedio de miedo? Cero por ciento.",
+   "id": "s36",
+   "audio": "media/L002/voz/s36.wav",
+   "dur": 4.32
   },
   {
    "tipo": "texto",
@@ -272,7 +380,10 @@
     "*«sin miedo»*"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Y la palabra que más alto puntuó fue, justamente: sin miedo."
+   "narracion": "Y la palabra que más alto puntuó fue, justamente: sin miedo.",
+   "id": "s37",
+   "audio": "media/L002/voz/s37.wav",
+   "dur": 5.94
   },
   {
    "tipo": "numero",
@@ -280,7 +391,10 @@
    "sufijo": " cuestionarios",
    "etiqueta": "en 3 años: miedo *casi en el mínimo*",
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Además, durante tres años completó ocho cuestionarios distintos. Sus puntajes de miedo quedaron casi en el mínimo posible."
+   "narracion": "Además, durante tres años completó ocho cuestionarios distintos. Sus puntajes de miedo quedaron casi en el mínimo posible.",
+   "id": "s38",
+   "audio": "media/L002/voz/s38.wav",
+   "dur": 6.74
   },
   {
    "tipo": "texto",
@@ -289,18 +403,27 @@
     "*culpa* y *vergüenza*"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Un detalle curioso: en el diario, además del miedo y los nervios, también quedaron siempre en el mínimo la culpa y la vergüenza."
+   "narracion": "Un detalle curioso: en el diario, además del miedo y los nervios, también quedaron siempre en el mínimo la culpa y la vergüenza.",
+   "id": "s39",
+   "audio": "media/L002/voz/s39.wav",
+   "dur": 6.84
   },
   {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "¿Nunca *nerviosa*?",
-   "narracion": "Hasta acá parece envidiable. Nunca nerviosa, nunca asustada."
+   "narracion": "Hasta acá parece envidiable. Nunca nerviosa, nunca asustada.",
+   "id": "s40",
+   "audio": "media/L002/voz/s40.wav",
+   "dur": 4.66
   },
   {
    "tipo": "titulo",
    "texto": "El lado *oscuro*",
-   "narracion": "Pero ahora viene la parte que cambia todo."
+   "narracion": "Pero ahora viene la parte que cambia todo.",
+   "id": "s41",
+   "audio": "media/L002/voz/s41.wav",
+   "dur": 2.2
   },
   {
    "tipo": "texto",
@@ -309,19 +432,28 @@
     "y con un arma de fuego"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "En su vida, S.M. fue amenazada con un cuchillo y con un arma de fuego."
+   "narracion": "En su vida, S.M. fue amenazada con un cuchillo y con un arma de fuego.",
+   "id": "s42",
+   "audio": "media/L002/voz/s42.wav",
+   "dur": 4.2
   },
   {
    "tipo": "personaje",
    "pose": "neutral",
    "globo": "Un parque, de *noche*",
-   "narracion": "Una de esas veces fue de noche, en un parque. Un hombre la llamó desde un banco y le puso un cuchillo en el cuello."
+   "narracion": "Una de esas veces fue de noche, en un parque. Un hombre la llamó desde un banco y le puso un cuchillo en el cuello.",
+   "id": "s43",
+   "audio": "media/L002/voz/s43.wav",
+   "dur": 5.41
   },
   {
    "tipo": "cita",
    "texto": "Si vas a matarme, primero vas a tener que pasar por los ángeles de mi Dios.",
    "autor": "S.M., según National Geographic (2010) · traducción",
-   "narracion": "Ella no entró en pánico. Le respondió: si vas a matarme, primero vas a tener que pasar por los ángeles de mi Dios."
+   "narracion": "Ella no entró en pánico. Le respondió: si vas a matarme, primero vas a tener que pasar por los ángeles de mi Dios.",
+   "id": "s44",
+   "audio": "media/L002/voz/s44.wav",
+   "dur": 6.46
   },
   {
    "tipo": "texto",
@@ -330,7 +462,10 @@
     "la *dejó ir*"
    ],
    "fuente": "National Geographic (Ed Yong, 16/12/2010)",
-   "narracion": "Y el hombre la dejó ir."
+   "narracion": "Y el hombre la dejó ir.",
+   "id": "s45",
+   "audio": "media/L002/voz/s45.wav",
+   "dur": 2.5
   },
   {
    "tipo": "texto",
@@ -339,13 +474,19 @@
     "más de una vez"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Estuvo en peligro de muerte más de una vez. Incluso la amenazaron de muerte de forma explícita."
+   "narracion": "Estuvo en peligro de muerte más de una vez. Incluso la amenazaron de muerte de forma explícita.",
+   "id": "s46",
+   "audio": "media/L002/voz/s46.wav",
+   "dur": 4.93
   },
   {
    "tipo": "personaje",
    "pose": "triste",
    "globo": "Sin *desesperación*",
-   "narracion": "Y en esos momentos, según los investigadores, no mostró desesperación ni urgencia."
+   "narracion": "Y en esos momentos, según los investigadores, no mostró desesperación ni urgencia.",
+   "id": "s47",
+   "audio": "media/L002/voz/s47.wav",
+   "dur": 5.6
   },
   {
    "tipo": "texto",
@@ -354,12 +495,18 @@
     "es no ver venir el *peligro*"
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
-   "narracion": "Ese es el problema. Le cuesta muchísimo detectar las amenazas que se acercan, y aprender a evitar situaciones peligrosas."
+   "narracion": "Ese es el problema. Le cuesta muchísimo detectar las amenazas que se acercan, y aprender a evitar situaciones peligrosas.",
+   "id": "s48",
+   "audio": "media/L002/voz/s48.wav",
+   "dur": 6.28
   },
   {
    "tipo": "pregunta",
    "texto": "¿Lo *ves*?",
-   "narracion": "¿Ves por qué el miedo no es tu enemigo?"
+   "narracion": "¿Ves por qué el miedo no es tu enemigo?",
+   "id": "s49",
+   "audio": "media/L002/voz/s49.wav",
+   "dur": 2.5
   },
   {
    "tipo": "comparacion",
@@ -378,7 +525,10 @@
      "Aprendes qué evitar"
     ]
    },
-   "narracion": "El miedo te aleja a tiempo de lo que puede dañarte, y te enseña qué evitar. Sin él, te acercas."
+   "narracion": "El miedo te aleja a tiempo de lo que puede dañarte, y te enseña qué evitar. Sin él, te acercas.",
+   "id": "s50",
+   "audio": "media/L002/voz/s50.wav",
+   "dur": 5.6
   },
   {
    "tipo": "texto",
@@ -386,18 +536,27 @@
     "Valentía no es *no sentir* miedo",
     "es sentirlo y decidir"
    ],
-   "narracion": "Por eso la valentía no es no sentir miedo. Es sentirlo, y decidir qué hacer con él."
+   "narracion": "Por eso la valentía no es no sentir miedo. Es sentirlo, y decidir qué hacer con él.",
+   "id": "s51",
+   "audio": "media/L002/voz/s51.wav",
+   "dur": 4.76
   },
   {
    "tipo": "personaje",
    "pose": "piensa",
    "globo": "¿Y tu último *miedo*?",
-   "narracion": "Piensa en la última vez que tuviste miedo de verdad. Probablemente te frenó a tiempo, o te hizo prestar más atención."
+   "narracion": "Piensa en la última vez que tuviste miedo de verdad. Probablemente te frenó a tiempo, o te hizo prestar más atención.",
+   "id": "s52",
+   "audio": "media/L002/voz/s52.wav",
+   "dur": 6.03
   },
   {
    "tipo": "titulo",
    "texto": "El *giro*",
-   "narracion": "Pero la historia de S.M. tiene un giro que sorprendió a los propios científicos."
+   "narracion": "Pero la historia de S.M. tiene un giro que sorprendió a los propios científicos.",
+   "id": "s53",
+   "audio": "media/L002/voz/s53.wav",
+   "dur": 4.08
   },
   {
    "tipo": "texto",
@@ -406,7 +565,10 @@
     "publicado en *2013*"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Años después, el mismo investigador probó algo completamente distinto."
+   "narracion": "Años después, el mismo investigador probó algo completamente distinto.",
+   "id": "s54",
+   "audio": "media/L002/voz/s54.wav",
+   "dur": 4.39
   },
   {
    "tipo": "numero",
@@ -414,7 +576,10 @@
    "sufijo": " %",
    "etiqueta": "de dióxido de carbono en el aire que respiró",
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Le pidieron que respirara, con una máscara, aire con treinta y cinco por ciento de dióxido de carbono."
+   "narracion": "Le pidieron que respirara, con una máscara, aire con treinta y cinco por ciento de dióxido de carbono.",
+   "id": "s55",
+   "audio": "media/L002/voz/s55.wav",
+   "dur": 6.12
   },
   {
    "tipo": "texto",
@@ -422,7 +587,10 @@
     "Sensación de *asfixia*"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Esa mezcla da una sensación de asfixia."
+   "narracion": "Esa mezcla da una sensación de asfixia.",
+   "id": "s56",
+   "audio": "media/L002/voz/s56.wav",
+   "dur": 3.37
   },
   {
    "tipo": "iconos",
@@ -431,18 +599,27 @@
    "marcados": 3,
    "columnas": 5,
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Lo hicieron S.M., otros dos pacientes con la misma enfermedad, y doce voluntarios sanos."
+   "narracion": "Lo hicieron S.M., otros dos pacientes con la misma enfermedad, y doce voluntarios sanos.",
+   "id": "s57",
+   "audio": "media/L002/voz/s57.wav",
+   "dur": 5.48
   },
   {
    "tipo": "pregunta",
    "texto": "¿Qué crees que *pasó*?",
-   "narracion": "¿Qué crees que pasó?"
+   "narracion": "¿Qué crees que pasó?",
+   "id": "s58",
+   "audio": "media/L002/voz/s58.wav",
+   "dur": 2.5
   },
   {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "*Pánico*",
-   "narracion": "Los tres pacientes sintieron miedo. Y no un poco: más miedo y más pánico que los voluntarios sanos."
+   "narracion": "Los tres pacientes sintieron miedo. Y no un poco: más miedo y más pánico que los voluntarios sanos.",
+   "id": "s59",
+   "audio": "media/L002/voz/s59.wav",
+   "dur": 5.23
   },
   {
    "tipo": "texto",
@@ -451,13 +628,19 @@
     "y a morir"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Los tres contaron que sintieron miedo de asfixiarse y de morir."
+   "narracion": "Los tres contaron que sintieron miedo de asfixiarse y de morir.",
+   "id": "s60",
+   "audio": "media/L002/voz/s60.wav",
+   "dur": 4.35
   },
   {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "La primera vez desde *la infancia*",
-   "narracion": "Para S.M., fue la primera vez que sentía miedo desde que era niña."
+   "narracion": "Para S.M., fue la primera vez que sentía miedo desde que era niña.",
+   "id": "s61",
+   "audio": "media/L002/voz/s61.wav",
+   "dur": 5.52
   },
   {
    "tipo": "texto",
@@ -466,7 +649,10 @@
     "depende mucho de la amígdala"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "La conclusión: el miedo a un peligro de afuera depende mucho de la amígdala."
+   "narracion": "La conclusión: el miedo a un peligro de afuera depende mucho de la amígdala.",
+   "id": "s62",
+   "audio": "media/L002/voz/s62.wav",
+   "dur": 4.76
   },
   {
    "tipo": "comparacion",
@@ -485,7 +671,10 @@
      "Usa otros mecanismos"
     ]
    },
-   "narracion": "Pero el miedo que nace dentro del cuerpo, como la falta de aire, usa otros mecanismos."
+   "narracion": "Pero el miedo que nace dentro del cuerpo, como la falta de aire, usa otros mecanismos.",
+   "id": "s63",
+   "audio": "media/L002/voz/s63.wav",
+   "dur": 5.2
   },
   {
    "tipo": "texto",
@@ -494,19 +683,28 @@
     "todavía se *investiga*"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
-   "narracion": "Dónde están exactamente esos mecanismos, todavía se investiga."
+   "narracion": "Dónde están exactamente esos mecanismos, todavía se investiga.",
+   "id": "s64",
+   "audio": "media/L002/voz/s64.wav",
+   "dur": 3.65
   },
   {
    "tipo": "personaje",
    "pose": "piensa",
    "globo": "No todos *coinciden*",
-   "narracion": "Y no todos los científicos lo interpretan igual."
+   "narracion": "Y no todos los científicos lo interpretan igual.",
+   "id": "s65",
+   "audio": "media/L002/voz/s65.wav",
+   "dur": 2.54
   },
   {
    "tipo": "cita",
    "texto": "Hay muy poca evidencia de que la amígdala genere la experiencia consciente del miedo.",
    "autor": "Joseph LeDoux, en Nature (2013) · traducción",
-   "narracion": "El neurocientífico Joseph LeDoux advirtió que hay muy poca evidencia de que la amígdala genere la experiencia consciente del miedo."
+   "narracion": "El neurocientífico Joseph LeDoux advirtió que hay muy poca evidencia de que la amígdala genere la experiencia consciente del miedo.",
+   "id": "s66",
+   "audio": "media/L002/voz/s66.wav",
+   "dur": 5.9
   },
   {
    "tipo": "texto",
@@ -514,12 +712,18 @@
     "La ciencia del miedo",
     "todavía *discute*"
    ],
-   "narracion": "O sea: la amígdala dispara el miedo, pero cómo se convierte en lo que sientes, todavía se discute."
+   "narracion": "O sea: la amígdala dispara el miedo, pero cómo se convierte en lo que sientes, todavía se discute.",
+   "id": "s67",
+   "audio": "media/L002/voz/s67.wav",
+   "dur": 5.1
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si no pudieras sentir *miedo*?",
-   "narracion": "Entonces, volvamos al principio. ¿Y si no pudieras sentir miedo?"
+   "narracion": "Entonces, volvamos al principio. ¿Y si no pudieras sentir miedo?",
+   "id": "s68",
+   "audio": "media/L002/voz/s68.wav",
+   "dur": 4.53
   },
   {
    "tipo": "lista",
@@ -528,7 +732,10 @@
     "Te costaría aprender a evitarlo",
     "Y tu cuerpo igual podría sentir pánico"
    ],
-   "narracion": "No verías venir el peligro. Te costaría aprender a evitarlo. Y aun así, tu propio cuerpo podría hacerte sentir pánico."
+   "narracion": "No verías venir el peligro. Te costaría aprender a evitarlo. Y aun así, tu propio cuerpo podría hacerte sentir pánico.",
+   "id": "s69",
+   "audio": "media/L002/voz/s69.wav",
+   "dur": 6.03
   },
   {
    "tipo": "texto",
@@ -536,25 +743,38 @@
     "El miedo es *incómodo*",
     "pero es una alarma que te cuida"
    ],
-   "narracion": "El miedo es incómodo, sí. Pero es una de las alarmas que te cuidan."
+   "narracion": "El miedo es incómodo, sí. Pero es una de las alarmas que te cuidan.",
+   "id": "s70",
+   "audio": "media/L002/voz/s70.wav",
+   "dur": 5.28
   },
   {
    "tipo": "personaje",
    "pose": "feliz",
    "globo": "Tu alarma *funciona*",
-   "narracion": "La próxima vez que sientas miedo antes de algo difícil, acuérdate de S.M. Esa incomodidad es tu alarma funcionando."
+   "narracion": "La próxima vez que sientas miedo antes de algo difícil, acuérdate de S.M. Esa incomodidad es tu alarma funcionando.",
+   "id": "s71",
+   "audio": "media/L002/voz/s71.wav",
+   "dur": 6.18
   },
   {
    "tipo": "pregunta",
    "texto": "¿Apagarías el miedo *un día*?",
    "etiqueta": "COMENTA",
-   "narracion": "Ahora te pregunto: si pudieras apagar el miedo un día, ¿lo harías? Te leo en los comentarios."
+   "narracion": "Ahora te pregunto: si pudieras apagar el miedo un día, ¿lo harías? Te leo en los comentarios.",
+   "id": "s72",
+   "audio": "media/L002/voz/s72.wav",
+   "dur": 3.95
   },
   {
    "tipo": "cierre",
    "texto": "¿Y SI...? Preguntas que te hacen pensar",
-   "narracion": "Esto fue ¿Y si…? Preguntas que te hacen pensar."
+   "narracion": "Esto fue ¿Y si…? Preguntas que te hacen pensar.",
+   "id": "s73",
+   "audio": "media/L002/voz/s73.wav",
+   "dur": 3.0
   }
  ],
- "musica": "musica/pad_ambar.wav"
+ "musica": "musica/pad_ambar.wav",
+ "duracion_total": 354.01
 }

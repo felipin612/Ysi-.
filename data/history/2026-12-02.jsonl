@@ -64,3 +64,11 @@
 {"t": "2026-12-02T12:44:21-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L002", "50"]}
 {"t": "2026-12-02T12:44:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L002: GATE FAIL", "100", "L002 no pasó el control (ver data/qc/L002.json)"]}
 {"t": "2026-12-02T12:45:42-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "L002 pasa de cine a stickman (R05: el fondo de 'cine' en 16:9 cuenta como negro)", "100"]}
+{"t": "2026-12-02T13:02:33-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L002", "10"]}
+{"t": "2026-12-02T13:59:53-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L002"]}
+{"t": "2026-12-02T13:59:55-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L002 (354s)", "40"]}
+{"t": "2026-12-02T14:14:26-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L002"]}
+{"t": "2026-12-02T14:14:26-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura L002", "50"]}
+{"t": "2026-12-02T14:14:29-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L002"]}
+{"t": "2026-12-02T14:14:29-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L002", "50"]}
+{"t": "2026-12-02T14:15:09-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L002: GATE PASS"]}

@@ -3,12 +3,23 @@
  "piezas": [
   "L002"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-02T10:10:00-03:00",
  "creado_por": "director",
  "nota": "Largo del viernes 04/12 18:00: L002 ¿Y si no pudieras sentir miedo? (I030, psicología, tema cine). Subido ≥ 48 h antes. · Intento 1 falló R05 (fondo del tema 'cine' #07070C se detecta como negro en transiciones de 16:9). Creativo cambia L002 a 'stickman' (fondo claro; R03 sigue OK frente a infografía). Último intento.",
- "inicio": "2026-12-02T11:34:12-03:00",
- "resultados": {},
- "error": "RuntimeError: GATE FAIL L002"
+ "inicio": "2026-12-02T13:02:33-03:00",
+ "resultados": {
+  "L002": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L002.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L002_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L002/L002.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L002/L002_qc.jpg",
+   "duracion": 354.01,
+   "formato": "16:9",
+   "segundos": 4379
+  }
+ },
+ "error": "RuntimeError: GATE FAIL L002",
+ "fin": "2026-12-02T14:15:32-03:00"
 }

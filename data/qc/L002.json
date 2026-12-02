@@ -69,5 +69,76 @@
   ],
   "duracion": 358.72,
   "lufs": -16.7
+ },
+ {
+  "id": "L002",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/L002.mp4",
+  "sha256": "a5c4b2aad0159599f8b1e1718e621a6b3990d5d40c3b38ed053ea422671ecc4d",
+  "fecha": "2026-12-02T14:15:09-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1920x1080 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "354.1s (permitido 300-1200)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "tema stickman / anterior infografia"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-16.6 LUFS, pico -4.4 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "primera escena titulo 3.37s, 6 palabras (máx 4.5 s y 8 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 7.04s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/L002/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 63 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 354.07s vs escenas 353.97s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "a5c4b2aad0159599"
+   }
+  ],
+  "duracion": 354.07,
+  "lufs": -16.6
  }
 ]
