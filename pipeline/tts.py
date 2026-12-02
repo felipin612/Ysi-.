@@ -26,6 +26,8 @@ def main(job_path):
     ref = VOICE.get("referencia")
     ref = str(ROOT / ref) if ref and (ROOT / ref).exists() else None
     out = ROOT / job["out_dir"]; out.mkdir(parents=True, exist_ok=True)
+    # Calentamiento: la primera generación del modelo sale lenta; se descarta.
+    model.generate("Hola, esto es una prueba de voz.", language_id=VOICE.get("idioma", "es"))
     results = []
     tempo = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
     t0 = time.time()
@@ -38,6 +40,14 @@ def main(job_path):
         if ref:
             kw["audio_prompt_path"] = ref
         wav = model.generate(it["text"], **kw)
+        # Si sale demasiado lenta (< 1,9 palabras/s), se regenera una vez con algo más de energía.
+        words = len(it["text"].split())
+        if words >= 4 and wav.shape[-1] / model.sr > words / 1.9:
+            print(f"{it['name']}: lenta ({wav.shape[-1] / model.sr:.1f}s para {words} palabras), regenerando", flush=True)
+            kw2 = dict(kw, exaggeration=min(0.9, kw["exaggeration"] + 0.15), cfg_weight=max(0.25, kw["cfg_weight"] - 0.1))
+            wav2 = model.generate(it["text"], **kw2)
+            if wav2.shape[-1] < wav.shape[-1]:
+                wav = wav2
         torchaudio.save(str(wav_path), wav, model.sr)
         # Recorta silencio inicial y normaliza a -16 LUFS (voz de YouTube).
         tmp = wav_path.with_suffix(".tmp.wav")
