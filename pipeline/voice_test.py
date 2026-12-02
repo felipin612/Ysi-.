@@ -16,7 +16,14 @@ res = []
 for pr in job["presets"]:
     v = copy.deepcopy(tts.VOICE); v.update(pr.get("voz", {}))
     torch.manual_seed(7)
-    wav = model.generate(job["texto"], language_id="es", exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
+    # Igual que en producción: una frase por generación, unidas con una pausa breve.
+    import re
+    frases = [f for f in re.split(r"(?<=[.?!])\s+", job["texto"]) if f.strip()]
+    partes = []
+    for fr in frases:
+        w = model.generate(fr, language_id="es", exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
+        partes += [w, torch.zeros(1, int(model.sr * 0.35))]
+    wav = torch.cat(partes, dim=-1)
     raw = out / f"{pr['nombre']}_raw.wav"; torchaudio.save(str(raw), wav, model.sr)
     mp3 = out / f"{pr['nombre']}.mp3"
     chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0)) + "loudnorm=I=-16:TP=-1.5:LRA=11"
