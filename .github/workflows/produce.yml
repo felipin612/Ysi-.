@@ -37,10 +37,24 @@ jobs:
       - name: Guardar resultados
         if: always()
         run: |
-          python pipeline/build_index.py || true
           git config user.name "ysi-productora[bot]"
           git config user.email "ysi-productora@users.noreply.github.com"
+          python pipeline/build_index.py || true
           git add jobs data media/*/storyboard.json media/*/meta.json || true
           git diff --cached --quiet && exit 0
-          git commit -m "producción: resultados $(date -u +%FT%TZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          git commit -qm "producción: resultados $(date -u +%FT%TZ)"
+          # Otros ciclos (tareas programadas) empujan en paralelo: en conflicto ganan los resultados de esta ejecución
+          # y el panel se regenera. Si aun así no se puede, se guarda una copia en el release 'resultados'.
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase -X theirs; then
+              python pipeline/build_index.py && git add data/panel.json && (git diff --cached --quiet || git commit -qm "panel")
+              git push -q && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((i*7))
+          done
+          tar czf /tmp/resultados.tgz jobs data/qc data/events data/history
+          gh release create "resultados-${{ github.run_id }}" /tmp/resultados.tgz -R "$GITHUB_REPOSITORY" --title "Resultados no subidos ${{ github.run_id }}" --notes "El push falló 5 veces; restaurar desde este archivo." --latest=false
+          exit 1
+        env: {GH_TOKEN: '${{ github.token }}'}
