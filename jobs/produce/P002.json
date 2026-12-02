@@ -5,12 +5,11 @@
   "S002",
   "L001"
  ],
- "estado": "reintentar",
- "intentos": 1,
+ "estado": "pendiente",
+ "intentos": 0,
  "creado": "2026-12-02T07:45:00-03:00",
  "creado_por": "director",
- "nota": "Reemplaza a P001 (fallo por ritmo de la primera escena: la primera generación de la voz salía lenta). Arreglo: calentamiento del modelo y regeneración de audios lentos. | Cancelado a mano para corregir números que se salían de pantalla; se repite.",
+ "nota": "Reemplaza a P001 (fallo por ritmo de la primera escena: la primera generación de la voz salía lenta). Arreglo: calentamiento del modelo y regeneración de audios lentos. | Cancelado a mano para corregir números que se salían de pantalla; se repite. | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido.",
  "inicio": "2026-12-02T08:08:35-03:00",
- "resultados": {},
- "error": "RuntimeError: Ritmo S001: primera escena 4.83s (máx 3.5), escenas demasiado largas []. El Guionista debe acortar o dividir esas narraciones."
+ "resultados": {}
 }

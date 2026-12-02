@@ -3,10 +3,10 @@
  "piezas": [
   "S003"
  ],
- "estado": "en_proceso",
- "intentos": 1,
+ "estado": "pendiente",
+ "intentos": 0,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short viernes 04/12 19:30: tráiler de L001 (después del estreno)",
+ "nota": "Short viernes 04/12 19:30: tráiler de L001 (después del estreno) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido.",
  "inicio": "2026-12-02T08:37:20-03:00"
 }

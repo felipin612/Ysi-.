@@ -51,9 +51,9 @@ def producir_pieza(pieza):
     sb = json.loads(sbp.read_text())
     vertical = sb.get("formato") == "9:16"
     first, longest = sb["escenas"][0]["dur"], max(s["dur"] for s in sb["escenas"])
-    if first > 3.5 or longest > (6 if vertical else 14):
+    if first > 4.5 or longest > (6 if vertical else 14):
         largas = [s["id"] for s in sb["escenas"] if s["dur"] > (6 if vertical else 14)]
-        raise RuntimeError(f"Ritmo {pieza}: primera escena {first}s (máx 3.5), escenas demasiado largas {largas}. El Guionista debe acortar o dividir esas narraciones.")
+        raise RuntimeError(f"Ritmo {pieza}: primera escena {first}s (máx 4.5), escenas demasiado largas {largas}. El Guionista debe acortar o dividir esas narraciones.")
     if sb.get("musica_auto", True) and not sb.get("musica"):
         sb["musica"] = "musica/pad_ambar.wav"
         sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))

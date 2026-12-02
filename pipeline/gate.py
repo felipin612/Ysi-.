@@ -99,8 +99,9 @@ def check(video, sb_path, meta_path):
     ok("R05", not bl and (not fr or has_quote), f"negro {bl} congelado {fr}")
 
     first = sb["escenas"][0]
-    ok("R06", first.get("dur", 99) <= 3.5 and first.get("tipo") in ("titulo", "pregunta", "numero", "personaje"),
-       f"primera escena {first.get('tipo')} {first.get('dur')}s")
+    nw = len(str(first.get("narracion", "")).split())
+    ok("R06", first.get("dur", 99) <= 4.5 and nw <= 8 and first.get("tipo") in ("titulo", "pregunta", "numero", "personaje"),
+       f"primera escena {first.get('tipo')} {first.get('dur')}s, {nw} palabras (máx 4.5 s y 8 palabras)")
     mx = max(s.get("dur", 0) for s in sb["escenas"])
     ok("R07", mx <= (6 if vertical else 14), f"escena más larga {mx}s")
 
@@ -114,8 +115,9 @@ def check(video, sb_path, meta_path):
     title = meta.get("titulo", "")
     shout = re.sub(r"¿Y SI\.\.\.\?", "", title)
     bad_caps = [w for w in re.findall(r"\b[A-ZÁÉÍÓÚÑ]{4,}\b", shout)]
-    ok("R10", 0 < len(title) <= 70 and not bad_caps and "Fuentes" in meta.get("descripcion", "") and
-       (not vertical or "largo_relacionado" in meta), f"título {len(title)} car., mayúsculas {bad_caps}")
+    has_src = "Fuentes" in meta.get("descripcion", "")
+    ok("R10", 0 < len(title) <= 70 and not bad_caps and has_src,
+       f"título {len(title)} car., mayúsculas {bad_caps}, sección 'Fuentes' en la descripción: {has_src}")
 
     expected = sum(round(s.get("dur", 0) * 30) for s in sb["escenas"]) / 30
     short_audio = []

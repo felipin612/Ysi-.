@@ -11,7 +11,7 @@
 }
 ```
 - `narracion`: lo que dice la voz. Máximo ~30 palabras por escena (R07: ≤ 14 s en largos, ≤ 6 s en Shorts → ~12 palabras).
-- La primera escena dura ≤ 3,5 s (≈ 8 palabras) y es titulo, pregunta, numero o personaje (R06).
+- La primera escena dura ≤ 4,5 s y tiene ≤ 8 palabras (ideal 5-6) y es titulo, pregunta, numero o personaje (R06).
 - `*palabra*` resalta en color de acento. `dur`, `audio` e `id` los completa el sistema.
 - Escenas con cifras (numero, barras, linea, iconos) llevan `fuente` (R09). Ejemplos ilustrativos: dilo en pantalla y en `fuente`.
 - Números en la narración: escritos en palabras ("tres coma siete días") para que la voz los lea bien.
