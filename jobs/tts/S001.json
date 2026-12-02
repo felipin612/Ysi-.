@@ -1,10 +1,11 @@
 {
  "id": "S001",
+ "formato": "9:16",
  "out_dir": "media/S001/voz",
  "items": [
   {
    "name": "s01",
-   "text": "Este billete decía cien billones de dólares.",
+   "text": "Este billete: cien billones de dólares.",
    "exaggeration": 0.62
   },
   {
@@ -14,12 +15,12 @@
   },
   {
    "name": "s03",
-   "text": "Unos treinta y tres dólares estadounidenses en el mercado negro.",
+   "text": "Unos treinta y tres dólares en el mercado negro.",
    "exaggeration": 0.62
   },
   {
    "name": "s04",
-   "text": "Pasó en Zimbabue. En noviembre de dos mil ocho, los precios se duplicaban más o menos cada veinticuatro horas.",
+   "text": "Zimbabue, dos mil ocho. Los precios se duplicaban cada día.",
    "exaggeration": 0.62
   },
   {
@@ -34,7 +35,12 @@
   },
   {
    "name": "s07",
-   "text": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios? Te lo explico en el video completo del canal.",
+   "text": "¿Y si mañana todos fuéramos millonarios?",
+   "exaggeration": 0.62
+  },
+  {
+   "name": "s08",
+   "text": "Te lo explico en el video completo.",
    "exaggeration": 0.62
   }
  ],
@@ -45,39 +51,44 @@
   {
    "name": "s01",
    "file": "media/S001/voz/s01.wav",
-   "dur": 5.44
+   "dur": 4.53
   },
   {
    "name": "s02",
    "file": "media/S001/voz/s02.wav",
-   "dur": 2.8
+   "dur": 2.66
   },
   {
    "name": "s03",
    "file": "media/S001/voz/s03.wav",
-   "dur": 4.92
+   "dur": 2.6
   },
   {
    "name": "s04",
    "file": "media/S001/voz/s04.wav",
-   "dur": 5.96
+   "dur": 2.66
   },
   {
    "name": "s05",
    "file": "media/S001/voz/s05.wav",
-   "dur": 4.4
+   "dur": 4.03
   },
   {
    "name": "s06",
    "file": "media/S001/voz/s06.wav",
-   "dur": 4.04
+   "dur": 3.4
   },
   {
    "name": "s07",
    "file": "media/S001/voz/s07.wav",
-   "dur": 6.56
+   "dur": 3.99
+  },
+  {
+   "name": "s08",
+   "file": "media/S001/voz/s08.wav",
+   "dur": 2.42
   }
  ],
- "finished": "2026-12-02T10:26:49+0000",
- "seconds": 189
+ "finished": "2026-12-02T10:41:33+0000",
+ "seconds": 145
 }

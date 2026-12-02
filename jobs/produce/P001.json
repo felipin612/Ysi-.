@@ -5,12 +5,12 @@
   "S002",
   "L001"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "fallo",
+ "intentos": 2,
  "creado": "2026-12-02",
  "creado_por": "director",
  "nota": "Guionista acortó S001/S002 (R06/R07); voz con recorte final y tempo",
- "inicio": "2026-12-02T07:22:22-03:00",
+ "inicio": "2026-12-02T07:38:51-03:00",
  "resultados": {},
- "error": "RuntimeError: GATE FAIL S001"
+ "error": "RuntimeError: Ritmo S001: primera escena 5.03s (máx 3.5), escenas demasiado largas []. El Guionista debe acortar o dividir esas narraciones."
 }
