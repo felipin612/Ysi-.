@@ -15,13 +15,19 @@
   {
    "tipo": "pregunta",
    "texto": "¿Y si nunca sintieras *miedo*?",
-   "narracion": "¿Y si nunca sintieras miedo?"
+   "narracion": "¿Y si nunca sintieras miedo?",
+   "id": "s01",
+   "audio": "media/S004/voz/s01.wav",
+   "dur": 3.36
   },
   {
    "tipo": "personaje",
    "pose": "neutral",
    "globo": "Paciente *S.M.*",
-   "narracion": "Existe una mujer así. La ciencia la llama S.M."
+   "narracion": "Existe una mujer así. La ciencia la llama S.M.",
+   "id": "s02",
+   "audio": "media/S004/voz/s02.wav",
+   "dur": 3.23
   },
   {
    "tipo": "texto",
@@ -30,7 +36,10 @@
     "destruyó sus *amígdalas*"
    ],
    "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
-   "narracion": "Una enfermedad genética muy rara destruyó sus amígdalas."
+   "narracion": "Una enfermedad genética muy rara destruyó sus amígdalas.",
+   "id": "s03",
+   "audio": "media/S004/voz/s03.wav",
+   "dur": 4.72
   },
   {
    "tipo": "texto",
@@ -39,7 +48,10 @@
     "clave para *sentir miedo*"
    ],
    "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
-   "narracion": "Dos zonas del cerebro clave para sentir miedo."
+   "narracion": "Dos zonas del cerebro clave para sentir miedo.",
+   "id": "s04",
+   "audio": "media/S004/voz/s04.wav",
+   "dur": 5.11
   },
   {
    "tipo": "lista",
@@ -49,7 +61,10 @@
     "Una casa embrujada",
     "Películas de terror"
    ],
-   "narracion": "Serpientes, arañas, una casa embrujada, películas de terror."
+   "narracion": "Serpientes, arañas, una casa embrujada, películas de terror.",
+   "id": "s05",
+   "audio": "media/S004/voz/s05.wav",
+   "dur": 4.0
   },
   {
    "tipo": "numero",
@@ -57,13 +72,19 @@
    "sufijo": " / 10",
    "etiqueta": "su miedo en la *casa embrujada*",
    "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
-   "narracion": "¿Su miedo en la casa embrujada? Cero."
+   "narracion": "¿Su miedo en la casa embrujada? Cero.",
+   "id": "s06",
+   "audio": "media/S004/voz/s06.wav",
+   "dur": 3.28
   },
   {
    "tipo": "personaje",
    "pose": "feliz",
    "globo": "¡Esto es *genial*!",
-   "narracion": "Con una serpiente en la mano, dijo: esto es genial."
+   "narracion": "Con una serpiente en la mano, dijo: esto es genial.",
+   "id": "s07",
+   "audio": "media/S004/voz/s07.wav",
+   "dur": 3.79
   },
   {
    "tipo": "texto",
@@ -72,18 +93,27 @@
     "emoción más alta: *«sin miedo»*"
    ],
    "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
-   "narracion": "En tres meses de diario, su emoción principal: sin miedo."
+   "narracion": "En tres meses de diario, su emoción principal: sin miedo.",
+   "id": "s08",
+   "audio": "media/S004/voz/s08.wav",
+   "dur": 4.89
   },
   {
    "tipo": "pregunta",
    "texto": "¿Un *superpoder*?",
-   "narracion": "¿Suena a superpoder? No tanto."
+   "narracion": "¿Suena a superpoder? No tanto.",
+   "id": "s09",
+   "audio": "media/S004/voz/s09.wav",
+   "dur": 3.12
   },
   {
    "tipo": "personaje",
    "pose": "triste",
    "globo": "Amenazada con un *cuchillo*… sin pánico",
-   "narracion": "Una vez la amenazaron con un cuchillo. No sintió pánico."
+   "narracion": "Una vez la amenazaron con un cuchillo. No sintió pánico.",
+   "id": "s10",
+   "audio": "media/S004/voz/s10.wav",
+   "dur": 4.87
   },
   {
    "tipo": "texto",
@@ -91,12 +121,20 @@
     "El miedo te *avisa*",
     "del peligro"
    ],
-   "narracion": "El miedo molesta, pero te avisa del peligro."
+   "narracion": "El miedo molesta, pero te avisa del peligro.",
+   "id": "s11",
+   "audio": "media/S004/voz/s11.wav",
+   "dur": 2.79
   },
   {
    "tipo": "cierre",
    "texto": "¿Te gustaría no sentir miedo?",
-   "narracion": "¿Te gustaría no sentir miedo? Te leo en los comentarios."
+   "narracion": "¿Te gustaría no sentir miedo? Te leo en los comentarios.",
+   "id": "s12",
+   "audio": "media/S004/voz/s12.wav",
+   "dur": 4.4
   }
- ]
+ ],
+ "duracion_total": 47.56,
+ "musica": "musica/pad_ambar.wav"
 }

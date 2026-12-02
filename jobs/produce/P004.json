@@ -3,9 +3,12 @@
  "piezas": [
   "S005"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia)"
+ "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia)",
+ "inicio": "2026-12-02T08:27:44-03:00",
+ "resultados": {},
+ "error": "RuntimeError: Ritmo S005: primera escena 2.57s (máx 3.5), escenas demasiado largas ['s08']. El Guionista debe acortar o dividir esas narraciones."
 }

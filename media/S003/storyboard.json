@@ -18,12 +18,14 @@
    "sufijo": " horas",
    "etiqueta": "y los precios se *duplicaban*",
    "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
-   "narracion": "Cada quince horas, el doble."
+   "narracion": "Cada quince horas, el doble.",
+   "id": "s01"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Dónde pasó *esto*?",
-   "narracion": "¿Sabes dónde pasó esto?"
+   "narracion": "¿Sabes dónde pasó esto?",
+   "id": "s02"
   },
   {
    "tipo": "texto",
@@ -32,7 +34,8 @@
     "récord mundial de inflación"
    ],
    "fuente": "Guinness World Records",
-   "narracion": "Hungría, julio de mil novecientos cuarenta y seis. Récord mundial."
+   "narracion": "Hungría, julio de mil novecientos cuarenta y seis. Récord mundial.",
+   "id": "s03"
   },
   {
    "tipo": "numero",
@@ -40,13 +43,15 @@
    "sufijo": " %",
    "etiqueta": "de inflación *por día*",
    "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
-   "narracion": "Los precios subían doscientos siete por ciento por día."
+   "narracion": "Los precios subían doscientos siete por ciento por día.",
+   "id": "s04"
   },
   {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "Cobras a la mañana… a la noche vale *mucho menos*",
-   "narracion": "Cobrabas a la mañana. A la noche, valía mucho menos."
+   "narracion": "Cobrabas a la mañana. A la noche, valía mucho menos.",
+   "id": "s05"
   },
   {
    "tipo": "texto",
@@ -55,7 +60,8 @@
     "y que *Zimbabue 2008*"
    ],
    "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
-   "narracion": "Peor que Alemania. Peor que Zimbabue."
+   "narracion": "Peor que Alemania. Peor que Zimbabue.",
+   "id": "s06"
   },
   {
    "tipo": "texto",
@@ -63,18 +69,21 @@
     "La causa:",
     "imprimir dinero *sin freno*"
    ],
-   "narracion": "Todo por imprimir dinero sin freno."
+   "narracion": "Todo por imprimir dinero sin freno.",
+   "id": "s07"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si *todos* fuéramos millonarios mañana?",
    "etiqueta": "VIDEO COMPLETO",
-   "narracion": "¿Y si mañana todos fuéramos millonarios?"
+   "narracion": "¿Y si mañana todos fuéramos millonarios?",
+   "id": "s08"
   },
   {
    "tipo": "cierre",
    "texto": "Video completo en el canal",
-   "narracion": "Te lo explico en el video completo."
+   "narracion": "Te lo explico en el video completo.",
+   "id": "s09"
   }
  ]
 }

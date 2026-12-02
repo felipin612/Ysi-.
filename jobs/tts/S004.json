@@ -1,0 +1,134 @@
+{
+ "id": "S004",
+ "formato": "9:16",
+ "out_dir": "media/S004/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Y si nunca sintieras miedo?",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Existe una mujer así. La ciencia la llama S.M.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Una enfermedad genética muy rara destruyó sus amígdalas.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Dos zonas del cerebro clave para sentir miedo.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Serpientes, arañas, una casa embrujada, películas de terror.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "¿Su miedo en la casa embrujada? Cero.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Con una serpiente en la mano, dijo: esto es genial.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "En tres meses de diario, su emoción principal: sin miedo.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "¿Suena a superpoder? No tanto.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Una vez la amenazaron con un cuchillo. No sintió pánico.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "El miedo molesta, pero te avisa del peligro.",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "¿Te gustaría no sentir miedo? Te leo en los comentarios.",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "voz-principal-ysi",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S004/voz/s01.wav",
+   "dur": 2.86
+  },
+  {
+   "name": "s02",
+   "file": "media/S004/voz/s02.wav",
+   "dur": 2.73
+  },
+  {
+   "name": "s03",
+   "file": "media/S004/voz/s03.wav",
+   "dur": 4.22
+  },
+  {
+   "name": "s04",
+   "file": "media/S004/voz/s04.wav",
+   "dur": 4.61
+  },
+  {
+   "name": "s05",
+   "file": "media/S004/voz/s05.wav",
+   "dur": 3.07
+  },
+  {
+   "name": "s06",
+   "file": "media/S004/voz/s06.wav",
+   "dur": 2.78
+  },
+  {
+   "name": "s07",
+   "file": "media/S004/voz/s07.wav",
+   "dur": 3.29
+  },
+  {
+   "name": "s08",
+   "file": "media/S004/voz/s08.wav",
+   "dur": 4.39
+  },
+  {
+   "name": "s09",
+   "file": "media/S004/voz/s09.wav",
+   "dur": 2.62
+  },
+  {
+   "name": "s10",
+   "file": "media/S004/voz/s10.wav",
+   "dur": 4.37
+  },
+  {
+   "name": "s11",
+   "file": "media/S004/voz/s11.wav",
+   "dur": 2.29
+  },
+  {
+   "name": "s12",
+   "file": "media/S004/voz/s12.wav",
+   "dur": 3.9
+  }
+ ],
+ "finished": "2026-12-02T11:25:34+0000",
+ "seconds": 549
+}

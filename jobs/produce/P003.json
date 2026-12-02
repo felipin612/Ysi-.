@@ -3,9 +3,12 @@
  "piezas": [
   "S004"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short jueves 03/12 12:30: prueba de tema I030 (psicología)"
+ "nota": "Short jueves 03/12 12:30: prueba de tema I030 (psicología)",
+ "inicio": "2026-12-02T08:15:50-03:00",
+ "resultados": {},
+ "error": "RuntimeError: GATE FAIL S004"
 }

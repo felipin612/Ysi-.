@@ -1,0 +1,134 @@
+{
+ "id": "S005",
+ "formato": "9:16",
+ "out_dir": "media/S005/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Sobrevivió a dos bombas atómicas.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Se llamaba Tsutomu Yamaguchi y trabajaba para Mitsubishi.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Agosto de mil novecientos cuarenta y cinco: viaje a Hiroshima.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Estaba a unos tres kilómetros de la explosión.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Sufrió quemaduras graves y se le rompieron los tímpanos.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Al día siguiente volvió a casa. ¿Sabes dónde vivía?",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "En Nagasaki.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Tres días después, segunda bomba. Otra vez a unos tres kilómetros.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Y volvió a sobrevivir.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "En dos mil nueve lo reconocieron oficialmente por las dos.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Murió en dos mil diez, a los noventa y tres años.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "¿Conocías esta historia? Te leo en los comentarios.",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "voz-principal-ysi",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S005/voz/s01.wav",
+   "dur": 2.07
+  },
+  {
+   "name": "s02",
+   "file": "media/S005/voz/s02.wav",
+   "dur": 3.26
+  },
+  {
+   "name": "s03",
+   "file": "media/S005/voz/s03.wav",
+   "dur": 2.8
+  },
+  {
+   "name": "s04",
+   "file": "media/S005/voz/s04.wav",
+   "dur": 3.5
+  },
+  {
+   "name": "s05",
+   "file": "media/S005/voz/s05.wav",
+   "dur": 3.66
+  },
+  {
+   "name": "s06",
+   "file": "media/S005/voz/s06.wav",
+   "dur": 3.5
+  },
+  {
+   "name": "s07",
+   "file": "media/S005/voz/s07.wav",
+   "dur": 2.61
+  },
+  {
+   "name": "s08",
+   "file": "media/S005/voz/s08.wav",
+   "dur": 7.55
+  },
+  {
+   "name": "s09",
+   "file": "media/S005/voz/s09.wav",
+   "dur": 1.16
+  },
+  {
+   "name": "s10",
+   "file": "media/S005/voz/s10.wav",
+   "dur": 2.49
+  },
+  {
+   "name": "s11",
+   "file": "media/S005/voz/s11.wav",
+   "dur": 3.79
+  },
+  {
+   "name": "s12",
+   "file": "media/S005/voz/s12.wav",
+   "dur": 2.71
+  }
+ ],
+ "finished": "2026-12-02T11:37:18+0000",
+ "seconds": 538
+}

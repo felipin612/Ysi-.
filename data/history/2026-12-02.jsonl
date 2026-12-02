@@ -25,3 +25,16 @@
 {"t": "2026-12-02T07:52:36-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S003, S004, S005 (Shorts jue/vie)", "100"]}
 {"t": "2026-12-02T07:52:36-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S003-S005 verificados (Hanke-Krus, Guinness, Current Biology/NatGeo, Japan Times, ABC)", "100"]}
 {"t": "2026-12-02T07:52:36-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Estilos: S003 stickman, S004 cine, S005 infografía", "100"]}
+{"t": "2026-12-02T08:08:36-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S001", "10"]}
+{"t": "2026-12-02T08:15:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S001"]}
+{"t": "2026-12-02T08:15:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S004", "10"]}
+{"t": "2026-12-02T08:25:36-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S004"]}
+{"t": "2026-12-02T08:25:36-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S004 (48s)", "40"]}
+{"t": "2026-12-02T08:27:35-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S004"]}
+{"t": "2026-12-02T08:27:35-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura S004", "50"]}
+{"t": "2026-12-02T08:27:39-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura S004"]}
+{"t": "2026-12-02T08:27:39-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S004", "50"]}
+{"t": "2026-12-02T08:27:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "S004: GATE FAIL", "100", "S004 no pasó el control (ver data/qc/S004.json)"]}
+{"t": "2026-12-02T08:27:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S005", "10"]}
+{"t": "2026-12-02T08:37:19-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S005"]}
+{"t": "2026-12-02T08:37:20-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S003", "10"]}

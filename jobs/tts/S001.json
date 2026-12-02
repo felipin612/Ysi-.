@@ -51,44 +51,44 @@
   {
    "name": "s01",
    "file": "media/S001/voz/s01.wav",
-   "dur": 4.53
+   "dur": 4.33
   },
   {
    "name": "s02",
    "file": "media/S001/voz/s02.wav",
-   "dur": 2.66
+   "dur": 1.28
   },
   {
    "name": "s03",
    "file": "media/S001/voz/s03.wav",
-   "dur": 2.6
+   "dur": 2.17
   },
   {
    "name": "s04",
    "file": "media/S001/voz/s04.wav",
-   "dur": 2.66
+   "dur": 4.12
   },
   {
    "name": "s05",
    "file": "media/S001/voz/s05.wav",
-   "dur": 4.03
+   "dur": 3.1
   },
   {
    "name": "s06",
    "file": "media/S001/voz/s06.wav",
-   "dur": 3.4
+   "dur": 3.61
   },
   {
    "name": "s07",
    "file": "media/S001/voz/s07.wav",
-   "dur": 3.99
+   "dur": 1.64
   },
   {
    "name": "s08",
    "file": "media/S001/voz/s08.wav",
-   "dur": 2.42
+   "dur": 2.43
   }
  ],
- "finished": "2026-12-02T10:41:33+0000",
- "seconds": 145
+ "finished": "2026-12-02T11:15:48+0000",
+ "seconds": 388
 }

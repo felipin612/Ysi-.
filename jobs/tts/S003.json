@@ -1,0 +1,53 @@
+{
+ "id": "S003",
+ "formato": "9:16",
+ "out_dir": "media/S003/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Cada quince horas, el doble.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Sabes dónde pasó esto?",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Hungría, julio de mil novecientos cuarenta y seis. Récord mundial.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Los precios subían doscientos siete por ciento por día.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Cobrabas a la mañana. A la noche, valía mucho menos.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Peor que Alemania. Peor que Zimbabue.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Todo por imprimir dinero sin freno.",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "¿Y si mañana todos fuéramos millonarios?",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Te lo explico en el video completo.",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "S004",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/S004.mp4",
+  "sha256": "a7fe389d54fc4b395db32afed978f7e488cbb89038db074cb672a3899c0f82a0",
+  "fecha": "2026-12-02T08:27:44-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "47.6s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-16.4 LUFS, pico -4.5 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "primera escena pregunta 3.36s"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 5.11s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/S004/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": false,
+    "detalle": "título 34 car., mayúsculas []"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 47.62s vs escenas 47.60s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "a7fe389d54fc4b39"
+   }
+  ],
+  "duracion": 47.62,
+  "lufs": -16.4
+ }
+]
