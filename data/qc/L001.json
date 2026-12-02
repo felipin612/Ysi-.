@@ -1,0 +1,10 @@
+[
+ {
+  "id": "L001",
+  "sha256": "bd382c319522ee7ea0164cf784f3792de3053f7cf787559b72c4473d63efc2c5",
+  "fecha": "2026-12-02T11:11:11-03:00",
+  "resultado": "PASS",
+  "duracion": 306.0,
+  "nota": "Reconstruido por el Director desde el log de Actions run 46887108709 (el commit de resultados del bot volvió a chocar). R01-R12 OK según el log; sha256 del archivo de la rama publicar coincide con R12."
+ }
+]

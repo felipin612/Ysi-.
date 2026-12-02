@@ -5,11 +5,11 @@
   "S002",
   "L001"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-02T07:45:00-03:00",
  "creado_por": "director",
- "nota": "Intento 1 (run 46873516542): S001 y S002 PASS; L001 falló R02 por 4,5 s. Director agregó 3 escenas verificadas a L001 (Hungría 1946). Último intento permitido.",
+ "nota": "Intento 1 (run 46873516542): S001 y S002 PASS; L001 falló R02 por 4,5 s. Director agregó 3 escenas verificadas a L001 (Hungría 1946). Último intento permitido. · Intento 2 (run 46887108709): PASS; resultado reconstruido desde el log.",
  "inicio": "2026-12-02T08:08:35-03:00",
  "resultados": {
   "S001": {
@@ -27,7 +27,15 @@
    "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S002/S002_qc.jpg",
    "duracion": 29.8,
    "formato": "9:16"
+  },
+  "L001": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L001.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L001_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L001/L001.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L001/L001_qc.jpg",
+   "duracion": 306.0,
+   "formato": "16:9"
   }
  },
- "error": "RuntimeError: GATE FAIL L001 (R02: 295,5 s, mínimo 300 s)"
+ "fin": "2026-12-02T11:11:11-03:00"
 }

@@ -3,12 +3,21 @@
  "piezas": [
   "S005"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. · Intento 1 falló por ritmo; Director dividió la escena de la segunda bomba y unió 'En Nagasaki' a la pregunta. Último intento permitido.",
+ "nota": "Short viernes 04/12 12:30: prueba de tema I020 (historia) | 02/12 08:45: reinicio por calibración del sistema (R06/R10), no por el contenido. · Intento 1 falló por ritmo; Director dividió la escena de la segunda bomba y unió 'En Nagasaki' a la pregunta. Último intento permitido. · Intento 2 (run 46887108709): PASS; resultado reconstruido desde el log.",
  "inicio": "2026-12-02T08:27:44-03:00",
- "resultados": {},
- "error": "RuntimeError: Ritmo S005: escena s07 > 6 s"
+ "resultados": {
+  "S005": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S005.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S005_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S005/S005.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S005/S005_qc.jpg",
+   "duracion": 44.5,
+   "formato": "9:16"
+  }
+ },
+ "fin": "2026-12-02T11:29:54-03:00"
 }
