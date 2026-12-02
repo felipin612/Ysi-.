@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T06:59:06-03:00",
+ "actualizado": "2026-12-02T07:04:55-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -26,26 +26,26 @@
    "pendientes": []
   },
   "guionista": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Guiones L001, S001, S002",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:04:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "L001/S001/S002 verificados (5 fuentes)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:04:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Estilos: L001 infografía, S001 flat, S002 cine",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:04:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "en_espera",
-   "tarea": "",
+   "tarea": "Esperando pedido P001 en Actions",
    "progreso": 0,
-   "ultima_actividad": null,
+   "ultima_actividad": "2026-12-02T07:04:55-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,3 +1,7 @@
 {"t": "2026-12-02T06:59:06-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Montando la productora", "40"]}
 {"t": "2026-12-02T06:59:06-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "Estrategia inicial r001"]}
 {"t": "2026-12-02T06:59:06-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "Banco inicial: 30 ideas"]}
+{"t": "2026-12-02T07:04:55-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones L001, S001, S002"]}
+{"t": "2026-12-02T07:04:55-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L001/S001/S002 verificados (5 fuentes)"]}
+{"t": "2026-12-02T07:04:55-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Estilos: L001 infografía, S001 flat, S002 cine"]}
+{"t": "2026-12-02T07:04:55-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "Esperando pedido P001 en Actions", "0"]}

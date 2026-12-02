@@ -1,0 +1,66 @@
+{
+ "id": "S001",
+ "formato": "9:16",
+ "tema": "flat",
+ "verificado": true,
+ "emocion": 0.62,
+ "escenas": [
+  {
+   "tipo": "numero",
+   "valor": 100,
+   "sufijo": " billones",
+   "etiqueta": "de dólares en *un solo billete*",
+   "fuente": "RNZ / Reuters, 17/01/2009",
+   "narracion": "Este billete decía cien billones de dólares.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuánto valía *de verdad*?",
+   "narracion": "¿Sabes cuánto valía de verdad?",
+   "id": "s02"
+  },
+  {
+   "tipo": "numero",
+   "valor": 33,
+   "prefijo": "US$ ",
+   "etiqueta": "en el mercado negro, enero de 2009",
+   "fuente": "RNZ / Reuters, 17/01/2009",
+   "narracion": "Unos treinta y tres dólares estadounidenses en el mercado negro.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Zimbabue, *2008*",
+    "los precios se duplicaban *cada día*"
+   ],
+   "narracion": "Pasó en Zimbabue. En noviembre de dos mil ocho, los precios se duplicaban más o menos cada veinticuatro horas.",
+   "fuente": "Hanke y Kwok (2009), Cato Journal",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "Lo que hoy cuesta 1, mañana cuesta *2*",
+   "narracion": "Lo que hoy costaba uno, mañana costaba dos. Y pasado, cuatro.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La causa:",
+    "imprimir dinero *sin parar*"
+   ],
+   "narracion": "La causa fue imprimir dinero sin parar.",
+   "id": "s06"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *todos* fuéramos millonarios mañana?",
+   "etiqueta": "VIDEO COMPLETO",
+   "narracion": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios? Te lo explico en el video completo del canal.",
+   "id": "s07"
+  }
+ ]
+}

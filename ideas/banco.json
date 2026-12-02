@@ -25,11 +25,16 @@
     "serie": 8
    },
    "puntaje_total": 82.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+   "piezas": [
+    "L001",
+    "S001",
+    "S002"
+   ]
   },
   {
    "id": "I021",

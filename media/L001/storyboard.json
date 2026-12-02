@@ -1,0 +1,506 @@
+{
+ "id": "L001",
+ "formato": "16:9",
+ "tema": "infografia",
+ "categoria": "B",
+ "idea": "I011",
+ "verificado": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-02",
+  "notas": "Cifras de Zimbabue (79.600 millones % mensual, 24,7 h) de Hanke y Kwok 2009; Weimar (29.500 %/mes, 3,7 días) de Hanke y Krus 2013; billete Z$100 billones 16/01/2009 y ~US$33 (RNZ/Reuters); pan >100.000 millones de marcos (Smithsonian); Friedman 1969. El gráfico del café está marcado como ilustrativo."
+ },
+ "emocion": 0.55,
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "titulo",
+   "texto": "¿Y si mañana todos fuéramos *millonarios*?",
+   "narracion": "¿Y si mañana fueras millonario?"
+  },
+  {
+   "id": "s02",
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "¡Soy *millonario*!",
+   "narracion": "Te despiertas, miras tu cuenta y hay un millón de dólares. Lo revisas tres veces. Es real. Pero hay un detalle."
+  },
+  {
+   "id": "s03",
+   "tipo": "pregunta",
+   "texto": "Tu vecino *también*. Y todo el país.",
+   "etiqueta": "EL DETALLE",
+   "narracion": "Tu vecino también lo recibió. Y tu jefe. Y el cajero del supermercado. Todo el país."
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "lineas": [
+    "Spoiler: *no serías rico*",
+    "Y la historia lo demuestra"
+   ],
+   "narracion": "Te adelanto el final: no serías rico. Y no es una opinión. Hay países que ya lo vivieron."
+  },
+  {
+   "id": "s05",
+   "tipo": "lista",
+   "titulo": "En este video",
+   "items": [
+    "El día 1",
+    "La primera semana",
+    "Lo que pasó en Alemania y Zimbabue",
+    "Quién gana y quién pierde"
+   ],
+   "narracion": "Vamos a verlo paso a paso: el primer día, la primera semana, lo que pasó de verdad en Alemania y en Zimbabue, y quién gana y quién pierde."
+  },
+  {
+   "id": "s06",
+   "tipo": "titulo",
+   "texto": "Día *1*",
+   "sub": "La euforia",
+   "narracion": "Día uno."
+  },
+  {
+   "id": "s07",
+   "tipo": "personaje",
+   "pose": "camina",
+   "globo": "Auto nuevo, viaje, *casa*",
+   "narracion": "Lo primero que hace casi todo el mundo es lo obvio: gastar. Un auto, un viaje, una casa."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los bancos, colapsados",
+    "*todos* mueven dinero a la vez"
+   ],
+   "narracion": "Los bancos ven algo que nunca vieron: todos los clientes quieren retirar o transferir al mismo tiempo.",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "¡*Renuncio*!",
+   "narracion": "Y mucha gente toma otra decisión rápida: renunciar al trabajo. Total, ¿para qué trabajar si eres millonario?",
+   "id": "s09"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Si nadie trabaja, ¿quién hace *el pan*?",
+   "etiqueta": "GUARDA ESTA IDEA",
+   "narracion": "Guarda esa idea, porque va a ser clave: si mucha gente deja de trabajar, ¿quién hace el pan?",
+   "id": "s10"
+  },
+  {
+   "id": "s11",
+   "tipo": "texto",
+   "lineas": [
+    "Millones de personas",
+    "quieren comprar *lo mismo*",
+    "*el mismo día*"
+   ],
+   "narracion": "Pero millones de personas quieren comprar las mismas cosas, el mismo día."
+  },
+  {
+   "id": "s12",
+   "tipo": "comparacion",
+   "titulo": "El problema",
+   "a": {
+    "titulo": "El dinero",
+    "puntos": [
+     "Se multiplicó de golpe",
+     "Llegó a todos a la vez"
+    ]
+   },
+   "b": {
+    "titulo": "Las cosas",
+    "puntos": [
+     "Siguen siendo las mismas",
+     "Los autos, casas y panes no se duplican en una noche"
+    ]
+   },
+   "narracion": "Y acá aparece el problema. El dinero se multiplicó de golpe. Pero los autos, las casas y el pan siguen siendo exactamente los mismos que ayer."
+  },
+  {
+   "id": "s13",
+   "tipo": "pregunta",
+   "texto": "¿Qué hace una tienda con *más compradores* que productos?",
+   "narracion": "Entonces piensa como el dueño de una concesionaria. Tienes diez autos y mil compradores con un millón cada uno. ¿Qué haces?"
+  },
+  {
+   "id": "s14",
+   "tipo": "personaje",
+   "pose": "señala",
+   "globo": "Sube el *precio*",
+   "narracion": "Exacto. Subes el precio. No por maldad: es la única forma de decidir quién se lleva lo poco que hay."
+  },
+  {
+   "id": "s15",
+   "tipo": "titulo",
+   "texto": "Semana *1*",
+   "sub": "Los precios despiertan",
+   "narracion": "Semana uno."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más dinero",
+    "y *menos* producción"
+   ],
+   "narracion": "Y la idea que guardamos vuelve. Si parte de la gente dejó de trabajar, ahora no solo hay más dinero: hay menos cosas producidas.",
+   "id": "s16"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Doble presión",
+   "a": {
+    "titulo": "Sube",
+    "puntos": [
+     "Dinero en circulación",
+     "Ganas de gastar"
+    ]
+   },
+   "b": {
+    "titulo": "Baja",
+    "puntos": [
+     "Gente trabajando",
+     "Productos en las góndolas"
+    ]
+   },
+   "narracion": "Las dos fuerzas empujan para el mismo lado. Más dinero persiguiendo menos productos.",
+   "id": "s17"
+  },
+  {
+   "id": "s18",
+   "tipo": "barras",
+   "titulo": "Precio de un café (ilustrativo)",
+   "datos": [
+    {
+     "nombre": "Día 1",
+     "valor": 2,
+     "etiqueta_valor": "$2"
+    },
+    {
+     "nombre": "Día 3",
+     "valor": 6,
+     "etiqueta_valor": "$6"
+    },
+    {
+     "nombre": "Día 7",
+     "valor": 15,
+     "etiqueta_valor": "$15"
+    }
+   ],
+   "fuente": "Ejemplo ilustrativo, no datos reales",
+   "narracion": "Lo que empezó con los autos se contagia a todo: el café, el alquiler, la comida. Este ejemplo es inventado, para entender la idea."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La realidad",
+    "fue *mucho peor*"
+   ],
+   "narracion": "Pero vas a ver que la realidad fue mucho peor.",
+   "id": "s19"
+  },
+  {
+   "id": "s20",
+   "tipo": "texto",
+   "lineas": [
+    "El dinero no es riqueza",
+    "es un *vale* para comprar cosas"
+   ],
+   "narracion": "Porque el dinero, en el fondo, no es riqueza. Es un vale para comprar cosas. Si duplicas los vales sin duplicar las cosas, cada vale vale menos."
+  },
+  {
+   "id": "s21",
+   "tipo": "cita",
+   "texto": "Supongamos que un día un helicóptero sobrevuela la comunidad y deja caer billetes del cielo.",
+   "autor": "Milton Friedman, 1969 (paráfrasis)",
+   "narracion": "Esto lo planteó el economista Milton Friedman en mil novecientos sesenta y nueve, con un experimento mental famoso: un helicóptero que tira dinero sobre un pueblo."
+  },
+  {
+   "id": "s22",
+   "tipo": "texto",
+   "lineas": [
+    "Su conclusión:",
+    "si la cantidad de dinero *se duplica*,",
+    "a la larga los precios *se duplican*"
+   ],
+   "narracion": "Su conclusión, en un mundo simplificado, fue directa: si la cantidad de dinero se duplica y nada más cambia, a la larga los precios también se duplican.",
+   "fuente": "Friedman (1969), The Optimum Quantity of Money"
+  },
+  {
+   "id": "s23",
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "¿Y eso pasó *de verdad*?",
+   "narracion": "Muy bien en teoría. ¿Pero alguna vez pasó algo así de verdad?"
+  },
+  {
+   "id": "s24",
+   "tipo": "titulo",
+   "texto": "Alemania, *1923*",
+   "narracion": "Sí. Viajemos a Alemania, mil novecientos veintitrés."
+  },
+  {
+   "id": "s25",
+   "tipo": "texto",
+   "lineas": [
+    "Tras la guerra, el gobierno",
+    "pagó deudas *imprimiendo billetes*"
+   ],
+   "narracion": "Después de la Primera Guerra Mundial, el gobierno alemán tenía deudas enormes. Y eligió un atajo: imprimir billetes."
+  },
+  {
+   "id": "s26",
+   "tipo": "numero",
+   "valor": 29500,
+   "sufijo": " %",
+   "etiqueta": "inflación *por mes* en el pico de 1923",
+   "fuente": "Hanke y Krus (2013), tabla mundial de hiperinflaciones",
+   "narracion": "En el peor momento, los precios subían casi treinta mil por ciento en un solo mes."
+  },
+  {
+   "id": "s27",
+   "tipo": "numero",
+   "valor": 3.7,
+   "sufijo": " días",
+   "decimales": 1,
+   "etiqueta": "cada cuánto se *duplicaban* los precios",
+   "fuente": "Hanke y Krus (2013), tabla mundial de hiperinflaciones",
+   "narracion": "Dicho de otra forma: los precios se duplicaban cada tres coma siete días."
+  },
+  {
+   "id": "s28",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "Pan: *100.000 millones* de marcos",
+   "narracion": "En noviembre de mil novecientos veintitrés, medio kilo de pan de centeno costaba más de cien mil millones de marcos.",
+   "fuente": "Smithsonian Magazine (2023)"
+  },
+  {
+   "id": "s29",
+   "tipo": "texto",
+   "lineas": [
+    "Los sueldos se cobraban",
+    "y se gastaban *en horas*"
+   ],
+   "narracion": "La gente cobraba su sueldo y salía corriendo a gastarlo, porque al día siguiente valía mucho menos."
+  },
+  {
+   "id": "s30",
+   "tipo": "pregunta",
+   "texto": "¿Fue el peor caso de la historia?",
+   "etiqueta": "NO",
+   "narracion": "Y aunque suene extremo, ni siquiera fue el peor caso de la historia."
+  },
+  {
+   "id": "s31",
+   "tipo": "titulo",
+   "texto": "Zimbabue, *2008*",
+   "narracion": "Zimbabue, dos mil ocho."
+  },
+  {
+   "id": "s32",
+   "tipo": "numero",
+   "valor": 79600000000,
+   "sufijo": " %",
+   "etiqueta": "inflación mensual en noviembre de 2008",
+   "fuente": "Hanke y Kwok (2009), Cato Journal",
+   "narracion": "El economista Steve Hanke calculó que en noviembre de dos mil ocho la inflación mensual llegó a setenta y nueve mil seiscientos millones por ciento."
+  },
+  {
+   "id": "s33",
+   "tipo": "numero",
+   "valor": 24.7,
+   "sufijo": " h",
+   "decimales": 1,
+   "etiqueta": "los precios se duplicaban *cada día*",
+   "fuente": "Hanke y Kwok (2009), Cato Journal",
+   "narracion": "Eso significa que los precios se duplicaban cada veinticuatro horas, más o menos."
+  },
+  {
+   "id": "s34",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "Un billete de *100 billones*",
+   "narracion": "En enero de dos mil nueve, el banco central lanzó un billete de cien billones de dólares zimbabuenses. Un uno seguido de catorce ceros.",
+   "fuente": "RNZ / Reuters, 17/01/2009"
+  },
+  {
+   "id": "s35",
+   "tipo": "numero",
+   "valor": 33,
+   "prefijo": "US$ ",
+   "etiqueta": "lo que valía ese billete en el mercado negro",
+   "fuente": "RNZ / Reuters, 17/01/2009",
+   "narracion": "¿Cuánto valía ese billete en el mercado negro cuando salió? Unos treinta y tres dólares estadounidenses."
+  },
+  {
+   "id": "s36",
+   "tipo": "texto",
+   "lineas": [
+    "Poco después, la gente",
+    "*dejó de usar* su propia moneda"
+   ],
+   "narracion": "Poco después, la gente directamente dejó de aceptar su propia moneda, y el país pasó a usar monedas extranjeras."
+  },
+  {
+   "id": "s37",
+   "tipo": "linea_tiempo",
+   "titulo": "Las peores hiperinflaciones",
+   "hitos": [
+    {
+     "fecha": "1923",
+     "texto": "Alemania"
+    },
+    {
+     "fecha": "1946",
+     "texto": "Hungría: el récord"
+    },
+    {
+     "fecha": "2008",
+     "texto": "Zimbabue: el segundo peor"
+    }
+   ],
+   "narracion": "Y el récord absoluto lo tiene Hungría en mil novecientos cuarenta y seis, donde los precios subían a un ritmo todavía más absurdo.",
+   "fuente": "Hanke y Krus (2013)"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "El efecto *Cantillon*",
+   "narracion": "Pero hay algo más sutil, y es lo que casi nadie cuenta.",
+   "id": "s38"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El dinero nuevo no llega",
+    "a todos los precios *a la vez*"
+   ],
+   "narracion": "Hace casi tres siglos, el economista Richard Cantillon notó que el dinero nuevo no sube todos los precios a la vez. Los primeros en gastarlo compran a precios viejos.",
+   "id": "s39"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "globo": "El *primero* gana",
+   "narracion": "Los que gastan rápido se llevan los productos a precio de ayer. Los que esperan, pagan los precios de mañana. La velocidad se vuelve una ventaja injusta.",
+   "id": "s40"
+  },
+  {
+   "id": "s41",
+   "tipo": "pregunta",
+   "texto": "Volvamos a tu millón. ¿*Quién gana*?",
+   "narracion": "Bien. Volvamos a nuestro experimento. Si todos reciben un millón, ¿hay alguien que gane?"
+  },
+  {
+   "id": "s42",
+   "tipo": "comparacion",
+   "titulo": "Ganadores y perdedores",
+   "a": {
+    "titulo": "Ganan",
+    "puntos": [
+     "Quien tiene deudas fijas",
+     "Quien tiene casas, tierras, cosas",
+     "Quien gasta primero"
+    ]
+   },
+   "b": {
+    "titulo": "Pierden",
+    "puntos": [
+     "Quien ahorró en efectivo",
+     "Quien cobra un sueldo fijo",
+     "Quien llega tarde"
+    ]
+   },
+   "narracion": "Sí, y no son los que imaginas. Ganan los que tenían deudas en dinero, porque ahora las pagan con billetes que valen menos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "También ganan",
+    "los que ya tenían *cosas*"
+   ],
+   "narracion": "También ganan los que ya tenían cosas: casas, tierras, máquinas.",
+   "id": "s43"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pierden",
+    "los que ahorraron en *efectivo*"
+   ],
+   "narracion": "Y pierden los que ahorraron en efectivo, y los que cobran un sueldo que tarda en ajustarse.",
+   "id": "s44"
+  },
+  {
+   "id": "s45",
+   "tipo": "personaje",
+   "pose": "triste",
+   "globo": "Mis ahorros de 20 años...",
+   "narracion": "Imagina a alguien que ahorró veinte años. De un día para otro, sus ahorros alcanzan para lo mismo que el millón que recibió cualquiera."
+  },
+  {
+   "id": "s46",
+   "tipo": "texto",
+   "lineas": [
+    "Imprimir dinero *no crea*",
+    "autos, casas ni pan"
+   ],
+   "narracion": "Esa es la lección incómoda: imprimir dinero no crea autos, casas ni pan. Solo cambia quién se queda con ellos."
+  },
+  {
+   "id": "s47",
+   "tipo": "pregunta",
+   "texto": "Entonces, ¿qué hace *rico* a un país?",
+   "etiqueta": "EL GIRO",
+   "narracion": "Entonces, si no es el dinero, ¿qué hace rico a un país?"
+  },
+  {
+   "id": "s48",
+   "tipo": "lista",
+   "titulo": "Lo que sí crea riqueza",
+   "items": [
+    "Producir más",
+    "Producir mejor",
+    "Que la gente confíe en la moneda"
+   ],
+   "narracion": "Producir más cosas, producirlas mejor, y que la gente confíe en que su moneda va a valer mañana lo mismo que hoy."
+  },
+  {
+   "id": "s49",
+   "tipo": "texto",
+   "lineas": [
+    "Por eso un millón para todos",
+    "no te haría millonario:",
+    "te haría *igual que antes*… o peor"
+   ],
+   "narracion": "Por eso, un millón para todos no te haría millonario. En el mejor caso te dejaría igual que antes. En el peor, como en Zimbabue."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Resumen",
+   "items": [
+    "El dinero es un *vale*",
+    "Más vales, mismas cosas: *suben precios*",
+    "Gana quien llega *primero*"
+   ],
+   "narracion": "Resumiendo: el dinero es un vale, no la riqueza. Si los vales crecen y las cosas no, suben los precios. Y gana quien llega primero.",
+   "id": "s50"
+  },
+  {
+   "id": "s51",
+   "tipo": "pregunta",
+   "texto": "¿Y si fueras *el único* que recibe el millón?",
+   "etiqueta": "PARA PENSAR",
+   "narracion": "Pero ahora te dejo una pregunta: ¿y si fueras el único que recibe el millón? Ahí la historia cambia por completo. Te leo en los comentarios."
+  },
+  {
+   "id": "s52",
+   "tipo": "cierre",
+   "texto": "Fuentes en la descripción",
+   "narracion": "Esto fue ¿Y si…? Preguntas que te hacen pensar."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "S002",
+ "formato": "9:16",
+ "tema": "cine",
+ "verificado": true,
+ "emocion": 0.62,
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si tu sueldo valiera la *mitad* en 4 días?",
+   "narracion": "¿Tu sueldo, a la mitad en cuatro días?",
+   "id": "s01"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Alemania, *1923*",
+   "narracion": "Alemania, mil novecientos veintitrés.",
+   "id": "s02"
+  },
+  {
+   "tipo": "numero",
+   "valor": 3.7,
+   "decimales": 1,
+   "sufijo": " días",
+   "etiqueta": "para que los precios se *duplicaran*",
+   "fuente": "Hanke y Krus (2013)",
+   "narracion": "En el peor momento, los precios se duplicaban cada tres coma siete días.",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "globo": "Cobrar y *correr* a gastar",
+   "narracion": "La gente cobraba y salía corriendo a gastar, antes de que el dinero perdiera valor.",
+   "id": "s04"
+  },
+  {
+   "tipo": "numero",
+   "valor": 100000,
+   "sufijo": " millones",
+   "etiqueta": "de marcos: medio kilo de pan, nov. 1923",
+   "fuente": "Smithsonian Magazine (2023)",
+   "narracion": "En noviembre, medio kilo de pan costaba más de cien mil millones de marcos.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El gobierno pagaba deudas",
+    "*imprimiendo billetes*"
+   ],
+   "narracion": "¿La causa? El gobierno pagaba sus deudas imprimiendo billetes.",
+   "id": "s06"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *todos* fuéramos millonarios?",
+   "etiqueta": "VIDEO COMPLETO",
+   "narracion": "Por eso, que todos seamos millonarios no te haría rico. El video completo está en el canal.",
+   "id": "s07"
+  }
+ ]
+}
