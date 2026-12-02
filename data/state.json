@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T07:41:34-03:00",
+ "actualizado": "2026-12-02T07:52:36-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
-   "tarea": "3 tareas programadas activas; esperando P001",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-02T07:11:18-03:00",
+   "tarea": "Ciclo de producción 08:00: revisando pedidos y calendario",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-02T07:49:00-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,33 +19,33 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "Banco inicial: 30 ideas",
+   "tarea": "Ideas elegidas: I011 (tráiler S003), I030 (S004), I020 (S005); banco con 29 ideas disponibles",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "ultima_actividad": "2026-12-02T07:52:36-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S001/S002 acortados tras control de calidad",
+   "tarea": "Guiones S003, S004, S005 (Shorts jue/vie)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:34:03-03:00",
+   "ultima_actividad": "2026-12-02T07:52:36-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "L001/S001/S002 verificados (5 fuentes)",
+   "tarea": "S003-S005 verificados (Hanke-Krus, Guinness, Current Biology/NatGeo, Japan Times, ABC)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:04:55-03:00",
+   "ultima_actividad": "2026-12-02T07:52:36-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Estilos: L001 infografía, S001 flat, S002 cine",
+   "tarea": "Estilos: S003 stickman, S004 cine, S005 infografía",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:04:55-03:00",
+   "ultima_actividad": "2026-12-02T07:52:36-03:00",
    "errores": [],
    "pendientes": []
   },

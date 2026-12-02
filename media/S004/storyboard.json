@@ -1,0 +1,102 @@
+{
+ "id": "S004",
+ "formato": "9:16",
+ "tema": "cine",
+ "categoria": "C",
+ "idea": "I030",
+ "verificado": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-02",
+  "notas": "Paciente S.M.: National Geographic (Ed Yong, 16/12/2010) sobre Feinstein, Adolphs, Damasio y Tranel (2011), 'The human amygdala and the induction and experience of fear', Current Biology 21(1):34-38 (PMC3030206). Urbach-Wiethe, amígdalas destruidas, casa embrujada con miedo 0, tienda de mascotas ('This is so cool!'), diario de 3 meses con 'fearless' como emoción más alta, amenaza con cuchillo sin pánico."
+ },
+ "emocion": 0.65,
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si nunca sintieras *miedo*?",
+   "narracion": "¿Y si nunca sintieras miedo?"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "globo": "Paciente *S.M.*",
+   "narracion": "Existe una mujer así. La ciencia la llama S.M."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una enfermedad genética rara",
+    "destruyó sus *amígdalas*"
+   ],
+   "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
+   "narracion": "Una enfermedad genética muy rara destruyó sus amígdalas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Amígdala:",
+    "clave para *sentir miedo*"
+   ],
+   "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
+   "narracion": "Dos zonas del cerebro clave para sentir miedo."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "La pusieron a prueba",
+   "items": [
+    "Serpientes y arañas",
+    "Una casa embrujada",
+    "Películas de terror"
+   ],
+   "narracion": "Serpientes, arañas, una casa embrujada, películas de terror."
+  },
+  {
+   "tipo": "numero",
+   "valor": 0,
+   "sufijo": " / 10",
+   "etiqueta": "su miedo en la *casa embrujada*",
+   "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
+   "narracion": "¿Su miedo en la casa embrujada? Cero."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "¡Esto es *genial*!",
+   "narracion": "Con una serpiente en la mano, dijo: esto es genial."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "3 meses de diario",
+    "emoción más alta: *«sin miedo»*"
+   ],
+   "fuente": "National Geographic (16/12/2010), Ed Yong; Feinstein et al. (2011), Current Biology",
+   "narracion": "En tres meses de diario, su emoción principal: sin miedo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Un *superpoder*?",
+   "narracion": "¿Suena a superpoder? No tanto."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "globo": "Amenazada con un *cuchillo*… sin pánico",
+   "narracion": "Una vez la amenazaron con un cuchillo. No sintió pánico."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El miedo te *avisa*",
+    "del peligro"
+   ],
+   "narracion": "El miedo molesta, pero te avisa del peligro."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Te gustaría no sentir miedo?",
+   "narracion": "¿Te gustaría no sentir miedo? Te leo en los comentarios."
+  }
+ ]
+}

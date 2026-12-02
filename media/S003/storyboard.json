@@ -1,0 +1,80 @@
+{
+ "id": "S003",
+ "formato": "9:16",
+ "tema": "stickman",
+ "categoria": "B",
+ "idea": "I011",
+ "verificado": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-02",
+  "notas": "Hungría 1946: tabla de Hanke y Krus (máx. mensual 4,19×10^16 %, 207 % diario, duplicación 15,0 h; Alemania 3,70 días; Zimbabue 24,7 h) y Guinness World Records 'Highest inflation rate (ever)' (julio 1946, récord mundial)."
+ },
+ "emocion": 0.6,
+ "escenas": [
+  {
+   "tipo": "numero",
+   "valor": 15,
+   "sufijo": " horas",
+   "etiqueta": "y los precios se *duplicaban*",
+   "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
+   "narracion": "Cada quince horas, el doble."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Dónde pasó *esto*?",
+   "narracion": "¿Sabes dónde pasó esto?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hungría, *julio de 1946*",
+    "récord mundial de inflación"
+   ],
+   "fuente": "Guinness World Records",
+   "narracion": "Hungría, julio de mil novecientos cuarenta y seis. Récord mundial."
+  },
+  {
+   "tipo": "numero",
+   "valor": 207,
+   "sufijo": " %",
+   "etiqueta": "de inflación *por día*",
+   "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
+   "narracion": "Los precios subían doscientos siete por ciento por día."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "Cobras a la mañana… a la noche vale *mucho menos*",
+   "narracion": "Cobrabas a la mañana. A la noche, valía mucho menos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Peor que *Alemania 1923*",
+    "y que *Zimbabue 2008*"
+   ],
+   "fuente": "Hanke y Krus (2012), World Hyperinflations, Cato Working Paper 8",
+   "narracion": "Peor que Alemania. Peor que Zimbabue."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La causa:",
+    "imprimir dinero *sin freno*"
+   ],
+   "narracion": "Todo por imprimir dinero sin freno."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *todos* fuéramos millonarios mañana?",
+   "etiqueta": "VIDEO COMPLETO",
+   "narracion": "¿Y si mañana todos fuéramos millonarios?"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Video completo en el canal",
+   "narracion": "Te lo explico en el video completo."
+  }
+ ]
+}

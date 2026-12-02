@@ -33,7 +33,8 @@
    "piezas": [
     "L001",
     "S001",
-    "S002"
+    "S002",
+    "S003"
    ]
   },
   {
@@ -76,7 +77,10 @@
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Probada en Short S004 (verificado); si rinde, pasa a largo.",
+   "pruebas_short": [
+    "S004"
+   ]
   },
   {
    "id": "I003",
@@ -349,7 +353,10 @@
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Probada en Short S005 (verificado); si rinde, pasa a largo.",
+   "pruebas_short": [
+    "S005"
+   ]
   },
   {
    "id": "I002",

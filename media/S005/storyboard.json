@@ -1,0 +1,99 @@
+{
+ "id": "S005",
+ "formato": "9:16",
+ "tema": "infografia",
+ "categoria": "E",
+ "idea": "I020",
+ "verificado": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-02",
+  "notas": "Tsutomu Yamaguchi: Japan Times (26/03/2009: viaje de trabajo a Hiroshima el 6/8/1945, quemaduras graves, regreso a Nagasaki, primer reconocido oficialmente por las dos bombas, 93 años); Wikipedia (Mitsubishi Heavy Industries, ~3 km en ambas ciudades, regreso al día siguiente, tímpanos rotos, muerte 4/1/2010 a los 93); ABC News (06/01/2010: murió a los 93, certificación en marzo de 2009). NPR no se pudo leer (robots)."
+ },
+ "emocion": 0.6,
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "texto": "Sobrevivió a *dos* bombas atómicas",
+   "narracion": "Sobrevivió a dos bombas atómicas."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "globo": "Tsutomu *Yamaguchi*",
+   "narracion": "Se llamaba Tsutomu Yamaguchi y trabajaba para Mitsubishi."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "6 de agosto de *1945*",
+    "viaje de trabajo a Hiroshima"
+   ],
+   "fuente": "The Japan Times, 26/03/2009",
+   "narracion": "Agosto de mil novecientos cuarenta y cinco: viaje a Hiroshima."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " km",
+   "etiqueta": "de la explosión, *aproximadamente*",
+   "fuente": "Wikipedia: Tsutomu Yamaguchi",
+   "narracion": "Estaba a unos tres kilómetros de la explosión."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "globo": "Quemaduras y *tímpanos* rotos",
+   "narracion": "Sufrió quemaduras graves y se le rompieron los tímpanos."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y adónde *volvió*?",
+   "narracion": "Al día siguiente volvió a casa. ¿Sabes dónde vivía?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Nagasaki*"
+   ],
+   "narracion": "En Nagasaki."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "9 de agosto: *segunda bomba*",
+    "otra vez a unos 3 km"
+   ],
+   "fuente": "Wikipedia: Tsutomu Yamaguchi",
+   "narracion": "Tres días después, segunda bomba. Otra vez a unos tres kilómetros."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "Y *sobrevivió* otra vez",
+   "narracion": "Y volvió a sobrevivir."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Marzo de *2009*",
+    "primer reconocido oficialmente por las dos"
+   ],
+   "fuente": "The Japan Times, 26/03/2009",
+   "narracion": "En dos mil nueve lo reconocieron oficialmente por las dos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 93,
+   "sufijo": " años",
+   "etiqueta": "murió en *2010*",
+   "fuente": "ABC News, 06/01/2010",
+   "narracion": "Murió en dos mil diez, a los noventa y tres años."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Conocías esta historia?",
+   "narracion": "¿Conocías esta historia? Te leo en los comentarios."
+  }
+ ]
+}

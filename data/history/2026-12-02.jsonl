@@ -18,3 +18,10 @@
 {"t": "2026-12-02T07:34:03-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S001/S002 acortados tras control de calidad"]}
 {"t": "2026-12-02T07:38:51-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S001", "10"]}
 {"t": "2026-12-02T07:41:34-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S001"]}
+{"t": "2026-12-02T07:49:00-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 08:00: revisando pedidos y calendario", "10"]}
+{"t": "2026-12-02T07:49:35-03:00", "trabajador": "temas", "accion": "set", "datos": ["trabajando", "Eligiendo ideas para S003-S005 (jue/vie)", "30"]}
+{"t": "2026-12-02T07:49:35-03:00", "trabajador": "verificador", "accion": "set", "datos": ["trabajando", "Verificando S003-S005", "10"]}
+{"t": "2026-12-02T07:52:36-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "Ideas elegidas: I011 (tráiler S003), I030 (S004), I020 (S005); banco con 29 ideas disponibles", "100"]}
+{"t": "2026-12-02T07:52:36-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S003, S004, S005 (Shorts jue/vie)", "100"]}
+{"t": "2026-12-02T07:52:36-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S003-S005 verificados (Hanke-Krus, Guinness, Current Biology/NatGeo, Japan Times, ABC)", "100"]}
+{"t": "2026-12-02T07:52:36-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Estilos: S003 stickman, S004 cine, S005 infografía", "100"]}
