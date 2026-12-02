@@ -303,8 +303,8 @@
   {
    "id": "s32",
    "tipo": "numero",
-   "valor": 79600000000,
-   "sufijo": " %",
+   "valor": 79600,
+   "sufijo": " millones %",
    "etiqueta": "inflación mensual en noviembre de 2008",
    "fuente": "Hanke y Kwok (2009), Cato Journal",
    "narracion": "El economista Steve Hanke calculó que en noviembre de dos mil ocho la inflación mensual llegó a setenta y nueve mil seiscientos millones por ciento."

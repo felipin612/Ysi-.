@@ -36,15 +36,16 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 4. Director creativo fija `tema` rotando (flat, stickman, infografia, cine); R03 exige que un largo no repita el tema del anterior.
 5. Se sube `jobs/produce/P###.json` con `"estado": "pendiente"` → Actions hace voz (Chatterbox), render (Remotion), miniatura, control de calidad y crea el release `p-<ID>`.
 6. Si el pedido queda en `reintentar`: revisar `error`, arreglar storyboard y volver a subir el pedido con `"estado": "pendiente"` (el push lo dispara). Si queda en `fallo`: evento + informe.
-7. Responsables de plataforma programan en Buffer con `customScheduled` usando `video_url` y `miniatura_url` del pedido:
+7. Control de calidad visual: antes de programar, abrir `hoja_control` del pedido (12 fotogramas) y revisar que no haya textos cortados, superpuestos o ilegibles. Si hay un problema: no publicar, arreglar y volver a producir.
+8. Responsables de plataforma programan en Buffer con `customScheduled` usando `video_url` (URL directa de la rama `publicar`) y `miniatura_url` del pedido:
    - YouTube largo: `type: regularVideo`, `categoryId` de meta, `isAiGenerated: true`, `madeForKids: false`, título y descripción de meta.
    - YouTube Short: `type: short`, mismas reglas. Cuando el largo relacionado ya esté publicado, agregar su enlace en la descripción del Short con Windsor `execute_action` youtube `update_video_details` (no hay herramienta para comentarios propios ni para el "video relacionado": eso queda como tarea manual opcional de Felipe en YouTube Studio).
    - Alternativa para YouTube: Windsor `upload_video` (archivo ≤ 100 MB; permite etiquetas, categoría y `publish_at` con `privacy_status: private`). Usarla si Buffer falla o para largos con etiquetas. Nunca subir por las dos vías la misma pieza.
    - Miniaturas personalizadas: ninguna herramienta conectada puede subirlas (ni Buffer ni Windsor). La miniatura queda en el release (`miniatura_url`) y se lista en el informe para que Felipe la suba en YouTube Studio (requiere canal verificado por teléfono).
    - Instagram: `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`, texto = `leyenda`.
    - TikTok: `isAiGenerated: true`, texto = `leyenda`.
-8. Tras confirmar en Buffer que la publicación quedó programada (o publicada), registrar: `python pipeline/gate.py record out/<ID>.mp4 <plataforma> <post_id> <ID>` — en la nube no hay mp4 local: usar `python pipeline/posts.py add <ID> <plataforma> <post_id_buffer> <fecha_programada>`.
-9. Al publicarse, el Analista lo sigue con Windsor.
+9. Tras confirmar en Buffer que la publicación quedó programada (o publicada), registrar: `python pipeline/gate.py record out/<ID>.mp4 <plataforma> <post_id> <ID>` — en la nube no hay mp4 local: usar `python pipeline/posts.py add <ID> <plataforma> <post_id_buffer> <fecha_programada>`.
+10. Al publicarse, el Analista lo sigue con Windsor.
 
 ## Estado de los trabajadores (lo ve el panel)
 Cada trabajador que actúa escribe su estado: `python pipeline/state.py set <id> <estado> "<tarea>" <progreso>`.

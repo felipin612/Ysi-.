@@ -71,14 +71,49 @@ def producir_pieza(pieza):
         state("set", "calidad", "con_errores", f"{pieza}: GATE FAIL", 100, f"{pieza} no pasó el control (ver data/qc/{pieza}.json)")
         raise RuntimeError(f"GATE FAIL {pieza}")
     state("set", "calidad", "completado", f"{pieza}: GATE PASS")
+    # Hoja de control visual: 12 fotogramas repartidos en el video, para revisar antes de publicar.
+    qc_jpg = ROOT / f"out/{pieza}_qc.jpg"
+    n = 12
+    step = max(1.0, sb["duracion_total"] / n)
+    cols = 6 if sb.get("formato") == "9:16" else 4
+    run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-vf",
+        f"fps=1/{step:.2f},scale={'270' if cols == 6 else '480'}:-1,tile={cols}x{-(-n // cols)}", "-frames:v", "1", "-q:v", "4", str(qc_jpg))
     tag = f"p-{pieza}"
-    files = [str(mp4)] + ([str(jpg)] if jpg else [])
+    files = [str(mp4), str(qc_jpg)] + ([str(jpg)] if jpg else [])
     subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag", "-R", REPO], cwd=ROOT, capture_output=True)
     run("gh", "release", "create", tag, *files, "-R", REPO, "--title", f"{pieza} · {meta.get('titulo', '')}"[:120],
         "--notes", f"Pieza lista para publicar. Control de calidad: PASS ({now()}).", "--latest=false")
     base = f"https://github.com/{REPO}/releases/download/{tag}/"
-    return {"video_url": base + mp4.name, "miniatura_url": (base + jpg.name) if jpg else None,
+    pub = publicar([mp4] + ([jpg] if jpg else []))
+    return {"video_url": pub[mp4.name], "miniatura_url": pub.get(jpg.name) if jpg else None,
+            "archivo": base + mp4.name, "hoja_control": base + qc_jpg.name,
             "duracion": sb["duracion_total"], "formato": sb.get("formato")}
+
+
+def publicar(paths, keep=20):
+    """Rama 'publicar': URLs directas (sin redirección) para que Buffer/Windsor descarguen el video.
+    Se reescribe como un único commit con los últimos `keep` archivos para que el repo no crezca."""
+    wt = pathlib.Path("/tmp/publicar")
+    subprocess.run(["git", "fetch", "-q", "origin", "publicar"], cwd=ROOT)
+    has = subprocess.run(["git", "rev-parse", "--verify", "-q", "origin/publicar"], cwd=ROOT, capture_output=True).returncode == 0
+    if wt.exists():
+        subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
+    run("git", "worktree", "add", "-f", "--detach", str(wt), "origin/publicar" if has else "HEAD")
+    existing = sorted((p for p in wt.iterdir() if p.is_file() and p.suffix in (".mp4", ".jpg")), key=lambda p: p.stat().st_mtime)
+    for p in wt.iterdir():
+        if p.name != ".git" and p.suffix not in (".mp4", ".jpg"):
+            subprocess.run(["rm", "-rf", str(p)])
+    for p in existing[:-keep] if len(existing) > keep else []:
+        p.unlink()
+    for p in paths:
+        subprocess.run(["cp", str(p), str(wt / p.name)], check=True)
+    run("git", "checkout", "-q", "--orphan", "pub-tmp", cwd=wt)
+    run("git", "add", "-A", cwd=wt)
+    run("git", "-c", "user.name=ysi-productora[bot]", "-c", "user.email=ysi-productora@users.noreply.github.com", "commit", "-qm", f"publicar {now()}", cwd=wt)
+    run("git", "push", "-qf", "origin", "pub-tmp:publicar", cwd=wt)
+    subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
+    subprocess.run(["git", "branch", "-D", "pub-tmp"], cwd=ROOT, capture_output=True)
+    return {p.name: f"https://raw.githubusercontent.com/{REPO}/publicar/{p.name}" for p in paths}
 
 
 def main():

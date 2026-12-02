@@ -86,16 +86,22 @@ const Texto = ({s, t}) => {
 const Numero = ({s, t}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const {u} = useUnit();
+  const {u, width} = useUnit();
   const target = Number(s.valor);
-  const p = interpolate(f, [0, fps * 1.4], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const p = interpolate(f, [0, fps * 1.2], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const dec = s.decimales ?? (Number.isInteger(target) ? 0 : 1);
-  const val = (target * p).toLocaleString('es-AR', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  const fmt = (x) => x.toLocaleString('es-AR', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  const suf = s.sufijo || '';
+  const sufAparte = suf.trim().length > 3;            // "días", "billones" van en una segunda línea
+  const main = `${s.prefijo || ''}${fmt(target)}${sufAparte ? '' : suf}`;
+  // El tamaño se calcula con el valor FINAL para que nunca desborde mientras cuenta.
+  const size = Math.min(230 * u, (width * 0.84) / (main.length * 0.62));
   return (
-    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', textAlign: 'center', padding: 80 * u}}>
-      <div style={{fontFamily: FONT, fontWeight: 900, color: t.accent, fontSize: 230 * u, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>
-        {s.prefijo || ''}{val}{s.sufijo || ''}
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', textAlign: 'center', padding: 70 * u}}>
+      <div style={{fontFamily: FONT, fontWeight: 900, color: t.accent, fontSize: size, lineHeight: 1, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap'}}>
+        {s.prefijo || ''}{fmt(target * p)}{sufAparte ? '' : suf}
       </div>
+      {sufAparte && <div style={{fontFamily: FONT, fontWeight: 900, color: t.accent, fontSize: Math.min(110 * u, size * 0.55), lineHeight: 1.05, marginTop: 6 * u}}>{suf.trim()}</div>}
       <Rise delay={14}><div style={{fontFamily: FONT, fontWeight: 600, color: t.text, fontSize: 60 * u, marginTop: 30 * u, maxWidth: 1400 * u}}><Rich text={s.etiqueta} accent={t.a2} /></div></Rise>
       {s.fuente && <Rise delay={24}><div style={{fontFamily: FONT_BODY, color: t.muted, fontSize: 28 * u, marginTop: 30 * u}}>Fuente: {s.fuente}</div></Rise>}
     </AbsoluteFill>

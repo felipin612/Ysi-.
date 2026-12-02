@@ -1,1 +1,13 @@
-{"id":"P002","piezas":["S001","S002","L001"],"estado":"pendiente","intentos":0,"creado":"2026-12-02T07:45:00-03:00","creado_por":"director","nota":"Reemplaza a P001 (fallo por ritmo de la primera escena: la primera generación de la voz salía lenta). Arreglo: calentamiento del modelo y regeneración de audios lentos."}
+{
+ "id": "P002",
+ "piezas": [
+  "S001",
+  "S002",
+  "L001"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-02T07:45:00-03:00",
+ "creado_por": "director",
+ "nota": "Reemplaza a P001 (fallo por ritmo de la primera escena: la primera generación de la voz salía lenta). Arreglo: calentamiento del modelo y regeneración de audios lentos. | Cancelado a mano para corregir números que se salían de pantalla; se repite."
+}
