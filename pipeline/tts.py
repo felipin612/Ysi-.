@@ -14,6 +14,23 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 VOICE = json.loads((ROOT / "pipeline/voice.json").read_text())
 
 
+def post_chain(v, tempo):
+    """Procesado de locutor: tono más grave (rubberband conserva los formantes), EQ cálida y compresión suave."""
+    post = v.get("post") or {}
+    f = []
+    st = post.get("semitonos", 0)
+    if st:
+        f.append(f"rubberband=pitch={2 ** (st / 12):.4f}:formant=preserved")
+    t = tempo * post.get("tempo_extra", 1.0)
+    if abs(t - 1) > 0.005:
+        f.append(f"atempo={t:.3f}")
+    if post.get("eq") == "radio":
+        f += ["highpass=f=70", "equalizer=f=120:t=q:w=1:g=3.5", "equalizer=f=350:t=q:w=1.2:g=-2",
+              "equalizer=f=3200:t=q:w=1:g=2", "lowpass=f=13000",
+              "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2"]
+    return "".join(x + "," for x in f)
+
+
 def main(job_path):
     job_file = ROOT / job_path
     job = json.loads(job_file.read_text())
@@ -54,7 +71,7 @@ def main(job_path):
         # Recorta silencio inicial y normaliza a -16 LUFS (voz de YouTube).
         tmp = wav_path.with_suffix(".tmp.wav")
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav_path), "-af",
-                        f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,atempo={tempo},loudnorm=I=-16:TP=-1.5:LRA=11",
+                        f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,{post_chain(VOICE, tempo)}loudnorm=I=-16:TP=-1.5:LRA=11",
                         "-ar", "48000", str(tmp)], check=True)
         tmp.replace(wav_path)
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav_path)]).decode().strip())

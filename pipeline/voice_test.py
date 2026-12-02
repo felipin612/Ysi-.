@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Genera la misma frase con varias configuraciones de voz para comparar de oído.
+Uso: python pipeline/voice_test.py jobs/voz_prueba/<archivo>.json  -> out/voz/<preset>.mp3 + resumen.json"""
+import json, pathlib, subprocess, sys, copy
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "pipeline"))
+import tts
+
+job = json.loads((ROOT / sys.argv[1]).read_text())
+import torch, torchaudio
+from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+model.generate("Hola, esto es una prueba de voz.", language_id="es")
+out = ROOT / "out/voz"; out.mkdir(parents=True, exist_ok=True)
+res = []
+for pr in job["presets"]:
+    v = copy.deepcopy(tts.VOICE); v.update(pr.get("voz", {}))
+    torch.manual_seed(7)
+    wav = model.generate(job["texto"], language_id="es", exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
+    raw = out / f"{pr['nombre']}_raw.wav"; torchaudio.save(str(raw), wav, model.sr)
+    mp3 = out / f"{pr['nombre']}.mp3"
+    chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0)) + "loudnorm=I=-16:TP=-1.5:LRA=11"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", chain, "-ar", "48000", "-b:a", "160k", str(mp3)], check=True)
+    import librosa, numpy as np
+    y, sr = librosa.load(str(mp3), sr=16000)
+    f0, vf, _ = librosa.pyin(y, fmin=60, fmax=400, sr=sr)
+    f = f0[vf]
+    res.append({"preset": pr["nombre"], "descripcion": pr.get("descripcion", ""), "voz": pr.get("voz", {}),
+                "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2)})
+    print(res[-1], flush=True)
+(out / "resumen.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))

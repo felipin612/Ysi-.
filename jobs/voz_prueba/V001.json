@@ -1,0 +1,8 @@
+{"id": "V001",
+ "texto": "¿Y si mañana todos fuéramos millonarios? Parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel.",
+ "presets": [
+  {"nombre": "A_actual", "descripcion": "Voz actual, sin cambios", "voz": {}},
+  {"nombre": "B_locutor", "descripcion": "Locutor: 2,5 semitonos más grave, EQ de radio, un poco más pausado", "voz": {"exaggeration": 0.45, "cfg_weight": 0.5, "post": {"semitonos": -2.5, "eq": "radio", "tempo_extra": 0.97}}},
+  {"nombre": "C_locutor_grave", "descripcion": "Más grave y profundo: 4 semitonos, EQ de radio, pausado", "voz": {"exaggeration": 0.4, "cfg_weight": 0.55, "post": {"semitonos": -4, "eq": "radio", "tempo_extra": 0.95}}},
+  {"nombre": "D_locutor_enfatico", "descripcion": "Locutor con más energía: 2,5 semitonos, EQ de radio, entonación marcada", "voz": {"exaggeration": 0.65, "cfg_weight": 0.4, "post": {"semitonos": -2.5, "eq": "radio"}}}
+ ]}
