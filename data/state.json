@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T14:16:56-03:00",
+ "actualizado": "2026-12-02T15:14:46-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,28 +90,28 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "completado",
-   "tarea": "Programados: L001 (hoy 18:00), L002 (vie 18:00) y Shorts S001-S005",
+   "estado": "en_espera",
+   "tarea": "7 publicaciones programadas en Buffer (L001 hoy 18:00, S001 hoy 19:30; S002-S005, L002 jue-vie). Ninguna salió aún; canal conectado. Enlace al largo en Shorts: pendiente hasta que L001 se publique",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T14:16:56-03:00",
+   "ultima_actividad": "2026-12-02T15:14:46-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
    ]
   },
   "tiktok": {
-   "estado": "completado",
-   "tarea": "Programados: S001, S004, S002, S005, S003",
+   "estado": "en_espera",
+   "tarea": "5 publicaciones programadas (S001 hoy 21:00 a S003 vie 21:00); canal conectado, sin errores",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T11:32:57-03:00",
+   "ultima_actividad": "2026-12-02T15:14:46-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "completado",
-   "tarea": "Reels programados: S001, S004, S002, S005, S003",
+   "estado": "en_espera",
+   "tarea": "5 reels programados (S001 hoy 19:30 a S003 vie 19:30); canal conectado, sin errores",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T11:32:57-03:00",
+   "ultima_actividad": "2026-12-02T15:14:46-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -125,9 +125,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Pruebas: Gmail OK, Buffer OK (3 canales), Windsor OK (3 cuentas), GitHub push OK",
+   "tarea": "Vigilancia 02/12 15:15: últimos 10 runs de Producción sin fallos (4 cancelados por relanzamiento, ninguno failure); ningún pedido pendiente ni en reintentar",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:11:18-03:00",
+   "ultima_actividad": "2026-12-02T15:14:46-03:00",
    "errores": [],
    "pendientes": []
   },
