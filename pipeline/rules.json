@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
+ "reglas": [
+  {"id": "R01", "auto": true,  "texto": "Resolución exacta: largo 1920x1080, vertical 1080x1920, 30 fps, H.264 + AAC."},
+  {"id": "R02", "auto": true,  "texto": "Duración: Shorts/Reels/TikTok entre 20 y 59 s; largos entre 5 y 20 min."},
+  {"id": "R03", "auto": true,  "texto": "Rotación de estilo: un largo no puede usar el mismo tema visual que el largo anterior."},
+  {"id": "R04", "auto": true,  "texto": "Audio: sonoridad integrada entre -18 y -12 LUFS, pico real <= -1 dBTP, sin silencios de más de 2.5 s."},
+  {"id": "R05", "auto": true,  "texto": "Imagen: sin frames negros de más de 0.5 s ni frames congelados de más de 4 s (salvo escena 'cita')."},
+  {"id": "R06", "auto": true,  "texto": "Gancho: la primera escena dura <= 3.5 s y su tipo es titulo, pregunta, numero o personaje."},
+  {"id": "R07", "auto": true,  "texto": "Ritmo: ninguna escena de un Short dura más de 6 s; ninguna de un largo más de 14 s."},
+  {"id": "R08", "auto": true,  "texto": "Narración hecha con Chatterbox (firma _motor.json presente)."},
+  {"id": "R09", "auto": true,  "texto": "Datos: el guion tiene al menos 1 fuente por cada escena con cifra (tipos numero, barras, linea, iconos) y el Verificador lo aprobó (verificado: true)."},
+  {"id": "R10", "auto": true,  "texto": "Metadatos: título <= 70 caracteres, sin MAYÚSCULAS completas salvo ¿Y SI...?, descripción con fuentes; el Short trae id del largo relacionado si existe."},
+  {"id": "R11", "auto": true,  "texto": "Sincronía: la duración del video coincide con la suma de escenas ±0.5 s y cada escena con audio dura >= audio + 0.2 s."},
+  {"id": "R12", "auto": true,  "texto": "Duplicados: el hash del archivo no aparece en data/posts (no se sube dos veces el mismo video)."},
+  {"id": "R13", "auto": false, "texto": "Miniatura: máximo 4 palabras, legible a 160 px de ancho, representa el contenido real (sin promesas falsas). Confirma: Diseñador de miniaturas."},
+  {"id": "R14", "auto": false, "texto": "Etiqueta de contenido sintético/alterado activada cuando corresponda (voz sintética). Confirma: Responsable de YouTube."}
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "trabajadores": [
+  {
+   "id": "director",
+   "nombre": "Director general",
+   "funcion": "Coordina a todos: lee el estado, decide qué se produce hoy, desbloquea, aprueba la cola y firma el informe diario.",
+   "herramientas": [
+    "data/state.json",
+    "data/queue.json",
+    "Gmail (informe)"
+   ],
+   "objetivo": "Que cada día salga lo planificado sin bajar la calidad.",
+   "ciclos": [
+    "producción",
+    "informe"
+   ]
+  },
+  {
+   "id": "tendencias",
+   "nombre": "Investigador de tendencias",
+   "funcion": "Investiga cada 2 semanas qué formatos, ganchos y duraciones funcionan en YouTube, TikTok e Instagram en español y actualiza research/.",
+   "herramientas": [
+    "WebSearch/WebFetch",
+    "Windsor (datos propios)"
+   ],
+   "objetivo": "Una revisión de estrategia cada 14 días basada en datos.",
+   "ciclos": [
+    "investigación"
+   ]
+  },
+  {
+   "id": "temas",
+   "nombre": "Investigador de temas",
+   "funcion": "Mantiene el banco de ideas (ideas/banco.json) con al menos 20 ideas puntuadas en 7 criterios y propone la siguiente.",
+   "herramientas": [
+    "WebSearch",
+    "ideas/banco.json"
+   ],
+   "objetivo": ">= 20 ideas en banco; >= 3 por nicho.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "guionista",
+   "nombre": "Guionista",
+   "funcion": "Escribe el guion como storyboard (gancho, intriga, desarrollo, conclusión, CTA) y la versión Short.",
+   "herramientas": [
+    "Claude",
+    "pipeline/SCHEMA.md"
+   ],
+   "objetivo": "Guiones sin relleno, con preguntas que se responden de a poco.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "verificador",
+   "nombre": "Verificador de información",
+   "funcion": "Comprueba cada dato, cifra y cita contra fuentes confiables; marca verificado:true o devuelve al Guionista.",
+   "herramientas": [
+    "WebSearch/WebFetch"
+   ],
+   "objetivo": "0 datos inventados; cada cifra con fuente.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "creativo",
+   "nombre": "Director creativo",
+   "funcion": "Elige estilo visual (rotación), tipos de escena y paleta para cada pieza; cuida la identidad.",
+   "herramientas": [
+    "brand/",
+    "render/src/themes.js"
+   ],
+   "objetivo": "Variedad visual sin perder la marca (R03).",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "animacion",
+   "nombre": "Especialista en animación",
+   "funcion": "Personajes (Curio), planetas, escenas narrativas y mejoras del motor de render.",
+   "herramientas": [
+    "Remotion (render/)"
+   ],
+   "objetivo": "Ampliar el repertorio de escenas cada semana.",
+   "ciclos": [
+    "producción",
+    "mejora"
+   ]
+  },
+  {
+   "id": "motion",
+   "nombre": "Especialista en motion graphics",
+   "funcion": "Gráficos de datos, números, líneas de tiempo, transiciones y tipografía animada.",
+   "herramientas": [
+    "Remotion (render/)"
+   ],
+   "objetivo": "Gráficos claros y legibles en móvil.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "voz",
+   "nombre": "Generador de voces",
+   "funcion": "Prepara los trabajos de narración y verifica los audios de Chatterbox.",
+   "herramientas": [
+    "GitHub Actions: tts.yml",
+    "pipeline/voice.json"
+   ],
+   "objetivo": "Voz natural y constante; entonación según la historia.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "editor",
+   "nombre": "Editor audiovisual",
+   "funcion": "Arma storyboard final con duraciones reales, música, efectos, subtítulos y lanza el render.",
+   "herramientas": [
+    "GitHub Actions: render.yml",
+    "ffmpeg"
+   ],
+   "objetivo": "Video final sin errores de sincronía.",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "miniaturas",
+   "nombre": "Diseñador de miniaturas",
+   "funcion": "Diseña miniaturas legibles (<= 4 palabras) que representan el contenido real.",
+   "herramientas": [
+    "render (still)",
+    "brand/"
+   ],
+   "objetivo": "CTR creciente sin engañar (R13).",
+   "ciclos": [
+    "producción"
+   ]
+  },
+  {
+   "id": "youtube",
+   "nombre": "Responsable de YouTube",
+   "funcion": "Sube y programa largos y Shorts, video relacionado, metadatos, etiqueta de contenido sintético.",
+   "herramientas": [
+    "Buffer",
+    "Windsor (YouTube)"
+   ],
+   "objetivo": "Publicación a horario; 0 duplicados.",
+   "ciclos": [
+    "publicación"
+   ]
+  },
+  {
+   "id": "tiktok",
+   "nombre": "Responsable de TikTok",
+   "funcion": "Programa TikToks con leyenda adaptada y etiqueta de IA.",
+   "herramientas": [
+    "Buffer (TikTok)",
+    "Windsor (tiktok_organic)"
+   ],
+   "objetivo": "2 por día a partir de que el canal esté estable.",
+   "ciclos": [
+    "publicación"
+   ]
+  },
+  {
+   "id": "instagram",
+   "nombre": "Responsable de Instagram",
+   "funcion": "Programa Reels con leyenda adaptada, primer comentario y etiqueta de IA.",
+   "herramientas": [
+    "Buffer (Instagram)",
+    "Windsor (instagram)"
+   ],
+   "objetivo": "2 Reels por día.",
+   "ciclos": [
+    "publicación"
+   ]
+  },
+  {
+   "id": "analista",
+   "nombre": "Analista de estadísticas",
+   "funcion": "Guarda estadísticas diarias de las 3 plataformas, compara por formato/tema/duración/horario y propone cambios con datos.",
+   "herramientas": [
+    "Windsor",
+    "data/stats/"
+   ],
+   "objetivo": "Snapshot diario con fecha de actualización; conclusiones solo con muestra suficiente.",
+   "ciclos": [
+    "análisis",
+    "informe"
+   ]
+  },
+  {
+   "id": "automatizaciones",
+   "nombre": "Responsable de automatizaciones",
+   "funcion": "Vigila workflows y tareas programadas, reintentos limitados y corrección de fallos.",
+   "herramientas": [
+    "GitHub Actions",
+    "tareas programadas"
+   ],
+   "objetivo": "Todo flujo con registro, reintento (máx. 2) y alerta.",
+   "ciclos": [
+    "sistema"
+   ]
+  },
+  {
+   "id": "calidad",
+   "nombre": "Control de calidad",
+   "funcion": "Ejecuta pipeline/gate.py y bloquea todo lo que no da GATE PASS.",
+   "herramientas": [
+    "pipeline/gate.py",
+    "pipeline/rules.json"
+   ],
+   "objetivo": "0 videos defectuosos publicados.",
+   "ciclos": [
+    "producción"
+   ]
+  }
+ ],
+ "comunicacion": "Todos escriben su estado con pipeline/state.py y dejan resultados en archivos del repo (cola, guiones, qc, posts, stats). El Director lee todo al inicio de cada ciclo. Los problemas se registran como eventos (data/events) y el Responsable de automatizaciones los toma."
+}

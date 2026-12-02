@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Convierte el guion (storyboard con 'narracion' por escena) en trabajo de voz y, después,
+fija la duración real de cada escena según su audio.
+
+  python pipeline/assemble.py tts <media/ID/storyboard.json>     -> escribe jobs/tts/<ID>.json
+  python pipeline/assemble.py dur <media/ID/storyboard.json>     -> pone audio y dur en cada escena
+"""
+import json, pathlib, subprocess, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+MIN_DUR = {"titulo": 2.2, "numero": 2.8, "barras": 4.5, "linea": 4.5, "lista": 4.0, "linea_tiempo": 5.0, "iconos": 4.0,
+           "comparacion": 4.5, "cita": 4.0, "cierre": 3.0, "pregunta": 2.5, "personaje": 2.5, "planeta": 3.0, "texto": 2.5}
+
+
+def tts(sb_path):
+    sbp = ROOT / sb_path
+    sb = json.loads(sbp.read_text())
+    sid = sb["id"]
+    items = []
+    for i, s in enumerate(sb["escenas"], 1):
+        s.setdefault("id", f"s{i:02d}")
+        if s.get("narracion"):
+            items.append({"name": s["id"], "text": s["narracion"].replace("*", ""),
+                          "exaggeration": s.get("emocion", sb.get("emocion", 0.55))})
+    sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
+    job = {"id": sid, "out_dir": f"media/{sid}/voz", "items": items, "done": False}
+    jp = ROOT / f"jobs/tts/{sid}.json"
+    jp.parent.mkdir(parents=True, exist_ok=True)
+    jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))
+    print(jp)
+
+
+def dur(sb_path):
+    sbp = ROOT / sb_path
+    sb = json.loads(sbp.read_text())
+    sid = sb["id"]
+    lead = sb.get("respiro", 0.15)
+    for s in sb["escenas"]:
+        wav = ROOT / f"media/{sid}/voz/{s['id']}.wav"
+        if s.get("narracion") and wav.exists():
+            a = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)]).decode())
+            s["audio"] = str(wav.relative_to(ROOT))
+            s["dur"] = round(max(MIN_DUR.get(s["tipo"], 2.5), a + lead + s.get("pausa", 0.35)), 2)
+        else:
+            s.setdefault("dur", MIN_DUR.get(s["tipo"], 2.5))
+    sb["duracion_total"] = round(sum(s["dur"] for s in sb["escenas"]), 2)
+    sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
+    print(sid, sb["duracion_total"], "s")
+
+
+if __name__ == "__main__":
+    {"tts": tts, "dur": dur}[sys.argv[1]](sys.argv[2])

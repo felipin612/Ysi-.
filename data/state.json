@@ -1,0 +1,141 @@
+{
+ "actualizado": "2026-12-02T06:59:06-03:00",
+ "trabajadores": {
+  "director": {
+   "estado": "trabajando",
+   "tarea": "Montando la productora",
+   "progreso": 40,
+   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "errores": [],
+   "pendientes": []
+  },
+  "tendencias": {
+   "estado": "completado",
+   "tarea": "Estrategia inicial r001",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "errores": [],
+   "pendientes": []
+  },
+  "temas": {
+   "estado": "completado",
+   "tarea": "Banco inicial: 30 ideas",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "errores": [],
+   "pendientes": []
+  },
+  "guionista": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "verificador": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "creativo": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "animacion": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "motion": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "voz": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "editor": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "miniaturas": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "youtube": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "tiktok": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "instagram": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "analista": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "automatizaciones": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  },
+  "calidad": {
+   "estado": "en_espera",
+   "tarea": "",
+   "progreso": 0,
+   "ultima_actividad": null,
+   "errores": [],
+   "pendientes": []
+  }
+ }
+}
