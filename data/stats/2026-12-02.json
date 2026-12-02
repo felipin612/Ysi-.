@@ -1,0 +1,27 @@
+{
+  "fecha": "2026-12-02",
+  "actualizado": "2026-12-02T19:40:38-03:00",
+  "fuente": "Windsor.ai (cuenta trial: historial de 30 días) y Buffer (estado de publicaciones)",
+  "youtube": {
+    "cuenta": "133864 (e2958613@gmail.com, canal ¿Y SI...?)",
+    "estado": "sin datos todavía",
+    "motivo": "Las consultas a Windsor get_data para youtube agotaron el tiempo de espera (180 s) en 4 intentos, con rangos de 1 a 30 días. Se reintentará en el próximo ciclo.",
+    "publicado_hoy": ["L001 (largo, 306 s) enviado por Buffer a las 16:17 hora Argentina; 18:00 era su horario", "S001 (short, 25,7 s) enviado a las 16:17; 19:30 era su horario"]
+  },
+  "tiktok_organic": {
+    "cuenta": "¿Y SI…? (_0006O1V5rtEenyq7RJOlRAADhWECEENx8Ae)",
+    "publicaciones": [
+      {"video_id": "7714788051599379733", "fecha_creacion_windsor": "2026-12-02T19:17:53", "pieza": "S001", "vistas": 67, "likes": 5, "comentarios": 0, "compartidos": 0, "tasa_visto_completo": 0.0294, "tiempo_medio_visto_s": 4.26, "duracion_s": 25.707}
+    ],
+    "seguidores": {"ganados_hoy": 0, "total_windsor": 0, "nota": "Windsor devuelve 0 también para días anteriores; dato no confiable todavía"},
+    "likes_totales": 4,
+    "videos_publicados": 1
+  },
+  "instagram": {
+    "cuenta": "ysi12337 (17841476029174752)",
+    "publicaciones": [
+      {"media_id": "18122950865601857", "tipo": "REELS", "fecha_windsor_utc": "2026-12-02T19:19:06", "pieza": "S001", "vistas": 0, "alcance": 0, "likes": 0, "comentarios": 0, "guardados": 0, "compartidos": 0, "tiempo_total_reproduccion_ms": 4522, "tiempo_medio_reproduccion_ms": 4522, "nota": "Windsor aún no calcula vistas/alcance de la publicación"}
+    ],
+    "cuenta_diaria": {"alcance": 0, "vistas": 0, "interacciones": 0, "seguidores": "sin datos todavía"}
+  }
+}

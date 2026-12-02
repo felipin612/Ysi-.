@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T15:14:46-03:00",
+ "actualizado": "2026-12-02T19:59:17-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Ciclo 02/12: guiones verificados S003-S005 y L002; L001 alargado (R02) y S005/L002 corregidos; 7 piezas con GATE PASS; 17 publicaciones en Buffer cubren mié-vie (L001 hoy 18:00, L002 vie 18:00, 2 Shorts/día)",
+   "tarea": "Informe diario 02/12 enviado a Felipe (20:08 aprox.)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T14:16:56-03:00",
+   "ultima_actividad": "2026-12-02T19:59:17-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -116,10 +116,10 @@
    "pendientes": []
   },
   "analista": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Estadísticas 02/12 (YouTube sin datos por timeout de Windsor) e informe diario enviado",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T19:59:17-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -78,3 +78,7 @@
 {"t": "2026-12-02T15:14:46-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "7 publicaciones programadas en Buffer (L001 hoy 18:00, S001 hoy 19:30; S002-S005, L002 jue-vie). Ninguna salió aún; canal conectado. Enlace al largo en Shorts: pendiente hasta que L001 se publique", "100"]}
 {"t": "2026-12-02T15:14:46-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["en_espera", "5 publicaciones programadas (S001 hoy 21:00 a S003 vie 21:00); canal conectado, sin errores", "100"]}
 {"t": "2026-12-02T15:14:46-03:00", "trabajador": "instagram", "accion": "set", "datos": ["en_espera", "5 reels programados (S001 hoy 19:30 a S003 vie 19:30); canal conectado, sin errores", "100"]}
+{"t": "2026-12-02T19:40:54-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 02/12 e informe diario", "60"]}
+{"t": "2026-12-02T19:40:54-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 02/12: redacción y envío 20:00", "80"]}
+{"t": "2026-12-02T19:59:17-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 02/12 (YouTube sin datos por timeout de Windsor) e informe diario enviado", "100"]}
+{"t": "2026-12-02T19:59:17-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 02/12 enviado a Felipe (20:08 aprox.)", "100"]}

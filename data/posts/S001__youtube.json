@@ -4,7 +4,7 @@
  "post_id": "6b100ada2aec3e7dab99b25a",
  "programado": "2026-12-02T19:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-02T10:04:22-03:00",
  "sha256": "28e84189a4c909dd584d040af55a513b5640282e2babf7b8fb11bee0be600d5b",
  "formato": "9:16",
@@ -13,5 +13,11 @@
  "idea": "I011",
  "titulo": "Este billete de 100 billones valía 33 dólares",
  "duracion": 27.96,
- "largo_relacionado": "L001"
+ "largo_relacionado": "L001",
+ "cambios": [
+  {
+   "t": "2026-12-02T19:40:38-03:00",
+   "estado": "publicado"
+  }
+ ]
 }
