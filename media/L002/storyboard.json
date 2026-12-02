@@ -8,7 +8,7 @@
  "verificacion": {
   "por": "verificador",
   "fecha": "2026-12-02",
-  "notas": "Leídos: Feinstein et al. (2011) Current Biology 21(1):34-38 texto completo en PMC3030206 (lesión bilateral focal, tienda: >3 min con la serpiente, 15 pedidos, tarántula, miedo ≤2/10; Waverly Hills: miedo 0, encabezó el grupo, mucha excitación; 10 clips; muestreo 3 meses, 3 veces/día, 156 registros, 50 términos PANAS-X, miedo 0 %, 'fearless' el más alto; cuchillo y arma, peligro de muerte, sin desesperación ni urgencia, dificultad para detectar amenazas y aprender a evitarlas; 44 años; casos 'extremely difficult to find'). Nature news 2013 (CO2 35 %, S.M. + 2 pacientes Urbach-Wiethe + 12 controles, más miedo y pánico que los controles, primera vez desde la infancia, mecanismos distintos para el miedo interno, regiones candidatas aún en estudio; amígdala 'hardens and shrivels'). National Geographic 2010 (Urbach-Wiethe, genética rara, amígdalas con forma de almendra, madre de tres, Iowa > 10 años, 'This is so cool!', casa embrujada, películas The Shining/Seven/The Ring). No se usaron datos que no se pudieron leer (MedlinePlus, Wikipedia, Harvard Health bloqueados)."
+  "notas": "Leídos: Feinstein et al. (2011) Current Biology 21(1):34-38 texto completo en PMC3030206 (lesión bilateral focal, tienda: >3 min con la serpiente, 15 pedidos, tarántula, miedo ≤2/10; Waverly Hills: miedo 0, encabezó el grupo, mucha excitación; 10 clips; muestreo 3 meses, 3 veces/día, 156 registros, 50 términos PANAS-X, miedo 0 %, 'fearless' el más alto; cuchillo y arma, peligro de muerte, sin desesperación ni urgencia, dificultad para detectar amenazas y aprender a evitarlas; 44 años; casos 'extremely difficult to find'). Nature news 2013 (CO2 35 %, S.M. + 2 pacientes Urbach-Wiethe + 12 controles, más miedo y pánico que los controles, primera vez desde la infancia, mecanismos distintos para el miedo interno, regiones candidatas aún en estudio; amígdala 'hardens and shrivels'). National Geographic 2010 (Urbach-Wiethe, genética rara, amígdalas con forma de almendra, madre de tres, Iowa > 10 años, 'This is so cool!', casa embrujada, películas The Shining/Seven/The Ring). No se usaron datos que no se pudieron leer (MedlinePlus, Wikipedia, Harvard Health bloqueados). | Ampliación (R02 ≥ 300 s): 8 cuestionarios en 3 años y culpa/vergüenza en el mínimo (Feinstein 2011); episodio del parque con cuchillo y su respuesta (National Geographic 2010); miedo a asfixiarse y morir y la advertencia de Joseph LeDoux (Nature 2013)."
  },
  "emocion": 0.6,
  "escenas": [
@@ -22,6 +22,14 @@
    "pose": "piensa",
    "globo": "¿Nada me *asusta*?",
    "narracion": "Imagina que mañana te despiertas y el miedo desapareció. Nada te asusta. Ni las alturas, ni la oscuridad, ni hablar en público."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cruzarías sin *dudar*",
+    "dirías que sí a todo"
+   ],
+   "narracion": "Cruzarías una avenida sin pensarlo dos veces. Te subirías a cualquier montaña rusa. Dirías que sí a cualquier desafío."
   },
   {
    "tipo": "pregunta",
@@ -267,6 +275,23 @@
    "narracion": "Y la palabra que más alto puntuó fue, justamente: sin miedo."
   },
   {
+   "tipo": "numero",
+   "valor": 8,
+   "sufijo": " cuestionarios",
+   "etiqueta": "en 3 años: miedo *casi en el mínimo*",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "Además, durante tres años completó ocho cuestionarios distintos. Sus puntajes de miedo quedaron casi en el mínimo posible."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "También en el mínimo:",
+    "*culpa* y *vergüenza*"
+   ],
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "Un detalle curioso: en el diario, además del miedo y los nervios, también quedaron siempre en el mínimo la culpa y la vergüenza."
+  },
+  {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "¿Nunca *nerviosa*?",
@@ -285,6 +310,27 @@
    ],
    "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
    "narracion": "En su vida, S.M. fue amenazada con un cuchillo y con un arma de fuego."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "globo": "Un parque, de *noche*",
+   "narracion": "Una de esas veces fue de noche, en un parque. Un hombre la llamó desde un banco y le puso un cuchillo en el cuello."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Si vas a matarme, primero vas a tener que pasar por los ángeles de mi Dios.",
+   "autor": "S.M., según National Geographic (2010) · traducción",
+   "narracion": "Ella no entró en pánico. Le respondió: si vas a matarme, primero vas a tener que pasar por los ángeles de mi Dios."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El hombre",
+    "la *dejó ir*"
+   ],
+   "fuente": "National Geographic (Ed Yong, 16/12/2010)",
+   "narracion": "Y el hombre la dejó ir."
   },
   {
    "tipo": "texto",
@@ -343,6 +389,12 @@
    "narracion": "Por eso la valentía no es no sentir miedo. Es sentirlo, y decidir qué hacer con él."
   },
   {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "¿Y tu último *miedo*?",
+   "narracion": "Piensa en la última vez que tuviste miedo de verdad. Probablemente te frenó a tiempo, o te hizo prestar más atención."
+  },
+  {
    "tipo": "titulo",
    "texto": "El *giro*",
    "narracion": "Pero la historia de S.M. tiene un giro que sorprendió a los propios científicos."
@@ -395,10 +447,16 @@
   {
    "tipo": "texto",
    "lineas": [
-    "La primera vez",
-    "desde *la infancia*"
+    "Miedo a *asfixiarse*",
+    "y a morir"
    ],
    "fuente": "Nature, noticia (2013) sobre Feinstein et al., Nature Neuroscience",
+   "narracion": "Los tres contaron que sintieron miedo de asfixiarse y de morir."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "La primera vez desde *la infancia*",
    "narracion": "Para S.M., fue la primera vez que sentía miedo desde que era niña."
   },
   {
@@ -439,6 +497,26 @@
    "narracion": "Dónde están exactamente esos mecanismos, todavía se investiga."
   },
   {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "No todos *coinciden*",
+   "narracion": "Y no todos los científicos lo interpretan igual."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Hay muy poca evidencia de que la amígdala genere la experiencia consciente del miedo.",
+   "autor": "Joseph LeDoux, en Nature (2013) · traducción",
+   "narracion": "El neurocientífico Joseph LeDoux advirtió que hay muy poca evidencia de que la amígdala genere la experiencia consciente del miedo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La ciencia del miedo",
+    "todavía *discute*"
+   ],
+   "narracion": "O sea: la amígdala dispara el miedo, pero cómo se convierte en lo que sientes, todavía se discute."
+  },
+  {
    "tipo": "pregunta",
    "texto": "¿Y si no pudieras sentir *miedo*?",
    "narracion": "Entonces, volvamos al principio. ¿Y si no pudieras sentir miedo?"
@@ -459,6 +537,12 @@
     "pero es una alarma que te cuida"
    ],
    "narracion": "El miedo es incómodo, sí. Pero es una de las alarmas que te cuidan."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Tu alarma *funciona*",
+   "narracion": "La próxima vez que sientas miedo antes de algo difícil, acuérdate de S.M. Esa incomodidad es tu alarma funcionando."
   },
   {
    "tipo": "pregunta",
