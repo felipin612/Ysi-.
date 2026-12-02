@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T08:37:20-03:00",
+ "actualizado": "2026-12-02T09:11:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -90,26 +90,28 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "S001 programado en Buffer: Short 02/12 19:30",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T09:11:31-03:00",
    "errores": [],
-   "pendientes": []
+   "pendientes": [
+    "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
+   ]
   },
   "tiktok": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "S001 programado: 02/12 21:00",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T09:11:31-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "S001 programado: Reel 02/12 19:30",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T09:11:31-03:00",
    "errores": [],
    "pendientes": []
   },

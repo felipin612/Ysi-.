@@ -38,3 +38,7 @@
 {"t": "2026-12-02T08:27:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S005", "10"]}
 {"t": "2026-12-02T08:37:19-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S005"]}
 {"t": "2026-12-02T08:37:20-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S003", "10"]}
+{"t": "2026-12-02T09:11:31-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S001 programado en Buffer: Short 02/12 19:30"]}
+{"t": "2026-12-02T09:11:31-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S001 programado: Reel 02/12 19:30"]}
+{"t": "2026-12-02T09:11:31-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S001 programado: 02/12 21:00"]}
+{"t": "2026-12-02T09:11:31-03:00", "trabajador": "youtube", "accion": "pend", "datos": ["Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"]}
