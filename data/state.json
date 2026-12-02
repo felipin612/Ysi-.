@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:31:35-03:00",
+ "actualizado": "2026-12-02T11:32:57-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "Programados: S001 (hoy 19:30), S004 (jue 12:30), S003 (vie 19:30)",
+   "tarea": "Programados: L001 (hoy 18:00), S001 (hoy 19:30), S004 y S002 (jue), S005 y S003 (vie)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T10:02:47-03:00",
+   "ultima_actividad": "2026-12-02T11:32:57-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "Programados: S001 (hoy 21:00), S004 (jue 13:00), S003 (vie 21:00)",
+   "tarea": "Programados: S001, S004, S002, S005, S003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T10:02:47-03:00",
+   "ultima_actividad": "2026-12-02T11:32:57-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "Programados: S001, S004, S003",
+   "tarea": "Reels programados: S001, S004, S002, S005, S003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T10:02:47-03:00",
+   "ultima_actividad": "2026-12-02T11:32:57-03:00",
    "errores": [],
    "pendientes": []
   },
