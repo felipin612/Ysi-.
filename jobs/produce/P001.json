@@ -5,11 +5,12 @@
   "S002",
   "L001"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-02",
  "creado_por": "director",
  "nota": "reintento manual tras corregir bug del orquestador (no cuenta como intento de la pieza)",
- "inicio": "2026-12-02T07:16:19-03:00",
- "resultados": {}
+ "inicio": "2026-12-02T07:22:22-03:00",
+ "resultados": {},
+ "error": "RuntimeError: GATE FAIL S001"
 }

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "S001",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/S001.mp4",
+  "sha256": "ff13dee567f703dafebc7dc74150532a0fb25fb5771319a2828f41ad7dd4433c",
+  "fecha": "2026-12-02T07:28:49-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "37.7s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-16.5 LUFS, pico -4.5 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": false,
+    "detalle": "primera escena numero 5.94s"
+   },
+   {
+    "regla": "R07",
+    "ok": false,
+    "detalle": "escena más larga 7.06s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/S001/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 45 car., mayúsculas []"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 37.65s vs escenas 37.63s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "ff13dee567f703da"
+   }
+  ],
+  "duracion": 37.65,
+  "lufs": -16.5
+ }
+]

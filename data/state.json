@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:11:18-03:00",
+ "actualizado": "2026-12-02T07:28:49-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -66,26 +66,26 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "en_espera",
-   "tarea": "Esperando pedido P001 en Actions",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-02T07:04:55-03:00",
+   "estado": "completado",
+   "tarea": "Narración S001",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:26:50-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Render S001",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:28:42-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Miniatura S001",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:28:42-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,11 +130,16 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
-   "errores": [],
+   "estado": "con_errores",
+   "tarea": "S001: GATE FAIL",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:28:49-03:00",
+   "errores": [
+    {
+     "t": "2026-12-02T07:28:49-03:00",
+     "error": "S001 no pasó el control (ver data/qc/S001.json)"
+    }
+   ],
    "pendientes": []
   }
  }
