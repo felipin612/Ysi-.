@@ -42,6 +42,7 @@ def main(a):
         d = ROOT / "data/events"; d.mkdir(parents=True, exist_ok=True)
         with open(d / f"{now()[:10]}.jsonl", "a") as f:
             f.write(json.dumps(e, ensure_ascii=False) + "\n")
+        import subprocess; subprocess.run([sys.executable, str(ROOT / "pipeline/build_index.py")], capture_output=True)
         print("evento", e); return
     w = st["trabajadores"].setdefault(a[1], {"estado": "en_espera", "tarea": "", "progreso": 0, "ultima_actividad": None, "errores": [], "pendientes": []})
     if a[0] == "set":
@@ -57,6 +58,10 @@ def main(a):
     elif a[0] == "done":
         w["pendientes"] = [p for p in w.get("pendientes", []) if p != a[2]]
     save(st)
+    try:
+        import subprocess; subprocess.run([sys.executable, str(ROOT / "pipeline/build_index.py")], capture_output=True)
+    except Exception:
+        pass
     history({"t": now(), "trabajador": a[1], "accion": a[0], "datos": a[2:]})
     print(a[1], w["estado"], w["tarea"], w["progreso"])
 
