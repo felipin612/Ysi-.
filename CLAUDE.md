@@ -1,0 +1,65 @@
+# ¿Y SI...? · Manual de operación de la productora
+
+Este repo ES la productora. Lo leen las tareas programadas (Claude en la nube) y los workflows de GitHub Actions.
+Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona horaria: America/Argentina/Buenos_Aires (UTC-3).
+
+## Reglas que nunca se rompen
+1. No inventar datos, cifras, citas ni hechos. Cada cifra en pantalla lleva `fuente`. Si no se puede verificar, no va.
+2. No publicar nada sin `GATE PASS` (pipeline/gate.py). Nunca se edita `pipeline/rules.json` para que un video pase.
+3. No gastar dinero ni activar planes pagos, no usar créditos de ElevenLabs/Higgsfield/TryBloom (orden de Felipe: costo cero).
+4. No borrar cuentas, videos publicados ni datos históricos. Los archivos de `data/` se agregan, no se sobrescriben (salvo `state.json`, que es el estado actual).
+5. No escribir contraseñas, tokens ni claves en el repo (es público).
+6. Correos solo a Felipe: felipeandinasilva@colegionorthhills.com.ar. Siempre dirigidos a "Señor".
+7. No copiar contenido de otros creadores. Investigar para encontrar oportunidades, no para clonar.
+8. Reintentos con límite: máximo 2 por pedido/publicación. Después, evento `error` y aviso en el informe (o alerta si es crítico).
+9. Ser honesto en el informe: nada se declara hecho si no se verificó.
+
+## Cuentas (verificadas el 02/12/2026)
+- Buffer, organización "My organization" `6b0bbbd99ea3ef62a3632466` (plan gratis: 3 canales, 10 programados por canal):
+  - YouTube "¿Y SI...?" canal Buffer `6b0bc0b48541f09ecbe00131` (YouTube UC7VI2pBAazr3BtPdbBitQLw)
+  - TikTok y.si521 `6b0bc0cb8541f09ecbe00349`
+  - Instagram ysi12337 (business) `6b0cd6968541f09ecbee7684`
+- Windsor.ai: `youtube` cuenta 133864; `tiktok_organic` "¿Y SI…?"; `instagram` 17841476029174752.
+- Gmail: conector de claude.ai (envío del informe y alertas).
+
+## Ritmo aprobado (02/12)
+- Largos: lunes, miércoles y viernes 18:00. 70 % del esfuerzo.
+- Shorts/Reels/TikTok: 2 por día. YouTube Shorts + Reels 12:30 y 19:30; TikTok 13:00 y 21:00. 30 % del esfuerzo.
+- Al menos 1 de los 2 cortos del día sale de un largo (tráiler, con `largo_relacionado`).
+- Producción con 2 días de anticipación: el pedido de un largo se sube como mínimo 48 h antes de su horario.
+- Reparto por nicho y razones: `research/r001_estrategia_inicial.md`.
+
+## Flujo de una pieza
+1. Investigador de temas elige del banco (`ideas/banco.json`, mayor puntaje que respete el reparto por nicho y que no repita nicho en dos largos seguidos).
+2. Guionista escribe `media/<ID>/storyboard.json` + `media/<ID>/meta.json` (formato en `pipeline/SCHEMA.md`). IDs: largos L###, cortos S###.
+3. Verificador busca cada dato (WebSearch/WebFetch, fuentes primarias o reconocidas), corrige y pone `"verificado": true` + bloque `verificacion`.
+4. Director creativo fija `tema` rotando (flat, stickman, infografia, cine); R03 exige que un largo no repita el tema del anterior.
+5. Se sube `jobs/produce/P###.json` con `"estado": "pendiente"` → Actions hace voz (Chatterbox), render (Remotion), miniatura, control de calidad y crea el release `p-<ID>`.
+6. Si el pedido queda en `reintentar`: revisar `error`, arreglar storyboard y volver a subir el pedido con `"estado": "pendiente"` (el push lo dispara). Si queda en `fallo`: evento + informe.
+7. Responsables de plataforma programan en Buffer con `customScheduled` usando `video_url` y `miniatura_url` del pedido:
+   - YouTube largo: `type: regularVideo`, `categoryId` de meta, `isAiGenerated: true`, `madeForKids: false`, título y descripción de meta.
+   - YouTube Short: `type: short`, mismas reglas. Después de publicado: comentario fijado con el enlace al largo (si existe).
+   - Instagram: `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`, texto = `leyenda`.
+   - TikTok: `isAiGenerated: true`, texto = `leyenda`.
+8. Tras confirmar en Buffer que la publicación quedó programada (o publicada), registrar: `python pipeline/gate.py record out/<ID>.mp4 <plataforma> <post_id> <ID>` — en la nube no hay mp4 local: usar `python pipeline/posts.py add <ID> <plataforma> <post_id_buffer> <fecha_programada>`.
+9. Al publicarse, el Analista lo sigue con Windsor.
+
+## Estado de los trabajadores (lo ve el panel)
+Cada trabajador que actúa escribe su estado: `python pipeline/state.py set <id> <estado> "<tarea>" <progreso>`.
+Estados: trabajando, en_espera, completado, con_errores, necesita_intervencion. IDs en `workers/workers.json`.
+Problemas: `python pipeline/state.py event <info|aviso|error|critico> <origen> "<qué pasó>" "<solución>"`.
+Siempre hacer commit y push de `data/` al terminar un ciclo.
+
+## Ciclos programados
+- **08:00 Producción** (Director): leer state, eventos de ayer, pedidos y calendario → completar banco de ideas (>= 20) → escribir y verificar guiones para cubrir los próximos 2 días del calendario → subir pedidos → programar en Buffer todo pedido `listo` que aún no esté programado.
+- **13:30 Publicación y vigilancia** (Responsables + Automatizaciones): revisar pedidos `listo`/`reintentar`/`fallo`, posts de Buffer (fallidos o sin publicar), workflows fallidos → arreglar con reintento limitado → alertas si hay algo crítico.
+- **19:30 Estadísticas e informe** (Analista + Director): snapshot de Windsor en `data/stats/<fecha>.json` (con hora de actualización), análisis, informe `data/reports/<fecha>.md`, envío por Gmail a las 20:00.
+
+## Alertas (Gmail, solo si importa)
+Enviar alerta inmediata solo si: falla una publicación ya programada, una cuenta se desconecta (Buffer `isDisconnected`, Windsor `inactive_accounts`), un workflow falla 2 veces, un video supera 10.000 vistas en 24 h, o algo necesita a Felipe (login, verificación). Lo demás va agrupado en el informe diario.
+Asunto: `¿Y SI...? | ALERTA: <resumen corto>`.
+
+## Mejora continua
+- No cambiar estrategia por un solo video. Conclusiones con >= 5 publicaciones comparables o >= 14 días.
+- Cambios de estrategia se escriben en `research/` (r002, r003…) con datos, y se resumen en el informe.
+- Investigación de tendencias: cada 14 días (próxima 16/12/2026).
