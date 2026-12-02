@@ -38,7 +38,9 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 6. Si el pedido queda en `reintentar`: revisar `error`, arreglar storyboard y volver a subir el pedido con `"estado": "pendiente"` (el push lo dispara). Si queda en `fallo`: evento + informe.
 7. Responsables de plataforma programan en Buffer con `customScheduled` usando `video_url` y `miniatura_url` del pedido:
    - YouTube largo: `type: regularVideo`, `categoryId` de meta, `isAiGenerated: true`, `madeForKids: false`, título y descripción de meta.
-   - YouTube Short: `type: short`, mismas reglas. Después de publicado: comentario fijado con el enlace al largo (si existe).
+   - YouTube Short: `type: short`, mismas reglas. Cuando el largo relacionado ya esté publicado, agregar su enlace en la descripción del Short con Windsor `execute_action` youtube `update_video_details` (no hay herramienta para comentarios propios ni para el "video relacionado": eso queda como tarea manual opcional de Felipe en YouTube Studio).
+   - Alternativa para YouTube: Windsor `upload_video` (archivo ≤ 100 MB; permite etiquetas, categoría y `publish_at` con `privacy_status: private`). Usarla si Buffer falla o para largos con etiquetas. Nunca subir por las dos vías la misma pieza.
+   - Miniaturas personalizadas: ninguna herramienta conectada puede subirlas (ni Buffer ni Windsor). La miniatura queda en el release (`miniatura_url`) y se lista en el informe para que Felipe la suba en YouTube Studio (requiere canal verificado por teléfono).
    - Instagram: `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`, texto = `leyenda`.
    - TikTok: `isAiGenerated: true`, texto = `leyenda`.
 8. Tras confirmar en Buffer que la publicación quedó programada (o publicada), registrar: `python pipeline/gate.py record out/<ID>.mp4 <plataforma> <post_id> <ID>` — en la nube no hay mp4 local: usar `python pipeline/posts.py add <ID> <plataforma> <post_id_buffer> <fecha_programada>`.
