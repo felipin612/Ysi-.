@@ -5,3 +5,5 @@
 {"t": "2026-12-02T07:04:55-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L001/S001/S002 verificados (5 fuentes)"]}
 {"t": "2026-12-02T07:04:55-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Estilos: L001 infografía, S001 flat, S002 cine"]}
 {"t": "2026-12-02T07:04:55-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "Esperando pedido P001 en Actions", "0"]}
+{"t": "2026-12-02T07:11:18-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Pruebas: Gmail OK, Buffer OK (3 canales), Windsor OK (3 cuentas), GitHub push OK"]}
+{"t": "2026-12-02T07:11:18-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "3 tareas programadas activas; esperando P001", "70"]}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T07:04:55-03:00",
+ "actualizado": "2026-12-02T07:11:18-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
-   "tarea": "Montando la productora",
-   "progreso": 40,
-   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "tarea": "3 tareas programadas activas; esperando P001",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-02T07:11:18-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -122,10 +122,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "completado",
+   "tarea": "Pruebas: Gmail OK, Buffer OK (3 canales), Windsor OK (3 cuentas), GitHub push OK",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T07:11:18-03:00",
    "errores": [],
    "pendientes": []
   },

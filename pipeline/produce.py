@@ -20,7 +20,7 @@ def run(*cmd, cwd=ROOT, check=True):
 
 
 def state(*a):
-    subprocess.run([sys.executable, "pipeline/state.py", *a], cwd=ROOT)
+    subprocess.run([sys.executable, "pipeline/state.py", *map(str, a)], cwd=ROOT)
 
 
 def thumbnail(pieza, meta):
