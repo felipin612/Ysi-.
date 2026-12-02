@@ -15,19 +15,13 @@
   {
    "tipo": "titulo",
    "texto": "Sobrevivió a *dos* bombas atómicas",
-   "narracion": "Sobrevivió a dos bombas atómicas.",
-   "id": "s01",
-   "audio": "media/S005/voz/s01.wav",
-   "dur": 2.57
+   "narracion": "Sobrevivió a dos bombas atómicas."
   },
   {
    "tipo": "personaje",
    "pose": "neutral",
    "globo": "Tsutomu *Yamaguchi*",
-   "narracion": "Se llamaba Tsutomu Yamaguchi y trabajaba para Mitsubishi.",
-   "id": "s02",
-   "audio": "media/S005/voz/s02.wav",
-   "dur": 3.76
+   "narracion": "Se llamaba Tsutomu Yamaguchi y trabajaba para Mitsubishi."
   },
   {
    "tipo": "texto",
@@ -36,10 +30,7 @@
     "viaje de trabajo a Hiroshima"
    ],
    "fuente": "The Japan Times, 26/03/2009",
-   "narracion": "Agosto de mil novecientos cuarenta y cinco: viaje a Hiroshima.",
-   "id": "s03",
-   "audio": "media/S005/voz/s03.wav",
-   "dur": 3.3
+   "narracion": "Agosto de mil novecientos cuarenta y cinco: viaje a Hiroshima."
   },
   {
    "tipo": "numero",
@@ -47,58 +38,48 @@
    "sufijo": " km",
    "etiqueta": "de la explosión, *aproximadamente*",
    "fuente": "Wikipedia: Tsutomu Yamaguchi",
-   "narracion": "Estaba a unos tres kilómetros de la explosión.",
-   "id": "s04",
-   "audio": "media/S005/voz/s04.wav",
-   "dur": 4.0
+   "narracion": "Estaba a unos tres kilómetros de la explosión."
   },
   {
    "tipo": "personaje",
    "pose": "triste",
    "globo": "Quemaduras y *tímpanos* rotos",
-   "narracion": "Sufrió quemaduras graves y se le rompieron los tímpanos.",
-   "id": "s05",
-   "audio": "media/S005/voz/s05.wav",
-   "dur": 4.16
+   "narracion": "Sufrió quemaduras graves y se le rompieron los tímpanos."
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y adónde *volvió*?",
-   "narracion": "Al día siguiente volvió a casa. ¿Sabes dónde vivía?",
-   "id": "s06",
-   "audio": "media/S005/voz/s06.wav",
-   "dur": 4.0
+   "narracion": "Al día siguiente volvió a casa. ¿Sabes dónde vivía?"
   },
   {
    "tipo": "texto",
    "lineas": [
     "*Nagasaki*"
    ],
-   "narracion": "En Nagasaki.",
-   "id": "s07",
-   "audio": "media/S005/voz/s07.wav",
-   "dur": 3.11
+   "narracion": "En Nagasaki."
   },
   {
    "tipo": "texto",
    "lineas": [
-    "9 de agosto: *segunda bomba*",
-    "otra vez a unos 3 km"
+    "9 de agosto:",
+    "*segunda bomba*"
    ],
    "fuente": "Wikipedia: Tsutomu Yamaguchi",
-   "narracion": "Tres días después, segunda bomba. Otra vez a unos tres kilómetros.",
-   "id": "s08",
-   "audio": "media/S005/voz/s08.wav",
-   "dur": 8.05
+   "narracion": "Tres días después, la segunda bomba."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " km",
+   "etiqueta": "otra vez, *aproximadamente*",
+   "fuente": "Wikipedia: Tsutomu Yamaguchi",
+   "narracion": "Otra vez, a unos tres kilómetros."
   },
   {
    "tipo": "personaje",
    "pose": "sorpresa",
    "globo": "Y *sobrevivió* otra vez",
-   "narracion": "Y volvió a sobrevivir.",
-   "id": "s09",
-   "audio": "media/S005/voz/s09.wav",
-   "dur": 2.5
+   "narracion": "Y volvió a sobrevivir."
   },
   {
    "tipo": "texto",
@@ -107,10 +88,7 @@
     "primer reconocido oficialmente por las dos"
    ],
    "fuente": "The Japan Times, 26/03/2009",
-   "narracion": "En dos mil nueve lo reconocieron oficialmente por las dos.",
-   "id": "s10",
-   "audio": "media/S005/voz/s10.wav",
-   "dur": 2.99
+   "narracion": "En dos mil nueve lo reconocieron oficialmente por las dos."
   },
   {
    "tipo": "numero",
@@ -118,19 +96,12 @@
    "sufijo": " años",
    "etiqueta": "murió en *2010*",
    "fuente": "ABC News, 06/01/2010",
-   "narracion": "Murió en dos mil diez, a los noventa y tres años.",
-   "id": "s11",
-   "audio": "media/S005/voz/s11.wav",
-   "dur": 4.29
+   "narracion": "Murió en dos mil diez, a los noventa y tres años."
   },
   {
    "tipo": "cierre",
    "texto": "¿Conocías esta historia?",
-   "narracion": "¿Conocías esta historia? Te leo en los comentarios.",
-   "id": "s12",
-   "audio": "media/S005/voz/s12.wav",
-   "dur": 3.21
+   "narracion": "¿Conocías esta historia? Te leo en los comentarios."
   }
- ],
- "duracion_total": 45.94
+ ]
 }
