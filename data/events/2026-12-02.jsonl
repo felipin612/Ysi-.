@@ -1,0 +1,1 @@
+{"t": "2026-12-02T07:16:19-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P001 falló (intento 1): TypeError: expected str, bytes or os.PathLike object, not int", "solucion": "Se reintenta en la próxima ejecución"}

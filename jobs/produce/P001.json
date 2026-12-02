@@ -5,9 +5,12 @@
   "S002",
   "L001"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-02",
  "creado_por": "director",
- "nota": "reintento tras arreglar instalación"
+ "nota": "reintento tras arreglar instalación",
+ "inicio": "2026-12-02T07:16:19-03:00",
+ "resultados": {},
+ "error": "TypeError: expected str, bytes or os.PathLike object, not int"
 }
