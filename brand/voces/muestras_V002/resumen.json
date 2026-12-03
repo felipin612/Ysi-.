@@ -1,0 +1,69 @@
+[
+ {
+  "preset": "clon_A",
+  "descripcion": "Voz 1 clonada (audio_extraido.mp3), ajuste equilibrado",
+  "voz": {
+   "referencia": "brand/voces/clon_a.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5
+  },
+  "f0_mediana_hz": 129.7,
+  "duracion_s": 15.38,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "Y si mañana todos fuéramos millonarios, haréce un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "clon_A_fiel",
+  "descripcion": "Voz 1 clonada, más pegada al ritmo y la entonación del original",
+  "voz": {
+   "referencia": "brand/voces/clon_a.wav",
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3
+  },
+  "f0_mediana_hz": 141.9,
+  "duracion_s": 16.77,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "Y si mañana todos fuéramos millonarios. Parece un sueño, pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "clon_B",
+  "descripcion": "Voz 2 clonada (puretts_audio.wav), ajuste equilibrado",
+  "voz": {
+   "referencia": "brand/voces/clon_b.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5
+  },
+  "f0_mediana_hz": 112.0,
+  "duracion_s": 17.51,
+  "referencia": "brand/voces/clon_b.wav",
+  "oido": "Y si mañana a todos fuéramos millonarios, parece un sueño, pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "clon_B_fiel",
+  "descripcion": "Voz 2 clonada, más pegada al ritmo y la entonación del original",
+  "voz": {
+   "referencia": "brand/voces/clon_b.wav",
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3
+  },
+  "f0_mediana_hz": 120.0,
+  "duracion_s": 15.1,
+  "referencia": "brand/voces/clon_b.wav",
+  "oido": "Y si mañana todos fuéramos millonarios, parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza, se convierte en papel."
+ },
+ {
+  "preset": "A_actual",
+  "descripcion": "Voz actual del canal, para comparar",
+  "voz": {},
+  "f0_mediana_hz": 139.4,
+  "duracion_s": 15.74,
+  "referencia": null,
+  "oido": "Y si mañana todos fuéramos millonarios, parece un sueño, pero la historia nos muestra que cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "referencias_transcritas": {
+   "brand/voces/clon_a.wav": "¿Cones existían antes que los árboles? Parece imposible, pero es cierto. Y la historia está llena de sorpresas como esta.",
+   "brand/voces/clon_b.wav": "Ola, by Envenido, a Pure TTS, to a Studio de Vazcon Intelligentia Artificial Directament, and El Navigador. To do El Procemiento Acker Low Comment and to Dispositivo, Rapido, Provado Y 100% Gratis."
+  }
+ }
+]
