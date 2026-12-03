@@ -18,7 +18,7 @@
 }
 ```
 - `narracion`: lo que dice la voz (≤ 30 palabras por escena en largos, ≤ 12–14 en Shorts). Números en palabras ("tres coma siete").
-- `voz` (opcional): `narrador` (por defecto), `mujer`, `hombre`, `grave`, `aguda`. Usar las otras voces para personajes y diálogos (p. ej. `dialogo` con `habla: "b"` y `voz: "mujer"`). Todas salen del estilo del clon A fiel (orden de Felipe 03/12): `grave`/`aguda` ±3 semitonos, `mujer` con tono y formantes subidos, `hombre` = clon B fiel. Solo los perfiles con `credito: true` (Piper sharvard, sin uso) agregan crédito CC BY.
+- `voz` (opcional): `narrador` (clon A fiel, por defecto) u `hombre` (clon B fiel, segunda voz para diálogos). Las voces `grave`, `aguda` y `mujer` están PROHIBIDAS (orden de Felipe 03/12: suenan robóticas); si aparecen, `tts.py` las cambia por el narrador. No escribir personajes femeninos con voz propia: se cuentan con el narrador. Solo los perfiles con `credito: true` (Piper sharvard, sin uso) agregan crédito CC BY.
 - `*palabra*` resalta en color de acento. `dur`, `audio`, `palabras` e `id` los completa el sistema.
 - Escenas con cifras (numero, barras, linea, iconos) llevan `fuente` (R09). Ejemplos ilustrativos: decirlo en pantalla y en `fuente`.
 - Toda frase de voz se verifica con Whisper (sin muletillas, repeticiones, cortes ni pausas largas) y se regenera si falla.

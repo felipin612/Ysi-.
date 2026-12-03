@@ -6,7 +6,7 @@
  "exaggeration": 0.6,
  "cfg_weight": 0.3,
  "temperature": 0.8,
- "notas": "Orden de Felipe (03/12, correo): a partir de ahora TODOS los videos usan el CLON A FIEL (referencia brand/voces/clon_a.wav, exaggeration 0.6, cfg_weight 0.3), voz fluida sin pausas ni tartamudeos (tts.py regenera toda frase con muletillas, repeticiones o pausas largas). Las demás voces (grave, aguda, mujer, hombre) salen del mismo estilo. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.5. Reemplaza la voz A por defecto (02/12). Las voces Piper anteriores quedan como mujer_sharvard/hombre_sharvard, sin uso.",
+ "notas": "Orden de Felipe (03/12, correo): a partir de ahora TODOS los videos usan el CLON A FIEL (referencia brand/voces/clon_a.wav, exaggeration 0.6, cfg_weight 0.3), voz fluida sin pausas ni tartamudeos (tts.py regenera toda frase con muletillas, repeticiones o pausas largas). Las demás voces (grave, aguda, mujer, hombre) salen del mismo estilo. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.5. Reemplaza la voz A por defecto (02/12). Las voces Piper anteriores quedan como mujer_sharvard/hombre_sharvard, sin uso. ACTUALIZACIÓN 03/12 (correo de Felipe): NO usar las voces grave, aguda ni mujer (suenan robóticas); quedan con estado 'prohibida' y tts.py las reemplaza por el narrador. Voces permitidas: narrador (clon A fiel) y hombre (clon B fiel).",
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
@@ -17,23 +17,26 @@
    "descripcion": "Voz principal del canal: CLON A FIEL (orden de Felipe 03/12)."
   },
   "grave": {
-   "descripcion": "Clon A fiel más grave: personajes mayores, villanos, tono solemne.",
+   "descripcion": "(PROHIBIDA por orden de Felipe 03/12: suena robótica) Clon A fiel más grave: personajes mayores, villanos, tono solemne.",
    "post": {
     "semitonos": -3
-   }
+   },
+   "estado": "prohibida"
   },
   "aguda": {
-   "descripcion": "Clon A fiel más aguda: personaje joven o cómico.",
+   "descripcion": "(PROHIBIDA por orden de Felipe 03/12: suena robótica) Clon A fiel más aguda: personaje joven o cómico.",
    "post": {
     "semitonos": 3
-   }
+   },
+   "estado": "prohibida"
   },
   "mujer": {
-   "descripcion": "Voz femenina con el estilo del clon A fiel (mismo ritmo y entonación, tono y formantes subidos).",
+   "descripcion": "(PROHIBIDA por orden de Felipe 03/12: suena robótica) Voz femenina con el estilo del clon A fiel (mismo ritmo y entonación, tono y formantes subidos).",
    "post": {
     "semitonos": 4.5,
     "formantes": "shifted"
-   }
+   },
+   "estado": "prohibida"
   },
   "hombre": {
    "descripcion": "Segunda voz masculina para diálogos: clon B fiel (segunda voz que mandó Felipe el 03/12), distinta del narrador.",
