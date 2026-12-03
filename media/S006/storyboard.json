@@ -23,14 +23,101 @@
     "cerebro"
    ],
    "escenario": "laboratorio",
-   "narracion": "Nada la asustaba. Hasta que respiró esto."
+   "narracion": "Nada la asustaba. Hasta que respiró esto.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Nada",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "la",
+     "t0": 0.214,
+     "t1": 0.375
+    },
+    {
+     "w": "asustaba.",
+     "t0": 0.375,
+     "t1": 0.821
+    },
+    {
+     "w": "Hasta",
+     "t0": 1.054,
+     "t1": 1.214
+    },
+    {
+     "w": "que",
+     "t0": 1.214,
+     "t1": 1.339
+    },
+    {
+     "w": "respiró",
+     "t0": 1.411,
+     "t1": 1.661
+    },
+    {
+     "w": "esto.",
+     "t0": 1.661,
+     "t1": 1.875
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "nada la asustaba hasta que no respiro esto"
+   },
+   "audio": "media/S006/voz/s01.wav",
+   "dur": 3.0
   },
   {
    "tipo": "personaje",
    "pose": "neutral",
    "globo": "Paciente *S.M.*",
    "escenario": "interior",
-   "narracion": "La ciencia la conoce como S.M."
+   "narracion": "La ciencia la conoce como S.M.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ciencia",
+     "t0": 0.143,
+     "t1": 0.5
+    },
+    {
+     "w": "la",
+     "t0": 0.5,
+     "t1": 0.607
+    },
+    {
+     "w": "conoce",
+     "t0": 0.607,
+     "t1": 0.964
+    },
+    {
+     "w": "como",
+     "t0": 0.964,
+     "t1": 1.143
+    },
+    {
+     "w": "S.M.",
+     "t0": 1.143,
+     "t1": 1.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.769,
+    "tomas": 4,
+    "oido": "la ciencia la conoce como sameme"
+   },
+   "audio": "media/S006/voz/s02.wav",
+   "dur": 2.5
   },
   {
    "tipo": "texto",
@@ -42,7 +129,48 @@
    "pose": "explica",
    "objeto": "cerebro",
    "escenario": "laboratorio",
-   "narracion": "Una enfermedad rara destruyó sus amígdalas."
+   "narracion": "Una enfermedad rara destruyó sus amígdalas.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "enfermedad",
+     "t0": 0.179,
+     "t1": 0.643
+    },
+    {
+     "w": "rara",
+     "t0": 0.643,
+     "t1": 0.857
+    },
+    {
+     "w": "destruyó",
+     "t0": 0.857,
+     "t1": 1.304
+    },
+    {
+     "w": "sus",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "amígdalas.",
+     "t0": 1.411,
+     "t1": 2.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "una enfermedad rara destruyo sus amigdalas"
+   },
+   "audio": "media/S006/voz/s03.wav",
+   "dur": 2.61
   },
   {
    "tipo": "numero",
@@ -53,14 +181,96 @@
    "iconos": [
     "casa"
    ],
-   "narracion": "En una casa embrujada, su miedo fue cero."
+   "narracion": "En una casa embrujada, su miedo fue cero.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "una",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "casa",
+     "t0": 0.268,
+     "t1": 0.411
+    },
+    {
+     "w": "embrujada,",
+     "t0": 0.411,
+     "t1": 1.107
+    },
+    {
+     "w": "su",
+     "t0": 1.107,
+     "t1": 1.196
+    },
+    {
+     "w": "miedo",
+     "t0": 1.196,
+     "t1": 1.357
+    },
+    {
+     "w": "fue",
+     "t0": 1.357,
+     "t1": 1.518
+    },
+    {
+     "w": "cero.",
+     "t0": 1.518,
+     "t1": 1.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "en una casa embrojada su miedo fue cero"
+   },
+   "audio": "media/S006/voz/s04.wav",
+   "dur": 2.8
   },
   {
    "tipo": "pregunta",
    "texto": "¿Nada la *asusta*?",
    "pose": "piensa",
    "escenario": "abstracto",
-   "narracion": "¿Entonces nada puede asustarla?"
+   "narracion": "¿Entonces nada puede asustarla?",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Entonces",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "nada",
+     "t0": 0.357,
+     "t1": 0.554
+    },
+    {
+     "w": "puede",
+     "t0": 0.554,
+     "t1": 0.75
+    },
+    {
+     "w": "asustarla?",
+     "t0": 0.75,
+     "t1": 1.196
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces nada puede asustarla"
+   },
+   "audio": "media/S006/voz/s05.wav",
+   "dur": 2.5
   },
   {
    "tipo": "numero",
@@ -72,7 +282,73 @@
     "gota",
     "alerta"
    ],
-   "narracion": "En dos mil trece respiró aire con mucho dióxido de carbono."
+   "narracion": "En dos mil trece respiró aire con mucho dióxido de carbono.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "dos",
+     "t0": 0.375,
+     "t1": 0.548
+    },
+    {
+     "w": "mil",
+     "t0": 0.548,
+     "t1": 0.72
+    },
+    {
+     "w": "trece",
+     "t0": 0.72,
+     "t1": 0.893
+    },
+    {
+     "w": "respiró",
+     "t0": 0.893,
+     "t1": 1.607
+    },
+    {
+     "w": "aire",
+     "t0": 1.607,
+     "t1": 1.786
+    },
+    {
+     "w": "con",
+     "t0": 1.786,
+     "t1": 2.0
+    },
+    {
+     "w": "mucho",
+     "t0": 2.0,
+     "t1": 2.196
+    },
+    {
+     "w": "dióxido",
+     "t0": 2.196,
+     "t1": 2.643
+    },
+    {
+     "w": "de",
+     "t0": 2.643,
+     "t1": 2.732
+    },
+    {
+     "w": "carbono.",
+     "t0": 2.732,
+     "t1": 3.036
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "en dos mil trece prespiro aire con mucho dioxido de carbono"
+   },
+   "audio": "media/S006/voz/s06.wav",
+   "dur": 3.65
   },
   {
    "tipo": "texto",
@@ -83,7 +359,48 @@
    "fuente": "Nature (2013), noticia sobre Feinstein et al., Nature Neuroscience",
    "pose": "triste",
    "escenario": "laboratorio",
-   "narracion": "Esa mezcla da sensación de asfixia."
+   "narracion": "Esa mezcla da sensación de asfixia.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Esa",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "mezcla",
+     "t0": 0.214,
+     "t1": 0.536
+    },
+    {
+     "w": "da",
+     "t0": 0.536,
+     "t1": 0.768
+    },
+    {
+     "w": "sensación",
+     "t0": 0.768,
+     "t1": 1.143
+    },
+    {
+     "w": "de",
+     "t0": 1.143,
+     "t1": 1.232
+    },
+    {
+     "w": "asfixia.",
+     "t0": 1.232,
+     "t1": 1.589
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "esa mezcla da sensacion de asfixia"
+   },
+   "audio": "media/S006/voz/s07.wav",
+   "dur": 2.5
   },
   {
    "tipo": "personaje",
@@ -94,7 +411,58 @@
     "corazon"
    ],
    "escenario": "laboratorio",
-   "narracion": "Y por primera vez desde niña, sintió pánico."
+   "narracion": "Y por primera vez desde niña, sintió pánico.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "por",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "primera",
+     "t0": 0.268,
+     "t1": 0.464
+    },
+    {
+     "w": "vez",
+     "t0": 0.464,
+     "t1": 0.661
+    },
+    {
+     "w": "desde",
+     "t0": 0.661,
+     "t1": 0.786
+    },
+    {
+     "w": "niña,",
+     "t0": 0.786,
+     "t1": 1.125
+    },
+    {
+     "w": "sintió",
+     "t0": 1.286,
+     "t1": 1.589
+    },
+    {
+     "w": "pánico.",
+     "t0": 1.589,
+     "t1": 1.946
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y por primera vez desde nina sintio panico"
+   },
+   "audio": "media/S006/voz/s08.wav",
+   "dur": 2.55
   },
   {
    "tipo": "texto",
@@ -106,7 +474,48 @@
    "pose": "señala",
    "objeto": "personas",
    "escenario": "laboratorio",
-   "narracion": "Incluso más que los voluntarios sanos."
+   "narracion": "Incluso más que los voluntarios sanos.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Incluso",
+     "t0": 0,
+     "t1": 0.679
+    },
+    {
+     "w": "más",
+     "t0": 0.696,
+     "t1": 0.893
+    },
+    {
+     "w": "que",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "los",
+     "t0": 1.036,
+     "t1": 1.125
+    },
+    {
+     "w": "voluntarios",
+     "t0": 1.125,
+     "t1": 1.589
+    },
+    {
+     "w": "sanos.",
+     "t0": 1.589,
+     "t1": 1.982
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "incluso mas que los voluntarios sanos"
+   },
+   "audio": "media/S006/voz/s09.wav",
+   "dur": 2.6
   },
   {
    "tipo": "comparacion",
@@ -124,12 +533,116 @@
     ],
     "icono": "corazon"
    },
-   "narracion": "El miedo de adentro usa otros caminos del cerebro."
+   "narracion": "El miedo de adentro usa otros caminos del cerebro.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "miedo",
+     "t0": 0.161,
+     "t1": 0.375
+    },
+    {
+     "w": "de",
+     "t0": 0.375,
+     "t1": 0.518
+    },
+    {
+     "w": "adentro",
+     "t0": 0.518,
+     "t1": 0.911
+    },
+    {
+     "w": "usa",
+     "t0": 0.911,
+     "t1": 1.143
+    },
+    {
+     "w": "otros",
+     "t0": 1.143,
+     "t1": 1.393
+    },
+    {
+     "w": "caminos",
+     "t0": 1.393,
+     "t1": 1.786
+    },
+    {
+     "w": "del",
+     "t0": 1.786,
+     "t1": 1.911
+    },
+    {
+     "w": "cerebro.",
+     "t0": 1.911,
+     "t1": 2.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "el miedo de adentro usa otros caminos del cerebro"
+   },
+   "audio": "media/S006/voz/s10.wav",
+   "dur": 4.5
   },
   {
    "tipo": "cierre",
    "texto": "Video completo en el canal",
-   "narracion": "La historia completa está en el canal."
+   "narracion": "La historia completa está en el canal.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "historia",
+     "t0": 0.161,
+     "t1": 0.411
+    },
+    {
+     "w": "completa",
+     "t0": 0.411,
+     "t1": 0.714
+    },
+    {
+     "w": "está",
+     "t0": 0.714,
+     "t1": 0.946
+    },
+    {
+     "w": "en",
+     "t0": 0.946,
+     "t1": 1.054
+    },
+    {
+     "w": "el",
+     "t0": 1.054,
+     "t1": 1.125
+    },
+    {
+     "w": "canal.",
+     "t0": 1.125,
+     "t1": 1.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la historia completa esta en el canal"
+   },
+   "audio": "media/S006/voz/s11.wav",
+   "dur": 3.0
   }
- ]
+ ],
+ "duracion_total": 32.21,
+ "musica": "musica/pad_ambar.wav"
 }

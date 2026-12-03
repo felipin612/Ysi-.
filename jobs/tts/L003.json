@@ -1,0 +1,11842 @@
+{
+ "id": "L003",
+ "formato": "16:9",
+ "out_dir": "media/L003/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Y si dejaras de dormir? Esto le pasa a tu cerebro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Imagina que esta noche decides no dormir. Ni una siesta, ni un parpadeo largo. Solo seguir despierto, a ver qué pasa.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta. Pero, ¿y si no pararas?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "¿Cuánto aguanta un ser humano sin dormir? ¿Y qué le pasa, hora por hora, a su cerebro?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "En este video vamos a recorrerlo día por día: el récord de un chico de diecisiete años, lo que dicen los laboratorios, y el giro más inquietante de todos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Pero antes, una advertencia: esto no es un desafío para intentar en casa. En un momento vas a entender por qué.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Empecemos. Hora cero: te despiertas a las siete de la mañana, como cualquier día.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Durante el día no notas nada raro. Trabajas, estudias, comes. Tu cuerpo funciona en piloto automático.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Lo que sí va pasando, en silencio, es que la presión por dormir se acumula, hora tras hora, como una mochila que pesa cada vez más.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Llega la medianoche. Diecisiete horas despierto. ¿Estás bien para manejar? La ciencia tiene una respuesta incómoda.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "El experimento del alcohol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "En Australia, unos investigadores reunieron a treinta y nueve voluntarios: treinta trabajaban en el transporte y nueve en el ejército.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Los mantuvieron despiertos durante veintiocho horas, y les tomaron pruebas de reflejos y atención. En otra sesión, los hicieron beber alcohol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s14",
+   "text": "El resultado: entre las diecisiete y diecinueve horas sin dormir, algunas pruebas salieron igual o peor que con alcohol en sangre de cero coma cero cinco por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s15",
+   "text": "En muchos países, ese es justamente el límite legal para manejar. Y con más horas despiertos, llegaron al equivalente de cero coma uno por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s16",
+   "text": "En algunas pruebas, sus respuestas fueron hasta un cincuenta por ciento más lentas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s17",
+   "text": "Piénsalo: nadie te dejaría manejar borracho. Pero manejar después de un día larguísimo parece normal.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s18",
+   "text": "Y no es teoría. En Estados Unidos, la agencia de seguridad vial estima que en dos mil diecisiete hubo noventa y un mil choques con conductores somnolientos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s19",
+   "text": "Esos choques dejaron unas cincuenta mil personas heridas y casi ochocientas muertes. Y la propia agencia aclara que probablemente es una subestimación.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s20",
+   "text": "Volvamos a tu noche. Son las tres de la mañana. Veinte horas despierto.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s21",
+   "text": "Tus párpados pesan. Lees una línea tres veces. El tiempo parece arrastrarse y cada ruido te distrae.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s22",
+   "text": "Si sigues, tu cerebro empieza a apagarse por momentos, sin pedirte permiso: pequeños bajones de atención de los que a veces ni te enteras.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s23",
+   "text": "Amanece. Día dos. Veinticuatro horas sin dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s24",
+   "text": "Por la mañana, extrañamente, puedes sentirte un poco mejor. Tu reloj interno te da un empujón de luz y energía. Pero es un espejismo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s25",
+   "text": "Y aparece algo que quizás no esperabas: hambre. Mucha hambre. ¿Por qué el sueño tendría que ver con la comida?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s26",
+   "text": "En la Universidad de Chicago estudiaron a doce hombres jóvenes y sanos. Dos noches durmieron solo cuatro horas. Otras dos, diez horas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s27",
+   "text": "Midieron dos hormonas. La leptina, que le avisa al cerebro que ya comiste suficiente. Y la grelina, que despierta el hambre.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s28",
+   "text": "Tras dormir poco, la leptina bajó un dieciocho por ciento, la grelina subió un veintiocho, y el apetito subió un veinticuatro por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s29",
+   "text": "¿Y qué querían comer? No ensalada. Dulces, cosas saladas, harinas. Galletas y torta de repente se volvían irresistibles.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s30",
+   "text": "O sea: dormir poco no solo te cansa. Desajusta las señales que le dicen a tu cuerpo cuándo comer y cuándo parar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s31",
+   "text": "Y hay otra cosa que se resiente sin que la veas: tus defensas. ¿Cómo se mide algo así?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s32",
+   "text": "En un estudio, ciento sesenta y cuatro adultos usaron durante siete días un sensor parecido a un reloj, que medía cuánto dormían de verdad.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s33",
+   "text": "Después, los investigadores les pusieron el virus del resfriado común en gotas por la nariz. Y esperaron a ver quién se enfermaba.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s34",
+   "text": "Los que dormían menos de seis horas tuvieron cuatro coma dos veces más probabilidades de resfriarse que los que dormían más de siete. Con menos de cinco, cuatro coma cinco veces.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s35",
+   "text": "Día tres. Aquí ya no podemos hablar de laboratorio. Tenemos que hablar de Randy.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s36",
+   "text": "San Diego, California. Veintiocho de diciembre de mil novecientos sesenta y tres. Vacaciones de invierno.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s37",
+   "text": "Randy Gardner tenía diecisiete años y quería destacar en la feria de ciencias de su ciudad. Su idea: batir el récord de tiempo sin dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s38",
+   "text": "Dos compañeros de colegio, Bruce McAllister y Joe Marciano, se turnaban para vigilarlo, medir sus reflejos y evitar que se durmiera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s39",
+   "text": "Más tarde se sumó un investigador del sueño de la Universidad de Stanford, William Dement. Su salud la controlaba un médico de la Marina.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s40",
+   "text": "Al tercer día, Randy contó que tenía náuseas y le costaba recordar cosas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s41",
+   "text": "Con el paso de los días, quienes lo observaban describieron cambios de humor, problemas para concentrarse y para la memoria de corto plazo, paranoia y alucinaciones.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s42",
+   "text": "Alucinaciones. Ver cosas que no están. ¿Cómo puede un cerebro sano llegar a eso con solo dejar de dormir?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s43",
+   "text": "Para entenderlo, hay que hacerse la pregunta al revés. No qué te pasa sin dormir, sino qué hace tu cerebro cuando duermes.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s44",
+   "text": "Lo que pasa mientras duermes.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s45",
+   "text": "Tu cerebro trabaja mucho, y su actividad deja restos, como cualquier fábrica. Durante el día, esos restos se van acumulando entre las neuronas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s46",
+   "text": "En dos mil trece, un equipo publicó en la revista Science un experimento con ratones. Querían ver cómo se limpiaba el cerebro de día y de noche.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s47",
+   "text": "Descubrieron que durante el sueño, el espacio entre las células del cerebro aumentaba un sesenta por ciento. Más espacio para que circule el líquido que limpia.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s48",
+   "text": "Y una proteína llamada beta amiloide, asociada al alzhéimer, se eliminaba el doble de rápido en los ratones dormidos que en los despiertos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s49",
+   "text": "Ojo: eso se midió en ratones, y no significa que una mala noche cause una enfermedad. Pero muestra que dormir no es apagarse. Es mantenimiento.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s50",
+   "text": "Además, mientras duermes, tu cerebro ordena lo que viviste en el día. Por eso, después de una noche en vela, aprender y recordar se vuelve tan difícil.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s51",
+   "text": "Volvamos con Randy. Días cuatro, cinco, seis. La casa está llena de gente que quiere ver si lo logra.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s52",
+   "text": "Para mantenerse despierto, salían a caminar, jugaban al básquet, hacían cualquier cosa menos quedarse quietos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s53",
+   "text": "Y aquí aparece un detalle curioso. Al décimo día, según Dement, Randy le ganó jugando al pinball.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s54",
+   "text": "¿Cómo puede ser? Parte de la explicación: en tareas cortas y emocionantes, el cerebro puede reunir fuerzas por un rato. Lo difícil es sostener la atención.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s55",
+   "text": "Lo mostró el día once. En una prueba de cálculo, se detuvo a mitad de camino. Le preguntaron por qué. Respondió que había olvidado qué estaba haciendo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s56",
+   "text": "Él mismo lo recordó décadas después: el día once tenía la paciencia muy corta.",
+   "voz": "hombre",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s57",
+   "text": "Ocho de enero de mil novecientos sesenta y cuatro. El récord.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s58",
+   "text": "Randy Gardner estuvo despierto once días y veinticinco minutos. En total, doscientas sesenta y cuatro horas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s59",
+   "text": "¿Y después? Durmió catorce horas y cuarenta y seis minutos seguidas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s60",
+   "text": "En ese momento pareció recuperarse muy rápido. Volvió al colegio y siguió con su vida. Por eso su caso se citó durante años como prueba de que no pasaba nada.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s61",
+   "text": "Pero, ¿de verdad no pasó nada? Guarda esa pregunta. Vamos a volver a ella.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s62",
+   "text": "Lo que sí cambió fue el mundo de los récords. En los años noventa, Guinness dejó de aceptar intentos de pasar más tiempo sin dormir, por el daño que pueden causar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s63",
+   "text": "¿Y si alguien siguiera mucho más? ¿Se puede morir por no dormir? Para eso hay que mirar experimentos con animales.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s64",
+   "text": "En la Universidad de Chicago, el equipo de Allan Rechtschaffen impidió dormir por completo a un grupo de ratas, de forma continua.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s65",
+   "text": "Todas murieron, o tuvieron que ser sacrificadas cuando la muerte parecía inminente, en un plazo de entre once y treinta y dos días.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s66",
+   "text": "Antes, se veían debilitadas, con heridas en la cola y las patas, y perdían peso aunque comían cada vez más.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s67",
+   "text": "Su gasto de energía llegó a más del doble de lo normal. Lo más extraño: no se encontró una causa anatómica clara de la muerte.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s68",
+   "text": "Una rata no es una persona. Pero el mensaje es claro: dormir no es opcional. Es tan básico como comer.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s69",
+   "text": "Y hay un caso humano todavía más inquietante.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s70",
+   "text": "Se llama insomnio familiar fatal. Es una enfermedad hereditaria rarísima, causada por una mutación en un gen llamado PRNP.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s71",
+   "text": "Pertenece al grupo de las enfermedades por priones, y daña sobre todo el tálamo, una zona del cerebro clave para regular el sueño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s72",
+   "text": "Fue descrita en mil novecientos ochenta y seis por el médico Elio Lugaresi y su equipo, en Bolonia, Italia. Los síntomas suelen empezar en la adultez, alrededor de los cincuenta años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s73",
+   "text": "Se conocen unas setenta familias en el mundo que portan el gen. En ellas, el cuerpo pierde progresivamente la capacidad de dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s74",
+   "text": "Es un recordatorio muy duro de algo que solemos olvidar: dormir es una función vital, como respirar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s75",
+   "text": "Ahora, el giro. Porque casi nadie se queda once días sin dormir. El verdadero problema es otro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s76",
+   "text": "¿Qué pasa si duermes, pero poco? Seis horas por noche. Durante semanas. Como hace muchísima gente.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s77",
+   "text": "Un estudio de dos mil tres, publicado en la revista Sleep, lo probó con cuarenta y ocho adultos sanos, de entre veintiuno y treinta y ocho años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s78",
+   "text": "Durante catorce días, unos tuvieron cuatro horas en la cama, otros seis y otros ocho. Y un grupo más pasó tres noches enteras sin dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s79",
+   "text": "El resultado: el grupo de seis horas terminó con fallas de atención y memoria equivalentes a hasta dos noches completas sin dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s80",
+   "text": "Y aquí viene lo inquietante: casi no se daban cuenta. Su sensación de sueño apenas subía, mientras su rendimiento seguía cayendo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s81",
+   "text": "Es decir, después de unos días durmiendo poco, te acostumbras a sentirte así. Y crees que estás bien, aunque las pruebas digan lo contrario.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s82",
+   "text": "¿Y cuánta gente vive así? En Estados Unidos, el CDC calculó en dos mil dieciséis que más de un tercio de los adultos no duerme lo suficiente.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s83",
+   "text": "Las asociaciones de medicina del sueño recomiendan que los adultos de dieciocho a sesenta años duerman al menos siete horas cada noche.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s84",
+   "text": "Entonces, si dormir es tan importante, ¿por qué la evolución no inventó animales que no duerman? Algunos lo intentaron… a su manera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s85",
+   "text": "Los delfines tienen que subir a respirar. Si se durmieran por completo, podrían ahogarse.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s86",
+   "text": "Su solución: dormir con medio cerebro. Una mitad descansa mientras la otra sigue despierta, y el ojo conectado a esa mitad queda abierto.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s87",
+   "text": "Y luego están las fragatas, unas aves marinas que hacen vuelos sin escalas de hasta diez días y tres mil kilómetros.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s88",
+   "text": "En tierra duermen más de doce horas por día. En pleno vuelo, apenas cuarenta y dos minutos en promedio, a veces con un hemisferio y a veces con los dos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s89",
+   "text": "Fíjate en el detalle: ni siquiera estos animales dejan de dormir. Encuentran la forma de dormir igual.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s90",
+   "text": "¿Te acuerdas de la pregunta que dejamos pendiente? ¿De verdad a Randy no le pasó nada?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s91",
+   "text": "Décadas después, Randy Gardner contó que alrededor de dos mil siete empezó a sufrir un insomnio serio.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s92",
+   "text": "Él mismo lo relacionó con su experimento de joven, y hasta lo llamó, medio en broma, un castigo kármico.",
+   "voz": "hombre",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s93",
+   "text": "No se puede probar que una cosa causó la otra. Pero es un final que nadie esperaba para el chico que venció al sueño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s94",
+   "text": "Entonces, volvamos al principio. ¿Y si dejaras de dormir?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s95",
+   "text": "En un día manejarías casi como alguien que bebió. En dos, tendrías más hambre y menos defensas. En unos días, alucinaciones. Y durmiendo poco, ni lo notarías.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s96",
+   "text": "Así que esta noche, cuando pienses en quedarte un capítulo más, acuérdate: dormir no es tiempo perdido. Es cuando tu cerebro se arregla.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s97",
+   "text": "Ahora te pregunto: ¿cuántas horas dormiste anoche? Te leo en los comentarios.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s98",
+   "text": "Esto fue ¿Y si…? Preguntas que te hacen pensar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "voz-principal-ysi",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/L003/voz/s01.wav",
+   "dur": 2.22,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si dejaras de dormir esto le pasa a tu cerebro"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "si",
+     "t0": 0.151,
+     "t1": 0.226
+    },
+    {
+     "w": "dejaras",
+     "t0": 0.226,
+     "t1": 0.547
+    },
+    {
+     "w": "de",
+     "t0": 0.547,
+     "t1": 0.623
+    },
+    {
+     "w": "dormir?",
+     "t0": 0.623,
+     "t1": 0.792
+    },
+    {
+     "w": "Esto",
+     "t0": 1.151,
+     "t1": 1.302
+    },
+    {
+     "w": "le",
+     "t0": 1.302,
+     "t1": 1.396
+    },
+    {
+     "w": "pasa",
+     "t0": 1.396,
+     "t1": 1.585
+    },
+    {
+     "w": "a",
+     "t0": 1.585,
+     "t1": 1.679
+    },
+    {
+     "w": "tu",
+     "t0": 1.679,
+     "t1": 1.717
+    },
+    {
+     "w": "cerebro.",
+     "t0": 1.717,
+     "t1": 2.094
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/L003/voz/s02.wav",
+   "dur": 5.57,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.884,
+    "tomas": 1,
+    "oido": "imagina que esta noche decides no dormir ni una siesta ni un parpa de olargo solo seguir despierto a ver que pasa"
+   },
+   "palabras": [
+    {
+     "w": "Imagina",
+     "t0": 0,
+     "t1": 0.377
+    },
+    {
+     "w": "que",
+     "t0": 0.377,
+     "t1": 0.472
+    },
+    {
+     "w": "esta",
+     "t0": 0.472,
+     "t1": 0.623
+    },
+    {
+     "w": "noche",
+     "t0": 0.623,
+     "t1": 0.811
+    },
+    {
+     "w": "decides",
+     "t0": 0.811,
+     "t1": 1.189
+    },
+    {
+     "w": "no",
+     "t0": 1.189,
+     "t1": 1.453
+    },
+    {
+     "w": "dormir.",
+     "t0": 1.453,
+     "t1": 1.698
+    },
+    {
+     "w": "Ni",
+     "t0": 2.075,
+     "t1": 2.189
+    },
+    {
+     "w": "una",
+     "t0": 2.189,
+     "t1": 2.302
+    },
+    {
+     "w": "siesta,",
+     "t0": 2.302,
+     "t1": 2.698
+    },
+    {
+     "w": "ni",
+     "t0": 2.774,
+     "t1": 2.868
+    },
+    {
+     "w": "un",
+     "t0": 2.868,
+     "t1": 2.962
+    },
+    {
+     "w": "parpadeo",
+     "t0": 2.962,
+     "t1": 3.406
+    },
+    {
+     "w": "largo.",
+     "t0": 3.406,
+     "t1": 3.849
+    },
+    {
+     "w": "Solo",
+     "t0": 3.849,
+     "t1": 4.0
+    },
+    {
+     "w": "seguir",
+     "t0": 4.0,
+     "t1": 4.264
+    },
+    {
+     "w": "despierto,",
+     "t0": 4.264,
+     "t1": 4.792
+    },
+    {
+     "w": "a",
+     "t0": 4.792,
+     "t1": 4.981
+    },
+    {
+     "w": "ver",
+     "t0": 4.981,
+     "t1": 5.094
+    },
+    {
+     "w": "qué",
+     "t0": 5.094,
+     "t1": 5.208
+    },
+    {
+     "w": "pasa.",
+     "t0": 5.208,
+     "t1": 5.453
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/L003/voz/s03.wav",
+   "dur": 4.79,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "suena facil mucha gente ya paso una noche en vela por un examen o una fiesta pero y si no pararas"
+   },
+   "palabras": [
+    {
+     "w": "Suena",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "fácil.",
+     "t0": 0.264,
+     "t1": 0.491
+    },
+    {
+     "w": "Mucha",
+     "t0": 0.925,
+     "t1": 1.189
+    },
+    {
+     "w": "gente",
+     "t0": 1.189,
+     "t1": 1.34
+    },
+    {
+     "w": "ya",
+     "t0": 1.34,
+     "t1": 1.528
+    },
+    {
+     "w": "pasó",
+     "t0": 1.528,
+     "t1": 1.736
+    },
+    {
+     "w": "una",
+     "t0": 1.736,
+     "t1": 1.906
+    },
+    {
+     "w": "noche",
+     "t0": 1.906,
+     "t1": 2.094
+    },
+    {
+     "w": "en",
+     "t0": 2.094,
+     "t1": 2.208
+    },
+    {
+     "w": "vela",
+     "t0": 2.208,
+     "t1": 2.434
+    },
+    {
+     "w": "por",
+     "t0": 2.434,
+     "t1": 2.547
+    },
+    {
+     "w": "un",
+     "t0": 2.547,
+     "t1": 2.66
+    },
+    {
+     "w": "examen",
+     "t0": 2.66,
+     "t1": 3.019
+    },
+    {
+     "w": "o",
+     "t0": 3.019,
+     "t1": 3.075
+    },
+    {
+     "w": "una",
+     "t0": 3.075,
+     "t1": 3.208
+    },
+    {
+     "w": "fiesta.",
+     "t0": 3.208,
+     "t1": 3.509
+    },
+    {
+     "w": "Pero,",
+     "t0": 3.774,
+     "t1": 3.906
+    },
+    {
+     "w": "¿y",
+     "t0": 4.075,
+     "t1": 4.132
+    },
+    {
+     "w": "si",
+     "t0": 4.132,
+     "t1": 4.226
+    },
+    {
+     "w": "no",
+     "t0": 4.226,
+     "t1": 4.302
+    },
+    {
+     "w": "pararas?",
+     "t0": 4.302,
+     "t1": 4.66
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/L003/voz/s04.wav",
+   "dur": 4.49,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.971,
+    "tomas": 1,
+    "oido": "cuanto aguanta un ser humano sin dormir y que le pasa hora por hora a su cerebro y"
+   },
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.302
+    },
+    {
+     "w": "aguanta",
+     "t0": 0.302,
+     "t1": 0.604
+    },
+    {
+     "w": "un",
+     "t0": 0.604,
+     "t1": 0.717
+    },
+    {
+     "w": "ser",
+     "t0": 0.717,
+     "t1": 0.849
+    },
+    {
+     "w": "humano",
+     "t0": 0.849,
+     "t1": 1.094
+    },
+    {
+     "w": "sin",
+     "t0": 1.094,
+     "t1": 1.245
+    },
+    {
+     "w": "dormir?",
+     "t0": 1.245,
+     "t1": 1.528
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.849,
+     "t1": 1.906
+    },
+    {
+     "w": "qué",
+     "t0": 1.906,
+     "t1": 2.0
+    },
+    {
+     "w": "le",
+     "t0": 2.0,
+     "t1": 2.094
+    },
+    {
+     "w": "pasa,",
+     "t0": 2.094,
+     "t1": 2.321
+    },
+    {
+     "w": "hora",
+     "t0": 2.453,
+     "t1": 2.566
+    },
+    {
+     "w": "por",
+     "t0": 2.566,
+     "t1": 2.717
+    },
+    {
+     "w": "hora,",
+     "t0": 2.717,
+     "t1": 2.887
+    },
+    {
+     "w": "a",
+     "t0": 2.887,
+     "t1": 3.019
+    },
+    {
+     "w": "su",
+     "t0": 3.019,
+     "t1": 3.113
+    },
+    {
+     "w": "cerebro?",
+     "t0": 3.113,
+     "t1": 3.811
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/L003/voz/s05.wav",
+   "dur": 7.43,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en este video vamos a recorrerlo dia por dia el record de un chico de diecisiete anos lo que dicen los laboratorios y el giro mas inquietante de todos"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "este",
+     "t0": 0.132,
+     "t1": 0.321
+    },
+    {
+     "w": "video",
+     "t0": 0.321,
+     "t1": 0.585
+    },
+    {
+     "w": "vamos",
+     "t0": 0.585,
+     "t1": 0.849
+    },
+    {
+     "w": "a",
+     "t0": 0.849,
+     "t1": 1.019
+    },
+    {
+     "w": "recorrerlo",
+     "t0": 1.019,
+     "t1": 1.491
+    },
+    {
+     "w": "día",
+     "t0": 1.491,
+     "t1": 1.717
+    },
+    {
+     "w": "por",
+     "t0": 1.717,
+     "t1": 1.925
+    },
+    {
+     "w": "día:",
+     "t0": 1.925,
+     "t1": 2.151
+    },
+    {
+     "w": "el",
+     "t0": 2.528,
+     "t1": 2.623
+    },
+    {
+     "w": "récord",
+     "t0": 2.623,
+     "t1": 2.981
+    },
+    {
+     "w": "de",
+     "t0": 2.981,
+     "t1": 3.094
+    },
+    {
+     "w": "un",
+     "t0": 3.094,
+     "t1": 3.189
+    },
+    {
+     "w": "chico",
+     "t0": 3.189,
+     "t1": 3.434
+    },
+    {
+     "w": "de",
+     "t0": 3.434,
+     "t1": 3.528
+    },
+    {
+     "w": "diecisiete",
+     "t0": 3.528,
+     "t1": 3.962
+    },
+    {
+     "w": "años,",
+     "t0": 3.962,
+     "t1": 4.377
+    },
+    {
+     "w": "lo",
+     "t0": 4.717,
+     "t1": 4.792
+    },
+    {
+     "w": "que",
+     "t0": 4.792,
+     "t1": 4.887
+    },
+    {
+     "w": "dicen",
+     "t0": 4.887,
+     "t1": 5.094
+    },
+    {
+     "w": "los",
+     "t0": 5.094,
+     "t1": 5.283
+    },
+    {
+     "w": "laboratorios,",
+     "t0": 5.283,
+     "t1": 5.962
+    },
+    {
+     "w": "y",
+     "t0": 5.962,
+     "t1": 6.094
+    },
+    {
+     "w": "el",
+     "t0": 6.094,
+     "t1": 6.189
+    },
+    {
+     "w": "giro",
+     "t0": 6.189,
+     "t1": 6.396
+    },
+    {
+     "w": "más",
+     "t0": 6.396,
+     "t1": 6.528
+    },
+    {
+     "w": "inquietante",
+     "t0": 6.528,
+     "t1": 7.0
+    },
+    {
+     "w": "de",
+     "t0": 7.0,
+     "t1": 7.113
+    },
+    {
+     "w": "todos.",
+     "t0": 7.113,
+     "t1": 7.302
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/L003/voz/s06.wav",
+   "dur": 4.71,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero antes una advertencia esto no es un desafio para intentar en casa en un momento vas a entender por que"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "antes,",
+     "t0": 0.132,
+     "t1": 0.377
+    },
+    {
+     "w": "una",
+     "t0": 0.623,
+     "t1": 0.736
+    },
+    {
+     "w": "advertencia:",
+     "t0": 0.736,
+     "t1": 1.302
+    },
+    {
+     "w": "esto",
+     "t0": 1.434,
+     "t1": 1.623
+    },
+    {
+     "w": "no",
+     "t0": 1.623,
+     "t1": 1.774
+    },
+    {
+     "w": "es",
+     "t0": 1.774,
+     "t1": 1.887
+    },
+    {
+     "w": "un",
+     "t0": 1.887,
+     "t1": 1.962
+    },
+    {
+     "w": "desafío",
+     "t0": 1.962,
+     "t1": 2.321
+    },
+    {
+     "w": "para",
+     "t0": 2.321,
+     "t1": 2.453
+    },
+    {
+     "w": "intentar",
+     "t0": 2.453,
+     "t1": 2.698
+    },
+    {
+     "w": "en",
+     "t0": 2.698,
+     "t1": 2.83
+    },
+    {
+     "w": "casa.",
+     "t0": 2.83,
+     "t1": 3.038
+    },
+    {
+     "w": "En",
+     "t0": 3.415,
+     "t1": 3.509
+    },
+    {
+     "w": "un",
+     "t0": 3.509,
+     "t1": 3.585
+    },
+    {
+     "w": "momento",
+     "t0": 3.585,
+     "t1": 3.811
+    },
+    {
+     "w": "vas",
+     "t0": 3.811,
+     "t1": 3.981
+    },
+    {
+     "w": "a",
+     "t0": 3.981,
+     "t1": 4.113
+    },
+    {
+     "w": "entender",
+     "t0": 4.113,
+     "t1": 4.264
+    },
+    {
+     "w": "por",
+     "t0": 4.264,
+     "t1": 4.472
+    },
+    {
+     "w": "qué.",
+     "t0": 4.472,
+     "t1": 4.604
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/L003/voz/s07.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "empecemos hora cero te despiertas a las siete de la manana como cualquier dia"
+   },
+   "palabras": [
+    {
+     "w": "Empecemos.",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "Hora",
+     "t0": 0.547,
+     "t1": 0.679
+    },
+    {
+     "w": "cero:",
+     "t0": 0.679,
+     "t1": 0.906
+    },
+    {
+     "w": "te",
+     "t0": 1.0,
+     "t1": 1.038
+    },
+    {
+     "w": "despiertas",
+     "t0": 1.038,
+     "t1": 1.453
+    },
+    {
+     "w": "a",
+     "t0": 1.453,
+     "t1": 1.547
+    },
+    {
+     "w": "las",
+     "t0": 1.547,
+     "t1": 1.623
+    },
+    {
+     "w": "siete",
+     "t0": 1.623,
+     "t1": 1.755
+    },
+    {
+     "w": "de",
+     "t0": 1.755,
+     "t1": 1.906
+    },
+    {
+     "w": "la",
+     "t0": 1.906,
+     "t1": 1.981
+    },
+    {
+     "w": "mañana,",
+     "t0": 1.981,
+     "t1": 2.208
+    },
+    {
+     "w": "como",
+     "t0": 2.208,
+     "t1": 2.434
+    },
+    {
+     "w": "cualquier",
+     "t0": 2.434,
+     "t1": 2.679
+    },
+    {
+     "w": "día.",
+     "t0": 2.679,
+     "t1": 2.887
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/L003/voz/s08.wav",
+   "dur": 4.89,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "durante el dia no notas nada varro tabajas estudias comes tu cuerpo funciona en piloto automatico"
+   },
+   "palabras": [
+    {
+     "w": "Durante",
+     "t0": 0,
+     "t1": 0.245
+    },
+    {
+     "w": "el",
+     "t0": 0.245,
+     "t1": 0.34
+    },
+    {
+     "w": "día",
+     "t0": 0.34,
+     "t1": 0.528
+    },
+    {
+     "w": "no",
+     "t0": 0.528,
+     "t1": 0.774
+    },
+    {
+     "w": "notas",
+     "t0": 0.774,
+     "t1": 1.019
+    },
+    {
+     "w": "nada",
+     "t0": 1.019,
+     "t1": 1.132
+    },
+    {
+     "w": "raro.",
+     "t0": 1.132,
+     "t1": 1.67
+    },
+    {
+     "w": "Trabajas,",
+     "t0": 1.67,
+     "t1": 2.208
+    },
+    {
+     "w": "estudias,",
+     "t0": 2.208,
+     "t1": 2.623
+    },
+    {
+     "w": "comes.",
+     "t0": 2.717,
+     "t1": 3.057
+    },
+    {
+     "w": "Tu",
+     "t0": 3.264,
+     "t1": 3.34
+    },
+    {
+     "w": "cuerpo",
+     "t0": 3.34,
+     "t1": 3.566
+    },
+    {
+     "w": "funciona",
+     "t0": 3.566,
+     "t1": 3.925
+    },
+    {
+     "w": "en",
+     "t0": 3.925,
+     "t1": 4.075
+    },
+    {
+     "w": "piloto",
+     "t0": 4.075,
+     "t1": 4.302
+    },
+    {
+     "w": "automático.",
+     "t0": 4.302,
+     "t1": 4.774
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/L003/voz/s09.wav",
+   "dur": 5.93,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo que si va pasando en silencio es que la presion por dormir se acumula hora tras hora como una mochila que pesa cada vez mas"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "que",
+     "t0": 0.17,
+     "t1": 0.283
+    },
+    {
+     "w": "sí",
+     "t0": 0.283,
+     "t1": 0.415
+    },
+    {
+     "w": "va",
+     "t0": 0.415,
+     "t1": 0.509
+    },
+    {
+     "w": "pasando,",
+     "t0": 0.509,
+     "t1": 0.83
+    },
+    {
+     "w": "en",
+     "t0": 0.83,
+     "t1": 1.113
+    },
+    {
+     "w": "silencio,",
+     "t0": 1.113,
+     "t1": 1.566
+    },
+    {
+     "w": "es",
+     "t0": 1.566,
+     "t1": 1.774
+    },
+    {
+     "w": "que",
+     "t0": 1.774,
+     "t1": 1.868
+    },
+    {
+     "w": "la",
+     "t0": 1.868,
+     "t1": 1.943
+    },
+    {
+     "w": "presión",
+     "t0": 1.943,
+     "t1": 2.283
+    },
+    {
+     "w": "por",
+     "t0": 2.283,
+     "t1": 2.434
+    },
+    {
+     "w": "dormir",
+     "t0": 2.434,
+     "t1": 2.717
+    },
+    {
+     "w": "se",
+     "t0": 2.717,
+     "t1": 2.925
+    },
+    {
+     "w": "acumula,",
+     "t0": 2.925,
+     "t1": 3.434
+    },
+    {
+     "w": "hora",
+     "t0": 3.566,
+     "t1": 3.679
+    },
+    {
+     "w": "tras",
+     "t0": 3.679,
+     "t1": 3.868
+    },
+    {
+     "w": "hora,",
+     "t0": 3.868,
+     "t1": 4.132
+    },
+    {
+     "w": "como",
+     "t0": 4.226,
+     "t1": 4.358
+    },
+    {
+     "w": "una",
+     "t0": 4.358,
+     "t1": 4.491
+    },
+    {
+     "w": "mochila",
+     "t0": 4.491,
+     "t1": 4.887
+    },
+    {
+     "w": "que",
+     "t0": 4.887,
+     "t1": 5.019
+    },
+    {
+     "w": "pesa",
+     "t0": 5.019,
+     "t1": 5.321
+    },
+    {
+     "w": "cada",
+     "t0": 5.321,
+     "t1": 5.434
+    },
+    {
+     "w": "vez",
+     "t0": 5.434,
+     "t1": 5.642
+    },
+    {
+     "w": "más.",
+     "t0": 5.642,
+     "t1": 5.811
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/L003/voz/s10.wav",
+   "dur": 4.97,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 3,
+    "oido": "llega la media noche diecisiete horas despierto estas bien para manejar la ciencia tiene una respuesta incomoda"
+   },
+   "palabras": [
+    {
+     "w": "Llega",
+     "t0": 0,
+     "t1": 0.302
+    },
+    {
+     "w": "la",
+     "t0": 0.302,
+     "t1": 0.377
+    },
+    {
+     "w": "medianoche.",
+     "t0": 0.377,
+     "t1": 1.075
+    },
+    {
+     "w": "Diecisiete",
+     "t0": 1.075,
+     "t1": 1.453
+    },
+    {
+     "w": "horas",
+     "t0": 1.453,
+     "t1": 1.623
+    },
+    {
+     "w": "despierto.",
+     "t0": 1.623,
+     "t1": 2.094
+    },
+    {
+     "w": "¿Estás",
+     "t0": 2.264,
+     "t1": 2.472
+    },
+    {
+     "w": "bien",
+     "t0": 2.472,
+     "t1": 2.566
+    },
+    {
+     "w": "para",
+     "t0": 2.566,
+     "t1": 2.717
+    },
+    {
+     "w": "manejar?",
+     "t0": 2.717,
+     "t1": 3.075
+    },
+    {
+     "w": "La",
+     "t0": 3.34,
+     "t1": 3.491
+    },
+    {
+     "w": "ciencia",
+     "t0": 3.491,
+     "t1": 3.717
+    },
+    {
+     "w": "tiene",
+     "t0": 3.717,
+     "t1": 3.925
+    },
+    {
+     "w": "una",
+     "t0": 3.925,
+     "t1": 4.038
+    },
+    {
+     "w": "respuesta",
+     "t0": 4.038,
+     "t1": 4.283
+    },
+    {
+     "w": "incómoda.",
+     "t0": 4.283,
+     "t1": 4.849
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/L003/voz/s11.wav",
+   "dur": 1.02,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el experimento del alcohol"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "experimento",
+     "t0": 0.132,
+     "t1": 0.604
+    },
+    {
+     "w": "del",
+     "t0": 0.604,
+     "t1": 0.679
+    },
+    {
+     "w": "alcohol.",
+     "t0": 0.679,
+     "t1": 0.906
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/L003/voz/s12.wav",
+   "dur": 6.36,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en australia unos investigadores reunieron a treinta y nueve voluntarios treinta trabajaban en el transporte y nueve en el ejercito"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "Australia,",
+     "t0": 0.17,
+     "t1": 0.566
+    },
+    {
+     "w": "unos",
+     "t0": 0.943,
+     "t1": 1.075
+    },
+    {
+     "w": "investigadores",
+     "t0": 1.075,
+     "t1": 1.736
+    },
+    {
+     "w": "reunieron",
+     "t0": 1.736,
+     "t1": 2.245
+    },
+    {
+     "w": "a",
+     "t0": 2.245,
+     "t1": 2.34
+    },
+    {
+     "w": "treinta",
+     "t0": 2.34,
+     "t1": 2.465
+    },
+    {
+     "w": "y",
+     "t0": 2.465,
+     "t1": 2.591
+    },
+    {
+     "w": "nueve",
+     "t0": 2.591,
+     "t1": 2.717
+    },
+    {
+     "w": "voluntarios:",
+     "t0": 2.717,
+     "t1": 3.396
+    },
+    {
+     "w": "treinta",
+     "t0": 3.698,
+     "t1": 3.962
+    },
+    {
+     "w": "trabajaban",
+     "t0": 3.962,
+     "t1": 4.528
+    },
+    {
+     "w": "en",
+     "t0": 4.528,
+     "t1": 4.623
+    },
+    {
+     "w": "el",
+     "t0": 4.623,
+     "t1": 4.717
+    },
+    {
+     "w": "transporte",
+     "t0": 4.717,
+     "t1": 5.302
+    },
+    {
+     "w": "y",
+     "t0": 5.302,
+     "t1": 5.453
+    },
+    {
+     "w": "nueve",
+     "t0": 5.453,
+     "t1": 5.698
+    },
+    {
+     "w": "en",
+     "t0": 5.698,
+     "t1": 5.792
+    },
+    {
+     "w": "el",
+     "t0": 5.792,
+     "t1": 5.868
+    },
+    {
+     "w": "ejército.",
+     "t0": 5.868,
+     "t1": 6.245
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/L003/voz/s13.wav",
+   "dur": 6.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.952,
+    "tomas": 1,
+    "oido": "los mantuvieron despiertos durante veintiocho horas y las tomaron pruebas de reflejos y atencion en otra sesion los hicieron beber alcohol"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "mantuvieron",
+     "t0": 0.17,
+     "t1": 0.585
+    },
+    {
+     "w": "despiertos",
+     "t0": 0.585,
+     "t1": 1.132
+    },
+    {
+     "w": "durante",
+     "t0": 1.132,
+     "t1": 1.264
+    },
+    {
+     "w": "veintiocho",
+     "t0": 1.264,
+     "t1": 1.698
+    },
+    {
+     "w": "horas,",
+     "t0": 1.698,
+     "t1": 2.038
+    },
+    {
+     "w": "y",
+     "t0": 2.038,
+     "t1": 2.472
+    },
+    {
+     "w": "les",
+     "t0": 2.472,
+     "t1": 2.547
+    },
+    {
+     "w": "tomaron",
+     "t0": 2.547,
+     "t1": 2.83
+    },
+    {
+     "w": "pruebas",
+     "t0": 2.83,
+     "t1": 3.189
+    },
+    {
+     "w": "de",
+     "t0": 3.189,
+     "t1": 3.283
+    },
+    {
+     "w": "reflejos",
+     "t0": 3.283,
+     "t1": 3.679
+    },
+    {
+     "w": "y",
+     "t0": 3.679,
+     "t1": 3.792
+    },
+    {
+     "w": "atención.",
+     "t0": 3.792,
+     "t1": 4.057
+    },
+    {
+     "w": "En",
+     "t0": 4.472,
+     "t1": 4.585
+    },
+    {
+     "w": "otra",
+     "t0": 4.585,
+     "t1": 4.736
+    },
+    {
+     "w": "sesión,",
+     "t0": 4.736,
+     "t1": 5.17
+    },
+    {
+     "w": "los",
+     "t0": 5.34,
+     "t1": 5.509
+    },
+    {
+     "w": "hicieron",
+     "t0": 5.509,
+     "t1": 5.792
+    },
+    {
+     "w": "beber",
+     "t0": 5.792,
+     "t1": 5.962
+    },
+    {
+     "w": "alcohol.",
+     "t0": 5.962,
+     "t1": 6.302
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "file": "media/L003/voz/s14.wav",
+   "dur": 7.92,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "el resultado entre las diecisiete y diecinueve horas sin dormir algunas pruebas salieron igual o peor que con alcohol en sangre de cero cinco por ciento"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "resultado:",
+     "t0": 0.189,
+     "t1": 0.472
+    },
+    {
+     "w": "entre",
+     "t0": 0.906,
+     "t1": 1.151
+    },
+    {
+     "w": "las",
+     "t0": 1.151,
+     "t1": 1.321
+    },
+    {
+     "w": "diecisiete",
+     "t0": 1.321,
+     "t1": 1.755
+    },
+    {
+     "w": "y",
+     "t0": 1.755,
+     "t1": 2.0
+    },
+    {
+     "w": "diecinueve",
+     "t0": 2.0,
+     "t1": 2.396
+    },
+    {
+     "w": "horas",
+     "t0": 2.396,
+     "t1": 2.679
+    },
+    {
+     "w": "sin",
+     "t0": 2.679,
+     "t1": 2.887
+    },
+    {
+     "w": "dormir,",
+     "t0": 2.887,
+     "t1": 3.132
+    },
+    {
+     "w": "algunas",
+     "t0": 3.509,
+     "t1": 3.736
+    },
+    {
+     "w": "pruebas",
+     "t0": 3.736,
+     "t1": 4.17
+    },
+    {
+     "w": "salieron",
+     "t0": 4.17,
+     "t1": 4.453
+    },
+    {
+     "w": "igual",
+     "t0": 4.453,
+     "t1": 4.623
+    },
+    {
+     "w": "o",
+     "t0": 4.623,
+     "t1": 4.774
+    },
+    {
+     "w": "peor",
+     "t0": 4.774,
+     "t1": 5.019
+    },
+    {
+     "w": "que",
+     "t0": 5.019,
+     "t1": 5.132
+    },
+    {
+     "w": "con",
+     "t0": 5.132,
+     "t1": 5.283
+    },
+    {
+     "w": "alcohol",
+     "t0": 5.283,
+     "t1": 5.528
+    },
+    {
+     "w": "en",
+     "t0": 5.528,
+     "t1": 5.717
+    },
+    {
+     "w": "sangre",
+     "t0": 5.717,
+     "t1": 5.981
+    },
+    {
+     "w": "de",
+     "t0": 5.981,
+     "t1": 6.132
+    },
+    {
+     "w": "cero",
+     "t0": 6.132,
+     "t1": 6.34
+    },
+    {
+     "w": "coma",
+     "t0": 6.34,
+     "t1": 6.34
+    },
+    {
+     "w": "cero",
+     "t0": 6.34,
+     "t1": 6.34
+    },
+    {
+     "w": "cinco",
+     "t0": 6.34,
+     "t1": 6.824
+    },
+    {
+     "w": "por",
+     "t0": 6.824,
+     "t1": 7.308
+    },
+    {
+     "w": "ciento.",
+     "t0": 7.308,
+     "t1": 7.792
+    }
+   ]
+  },
+  {
+   "name": "s15",
+   "file": "media/L003/voz/s15.wav",
+   "dur": 6.38,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.98,
+    "tomas": 1,
+    "oido": "en muchos paises ese es justamente el limite legal para manejar y con mas horas despiertos llegaron al equivalente de cero uno por ciento"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "muchos",
+     "t0": 0.151,
+     "t1": 0.302
+    },
+    {
+     "w": "países,",
+     "t0": 0.302,
+     "t1": 0.717
+    },
+    {
+     "w": "ese",
+     "t0": 0.887,
+     "t1": 1.019
+    },
+    {
+     "w": "es",
+     "t0": 1.019,
+     "t1": 1.245
+    },
+    {
+     "w": "justamente",
+     "t0": 1.245,
+     "t1": 1.509
+    },
+    {
+     "w": "el",
+     "t0": 1.509,
+     "t1": 1.849
+    },
+    {
+     "w": "límite",
+     "t0": 1.849,
+     "t1": 2.094
+    },
+    {
+     "w": "legal",
+     "t0": 2.094,
+     "t1": 2.283
+    },
+    {
+     "w": "para",
+     "t0": 2.283,
+     "t1": 2.453
+    },
+    {
+     "w": "manejar.",
+     "t0": 2.453,
+     "t1": 2.849
+    },
+    {
+     "w": "Y",
+     "t0": 3.094,
+     "t1": 3.151
+    },
+    {
+     "w": "con",
+     "t0": 3.151,
+     "t1": 3.264
+    },
+    {
+     "w": "más",
+     "t0": 3.264,
+     "t1": 3.396
+    },
+    {
+     "w": "horas",
+     "t0": 3.396,
+     "t1": 3.528
+    },
+    {
+     "w": "despiertos,",
+     "t0": 3.528,
+     "t1": 4.113
+    },
+    {
+     "w": "llegaron",
+     "t0": 4.113,
+     "t1": 4.453
+    },
+    {
+     "w": "al",
+     "t0": 4.453,
+     "t1": 4.566
+    },
+    {
+     "w": "equivalente",
+     "t0": 4.566,
+     "t1": 5.0
+    },
+    {
+     "w": "de",
+     "t0": 5.0,
+     "t1": 5.113
+    },
+    {
+     "w": "cero",
+     "t0": 5.113,
+     "t1": 5.302
+    },
+    {
+     "w": "coma",
+     "t0": 5.302,
+     "t1": 5.302
+    },
+    {
+     "w": "uno",
+     "t0": 5.302,
+     "t1": 5.623
+    },
+    {
+     "w": "por",
+     "t0": 5.623,
+     "t1": 5.943
+    },
+    {
+     "w": "ciento.",
+     "t0": 5.943,
+     "t1": 6.264
+    }
+   ]
+  },
+  {
+   "name": "s16",
+   "file": "media/L003/voz/s16.wav",
+   "dur": 3.74,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en algunas pruebas sus respuestas fueron hasta un cincuenta por ciento mas lentas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "algunas",
+     "t0": 0.151,
+     "t1": 0.358
+    },
+    {
+     "w": "pruebas,",
+     "t0": 0.358,
+     "t1": 0.962
+    },
+    {
+     "w": "sus",
+     "t0": 1.113,
+     "t1": 1.226
+    },
+    {
+     "w": "respuestas",
+     "t0": 1.226,
+     "t1": 1.679
+    },
+    {
+     "w": "fueron",
+     "t0": 1.679,
+     "t1": 1.925
+    },
+    {
+     "w": "hasta",
+     "t0": 1.925,
+     "t1": 2.17
+    },
+    {
+     "w": "un",
+     "t0": 2.17,
+     "t1": 2.264
+    },
+    {
+     "w": "cincuenta",
+     "t0": 2.264,
+     "t1": 2.604
+    },
+    {
+     "w": "por",
+     "t0": 2.604,
+     "t1": 2.755
+    },
+    {
+     "w": "ciento",
+     "t0": 2.755,
+     "t1": 2.906
+    },
+    {
+     "w": "más",
+     "t0": 2.906,
+     "t1": 3.226
+    },
+    {
+     "w": "lentas.",
+     "t0": 3.226,
+     "t1": 3.642
+    }
+   ]
+  },
+  {
+   "name": "s17",
+   "file": "media/L003/voz/s17.wav",
+   "dur": 4.9,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.968,
+    "tomas": 2,
+    "oido": "piensalo nadie te dejaria manejar borracho pero manejar despues de un dia larguisimo parece normal bye"
+   },
+   "palabras": [
+    {
+     "w": "Piénsalo:",
+     "t0": 0,
+     "t1": 0.358
+    },
+    {
+     "w": "nadie",
+     "t0": 0.585,
+     "t1": 0.717
+    },
+    {
+     "w": "te",
+     "t0": 0.717,
+     "t1": 0.868
+    },
+    {
+     "w": "dejaría",
+     "t0": 0.868,
+     "t1": 1.151
+    },
+    {
+     "w": "manejar",
+     "t0": 1.151,
+     "t1": 1.415
+    },
+    {
+     "w": "borracho.",
+     "t0": 1.415,
+     "t1": 1.774
+    },
+    {
+     "w": "Pero",
+     "t0": 1.925,
+     "t1": 2.132
+    },
+    {
+     "w": "manejar",
+     "t0": 2.132,
+     "t1": 2.491
+    },
+    {
+     "w": "después",
+     "t0": 2.491,
+     "t1": 2.717
+    },
+    {
+     "w": "de",
+     "t0": 2.717,
+     "t1": 2.906
+    },
+    {
+     "w": "un",
+     "t0": 2.906,
+     "t1": 3.0
+    },
+    {
+     "w": "día",
+     "t0": 3.0,
+     "t1": 3.094
+    },
+    {
+     "w": "larguísimo",
+     "t0": 3.094,
+     "t1": 3.509
+    },
+    {
+     "w": "parece",
+     "t0": 3.509,
+     "t1": 3.736
+    },
+    {
+     "w": "normal.",
+     "t0": 3.736,
+     "t1": 4.057
+    }
+   ]
+  },
+  {
+   "name": "s18",
+   "file": "media/L003/voz/s18.wav",
+   "dur": 6.65,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.873,
+    "tomas": 2,
+    "oido": "y no es teoria en estados unidos la agencia de seguridad via al estima que en dos mil diecisiete hubo noventa y uno mil choques con conductores onolientos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "no",
+     "t0": 0.17,
+     "t1": 0.245
+    },
+    {
+     "w": "es",
+     "t0": 0.245,
+     "t1": 0.34
+    },
+    {
+     "w": "teoría.",
+     "t0": 0.34,
+     "t1": 0.698
+    },
+    {
+     "w": "En",
+     "t0": 1.038,
+     "t1": 1.151
+    },
+    {
+     "w": "Estados",
+     "t0": 1.151,
+     "t1": 1.377
+    },
+    {
+     "w": "Unidos,",
+     "t0": 1.377,
+     "t1": 1.717
+    },
+    {
+     "w": "la",
+     "t0": 2.057,
+     "t1": 2.17
+    },
+    {
+     "w": "agencia",
+     "t0": 2.17,
+     "t1": 2.396
+    },
+    {
+     "w": "de",
+     "t0": 2.396,
+     "t1": 2.491
+    },
+    {
+     "w": "seguridad",
+     "t0": 2.491,
+     "t1": 2.83
+    },
+    {
+     "w": "vial",
+     "t0": 2.83,
+     "t1": 3.057
+    },
+    {
+     "w": "estima",
+     "t0": 3.057,
+     "t1": 3.358
+    },
+    {
+     "w": "que",
+     "t0": 3.358,
+     "t1": 3.679
+    },
+    {
+     "w": "en",
+     "t0": 3.679,
+     "t1": 3.774
+    },
+    {
+     "w": "dos",
+     "t0": 3.774,
+     "t1": 3.962
+    },
+    {
+     "w": "mil",
+     "t0": 3.962,
+     "t1": 4.151
+    },
+    {
+     "w": "diecisiete",
+     "t0": 4.151,
+     "t1": 4.34
+    },
+    {
+     "w": "hubo",
+     "t0": 4.34,
+     "t1": 4.755
+    },
+    {
+     "w": "noventa",
+     "t0": 4.755,
+     "t1": 4.83
+    },
+    {
+     "w": "y",
+     "t0": 4.83,
+     "t1": 4.906
+    },
+    {
+     "w": "un",
+     "t0": 4.906,
+     "t1": 4.981
+    },
+    {
+     "w": "mil",
+     "t0": 4.981,
+     "t1": 5.34
+    },
+    {
+     "w": "choques",
+     "t0": 5.34,
+     "t1": 5.547
+    },
+    {
+     "w": "con",
+     "t0": 5.547,
+     "t1": 5.717
+    },
+    {
+     "w": "conductores",
+     "t0": 5.717,
+     "t1": 6.094
+    },
+    {
+     "w": "somnolientos.",
+     "t0": 6.094,
+     "t1": 6.528
+    }
+   ]
+  },
+  {
+   "name": "s19",
+   "file": "media/L003/voz/s19.wav",
+   "dur": 6.78,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.864,
+    "tomas": 1,
+    "oido": "esos choques dejaron unas cincuenta cero personas heridas y casi ochocientos mortes y la propia agencia aclara que probablemente es una subestimacion"
+   },
+   "palabras": [
+    {
+     "w": "Esos",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "choques",
+     "t0": 0.264,
+     "t1": 0.547
+    },
+    {
+     "w": "dejaron",
+     "t0": 0.547,
+     "t1": 0.868
+    },
+    {
+     "w": "unas",
+     "t0": 0.868,
+     "t1": 1.038
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.038,
+     "t1": 1.34
+    },
+    {
+     "w": "mil",
+     "t0": 1.34,
+     "t1": 1.623
+    },
+    {
+     "w": "personas",
+     "t0": 1.623,
+     "t1": 1.83
+    },
+    {
+     "w": "heridas",
+     "t0": 1.83,
+     "t1": 2.321
+    },
+    {
+     "w": "y",
+     "t0": 2.321,
+     "t1": 2.434
+    },
+    {
+     "w": "casi",
+     "t0": 2.434,
+     "t1": 2.566
+    },
+    {
+     "w": "ochocientas",
+     "t0": 2.566,
+     "t1": 3.17
+    },
+    {
+     "w": "muertes.",
+     "t0": 3.17,
+     "t1": 3.774
+    },
+    {
+     "w": "Y",
+     "t0": 3.774,
+     "t1": 3.849
+    },
+    {
+     "w": "la",
+     "t0": 3.849,
+     "t1": 3.943
+    },
+    {
+     "w": "propia",
+     "t0": 3.943,
+     "t1": 4.094
+    },
+    {
+     "w": "agencia",
+     "t0": 4.094,
+     "t1": 4.453
+    },
+    {
+     "w": "aclara",
+     "t0": 4.453,
+     "t1": 4.792
+    },
+    {
+     "w": "que",
+     "t0": 4.792,
+     "t1": 5.0
+    },
+    {
+     "w": "probablemente",
+     "t0": 5.0,
+     "t1": 5.679
+    },
+    {
+     "w": "es",
+     "t0": 5.679,
+     "t1": 5.868
+    },
+    {
+     "w": "una",
+     "t0": 5.868,
+     "t1": 5.981
+    },
+    {
+     "w": "subestimación.",
+     "t0": 5.981,
+     "t1": 6.66
+    }
+   ]
+  },
+  {
+   "name": "s20",
+   "file": "media/L003/voz/s20.wav",
+   "dur": 3.46,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "pues vamos a tu noche son las tres de la manana veinte horas despierto"
+   },
+   "palabras": [
+    {
+     "w": "Volvamos",
+     "t0": 0,
+     "t1": 0.302
+    },
+    {
+     "w": "a",
+     "t0": 0.302,
+     "t1": 0.453
+    },
+    {
+     "w": "tu",
+     "t0": 0.453,
+     "t1": 0.528
+    },
+    {
+     "w": "noche.",
+     "t0": 0.528,
+     "t1": 0.774
+    },
+    {
+     "w": "Son",
+     "t0": 1.075,
+     "t1": 1.226
+    },
+    {
+     "w": "las",
+     "t0": 1.226,
+     "t1": 1.377
+    },
+    {
+     "w": "tres",
+     "t0": 1.377,
+     "t1": 1.642
+    },
+    {
+     "w": "de",
+     "t0": 1.642,
+     "t1": 1.755
+    },
+    {
+     "w": "la",
+     "t0": 1.755,
+     "t1": 1.83
+    },
+    {
+     "w": "mañana.",
+     "t0": 1.83,
+     "t1": 2.17
+    },
+    {
+     "w": "Veinte",
+     "t0": 2.415,
+     "t1": 2.623
+    },
+    {
+     "w": "horas",
+     "t0": 2.623,
+     "t1": 2.849
+    },
+    {
+     "w": "despierto.",
+     "t0": 2.849,
+     "t1": 3.34
+    }
+   ]
+  },
+  {
+   "name": "s21",
+   "file": "media/L003/voz/s21.wav",
+   "dur": 4.88,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "tus parpados pesan les una linea tres veces el tiempo parece arrastrarse y cada ruido te distrae"
+   },
+   "palabras": [
+    {
+     "w": "Tus",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "párpados",
+     "t0": 0.113,
+     "t1": 0.453
+    },
+    {
+     "w": "pesan.",
+     "t0": 0.453,
+     "t1": 0.868
+    },
+    {
+     "w": "Lees",
+     "t0": 0.868,
+     "t1": 1.17
+    },
+    {
+     "w": "una",
+     "t0": 1.17,
+     "t1": 1.377
+    },
+    {
+     "w": "línea",
+     "t0": 1.377,
+     "t1": 1.604
+    },
+    {
+     "w": "tres",
+     "t0": 1.604,
+     "t1": 1.811
+    },
+    {
+     "w": "veces.",
+     "t0": 1.811,
+     "t1": 2.113
+    },
+    {
+     "w": "El",
+     "t0": 2.396,
+     "t1": 2.453
+    },
+    {
+     "w": "tiempo",
+     "t0": 2.453,
+     "t1": 2.66
+    },
+    {
+     "w": "parece",
+     "t0": 2.66,
+     "t1": 3.019
+    },
+    {
+     "w": "arrastrarse",
+     "t0": 3.019,
+     "t1": 3.604
+    },
+    {
+     "w": "y",
+     "t0": 3.604,
+     "t1": 3.774
+    },
+    {
+     "w": "cada",
+     "t0": 3.774,
+     "t1": 3.962
+    },
+    {
+     "w": "ruido",
+     "t0": 3.962,
+     "t1": 4.245
+    },
+    {
+     "w": "te",
+     "t0": 4.245,
+     "t1": 4.34
+    },
+    {
+     "w": "distrae.",
+     "t0": 4.34,
+     "t1": 4.755
+    }
+   ]
+  },
+  {
+   "name": "s22",
+   "file": "media/L003/voz/s22.wav",
+   "dur": 6.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si sigues tu cerebro empieza a apagarse por momentos sin pedirte permiso pequenos bajones de atencion de los que a veces ni te enteras"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "sigues,",
+     "t0": 0.151,
+     "t1": 0.585
+    },
+    {
+     "w": "tu",
+     "t0": 0.736,
+     "t1": 0.83
+    },
+    {
+     "w": "cerebro",
+     "t0": 0.83,
+     "t1": 1.226
+    },
+    {
+     "w": "empieza",
+     "t0": 1.226,
+     "t1": 1.509
+    },
+    {
+     "w": "a",
+     "t0": 1.509,
+     "t1": 1.698
+    },
+    {
+     "w": "apagarse",
+     "t0": 1.698,
+     "t1": 2.019
+    },
+    {
+     "w": "por",
+     "t0": 2.019,
+     "t1": 2.132
+    },
+    {
+     "w": "momentos,",
+     "t0": 2.132,
+     "t1": 2.509
+    },
+    {
+     "w": "sin",
+     "t0": 2.736,
+     "t1": 2.906
+    },
+    {
+     "w": "pedirte",
+     "t0": 2.906,
+     "t1": 3.264
+    },
+    {
+     "w": "permiso:",
+     "t0": 3.264,
+     "t1": 3.698
+    },
+    {
+     "w": "pequeños",
+     "t0": 3.906,
+     "t1": 4.264
+    },
+    {
+     "w": "bajones",
+     "t0": 4.264,
+     "t1": 4.566
+    },
+    {
+     "w": "de",
+     "t0": 4.566,
+     "t1": 4.698
+    },
+    {
+     "w": "atención",
+     "t0": 4.698,
+     "t1": 5.0
+    },
+    {
+     "w": "de",
+     "t0": 5.0,
+     "t1": 5.208
+    },
+    {
+     "w": "los",
+     "t0": 5.208,
+     "t1": 5.302
+    },
+    {
+     "w": "que",
+     "t0": 5.302,
+     "t1": 5.434
+    },
+    {
+     "w": "a",
+     "t0": 5.434,
+     "t1": 5.491
+    },
+    {
+     "w": "veces",
+     "t0": 5.491,
+     "t1": 5.642
+    },
+    {
+     "w": "ni",
+     "t0": 5.642,
+     "t1": 5.868
+    },
+    {
+     "w": "te",
+     "t0": 5.868,
+     "t1": 5.981
+    },
+    {
+     "w": "enteras.",
+     "t0": 5.981,
+     "t1": 6.358
+    }
+   ]
+  },
+  {
+   "name": "s23",
+   "file": "media/L003/voz/s23.wav",
+   "dur": 2.68,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "amanece dia dos veinticuatro horas sin dormir"
+   },
+   "palabras": [
+    {
+     "w": "Amanece.",
+     "t0": 0,
+     "t1": 0.472
+    },
+    {
+     "w": "Día",
+     "t0": 0.472,
+     "t1": 0.962
+    },
+    {
+     "w": "dos.",
+     "t0": 0.962,
+     "t1": 1.226
+    },
+    {
+     "w": "Veinticuatro",
+     "t0": 1.226,
+     "t1": 1.755
+    },
+    {
+     "w": "horas",
+     "t0": 1.755,
+     "t1": 2.17
+    },
+    {
+     "w": "sin",
+     "t0": 2.17,
+     "t1": 2.358
+    },
+    {
+     "w": "dormir.",
+     "t0": 2.358,
+     "t1": 2.566
+    }
+   ]
+  },
+  {
+   "name": "s24",
+   "file": "media/L003/voz/s24.wav",
+   "dur": 6.11,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "por la manana extranjemente puedes sentirte un poco mejor tu reloj interno te da un empujon de luz y energia pero es un espejismo"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.094
+    },
+    {
+     "w": "la",
+     "t0": 0.094,
+     "t1": 0.151
+    },
+    {
+     "w": "mañana,",
+     "t0": 0.151,
+     "t1": 0.377
+    },
+    {
+     "w": "extrañamente,",
+     "t0": 0.377,
+     "t1": 1.528
+    },
+    {
+     "w": "puedes",
+     "t0": 1.528,
+     "t1": 1.717
+    },
+    {
+     "w": "sentirte",
+     "t0": 1.717,
+     "t1": 2.132
+    },
+    {
+     "w": "un",
+     "t0": 2.132,
+     "t1": 2.208
+    },
+    {
+     "w": "poco",
+     "t0": 2.208,
+     "t1": 2.321
+    },
+    {
+     "w": "mejor.",
+     "t0": 2.321,
+     "t1": 2.66
+    },
+    {
+     "w": "Tu",
+     "t0": 2.962,
+     "t1": 3.057
+    },
+    {
+     "w": "reloj",
+     "t0": 3.057,
+     "t1": 3.358
+    },
+    {
+     "w": "interno",
+     "t0": 3.358,
+     "t1": 3.66
+    },
+    {
+     "w": "te",
+     "t0": 3.66,
+     "t1": 3.774
+    },
+    {
+     "w": "da",
+     "t0": 3.774,
+     "t1": 3.849
+    },
+    {
+     "w": "un",
+     "t0": 3.849,
+     "t1": 3.943
+    },
+    {
+     "w": "empujón",
+     "t0": 3.943,
+     "t1": 4.283
+    },
+    {
+     "w": "de",
+     "t0": 4.283,
+     "t1": 4.377
+    },
+    {
+     "w": "luz",
+     "t0": 4.377,
+     "t1": 4.491
+    },
+    {
+     "w": "y",
+     "t0": 4.491,
+     "t1": 4.585
+    },
+    {
+     "w": "energía.",
+     "t0": 4.585,
+     "t1": 4.943
+    },
+    {
+     "w": "Pero",
+     "t0": 5.245,
+     "t1": 5.358
+    },
+    {
+     "w": "es",
+     "t0": 5.358,
+     "t1": 5.472
+    },
+    {
+     "w": "un",
+     "t0": 5.472,
+     "t1": 5.528
+    },
+    {
+     "w": "espejismo.",
+     "t0": 5.528,
+     "t1": 6.0
+    }
+   ]
+  },
+  {
+   "name": "s25",
+   "file": "media/L003/voz/s25.wav",
+   "dur": 4.12,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y aparece algo que quizas no esperabas hambre mucha hambre por que el sueno tendria que ver con la comida"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "aparece",
+     "t0": 0.113,
+     "t1": 0.321
+    },
+    {
+     "w": "algo",
+     "t0": 0.321,
+     "t1": 0.566
+    },
+    {
+     "w": "que",
+     "t0": 0.566,
+     "t1": 0.698
+    },
+    {
+     "w": "quizás",
+     "t0": 0.698,
+     "t1": 0.981
+    },
+    {
+     "w": "no",
+     "t0": 0.981,
+     "t1": 1.075
+    },
+    {
+     "w": "esperabas:",
+     "t0": 1.075,
+     "t1": 1.491
+    },
+    {
+     "w": "hambre.",
+     "t0": 1.491,
+     "t1": 1.755
+    },
+    {
+     "w": "Mucha",
+     "t0": 1.906,
+     "t1": 2.17
+    },
+    {
+     "w": "hambre.",
+     "t0": 2.17,
+     "t1": 2.358
+    },
+    {
+     "w": "¿Por",
+     "t0": 2.472,
+     "t1": 2.566
+    },
+    {
+     "w": "qué",
+     "t0": 2.566,
+     "t1": 2.717
+    },
+    {
+     "w": "el",
+     "t0": 2.717,
+     "t1": 2.811
+    },
+    {
+     "w": "sueño",
+     "t0": 2.811,
+     "t1": 3.094
+    },
+    {
+     "w": "tendría",
+     "t0": 3.094,
+     "t1": 3.377
+    },
+    {
+     "w": "que",
+     "t0": 3.377,
+     "t1": 3.491
+    },
+    {
+     "w": "ver",
+     "t0": 3.491,
+     "t1": 3.604
+    },
+    {
+     "w": "con",
+     "t0": 3.604,
+     "t1": 3.736
+    },
+    {
+     "w": "la",
+     "t0": 3.736,
+     "t1": 3.83
+    },
+    {
+     "w": "comida?",
+     "t0": 3.83,
+     "t1": 4.0
+    }
+   ]
+  },
+  {
+   "name": "s26",
+   "file": "media/L003/voz/s26.wav",
+   "dur": 5.56,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en la universidad de chicago estudiaron a doce hombres jovenes y sanos dos noches durmieron solo cuatro horas otras dos diez horas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "la",
+     "t0": 0.113,
+     "t1": 0.189
+    },
+    {
+     "w": "Universidad",
+     "t0": 0.189,
+     "t1": 0.642
+    },
+    {
+     "w": "de",
+     "t0": 0.642,
+     "t1": 0.736
+    },
+    {
+     "w": "Chicago",
+     "t0": 0.736,
+     "t1": 0.981
+    },
+    {
+     "w": "estudiaron",
+     "t0": 0.981,
+     "t1": 1.472
+    },
+    {
+     "w": "a",
+     "t0": 1.472,
+     "t1": 1.547
+    },
+    {
+     "w": "doce",
+     "t0": 1.547,
+     "t1": 1.755
+    },
+    {
+     "w": "hombres",
+     "t0": 1.755,
+     "t1": 1.962
+    },
+    {
+     "w": "jóvenes",
+     "t0": 1.962,
+     "t1": 2.245
+    },
+    {
+     "w": "y",
+     "t0": 2.245,
+     "t1": 2.434
+    },
+    {
+     "w": "sanos.",
+     "t0": 2.434,
+     "t1": 2.755
+    },
+    {
+     "w": "Dos",
+     "t0": 2.962,
+     "t1": 3.113
+    },
+    {
+     "w": "noches",
+     "t0": 3.113,
+     "t1": 3.358
+    },
+    {
+     "w": "durmieron",
+     "t0": 3.358,
+     "t1": 3.66
+    },
+    {
+     "w": "solo",
+     "t0": 3.66,
+     "t1": 3.811
+    },
+    {
+     "w": "cuatro",
+     "t0": 3.811,
+     "t1": 4.019
+    },
+    {
+     "w": "horas.",
+     "t0": 4.019,
+     "t1": 4.283
+    },
+    {
+     "w": "Otras",
+     "t0": 4.566,
+     "t1": 4.755
+    },
+    {
+     "w": "dos,",
+     "t0": 4.755,
+     "t1": 4.962
+    },
+    {
+     "w": "diez",
+     "t0": 5.094,
+     "t1": 5.264
+    },
+    {
+     "w": "horas.",
+     "t0": 5.264,
+     "t1": 5.434
+    }
+   ]
+  },
+  {
+   "name": "s27",
+   "file": "media/L003/voz/s27.wav",
+   "dur": 5.84,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.905,
+    "tomas": 1,
+    "oido": "midieron dos hormonas la leptina que le avisa el cerebro que ya comiste suficiente y la grelina que despierte el hambre"
+   },
+   "palabras": [
+    {
+     "w": "Midieron",
+     "t0": 0,
+     "t1": 0.415
+    },
+    {
+     "w": "dos",
+     "t0": 0.415,
+     "t1": 0.604
+    },
+    {
+     "w": "hormonas.",
+     "t0": 0.604,
+     "t1": 1.075
+    },
+    {
+     "w": "La",
+     "t0": 1.453,
+     "t1": 1.528
+    },
+    {
+     "w": "leptina,",
+     "t0": 1.528,
+     "t1": 1.962
+    },
+    {
+     "w": "que",
+     "t0": 1.962,
+     "t1": 2.189
+    },
+    {
+     "w": "le",
+     "t0": 2.189,
+     "t1": 2.302
+    },
+    {
+     "w": "avisa",
+     "t0": 2.302,
+     "t1": 2.528
+    },
+    {
+     "w": "al",
+     "t0": 2.528,
+     "t1": 2.623
+    },
+    {
+     "w": "cerebro",
+     "t0": 2.623,
+     "t1": 2.981
+    },
+    {
+     "w": "que",
+     "t0": 2.981,
+     "t1": 3.057
+    },
+    {
+     "w": "ya",
+     "t0": 3.057,
+     "t1": 3.17
+    },
+    {
+     "w": "comiste",
+     "t0": 3.17,
+     "t1": 3.453
+    },
+    {
+     "w": "suficiente.",
+     "t0": 3.453,
+     "t1": 3.811
+    },
+    {
+     "w": "Y",
+     "t0": 3.811,
+     "t1": 4.321
+    },
+    {
+     "w": "la",
+     "t0": 4.321,
+     "t1": 4.434
+    },
+    {
+     "w": "grelina,",
+     "t0": 4.434,
+     "t1": 4.811
+    },
+    {
+     "w": "que",
+     "t0": 4.811,
+     "t1": 5.0
+    },
+    {
+     "w": "despierta",
+     "t0": 5.0,
+     "t1": 5.377
+    },
+    {
+     "w": "el",
+     "t0": 5.377,
+     "t1": 5.491
+    },
+    {
+     "w": "hambre.",
+     "t0": 5.491,
+     "t1": 5.717
+    }
+   ]
+  },
+  {
+   "name": "s28",
+   "file": "media/L003/voz/s28.wav",
+   "dur": 7.14,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "tras dormir poco la leptina bajo un dieciocho por ciento la grelina subio un veintiocho por ciento y el apetito subio un veinticuatro por ciento"
+   },
+   "palabras": [
+    {
+     "w": "Tras",
+     "t0": 0,
+     "t1": 0.226
+    },
+    {
+     "w": "dormir",
+     "t0": 0.226,
+     "t1": 0.415
+    },
+    {
+     "w": "poco,",
+     "t0": 0.415,
+     "t1": 0.717
+    },
+    {
+     "w": "la",
+     "t0": 1.17,
+     "t1": 1.264
+    },
+    {
+     "w": "leptina",
+     "t0": 1.264,
+     "t1": 1.623
+    },
+    {
+     "w": "bajó",
+     "t0": 1.623,
+     "t1": 1.925
+    },
+    {
+     "w": "un",
+     "t0": 1.925,
+     "t1": 1.981
+    },
+    {
+     "w": "dieciocho",
+     "t0": 1.981,
+     "t1": 2.277
+    },
+    {
+     "w": "por",
+     "t0": 2.277,
+     "t1": 2.572
+    },
+    {
+     "w": "ciento,",
+     "t0": 2.572,
+     "t1": 2.868
+    },
+    {
+     "w": "la",
+     "t0": 2.868,
+     "t1": 3.358
+    },
+    {
+     "w": "grelina",
+     "t0": 3.358,
+     "t1": 3.679
+    },
+    {
+     "w": "subió",
+     "t0": 3.679,
+     "t1": 3.943
+    },
+    {
+     "w": "un",
+     "t0": 3.943,
+     "t1": 4.0
+    },
+    {
+     "w": "veintiocho,",
+     "t0": 4.0,
+     "t1": 4.283
+    },
+    {
+     "w": "y",
+     "t0": 4.604,
+     "t1": 4.792
+    },
+    {
+     "w": "el",
+     "t0": 4.792,
+     "t1": 4.887
+    },
+    {
+     "w": "apetito",
+     "t0": 4.887,
+     "t1": 5.245
+    },
+    {
+     "w": "subió",
+     "t0": 5.245,
+     "t1": 5.585
+    },
+    {
+     "w": "un",
+     "t0": 5.585,
+     "t1": 5.736
+    },
+    {
+     "w": "veinticuatro",
+     "t0": 5.736,
+     "t1": 6.164
+    },
+    {
+     "w": "por",
+     "t0": 6.164,
+     "t1": 6.591
+    },
+    {
+     "w": "ciento.",
+     "t0": 6.591,
+     "t1": 7.019
+    }
+   ]
+  },
+  {
+   "name": "s29",
+   "file": "media/L003/voz/s29.wav",
+   "dur": 6.44,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y que querian comer no ensalada dulces cosas saladas harinas galletas y torta de repente se volvian irresistibles"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "qué",
+     "t0": 0.151,
+     "t1": 0.245
+    },
+    {
+     "w": "querían",
+     "t0": 0.245,
+     "t1": 0.528
+    },
+    {
+     "w": "comer?",
+     "t0": 0.528,
+     "t1": 0.755
+    },
+    {
+     "w": "No",
+     "t0": 1.075,
+     "t1": 1.151
+    },
+    {
+     "w": "ensalada.",
+     "t0": 1.151,
+     "t1": 1.604
+    },
+    {
+     "w": "Dulces,",
+     "t0": 1.774,
+     "t1": 2.208
+    },
+    {
+     "w": "cosas",
+     "t0": 2.358,
+     "t1": 2.491
+    },
+    {
+     "w": "saladas,",
+     "t0": 2.491,
+     "t1": 3.0
+    },
+    {
+     "w": "harinas.",
+     "t0": 3.17,
+     "t1": 3.509
+    },
+    {
+     "w": "Galletas",
+     "t0": 3.887,
+     "t1": 4.245
+    },
+    {
+     "w": "y",
+     "t0": 4.245,
+     "t1": 4.377
+    },
+    {
+     "w": "torta",
+     "t0": 4.377,
+     "t1": 4.642
+    },
+    {
+     "w": "de",
+     "t0": 4.642,
+     "t1": 4.717
+    },
+    {
+     "w": "repente",
+     "t0": 4.717,
+     "t1": 4.981
+    },
+    {
+     "w": "se",
+     "t0": 4.981,
+     "t1": 5.226
+    },
+    {
+     "w": "volvían",
+     "t0": 5.226,
+     "t1": 5.604
+    },
+    {
+     "w": "irresistibles.",
+     "t0": 5.604,
+     "t1": 6.321
+    }
+   ]
+  },
+  {
+   "name": "s30",
+   "file": "media/L003/voz/s30.wav",
+   "dur": 4.53,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea dormir poco no solo te cansa desajusta las senales que le dicen a tu cuerpo cuando comer y cuando parar"
+   },
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.075
+    },
+    {
+     "w": "sea:",
+     "t0": 0.075,
+     "t1": 0.189
+    },
+    {
+     "w": "dormir",
+     "t0": 0.415,
+     "t1": 0.491
+    },
+    {
+     "w": "poco",
+     "t0": 0.491,
+     "t1": 0.717
+    },
+    {
+     "w": "no",
+     "t0": 0.717,
+     "t1": 0.887
+    },
+    {
+     "w": "solo",
+     "t0": 0.887,
+     "t1": 1.038
+    },
+    {
+     "w": "te",
+     "t0": 1.038,
+     "t1": 1.151
+    },
+    {
+     "w": "cansa.",
+     "t0": 1.151,
+     "t1": 1.509
+    },
+    {
+     "w": "Desajusta",
+     "t0": 1.811,
+     "t1": 2.151
+    },
+    {
+     "w": "las",
+     "t0": 2.151,
+     "t1": 2.264
+    },
+    {
+     "w": "señales",
+     "t0": 2.264,
+     "t1": 2.566
+    },
+    {
+     "w": "que",
+     "t0": 2.566,
+     "t1": 2.66
+    },
+    {
+     "w": "le",
+     "t0": 2.66,
+     "t1": 2.736
+    },
+    {
+     "w": "dicen",
+     "t0": 2.736,
+     "t1": 2.906
+    },
+    {
+     "w": "a",
+     "t0": 2.906,
+     "t1": 3.0
+    },
+    {
+     "w": "tu",
+     "t0": 3.0,
+     "t1": 3.075
+    },
+    {
+     "w": "cuerpo",
+     "t0": 3.075,
+     "t1": 3.302
+    },
+    {
+     "w": "cuándo",
+     "t0": 3.302,
+     "t1": 3.604
+    },
+    {
+     "w": "comer",
+     "t0": 3.604,
+     "t1": 3.925
+    },
+    {
+     "w": "y",
+     "t0": 3.925,
+     "t1": 4.019
+    },
+    {
+     "w": "cuándo",
+     "t0": 4.019,
+     "t1": 4.17
+    },
+    {
+     "w": "parar.",
+     "t0": 4.17,
+     "t1": 4.415
+    }
+   ]
+  },
+  {
+   "name": "s31",
+   "file": "media/L003/voz/s31.wav",
+   "dur": 3.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.919,
+    "tomas": 1,
+    "oido": "y hay otra cosa que se le siente sin que la veas tus defensas como se mide algo asi"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "hay",
+     "t0": 0.17,
+     "t1": 0.226
+    },
+    {
+     "w": "otra",
+     "t0": 0.226,
+     "t1": 0.358
+    },
+    {
+     "w": "cosa",
+     "t0": 0.358,
+     "t1": 0.566
+    },
+    {
+     "w": "que",
+     "t0": 0.566,
+     "t1": 0.717
+    },
+    {
+     "w": "se",
+     "t0": 0.717,
+     "t1": 0.811
+    },
+    {
+     "w": "resiente",
+     "t0": 0.811,
+     "t1": 1.151
+    },
+    {
+     "w": "sin",
+     "t0": 1.151,
+     "t1": 1.283
+    },
+    {
+     "w": "que",
+     "t0": 1.283,
+     "t1": 1.396
+    },
+    {
+     "w": "la",
+     "t0": 1.396,
+     "t1": 1.509
+    },
+    {
+     "w": "veas:",
+     "t0": 1.509,
+     "t1": 1.792
+    },
+    {
+     "w": "tus",
+     "t0": 1.887,
+     "t1": 1.981
+    },
+    {
+     "w": "defensas.",
+     "t0": 1.981,
+     "t1": 2.547
+    },
+    {
+     "w": "¿Cómo",
+     "t0": 2.849,
+     "t1": 3.038
+    },
+    {
+     "w": "se",
+     "t0": 3.038,
+     "t1": 3.151
+    },
+    {
+     "w": "mide",
+     "t0": 3.151,
+     "t1": 3.358
+    },
+    {
+     "w": "algo",
+     "t0": 3.358,
+     "t1": 3.509
+    },
+    {
+     "w": "así?",
+     "t0": 3.509,
+     "t1": 3.698
+    }
+   ]
+  },
+  {
+   "name": "s32",
+   "file": "media/L003/voz/s32.wav",
+   "dur": 6.62,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en un estudio ciento sesenta y cuatro adultos usaron durante siete dias un sensor parecido a un reloj que media cuanto dormian de verdad"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "un",
+     "t0": 0.17,
+     "t1": 0.283
+    },
+    {
+     "w": "estudio,",
+     "t0": 0.283,
+     "t1": 0.604
+    },
+    {
+     "w": "ciento",
+     "t0": 0.943,
+     "t1": 1.142
+    },
+    {
+     "w": "sesenta",
+     "t0": 1.142,
+     "t1": 1.34
+    },
+    {
+     "w": "y",
+     "t0": 1.34,
+     "t1": 1.538
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.538,
+     "t1": 1.736
+    },
+    {
+     "w": "adultos",
+     "t0": 1.736,
+     "t1": 2.264
+    },
+    {
+     "w": "usaron",
+     "t0": 2.264,
+     "t1": 2.642
+    },
+    {
+     "w": "durante",
+     "t0": 2.642,
+     "t1": 2.792
+    },
+    {
+     "w": "siete",
+     "t0": 2.792,
+     "t1": 3.132
+    },
+    {
+     "w": "días",
+     "t0": 3.132,
+     "t1": 3.434
+    },
+    {
+     "w": "un",
+     "t0": 3.434,
+     "t1": 3.698
+    },
+    {
+     "w": "sensor",
+     "t0": 3.698,
+     "t1": 3.962
+    },
+    {
+     "w": "parecido",
+     "t0": 3.962,
+     "t1": 4.415
+    },
+    {
+     "w": "a",
+     "t0": 4.415,
+     "t1": 4.528
+    },
+    {
+     "w": "un",
+     "t0": 4.528,
+     "t1": 4.604
+    },
+    {
+     "w": "reloj,",
+     "t0": 4.604,
+     "t1": 5.038
+    },
+    {
+     "w": "que",
+     "t0": 5.17,
+     "t1": 5.283
+    },
+    {
+     "w": "medía",
+     "t0": 5.283,
+     "t1": 5.566
+    },
+    {
+     "w": "cuánto",
+     "t0": 5.566,
+     "t1": 5.887
+    },
+    {
+     "w": "dormían",
+     "t0": 5.887,
+     "t1": 6.189
+    },
+    {
+     "w": "de",
+     "t0": 6.189,
+     "t1": 6.302
+    },
+    {
+     "w": "verdad.",
+     "t0": 6.302,
+     "t1": 6.491
+    }
+   ]
+  },
+  {
+   "name": "s33",
+   "file": "media/L003/voz/s33.wav",
+   "dur": 5.92,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.955,
+    "tomas": 1,
+    "oido": "despues los investigadores les pusieron el virus del respiado comun en gotas por la nariz y esperaron a ver quien se enfermaba"
+   },
+   "palabras": [
+    {
+     "w": "Después,",
+     "t0": 0,
+     "t1": 0.283
+    },
+    {
+     "w": "los",
+     "t0": 0.585,
+     "t1": 0.755
+    },
+    {
+     "w": "investigadores",
+     "t0": 0.755,
+     "t1": 1.34
+    },
+    {
+     "w": "les",
+     "t0": 1.34,
+     "t1": 1.491
+    },
+    {
+     "w": "pusieron",
+     "t0": 1.491,
+     "t1": 1.83
+    },
+    {
+     "w": "el",
+     "t0": 1.83,
+     "t1": 1.962
+    },
+    {
+     "w": "virus",
+     "t0": 1.962,
+     "t1": 2.151
+    },
+    {
+     "w": "del",
+     "t0": 2.151,
+     "t1": 2.302
+    },
+    {
+     "w": "resfriado",
+     "t0": 2.302,
+     "t1": 2.736
+    },
+    {
+     "w": "común",
+     "t0": 2.736,
+     "t1": 2.962
+    },
+    {
+     "w": "en",
+     "t0": 2.962,
+     "t1": 3.245
+    },
+    {
+     "w": "gotas",
+     "t0": 3.245,
+     "t1": 3.585
+    },
+    {
+     "w": "por",
+     "t0": 3.585,
+     "t1": 3.736
+    },
+    {
+     "w": "la",
+     "t0": 3.736,
+     "t1": 3.83
+    },
+    {
+     "w": "nariz.",
+     "t0": 3.83,
+     "t1": 4.151
+    },
+    {
+     "w": "Y",
+     "t0": 4.151,
+     "t1": 4.453
+    },
+    {
+     "w": "esperaron",
+     "t0": 4.453,
+     "t1": 4.868
+    },
+    {
+     "w": "a",
+     "t0": 4.868,
+     "t1": 4.943
+    },
+    {
+     "w": "ver",
+     "t0": 4.943,
+     "t1": 5.057
+    },
+    {
+     "w": "quién",
+     "t0": 5.057,
+     "t1": 5.245
+    },
+    {
+     "w": "se",
+     "t0": 5.245,
+     "t1": 5.415
+    },
+    {
+     "w": "enfermaba.",
+     "t0": 5.415,
+     "t1": 5.792
+    }
+   ]
+  },
+  {
+   "name": "s34",
+   "file": "media/L003/voz/s34.wav",
+   "dur": 7.85,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.967,
+    "tomas": 2,
+    "oido": "los que dormian menos de seis horas tuvieron cuatro dos veces mas probabilidades de resfriarse que los que dormian mas de siete con menos de cinco cuatro cinco veces"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "que",
+     "t0": 0.17,
+     "t1": 0.283
+    },
+    {
+     "w": "dormían",
+     "t0": 0.283,
+     "t1": 0.604
+    },
+    {
+     "w": "menos",
+     "t0": 0.604,
+     "t1": 0.774
+    },
+    {
+     "w": "de",
+     "t0": 0.774,
+     "t1": 0.943
+    },
+    {
+     "w": "seis",
+     "t0": 0.943,
+     "t1": 1.132
+    },
+    {
+     "w": "horas",
+     "t0": 1.132,
+     "t1": 1.377
+    },
+    {
+     "w": "tuvieron",
+     "t0": 1.377,
+     "t1": 1.755
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.755,
+     "t1": 1.962
+    },
+    {
+     "w": "coma",
+     "t0": 1.962,
+     "t1": 1.962
+    },
+    {
+     "w": "dos",
+     "t0": 1.962,
+     "t1": 2.415
+    },
+    {
+     "w": "veces",
+     "t0": 2.415,
+     "t1": 2.623
+    },
+    {
+     "w": "más",
+     "t0": 2.623,
+     "t1": 2.849
+    },
+    {
+     "w": "probabilidades",
+     "t0": 2.849,
+     "t1": 3.509
+    },
+    {
+     "w": "de",
+     "t0": 3.509,
+     "t1": 3.642
+    },
+    {
+     "w": "resfriarse",
+     "t0": 3.642,
+     "t1": 4.151
+    },
+    {
+     "w": "que",
+     "t0": 4.151,
+     "t1": 4.358
+    },
+    {
+     "w": "los",
+     "t0": 4.358,
+     "t1": 4.472
+    },
+    {
+     "w": "que",
+     "t0": 4.472,
+     "t1": 4.585
+    },
+    {
+     "w": "dormían",
+     "t0": 4.585,
+     "t1": 4.906
+    },
+    {
+     "w": "más",
+     "t0": 4.906,
+     "t1": 5.038
+    },
+    {
+     "w": "de",
+     "t0": 5.038,
+     "t1": 5.17
+    },
+    {
+     "w": "siete.",
+     "t0": 5.17,
+     "t1": 5.377
+    },
+    {
+     "w": "Con",
+     "t0": 5.755,
+     "t1": 5.925
+    },
+    {
+     "w": "menos",
+     "t0": 5.925,
+     "t1": 6.132
+    },
+    {
+     "w": "de",
+     "t0": 6.132,
+     "t1": 6.283
+    },
+    {
+     "w": "cinco,",
+     "t0": 6.283,
+     "t1": 6.509
+    },
+    {
+     "w": "cuatro",
+     "t0": 6.849,
+     "t1": 7.038
+    },
+    {
+     "w": "coma",
+     "t0": 7.038,
+     "t1": 7.038
+    },
+    {
+     "w": "cinco",
+     "t0": 7.038,
+     "t1": 7.453
+    },
+    {
+     "w": "veces.",
+     "t0": 7.453,
+     "t1": 7.736
+    }
+   ]
+  },
+  {
+   "name": "s35",
+   "file": "media/L003/voz/s35.wav",
+   "dur": 4.0,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "tia tres aqui ya no podemos hablar de laboratorio tenemos que hablar de randy"
+   },
+   "palabras": [
+    {
+     "w": "Día",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "tres.",
+     "t0": 0.17,
+     "t1": 0.453
+    },
+    {
+     "w": "Aquí",
+     "t0": 0.66,
+     "t1": 0.981
+    },
+    {
+     "w": "ya",
+     "t0": 0.981,
+     "t1": 1.264
+    },
+    {
+     "w": "no",
+     "t0": 1.264,
+     "t1": 1.396
+    },
+    {
+     "w": "podemos",
+     "t0": 1.396,
+     "t1": 1.66
+    },
+    {
+     "w": "hablar",
+     "t0": 1.66,
+     "t1": 1.925
+    },
+    {
+     "w": "de",
+     "t0": 1.925,
+     "t1": 2.075
+    },
+    {
+     "w": "laboratorio.",
+     "t0": 2.075,
+     "t1": 2.623
+    },
+    {
+     "w": "Tenemos",
+     "t0": 2.868,
+     "t1": 3.094
+    },
+    {
+     "w": "que",
+     "t0": 3.094,
+     "t1": 3.302
+    },
+    {
+     "w": "hablar",
+     "t0": 3.302,
+     "t1": 3.472
+    },
+    {
+     "w": "de",
+     "t0": 3.472,
+     "t1": 3.642
+    },
+    {
+     "w": "Randy.",
+     "t0": 3.642,
+     "t1": 3.887
+    }
+   ]
+  },
+  {
+   "name": "s36",
+   "file": "media/L003/voz/s36.wav",
+   "dur": 5.1,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "san diego california veintiocho de diciembre de mil novecientos sesenta y tres vacaciones de invierno"
+   },
+   "palabras": [
+    {
+     "w": "San",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "Diego,",
+     "t0": 0.189,
+     "t1": 0.472
+    },
+    {
+     "w": "California.",
+     "t0": 0.642,
+     "t1": 1.057
+    },
+    {
+     "w": "Veintiocho",
+     "t0": 1.34,
+     "t1": 1.698
+    },
+    {
+     "w": "de",
+     "t0": 1.698,
+     "t1": 2.019
+    },
+    {
+     "w": "diciembre",
+     "t0": 2.019,
+     "t1": 2.453
+    },
+    {
+     "w": "de",
+     "t0": 2.453,
+     "t1": 2.66
+    },
+    {
+     "w": "mil",
+     "t0": 2.66,
+     "t1": 2.875
+    },
+    {
+     "w": "novecientos",
+     "t0": 2.875,
+     "t1": 3.091
+    },
+    {
+     "w": "sesenta",
+     "t0": 3.091,
+     "t1": 3.306
+    },
+    {
+     "w": "y",
+     "t0": 3.306,
+     "t1": 3.521
+    },
+    {
+     "w": "tres.",
+     "t0": 3.521,
+     "t1": 3.736
+    },
+    {
+     "w": "Vacaciones",
+     "t0": 4.151,
+     "t1": 4.491
+    },
+    {
+     "w": "de",
+     "t0": 4.491,
+     "t1": 4.642
+    },
+    {
+     "w": "invierno.",
+     "t0": 4.642,
+     "t1": 4.981
+    }
+   ]
+  },
+  {
+   "name": "s37",
+   "file": "media/L003/voz/s37.wav",
+   "dur": 7.29,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "randy gardner tenia diecisiete anos y queria destacar en la feria de ciencias de su ciudad su idea va a tirar el record de tiempo sin dormir"
+   },
+   "palabras": [
+    {
+     "w": "Randy",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "Gardner",
+     "t0": 0.264,
+     "t1": 0.774
+    },
+    {
+     "w": "tenía",
+     "t0": 0.774,
+     "t1": 1.038
+    },
+    {
+     "w": "diecisiete",
+     "t0": 1.038,
+     "t1": 1.566
+    },
+    {
+     "w": "años",
+     "t0": 1.566,
+     "t1": 2.019
+    },
+    {
+     "w": "y",
+     "t0": 2.019,
+     "t1": 2.34
+    },
+    {
+     "w": "quería",
+     "t0": 2.34,
+     "t1": 2.547
+    },
+    {
+     "w": "destacar",
+     "t0": 2.547,
+     "t1": 3.019
+    },
+    {
+     "w": "en",
+     "t0": 3.019,
+     "t1": 3.094
+    },
+    {
+     "w": "la",
+     "t0": 3.094,
+     "t1": 3.189
+    },
+    {
+     "w": "feria",
+     "t0": 3.189,
+     "t1": 3.453
+    },
+    {
+     "w": "de",
+     "t0": 3.453,
+     "t1": 3.547
+    },
+    {
+     "w": "ciencias",
+     "t0": 3.547,
+     "t1": 4.0
+    },
+    {
+     "w": "de",
+     "t0": 4.0,
+     "t1": 4.094
+    },
+    {
+     "w": "su",
+     "t0": 4.094,
+     "t1": 4.226
+    },
+    {
+     "w": "ciudad.",
+     "t0": 4.226,
+     "t1": 4.509
+    },
+    {
+     "w": "Su",
+     "t0": 4.774,
+     "t1": 4.906
+    },
+    {
+     "w": "idea:",
+     "t0": 4.906,
+     "t1": 5.17
+    },
+    {
+     "w": "batir",
+     "t0": 5.17,
+     "t1": 5.755
+    },
+    {
+     "w": "el",
+     "t0": 5.755,
+     "t1": 5.906
+    },
+    {
+     "w": "récord",
+     "t0": 5.906,
+     "t1": 6.208
+    },
+    {
+     "w": "de",
+     "t0": 6.208,
+     "t1": 6.302
+    },
+    {
+     "w": "tiempo",
+     "t0": 6.302,
+     "t1": 6.585
+    },
+    {
+     "w": "sin",
+     "t0": 6.585,
+     "t1": 6.849
+    },
+    {
+     "w": "dormir.",
+     "t0": 6.849,
+     "t1": 7.17
+    }
+   ]
+  },
+  {
+   "name": "s38",
+   "file": "media/L003/voz/s38.wav",
+   "dur": 5.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.884,
+    "tomas": 2,
+    "oido": "dos companeros de colegio bruce de macarister y joe marciano se turnaban para vigilarlo medi sus reflejos y evitar que se durmiera"
+   },
+   "palabras": [
+    {
+     "w": "Dos",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "compañeros",
+     "t0": 0.113,
+     "t1": 0.604
+    },
+    {
+     "w": "de",
+     "t0": 0.604,
+     "t1": 0.66
+    },
+    {
+     "w": "colegio,",
+     "t0": 0.66,
+     "t1": 1.094
+    },
+    {
+     "w": "Bruce",
+     "t0": 1.189,
+     "t1": 1.302
+    },
+    {
+     "w": "McAllister",
+     "t0": 1.302,
+     "t1": 1.83
+    },
+    {
+     "w": "y",
+     "t0": 1.83,
+     "t1": 2.0
+    },
+    {
+     "w": "Joe",
+     "t0": 2.0,
+     "t1": 2.151
+    },
+    {
+     "w": "Marciano,",
+     "t0": 2.151,
+     "t1": 2.585
+    },
+    {
+     "w": "se",
+     "t0": 2.792,
+     "t1": 2.887
+    },
+    {
+     "w": "turnaban",
+     "t0": 2.887,
+     "t1": 3.208
+    },
+    {
+     "w": "para",
+     "t0": 3.208,
+     "t1": 3.377
+    },
+    {
+     "w": "vigilarlo,",
+     "t0": 3.377,
+     "t1": 3.868
+    },
+    {
+     "w": "medir",
+     "t0": 3.868,
+     "t1": 4.226
+    },
+    {
+     "w": "sus",
+     "t0": 4.226,
+     "t1": 4.34
+    },
+    {
+     "w": "reflejos",
+     "t0": 4.34,
+     "t1": 4.755
+    },
+    {
+     "w": "y",
+     "t0": 4.755,
+     "t1": 4.943
+    },
+    {
+     "w": "evitar",
+     "t0": 4.943,
+     "t1": 5.17
+    },
+    {
+     "w": "que",
+     "t0": 5.17,
+     "t1": 5.302
+    },
+    {
+     "w": "se",
+     "t0": 5.302,
+     "t1": 5.396
+    },
+    {
+     "w": "durmiera.",
+     "t0": 5.396,
+     "t1": 5.698
+    }
+   ]
+  },
+  {
+   "name": "s39",
+   "file": "media/L003/voz/s39.wav",
+   "dur": 6.02,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.98,
+    "tomas": 1,
+    "oido": "mas tarde se sumo un investigador del sueno de la universidad de stanford william dement su salud la controlaba a un medico de la marina"
+   },
+   "palabras": [
+    {
+     "w": "Más",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "tarde",
+     "t0": 0.264,
+     "t1": 0.472
+    },
+    {
+     "w": "se",
+     "t0": 0.472,
+     "t1": 0.66
+    },
+    {
+     "w": "sumó",
+     "t0": 0.66,
+     "t1": 0.943
+    },
+    {
+     "w": "un",
+     "t0": 0.943,
+     "t1": 1.019
+    },
+    {
+     "w": "investigador",
+     "t0": 1.019,
+     "t1": 1.509
+    },
+    {
+     "w": "del",
+     "t0": 1.509,
+     "t1": 1.66
+    },
+    {
+     "w": "sueño",
+     "t0": 1.66,
+     "t1": 1.906
+    },
+    {
+     "w": "de",
+     "t0": 1.906,
+     "t1": 2.019
+    },
+    {
+     "w": "la",
+     "t0": 2.019,
+     "t1": 2.094
+    },
+    {
+     "w": "Universidad",
+     "t0": 2.094,
+     "t1": 2.547
+    },
+    {
+     "w": "de",
+     "t0": 2.547,
+     "t1": 2.623
+    },
+    {
+     "w": "Stanford,",
+     "t0": 2.623,
+     "t1": 2.887
+    },
+    {
+     "w": "William",
+     "t0": 3.283,
+     "t1": 3.528
+    },
+    {
+     "w": "Dement.",
+     "t0": 3.528,
+     "t1": 3.962
+    },
+    {
+     "w": "Su",
+     "t0": 4.132,
+     "t1": 4.264
+    },
+    {
+     "w": "salud",
+     "t0": 4.264,
+     "t1": 4.491
+    },
+    {
+     "w": "la",
+     "t0": 4.491,
+     "t1": 4.717
+    },
+    {
+     "w": "controlaba",
+     "t0": 4.717,
+     "t1": 5.113
+    },
+    {
+     "w": "un",
+     "t0": 5.17,
+     "t1": 5.208
+    },
+    {
+     "w": "médico",
+     "t0": 5.208,
+     "t1": 5.377
+    },
+    {
+     "w": "de",
+     "t0": 5.377,
+     "t1": 5.528
+    },
+    {
+     "w": "la",
+     "t0": 5.528,
+     "t1": 5.604
+    },
+    {
+     "w": "Marina.",
+     "t0": 5.604,
+     "t1": 5.906
+    }
+   ]
+  },
+  {
+   "name": "s40",
+   "file": "media/L003/voz/s40.wav",
+   "dur": 3.69,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "al tercer dia landy conto que tenia nauseas y le costaba recordar cosas"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "tercer",
+     "t0": 0.189,
+     "t1": 0.358
+    },
+    {
+     "w": "día,",
+     "t0": 0.358,
+     "t1": 0.679
+    },
+    {
+     "w": "Randy",
+     "t0": 0.679,
+     "t1": 1.377
+    },
+    {
+     "w": "contó",
+     "t0": 1.377,
+     "t1": 1.679
+    },
+    {
+     "w": "que",
+     "t0": 1.679,
+     "t1": 1.736
+    },
+    {
+     "w": "tenía",
+     "t0": 1.736,
+     "t1": 1.962
+    },
+    {
+     "w": "náuseas",
+     "t0": 1.962,
+     "t1": 2.472
+    },
+    {
+     "w": "y",
+     "t0": 2.472,
+     "t1": 2.566
+    },
+    {
+     "w": "le",
+     "t0": 2.566,
+     "t1": 2.66
+    },
+    {
+     "w": "costaba",
+     "t0": 2.66,
+     "t1": 2.943
+    },
+    {
+     "w": "recordar",
+     "t0": 2.943,
+     "t1": 3.358
+    },
+    {
+     "w": "cosas.",
+     "t0": 3.358,
+     "t1": 3.566
+    }
+   ]
+  },
+  {
+   "name": "s41",
+   "file": "media/L003/voz/s41.wav",
+   "dur": 7.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.962,
+    "tomas": 1,
+    "oido": "con el paso de los dias quienes lo observaban describieron cambios de humor problemas para concentrarse y para la memoria de cuarto plazo paranoia y alucinaciones"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "el",
+     "t0": 0.113,
+     "t1": 0.208
+    },
+    {
+     "w": "paso",
+     "t0": 0.208,
+     "t1": 0.358
+    },
+    {
+     "w": "de",
+     "t0": 0.358,
+     "t1": 0.491
+    },
+    {
+     "w": "los",
+     "t0": 0.491,
+     "t1": 0.585
+    },
+    {
+     "w": "días,",
+     "t0": 0.585,
+     "t1": 0.83
+    },
+    {
+     "w": "quienes",
+     "t0": 0.83,
+     "t1": 1.302
+    },
+    {
+     "w": "lo",
+     "t0": 1.302,
+     "t1": 1.509
+    },
+    {
+     "w": "observaban",
+     "t0": 1.509,
+     "t1": 2.0
+    },
+    {
+     "w": "describieron",
+     "t0": 2.0,
+     "t1": 2.585
+    },
+    {
+     "w": "cambios",
+     "t0": 2.585,
+     "t1": 2.906
+    },
+    {
+     "w": "de",
+     "t0": 2.906,
+     "t1": 3.0
+    },
+    {
+     "w": "humor,",
+     "t0": 3.0,
+     "t1": 3.208
+    },
+    {
+     "w": "problemas",
+     "t0": 3.509,
+     "t1": 3.792
+    },
+    {
+     "w": "para",
+     "t0": 3.792,
+     "t1": 4.038
+    },
+    {
+     "w": "concentrarse",
+     "t0": 4.038,
+     "t1": 4.679
+    },
+    {
+     "w": "y",
+     "t0": 4.679,
+     "t1": 4.83
+    },
+    {
+     "w": "para",
+     "t0": 4.83,
+     "t1": 4.962
+    },
+    {
+     "w": "la",
+     "t0": 4.962,
+     "t1": 5.057
+    },
+    {
+     "w": "memoria",
+     "t0": 5.057,
+     "t1": 5.358
+    },
+    {
+     "w": "de",
+     "t0": 5.358,
+     "t1": 5.472
+    },
+    {
+     "w": "corto",
+     "t0": 5.472,
+     "t1": 5.604
+    },
+    {
+     "w": "plazo,",
+     "t0": 5.604,
+     "t1": 6.057
+    },
+    {
+     "w": "paranoia",
+     "t0": 6.151,
+     "t1": 6.66
+    },
+    {
+     "w": "y",
+     "t0": 6.66,
+     "t1": 6.736
+    },
+    {
+     "w": "alucinaciones.",
+     "t0": 6.736,
+     "t1": 7.302
+    }
+   ]
+  },
+  {
+   "name": "s42",
+   "file": "media/L003/voz/s42.wav",
+   "dur": 4.63,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.865,
+    "tomas": 1,
+    "oido": "alucinaciones ver cosas que no estan como pueden cerebros sano llegar a eso con solo dejar de dormir"
+   },
+   "palabras": [
+    {
+     "w": "Alucinaciones.",
+     "t0": 0,
+     "t1": 0.717
+    },
+    {
+     "w": "Ver",
+     "t0": 0.943,
+     "t1": 1.0
+    },
+    {
+     "w": "cosas",
+     "t0": 1.0,
+     "t1": 1.226
+    },
+    {
+     "w": "que",
+     "t0": 1.226,
+     "t1": 1.415
+    },
+    {
+     "w": "no",
+     "t0": 1.415,
+     "t1": 1.528
+    },
+    {
+     "w": "están.",
+     "t0": 1.528,
+     "t1": 1.698
+    },
+    {
+     "w": "¿Cómo",
+     "t0": 1.962,
+     "t1": 2.094
+    },
+    {
+     "w": "puede",
+     "t0": 2.094,
+     "t1": 2.327
+    },
+    {
+     "w": "un",
+     "t0": 2.327,
+     "t1": 2.56
+    },
+    {
+     "w": "cerebro",
+     "t0": 2.56,
+     "t1": 2.792
+    },
+    {
+     "w": "sano",
+     "t0": 2.792,
+     "t1": 2.943
+    },
+    {
+     "w": "llegar",
+     "t0": 2.943,
+     "t1": 3.132
+    },
+    {
+     "w": "a",
+     "t0": 3.132,
+     "t1": 3.321
+    },
+    {
+     "w": "eso",
+     "t0": 3.321,
+     "t1": 3.491
+    },
+    {
+     "w": "con",
+     "t0": 3.491,
+     "t1": 3.736
+    },
+    {
+     "w": "solo",
+     "t0": 3.736,
+     "t1": 3.925
+    },
+    {
+     "w": "dejar",
+     "t0": 3.925,
+     "t1": 4.189
+    },
+    {
+     "w": "de",
+     "t0": 4.189,
+     "t1": 4.321
+    },
+    {
+     "w": "dormir?",
+     "t0": 4.321,
+     "t1": 4.509
+    }
+   ]
+  },
+  {
+   "name": "s43",
+   "file": "media/L003/voz/s43.wav",
+   "dur": 5.18,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.864,
+    "tomas": 1,
+    "oido": "para entenderlo hay que hacerte la pregunta al reves no que te pasas sin dormir sino que haces tu cerebro cuando duermes"
+   },
+   "palabras": [
+    {
+     "w": "Para",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "entenderlo,",
+     "t0": 0.132,
+     "t1": 0.679
+    },
+    {
+     "w": "hay",
+     "t0": 0.925,
+     "t1": 1.019
+    },
+    {
+     "w": "que",
+     "t0": 1.019,
+     "t1": 1.113
+    },
+    {
+     "w": "hacerse",
+     "t0": 1.113,
+     "t1": 1.377
+    },
+    {
+     "w": "la",
+     "t0": 1.377,
+     "t1": 1.491
+    },
+    {
+     "w": "pregunta",
+     "t0": 1.491,
+     "t1": 1.792
+    },
+    {
+     "w": "al",
+     "t0": 1.792,
+     "t1": 1.943
+    },
+    {
+     "w": "revés.",
+     "t0": 1.943,
+     "t1": 2.264
+    },
+    {
+     "w": "No",
+     "t0": 2.434,
+     "t1": 2.547
+    },
+    {
+     "w": "qué",
+     "t0": 2.547,
+     "t1": 2.66
+    },
+    {
+     "w": "te",
+     "t0": 2.66,
+     "t1": 2.755
+    },
+    {
+     "w": "pasa",
+     "t0": 2.755,
+     "t1": 3.038
+    },
+    {
+     "w": "sin",
+     "t0": 3.038,
+     "t1": 3.132
+    },
+    {
+     "w": "dormir,",
+     "t0": 3.132,
+     "t1": 3.396
+    },
+    {
+     "w": "sino",
+     "t0": 3.547,
+     "t1": 3.736
+    },
+    {
+     "w": "qué",
+     "t0": 3.736,
+     "t1": 3.868
+    },
+    {
+     "w": "hace",
+     "t0": 3.868,
+     "t1": 4.0
+    },
+    {
+     "w": "tu",
+     "t0": 4.0,
+     "t1": 4.132
+    },
+    {
+     "w": "cerebro",
+     "t0": 4.132,
+     "t1": 4.434
+    },
+    {
+     "w": "cuando",
+     "t0": 4.434,
+     "t1": 4.585
+    },
+    {
+     "w": "duermes.",
+     "t0": 4.585,
+     "t1": 5.057
+    }
+   ]
+  },
+  {
+   "name": "s44",
+   "file": "media/L003/voz/s44.wav",
+   "dur": 1.51,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo que pasa mientras duermes"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "que",
+     "t0": 0.151,
+     "t1": 0.226
+    },
+    {
+     "w": "pasa",
+     "t0": 0.226,
+     "t1": 0.509
+    },
+    {
+     "w": "mientras",
+     "t0": 0.509,
+     "t1": 0.792
+    },
+    {
+     "w": "duermes.",
+     "t0": 0.792,
+     "t1": 1.396
+    }
+   ]
+  },
+  {
+   "name": "s45",
+   "file": "media/L003/voz/s45.wav",
+   "dur": 7.14,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu cerebro trabaja mucho y su actividad deja restos como cualquier fabrica durante el dia esos restos se van acumulando entre las neuronas"
+   },
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.094
+    },
+    {
+     "w": "cerebro",
+     "t0": 0.094,
+     "t1": 0.453
+    },
+    {
+     "w": "trabaja",
+     "t0": 0.453,
+     "t1": 0.849
+    },
+    {
+     "w": "mucho,",
+     "t0": 0.849,
+     "t1": 1.094
+    },
+    {
+     "w": "y",
+     "t0": 1.094,
+     "t1": 1.509
+    },
+    {
+     "w": "su",
+     "t0": 1.509,
+     "t1": 1.623
+    },
+    {
+     "w": "actividad",
+     "t0": 1.623,
+     "t1": 2.0
+    },
+    {
+     "w": "deja",
+     "t0": 2.0,
+     "t1": 2.245
+    },
+    {
+     "w": "restos,",
+     "t0": 2.245,
+     "t1": 2.774
+    },
+    {
+     "w": "como",
+     "t0": 2.774,
+     "t1": 2.981
+    },
+    {
+     "w": "cualquier",
+     "t0": 2.981,
+     "t1": 3.264
+    },
+    {
+     "w": "fábrica.",
+     "t0": 3.264,
+     "t1": 3.736
+    },
+    {
+     "w": "Durante",
+     "t0": 4.132,
+     "t1": 4.453
+    },
+    {
+     "w": "el",
+     "t0": 4.453,
+     "t1": 4.566
+    },
+    {
+     "w": "día,",
+     "t0": 4.566,
+     "t1": 4.717
+    },
+    {
+     "w": "esos",
+     "t0": 4.717,
+     "t1": 5.151
+    },
+    {
+     "w": "restos",
+     "t0": 5.151,
+     "t1": 5.547
+    },
+    {
+     "w": "se",
+     "t0": 5.547,
+     "t1": 5.66
+    },
+    {
+     "w": "van",
+     "t0": 5.66,
+     "t1": 5.755
+    },
+    {
+     "w": "acumulando",
+     "t0": 5.755,
+     "t1": 6.208
+    },
+    {
+     "w": "entre",
+     "t0": 6.208,
+     "t1": 6.377
+    },
+    {
+     "w": "las",
+     "t0": 6.377,
+     "t1": 6.528
+    },
+    {
+     "w": "neuronas.",
+     "t0": 6.528,
+     "t1": 7.019
+    }
+   ]
+  },
+  {
+   "name": "s46",
+   "file": "media/L003/voz/s46.wav",
+   "dur": 6.23,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil trece un equipo publico en la revista science un experimento con ratones querian ver como se limpiaba el cerebro de dia y de noche"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "dos",
+     "t0": 0.17,
+     "t1": 0.34
+    },
+    {
+     "w": "mil",
+     "t0": 0.34,
+     "t1": 0.509
+    },
+    {
+     "w": "trece,",
+     "t0": 0.509,
+     "t1": 0.679
+    },
+    {
+     "w": "un",
+     "t0": 1.094,
+     "t1": 1.226
+    },
+    {
+     "w": "equipo",
+     "t0": 1.226,
+     "t1": 1.415
+    },
+    {
+     "w": "publicó",
+     "t0": 1.415,
+     "t1": 1.849
+    },
+    {
+     "w": "en",
+     "t0": 1.849,
+     "t1": 1.849
+    },
+    {
+     "w": "la",
+     "t0": 1.849,
+     "t1": 1.943
+    },
+    {
+     "w": "revista",
+     "t0": 1.943,
+     "t1": 2.264
+    },
+    {
+     "w": "Science",
+     "t0": 2.264,
+     "t1": 2.472
+    },
+    {
+     "w": "un",
+     "t0": 2.472,
+     "t1": 2.717
+    },
+    {
+     "w": "experimento",
+     "t0": 2.717,
+     "t1": 3.226
+    },
+    {
+     "w": "con",
+     "t0": 3.226,
+     "t1": 3.321
+    },
+    {
+     "w": "ratones.",
+     "t0": 3.321,
+     "t1": 3.736
+    },
+    {
+     "w": "Querían",
+     "t0": 4.019,
+     "t1": 4.283
+    },
+    {
+     "w": "ver",
+     "t0": 4.283,
+     "t1": 4.434
+    },
+    {
+     "w": "cómo",
+     "t0": 4.434,
+     "t1": 4.66
+    },
+    {
+     "w": "se",
+     "t0": 4.66,
+     "t1": 4.774
+    },
+    {
+     "w": "limpiaba",
+     "t0": 4.774,
+     "t1": 5.132
+    },
+    {
+     "w": "el",
+     "t0": 5.132,
+     "t1": 5.208
+    },
+    {
+     "w": "cerebro",
+     "t0": 5.208,
+     "t1": 5.509
+    },
+    {
+     "w": "de",
+     "t0": 5.509,
+     "t1": 5.604
+    },
+    {
+     "w": "día",
+     "t0": 5.604,
+     "t1": 5.774
+    },
+    {
+     "w": "y",
+     "t0": 5.774,
+     "t1": 5.868
+    },
+    {
+     "w": "de",
+     "t0": 5.868,
+     "t1": 5.943
+    },
+    {
+     "w": "noche.",
+     "t0": 5.943,
+     "t1": 6.113
+    }
+   ]
+  },
+  {
+   "name": "s47",
+   "file": "media/L003/voz/s47.wav",
+   "dur": 7.73,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "descubrieron que durante el sueno el espacio entre las celulas del cerebro aumentaba un sesenta por ciento mas espacio para que circule el liquido que limpia"
+   },
+   "palabras": [
+    {
+     "w": "Descubrieron",
+     "t0": 0,
+     "t1": 0.491
+    },
+    {
+     "w": "que",
+     "t0": 0.491,
+     "t1": 0.585
+    },
+    {
+     "w": "durante",
+     "t0": 0.585,
+     "t1": 0.755
+    },
+    {
+     "w": "el",
+     "t0": 0.755,
+     "t1": 1.0
+    },
+    {
+     "w": "sueño,",
+     "t0": 1.0,
+     "t1": 1.642
+    },
+    {
+     "w": "el",
+     "t0": 1.755,
+     "t1": 1.868
+    },
+    {
+     "w": "espacio",
+     "t0": 1.868,
+     "t1": 2.189
+    },
+    {
+     "w": "entre",
+     "t0": 2.189,
+     "t1": 2.415
+    },
+    {
+     "w": "las",
+     "t0": 2.415,
+     "t1": 2.604
+    },
+    {
+     "w": "células",
+     "t0": 2.604,
+     "t1": 2.83
+    },
+    {
+     "w": "del",
+     "t0": 2.83,
+     "t1": 3.075
+    },
+    {
+     "w": "cerebro",
+     "t0": 3.075,
+     "t1": 3.528
+    },
+    {
+     "w": "aumentaba",
+     "t0": 3.528,
+     "t1": 4.057
+    },
+    {
+     "w": "un",
+     "t0": 4.057,
+     "t1": 4.189
+    },
+    {
+     "w": "sesenta",
+     "t0": 4.189,
+     "t1": 4.491
+    },
+    {
+     "w": "por",
+     "t0": 4.491,
+     "t1": 4.792
+    },
+    {
+     "w": "ciento.",
+     "t0": 4.792,
+     "t1": 5.094
+    },
+    {
+     "w": "Más",
+     "t0": 5.094,
+     "t1": 5.566
+    },
+    {
+     "w": "espacio",
+     "t0": 5.566,
+     "t1": 6.0
+    },
+    {
+     "w": "para",
+     "t0": 6.0,
+     "t1": 6.208
+    },
+    {
+     "w": "que",
+     "t0": 6.208,
+     "t1": 6.321
+    },
+    {
+     "w": "circule",
+     "t0": 6.321,
+     "t1": 6.717
+    },
+    {
+     "w": "el",
+     "t0": 6.717,
+     "t1": 6.83
+    },
+    {
+     "w": "líquido",
+     "t0": 6.83,
+     "t1": 7.151
+    },
+    {
+     "w": "que",
+     "t0": 7.151,
+     "t1": 7.226
+    },
+    {
+     "w": "limpia.",
+     "t0": 7.226,
+     "t1": 7.604
+    }
+   ]
+  },
+  {
+   "name": "s48",
+   "file": "media/L003/voz/s48.wav",
+   "dur": 6.7,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.913,
+    "tomas": 1,
+    "oido": "y una proteina llamada beta miloide asociada al alzamef se eliminaba el doble de rapido en los ratones dormidos que en los despiertos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "una",
+     "t0": 0.132,
+     "t1": 0.264
+    },
+    {
+     "w": "proteína",
+     "t0": 0.264,
+     "t1": 0.698
+    },
+    {
+     "w": "llamada",
+     "t0": 0.698,
+     "t1": 1.075
+    },
+    {
+     "w": "beta",
+     "t0": 1.075,
+     "t1": 1.302
+    },
+    {
+     "w": "amiloide,",
+     "t0": 1.302,
+     "t1": 1.755
+    },
+    {
+     "w": "asociada",
+     "t0": 1.755,
+     "t1": 2.434
+    },
+    {
+     "w": "al",
+     "t0": 2.434,
+     "t1": 2.679
+    },
+    {
+     "w": "alzhéimer,",
+     "t0": 2.679,
+     "t1": 3.415
+    },
+    {
+     "w": "se",
+     "t0": 3.415,
+     "t1": 3.585
+    },
+    {
+     "w": "eliminaba",
+     "t0": 3.585,
+     "t1": 4.038
+    },
+    {
+     "w": "el",
+     "t0": 4.038,
+     "t1": 4.151
+    },
+    {
+     "w": "doble",
+     "t0": 4.151,
+     "t1": 4.396
+    },
+    {
+     "w": "de",
+     "t0": 4.396,
+     "t1": 4.509
+    },
+    {
+     "w": "rápido",
+     "t0": 4.509,
+     "t1": 4.736
+    },
+    {
+     "w": "en",
+     "t0": 4.736,
+     "t1": 4.906
+    },
+    {
+     "w": "los",
+     "t0": 4.906,
+     "t1": 4.962
+    },
+    {
+     "w": "ratones",
+     "t0": 4.962,
+     "t1": 5.283
+    },
+    {
+     "w": "dormidos",
+     "t0": 5.283,
+     "t1": 5.66
+    },
+    {
+     "w": "que",
+     "t0": 5.66,
+     "t1": 5.83
+    },
+    {
+     "w": "en",
+     "t0": 5.83,
+     "t1": 5.925
+    },
+    {
+     "w": "los",
+     "t0": 5.925,
+     "t1": 6.0
+    },
+    {
+     "w": "despiertos.",
+     "t0": 6.0,
+     "t1": 6.566
+    }
+   ]
+  },
+  {
+   "name": "s49",
+   "file": "media/L003/voz/s49.wav",
+   "dur": 5.73,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "ojo eso se envidio en retones y no significa que una mala noche causa una enfermedad pero muestra que dormir no es apagarse es mantenimiento"
+   },
+   "palabras": [
+    {
+     "w": "Ojo:",
+     "t0": 0,
+     "t1": 0.302
+    },
+    {
+     "w": "eso",
+     "t0": 0.509,
+     "t1": 0.585
+    },
+    {
+     "w": "se",
+     "t0": 0.585,
+     "t1": 0.679
+    },
+    {
+     "w": "midió",
+     "t0": 0.679,
+     "t1": 0.906
+    },
+    {
+     "w": "en",
+     "t0": 0.906,
+     "t1": 0.943
+    },
+    {
+     "w": "ratones,",
+     "t0": 0.943,
+     "t1": 1.264
+    },
+    {
+     "w": "y",
+     "t0": 1.264,
+     "t1": 1.415
+    },
+    {
+     "w": "no",
+     "t0": 1.415,
+     "t1": 1.491
+    },
+    {
+     "w": "significa",
+     "t0": 1.491,
+     "t1": 1.736
+    },
+    {
+     "w": "que",
+     "t0": 1.736,
+     "t1": 1.981
+    },
+    {
+     "w": "una",
+     "t0": 1.981,
+     "t1": 2.094
+    },
+    {
+     "w": "mala",
+     "t0": 2.094,
+     "t1": 2.208
+    },
+    {
+     "w": "noche",
+     "t0": 2.208,
+     "t1": 2.453
+    },
+    {
+     "w": "cause",
+     "t0": 2.453,
+     "t1": 2.66
+    },
+    {
+     "w": "una",
+     "t0": 2.66,
+     "t1": 2.83
+    },
+    {
+     "w": "enfermedad.",
+     "t0": 2.83,
+     "t1": 3.34
+    },
+    {
+     "w": "Pero",
+     "t0": 3.528,
+     "t1": 3.585
+    },
+    {
+     "w": "muestra",
+     "t0": 3.585,
+     "t1": 3.83
+    },
+    {
+     "w": "que",
+     "t0": 3.83,
+     "t1": 3.925
+    },
+    {
+     "w": "dormir",
+     "t0": 3.925,
+     "t1": 4.132
+    },
+    {
+     "w": "no",
+     "t0": 4.132,
+     "t1": 4.396
+    },
+    {
+     "w": "es",
+     "t0": 4.396,
+     "t1": 4.472
+    },
+    {
+     "w": "apagarse.",
+     "t0": 4.472,
+     "t1": 4.887
+    },
+    {
+     "w": "Es",
+     "t0": 4.887,
+     "t1": 5.094
+    },
+    {
+     "w": "mantenimiento.",
+     "t0": 5.094,
+     "t1": 5.623
+    }
+   ]
+  },
+  {
+   "name": "s50",
+   "file": "media/L003/voz/s50.wav",
+   "dur": 6.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "ademas mientras huermes tu cerebro ordena lo que viviste en el dia por eso despues de una noche en vela aprender y recordar se vuelve tan dificil"
+   },
+   "palabras": [
+    {
+     "w": "Además,",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "mientras",
+     "t0": 0.623,
+     "t1": 0.774
+    },
+    {
+     "w": "duermes,",
+     "t0": 0.774,
+     "t1": 1.528
+    },
+    {
+     "w": "tu",
+     "t0": 1.528,
+     "t1": 1.585
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.585,
+     "t1": 1.925
+    },
+    {
+     "w": "ordena",
+     "t0": 1.925,
+     "t1": 2.321
+    },
+    {
+     "w": "lo",
+     "t0": 2.321,
+     "t1": 2.377
+    },
+    {
+     "w": "que",
+     "t0": 2.377,
+     "t1": 2.472
+    },
+    {
+     "w": "viviste",
+     "t0": 2.472,
+     "t1": 2.774
+    },
+    {
+     "w": "en",
+     "t0": 2.774,
+     "t1": 2.868
+    },
+    {
+     "w": "el",
+     "t0": 2.868,
+     "t1": 2.925
+    },
+    {
+     "w": "día.",
+     "t0": 2.925,
+     "t1": 3.075
+    },
+    {
+     "w": "Por",
+     "t0": 3.34,
+     "t1": 3.472
+    },
+    {
+     "w": "eso,",
+     "t0": 3.472,
+     "t1": 3.642
+    },
+    {
+     "w": "después",
+     "t0": 3.849,
+     "t1": 3.981
+    },
+    {
+     "w": "de",
+     "t0": 3.981,
+     "t1": 4.17
+    },
+    {
+     "w": "una",
+     "t0": 4.17,
+     "t1": 4.264
+    },
+    {
+     "w": "noche",
+     "t0": 4.264,
+     "t1": 4.453
+    },
+    {
+     "w": "en",
+     "t0": 4.453,
+     "t1": 4.566
+    },
+    {
+     "w": "vela,",
+     "t0": 4.566,
+     "t1": 4.83
+    },
+    {
+     "w": "aprender",
+     "t0": 5.019,
+     "t1": 5.208
+    },
+    {
+     "w": "y",
+     "t0": 5.208,
+     "t1": 5.396
+    },
+    {
+     "w": "recordar",
+     "t0": 5.396,
+     "t1": 5.774
+    },
+    {
+     "w": "se",
+     "t0": 5.774,
+     "t1": 5.887
+    },
+    {
+     "w": "vuelve",
+     "t0": 5.887,
+     "t1": 6.132
+    },
+    {
+     "w": "tan",
+     "t0": 6.132,
+     "t1": 6.226
+    },
+    {
+     "w": "difícil.",
+     "t0": 6.226,
+     "t1": 6.491
+    }
+   ]
+  },
+  {
+   "name": "s51",
+   "file": "media/L003/voz/s51.wav",
+   "dur": 4.72,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.974,
+    "tomas": 2,
+    "oido": "volvamos con randy dias cuatro cinco o seis la casa esta llena de gente que quiere ver si lo logra"
+   },
+   "palabras": [
+    {
+     "w": "Volvamos",
+     "t0": 0,
+     "t1": 0.396
+    },
+    {
+     "w": "con",
+     "t0": 0.396,
+     "t1": 0.547
+    },
+    {
+     "w": "Randy.",
+     "t0": 0.547,
+     "t1": 0.792
+    },
+    {
+     "w": "Días",
+     "t0": 1.094,
+     "t1": 1.34
+    },
+    {
+     "w": "cuatro,",
+     "t0": 1.34,
+     "t1": 1.528
+    },
+    {
+     "w": "cinco,",
+     "t0": 1.679,
+     "t1": 1.943
+    },
+    {
+     "w": "seis.",
+     "t0": 2.094,
+     "t1": 2.34
+    },
+    {
+     "w": "La",
+     "t0": 2.642,
+     "t1": 2.755
+    },
+    {
+     "w": "casa",
+     "t0": 2.755,
+     "t1": 2.906
+    },
+    {
+     "w": "está",
+     "t0": 2.906,
+     "t1": 3.094
+    },
+    {
+     "w": "llena",
+     "t0": 3.094,
+     "t1": 3.34
+    },
+    {
+     "w": "de",
+     "t0": 3.34,
+     "t1": 3.434
+    },
+    {
+     "w": "gente",
+     "t0": 3.434,
+     "t1": 3.623
+    },
+    {
+     "w": "que",
+     "t0": 3.623,
+     "t1": 3.792
+    },
+    {
+     "w": "quiere",
+     "t0": 3.792,
+     "t1": 3.943
+    },
+    {
+     "w": "ver",
+     "t0": 3.943,
+     "t1": 4.094
+    },
+    {
+     "w": "si",
+     "t0": 4.094,
+     "t1": 4.208
+    },
+    {
+     "w": "lo",
+     "t0": 4.208,
+     "t1": 4.321
+    },
+    {
+     "w": "logra.",
+     "t0": 4.321,
+     "t1": 4.604
+    }
+   ]
+  },
+  {
+   "name": "s52",
+   "file": "media/L003/voz/s52.wav",
+   "dur": 4.74,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 2,
+    "oido": "para mantenerse despierto salian a caminar jugaban al basket hacian cualquier cosa menos quedarse quietos"
+   },
+   "palabras": [
+    {
+     "w": "Para",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "mantenerse",
+     "t0": 0.132,
+     "t1": 0.566
+    },
+    {
+     "w": "despierto,",
+     "t0": 0.566,
+     "t1": 1.038
+    },
+    {
+     "w": "salían",
+     "t0": 1.208,
+     "t1": 1.509
+    },
+    {
+     "w": "a",
+     "t0": 1.509,
+     "t1": 1.566
+    },
+    {
+     "w": "caminar,",
+     "t0": 1.566,
+     "t1": 1.962
+    },
+    {
+     "w": "jugaban",
+     "t0": 2.132,
+     "t1": 2.415
+    },
+    {
+     "w": "al",
+     "t0": 2.415,
+     "t1": 2.509
+    },
+    {
+     "w": "básquet,",
+     "t0": 2.509,
+     "t1": 3.057
+    },
+    {
+     "w": "hacían",
+     "t0": 3.057,
+     "t1": 3.245
+    },
+    {
+     "w": "cualquier",
+     "t0": 3.245,
+     "t1": 3.358
+    },
+    {
+     "w": "cosa",
+     "t0": 3.358,
+     "t1": 3.642
+    },
+    {
+     "w": "menos",
+     "t0": 3.642,
+     "t1": 3.849
+    },
+    {
+     "w": "quedarse",
+     "t0": 3.849,
+     "t1": 4.17
+    },
+    {
+     "w": "quietos.",
+     "t0": 4.17,
+     "t1": 4.623
+    }
+   ]
+  },
+  {
+   "name": "s53",
+   "file": "media/L003/voz/s53.wav",
+   "dur": 4.72,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "y aqui aparece un detalle curioso al decimo dia segun demens randy le gano jugando al pinball"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "aquí",
+     "t0": 0.113,
+     "t1": 0.226
+    },
+    {
+     "w": "aparece",
+     "t0": 0.226,
+     "t1": 0.472
+    },
+    {
+     "w": "un",
+     "t0": 0.472,
+     "t1": 0.66
+    },
+    {
+     "w": "detalle",
+     "t0": 0.66,
+     "t1": 0.943
+    },
+    {
+     "w": "curioso.",
+     "t0": 0.943,
+     "t1": 1.472
+    },
+    {
+     "w": "Al",
+     "t0": 1.585,
+     "t1": 1.755
+    },
+    {
+     "w": "décimo",
+     "t0": 1.755,
+     "t1": 2.057
+    },
+    {
+     "w": "día,",
+     "t0": 2.057,
+     "t1": 2.264
+    },
+    {
+     "w": "según",
+     "t0": 2.396,
+     "t1": 2.585
+    },
+    {
+     "w": "Dement,",
+     "t0": 2.585,
+     "t1": 3.283
+    },
+    {
+     "w": "Randy",
+     "t0": 3.283,
+     "t1": 3.509
+    },
+    {
+     "w": "le",
+     "t0": 3.509,
+     "t1": 3.66
+    },
+    {
+     "w": "ganó",
+     "t0": 3.66,
+     "t1": 3.868
+    },
+    {
+     "w": "jugando",
+     "t0": 3.868,
+     "t1": 4.17
+    },
+    {
+     "w": "al",
+     "t0": 4.17,
+     "t1": 4.283
+    },
+    {
+     "w": "pinball.",
+     "t0": 4.283,
+     "t1": 4.604
+    }
+   ]
+  },
+  {
+   "name": "s54",
+   "file": "media/L003/voz/s54.wav",
+   "dur": 7.12,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como puede ser parte de la explicacion en tareas cortas y emocionantes el cerebro puede reunir fuerzas por un rato lo dificil es sostener la atencion"
+   },
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "puede",
+     "t0": 0.113,
+     "t1": 0.321
+    },
+    {
+     "w": "ser?",
+     "t0": 0.321,
+     "t1": 0.585
+    },
+    {
+     "w": "Parte",
+     "t0": 0.849,
+     "t1": 1.019
+    },
+    {
+     "w": "de",
+     "t0": 1.019,
+     "t1": 1.189
+    },
+    {
+     "w": "la",
+     "t0": 1.189,
+     "t1": 1.245
+    },
+    {
+     "w": "explicación:",
+     "t0": 1.245,
+     "t1": 1.736
+    },
+    {
+     "w": "en",
+     "t0": 1.981,
+     "t1": 2.038
+    },
+    {
+     "w": "tareas",
+     "t0": 2.038,
+     "t1": 2.302
+    },
+    {
+     "w": "cortas",
+     "t0": 2.302,
+     "t1": 2.698
+    },
+    {
+     "w": "y",
+     "t0": 2.698,
+     "t1": 2.792
+    },
+    {
+     "w": "emocionantes,",
+     "t0": 2.792,
+     "t1": 3.321
+    },
+    {
+     "w": "el",
+     "t0": 3.66,
+     "t1": 3.755
+    },
+    {
+     "w": "cerebro",
+     "t0": 3.755,
+     "t1": 4.075
+    },
+    {
+     "w": "puede",
+     "t0": 4.075,
+     "t1": 4.226
+    },
+    {
+     "w": "reunir",
+     "t0": 4.226,
+     "t1": 4.585
+    },
+    {
+     "w": "fuerzas",
+     "t0": 4.585,
+     "t1": 4.868
+    },
+    {
+     "w": "por",
+     "t0": 4.868,
+     "t1": 5.094
+    },
+    {
+     "w": "un",
+     "t0": 5.094,
+     "t1": 5.189
+    },
+    {
+     "w": "rato.",
+     "t0": 5.189,
+     "t1": 5.528
+    },
+    {
+     "w": "Lo",
+     "t0": 5.755,
+     "t1": 5.83
+    },
+    {
+     "w": "difícil",
+     "t0": 5.83,
+     "t1": 6.057
+    },
+    {
+     "w": "es",
+     "t0": 6.057,
+     "t1": 6.283
+    },
+    {
+     "w": "sostener",
+     "t0": 6.283,
+     "t1": 6.642
+    },
+    {
+     "w": "la",
+     "t0": 6.642,
+     "t1": 6.736
+    },
+    {
+     "w": "atención.",
+     "t0": 6.736,
+     "t1": 7.0
+    }
+   ]
+  },
+  {
+   "name": "s55",
+   "file": "media/L003/voz/s55.wav",
+   "dur": 6.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo mostro el dia once en una prueba de calculo se detuvo a mitad de camino le preguntaron por que respondio que habia olvidado que estaba haciendo"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "mostró",
+     "t0": 0.17,
+     "t1": 0.453
+    },
+    {
+     "w": "el",
+     "t0": 0.453,
+     "t1": 0.547
+    },
+    {
+     "w": "día",
+     "t0": 0.547,
+     "t1": 0.679
+    },
+    {
+     "w": "once.",
+     "t0": 0.679,
+     "t1": 0.962
+    },
+    {
+     "w": "En",
+     "t0": 1.34,
+     "t1": 1.472
+    },
+    {
+     "w": "una",
+     "t0": 1.472,
+     "t1": 1.566
+    },
+    {
+     "w": "prueba",
+     "t0": 1.566,
+     "t1": 1.736
+    },
+    {
+     "w": "de",
+     "t0": 1.736,
+     "t1": 1.868
+    },
+    {
+     "w": "cálculo,",
+     "t0": 1.868,
+     "t1": 2.208
+    },
+    {
+     "w": "se",
+     "t0": 2.208,
+     "t1": 2.358
+    },
+    {
+     "w": "detuvo",
+     "t0": 2.358,
+     "t1": 2.604
+    },
+    {
+     "w": "a",
+     "t0": 2.604,
+     "t1": 2.642
+    },
+    {
+     "w": "mitad",
+     "t0": 2.642,
+     "t1": 2.736
+    },
+    {
+     "w": "de",
+     "t0": 2.736,
+     "t1": 2.906
+    },
+    {
+     "w": "camino.",
+     "t0": 2.906,
+     "t1": 3.208
+    },
+    {
+     "w": "Le",
+     "t0": 3.377,
+     "t1": 3.434
+    },
+    {
+     "w": "preguntaron",
+     "t0": 3.434,
+     "t1": 3.811
+    },
+    {
+     "w": "por",
+     "t0": 3.811,
+     "t1": 3.943
+    },
+    {
+     "w": "qué.",
+     "t0": 3.943,
+     "t1": 4.113
+    },
+    {
+     "w": "Respondió",
+     "t0": 4.472,
+     "t1": 4.811
+    },
+    {
+     "w": "que",
+     "t0": 4.811,
+     "t1": 4.906
+    },
+    {
+     "w": "había",
+     "t0": 4.906,
+     "t1": 4.981
+    },
+    {
+     "w": "olvidado",
+     "t0": 4.981,
+     "t1": 5.321
+    },
+    {
+     "w": "qué",
+     "t0": 5.321,
+     "t1": 5.453
+    },
+    {
+     "w": "estaba",
+     "t0": 5.453,
+     "t1": 5.679
+    },
+    {
+     "w": "haciendo.",
+     "t0": 5.679,
+     "t1": 5.962
+    }
+   ]
+  },
+  {
+   "name": "s56",
+   "file": "media/L003/voz/s56.wav",
+   "dur": 4.39,
+   "voz": "hombre",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el mismo lo recordo decadas despues el dia once tenia la paciencia muy corta"
+   },
+   "palabras": [
+    {
+     "w": "Él",
+     "t0": 0,
+     "t1": 0.208
+    },
+    {
+     "w": "mismo",
+     "t0": 0.208,
+     "t1": 0.434
+    },
+    {
+     "w": "lo",
+     "t0": 0.434,
+     "t1": 0.604
+    },
+    {
+     "w": "recordó",
+     "t0": 0.604,
+     "t1": 1.019
+    },
+    {
+     "w": "décadas",
+     "t0": 1.019,
+     "t1": 1.358
+    },
+    {
+     "w": "después:",
+     "t0": 1.358,
+     "t1": 1.736
+    },
+    {
+     "w": "el",
+     "t0": 2.151,
+     "t1": 2.396
+    },
+    {
+     "w": "día",
+     "t0": 2.396,
+     "t1": 2.528
+    },
+    {
+     "w": "once",
+     "t0": 2.528,
+     "t1": 2.755
+    },
+    {
+     "w": "tenía",
+     "t0": 2.755,
+     "t1": 3.094
+    },
+    {
+     "w": "la",
+     "t0": 3.094,
+     "t1": 3.208
+    },
+    {
+     "w": "paciencia",
+     "t0": 3.208,
+     "t1": 3.66
+    },
+    {
+     "w": "muy",
+     "t0": 3.66,
+     "t1": 3.83
+    },
+    {
+     "w": "corta.",
+     "t0": 3.83,
+     "t1": 4.264
+    }
+   ]
+  },
+  {
+   "name": "s57",
+   "file": "media/L003/voz/s57.wav",
+   "dur": 4.12,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.917,
+    "tomas": 4,
+    "oido": "ocho de enero de mil novecientos sesenta y cuatro el record el record"
+   },
+   "palabras": [
+    {
+     "w": "Ocho",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "de",
+     "t0": 0.264,
+     "t1": 0.472
+    },
+    {
+     "w": "enero",
+     "t0": 0.472,
+     "t1": 0.774
+    },
+    {
+     "w": "de",
+     "t0": 0.774,
+     "t1": 0.943
+    },
+    {
+     "w": "mil",
+     "t0": 0.943,
+     "t1": 1.211
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.211,
+     "t1": 1.479
+    },
+    {
+     "w": "sesenta",
+     "t0": 1.479,
+     "t1": 1.747
+    },
+    {
+     "w": "y",
+     "t0": 1.747,
+     "t1": 2.015
+    },
+    {
+     "w": "cuatro.",
+     "t0": 2.015,
+     "t1": 2.283
+    },
+    {
+     "w": "El",
+     "t0": 2.623,
+     "t1": 2.83
+    },
+    {
+     "w": "récord.",
+     "t0": 2.83,
+     "t1": 3.132
+    }
+   ]
+  },
+  {
+   "name": "s58",
+   "file": "media/L003/voz/s58.wav",
+   "dur": 5.2,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "randy gartner estuvo despierto once dias y veinticinco minutos en total doscientos sesenta y cuatro horas"
+   },
+   "palabras": [
+    {
+     "w": "Randy",
+     "t0": 0,
+     "t1": 0.226
+    },
+    {
+     "w": "Gardner",
+     "t0": 0.226,
+     "t1": 0.679
+    },
+    {
+     "w": "estuvo",
+     "t0": 0.679,
+     "t1": 1.075
+    },
+    {
+     "w": "despierto",
+     "t0": 1.075,
+     "t1": 1.472
+    },
+    {
+     "w": "once",
+     "t0": 1.472,
+     "t1": 1.736
+    },
+    {
+     "w": "días",
+     "t0": 1.736,
+     "t1": 2.094
+    },
+    {
+     "w": "y",
+     "t0": 2.094,
+     "t1": 2.245
+    },
+    {
+     "w": "veinticinco",
+     "t0": 2.245,
+     "t1": 2.566
+    },
+    {
+     "w": "minutos.",
+     "t0": 2.566,
+     "t1": 2.943
+    },
+    {
+     "w": "En",
+     "t0": 3.434,
+     "t1": 3.528
+    },
+    {
+     "w": "total,",
+     "t0": 3.528,
+     "t1": 3.717
+    },
+    {
+     "w": "doscientas",
+     "t0": 3.717,
+     "t1": 3.991
+    },
+    {
+     "w": "sesenta",
+     "t0": 3.991,
+     "t1": 4.264
+    },
+    {
+     "w": "y",
+     "t0": 4.264,
+     "t1": 4.538
+    },
+    {
+     "w": "cuatro",
+     "t0": 4.538,
+     "t1": 4.811
+    },
+    {
+     "w": "horas.",
+     "t0": 4.811,
+     "t1": 5.075
+    }
+   ]
+  },
+  {
+   "name": "s59",
+   "file": "media/L003/voz/s59.wav",
+   "dur": 3.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y despues durmio catorce horas y cuarenta y seis minutos seguidas"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "después?",
+     "t0": 0.189,
+     "t1": 0.472
+    },
+    {
+     "w": "Durmió",
+     "t0": 0.472,
+     "t1": 1.302
+    },
+    {
+     "w": "catorce",
+     "t0": 1.302,
+     "t1": 1.604
+    },
+    {
+     "w": "horas",
+     "t0": 1.604,
+     "t1": 1.849
+    },
+    {
+     "w": "y",
+     "t0": 1.849,
+     "t1": 2.075
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.075,
+     "t1": 2.239
+    },
+    {
+     "w": "y",
+     "t0": 2.239,
+     "t1": 2.403
+    },
+    {
+     "w": "seis",
+     "t0": 2.403,
+     "t1": 2.566
+    },
+    {
+     "w": "minutos",
+     "t0": 2.566,
+     "t1": 2.868
+    },
+    {
+     "w": "seguidas.",
+     "t0": 2.868,
+     "t1": 3.358
+    }
+   ]
+  },
+  {
+   "name": "s60",
+   "file": "media/L003/voz/s60.wav",
+   "dur": 6.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.951,
+    "tomas": 1,
+    "oido": "en ese momento parecio recuperarse muy rapido volvio al colegio y siguio con su vida por eso su caso se cito durante anos como prueba en el que no pasaba nada"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "ese",
+     "t0": 0.189,
+     "t1": 0.321
+    },
+    {
+     "w": "momento",
+     "t0": 0.321,
+     "t1": 0.623
+    },
+    {
+     "w": "pareció",
+     "t0": 0.623,
+     "t1": 1.0
+    },
+    {
+     "w": "recuperarse",
+     "t0": 1.0,
+     "t1": 1.547
+    },
+    {
+     "w": "muy",
+     "t0": 1.547,
+     "t1": 1.736
+    },
+    {
+     "w": "rápido.",
+     "t0": 1.736,
+     "t1": 2.057
+    },
+    {
+     "w": "Volvió",
+     "t0": 2.321,
+     "t1": 2.547
+    },
+    {
+     "w": "al",
+     "t0": 2.547,
+     "t1": 2.604
+    },
+    {
+     "w": "colegio",
+     "t0": 2.604,
+     "t1": 2.943
+    },
+    {
+     "w": "y",
+     "t0": 2.943,
+     "t1": 3.0
+    },
+    {
+     "w": "siguió",
+     "t0": 3.0,
+     "t1": 3.208
+    },
+    {
+     "w": "con",
+     "t0": 3.208,
+     "t1": 3.34
+    },
+    {
+     "w": "su",
+     "t0": 3.34,
+     "t1": 3.434
+    },
+    {
+     "w": "vida.",
+     "t0": 3.434,
+     "t1": 3.604
+    },
+    {
+     "w": "Por",
+     "t0": 3.811,
+     "t1": 3.83
+    },
+    {
+     "w": "eso",
+     "t0": 3.83,
+     "t1": 4.0
+    },
+    {
+     "w": "su",
+     "t0": 4.0,
+     "t1": 4.113
+    },
+    {
+     "w": "caso",
+     "t0": 4.113,
+     "t1": 4.283
+    },
+    {
+     "w": "se",
+     "t0": 4.283,
+     "t1": 4.453
+    },
+    {
+     "w": "citó",
+     "t0": 4.453,
+     "t1": 4.679
+    },
+    {
+     "w": "durante",
+     "t0": 4.679,
+     "t1": 4.811
+    },
+    {
+     "w": "años",
+     "t0": 4.811,
+     "t1": 5.094
+    },
+    {
+     "w": "como",
+     "t0": 5.094,
+     "t1": 5.283
+    },
+    {
+     "w": "prueba",
+     "t0": 5.283,
+     "t1": 5.528
+    },
+    {
+     "w": "de",
+     "t0": 5.528,
+     "t1": 5.698
+    },
+    {
+     "w": "que",
+     "t0": 5.698,
+     "t1": 5.774
+    },
+    {
+     "w": "no",
+     "t0": 5.774,
+     "t1": 5.868
+    },
+    {
+     "w": "pasaba",
+     "t0": 5.868,
+     "t1": 6.132
+    },
+    {
+     "w": "nada.",
+     "t0": 6.132,
+     "t1": 6.302
+    }
+   ]
+  },
+  {
+   "name": "s61",
+   "file": "media/L003/voz/s61.wav",
+   "dur": 3.49,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero de verdad no paso nada guarda esa pregunta vamos a volver a ella"
+   },
+   "palabras": [
+    {
+     "w": "Pero,",
+     "t0": 0,
+     "t1": 0.208
+    },
+    {
+     "w": "¿de",
+     "t0": 0.566,
+     "t1": 0.642
+    },
+    {
+     "w": "verdad",
+     "t0": 0.642,
+     "t1": 0.83
+    },
+    {
+     "w": "no",
+     "t0": 0.83,
+     "t1": 0.962
+    },
+    {
+     "w": "pasó",
+     "t0": 0.962,
+     "t1": 1.132
+    },
+    {
+     "w": "nada?",
+     "t0": 1.132,
+     "t1": 1.434
+    },
+    {
+     "w": "Guarda",
+     "t0": 1.717,
+     "t1": 1.925
+    },
+    {
+     "w": "esa",
+     "t0": 1.925,
+     "t1": 2.0
+    },
+    {
+     "w": "pregunta.",
+     "t0": 2.0,
+     "t1": 2.34
+    },
+    {
+     "w": "Vamos",
+     "t0": 2.642,
+     "t1": 2.811
+    },
+    {
+     "w": "a",
+     "t0": 2.811,
+     "t1": 2.925
+    },
+    {
+     "w": "volver",
+     "t0": 2.925,
+     "t1": 3.057
+    },
+    {
+     "w": "a",
+     "t0": 3.057,
+     "t1": 3.245
+    },
+    {
+     "w": "ella.",
+     "t0": 3.245,
+     "t1": 3.377
+    }
+   ]
+  },
+  {
+   "name": "s62",
+   "file": "media/L003/voz/s62.wav",
+   "dur": 7.63,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo que si cambio fue el mundo de los records en los anos noventa guinness dejo de aceptar intentos de pasar mas tiempo sin dormir por el dano que pueden causar"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "que",
+     "t0": 0.151,
+     "t1": 0.264
+    },
+    {
+     "w": "sí",
+     "t0": 0.264,
+     "t1": 0.396
+    },
+    {
+     "w": "cambió",
+     "t0": 0.396,
+     "t1": 0.774
+    },
+    {
+     "w": "fue",
+     "t0": 0.774,
+     "t1": 0.925
+    },
+    {
+     "w": "el",
+     "t0": 0.925,
+     "t1": 1.038
+    },
+    {
+     "w": "mundo",
+     "t0": 1.038,
+     "t1": 1.208
+    },
+    {
+     "w": "de",
+     "t0": 1.208,
+     "t1": 1.358
+    },
+    {
+     "w": "los",
+     "t0": 1.358,
+     "t1": 1.472
+    },
+    {
+     "w": "récords.",
+     "t0": 1.472,
+     "t1": 1.849
+    },
+    {
+     "w": "En",
+     "t0": 2.057,
+     "t1": 2.17
+    },
+    {
+     "w": "los",
+     "t0": 2.17,
+     "t1": 2.245
+    },
+    {
+     "w": "años",
+     "t0": 2.245,
+     "t1": 2.453
+    },
+    {
+     "w": "noventa,",
+     "t0": 2.453,
+     "t1": 2.83
+    },
+    {
+     "w": "Guinness",
+     "t0": 3.226,
+     "t1": 3.528
+    },
+    {
+     "w": "dejó",
+     "t0": 3.528,
+     "t1": 3.774
+    },
+    {
+     "w": "de",
+     "t0": 3.774,
+     "t1": 3.849
+    },
+    {
+     "w": "aceptar",
+     "t0": 3.849,
+     "t1": 4.245
+    },
+    {
+     "w": "intentos",
+     "t0": 4.245,
+     "t1": 4.679
+    },
+    {
+     "w": "de",
+     "t0": 4.679,
+     "t1": 4.755
+    },
+    {
+     "w": "pasar",
+     "t0": 4.755,
+     "t1": 4.981
+    },
+    {
+     "w": "más",
+     "t0": 4.981,
+     "t1": 5.226
+    },
+    {
+     "w": "tiempo",
+     "t0": 5.226,
+     "t1": 5.472
+    },
+    {
+     "w": "sin",
+     "t0": 5.472,
+     "t1": 5.679
+    },
+    {
+     "w": "dormir,",
+     "t0": 5.679,
+     "t1": 5.962
+    },
+    {
+     "w": "por",
+     "t0": 6.283,
+     "t1": 6.396
+    },
+    {
+     "w": "el",
+     "t0": 6.396,
+     "t1": 6.509
+    },
+    {
+     "w": "daño",
+     "t0": 6.509,
+     "t1": 6.774
+    },
+    {
+     "w": "que",
+     "t0": 6.774,
+     "t1": 6.868
+    },
+    {
+     "w": "pueden",
+     "t0": 6.868,
+     "t1": 7.075
+    },
+    {
+     "w": "causar.",
+     "t0": 7.075,
+     "t1": 7.509
+    }
+   ]
+  },
+  {
+   "name": "s63",
+   "file": "media/L003/voz/s63.wav",
+   "dur": 4.37,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si alguien siguiera mucho mas se puede morir por no dormir para eso hay que mirar experimentos con animales"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "si",
+     "t0": 0.113,
+     "t1": 0.17
+    },
+    {
+     "w": "alguien",
+     "t0": 0.17,
+     "t1": 0.396
+    },
+    {
+     "w": "siguiera",
+     "t0": 0.396,
+     "t1": 0.698
+    },
+    {
+     "w": "mucho",
+     "t0": 0.698,
+     "t1": 0.868
+    },
+    {
+     "w": "más?",
+     "t0": 0.868,
+     "t1": 1.151
+    },
+    {
+     "w": "¿Se",
+     "t0": 1.509,
+     "t1": 1.585
+    },
+    {
+     "w": "puede",
+     "t0": 1.585,
+     "t1": 1.755
+    },
+    {
+     "w": "morir",
+     "t0": 1.755,
+     "t1": 2.057
+    },
+    {
+     "w": "por",
+     "t0": 2.057,
+     "t1": 2.151
+    },
+    {
+     "w": "no",
+     "t0": 2.151,
+     "t1": 2.245
+    },
+    {
+     "w": "dormir?",
+     "t0": 2.245,
+     "t1": 2.509
+    },
+    {
+     "w": "Para",
+     "t0": 2.717,
+     "t1": 2.83
+    },
+    {
+     "w": "eso",
+     "t0": 2.83,
+     "t1": 2.962
+    },
+    {
+     "w": "hay",
+     "t0": 2.962,
+     "t1": 3.057
+    },
+    {
+     "w": "que",
+     "t0": 3.057,
+     "t1": 3.132
+    },
+    {
+     "w": "mirar",
+     "t0": 3.132,
+     "t1": 3.358
+    },
+    {
+     "w": "experimentos",
+     "t0": 3.358,
+     "t1": 3.887
+    },
+    {
+     "w": "con",
+     "t0": 3.887,
+     "t1": 4.0
+    },
+    {
+     "w": "animales.",
+     "t0": 4.0,
+     "t1": 4.245
+    }
+   ]
+  },
+  {
+   "name": "s64",
+   "file": "media/L003/voz/s64.wav",
+   "dur": 6.03,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 2,
+    "oido": "en la universidad de chicago el equipo de alain rechafen impidio dormir por completo a un grupo de ratas de forma continua"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "la",
+     "t0": 0.189,
+     "t1": 0.264
+    },
+    {
+     "w": "Universidad",
+     "t0": 0.264,
+     "t1": 0.792
+    },
+    {
+     "w": "de",
+     "t0": 0.792,
+     "t1": 0.887
+    },
+    {
+     "w": "Chicago,",
+     "t0": 0.887,
+     "t1": 1.245
+    },
+    {
+     "w": "el",
+     "t0": 1.547,
+     "t1": 1.623
+    },
+    {
+     "w": "equipo",
+     "t0": 1.623,
+     "t1": 1.83
+    },
+    {
+     "w": "de",
+     "t0": 1.83,
+     "t1": 2.019
+    },
+    {
+     "w": "Allan",
+     "t0": 2.019,
+     "t1": 2.434
+    },
+    {
+     "w": "Rechtschaffen",
+     "t0": 2.434,
+     "t1": 2.849
+    },
+    {
+     "w": "impidió",
+     "t0": 2.849,
+     "t1": 3.302
+    },
+    {
+     "w": "dormir",
+     "t0": 3.302,
+     "t1": 3.491
+    },
+    {
+     "w": "por",
+     "t0": 3.491,
+     "t1": 3.717
+    },
+    {
+     "w": "completo",
+     "t0": 3.717,
+     "t1": 4.019
+    },
+    {
+     "w": "a",
+     "t0": 4.019,
+     "t1": 4.189
+    },
+    {
+     "w": "un",
+     "t0": 4.189,
+     "t1": 4.264
+    },
+    {
+     "w": "grupo",
+     "t0": 4.264,
+     "t1": 4.434
+    },
+    {
+     "w": "de",
+     "t0": 4.434,
+     "t1": 4.604
+    },
+    {
+     "w": "ratas,",
+     "t0": 4.604,
+     "t1": 5.038
+    },
+    {
+     "w": "de",
+     "t0": 5.038,
+     "t1": 5.264
+    },
+    {
+     "w": "forma",
+     "t0": 5.264,
+     "t1": 5.491
+    },
+    {
+     "w": "continua.",
+     "t0": 5.491,
+     "t1": 5.906
+    }
+   ]
+  },
+  {
+   "name": "s65",
+   "file": "media/L003/voz/s65.wav",
+   "dur": 5.59,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todas murieron o tuvieron que ser sacrificadas cuando la muerte parecia inminente en un plazo de entre once y treinta y dos dias"
+   },
+   "palabras": [
+    {
+     "w": "Todas",
+     "t0": 0,
+     "t1": 0.226
+    },
+    {
+     "w": "murieron,",
+     "t0": 0.226,
+     "t1": 0.66
+    },
+    {
+     "w": "o",
+     "t0": 0.66,
+     "t1": 0.887
+    },
+    {
+     "w": "tuvieron",
+     "t0": 0.887,
+     "t1": 1.226
+    },
+    {
+     "w": "que",
+     "t0": 1.226,
+     "t1": 1.321
+    },
+    {
+     "w": "ser",
+     "t0": 1.321,
+     "t1": 1.453
+    },
+    {
+     "w": "sacrificadas",
+     "t0": 1.453,
+     "t1": 2.019
+    },
+    {
+     "w": "cuando",
+     "t0": 2.019,
+     "t1": 2.189
+    },
+    {
+     "w": "la",
+     "t0": 2.189,
+     "t1": 2.358
+    },
+    {
+     "w": "muerte",
+     "t0": 2.358,
+     "t1": 2.547
+    },
+    {
+     "w": "parecía",
+     "t0": 2.547,
+     "t1": 2.962
+    },
+    {
+     "w": "inminente,",
+     "t0": 2.962,
+     "t1": 3.472
+    },
+    {
+     "w": "en",
+     "t0": 3.472,
+     "t1": 3.868
+    },
+    {
+     "w": "un",
+     "t0": 3.868,
+     "t1": 3.943
+    },
+    {
+     "w": "plazo",
+     "t0": 3.943,
+     "t1": 4.226
+    },
+    {
+     "w": "de",
+     "t0": 4.226,
+     "t1": 4.321
+    },
+    {
+     "w": "entre",
+     "t0": 4.321,
+     "t1": 4.434
+    },
+    {
+     "w": "once",
+     "t0": 4.434,
+     "t1": 4.679
+    },
+    {
+     "w": "y",
+     "t0": 4.679,
+     "t1": 4.83
+    },
+    {
+     "w": "treinta",
+     "t0": 4.83,
+     "t1": 4.962
+    },
+    {
+     "w": "y",
+     "t0": 4.962,
+     "t1": 5.094
+    },
+    {
+     "w": "dos",
+     "t0": 5.094,
+     "t1": 5.226
+    },
+    {
+     "w": "días.",
+     "t0": 5.226,
+     "t1": 5.472
+    }
+   ]
+  },
+  {
+   "name": "s66",
+   "file": "media/L003/voz/s66.wav",
+   "dur": 5.46,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "antes se veian debilitadas coneridas en la cola y las patas y perdian peso aunque comian cada vez mas"
+   },
+   "palabras": [
+    {
+     "w": "Antes,",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "se",
+     "t0": 0.321,
+     "t1": 0.642
+    },
+    {
+     "w": "veían",
+     "t0": 0.642,
+     "t1": 0.925
+    },
+    {
+     "w": "debilitadas,",
+     "t0": 0.925,
+     "t1": 1.509
+    },
+    {
+     "w": "con",
+     "t0": 1.509,
+     "t1": 1.802
+    },
+    {
+     "w": "heridas",
+     "t0": 1.802,
+     "t1": 2.094
+    },
+    {
+     "w": "en",
+     "t0": 2.094,
+     "t1": 2.226
+    },
+    {
+     "w": "la",
+     "t0": 2.226,
+     "t1": 2.321
+    },
+    {
+     "w": "cola",
+     "t0": 2.321,
+     "t1": 2.528
+    },
+    {
+     "w": "y",
+     "t0": 2.528,
+     "t1": 2.623
+    },
+    {
+     "w": "las",
+     "t0": 2.623,
+     "t1": 2.755
+    },
+    {
+     "w": "patas,",
+     "t0": 2.755,
+     "t1": 3.208
+    },
+    {
+     "w": "y",
+     "t0": 3.208,
+     "t1": 3.509
+    },
+    {
+     "w": "perdían",
+     "t0": 3.509,
+     "t1": 3.868
+    },
+    {
+     "w": "peso",
+     "t0": 3.868,
+     "t1": 4.151
+    },
+    {
+     "w": "aunque",
+     "t0": 4.151,
+     "t1": 4.434
+    },
+    {
+     "w": "comían",
+     "t0": 4.434,
+     "t1": 4.811
+    },
+    {
+     "w": "cada",
+     "t0": 4.811,
+     "t1": 4.962
+    },
+    {
+     "w": "vez",
+     "t0": 4.962,
+     "t1": 5.151
+    },
+    {
+     "w": "más.",
+     "t0": 5.151,
+     "t1": 5.34
+    }
+   ]
+  },
+  {
+   "name": "s67",
+   "file": "media/L003/voz/s67.wav",
+   "dur": 5.15,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.92,
+    "tomas": 1,
+    "oido": "tu gasto de energia llego a mas del doble de lo normal lo mas extrano no se encontro una causa anatomica plara de la muerte"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.075
+    },
+    {
+     "w": "gasto",
+     "t0": 0.075,
+     "t1": 0.34
+    },
+    {
+     "w": "de",
+     "t0": 0.34,
+     "t1": 0.396
+    },
+    {
+     "w": "energía",
+     "t0": 0.396,
+     "t1": 0.679
+    },
+    {
+     "w": "llegó",
+     "t0": 0.679,
+     "t1": 1.038
+    },
+    {
+     "w": "a",
+     "t0": 1.038,
+     "t1": 1.17
+    },
+    {
+     "w": "más",
+     "t0": 1.17,
+     "t1": 1.302
+    },
+    {
+     "w": "del",
+     "t0": 1.302,
+     "t1": 1.472
+    },
+    {
+     "w": "doble",
+     "t0": 1.472,
+     "t1": 1.698
+    },
+    {
+     "w": "de",
+     "t0": 1.698,
+     "t1": 1.792
+    },
+    {
+     "w": "lo",
+     "t0": 1.792,
+     "t1": 1.868
+    },
+    {
+     "w": "normal.",
+     "t0": 1.868,
+     "t1": 2.132
+    },
+    {
+     "w": "Lo",
+     "t0": 2.415,
+     "t1": 2.434
+    },
+    {
+     "w": "más",
+     "t0": 2.434,
+     "t1": 2.566
+    },
+    {
+     "w": "extraño:",
+     "t0": 2.566,
+     "t1": 3.0
+    },
+    {
+     "w": "no",
+     "t0": 3.0,
+     "t1": 3.245
+    },
+    {
+     "w": "se",
+     "t0": 3.245,
+     "t1": 3.302
+    },
+    {
+     "w": "encontró",
+     "t0": 3.302,
+     "t1": 3.642
+    },
+    {
+     "w": "una",
+     "t0": 3.642,
+     "t1": 3.755
+    },
+    {
+     "w": "causa",
+     "t0": 3.755,
+     "t1": 3.943
+    },
+    {
+     "w": "anatómica",
+     "t0": 3.943,
+     "t1": 4.415
+    },
+    {
+     "w": "clara",
+     "t0": 4.415,
+     "t1": 4.642
+    },
+    {
+     "w": "de",
+     "t0": 4.642,
+     "t1": 4.736
+    },
+    {
+     "w": "la",
+     "t0": 4.736,
+     "t1": 4.811
+    },
+    {
+     "w": "muerte.",
+     "t0": 4.811,
+     "t1": 5.038
+    }
+   ]
+  },
+  {
+   "name": "s68",
+   "file": "media/L003/voz/s68.wav",
+   "dur": 5.54,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "una rata no es una persona pero el mensaje es claro dormir no es opcional es tan basico como comer"
+   },
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "rata",
+     "t0": 0.17,
+     "t1": 0.491
+    },
+    {
+     "w": "no",
+     "t0": 0.491,
+     "t1": 0.698
+    },
+    {
+     "w": "es",
+     "t0": 0.698,
+     "t1": 0.792
+    },
+    {
+     "w": "una",
+     "t0": 0.792,
+     "t1": 0.906
+    },
+    {
+     "w": "persona.",
+     "t0": 0.906,
+     "t1": 1.302
+    },
+    {
+     "w": "Pero",
+     "t0": 1.623,
+     "t1": 1.792
+    },
+    {
+     "w": "el",
+     "t0": 1.792,
+     "t1": 1.887
+    },
+    {
+     "w": "mensaje",
+     "t0": 1.887,
+     "t1": 2.245
+    },
+    {
+     "w": "es",
+     "t0": 2.245,
+     "t1": 2.396
+    },
+    {
+     "w": "claro:",
+     "t0": 2.396,
+     "t1": 2.604
+    },
+    {
+     "w": "dormir",
+     "t0": 2.887,
+     "t1": 3.075
+    },
+    {
+     "w": "no",
+     "t0": 3.075,
+     "t1": 3.377
+    },
+    {
+     "w": "es",
+     "t0": 3.377,
+     "t1": 3.509
+    },
+    {
+     "w": "opcional.",
+     "t0": 3.509,
+     "t1": 3.887
+    },
+    {
+     "w": "Es",
+     "t0": 4.264,
+     "t1": 4.453
+    },
+    {
+     "w": "tan",
+     "t0": 4.453,
+     "t1": 4.547
+    },
+    {
+     "w": "básico",
+     "t0": 4.547,
+     "t1": 4.981
+    },
+    {
+     "w": "como",
+     "t0": 4.981,
+     "t1": 5.17
+    },
+    {
+     "w": "comer.",
+     "t0": 5.17,
+     "t1": 5.415
+    }
+   ]
+  },
+  {
+   "name": "s69",
+   "file": "media/L003/voz/s69.wav",
+   "dur": 2.08,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y hay un caso humano todavia mas inquietante"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.208
+    },
+    {
+     "w": "hay",
+     "t0": 0.208,
+     "t1": 0.321
+    },
+    {
+     "w": "un",
+     "t0": 0.321,
+     "t1": 0.415
+    },
+    {
+     "w": "caso",
+     "t0": 0.415,
+     "t1": 0.604
+    },
+    {
+     "w": "humano",
+     "t0": 0.604,
+     "t1": 0.868
+    },
+    {
+     "w": "todavía",
+     "t0": 0.868,
+     "t1": 1.17
+    },
+    {
+     "w": "más",
+     "t0": 1.17,
+     "t1": 1.453
+    },
+    {
+     "w": "inquietante.",
+     "t0": 1.453,
+     "t1": 1.962
+    }
+   ]
+  },
+  {
+   "name": "s70",
+   "file": "media/L003/voz/s70.wav",
+   "dur": 5.6,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.947,
+    "tomas": 1,
+    "oido": "se llama insomnio familiar fatal es una enfermedad hereditaria rarisima causada por una mutacion en un gen llamado prmp"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "llama",
+     "t0": 0.151,
+     "t1": 0.283
+    },
+    {
+     "w": "insomnio",
+     "t0": 0.283,
+     "t1": 0.698
+    },
+    {
+     "w": "familiar",
+     "t0": 0.698,
+     "t1": 0.962
+    },
+    {
+     "w": "fatal.",
+     "t0": 0.962,
+     "t1": 1.283
+    },
+    {
+     "w": "Es",
+     "t0": 1.717,
+     "t1": 1.83
+    },
+    {
+     "w": "una",
+     "t0": 1.83,
+     "t1": 1.943
+    },
+    {
+     "w": "enfermedad",
+     "t0": 1.943,
+     "t1": 2.415
+    },
+    {
+     "w": "hereditaria",
+     "t0": 2.415,
+     "t1": 2.887
+    },
+    {
+     "w": "rarísima,",
+     "t0": 2.887,
+     "t1": 3.377
+    },
+    {
+     "w": "causada",
+     "t0": 3.528,
+     "t1": 3.925
+    },
+    {
+     "w": "por",
+     "t0": 3.925,
+     "t1": 4.057
+    },
+    {
+     "w": "una",
+     "t0": 4.057,
+     "t1": 4.189
+    },
+    {
+     "w": "mutación",
+     "t0": 4.189,
+     "t1": 4.547
+    },
+    {
+     "w": "en",
+     "t0": 4.547,
+     "t1": 4.717
+    },
+    {
+     "w": "un",
+     "t0": 4.717,
+     "t1": 4.811
+    },
+    {
+     "w": "gen",
+     "t0": 4.811,
+     "t1": 4.943
+    },
+    {
+     "w": "llamado",
+     "t0": 4.943,
+     "t1": 5.208
+    },
+    {
+     "w": "PRNP.",
+     "t0": 5.208,
+     "t1": 5.491
+    }
+   ]
+  },
+  {
+   "name": "s71",
+   "file": "media/L003/voz/s71.wav",
+   "dur": 5.47,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "pertenece al grupo de las enfermedades por priones y dane sobre todo el talamo una zona del cerebro clave para regular el sueno"
+   },
+   "palabras": [
+    {
+     "w": "Pertenece",
+     "t0": 0,
+     "t1": 0.396
+    },
+    {
+     "w": "al",
+     "t0": 0.396,
+     "t1": 0.491
+    },
+    {
+     "w": "grupo",
+     "t0": 0.491,
+     "t1": 0.642
+    },
+    {
+     "w": "de",
+     "t0": 0.642,
+     "t1": 0.792
+    },
+    {
+     "w": "las",
+     "t0": 0.792,
+     "t1": 0.887
+    },
+    {
+     "w": "enfermedades",
+     "t0": 0.887,
+     "t1": 1.396
+    },
+    {
+     "w": "por",
+     "t0": 1.396,
+     "t1": 1.547
+    },
+    {
+     "w": "priones,",
+     "t0": 1.547,
+     "t1": 1.849
+    },
+    {
+     "w": "y",
+     "t0": 1.849,
+     "t1": 2.113
+    },
+    {
+     "w": "daña",
+     "t0": 2.113,
+     "t1": 2.34
+    },
+    {
+     "w": "sobre",
+     "t0": 2.34,
+     "t1": 2.491
+    },
+    {
+     "w": "todo",
+     "t0": 2.491,
+     "t1": 2.679
+    },
+    {
+     "w": "el",
+     "t0": 2.679,
+     "t1": 2.811
+    },
+    {
+     "w": "tálamo,",
+     "t0": 2.811,
+     "t1": 3.151
+    },
+    {
+     "w": "una",
+     "t0": 3.415,
+     "t1": 3.509
+    },
+    {
+     "w": "zona",
+     "t0": 3.509,
+     "t1": 3.679
+    },
+    {
+     "w": "del",
+     "t0": 3.679,
+     "t1": 3.868
+    },
+    {
+     "w": "cerebro",
+     "t0": 3.868,
+     "t1": 4.17
+    },
+    {
+     "w": "clave",
+     "t0": 4.17,
+     "t1": 4.434
+    },
+    {
+     "w": "para",
+     "t0": 4.434,
+     "t1": 4.585
+    },
+    {
+     "w": "regular",
+     "t0": 4.585,
+     "t1": 4.868
+    },
+    {
+     "w": "el",
+     "t0": 4.868,
+     "t1": 5.057
+    },
+    {
+     "w": "sueño.",
+     "t0": 5.057,
+     "t1": 5.358
+    }
+   ]
+  },
+  {
+   "name": "s72",
+   "file": "media/L003/voz/s72.wav",
+   "dur": 8.27,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.871,
+    "tomas": 2,
+    "oido": "fue descrita en mil novecientos ochenta y seis por el medico helio lugarefi y su equipo en bologna italia los sintomas suelen empezar en la duteth alrededor de los cincuenta anos"
+   },
+   "palabras": [
+    {
+     "w": "Fue",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "descrita",
+     "t0": 0.132,
+     "t1": 0.566
+    },
+    {
+     "w": "en",
+     "t0": 0.566,
+     "t1": 0.736
+    },
+    {
+     "w": "mil",
+     "t0": 0.736,
+     "t1": 0.902
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.902,
+     "t1": 1.068
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.068,
+     "t1": 1.234
+    },
+    {
+     "w": "y",
+     "t0": 1.234,
+     "t1": 1.4
+    },
+    {
+     "w": "seis",
+     "t0": 1.4,
+     "t1": 1.566
+    },
+    {
+     "w": "por",
+     "t0": 1.566,
+     "t1": 2.057
+    },
+    {
+     "w": "el",
+     "t0": 2.057,
+     "t1": 2.151
+    },
+    {
+     "w": "médico",
+     "t0": 2.151,
+     "t1": 2.377
+    },
+    {
+     "w": "Elio",
+     "t0": 2.377,
+     "t1": 2.858
+    },
+    {
+     "w": "Lugaresi",
+     "t0": 2.858,
+     "t1": 3.34
+    },
+    {
+     "w": "y",
+     "t0": 3.34,
+     "t1": 3.528
+    },
+    {
+     "w": "su",
+     "t0": 3.528,
+     "t1": 3.623
+    },
+    {
+     "w": "equipo,",
+     "t0": 3.623,
+     "t1": 3.868
+    },
+    {
+     "w": "en",
+     "t0": 3.868,
+     "t1": 4.226
+    },
+    {
+     "w": "Bolonia,",
+     "t0": 4.226,
+     "t1": 4.679
+    },
+    {
+     "w": "Italia.",
+     "t0": 4.679,
+     "t1": 4.887
+    },
+    {
+     "w": "Los",
+     "t0": 5.34,
+     "t1": 5.434
+    },
+    {
+     "w": "síntomas",
+     "t0": 5.434,
+     "t1": 5.774
+    },
+    {
+     "w": "suelen",
+     "t0": 5.774,
+     "t1": 6.075
+    },
+    {
+     "w": "empezar",
+     "t0": 6.075,
+     "t1": 6.321
+    },
+    {
+     "w": "en",
+     "t0": 6.321,
+     "t1": 6.491
+    },
+    {
+     "w": "la",
+     "t0": 6.491,
+     "t1": 6.547
+    },
+    {
+     "w": "adultez,",
+     "t0": 6.547,
+     "t1": 6.906
+    },
+    {
+     "w": "alrededor",
+     "t0": 6.906,
+     "t1": 7.17
+    },
+    {
+     "w": "de",
+     "t0": 7.17,
+     "t1": 7.472
+    },
+    {
+     "w": "los",
+     "t0": 7.472,
+     "t1": 7.528
+    },
+    {
+     "w": "cincuenta",
+     "t0": 7.528,
+     "t1": 7.755
+    },
+    {
+     "w": "años.",
+     "t0": 7.755,
+     "t1": 8.151
+    }
+   ]
+  },
+  {
+   "name": "s73",
+   "file": "media/L003/voz/s73.wav",
+   "dur": 5.39,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.955,
+    "tomas": 1,
+    "oido": "se conocen unas setenta famiguese en el mundo que portan el gen en ellas el cuerpo pierde progresivamente la capacidad de dormir"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.094
+    },
+    {
+     "w": "conocen",
+     "t0": 0.094,
+     "t1": 0.396
+    },
+    {
+     "w": "unas",
+     "t0": 0.396,
+     "t1": 0.528
+    },
+    {
+     "w": "setenta",
+     "t0": 0.528,
+     "t1": 0.774
+    },
+    {
+     "w": "familias",
+     "t0": 0.774,
+     "t1": 1.226
+    },
+    {
+     "w": "en",
+     "t0": 1.226,
+     "t1": 1.34
+    },
+    {
+     "w": "el",
+     "t0": 1.34,
+     "t1": 1.396
+    },
+    {
+     "w": "mundo",
+     "t0": 1.396,
+     "t1": 1.566
+    },
+    {
+     "w": "que",
+     "t0": 1.566,
+     "t1": 1.698
+    },
+    {
+     "w": "portan",
+     "t0": 1.698,
+     "t1": 2.0
+    },
+    {
+     "w": "el",
+     "t0": 2.0,
+     "t1": 2.094
+    },
+    {
+     "w": "gen.",
+     "t0": 2.094,
+     "t1": 2.264
+    },
+    {
+     "w": "En",
+     "t0": 2.679,
+     "t1": 2.792
+    },
+    {
+     "w": "ellas,",
+     "t0": 2.792,
+     "t1": 2.981
+    },
+    {
+     "w": "el",
+     "t0": 3.226,
+     "t1": 3.283
+    },
+    {
+     "w": "cuerpo",
+     "t0": 3.283,
+     "t1": 3.491
+    },
+    {
+     "w": "pierde",
+     "t0": 3.491,
+     "t1": 3.849
+    },
+    {
+     "w": "progresivamente",
+     "t0": 3.849,
+     "t1": 4.415
+    },
+    {
+     "w": "la",
+     "t0": 4.415,
+     "t1": 4.585
+    },
+    {
+     "w": "capacidad",
+     "t0": 4.585,
+     "t1": 4.83
+    },
+    {
+     "w": "de",
+     "t0": 4.83,
+     "t1": 5.075
+    },
+    {
+     "w": "dormir.",
+     "t0": 5.075,
+     "t1": 5.283
+    }
+   ]
+  },
+  {
+   "name": "s74",
+   "file": "media/L003/voz/s74.wav",
+   "dur": 4.9,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es un recordatorio muy duro de algo que solemos olvidar dormir es una funcion vital como respirar"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "un",
+     "t0": 0.17,
+     "t1": 0.245
+    },
+    {
+     "w": "recordatorio",
+     "t0": 0.245,
+     "t1": 0.774
+    },
+    {
+     "w": "muy",
+     "t0": 0.774,
+     "t1": 0.962
+    },
+    {
+     "w": "duro",
+     "t0": 0.962,
+     "t1": 1.226
+    },
+    {
+     "w": "de",
+     "t0": 1.226,
+     "t1": 1.321
+    },
+    {
+     "w": "algo",
+     "t0": 1.321,
+     "t1": 1.491
+    },
+    {
+     "w": "que",
+     "t0": 1.491,
+     "t1": 1.604
+    },
+    {
+     "w": "solemos",
+     "t0": 1.604,
+     "t1": 1.943
+    },
+    {
+     "w": "olvidar:",
+     "t0": 1.943,
+     "t1": 2.396
+    },
+    {
+     "w": "dormir",
+     "t0": 2.585,
+     "t1": 2.906
+    },
+    {
+     "w": "es",
+     "t0": 2.906,
+     "t1": 3.019
+    },
+    {
+     "w": "una",
+     "t0": 3.019,
+     "t1": 3.132
+    },
+    {
+     "w": "función",
+     "t0": 3.132,
+     "t1": 3.358
+    },
+    {
+     "w": "vital,",
+     "t0": 3.358,
+     "t1": 3.755
+    },
+    {
+     "w": "como",
+     "t0": 3.755,
+     "t1": 4.057
+    },
+    {
+     "w": "respirar.",
+     "t0": 4.057,
+     "t1": 4.774
+    }
+   ]
+  },
+  {
+   "name": "s75",
+   "file": "media/L003/voz/s75.wav",
+   "dur": 4.05,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "ahora el giro porque casi nadie se queda once dias sin dormir el verdadero problema es otro"
+   },
+   "palabras": [
+    {
+     "w": "Ahora,",
+     "t0": 0,
+     "t1": 0.283
+    },
+    {
+     "w": "el",
+     "t0": 0.283,
+     "t1": 0.528
+    },
+    {
+     "w": "giro.",
+     "t0": 0.528,
+     "t1": 0.849
+    },
+    {
+     "w": "Porque",
+     "t0": 1.019,
+     "t1": 1.113
+    },
+    {
+     "w": "casi",
+     "t0": 1.113,
+     "t1": 1.302
+    },
+    {
+     "w": "nadie",
+     "t0": 1.302,
+     "t1": 1.491
+    },
+    {
+     "w": "se",
+     "t0": 1.491,
+     "t1": 1.642
+    },
+    {
+     "w": "queda",
+     "t0": 1.642,
+     "t1": 1.792
+    },
+    {
+     "w": "once",
+     "t0": 1.792,
+     "t1": 2.057
+    },
+    {
+     "w": "días",
+     "t0": 2.057,
+     "t1": 2.302
+    },
+    {
+     "w": "sin",
+     "t0": 2.302,
+     "t1": 2.434
+    },
+    {
+     "w": "dormir.",
+     "t0": 2.434,
+     "t1": 2.679
+    },
+    {
+     "w": "El",
+     "t0": 2.925,
+     "t1": 2.962
+    },
+    {
+     "w": "verdadero",
+     "t0": 2.962,
+     "t1": 3.302
+    },
+    {
+     "w": "problema",
+     "t0": 3.302,
+     "t1": 3.547
+    },
+    {
+     "w": "es",
+     "t0": 3.547,
+     "t1": 3.774
+    },
+    {
+     "w": "otro.",
+     "t0": 3.774,
+     "t1": 3.925
+    }
+   ]
+  },
+  {
+   "name": "s76",
+   "file": "media/L003/voz/s76.wav",
+   "dur": 4.38,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "que pasa si duermes pero poco seis horas por noche durante semanas como hace muchisima gente"
+   },
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "t0": 0,
+     "t1": 0.075
+    },
+    {
+     "w": "pasa",
+     "t0": 0.075,
+     "t1": 0.283
+    },
+    {
+     "w": "si",
+     "t0": 0.283,
+     "t1": 0.453
+    },
+    {
+     "w": "duermes,",
+     "t0": 0.453,
+     "t1": 0.811
+    },
+    {
+     "w": "pero",
+     "t0": 0.811,
+     "t1": 1.038
+    },
+    {
+     "w": "poco?",
+     "t0": 1.038,
+     "t1": 1.283
+    },
+    {
+     "w": "Seis",
+     "t0": 1.509,
+     "t1": 1.698
+    },
+    {
+     "w": "horas",
+     "t0": 1.698,
+     "t1": 1.887
+    },
+    {
+     "w": "por",
+     "t0": 1.887,
+     "t1": 2.057
+    },
+    {
+     "w": "noche.",
+     "t0": 2.057,
+     "t1": 2.321
+    },
+    {
+     "w": "Durante",
+     "t0": 2.528,
+     "t1": 2.642
+    },
+    {
+     "w": "semanas.",
+     "t0": 2.642,
+     "t1": 2.943
+    },
+    {
+     "w": "Como",
+     "t0": 3.34,
+     "t1": 3.472
+    },
+    {
+     "w": "hace",
+     "t0": 3.472,
+     "t1": 3.642
+    },
+    {
+     "w": "muchísima",
+     "t0": 3.642,
+     "t1": 4.057
+    },
+    {
+     "w": "gente.",
+     "t0": 4.057,
+     "t1": 4.264
+    }
+   ]
+  },
+  {
+   "name": "s77",
+   "file": "media/L003/voz/s77.wav",
+   "dur": 5.56,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "un estudio de dos mil tres publicado en la revista sleep lo probo con cuarenta y ocho adultos sanos de entre veintiuno y treinta y ocho anos"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "estudio",
+     "t0": 0.17,
+     "t1": 0.396
+    },
+    {
+     "w": "de",
+     "t0": 0.396,
+     "t1": 0.604
+    },
+    {
+     "w": "dos",
+     "t0": 0.604,
+     "t1": 0.767
+    },
+    {
+     "w": "mil",
+     "t0": 0.767,
+     "t1": 0.931
+    },
+    {
+     "w": "tres,",
+     "t0": 0.931,
+     "t1": 1.094
+    },
+    {
+     "w": "publicado",
+     "t0": 1.094,
+     "t1": 1.623
+    },
+    {
+     "w": "en",
+     "t0": 1.623,
+     "t1": 1.698
+    },
+    {
+     "w": "la",
+     "t0": 1.698,
+     "t1": 1.755
+    },
+    {
+     "w": "revista",
+     "t0": 1.755,
+     "t1": 2.057
+    },
+    {
+     "w": "Sleep,",
+     "t0": 2.057,
+     "t1": 2.264
+    },
+    {
+     "w": "lo",
+     "t0": 2.264,
+     "t1": 2.472
+    },
+    {
+     "w": "probó",
+     "t0": 2.472,
+     "t1": 2.755
+    },
+    {
+     "w": "con",
+     "t0": 2.755,
+     "t1": 2.849
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.849,
+     "t1": 2.969
+    },
+    {
+     "w": "y",
+     "t0": 2.969,
+     "t1": 3.088
+    },
+    {
+     "w": "ocho",
+     "t0": 3.088,
+     "t1": 3.208
+    },
+    {
+     "w": "adultos",
+     "t0": 3.208,
+     "t1": 3.679
+    },
+    {
+     "w": "sanos,",
+     "t0": 3.679,
+     "t1": 3.962
+    },
+    {
+     "w": "de",
+     "t0": 3.962,
+     "t1": 4.057
+    },
+    {
+     "w": "entre",
+     "t0": 4.057,
+     "t1": 4.189
+    },
+    {
+     "w": "veintiuno",
+     "t0": 4.189,
+     "t1": 4.566
+    },
+    {
+     "w": "y",
+     "t0": 4.566,
+     "t1": 4.736
+    },
+    {
+     "w": "treinta",
+     "t0": 4.736,
+     "t1": 4.881
+    },
+    {
+     "w": "y",
+     "t0": 4.881,
+     "t1": 5.025
+    },
+    {
+     "w": "ocho",
+     "t0": 5.025,
+     "t1": 5.17
+    },
+    {
+     "w": "años.",
+     "t0": 5.17,
+     "t1": 5.434
+    }
+   ]
+  },
+  {
+   "name": "s78",
+   "file": "media/L003/voz/s78.wav",
+   "dur": 6.73,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "durante catorce dias unos tuvieron cuatro horas en la cama otros seis y otros ocho y un grupo mas paso tres noches enteras sin dormir"
+   },
+   "palabras": [
+    {
+     "w": "Durante",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "catorce",
+     "t0": 0.264,
+     "t1": 0.528
+    },
+    {
+     "w": "días,",
+     "t0": 0.528,
+     "t1": 0.887
+    },
+    {
+     "w": "unos",
+     "t0": 1.17,
+     "t1": 1.34
+    },
+    {
+     "w": "tuvieron",
+     "t0": 1.34,
+     "t1": 1.698
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.698,
+     "t1": 1.906
+    },
+    {
+     "w": "horas",
+     "t0": 1.906,
+     "t1": 2.17
+    },
+    {
+     "w": "en",
+     "t0": 2.17,
+     "t1": 2.321
+    },
+    {
+     "w": "la",
+     "t0": 2.321,
+     "t1": 2.415
+    },
+    {
+     "w": "cama,",
+     "t0": 2.415,
+     "t1": 2.623
+    },
+    {
+     "w": "otros",
+     "t0": 2.981,
+     "t1": 3.132
+    },
+    {
+     "w": "seis",
+     "t0": 3.132,
+     "t1": 3.415
+    },
+    {
+     "w": "y",
+     "t0": 3.415,
+     "t1": 3.679
+    },
+    {
+     "w": "otros",
+     "t0": 3.679,
+     "t1": 3.811
+    },
+    {
+     "w": "ocho.",
+     "t0": 3.811,
+     "t1": 4.113
+    },
+    {
+     "w": "Y",
+     "t0": 4.472,
+     "t1": 4.604
+    },
+    {
+     "w": "un",
+     "t0": 4.604,
+     "t1": 4.679
+    },
+    {
+     "w": "grupo",
+     "t0": 4.679,
+     "t1": 4.868
+    },
+    {
+     "w": "más",
+     "t0": 4.868,
+     "t1": 5.075
+    },
+    {
+     "w": "pasó",
+     "t0": 5.075,
+     "t1": 5.358
+    },
+    {
+     "w": "tres",
+     "t0": 5.358,
+     "t1": 5.585
+    },
+    {
+     "w": "noches",
+     "t0": 5.585,
+     "t1": 5.887
+    },
+    {
+     "w": "enteras",
+     "t0": 5.887,
+     "t1": 6.283
+    },
+    {
+     "w": "sin",
+     "t0": 6.283,
+     "t1": 6.415
+    },
+    {
+     "w": "dormir.",
+     "t0": 6.415,
+     "t1": 6.623
+    }
+   ]
+  },
+  {
+   "name": "s79",
+   "file": "media/L003/voz/s79.wav",
+   "dur": 5.77,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el resultado el grupo de seis horas termino con fallas de atencion y memoria equivalentes a hasta dos noches completas sin dormir"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "resultado:",
+     "t0": 0.132,
+     "t1": 0.509
+    },
+    {
+     "w": "el",
+     "t0": 0.792,
+     "t1": 0.887
+    },
+    {
+     "w": "grupo",
+     "t0": 0.887,
+     "t1": 1.057
+    },
+    {
+     "w": "de",
+     "t0": 1.057,
+     "t1": 1.245
+    },
+    {
+     "w": "seis",
+     "t0": 1.245,
+     "t1": 1.415
+    },
+    {
+     "w": "horas",
+     "t0": 1.415,
+     "t1": 1.66
+    },
+    {
+     "w": "terminó",
+     "t0": 1.66,
+     "t1": 2.113
+    },
+    {
+     "w": "con",
+     "t0": 2.113,
+     "t1": 2.245
+    },
+    {
+     "w": "fallas",
+     "t0": 2.245,
+     "t1": 2.547
+    },
+    {
+     "w": "de",
+     "t0": 2.547,
+     "t1": 2.623
+    },
+    {
+     "w": "atención",
+     "t0": 2.623,
+     "t1": 2.925
+    },
+    {
+     "w": "y",
+     "t0": 2.925,
+     "t1": 3.057
+    },
+    {
+     "w": "memoria",
+     "t0": 3.057,
+     "t1": 3.434
+    },
+    {
+     "w": "equivalentes",
+     "t0": 3.434,
+     "t1": 4.057
+    },
+    {
+     "w": "a",
+     "t0": 4.057,
+     "t1": 4.208
+    },
+    {
+     "w": "hasta",
+     "t0": 4.208,
+     "t1": 4.34
+    },
+    {
+     "w": "dos",
+     "t0": 4.34,
+     "t1": 4.509
+    },
+    {
+     "w": "noches",
+     "t0": 4.509,
+     "t1": 4.774
+    },
+    {
+     "w": "completas",
+     "t0": 4.774,
+     "t1": 5.264
+    },
+    {
+     "w": "sin",
+     "t0": 5.264,
+     "t1": 5.415
+    },
+    {
+     "w": "dormir.",
+     "t0": 5.415,
+     "t1": 5.66
+    }
+   ]
+  },
+  {
+   "name": "s80",
+   "file": "media/L003/voz/s80.wav",
+   "dur": 6.0,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y aqui viene lo inquietante casi no se daban cuenta su sensacion de sueno apenas subia mientras su rendimiento seguia cayendo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "aquí",
+     "t0": 0.17,
+     "t1": 0.302
+    },
+    {
+     "w": "viene",
+     "t0": 0.302,
+     "t1": 0.472
+    },
+    {
+     "w": "lo",
+     "t0": 0.472,
+     "t1": 0.623
+    },
+    {
+     "w": "inquietante:",
+     "t0": 0.623,
+     "t1": 1.075
+    },
+    {
+     "w": "casi",
+     "t0": 1.396,
+     "t1": 1.604
+    },
+    {
+     "w": "no",
+     "t0": 1.604,
+     "t1": 1.736
+    },
+    {
+     "w": "se",
+     "t0": 1.736,
+     "t1": 1.849
+    },
+    {
+     "w": "daban",
+     "t0": 1.849,
+     "t1": 2.075
+    },
+    {
+     "w": "cuenta.",
+     "t0": 2.075,
+     "t1": 2.358
+    },
+    {
+     "w": "Su",
+     "t0": 2.66,
+     "t1": 2.755
+    },
+    {
+     "w": "sensación",
+     "t0": 2.755,
+     "t1": 3.151
+    },
+    {
+     "w": "de",
+     "t0": 3.151,
+     "t1": 3.264
+    },
+    {
+     "w": "sueño",
+     "t0": 3.264,
+     "t1": 3.604
+    },
+    {
+     "w": "apenas",
+     "t0": 3.604,
+     "t1": 3.887
+    },
+    {
+     "w": "subía,",
+     "t0": 3.887,
+     "t1": 4.358
+    },
+    {
+     "w": "mientras",
+     "t0": 4.358,
+     "t1": 4.566
+    },
+    {
+     "w": "su",
+     "t0": 4.566,
+     "t1": 4.811
+    },
+    {
+     "w": "rendimiento",
+     "t0": 4.811,
+     "t1": 5.208
+    },
+    {
+     "w": "seguía",
+     "t0": 5.208,
+     "t1": 5.528
+    },
+    {
+     "w": "cayendo.",
+     "t0": 5.528,
+     "t1": 5.887
+    }
+   ]
+  },
+  {
+   "name": "s81",
+   "file": "media/L003/voz/s81.wav",
+   "dur": 6.73,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "es decir despues de unos dias durmiendo poco te acostumbras a sentirte asi y creas que estas bien aunque las pruebas digan lo contrario"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "decir,",
+     "t0": 0.132,
+     "t1": 0.396
+    },
+    {
+     "w": "después",
+     "t0": 0.736,
+     "t1": 0.925
+    },
+    {
+     "w": "de",
+     "t0": 0.925,
+     "t1": 1.094
+    },
+    {
+     "w": "unos",
+     "t0": 1.094,
+     "t1": 1.208
+    },
+    {
+     "w": "días",
+     "t0": 1.208,
+     "t1": 1.509
+    },
+    {
+     "w": "durmiendo",
+     "t0": 1.717,
+     "t1": 2.132
+    },
+    {
+     "w": "poco,",
+     "t0": 2.132,
+     "t1": 2.415
+    },
+    {
+     "w": "te",
+     "t0": 2.755,
+     "t1": 2.849
+    },
+    {
+     "w": "acostumbras",
+     "t0": 2.849,
+     "t1": 3.264
+    },
+    {
+     "w": "a",
+     "t0": 3.264,
+     "t1": 3.358
+    },
+    {
+     "w": "sentirte",
+     "t0": 3.358,
+     "t1": 3.755
+    },
+    {
+     "w": "así.",
+     "t0": 3.755,
+     "t1": 3.943
+    },
+    {
+     "w": "Y",
+     "t0": 4.321,
+     "t1": 4.377
+    },
+    {
+     "w": "crees",
+     "t0": 4.377,
+     "t1": 4.698
+    },
+    {
+     "w": "que",
+     "t0": 4.698,
+     "t1": 4.792
+    },
+    {
+     "w": "estás",
+     "t0": 4.792,
+     "t1": 4.943
+    },
+    {
+     "w": "bien,",
+     "t0": 4.943,
+     "t1": 5.189
+    },
+    {
+     "w": "aunque",
+     "t0": 5.396,
+     "t1": 5.547
+    },
+    {
+     "w": "las",
+     "t0": 5.547,
+     "t1": 5.698
+    },
+    {
+     "w": "pruebas",
+     "t0": 5.698,
+     "t1": 6.038
+    },
+    {
+     "w": "digan",
+     "t0": 6.038,
+     "t1": 6.283
+    },
+    {
+     "w": "lo",
+     "t0": 6.283,
+     "t1": 6.358
+    },
+    {
+     "w": "contrario.",
+     "t0": 6.358,
+     "t1": 6.604
+    }
+   ]
+  },
+  {
+   "name": "s82",
+   "file": "media/L003/voz/s82.wav",
+   "dur": 6.45,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "y cuanta gente vive asi en estados unidos el cd calculo en dos mil dieciseis que mas de un tercio de los adultos no duerme lo suficiente"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "cuánta",
+     "t0": 0.113,
+     "t1": 0.415
+    },
+    {
+     "w": "gente",
+     "t0": 0.415,
+     "t1": 0.585
+    },
+    {
+     "w": "vive",
+     "t0": 0.585,
+     "t1": 0.774
+    },
+    {
+     "w": "así?",
+     "t0": 0.774,
+     "t1": 1.0
+    },
+    {
+     "w": "En",
+     "t0": 1.245,
+     "t1": 1.358
+    },
+    {
+     "w": "Estados",
+     "t0": 1.358,
+     "t1": 1.604
+    },
+    {
+     "w": "Unidos,",
+     "t0": 1.604,
+     "t1": 2.019
+    },
+    {
+     "w": "el",
+     "t0": 2.208,
+     "t1": 2.302
+    },
+    {
+     "w": "CDC",
+     "t0": 2.302,
+     "t1": 2.453
+    },
+    {
+     "w": "calculó",
+     "t0": 2.453,
+     "t1": 3.0
+    },
+    {
+     "w": "en",
+     "t0": 3.0,
+     "t1": 3.17
+    },
+    {
+     "w": "dos",
+     "t0": 3.17,
+     "t1": 3.415
+    },
+    {
+     "w": "mil",
+     "t0": 3.415,
+     "t1": 3.66
+    },
+    {
+     "w": "dieciséis",
+     "t0": 3.66,
+     "t1": 3.906
+    },
+    {
+     "w": "que",
+     "t0": 3.906,
+     "t1": 4.189
+    },
+    {
+     "w": "más",
+     "t0": 4.189,
+     "t1": 4.34
+    },
+    {
+     "w": "de",
+     "t0": 4.34,
+     "t1": 4.491
+    },
+    {
+     "w": "un",
+     "t0": 4.491,
+     "t1": 4.566
+    },
+    {
+     "w": "tercio",
+     "t0": 4.566,
+     "t1": 4.83
+    },
+    {
+     "w": "de",
+     "t0": 4.83,
+     "t1": 4.925
+    },
+    {
+     "w": "los",
+     "t0": 4.925,
+     "t1": 5.0
+    },
+    {
+     "w": "adultos",
+     "t0": 5.0,
+     "t1": 5.472
+    },
+    {
+     "w": "no",
+     "t0": 5.472,
+     "t1": 5.642
+    },
+    {
+     "w": "duerme",
+     "t0": 5.642,
+     "t1": 5.925
+    },
+    {
+     "w": "lo",
+     "t0": 5.925,
+     "t1": 6.019
+    },
+    {
+     "w": "suficiente.",
+     "t0": 6.019,
+     "t1": 6.34
+    }
+   ]
+  },
+  {
+   "name": "s83",
+   "file": "media/L003/voz/s83.wav",
+   "dur": 5.68,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las asociaciones de medicina del sueno recomiendan que los adultos de dieciocho a sesenta anos duerman al menos siete horas cada noche"
+   },
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "asociaciones",
+     "t0": 0.151,
+     "t1": 0.66
+    },
+    {
+     "w": "de",
+     "t0": 0.66,
+     "t1": 0.811
+    },
+    {
+     "w": "medicina",
+     "t0": 0.811,
+     "t1": 1.17
+    },
+    {
+     "w": "del",
+     "t0": 1.17,
+     "t1": 1.283
+    },
+    {
+     "w": "sueño",
+     "t0": 1.283,
+     "t1": 1.566
+    },
+    {
+     "w": "recomiendan",
+     "t0": 1.566,
+     "t1": 2.113
+    },
+    {
+     "w": "que",
+     "t0": 2.113,
+     "t1": 2.226
+    },
+    {
+     "w": "los",
+     "t0": 2.226,
+     "t1": 2.34
+    },
+    {
+     "w": "adultos",
+     "t0": 2.34,
+     "t1": 2.755
+    },
+    {
+     "w": "de",
+     "t0": 2.755,
+     "t1": 2.792
+    },
+    {
+     "w": "dieciocho",
+     "t0": 2.792,
+     "t1": 3.189
+    },
+    {
+     "w": "a",
+     "t0": 3.189,
+     "t1": 3.302
+    },
+    {
+     "w": "sesenta",
+     "t0": 3.302,
+     "t1": 3.642
+    },
+    {
+     "w": "años",
+     "t0": 3.642,
+     "t1": 3.925
+    },
+    {
+     "w": "duerman",
+     "t0": 3.925,
+     "t1": 4.264
+    },
+    {
+     "w": "al",
+     "t0": 4.264,
+     "t1": 4.415
+    },
+    {
+     "w": "menos",
+     "t0": 4.415,
+     "t1": 4.566
+    },
+    {
+     "w": "siete",
+     "t0": 4.566,
+     "t1": 4.83
+    },
+    {
+     "w": "horas",
+     "t0": 4.83,
+     "t1": 5.094
+    },
+    {
+     "w": "cada",
+     "t0": 5.094,
+     "t1": 5.283
+    },
+    {
+     "w": "noche.",
+     "t0": 5.283,
+     "t1": 5.566
+    }
+   ]
+  },
+  {
+   "name": "s84",
+   "file": "media/L003/voz/s84.wav",
+   "dur": 6.03,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.93,
+    "tomas": 1,
+    "oido": "entonces si dormir es tan importante porque la evolucion no invento animales que no duerman algunos lo intentaron a su manera"
+   },
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.358
+    },
+    {
+     "w": "si",
+     "t0": 0.755,
+     "t1": 0.906
+    },
+    {
+     "w": "dormir",
+     "t0": 0.906,
+     "t1": 1.132
+    },
+    {
+     "w": "es",
+     "t0": 1.132,
+     "t1": 1.358
+    },
+    {
+     "w": "tan",
+     "t0": 1.358,
+     "t1": 1.415
+    },
+    {
+     "w": "importante,",
+     "t0": 1.415,
+     "t1": 1.887
+    },
+    {
+     "w": "¿por",
+     "t0": 1.887,
+     "t1": 2.028
+    },
+    {
+     "w": "qué",
+     "t0": 2.028,
+     "t1": 2.17
+    },
+    {
+     "w": "la",
+     "t0": 2.17,
+     "t1": 2.415
+    },
+    {
+     "w": "evolución",
+     "t0": 2.415,
+     "t1": 2.811
+    },
+    {
+     "w": "no",
+     "t0": 2.811,
+     "t1": 2.962
+    },
+    {
+     "w": "inventó",
+     "t0": 2.962,
+     "t1": 3.34
+    },
+    {
+     "w": "animales",
+     "t0": 3.34,
+     "t1": 3.642
+    },
+    {
+     "w": "que",
+     "t0": 3.642,
+     "t1": 3.868
+    },
+    {
+     "w": "no",
+     "t0": 3.868,
+     "t1": 3.962
+    },
+    {
+     "w": "duerman?",
+     "t0": 3.962,
+     "t1": 4.358
+    },
+    {
+     "w": "Algunos",
+     "t0": 4.585,
+     "t1": 4.792
+    },
+    {
+     "w": "lo",
+     "t0": 4.792,
+     "t1": 4.981
+    },
+    {
+     "w": "intentaron…",
+     "t0": 4.981,
+     "t1": 5.472
+    },
+    {
+     "w": "a",
+     "t0": 5.472,
+     "t1": 5.547
+    },
+    {
+     "w": "su",
+     "t0": 5.547,
+     "t1": 5.642
+    },
+    {
+     "w": "manera.",
+     "t0": 5.642,
+     "t1": 5.906
+    }
+   ]
+  },
+  {
+   "name": "s85",
+   "file": "media/L003/voz/s85.wav",
+   "dur": 4.92,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.897,
+    "tomas": 1,
+    "oido": "los delfines tienen que subir a respirar si se durmieron por completo podrian ahogarse o"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.113
+    },
+    {
+     "w": "delfines",
+     "t0": 0.113,
+     "t1": 0.509
+    },
+    {
+     "w": "tienen",
+     "t0": 0.509,
+     "t1": 0.736
+    },
+    {
+     "w": "que",
+     "t0": 0.736,
+     "t1": 0.887
+    },
+    {
+     "w": "subir",
+     "t0": 0.887,
+     "t1": 1.057
+    },
+    {
+     "w": "a",
+     "t0": 1.057,
+     "t1": 1.208
+    },
+    {
+     "w": "respirar.",
+     "t0": 1.208,
+     "t1": 1.679
+    },
+    {
+     "w": "Si",
+     "t0": 1.868,
+     "t1": 2.0
+    },
+    {
+     "w": "se",
+     "t0": 2.0,
+     "t1": 2.094
+    },
+    {
+     "w": "durmieran",
+     "t0": 2.094,
+     "t1": 2.434
+    },
+    {
+     "w": "por",
+     "t0": 2.434,
+     "t1": 2.585
+    },
+    {
+     "w": "completo,",
+     "t0": 2.585,
+     "t1": 2.962
+    },
+    {
+     "w": "podrían",
+     "t0": 3.038,
+     "t1": 3.434
+    },
+    {
+     "w": "ahogarse.",
+     "t0": 3.434,
+     "t1": 3.811
+    }
+   ]
+  },
+  {
+   "name": "s86",
+   "file": "media/L003/voz/s86.wav",
+   "dur": 6.44,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "su solucion dormir con medio cerebro una mitad descansa mientras la odas sigue despierta y el ojo conectado a esa mitad queda abierto"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "solución:",
+     "t0": 0.189,
+     "t1": 0.66
+    },
+    {
+     "w": "dormir",
+     "t0": 0.792,
+     "t1": 1.019
+    },
+    {
+     "w": "con",
+     "t0": 1.019,
+     "t1": 1.208
+    },
+    {
+     "w": "medio",
+     "t0": 1.208,
+     "t1": 1.396
+    },
+    {
+     "w": "cerebro.",
+     "t0": 1.396,
+     "t1": 1.849
+    },
+    {
+     "w": "Una",
+     "t0": 2.17,
+     "t1": 2.358
+    },
+    {
+     "w": "mitad",
+     "t0": 2.358,
+     "t1": 2.566
+    },
+    {
+     "w": "descansa",
+     "t0": 2.566,
+     "t1": 3.057
+    },
+    {
+     "w": "mientras",
+     "t0": 3.057,
+     "t1": 3.189
+    },
+    {
+     "w": "la",
+     "t0": 3.189,
+     "t1": 3.453
+    },
+    {
+     "w": "otra",
+     "t0": 3.453,
+     "t1": 3.66
+    },
+    {
+     "w": "sigue",
+     "t0": 3.66,
+     "t1": 3.774
+    },
+    {
+     "w": "despierta,",
+     "t0": 3.774,
+     "t1": 4.321
+    },
+    {
+     "w": "y",
+     "t0": 4.321,
+     "t1": 4.604
+    },
+    {
+     "w": "el",
+     "t0": 4.604,
+     "t1": 4.698
+    },
+    {
+     "w": "ojo",
+     "t0": 4.698,
+     "t1": 4.868
+    },
+    {
+     "w": "conectado",
+     "t0": 4.868,
+     "t1": 5.283
+    },
+    {
+     "w": "a",
+     "t0": 5.283,
+     "t1": 5.34
+    },
+    {
+     "w": "esa",
+     "t0": 5.34,
+     "t1": 5.396
+    },
+    {
+     "w": "mitad",
+     "t0": 5.396,
+     "t1": 5.642
+    },
+    {
+     "w": "queda",
+     "t0": 5.642,
+     "t1": 5.943
+    },
+    {
+     "w": "abierto.",
+     "t0": 5.943,
+     "t1": 6.321
+    }
+   ]
+  },
+  {
+   "name": "s87",
+   "file": "media/L003/voz/s87.wav",
+   "dur": 4.77,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y luego estan las fragatas unas aves marinas que hacen vuelos sin escalas de hasta diez dias y tres mil kilometros"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "luego",
+     "t0": 0.17,
+     "t1": 0.302
+    },
+    {
+     "w": "están",
+     "t0": 0.302,
+     "t1": 0.491
+    },
+    {
+     "w": "las",
+     "t0": 0.491,
+     "t1": 0.623
+    },
+    {
+     "w": "fragatas,",
+     "t0": 0.623,
+     "t1": 1.075
+    },
+    {
+     "w": "unas",
+     "t0": 1.302,
+     "t1": 1.434
+    },
+    {
+     "w": "aves",
+     "t0": 1.434,
+     "t1": 1.679
+    },
+    {
+     "w": "marinas",
+     "t0": 1.679,
+     "t1": 2.019
+    },
+    {
+     "w": "que",
+     "t0": 2.019,
+     "t1": 2.151
+    },
+    {
+     "w": "hacen",
+     "t0": 2.151,
+     "t1": 2.302
+    },
+    {
+     "w": "vuelos",
+     "t0": 2.302,
+     "t1": 2.623
+    },
+    {
+     "w": "sin",
+     "t0": 2.623,
+     "t1": 2.717
+    },
+    {
+     "w": "escalas",
+     "t0": 2.717,
+     "t1": 3.075
+    },
+    {
+     "w": "de",
+     "t0": 3.075,
+     "t1": 3.151
+    },
+    {
+     "w": "hasta",
+     "t0": 3.151,
+     "t1": 3.264
+    },
+    {
+     "w": "diez",
+     "t0": 3.264,
+     "t1": 3.453
+    },
+    {
+     "w": "días",
+     "t0": 3.453,
+     "t1": 3.642
+    },
+    {
+     "w": "y",
+     "t0": 3.642,
+     "t1": 3.868
+    },
+    {
+     "w": "tres",
+     "t0": 3.868,
+     "t1": 3.991
+    },
+    {
+     "w": "mil",
+     "t0": 3.991,
+     "t1": 4.113
+    },
+    {
+     "w": "kilómetros.",
+     "t0": 4.113,
+     "t1": 4.642
+    }
+   ]
+  },
+  {
+   "name": "s88",
+   "file": "media/L003/voz/s88.wav",
+   "dur": 6.28,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.915,
+    "tomas": 1,
+    "oido": "entierra duerme mas de doce horas por dia en pleno vuelo apenas cuarenta y dos minutos en promedio a veces con un hemisferio y a veces con los dos"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.239
+    },
+    {
+     "w": "tierra",
+     "t0": 0.239,
+     "t1": 0.478
+    },
+    {
+     "w": "duermen",
+     "t0": 0.478,
+     "t1": 0.717
+    },
+    {
+     "w": "más",
+     "t0": 0.717,
+     "t1": 0.906
+    },
+    {
+     "w": "de",
+     "t0": 0.906,
+     "t1": 1.057
+    },
+    {
+     "w": "doce",
+     "t0": 1.057,
+     "t1": 1.208
+    },
+    {
+     "w": "horas",
+     "t0": 1.208,
+     "t1": 1.396
+    },
+    {
+     "w": "por",
+     "t0": 1.396,
+     "t1": 1.566
+    },
+    {
+     "w": "día.",
+     "t0": 1.566,
+     "t1": 1.792
+    },
+    {
+     "w": "En",
+     "t0": 2.057,
+     "t1": 2.094
+    },
+    {
+     "w": "pleno",
+     "t0": 2.094,
+     "t1": 2.321
+    },
+    {
+     "w": "vuelo,",
+     "t0": 2.321,
+     "t1": 2.642
+    },
+    {
+     "w": "apenas",
+     "t0": 2.698,
+     "t1": 2.887
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.887,
+     "t1": 3.038
+    },
+    {
+     "w": "y",
+     "t0": 3.038,
+     "t1": 3.189
+    },
+    {
+     "w": "dos",
+     "t0": 3.189,
+     "t1": 3.34
+    },
+    {
+     "w": "minutos",
+     "t0": 3.34,
+     "t1": 3.736
+    },
+    {
+     "w": "en",
+     "t0": 3.736,
+     "t1": 3.943
+    },
+    {
+     "w": "promedio,",
+     "t0": 3.943,
+     "t1": 4.377
+    },
+    {
+     "w": "a",
+     "t0": 4.472,
+     "t1": 4.491
+    },
+    {
+     "w": "veces",
+     "t0": 4.491,
+     "t1": 4.642
+    },
+    {
+     "w": "con",
+     "t0": 4.642,
+     "t1": 4.83
+    },
+    {
+     "w": "un",
+     "t0": 4.83,
+     "t1": 4.943
+    },
+    {
+     "w": "hemisferio",
+     "t0": 4.943,
+     "t1": 5.434
+    },
+    {
+     "w": "y",
+     "t0": 5.434,
+     "t1": 5.509
+    },
+    {
+     "w": "a",
+     "t0": 5.509,
+     "t1": 5.547
+    },
+    {
+     "w": "veces",
+     "t0": 5.547,
+     "t1": 5.698
+    },
+    {
+     "w": "con",
+     "t0": 5.698,
+     "t1": 5.906
+    },
+    {
+     "w": "los",
+     "t0": 5.906,
+     "t1": 6.019
+    },
+    {
+     "w": "dos.",
+     "t0": 6.019,
+     "t1": 6.151
+    }
+   ]
+  },
+  {
+   "name": "s89",
+   "file": "media/L003/voz/s89.wav",
+   "dur": 3.98,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "fijate en el detalle ni siquiera estos animales dejan de dormir encuentran la forma de dormir igual"
+   },
+   "palabras": [
+    {
+     "w": "Fíjate",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "en",
+     "t0": 0.321,
+     "t1": 0.415
+    },
+    {
+     "w": "el",
+     "t0": 0.415,
+     "t1": 0.491
+    },
+    {
+     "w": "detalle:",
+     "t0": 0.491,
+     "t1": 0.849
+    },
+    {
+     "w": "ni",
+     "t0": 1.019,
+     "t1": 1.094
+    },
+    {
+     "w": "siquiera",
+     "t0": 1.094,
+     "t1": 1.283
+    },
+    {
+     "w": "estos",
+     "t0": 1.283,
+     "t1": 1.434
+    },
+    {
+     "w": "animales",
+     "t0": 1.434,
+     "t1": 1.717
+    },
+    {
+     "w": "dejan",
+     "t0": 1.717,
+     "t1": 2.151
+    },
+    {
+     "w": "de",
+     "t0": 2.151,
+     "t1": 2.245
+    },
+    {
+     "w": "dormir.",
+     "t0": 2.245,
+     "t1": 2.434
+    },
+    {
+     "w": "Encuentran",
+     "t0": 2.736,
+     "t1": 3.057
+    },
+    {
+     "w": "la",
+     "t0": 3.057,
+     "t1": 3.17
+    },
+    {
+     "w": "forma",
+     "t0": 3.17,
+     "t1": 3.34
+    },
+    {
+     "w": "de",
+     "t0": 3.34,
+     "t1": 3.491
+    },
+    {
+     "w": "dormir",
+     "t0": 3.491,
+     "t1": 3.642
+    },
+    {
+     "w": "igual.",
+     "t0": 3.642,
+     "t1": 3.868
+    }
+   ]
+  },
+  {
+   "name": "s90",
+   "file": "media/L003/voz/s90.wav",
+   "dur": 3.57,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te acuerdas de la pregunta que dejamos pendiente de verdad a randy no le paso nada"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.075
+    },
+    {
+     "w": "acuerdas",
+     "t0": 0.075,
+     "t1": 0.396
+    },
+    {
+     "w": "de",
+     "t0": 0.396,
+     "t1": 0.453
+    },
+    {
+     "w": "la",
+     "t0": 0.453,
+     "t1": 0.566
+    },
+    {
+     "w": "pregunta",
+     "t0": 0.566,
+     "t1": 0.792
+    },
+    {
+     "w": "que",
+     "t0": 0.792,
+     "t1": 0.981
+    },
+    {
+     "w": "dejamos",
+     "t0": 0.981,
+     "t1": 1.264
+    },
+    {
+     "w": "pendiente?",
+     "t0": 1.264,
+     "t1": 1.736
+    },
+    {
+     "w": "¿De",
+     "t0": 2.057,
+     "t1": 2.189
+    },
+    {
+     "w": "verdad",
+     "t0": 2.189,
+     "t1": 2.415
+    },
+    {
+     "w": "a",
+     "t0": 2.415,
+     "t1": 2.604
+    },
+    {
+     "w": "Randy",
+     "t0": 2.604,
+     "t1": 2.83
+    },
+    {
+     "w": "no",
+     "t0": 2.83,
+     "t1": 2.981
+    },
+    {
+     "w": "le",
+     "t0": 2.981,
+     "t1": 3.075
+    },
+    {
+     "w": "pasó",
+     "t0": 3.075,
+     "t1": 3.226
+    },
+    {
+     "w": "nada?",
+     "t0": 3.226,
+     "t1": 3.453
+    }
+   ]
+  },
+  {
+   "name": "s91",
+   "file": "media/L003/voz/s91.wav",
+   "dur": 4.83,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "decadas despues randy garner conto que alrededor de dos mil siete empezo a sufrir un insomnio serio"
+   },
+   "palabras": [
+    {
+     "w": "Décadas",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "después,",
+     "t0": 0.264,
+     "t1": 0.547
+    },
+    {
+     "w": "Randy",
+     "t0": 0.849,
+     "t1": 1.132
+    },
+    {
+     "w": "Gardner",
+     "t0": 1.132,
+     "t1": 1.491
+    },
+    {
+     "w": "contó",
+     "t0": 1.491,
+     "t1": 1.962
+    },
+    {
+     "w": "que",
+     "t0": 1.962,
+     "t1": 2.094
+    },
+    {
+     "w": "alrededor",
+     "t0": 2.094,
+     "t1": 2.283
+    },
+    {
+     "w": "de",
+     "t0": 2.283,
+     "t1": 2.642
+    },
+    {
+     "w": "dos",
+     "t0": 2.642,
+     "t1": 2.824
+    },
+    {
+     "w": "mil",
+     "t0": 2.824,
+     "t1": 3.006
+    },
+    {
+     "w": "siete",
+     "t0": 3.006,
+     "t1": 3.189
+    },
+    {
+     "w": "empezó",
+     "t0": 3.189,
+     "t1": 3.736
+    },
+    {
+     "w": "a",
+     "t0": 3.736,
+     "t1": 3.774
+    },
+    {
+     "w": "sufrir",
+     "t0": 3.774,
+     "t1": 4.057
+    },
+    {
+     "w": "un",
+     "t0": 4.057,
+     "t1": 4.17
+    },
+    {
+     "w": "insomnio",
+     "t0": 4.17,
+     "t1": 4.547
+    },
+    {
+     "w": "serio.",
+     "t0": 4.547,
+     "t1": 4.717
+    }
+   ]
+  },
+  {
+   "name": "s92",
+   "file": "media/L003/voz/s92.wav",
+   "dur": 4.81,
+   "voz": "hombre",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el mismo lo relaciono con su experimento de joven y hasta lo llamo medio en broma un castigo karmico"
+   },
+   "palabras": [
+    {
+     "w": "Él",
+     "t0": 0,
+     "t1": 0.189
+    },
+    {
+     "w": "mismo",
+     "t0": 0.189,
+     "t1": 0.415
+    },
+    {
+     "w": "lo",
+     "t0": 0.415,
+     "t1": 0.547
+    },
+    {
+     "w": "relacionó",
+     "t0": 0.547,
+     "t1": 1.019
+    },
+    {
+     "w": "con",
+     "t0": 1.019,
+     "t1": 1.132
+    },
+    {
+     "w": "su",
+     "t0": 1.132,
+     "t1": 1.226
+    },
+    {
+     "w": "experimento",
+     "t0": 1.226,
+     "t1": 1.736
+    },
+    {
+     "w": "de",
+     "t0": 1.736,
+     "t1": 1.792
+    },
+    {
+     "w": "joven,",
+     "t0": 1.792,
+     "t1": 2.151
+    },
+    {
+     "w": "y",
+     "t0": 2.151,
+     "t1": 2.34
+    },
+    {
+     "w": "hasta",
+     "t0": 2.34,
+     "t1": 2.491
+    },
+    {
+     "w": "lo",
+     "t0": 2.491,
+     "t1": 2.623
+    },
+    {
+     "w": "llamó,",
+     "t0": 2.623,
+     "t1": 2.925
+    },
+    {
+     "w": "medio",
+     "t0": 3.094,
+     "t1": 3.245
+    },
+    {
+     "w": "en",
+     "t0": 3.245,
+     "t1": 3.396
+    },
+    {
+     "w": "broma,",
+     "t0": 3.396,
+     "t1": 3.642
+    },
+    {
+     "w": "un",
+     "t0": 3.792,
+     "t1": 3.887
+    },
+    {
+     "w": "castigo",
+     "t0": 3.887,
+     "t1": 4.245
+    },
+    {
+     "w": "kármico.",
+     "t0": 4.245,
+     "t1": 4.698
+    }
+   ]
+  },
+  {
+   "name": "s93",
+   "file": "media/L003/voz/s93.wav",
+   "dur": 4.74,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no se puede probar que una cosa causo la otra pero es un final que nadie esperaba para el chico que vencio al sueno"
+   },
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.132
+    },
+    {
+     "w": "se",
+     "t0": 0.132,
+     "t1": 0.226
+    },
+    {
+     "w": "puede",
+     "t0": 0.226,
+     "t1": 0.377
+    },
+    {
+     "w": "probar",
+     "t0": 0.377,
+     "t1": 0.679
+    },
+    {
+     "w": "que",
+     "t0": 0.679,
+     "t1": 0.755
+    },
+    {
+     "w": "una",
+     "t0": 0.755,
+     "t1": 0.83
+    },
+    {
+     "w": "cosa",
+     "t0": 0.83,
+     "t1": 1.038
+    },
+    {
+     "w": "causó",
+     "t0": 1.038,
+     "t1": 1.34
+    },
+    {
+     "w": "la",
+     "t0": 1.34,
+     "t1": 1.434
+    },
+    {
+     "w": "otra.",
+     "t0": 1.434,
+     "t1": 1.623
+    },
+    {
+     "w": "Pero",
+     "t0": 1.981,
+     "t1": 2.075
+    },
+    {
+     "w": "es",
+     "t0": 2.075,
+     "t1": 2.226
+    },
+    {
+     "w": "un",
+     "t0": 2.226,
+     "t1": 2.321
+    },
+    {
+     "w": "final",
+     "t0": 2.321,
+     "t1": 2.528
+    },
+    {
+     "w": "que",
+     "t0": 2.528,
+     "t1": 2.698
+    },
+    {
+     "w": "nadie",
+     "t0": 2.698,
+     "t1": 2.887
+    },
+    {
+     "w": "esperaba",
+     "t0": 2.887,
+     "t1": 3.34
+    },
+    {
+     "w": "para",
+     "t0": 3.34,
+     "t1": 3.528
+    },
+    {
+     "w": "el",
+     "t0": 3.528,
+     "t1": 3.66
+    },
+    {
+     "w": "chico",
+     "t0": 3.66,
+     "t1": 3.849
+    },
+    {
+     "w": "que",
+     "t0": 3.849,
+     "t1": 3.943
+    },
+    {
+     "w": "venció",
+     "t0": 3.943,
+     "t1": 4.208
+    },
+    {
+     "w": "al",
+     "t0": 4.208,
+     "t1": 4.302
+    },
+    {
+     "w": "sueño.",
+     "t0": 4.302,
+     "t1": 4.623
+    }
+   ]
+  },
+  {
+   "name": "s94",
+   "file": "media/L003/voz/s94.wav",
+   "dur": 3.06,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces volvamos al principio y si dejaras de dormir"
+   },
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.377
+    },
+    {
+     "w": "volvamos",
+     "t0": 0.66,
+     "t1": 1.0
+    },
+    {
+     "w": "al",
+     "t0": 1.0,
+     "t1": 1.113
+    },
+    {
+     "w": "principio.",
+     "t0": 1.113,
+     "t1": 1.434
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.736,
+     "t1": 1.83
+    },
+    {
+     "w": "si",
+     "t0": 1.83,
+     "t1": 1.887
+    },
+    {
+     "w": "dejaras",
+     "t0": 1.887,
+     "t1": 2.283
+    },
+    {
+     "w": "de",
+     "t0": 2.283,
+     "t1": 2.358
+    },
+    {
+     "w": "dormir?",
+     "t0": 2.358,
+     "t1": 2.943
+    }
+   ]
+  },
+  {
+   "name": "s95",
+   "file": "media/L003/voz/s95.wav",
+   "dur": 7.73,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en un dia manejarias casi como alguien que bebio en dos tendrias mas hambre y menos defensas en unos dias alucinaciones y durmiendo poco ni lo notarias"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.17
+    },
+    {
+     "w": "un",
+     "t0": 0.17,
+     "t1": 0.264
+    },
+    {
+     "w": "día",
+     "t0": 0.264,
+     "t1": 0.358
+    },
+    {
+     "w": "manejarías",
+     "t0": 0.358,
+     "t1": 0.792
+    },
+    {
+     "w": "casi",
+     "t0": 0.792,
+     "t1": 1.0
+    },
+    {
+     "w": "como",
+     "t0": 1.0,
+     "t1": 1.264
+    },
+    {
+     "w": "alguien",
+     "t0": 1.264,
+     "t1": 1.472
+    },
+    {
+     "w": "que",
+     "t0": 1.472,
+     "t1": 1.623
+    },
+    {
+     "w": "bebió.",
+     "t0": 1.623,
+     "t1": 1.943
+    },
+    {
+     "w": "En",
+     "t0": 2.17,
+     "t1": 2.283
+    },
+    {
+     "w": "dos,",
+     "t0": 2.283,
+     "t1": 2.472
+    },
+    {
+     "w": "tendrías",
+     "t0": 2.472,
+     "t1": 2.962
+    },
+    {
+     "w": "más",
+     "t0": 2.962,
+     "t1": 3.113
+    },
+    {
+     "w": "hambre",
+     "t0": 3.113,
+     "t1": 3.509
+    },
+    {
+     "w": "y",
+     "t0": 3.509,
+     "t1": 3.642
+    },
+    {
+     "w": "menos",
+     "t0": 3.642,
+     "t1": 3.811
+    },
+    {
+     "w": "defensas.",
+     "t0": 3.811,
+     "t1": 4.377
+    },
+    {
+     "w": "En",
+     "t0": 4.604,
+     "t1": 4.736
+    },
+    {
+     "w": "unos",
+     "t0": 4.736,
+     "t1": 4.887
+    },
+    {
+     "w": "días,",
+     "t0": 4.887,
+     "t1": 5.113
+    },
+    {
+     "w": "alucinaciones.",
+     "t0": 5.358,
+     "t1": 5.868
+    },
+    {
+     "w": "Y",
+     "t0": 6.189,
+     "t1": 6.321
+    },
+    {
+     "w": "durmiendo",
+     "t0": 6.321,
+     "t1": 6.585
+    },
+    {
+     "w": "poco,",
+     "t0": 6.585,
+     "t1": 6.811
+    },
+    {
+     "w": "ni",
+     "t0": 7.057,
+     "t1": 7.113
+    },
+    {
+     "w": "lo",
+     "t0": 7.113,
+     "t1": 7.208
+    },
+    {
+     "w": "notarías.",
+     "t0": 7.208,
+     "t1": 7.604
+    }
+   ]
+  },
+  {
+   "name": "s96",
+   "file": "media/L003/voz/s96.wav",
+   "dur": 5.25,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "asi que esta noche cuando pienses en quedarte un capitulo mas acuerdate dormir no es tiempo perdido es cuando tu cerebro se arregla"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.151
+    },
+    {
+     "w": "que",
+     "t0": 0.151,
+     "t1": 0.245
+    },
+    {
+     "w": "esta",
+     "t0": 0.245,
+     "t1": 0.396
+    },
+    {
+     "w": "noche,",
+     "t0": 0.396,
+     "t1": 0.642
+    },
+    {
+     "w": "cuando",
+     "t0": 0.849,
+     "t1": 0.962
+    },
+    {
+     "w": "pienses",
+     "t0": 0.962,
+     "t1": 1.226
+    },
+    {
+     "w": "en",
+     "t0": 1.226,
+     "t1": 1.377
+    },
+    {
+     "w": "quedarte",
+     "t0": 1.377,
+     "t1": 1.642
+    },
+    {
+     "w": "un",
+     "t0": 1.642,
+     "t1": 1.736
+    },
+    {
+     "w": "capítulo",
+     "t0": 1.736,
+     "t1": 2.019
+    },
+    {
+     "w": "más,",
+     "t0": 2.019,
+     "t1": 2.245
+    },
+    {
+     "w": "acuérdate:",
+     "t0": 2.434,
+     "t1": 2.792
+    },
+    {
+     "w": "dormir",
+     "t0": 2.943,
+     "t1": 3.094
+    },
+    {
+     "w": "no",
+     "t0": 3.094,
+     "t1": 3.302
+    },
+    {
+     "w": "es",
+     "t0": 3.302,
+     "t1": 3.377
+    },
+    {
+     "w": "tiempo",
+     "t0": 3.377,
+     "t1": 3.528
+    },
+    {
+     "w": "perdido.",
+     "t0": 3.528,
+     "t1": 4.0
+    },
+    {
+     "w": "Es",
+     "t0": 4.113,
+     "t1": 4.17
+    },
+    {
+     "w": "cuando",
+     "t0": 4.17,
+     "t1": 4.321
+    },
+    {
+     "w": "tu",
+     "t0": 4.321,
+     "t1": 4.434
+    },
+    {
+     "w": "cerebro",
+     "t0": 4.434,
+     "t1": 4.717
+    },
+    {
+     "w": "se",
+     "t0": 4.717,
+     "t1": 4.811
+    },
+    {
+     "w": "arregla.",
+     "t0": 4.811,
+     "t1": 5.132
+    }
+   ]
+  },
+  {
+   "name": "s97",
+   "file": "media/L003/voz/s97.wav",
+   "dur": 3.52,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ahora te pregunto cuantas horas dormiste anoche te leo en los comentarios"
+   },
+   "palabras": [
+    {
+     "w": "Ahora",
+     "t0": 0,
+     "t1": 0.264
+    },
+    {
+     "w": "te",
+     "t0": 0.264,
+     "t1": 0.396
+    },
+    {
+     "w": "pregunto:",
+     "t0": 0.396,
+     "t1": 0.925
+    },
+    {
+     "w": "¿cuántas",
+     "t0": 0.925,
+     "t1": 1.453
+    },
+    {
+     "w": "horas",
+     "t0": 1.453,
+     "t1": 1.585
+    },
+    {
+     "w": "dormiste",
+     "t0": 1.585,
+     "t1": 1.962
+    },
+    {
+     "w": "anoche?",
+     "t0": 1.962,
+     "t1": 2.377
+    },
+    {
+     "w": "Te",
+     "t0": 2.66,
+     "t1": 2.736
+    },
+    {
+     "w": "leo",
+     "t0": 2.736,
+     "t1": 2.906
+    },
+    {
+     "w": "en",
+     "t0": 2.906,
+     "t1": 2.943
+    },
+    {
+     "w": "los",
+     "t0": 2.943,
+     "t1": 3.0
+    },
+    {
+     "w": "comentarios.",
+     "t0": 3.0,
+     "t1": 3.396
+    }
+   ]
+  },
+  {
+   "name": "s98",
+   "file": "media/L003/voz/s98.wav",
+   "dur": 2.14,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esto fue y si preguntas que te hacen pensar"
+   },
+   "palabras": [
+    {
+     "w": "Esto",
+     "t0": 0,
+     "t1": 0.208
+    },
+    {
+     "w": "fue",
+     "t0": 0.208,
+     "t1": 0.415
+    },
+    {
+     "w": "¿Y",
+     "t0": 0.415,
+     "t1": 0.642
+    },
+    {
+     "w": "si…?",
+     "t0": 0.642,
+     "t1": 0.792
+    },
+    {
+     "w": "Preguntas",
+     "t0": 0.792,
+     "t1": 1.283
+    },
+    {
+     "w": "que",
+     "t0": 1.283,
+     "t1": 1.528
+    },
+    {
+     "w": "te",
+     "t0": 1.528,
+     "t1": 1.623
+    },
+    {
+     "w": "hacen",
+     "t0": 1.623,
+     "t1": 1.736
+    },
+    {
+     "w": "pensar.",
+     "t0": 1.736,
+     "t1": 2.019
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s57"
+ ],
+ "finished": "2026-12-03T13:30:12+0000",
+ "seconds": 7278
+}

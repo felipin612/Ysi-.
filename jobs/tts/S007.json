@@ -1,0 +1,652 @@
+{
+ "id": "S007",
+ "formato": "9:16",
+ "out_dir": "media/S007/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Este chico pasó once días sin dormir.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Randy Gardner tenía diecisiete años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Quería ganar la feria de ciencias de San Diego.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Dos amigos lo vigilaban para que no se durmiera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Al tercer día, náuseas y problemas de memoria.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Después vinieron la paranoia y las alucinaciones.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "El día once, olvidó en plena prueba qué estaba haciendo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Doscientas sesenta y cuatro horas despierto.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Después durmió casi quince horas seguidas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Y décadas después, empezó a sufrir insomnio.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "¿Y tú cuánto aguantarías? Te leo en los comentarios.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "voz-principal-ysi",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S007/voz/s01.wav",
+   "dur": 1.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "este chico paso once dias sin dormir"
+   },
+   "palabras": [
+    {
+     "w": "Este",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "chico",
+     "t0": 0.196,
+     "t1": 0.446
+    },
+    {
+     "w": "pasó",
+     "t0": 0.446,
+     "t1": 0.625
+    },
+    {
+     "w": "once",
+     "t0": 0.625,
+     "t1": 0.929
+    },
+    {
+     "w": "días",
+     "t0": 0.929,
+     "t1": 1.179
+    },
+    {
+     "w": "sin",
+     "t0": 1.179,
+     "t1": 1.339
+    },
+    {
+     "w": "dormir.",
+     "t0": 1.339,
+     "t1": 1.5
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S007/voz/s02.wav",
+   "dur": 1.75,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "randy gardner tenia diecisiete anos"
+   },
+   "palabras": [
+    {
+     "w": "Randy",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "Gardner",
+     "t0": 0.268,
+     "t1": 0.679
+    },
+    {
+     "w": "tenía",
+     "t0": 0.679,
+     "t1": 0.893
+    },
+    {
+     "w": "diecisiete",
+     "t0": 0.893,
+     "t1": 1.286
+    },
+    {
+     "w": "años.",
+     "t0": 1.286,
+     "t1": 1.625
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S007/voz/s03.wav",
+   "dur": 2.03,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "queria ganar la feria de ciencias de san diego"
+   },
+   "palabras": [
+    {
+     "w": "Quería",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "ganar",
+     "t0": 0.339,
+     "t1": 0.625
+    },
+    {
+     "w": "la",
+     "t0": 0.625,
+     "t1": 0.696
+    },
+    {
+     "w": "feria",
+     "t0": 0.696,
+     "t1": 0.946
+    },
+    {
+     "w": "de",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "ciencias",
+     "t0": 1.036,
+     "t1": 1.446
+    },
+    {
+     "w": "de",
+     "t0": 1.446,
+     "t1": 1.518
+    },
+    {
+     "w": "San",
+     "t0": 1.518,
+     "t1": 1.625
+    },
+    {
+     "w": "Diego.",
+     "t0": 1.625,
+     "t1": 1.911
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S007/voz/s04.wav",
+   "dur": 1.97,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "dos amigos lo vigilaban para que no se durmiera"
+   },
+   "palabras": [
+    {
+     "w": "Dos",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "amigos",
+     "t0": 0.161,
+     "t1": 0.393
+    },
+    {
+     "w": "lo",
+     "t0": 0.393,
+     "t1": 0.589
+    },
+    {
+     "w": "vigilaban",
+     "t0": 0.589,
+     "t1": 0.982
+    },
+    {
+     "w": "para",
+     "t0": 0.982,
+     "t1": 1.196
+    },
+    {
+     "w": "que",
+     "t0": 1.196,
+     "t1": 1.304
+    },
+    {
+     "w": "no",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "se",
+     "t0": 1.411,
+     "t1": 1.518
+    },
+    {
+     "w": "durmiera.",
+     "t0": 1.518,
+     "t1": 1.875
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S007/voz/s05.wav",
+   "dur": 2.28,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al tercer dia nauseas y problemas de memoria"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "tercer",
+     "t0": 0.143,
+     "t1": 0.304
+    },
+    {
+     "w": "día,",
+     "t0": 0.304,
+     "t1": 0.625
+    },
+    {
+     "w": "náuseas",
+     "t0": 0.875,
+     "t1": 1.268
+    },
+    {
+     "w": "y",
+     "t0": 1.268,
+     "t1": 1.375
+    },
+    {
+     "w": "problemas",
+     "t0": 1.375,
+     "t1": 1.696
+    },
+    {
+     "w": "de",
+     "t0": 1.696,
+     "t1": 1.839
+    },
+    {
+     "w": "memoria.",
+     "t0": 1.839,
+     "t1": 2.179
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S007/voz/s06.wav",
+   "dur": 3.27,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "despues vinieron la paranoia y las alucinaciones huaicho"
+   },
+   "palabras": [
+    {
+     "w": "Después",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "vinieron",
+     "t0": 0.286,
+     "t1": 0.661
+    },
+    {
+     "w": "la",
+     "t0": 0.661,
+     "t1": 0.768
+    },
+    {
+     "w": "paranoia",
+     "t0": 0.768,
+     "t1": 1.286
+    },
+    {
+     "w": "y",
+     "t0": 1.286,
+     "t1": 1.411
+    },
+    {
+     "w": "las",
+     "t0": 1.411,
+     "t1": 1.536
+    },
+    {
+     "w": "alucinaciones.",
+     "t0": 1.536,
+     "t1": 2.196
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S007/voz/s07.wav",
+   "dur": 2.53,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "el dia once orbito en plena prueba que estaba haciendo"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "día",
+     "t0": 0.107,
+     "t1": 0.232
+    },
+    {
+     "w": "once,",
+     "t0": 0.232,
+     "t1": 0.518
+    },
+    {
+     "w": "olvidó",
+     "t0": 0.518,
+     "t1": 1.054
+    },
+    {
+     "w": "en",
+     "t0": 1.054,
+     "t1": 1.143
+    },
+    {
+     "w": "plena",
+     "t0": 1.143,
+     "t1": 1.393
+    },
+    {
+     "w": "prueba",
+     "t0": 1.393,
+     "t1": 1.607
+    },
+    {
+     "w": "qué",
+     "t0": 1.607,
+     "t1": 1.929
+    },
+    {
+     "w": "estaba",
+     "t0": 1.929,
+     "t1": 2.125
+    },
+    {
+     "w": "haciendo.",
+     "t0": 2.125,
+     "t1": 2.411
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S007/voz/s08.wav",
+   "dur": 1.82,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.833,
+    "tomas": 4,
+    "oido": "doscientos sesenta y cuatro horas despierto"
+   },
+   "palabras": [
+    {
+     "w": "Doscientas",
+     "t0": 0,
+     "t1": 0.259
+    },
+    {
+     "w": "sesenta",
+     "t0": 0.259,
+     "t1": 0.518
+    },
+    {
+     "w": "y",
+     "t0": 0.518,
+     "t1": 0.777
+    },
+    {
+     "w": "cuatro",
+     "t0": 0.777,
+     "t1": 1.036
+    },
+    {
+     "w": "horas",
+     "t0": 1.036,
+     "t1": 1.25
+    },
+    {
+     "w": "despierto.",
+     "t0": 1.25,
+     "t1": 1.714
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S007/voz/s09.wav",
+   "dur": 2.06,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "despues durmio casi quince horas seguidas"
+   },
+   "palabras": [
+    {
+     "w": "Después",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "durmió",
+     "t0": 0.25,
+     "t1": 0.732
+    },
+    {
+     "w": "casi",
+     "t0": 0.732,
+     "t1": 0.911
+    },
+    {
+     "w": "quince",
+     "t0": 0.911,
+     "t1": 1.25
+    },
+    {
+     "w": "horas",
+     "t0": 1.25,
+     "t1": 1.482
+    },
+    {
+     "w": "seguidas.",
+     "t0": 1.482,
+     "t1": 1.946
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S007/voz/s10.wav",
+   "dur": 2.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y decadas despues empezo a sufrir insomnio"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "décadas",
+     "t0": 0.161,
+     "t1": 0.446
+    },
+    {
+     "w": "después,",
+     "t0": 0.446,
+     "t1": 0.786
+    },
+    {
+     "w": "empezó",
+     "t0": 0.786,
+     "t1": 1.446
+    },
+    {
+     "w": "a",
+     "t0": 1.446,
+     "t1": 1.482
+    },
+    {
+     "w": "sufrir",
+     "t0": 1.482,
+     "t1": 1.839
+    },
+    {
+     "w": "insomnio.",
+     "t0": 1.839,
+     "t1": 2.393
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S007/voz/s11.wav",
+   "dur": 1.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y tu cuanto aguantarias te leo en los comentarios"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "tú",
+     "t0": 0.143,
+     "t1": 0.232
+    },
+    {
+     "w": "cuánto",
+     "t0": 0.232,
+     "t1": 0.429
+    },
+    {
+     "w": "aguantarías?",
+     "t0": 0.429,
+     "t1": 0.839
+    },
+    {
+     "w": "Te",
+     "t0": 1.054,
+     "t1": 1.125
+    },
+    {
+     "w": "leo",
+     "t0": 1.125,
+     "t1": 1.304
+    },
+    {
+     "w": "en",
+     "t0": 1.304,
+     "t1": 1.321
+    },
+    {
+     "w": "los",
+     "t0": 1.321,
+     "t1": 1.375
+    },
+    {
+     "w": "comentarios.",
+     "t0": 1.375,
+     "t1": 1.696
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s08"
+ ],
+ "finished": "2026-12-03T11:26:37+0000",
+ "seconds": 714
+}

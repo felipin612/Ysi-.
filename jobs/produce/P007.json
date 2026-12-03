@@ -4,9 +4,31 @@
   "S006",
   "S007"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-03T09:30:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del sábado 05/12: S006 (tráiler de L002, 12:30) y S007 (adelanto de L003, 19:30)."
+ "nota": "Cortos del sábado 05/12: S006 (tráiler de L002, 12:30) y S007 (adelanto de L003, 19:30).",
+ "inicio": "2026-12-03T07:58:07-03:00",
+ "resultados": {
+  "S006": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S006.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S006_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S006/S006.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S006/S006_qc.jpg",
+   "duracion": 32.21,
+   "formato": "9:16",
+   "segundos": 956
+  },
+  "S007": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S007.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S007_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S007/S007.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S007/S007_qc.jpg",
+   "duracion": 31.92,
+   "formato": "9:16",
+   "segundos": 849
+  }
+ },
+ "fin": "2026-12-03T08:28:11-03:00"
 }

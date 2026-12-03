@@ -3,5 +3,27 @@
 {"t": "2026-12-03T07:54:40-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones L003 (98 escenas, ~1.970 palabras), S006 y S007", "100"]}
 {"t": "2026-12-03T07:54:40-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L003/S007 verificados: NPR, Williamson 2000, Van Dongen 2003, Xie 2013, Prather 2015, Spiegel 2004, NHTSA, CDC, MPG, GARD", "100"]}
 {"t": "2026-12-03T07:54:40-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: L003 noche (anterior stickman), S006 flat, S007 noche", "100"]}
-{"t": "2026-12-03T08:29:37-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "I005 (dormir) elegida para L003 y S007; tráiler S006 de L002; banco con 27 ideas disponibles", "100"]}
-{"t": "2026-12-03T08:29:37-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Ciclo 03/12: guiones verificados L003 (lun 07/12), S006 y S007 (sáb 05/12); S006/S007 con GATE PASS; L003 renderizando; calendario al 09/12", "100"]}
+{"t": "2026-12-03T07:58:07-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S006", "10"]}
+{"t": "2026-12-03T08:12:00-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S006"]}
+{"t": "2026-12-03T08:12:01-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S006 (32s)", "40"]}
+{"t": "2026-12-03T08:13:35-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S006"]}
+{"t": "2026-12-03T08:13:35-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura S006", "50"]}
+{"t": "2026-12-03T08:13:39-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura S006"]}
+{"t": "2026-12-03T08:13:39-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S006", "50"]}
+{"t": "2026-12-03T08:13:45-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S006: GATE PASS"]}
+{"t": "2026-12-03T08:14:03-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S007", "10"]}
+{"t": "2026-12-03T08:26:38-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S007"]}
+{"t": "2026-12-03T08:26:39-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S007 (32s)", "40"]}
+{"t": "2026-12-03T08:27:51-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S007"]}
+{"t": "2026-12-03T08:27:51-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura S007", "50"]}
+{"t": "2026-12-03T08:27:56-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura S007"]}
+{"t": "2026-12-03T08:27:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S007", "50"]}
+{"t": "2026-12-03T08:28:02-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S007: GATE PASS"]}
+{"t": "2026-12-03T08:28:11-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L003", "10"]}
+{"t": "2026-12-03T10:30:14-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L003"]}
+{"t": "2026-12-03T10:30:18-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L003 (570s)", "40"]}
+{"t": "2026-12-03T10:50:35-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L003"]}
+{"t": "2026-12-03T10:50:35-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura L003", "50"]}
+{"t": "2026-12-03T10:50:40-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L003"]}
+{"t": "2026-12-03T10:50:40-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L003", "50"]}
+{"t": "2026-12-03T10:52:13-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L003: GATE FAIL", "100", "L003 no pasó el control (ver data/qc/L003.json)"]}

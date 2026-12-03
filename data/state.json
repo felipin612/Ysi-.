@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T08:29:37-03:00",
+ "actualizado": "2026-12-03T10:52:13-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Narración D001",
+   "tarea": "Narración L003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:14:59-03:00",
+   "ultima_actividad": "2026-12-03T10:30:14-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render D001",
+   "tarea": "Render L003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:16:33-03:00",
+   "ultima_actividad": "2026-12-03T10:50:35-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Miniatura D001",
+   "tarea": "Miniatura L003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:16:38-03:00",
+   "ultima_actividad": "2026-12-03T10:50:40-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -132,10 +132,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "D001: GATE PASS",
+   "estado": "con_errores",
+   "tarea": "L003: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:16:45-03:00",
+   "ultima_actividad": "2026-12-03T10:52:13-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
@@ -148,6 +148,10 @@
     {
      "t": "2026-12-02T12:44:56-03:00",
      "error": "L002 no pasó el control (ver data/qc/L002.json)"
+    },
+    {
+     "t": "2026-12-03T10:52:13-03:00",
+     "error": "L003 no pasó el control (ver data/qc/L003.json)"
     }
    ],
    "pendientes": []
