@@ -2,3 +2,4 @@
 {"t": "2026-12-03T07:54:40-03:00", "nivel": "aviso", "origen": "verificador", "mensaje": "No se pudieron leer PMC/PubMed completos (captcha) para Spiegel 2004 y Prather 2015", "solucion": "Se usaron los comunicados oficiales de las universidades; la sobrevida del insomnio familiar fatal se omitió porque las fuentes no coinciden"}
 {"t": "2026-12-03T08:28:11-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P007 listo: S006, S007", "solucion": ""}
 {"t": "2026-12-03T10:52:13-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P008 falló (intento 1): RuntimeError: GATE FAIL L003", "solucion": "Se reintenta en la próxima ejecución"}
+{"t": "2026-12-03T11:24:18-03:00", "nivel": "info", "origen": "director", "mensaje": "Felipe cambió la frecuencia de la investigación de tendencias: cada 2–5 días (antes 14)", "solucion": "Manual, ficha del trabajador y ciclo de producción actualizados"}

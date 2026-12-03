@@ -1,7 +1,7 @@
 # r001 · Estrategia inicial de ¿Y SI...? (02/12/2026)
 
 Responsable: Investigador de tendencias · Revisa: Director general
-Próxima revisión: 16/12/2026, y cada 2 semanas a partir de ahí, o antes si los datos de Windsor lo justifican.
+Revisión de tendencias: cada 2 a 5 días (orden de Felipe, 03/12/2026), en archivos research/t###_<fecha>.md.
 
 ## 1. Qué está funcionando (fuentes al final)
 

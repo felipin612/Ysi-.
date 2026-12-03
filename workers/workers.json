@@ -18,12 +18,12 @@
   {
    "id": "tendencias",
    "nombre": "Investigador de tendencias",
-   "funcion": "Investiga cada 2 semanas qué formatos, ganchos y duraciones funcionan en YouTube, TikTok e Instagram en español y actualiza research/.",
+   "funcion": "Investiga cada 2 a 5 días qué formatos, ganchos, temas y duraciones funcionan en YouTube, TikTok e Instagram en español; actualiza research/ y el banco de ideas.",
    "herramientas": [
     "WebSearch/WebFetch",
     "Windsor (datos propios)"
    ],
-   "objetivo": "Una revisión de estrategia cada 14 días basada en datos.",
+   "objetivo": "Una investigación cada 2–5 días (nunca más de 5) basada en datos y fuentes.",
    "ciclos": [
     "investigación"
    ]

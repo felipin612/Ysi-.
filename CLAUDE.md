@@ -20,6 +20,7 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - 03/12 · Estilo visual: flat motion, vector plano, stickman a color (temas flat, stickman, noche). Videos no vacíos ni planos, sin relleno innecesario. Detalle en `pipeline/SCHEMA.md`.
 - 03/12 · Si hacen falta otras voces (femenina, grave, aguda…), crearlas con el motor de voz propio y usarlas (perfiles en `pipeline/voice.json`).
 - 03/12 · La voz no debe trabarse (eh, mm) ni repetir frases cortadas: verificación automática con Whisper en `pipeline/tts.py`.
+- 03/12 · El Investigador de tendencias investiga cada 2–5 días (no cada 14).
 - 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
 - 03/12 · Los videos LARGOS duran entre 10:00 y 14:59 (600–899 s). Rige para todo largo nuevo con el estilo nuevo (desde L003); R02 en `pipeline/gate.py` lo controla. Detalle en `pipeline/SCHEMA.md` y `research/r003_duracion_largos.md`.
 - 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
@@ -81,4 +82,4 @@ Asunto: `¿Y SI...? | ALERTA: <resumen corto>`.
 ## Mejora continua
 - No cambiar estrategia por un solo video. Conclusiones con >= 5 publicaciones comparables o >= 14 días.
 - Cambios de estrategia se escriben en `research/` (r002, r003…) con datos, y se resumen en el informe.
-- Investigación de tendencias: cada 14 días (próxima 16/12/2026).
+- Investigación de tendencias (orden de Felipe 03/12): cada 2 a 5 días. La hace el ciclo de Producción de la mañana cuando pasaron 2 días o más desde la última (`research/` + estado del trabajador `tendencias`); nunca deja pasar más de 5. Antes de los 5 días se adelanta si hay una tendencia nueva o los datos de Windsor cambian. Cada investigación queda en `research/t###_<fecha>.md` con fuentes y con qué cambia (o no) en el banco de ideas y el calendario.

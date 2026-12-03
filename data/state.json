@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T10:52:13-03:00",
+ "actualizado": "2026-12-03T11:24:18-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -10,10 +10,10 @@
    "pendientes": []
   },
   "tendencias": {
-   "estado": "completado",
-   "tarea": "Estrategia inicial r001",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-02T06:59:06-03:00",
+   "estado": "en_espera",
+   "tarea": "Próxima investigación: 04/12 (cada 2–5 días)",
+   "progreso": 0,
+   "ultima_actividad": "2026-12-03T11:24:18-03:00",
    "errores": [],
    "pendientes": []
   },
