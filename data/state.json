@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T11:24:18-03:00",
+ "actualizado": "2026-12-03T15:17:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -27,9 +27,9 @@
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guiones L003 (98 escenas, ~1.970 palabras), S006 y S007",
+   "tarea": "L003 alargado a ~635 s estimados (R02)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T07:54:40-03:00",
+   "ultima_actividad": "2026-12-03T15:17:31-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -90,28 +90,28 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "en_espera",
-   "tarea": "7 publicaciones programadas en Buffer (L001 hoy 18:00, S001 hoy 19:30; S002-S005, L002 jue-vie). Ninguna salió aún; canal conectado. Enlace al largo en Shorts: pendiente hasta que L001 se publique",
+   "estado": "completado",
+   "tarea": "S006/S007 programados 05/12; enlace de L001 en S001",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T15:14:46-03:00",
+   "ultima_actividad": "2026-12-03T15:17:30-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
    ]
   },
   "tiktok": {
-   "estado": "en_espera",
-   "tarea": "5 publicaciones programadas (S001 hoy 21:00 a S003 vie 21:00); canal conectado, sin errores",
+   "estado": "completado",
+   "tarea": "S006/S007 programados 05/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T15:14:46-03:00",
+   "ultima_actividad": "2026-12-03T15:17:30-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "en_espera",
-   "tarea": "5 reels programados (S001 hoy 19:30 a S003 vie 19:30); canal conectado, sin errores",
+   "estado": "completado",
+   "tarea": "Reels S006/S007 programados 05/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T15:14:46-03:00",
+   "ultima_actividad": "2026-12-03T15:17:30-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -124,10 +124,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "completado",
-   "tarea": "Panel web completo publicado (10 secciones, datos reales cada 60 s)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-02T22:52:46-03:00",
+   "estado": "en_espera",
+   "tarea": "P008 (L003) resubido con 10 escenas más; producción en curso",
+   "progreso": 60,
+   "ultima_actividad": "2026-12-03T15:17:31-03:00",
    "errores": [],
    "pendientes": []
   },

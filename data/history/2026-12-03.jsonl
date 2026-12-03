@@ -28,3 +28,8 @@
 {"t": "2026-12-03T10:50:40-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L003", "50"]}
 {"t": "2026-12-03T10:52:13-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L003: GATE FAIL", "100", "L003 no pasó el control (ver data/qc/L003.json)"]}
 {"t": "2026-12-03T11:24:18-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["en_espera", "Próxima investigación: 04/12 (cada 2–5 días)", "0"]}
+{"t": "2026-12-03T15:17:30-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S006/S007 programados 05/12; enlace de L001 en S001", "100"]}
+{"t": "2026-12-03T15:17:30-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Reels S006/S007 programados 05/12", "100"]}
+{"t": "2026-12-03T15:17:31-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S006/S007 programados 05/12", "100"]}
+{"t": "2026-12-03T15:17:31-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["en_espera", "P008 (L003) resubido con 10 escenas más; producción en curso", "60"]}
+{"t": "2026-12-03T15:17:31-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "L003 alargado a ~635 s estimados (R02)", "100"]}

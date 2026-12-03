@@ -10,7 +10,7 @@
  "verificacion": {
   "por": "verificador",
   "fecha": "2026-12-03",
-  "notas": "Leídos: Wikipedia 'Randy Gardner sleep deprivation experiment' (17 años, San Diego, 11 días y 25 min = 264,4 h, Dement de Stanford, médico de la Marina J. J. Ross, humor/concentración/memoria/paranoia/alucinaciones, pinball día 10, día 11 se detuvo en prueba de cálculo porque olvidó qué hacía, durmió 14 h 46 min, Guinness dejó de aceptar intentos (1996 según NPR, 1997 según Wikipedia: se dice 'años noventa'), insomnio desde ~2007); NPR 28/01/2024 (28/12/1963–08/01/1964, feria de ciencias, Bruce McAllister y Joe Marciano, día 3 náuseas y memoria, 'very short fuse on day 11', insomnio 'karmic payback'); Williamson y Feyer 2000, resumen PubMed 10984335 (39 sujetos: 30 transporte + 9 ejército, 28 h, 17-19 h ≥ BAC 0,05 %, hasta 50 % más lentos, luego equivalente a 0,1 %); NHTSA (2017: 91.000 choques, ~50.000 heridos, casi 800 muertes, subestimación); Spiegel 2004 vía comunicado UChicago en ScienceDaily/EurekAlert (12 hombres, 2 noches 4 h vs 10 h, leptina −18 %, grelina +28 %, apetito +24 %, dulces/salados/harinas); Prather 2015 vía Carnegie Mellon (164 adultos, sensor 7 días, virus en gotas nasales, <6 h 4,2×, <5 h 4,5×); Xie 2013 Science, PDF completo (ratones, +60 % espacio intersticial, beta amiloide eliminado el doble de rápido); Rechtschaffen et al. 1989, resumen PubMed 2928622 (muerte o sacrificio en 11-32 días, aspecto debilitado, lesiones en cola y patas, pérdida de peso con más ingesta, gasto energético > 2× basal, sin causa anatómica); insomnio familiar fatal: NIH GARD en español (priones, PRNP, tálamo, autosómica dominante, inicio 32-62 años, media 51) y Wikipedia (Lugaresi 1986, Bolonia, ~70 familias); no se usa la sobrevida porque GARD y Wikipedia no coinciden; Van Dongen 2003 vía NASA NTRS (48 adultos 21-38 años, 4/6/8 h durante 14 días, 3 noches sin dormir, déficits equivalentes a hasta 2 noches sin dormir, sujetos 'largely unaware'); CDC 2016 (AASM/SRS: adultos 18-60 al menos 7 h; más de un tercio no lo logra); Max Planck 2016 (fragatas: vuelos de hasta 10 días y 3000 km, 42 min/día en vuelo, >12 h en tierra, uno o dos hemisferios); Scientific American (delfines: un hemisferio duerme, el otro despierto, ojo abierto del lado despierto). Frases interpretativas (presión de sueño, 'mantenimiento', el cerebro ordena lo aprendido, empujón del reloj interno) se dicen sin cifras. El grupo 'transporte vs ejército' del ícono marca 9 de 39 (ejército)."
+  "notas": "Leídos: Wikipedia 'Randy Gardner sleep deprivation experiment' (17 años, San Diego, 11 días y 25 min = 264,4 h, Dement de Stanford, médico de la Marina J. J. Ross, humor/concentración/memoria/paranoia/alucinaciones, pinball día 10, día 11 se detuvo en prueba de cálculo porque olvidó qué hacía, durmió 14 h 46 min, Guinness dejó de aceptar intentos (1996 según NPR, 1997 según Wikipedia: se dice 'años noventa'), insomnio desde ~2007); NPR 28/01/2024 (28/12/1963–08/01/1964, feria de ciencias, Bruce McAllister y Joe Marciano, día 3 náuseas y memoria, 'very short fuse on day 11', insomnio 'karmic payback'); Williamson y Feyer 2000, resumen PubMed 10984335 (39 sujetos: 30 transporte + 9 ejército, 28 h, 17-19 h ≥ BAC 0,05 %, hasta 50 % más lentos, luego equivalente a 0,1 %); NHTSA (2017: 91.000 choques, ~50.000 heridos, casi 800 muertes, subestimación); Spiegel 2004 vía comunicado UChicago en ScienceDaily/EurekAlert (12 hombres, 2 noches 4 h vs 10 h, leptina −18 %, grelina +28 %, apetito +24 %, dulces/salados/harinas); Prather 2015 vía Carnegie Mellon (164 adultos, sensor 7 días, virus en gotas nasales, <6 h 4,2×, <5 h 4,5×); Xie 2013 Science, PDF completo (ratones, +60 % espacio intersticial, beta amiloide eliminado el doble de rápido); Rechtschaffen et al. 1989, resumen PubMed 2928622 (muerte o sacrificio en 11-32 días, aspecto debilitado, lesiones en cola y patas, pérdida de peso con más ingesta, gasto energético > 2× basal, sin causa anatómica); insomnio familiar fatal: NIH GARD en español (priones, PRNP, tálamo, autosómica dominante, inicio 32-62 años, media 51) y Wikipedia (Lugaresi 1986, Bolonia, ~70 familias); no se usa la sobrevida porque GARD y Wikipedia no coinciden; Van Dongen 2003 vía NASA NTRS (48 adultos 21-38 años, 4/6/8 h durante 14 días, 3 noches sin dormir, déficits equivalentes a hasta 2 noches sin dormir, sujetos 'largely unaware'); CDC 2016 (AASM/SRS: adultos 18-60 al menos 7 h; más de un tercio no lo logra); Max Planck 2016 (fragatas: vuelos de hasta 10 días y 3000 km, 42 min/día en vuelo, >12 h en tierra, uno o dos hemisferios); Scientific American (delfines: un hemisferio duerme, el otro despierto, ojo abierto del lado despierto). Frases interpretativas (presión de sueño, 'mantenimiento', el cerebro ordena lo aprendido, empujón del reloj interno) se dicen sin cifras. El grupo 'transporte vs ejército' del ícono marca 9 de 39 (ejército). Ciclo de la tarde 03/12 (R02: 570,5 s < 600 s): se agregaron 10 escenas narrativas (s22b, s22c, s34b, s50b, s55b, s59b, s62b, s74b, s83b, s89b) que solo resumen datos ya verificados arriba (hambre/dulces/defensas, limpieza y orden, 11 días, 14 h 46 min ≈ casi quince horas, Guinness, 7 h recomendadas, delfines/fragatas) o son escenas imaginadas sin cifras nuevas."
  },
  "escenas": [
   {
@@ -2615,6 +2615,27 @@
    "dur": 6.98
   },
   {
+   "id": "s22b",
+   "tipo": "escenario",
+   "narracion": "Vas a la cocina por algo de comer. Abres la heladera y te quedas mirando, sin recordar qué ibas a buscar.",
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "escenario": "interior",
+   "texto": "¿A qué venía?"
+  },
+  {
+   "id": "s22c",
+   "tipo": "personaje",
+   "narracion": "Ahora imagina que justo a esta hora tuvieras que decidir algo importante: firmar un contrato, manejar o cuidar a alguien. ¿Confiarías en tu cerebro?",
+   "pose": "piensa",
+   "globo": "¿Confías en *tu cerebro*?",
+   "iconos": [
+    "cerebro",
+    "alerta"
+   ],
+   "escenario": "interior"
+  },
+  {
    "tipo": "titulo",
    "narracion": "Amanece. Día dos. Veinticuatro horas sin dormir.",
    "texto": "Día *2*",
@@ -4165,6 +4186,23 @@
    },
    "audio": "media/L003/voz/s34.wav",
    "dur": 8.35
+  },
+  {
+   "id": "s34b",
+   "tipo": "lista",
+   "narracion": "Resumamos lo que vimos hasta acá: dormir poco te da más hambre, sobre todo de dulces y harinas, y te deja con menos defensas frente a un simple resfrío.",
+   "titulo": "Dormir poco",
+   "items": [
+    "Más *hambre*",
+    "Antojo de dulces y harinas",
+    "Menos *defensas*"
+   ],
+   "iconos_items": [
+    "pan",
+    "estrella",
+    "escudo"
+   ],
+   "escenario": "interior"
   },
   {
    "tipo": "titulo",
@@ -6197,6 +6235,18 @@
    "dur": 7.11
   },
   {
+   "id": "s50b",
+   "tipo": "texto",
+   "narracion": "Entonces, mientras duermes, tu cerebro hace al menos dos trabajos que vimos: limpiar los restos del día y ordenar lo que viviste. Sin sueño, los dos quedan pendientes.",
+   "lineas": [
+    "Limpiar y *ordenar*",
+    "dos trabajos pendientes"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "interior"
+  },
+  {
    "tipo": "titulo",
    "narracion": "Volvamos con Randy. Días cuatro, cinco, seis. La casa está llena de gente que quiere ver si lo logra.",
    "texto": "Días *4 a 6*",
@@ -6825,6 +6875,15 @@
    "dur": 6.59
   },
   {
+   "id": "s55b",
+   "tipo": "personaje",
+   "narracion": "Imagínalo: un chico que llevaba más de diez días despierto, frente a una cuenta sencilla, con la mente en blanco a mitad de camino.",
+   "pose": "triste",
+   "globo": "¿Qué estaba *haciendo*?",
+   "objeto": "libro",
+   "escenario": "interior"
+  },
+  {
    "tipo": "dialogo",
    "narracion": "Él mismo lo recordó décadas después: el día once tenía la paciencia muy corta.",
    "a": {
@@ -7176,6 +7235,18 @@
    },
    "audio": "media/L003/voz/s59.wav",
    "dur": 3.98
+  },
+  {
+   "id": "s59b",
+   "tipo": "personaje",
+   "narracion": "Imagina ese despertar: casi quince horas después, abrir los ojos y saber que lo lograste.",
+   "pose": "feliz",
+   "globo": "¡Lo *logré*!",
+   "iconos": [
+    "trofeo",
+    "sol"
+   ],
+   "escenario": "interior"
   },
   {
    "tipo": "personaje",
@@ -7611,6 +7682,18 @@
    },
    "audio": "media/L003/voz/s62.wav",
    "dur": 8.13
+  },
+  {
+   "id": "s62b",
+   "tipo": "personaje",
+   "narracion": "Por eso te lo advertí al principio: esto no es un desafío. Ni siquiera el libro de los récords quiere que alguien lo intente.",
+   "pose": "señala",
+   "globo": "No es un *desafío*",
+   "iconos": [
+    "alerta",
+    "cruz"
+   ],
+   "escenario": "interior"
   },
   {
    "tipo": "pregunta",
@@ -9131,6 +9214,18 @@
    "dur": 5.4
   },
   {
+   "id": "s74b",
+   "tipo": "texto",
+   "narracion": "Hagamos una pausa. Hasta acá vimos casos extremos: un récord de once días, ratas de laboratorio y una enfermedad rarísima. Pero tu vida probablemente no se parece a ninguno.",
+   "lineas": [
+    "Casos *extremos*",
+    "¿y tu vida real?"
+   ],
+   "pose": "piensa",
+   "objeto": "lupa",
+   "escenario": "interior"
+  },
+  {
    "tipo": "titulo",
    "narracion": "Ahora, el giro. Porque casi nadie se queda once días sin dormir. El verdadero problema es otro.",
    "texto": "El *giro*",
@@ -10342,6 +10437,18 @@
    "dur": 6.18
   },
   {
+   "id": "s83b",
+   "tipo": "pregunta",
+   "narracion": "Piensa en tu última semana. ¿Cuántas noches dormiste de verdad siete horas o más? Si la respuesta te incomoda, no estás solo.",
+   "texto": "¿Cuántas noches *dormiste 7 h*?",
+   "pose": "piensa",
+   "iconos": [
+    "calendario",
+    "luna"
+   ],
+   "escenario": "interior"
+  },
+  {
    "tipo": "pregunta",
    "narracion": "Entonces, si dormir es tan importante, ¿por qué la evolución no inventó animales que no duerman? Algunos lo intentaron… a su manera.",
    "texto": "¿Animales que *no duermen*?",
@@ -11109,6 +11216,18 @@
    },
    "audio": "media/L003/voz/s89.wav",
    "dur": 4.48
+  },
+  {
+   "id": "s89b",
+   "tipo": "texto",
+   "narracion": "Delfines con medio cerebro despierto. Aves que duermen mientras vuelan sobre el océano. La naturaleza prefiere dormir de formas raras antes que no dormir.",
+   "lineas": [
+    "Dormir raro",
+    "antes que *no dormir*"
+   ],
+   "pose": "feliz",
+   "objeto": "luna",
+   "escenario": "interior"
   },
   {
    "tipo": "titulo",

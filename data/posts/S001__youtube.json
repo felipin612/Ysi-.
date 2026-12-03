@@ -3,7 +3,7 @@
  "plataforma": "youtube",
  "post_id": "6b100ada2aec3e7dab99b25a",
  "programado": "2026-12-02T19:30:00-03:00",
- "url": null,
+ "url": "https://www.youtube.com/shorts/JaNip9b93g4",
  "estado": "publicado",
  "registrado": "2026-12-02T10:04:22-03:00",
  "sha256": "28e84189a4c909dd584d040af55a513b5640282e2babf7b8fb11bee0be600d5b",
@@ -18,6 +18,20 @@
   {
    "t": "2026-12-02T19:40:38-03:00",
    "estado": "publicado"
+  },
+  {
+   "t": "2026-12-03T15:17:25-03:00",
+   "video_id": "JaNip9b93g4"
+  },
+  {
+   "t": "2026-12-03T15:17:25-03:00",
+   "url": "https://www.youtube.com/shorts/JaNip9b93g4"
+  },
+  {
+   "t": "2026-12-03T15:17:25-03:00",
+   "enlace_largo_en_descripcion": "2026-12-03"
   }
- ]
+ ],
+ "video_id": "JaNip9b93g4",
+ "enlace_largo_en_descripcion": "2026-12-03"
 }
