@@ -44,7 +44,7 @@ for pr in job["presets"]:
     wav = torch.cat(partes, dim=-1)
     raw = out / f"{pr['nombre']}_raw.wav"; torchaudio.save(str(raw), wav, model.sr)
     mp3 = out / f"{pr['nombre']}.mp3"
-    chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0))[0] + "loudnorm=I=-16:TP=-1.5:LRA=11"
+    chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0))[0] + "loudnorm=I=-16:TP=-1.5:LRA=11"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", chain, "-ar", "48000", "-b:a", "160k", str(mp3)], check=True)
     import librosa, numpy as np
     y, sr = librosa.load(str(mp3), sr=16000)

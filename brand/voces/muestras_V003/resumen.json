@@ -1,0 +1,69 @@
+[
+ {
+  "preset": "narrador_clonA_fiel",
+  "descripcion": "Voz del canal desde el 03/12: clon A fiel",
+  "voz": {},
+  "f0_mediana_hz": 141.9,
+  "duracion_s": 16.77,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "Y si mañana todos fuéramos millonarios. Parece un sueño, pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "grave",
+  "descripcion": "Clon A fiel, 3 semitonos más grave",
+  "voz": {
+   "post": {
+    "semitonos": -3
+   }
+  },
+  "f0_mediana_hz": 112.6,
+  "duracion_s": 16.77,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "Y si mañana todos fuéramos millonarios. Parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza, se convierte en papel."
+ },
+ {
+  "preset": "aguda",
+  "descripcion": "Clon A fiel, 3 semitonos más aguda",
+  "voz": {
+   "post": {
+    "semitonos": 3
+   }
+  },
+  "f0_mediana_hz": 164.9,
+  "duracion_s": 16.77,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "Y si mañana todos fuéramos millonarios. Parece un sueño, pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "mujer",
+  "descripcion": "Voz femenina con el estilo del clon A fiel",
+  "voz": {
+   "post": {
+    "semitonos": 4.5,
+    "formantes": "shifted"
+   }
+  },
+  "f0_mediana_hz": 175.7,
+  "duracion_s": 16.77,
+  "referencia": "brand/voces/clon_a.wav",
+  "oido": "y si mañana todos fuéramos millonarios. Parece un sueño, pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel."
+ },
+ {
+  "preset": "hombre",
+  "descripcion": "Segunda voz masculina: clon B fiel",
+  "voz": {
+   "referencia": "brand/voces/clon_b.wav",
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3
+  },
+  "f0_mediana_hz": 120.0,
+  "duracion_s": 15.1,
+  "referencia": "brand/voces/clon_b.wav",
+  "oido": "y si mañana todos fuéramos millonarios, parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza, se convierte en papel."
+ },
+ {
+  "referencias_transcritas": {
+   "brand/voces/clon_b.wav": "Ola, bienvenido a Pure TTS, to a Studio de Vazcon Intelligentia Artificial Directament, and El Navigador. To do El Prosimiento Acker Low Comment and to Dispositivo, Rapido, Provado Y 100% Gratis."
+  }
+ }
+]
