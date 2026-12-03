@@ -1,0 +1,11 @@
+{
+ "origen": "Piper es_ES-sharvard-medium (rhasspy/piper-voices)",
+ "licencia_dataset": "CC BY 3.0 (Sharvard corpus, University of Edinburgh DataShare)",
+ "f0_mediana_hz": {
+  "0": 108.77656241137325,
+  "1": 201.81513966089148
+ },
+ "mujer": "hablante 1",
+ "hombre": "hablante 0",
+ "texto": "Bienvenidos a una nueva pregunta. Hoy vamos a descubrir algo que parece imposible, pero que la ciencia ya explicó. Quedate hasta el final, porque la respuesta te va a sorprender."
+}
