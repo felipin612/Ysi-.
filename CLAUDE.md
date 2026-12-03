@@ -23,6 +23,7 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - 03/12 · El Investigador de tendencias investiga cada 2–5 días (no cada 14).
 - 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
 - 03/12 · Los videos LARGOS duran entre 10:00 y 14:59 (600–899 s). Rige para todo largo nuevo con el estilo nuevo (desde L003); R02 en `pipeline/gate.py` lo controla. Detalle en `pipeline/SCHEMA.md` y `research/r003_duracion_largos.md`.
+- 03/12 · Herramientas de producción: productor, animador y todo el que produce videos puede usar Blender, Node.js, Three.js (y herramientas libres equivalentes: Remotion, ffmpeg, librerías npm/pip) sin pedir autorización. Se instalan y usan en Actions o en la nube cuando hagan falta. Límites que siguen: costo cero (nada pago ni créditos de servicios externos), sin claves en el repo, y todo pasa igual por GATE PASS y control visual.
 - 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
 
 ## Panel web
