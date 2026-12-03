@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T23:16:45-03:00",
+ "actualizado": "2026-12-02T23:18:53-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Informe diario 02/12 enviado a Felipe (20:08 aprox.)",
+   "tarea": "Órdenes del correo de Felipe aplicadas; muestra D001 enviada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T19:59:17-03:00",
+   "ultima_actividad": "2026-12-02T23:18:53-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -50,10 +50,10 @@
    "pendientes": []
   },
   "animacion": {
-   "estado": "trabajando",
-   "tarea": "Estilo nuevo: fondos ilustrados, stickman a color, 39 íconos",
-   "progreso": 80,
-   "ultima_actividad": "2026-12-02T22:50:14-03:00",
+   "estado": "completado",
+   "tarea": "Estilo nuevo listo (flat vector, stickman a color, gancho 5 s)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-02T23:18:53-03:00",
    "errores": [],
    "pendientes": []
   },
