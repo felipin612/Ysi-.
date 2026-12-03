@@ -1,0 +1,135 @@
+{
+ "id": "S006",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "laboratorio",
+ "categoria": "C",
+ "idea": "I030",
+ "verificado": true,
+ "emocion": 0.65,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-03",
+  "notas": "Datos tomados de L002 (verificado el 02/12): Feinstein et al. 2011 Current Biology (amígdalas destruidas por Urbach-Wiethe, miedo 0 en Waverly Hills) y noticia de Nature 2013 sobre Feinstein et al. Nature Neuroscience (CO2 35 %, sensación de asfixia, primera vez con miedo desde la infancia, más miedo y pánico que los 12 controles, mecanismos distintos para el miedo interno)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "La mujer *sin miedo* entró en pánico",
+   "etiqueta": "CASO REAL",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta",
+    "cerebro"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Nada la asustaba. Hasta que respiró esto."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "globo": "Paciente *S.M.*",
+   "escenario": "interior",
+   "narracion": "La ciencia la conoce como S.M."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin amígdalas",
+    "que *funcionen*"
+   ],
+   "fuente": "Feinstein et al. (2011), Current Biology 21(1)",
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "narracion": "Una enfermedad rara destruyó sus amígdalas."
+  },
+  {
+   "tipo": "numero",
+   "valor": 0,
+   "sufijo": " / 10",
+   "etiqueta": "su miedo en una *casa embrujada*",
+   "fuente": "Feinstein et al. (2011), Current Biology 21(1)",
+   "iconos": [
+    "casa"
+   ],
+   "narracion": "En una casa embrujada, su miedo fue cero."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Nada la *asusta*?",
+   "pose": "piensa",
+   "escenario": "abstracto",
+   "narracion": "¿Entonces nada puede asustarla?"
+  },
+  {
+   "tipo": "numero",
+   "valor": 35,
+   "sufijo": " %",
+   "etiqueta": "de *dióxido de carbono* en el aire",
+   "fuente": "Nature (2013), noticia sobre Feinstein et al., Nature Neuroscience",
+   "iconos": [
+    "gota",
+    "alerta"
+   ],
+   "narracion": "En dos mil trece respiró aire con mucho dióxido de carbono."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sensación de",
+    "*asfixia*"
+   ],
+   "fuente": "Nature (2013), noticia sobre Feinstein et al., Nature Neuroscience",
+   "pose": "triste",
+   "escenario": "laboratorio",
+   "narracion": "Esa mezcla da sensación de asfixia."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¡*Pánico*!",
+   "iconos": [
+    "alerta",
+    "corazon"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Y por primera vez desde niña, sintió pánico."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más miedo que los",
+    "*voluntarios sanos*"
+   ],
+   "fuente": "Nature (2013), noticia sobre Feinstein et al., Nature Neuroscience",
+   "pose": "señala",
+   "objeto": "personas",
+   "escenario": "laboratorio",
+   "narracion": "Incluso más que los voluntarios sanos."
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Peligro de afuera",
+    "puntos": [
+     "Usa la amígdala"
+    ],
+    "icono": "ojo"
+   },
+   "b": {
+    "titulo": "Peligro de adentro",
+    "puntos": [
+     "Otros caminos"
+    ],
+    "icono": "corazon"
+   },
+   "narracion": "El miedo de adentro usa otros caminos del cerebro."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Video completo en el canal",
+   "narracion": "La historia completa está en el canal."
+  }
+ ]
+}

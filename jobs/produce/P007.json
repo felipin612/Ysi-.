@@ -1,0 +1,12 @@
+{
+ "id": "P007",
+ "piezas": [
+  "S006",
+  "S007"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-03T09:30:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del sábado 05/12: S006 (tráiler de L002, 12:30) y S007 (adelanto de L003, 19:30)."
+}

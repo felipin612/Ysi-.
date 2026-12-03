@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-02T23:18:53-03:00",
+ "actualizado": "2026-12-03T07:54:40-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Órdenes del correo de Felipe aplicadas; muestra D001 enviada",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:18:53-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 03/12: revisar pedidos y cubrir sábado 05/12 + largo del lunes 07/12",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-03T07:48:33-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,33 +19,33 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "Ideas elegidas: I011 (tráiler S003), I030 (S004), I020 (S005); banco con 29 ideas disponibles",
+   "tarea": "I005 (dormir) elegida para L003 y S007; tráiler S006 de L002; banco con 28 ideas disponibles",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T07:52:36-03:00",
+   "ultima_actividad": "2026-12-03T07:54:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guion L002 (¿Y si no pudieras sentir miedo?) y S003-S005",
+   "tarea": "Guiones L003 (98 escenas, ~1.970 palabras), S006 y S007",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T09:59:44-03:00",
+   "ultima_actividad": "2026-12-03T07:54:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "L002 verificado (Current Biology 2011, Nature 2013, NatGeo 2010); S003-S005 verificados",
+   "tarea": "L003/S007 verificados: NPR, Williamson 2000, Van Dongen 2003, Xie 2013, Prather 2015, Spiegel 2004, NHTSA, CDC, MPG, GARD",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T09:59:44-03:00",
+   "ultima_actividad": "2026-12-03T07:54:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "L002 pasa de cine a stickman (R05: el fondo de 'cine' en 16:9 cuenta como negro)",
+   "tarea": "Temas: L003 noche (anterior stickman), S006 flat, S007 noche",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T12:45:42-03:00",
+   "ultima_actividad": "2026-12-03T07:54:40-03:00",
    "errores": [],
    "pendientes": []
   },

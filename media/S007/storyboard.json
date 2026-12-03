@@ -1,0 +1,143 @@
+{
+ "id": "S007",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "ciudad",
+ "categoria": "A",
+ "idea": "I005",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-03",
+  "notas": "Mismas lecturas que L003: NPR 28/01/2024 (17 años, San Diego, feria de ciencias, 28/12/1963, dos amigos lo vigilaban, día 3 náuseas y memoria, insomnio ~10 años antes de 2017-2024) y Wikipedia (264,4 h = 11 días 25 min, paranoia y alucinaciones, día 11 olvidó qué hacía en la prueba, durmió 14 h 46 min, insomnio desde ~2007). 'Casi quince horas' = 14 h 46 min."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "11 días *sin dormir*",
+   "etiqueta": "RÉCORD 1964",
+   "pose": "sorpresa",
+   "objeto": "reloj",
+   "iconos": [
+    "luna",
+    "alerta"
+   ],
+   "escenario": "interior",
+   "narracion": "Este chico pasó once días sin dormir."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Randy, *17 años*",
+   "objeto": "trofeo",
+   "ropa": 2,
+   "escenario": "ciudad",
+   "fuente": "NPR (28/01/2024)",
+   "narracion": "Randy Gardner tenía diecisiete años."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Feria de ciencias",
+    "San Diego, *1963*"
+   ],
+   "fuente": "NPR (28/01/2024)",
+   "pose": "explica",
+   "objeto": "ciencia",
+   "escenario": "ciudad",
+   "narracion": "Quería ganar la feria de ciencias de San Diego."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "corre",
+   "texto": "Dos amigos lo vigilaban",
+   "iconos": [
+    "ojo",
+    "reloj"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Dos amigos lo vigilaban para que no se durmiera."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Día 3:",
+    "náuseas y *olvidos*"
+   ],
+   "fuente": "NPR (28/01/2024)",
+   "pose": "triste",
+   "objeto": "cerebro",
+   "ropa": 2,
+   "escenario": "interior",
+   "narracion": "Al tercer día, náuseas y problemas de memoria."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Después",
+   "items": [
+    "Paranoia",
+    "Alucinaciones"
+   ],
+   "iconos_items": [
+    "alerta",
+    "ojo"
+   ],
+   "fuente": "Wikipedia: Randy Gardner sleep deprivation experiment",
+   "narracion": "Después vinieron la paranoia y las alucinaciones."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Día 11: olvidó",
+    "*qué estaba haciendo*"
+   ],
+   "fuente": "Wikipedia: Randy Gardner sleep deprivation experiment",
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "escenario": "interior",
+   "narracion": "El día once, olvidó en plena prueba qué estaba haciendo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 264,
+   "sufijo": " horas",
+   "etiqueta": "despierto: *11 días y 25 minutos*",
+   "fuente": "Wikipedia: Randy Gardner sleep deprivation experiment · NPR (28/01/2024)",
+   "iconos": [
+    "reloj",
+    "trofeo"
+   ],
+   "narracion": "Doscientas sesenta y cuatro horas despierto."
+  },
+  {
+   "tipo": "numero",
+   "valor": 14,
+   "sufijo": " h 46 min",
+   "etiqueta": "su primera noche de *sueño*",
+   "fuente": "Wikipedia: Randy Gardner sleep deprivation experiment",
+   "iconos": [
+    "luna"
+   ],
+   "narracion": "Después durmió casi quince horas seguidas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Décadas después:",
+    "*insomnio* serio"
+   ],
+   "fuente": "Wikipedia: Randy Gardner sleep deprivation experiment · NPR (28/01/2024)",
+   "pose": "triste",
+   "objeto": "luna",
+   "ropa": 2,
+   "escenario": "interior",
+   "narracion": "Y décadas después, empezó a sufrir insomnio."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuánto aguantarías tú?",
+   "narracion": "¿Y tú cuánto aguantarías? Te leo en los comentarios."
+  }
+ ]
+}
