@@ -83,4 +83,11 @@
 {"t": "2026-12-02T19:59:17-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 02/12 (YouTube sin datos por timeout de Windsor) e informe diario enviado", "100"]}
 {"t": "2026-12-02T19:59:17-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 02/12 enviado a Felipe (20:08 aprox.)", "100"]}
 {"t": "2026-12-02T22:50:14-03:00", "trabajador": "animacion", "accion": "set", "datos": ["trabajando", "Estilo nuevo: fondos ilustrados, stickman a color, 39 íconos", "80"]}
-{"t": "2026-12-02T22:52:46-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Panel web completo publicado (10 secciones, datos reales cada 60 s)"]}
+{"t": "2026-12-02T22:52:56-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración D001", "10"]}
+{"t": "2026-12-02T22:57:55-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración D001"]}
+{"t": "2026-12-02T22:57:56-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render D001 (25s)", "40"]}
+{"t": "2026-12-02T22:59:15-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render D001"]}
+{"t": "2026-12-02T22:59:15-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura D001", "50"]}
+{"t": "2026-12-02T22:59:19-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura D001"]}
+{"t": "2026-12-02T22:59:19-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad D001", "50"]}
+{"t": "2026-12-02T22:59:23-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "D001: GATE PASS"]}

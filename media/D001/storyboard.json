@@ -23,7 +23,73 @@
     "baja"
    ],
    "escenario": "ciudad",
-   "narracion": "¿Y si tu sueldo valiera la mitad en apenas cuatro días?"
+   "narracion": "¿Y si tu sueldo valiera la mitad en apenas cuatro días?",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "si",
+     "t0": 0.143,
+     "t1": 0.232
+    },
+    {
+     "w": "tu",
+     "t0": 0.232,
+     "t1": 0.321
+    },
+    {
+     "w": "sueldo",
+     "t0": 0.321,
+     "t1": 0.589
+    },
+    {
+     "w": "valiera",
+     "t0": 0.589,
+     "t1": 0.875
+    },
+    {
+     "w": "la",
+     "t0": 0.875,
+     "t1": 1.0
+    },
+    {
+     "w": "mitad",
+     "t0": 1.0,
+     "t1": 1.214
+    },
+    {
+     "w": "en",
+     "t0": 1.214,
+     "t1": 1.429
+    },
+    {
+     "w": "apenas",
+     "t0": 1.429,
+     "t1": 1.625
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.625,
+     "t1": 1.857
+    },
+    {
+     "w": "días?",
+     "t0": 1.857,
+     "t1": 2.464
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si tu sueldo valiera la mitad en apenas cuatro dias"
+   },
+   "audio": "media/D001/voz/s01.wav",
+   "dur": 3.08
   },
   {
    "tipo": "escenario",
@@ -35,7 +101,68 @@
     "reloj"
    ],
    "escenario": "ciudad",
-   "narracion": "En Alemania, la gente cobraba y salía corriendo a gastar."
+   "narracion": "En Alemania, la gente cobraba y salía corriendo a gastar.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "Alemania,",
+     "t0": 0.179,
+     "t1": 0.607
+    },
+    {
+     "w": "la",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "gente",
+     "t0": 0.982,
+     "t1": 1.161
+    },
+    {
+     "w": "cobraba",
+     "t0": 1.161,
+     "t1": 1.571
+    },
+    {
+     "w": "y",
+     "t0": 1.571,
+     "t1": 1.643
+    },
+    {
+     "w": "salía",
+     "t0": 1.643,
+     "t1": 1.857
+    },
+    {
+     "w": "corriendo",
+     "t0": 1.857,
+     "t1": 2.214
+    },
+    {
+     "w": "a",
+     "t0": 2.214,
+     "t1": 2.286
+    },
+    {
+     "w": "gastar.",
+     "t0": 2.286,
+     "t1": 2.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en alemania la gente cobraba y salia corriendo a gastar"
+   },
+   "audio": "media/D001/voz/s02.wav",
+   "dur": 3.25
   },
   {
    "tipo": "numero",
@@ -48,7 +175,63 @@
     "reloj",
     "sube"
    ],
-   "narracion": "Los precios se duplicaban cada tres coma siete días."
+   "narracion": "Los precios se duplicaban cada tres coma siete días.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "precios",
+     "t0": 0.161,
+     "t1": 0.482
+    },
+    {
+     "w": "se",
+     "t0": 0.482,
+     "t1": 0.589
+    },
+    {
+     "w": "duplicaban",
+     "t0": 0.589,
+     "t1": 0.982
+    },
+    {
+     "w": "cada",
+     "t0": 0.982,
+     "t1": 1.179
+    },
+    {
+     "w": "tres",
+     "t0": 1.179,
+     "t1": 1.446
+    },
+    {
+     "w": "coma",
+     "t0": 1.446,
+     "t1": 1.446
+    },
+    {
+     "w": "siete",
+     "t0": 1.446,
+     "t1": 1.786
+    },
+    {
+     "w": "días.",
+     "t0": 1.786,
+     "t1": 2.054
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.941,
+    "tomas": 4,
+    "oido": "los precios se duplicaban cada tres siete dias"
+   },
+   "audio": "media/D001/voz/s03.wav",
+   "dur": 2.8
   },
   {
    "tipo": "dialogo",
@@ -64,7 +247,48 @@
    "globo": "¿Cien mil *millones* por un pan?",
    "voz": "mujer",
    "escenario": "ciudad",
-   "narracion": "¿Cien mil millones por un pan?"
+   "narracion": "¿Cien mil millones por un pan?",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "¿Cien",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "mil",
+     "t0": 0.214,
+     "t1": 0.446
+    },
+    {
+     "w": "millones",
+     "t0": 0.446,
+     "t1": 0.875
+    },
+    {
+     "w": "por",
+     "t0": 0.875,
+     "t1": 1.107
+    },
+    {
+     "w": "un",
+     "t0": 1.107,
+     "t1": 1.25
+    },
+    {
+     "w": "pan?",
+     "t0": 1.25,
+     "t1": 1.429
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cien mil millones por un pan"
+   },
+   "audio": "media/D001/voz/s04.wav",
+   "dur": 2.5
   },
   {
    "tipo": "texto",
@@ -76,7 +300,78 @@
    "objeto": "pan",
    "escenario": "interior",
    "fuente": "Smithsonian Magazine (2023)",
-   "narracion": "Así costaba medio kilo de pan en noviembre de mil novecientos veintitrés."
+   "narracion": "Así costaba medio kilo de pan en noviembre de mil novecientos veintitrés.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "costaba",
+     "t0": 0.179,
+     "t1": 0.5
+    },
+    {
+     "w": "medio",
+     "t0": 0.5,
+     "t1": 0.661
+    },
+    {
+     "w": "kilo",
+     "t0": 0.661,
+     "t1": 0.893
+    },
+    {
+     "w": "de",
+     "t0": 0.893,
+     "t1": 1.018
+    },
+    {
+     "w": "pan",
+     "t0": 1.018,
+     "t1": 1.214
+    },
+    {
+     "w": "en",
+     "t0": 1.214,
+     "t1": 1.446
+    },
+    {
+     "w": "noviembre",
+     "t0": 1.446,
+     "t1": 1.893
+    },
+    {
+     "w": "de",
+     "t0": 1.893,
+     "t1": 2.054
+    },
+    {
+     "w": "mil",
+     "t0": 2.054,
+     "t1": 2.399
+    },
+    {
+     "w": "novecientos",
+     "t0": 2.399,
+     "t1": 2.744
+    },
+    {
+     "w": "veintitrés.",
+     "t0": 2.744,
+     "t1": 3.089
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi costaba medio kilo de pan en noviembre de mil novecientos veintitres"
+   },
+   "audio": "media/D001/voz/s05.wav",
+   "dur": 3.7
   },
   {
    "tipo": "personaje",
@@ -87,19 +382,154 @@
     "dinero"
    ],
    "escenario": "campo",
-   "narracion": "La causa: el gobierno pagaba sus deudas imprimiendo billetes."
+   "narracion": "La causa: el gobierno pagaba sus deudas imprimiendo billetes.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "causa:",
+     "t0": 0.179,
+     "t1": 0.446
+    },
+    {
+     "w": "el",
+     "t0": 0.75,
+     "t1": 0.804
+    },
+    {
+     "w": "gobierno",
+     "t0": 0.804,
+     "t1": 1.0
+    },
+    {
+     "w": "pagaba",
+     "t0": 1.0,
+     "t1": 1.446
+    },
+    {
+     "w": "sus",
+     "t0": 1.446,
+     "t1": 1.625
+    },
+    {
+     "w": "deudas",
+     "t0": 1.625,
+     "t1": 2.071
+    },
+    {
+     "w": "imprimiendo",
+     "t0": 2.071,
+     "t1": 2.607
+    },
+    {
+     "w": "billetes.",
+     "t0": 2.607,
+     "t1": 3.036
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la causa el gobierno pagaba sus deudas imprimiendo billetes"
+   },
+   "audio": "media/D001/voz/s06.wav",
+   "dur": 3.65
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si *todos* fuéramos millonarios mañana?",
    "etiqueta": "PARA PENSAR",
    "escenario": "abstracto",
-   "narracion": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios?"
+   "narracion": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios?",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "¿qué",
+     "t0": 0.732,
+     "t1": 0.804
+    },
+    {
+     "w": "pasaría",
+     "t0": 0.804,
+     "t1": 1.143
+    },
+    {
+     "w": "si",
+     "t0": 1.143,
+     "t1": 1.268
+    },
+    {
+     "w": "mañana",
+     "t0": 1.268,
+     "t1": 1.464
+    },
+    {
+     "w": "todos",
+     "t0": 1.464,
+     "t1": 1.732
+    },
+    {
+     "w": "fuéramos",
+     "t0": 1.732,
+     "t1": 2.143
+    },
+    {
+     "w": "millonarios?",
+     "t0": 2.143,
+     "t1": 2.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces que pasaria si manana todos fueramos millonarios"
+   },
+   "audio": "media/D001/voz/s07.wav",
+   "dur": 3.25
   },
   {
    "tipo": "cierre",
    "texto": "Seguinos para más preguntas",
-   "narracion": "Seguinos para descubrirlo."
+   "narracion": "Seguinos para descubrirlo.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Seguinos",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "para",
+     "t0": 0.357,
+     "t1": 0.536
+    },
+    {
+     "w": "descubrirlo.",
+     "t0": 0.536,
+     "t1": 1.089
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "seguinos para descubrirlo"
+   },
+   "audio": "media/D001/voz/s08.wav",
+   "dur": 3.0
   }
- ]
+ ],
+ "duracion_total": 25.23,
+ "musica": "musica/pad_ambar.wav"
 }
