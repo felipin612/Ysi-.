@@ -21,6 +21,7 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - 03/12 · Si hacen falta otras voces (femenina, grave, aguda…), crearlas con el motor de voz propio y usarlas (perfiles en `pipeline/voice.json`).
 - 03/12 · La voz no debe trabarse (eh, mm) ni repetir frases cortadas: verificación automática con Whisper en `pipeline/tts.py`.
 - 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
+- 03/12 · Los videos LARGOS duran entre 10:00 y 14:59 (600–899 s). Rige para todo largo nuevo con el estilo nuevo (desde L003); R02 en `pipeline/gate.py` lo controla. Detalle en `pipeline/SCHEMA.md` y `research/r003_duracion_largos.md`.
 - 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
 
 ## Panel web

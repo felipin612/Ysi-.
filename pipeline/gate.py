@@ -76,7 +76,7 @@ def check(video, sb_path, meta_path):
     want = (1080, 1920) if vertical else (1920, 1080)
     ok("R01", (p["w"], p["h"]) == want and abs(p["fps"] - 30) < 0.01 and p["vcodec"] == "h264" and p["acodec"] == "aac",
        f"{p['w']}x{p['h']} {p['fps']:.2f}fps {p['vcodec']}/{p['acodec']}")
-    lo, hi = (20, 59.5) if vertical else (300, 1200)
+    lo, hi = (20, 59.5) if vertical else (600, 899)  # largos 10:00-14:59 (orden de Felipe 03/12)
     ok("R02", lo <= p["dur"] <= hi, f"{p['dur']:.1f}s (permitido {lo}-{hi})")
 
     if not vertical:

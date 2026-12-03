@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
  "reglas": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "R02",
    "auto": true,
-   "texto": "Duración: Shorts/Reels/TikTok entre 20 y 59 s; largos entre 5 y 20 min."
+   "texto": "Duración: Shorts/Reels/TikTok entre 20 y 59 s; largos entre 10:00 y 14:59 min (600 a 899 s, orden de Felipe 03/12)."
   },
   {
    "id": "R03",

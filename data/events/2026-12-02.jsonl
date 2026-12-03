@@ -21,3 +21,4 @@
 {"t": "2026-12-02T22:50:14-03:00", "nivel": "info", "origen": "director", "mensaje": "Órdenes de Felipe por correo (03/12): estilo flat vector/stickman a color, gancho de 5 s, voz sin trabas, voces adicionales, sin intervención manual", "solucion": "Motor de render nuevo, verificación de voz con Whisper, perfiles de voz, primer cuadro como miniatura; muestra D001 en producción"}
 {"t": "2026-12-02T22:59:35-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P-D001 listo: D001", "solucion": ""}
 {"t": "2026-12-02T23:17:02-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P-D001 listo: D001", "solucion": ""}
+{"t": "2026-12-02T23:42:44-03:00", "nivel": "info", "origen": "director", "mensaje": "Orden de Felipe (correo 03/12): largos entre 10:00 y 14:59. R02 actualizada (600-899 s), SCHEMA, CLAUDE.md y research/r003.", "solucion": "Aplica desde L003; L001 y L002 no cambian."}
