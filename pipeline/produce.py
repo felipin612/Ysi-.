@@ -50,7 +50,7 @@ def producir_pieza(pieza):
     run(sys.executable, "pipeline/assemble.py", "dur", str(sbp.relative_to(ROOT)))
     # Crédito obligatorio (CC BY 3.0) si se usaron las voces adicionales basadas en Piper sharvard.
     voice = json.loads((ROOT / "pipeline/voice.json").read_text())
-    if any(s.get("voz") in ("mujer", "hombre") for s in json.loads(sbp.read_text())["escenas"]) and voice["credito_voces"] not in meta.get("descripcion", ""):
+    if any(voice["perfiles"].get(s.get("voz"), {}).get("credito") for s in json.loads(sbp.read_text())["escenas"]) and voice["credito_voces"] not in meta.get("descripcion", ""):
         meta["descripcion"] = meta.get("descripcion", "").rstrip() + "\n\n" + voice["credito_voces"]
         metap.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     sb = json.loads(sbp.read_text())

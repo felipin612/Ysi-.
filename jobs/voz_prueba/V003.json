@@ -1,0 +1,10 @@
+{"id": "V003",
+ "pedido": "Correo de Felipe 03/12/2026: usar el CLON A FIEL en todos los videos, voz fluida sin pausas ni tartamudeos, y crear las demás voces (grave, aguda, femenina, masculina) con el mismo estilo. Muestras con la configuración de producción.",
+ "texto": "¿Y si mañana todos fuéramos millonarios? Parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel.",
+ "presets": [
+  {"nombre": "narrador_clonA_fiel", "descripcion": "Voz del canal desde el 03/12: clon A fiel", "voz": {}},
+  {"nombre": "grave", "descripcion": "Clon A fiel, 3 semitonos más grave", "voz": {"post": {"semitonos": -3}}},
+  {"nombre": "aguda", "descripcion": "Clon A fiel, 3 semitonos más aguda", "voz": {"post": {"semitonos": 3}}},
+  {"nombre": "mujer", "descripcion": "Voz femenina con el estilo del clon A fiel", "voz": {"post": {"semitonos": 4.5, "formantes": "shifted"}}},
+  {"nombre": "hombre", "descripcion": "Segunda voz masculina: clon B fiel", "voz": {"referencia": "brand/voces/clon_b.wav", "exaggeration": 0.6, "cfg_weight": 0.3}}
+ ]}

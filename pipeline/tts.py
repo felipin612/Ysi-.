@@ -5,7 +5,7 @@ Uso: python pipeline/tts.py jobs/tts/<archivo>.json
 Job: {"out_dir": "media/<ID>/voz", "formato": "16:9", "items": [{"name": "s01", "text": "...", "voz": "narrador", "exaggeration": 0.5}], "done": false}
 
 Cada frase generada se transcribe con Whisper (faster-whisper, gratis, CPU) y se compara con el guion:
-- si aparecen muletillas (eh, mm…), palabras repetidas, frases cortadas o texto que no está en el guion, se regenera
+- si aparecen muletillas (eh, mm…), palabras repetidas, frases cortadas, pausas largas (> 0,7 s) o texto que no está en el guion, se regenera
   (hasta 3 veces más) y se queda la mejor toma;
 - el audio se recorta exactamente al final de la última palabra (elimina balbuceos finales);
 - se guardan los tiempos de cada palabra para los subtítulos sincronizados.
@@ -17,6 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 VOICE = json.loads((ROOT / "pipeline/voice.json").read_text())
 FILLERS = {"eh", "ehh", "ehhh", "em", "emm", "mm", "mmm", "hm", "hmm", "ah", "ahh", "uh", "um", "mhm"}
 UMBRAL = 0.86
+PAUSA_MAX = 0.7   # segundos de silencio entre palabras a partir de los cuales la toma se regenera
 
 
 def post_chain(v, tempo):
@@ -74,9 +75,11 @@ def evaluar(asr, wav_path, texto):
     th, tr = tri(hyp), tri(ref)
     rep = [g for g in set(th) if th.count(g) >= 2 and th.count(g) > tr.count(g)]
     extra = max(0, len(hyp) - len(ref))
-    ok = score >= UMBRAL and not fillers and not rep and extra <= max(1, len(ref) // 10)
+    # Pausas: silencio largo entre dos palabras dentro de la frase (orden de Felipe 03/12: voz fluida, sin pausas).
+    pausas = [round(b.start - a.end, 2) for a, b in zip(words, words[1:]) if b.start - a.end > PAUSA_MAX]
+    ok = score >= UMBRAL and not fillers and not rep and not pausas and extra <= max(1, len(ref) // 10)
     return {"ok": ok, "score": round(score, 3), "fillers": fillers, "repeticiones": [" ".join(g) for g in rep],
-            "extra": extra, "hyp": " ".join(hyp), "words": [(w.word.strip(), float(w.start), float(w.end)) for w in words]}
+            "extra": extra, "pausas": pausas, "hyp": " ".join(hyp), "words": [(w.word.strip(), float(w.start), float(w.end)) for w in words]}
 
 
 def alinear(texto, words, corte, tempo):
@@ -165,10 +168,10 @@ def main(job_path):
             ev = evaluar(asr, cand, it["text"])
             ev["archivo"] = cand
             tomas.append(ev)
-            print(f"{it['name']} toma {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']}", flush=True)
+            print(f"{it['name']} toma {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)
             if ev["ok"]:
                 break
-        best = max(tomas, key=lambda e: (e["ok"], e["score"] - 0.05 * len(e["fillers"]) - 0.05 * len(e["repeticiones"])))
+        best = max(tomas, key=lambda e: (e["ok"], e["score"] - 0.05 * len(e["fillers"]) - 0.05 * len(e["repeticiones"]) - 0.03 * len(e["pausas"])))
         best["archivo"].replace(raw)
         for e in tomas:
             if e["archivo"].exists():

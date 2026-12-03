@@ -24,7 +24,7 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
 - 03/12 · Los videos LARGOS duran entre 10:00 y 14:59 (600–899 s). Rige para todo largo nuevo con el estilo nuevo (desde L003); R02 en `pipeline/gate.py` lo controla. Detalle en `pipeline/SCHEMA.md` y `research/r003_duracion_largos.md`.
 - 03/12 · Herramientas de producción: productor, animador y todo el que produce videos puede usar Blender, Node.js, Three.js (y herramientas libres equivalentes: Remotion, ffmpeg, librerías npm/pip) sin pedir autorización. Se instalan y usan en Actions o en la nube cuando hagan falta. Límites que siguen: costo cero (nada pago ni créditos de servicios externos), sin claves en el repo, y todo pasa igual por GATE PASS y control visual.
-- 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
+- 03/12 · Voz de TODOS los videos: CLON A FIEL (referencia `brand/voces/clon_a.wav`, exaggeration 0.6, cfg_weight 0.3; ya es la voz por defecto en `pipeline/voice.json`). Voz fluida, sin pausas ni tartamudeos: `pipeline/tts.py` regenera toda frase con muletillas, repeticiones o pausas > 0,7 s. Si hacen falta otras voces, salen del mismo estilo: `grave`/`aguda` (clon A ±3 semitonos), `mujer` (clon A con tono y formantes subidos), `hombre` (clon B fiel). Reemplaza la orden del 02/12 (voz A por defecto).
 
 ## Panel web
 https://raw.githack.com/felipin612/Ysi-./main/docs/index.html (sin configuración; lee `data/panel.json` cada 60 s). Mantenerlo al día con `python pipeline/build_index.py` al final de cada ciclo.

@@ -41,3 +41,4 @@
 {"t": "2026-12-03T17:53:02-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L003"]}
 {"t": "2026-12-03T17:53:02-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L003", "50"]}
 {"t": "2026-12-03T17:55:07-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L003: GATE PASS"]}
+{"t": "2026-12-03T19:43:26-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Muestras V003 de las voces nuevas (clon A fiel y derivadas)", "50"]}

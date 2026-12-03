@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T17:55:07-03:00",
+ "actualizado": "2026-12-03T19:43:26-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Narración L003",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-03T17:27:50-03:00",
+   "estado": "trabajando",
+   "tarea": "Muestras V003 de las voces nuevas (clon A fiel y derivadas)",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-03T19:43:26-03:00",
    "errores": [],
    "pendientes": []
   },

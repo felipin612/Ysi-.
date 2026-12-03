@@ -1,12 +1,12 @@
 {
- "nombre": "voz-principal-ysi",
+ "nombre": "clon-a-fiel",
  "motor": "chatterbox-multilingual",
  "idioma": "es",
- "referencia": null,
- "exaggeration": 0.55,
- "cfg_weight": 0.45,
+ "referencia": "brand/voces/clon_a.wav",
+ "exaggeration": 0.6,
+ "cfg_weight": 0.3,
  "temperature": 0.8,
- "notas": "Voz por defecto de Chatterbox en español. Para fijar una voz propia de marca, dejar un audio limpio de 10-20 s (sin música, voz con licencia o propia) en brand/voz_referencia.wav y poner su ruta en 'referencia'. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.45. Decisión de Felipe (02/12): se mantiene la voz A (por defecto, sin procesado de locutor). Las variantes B/C/D quedan en jobs/voz_prueba/V001.json por si se quieren retomar.",
+ "notas": "Orden de Felipe (03/12, correo): a partir de ahora TODOS los videos usan el CLON A FIEL (referencia brand/voces/clon_a.wav, exaggeration 0.6, cfg_weight 0.3), voz fluida sin pausas ni tartamudeos (tts.py regenera toda frase con muletillas, repeticiones o pausas largas). Las demás voces (grave, aguda, mujer, hombre) salen del mismo estilo. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.5. Reemplaza la voz A por defecto (02/12). Las voces Piper anteriores quedan como mujer_sharvard/hombre_sharvard, sin uso.",
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
@@ -14,45 +14,57 @@
  "verificador": "small",
  "perfiles": {
   "narrador": {
-   "descripcion": "Voz principal del canal (A, elegida por Felipe el 02/12)."
-  },
-  "mujer": {
-   "descripcion": "Voz femenina para personajes y diálogos.",
-   "referencia": "brand/voces/mujer.wav",
-   "exaggeration": 0.55,
-   "cfg_weight": 0.5
-  },
-  "hombre": {
-   "descripcion": "Segunda voz masculina (distinta del narrador) para diálogos.",
-   "referencia": "brand/voces/hombre.wav",
-   "exaggeration": 0.55,
-   "cfg_weight": 0.5
+   "descripcion": "Voz principal del canal: CLON A FIEL (orden de Felipe 03/12)."
   },
   "grave": {
-   "descripcion": "Narrador más grave: personajes mayores, villanos, tono solemne.",
+   "descripcion": "Clon A fiel más grave: personajes mayores, villanos, tono solemne.",
    "post": {
     "semitonos": -3
    }
   },
   "aguda": {
-   "descripcion": "Narrador más agudo: personaje joven o cómico.",
+   "descripcion": "Clon A fiel más aguda: personaje joven o cómico.",
    "post": {
     "semitonos": 3
    }
   },
+  "mujer": {
+   "descripcion": "Voz femenina con el estilo del clon A fiel (mismo ritmo y entonación, tono y formantes subidos).",
+   "post": {
+    "semitonos": 4.5,
+    "formantes": "shifted"
+   }
+  },
+  "hombre": {
+   "descripcion": "Segunda voz masculina para diálogos: clon B fiel (segunda voz que mandó Felipe el 03/12), distinta del narrador.",
+   "referencia": "brand/voces/clon_b.wav",
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3
+  },
   "clon_a": {
-   "descripcion": "Voz 1 clonada del audio que mandó Felipe el 03/12 (audio_extraido.mp3). En prueba: no usar en publicaciones hasta que Felipe la apruebe.",
-   "referencia": "brand/voces/clon_a.wav",
-   "exaggeration": 0.5,
-   "cfg_weight": 0.5,
-   "estado": "prueba"
+   "descripcion": "Alias del narrador (clon A fiel). Aprobado por Felipe el 03/12.",
+   "estado": "aprobada"
   },
   "clon_b": {
-   "descripcion": "Voz 2 clonada del audio que mandó Felipe el 03/12 (puretts_audio.wav, voz TTS de PureTTS). En prueba: no usar en publicaciones hasta que Felipe la apruebe.",
+   "descripcion": "Clon B fiel (puretts_audio.wav); es la voz 'hombre'.",
    "referencia": "brand/voces/clon_b.wav",
-   "exaggeration": 0.5,
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "mujer_sharvard": {
+   "descripcion": "(Sin uso desde 03/12) Voz femenina Piper sharvard.",
+   "referencia": "brand/voces/mujer.wav",
+   "exaggeration": 0.55,
    "cfg_weight": 0.5,
-   "estado": "prueba"
+   "credito": true
+  },
+  "hombre_sharvard": {
+   "descripcion": "(Sin uso desde 03/12) Voz masculina Piper sharvard.",
+   "referencia": "brand/voces/hombre.wav",
+   "exaggeration": 0.55,
+   "cfg_weight": 0.5,
+   "credito": true
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."
