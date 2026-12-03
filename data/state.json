@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-03T07:54:40-03:00",
+ "actualizado": "2026-12-03T08:29:37-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 03/12: revisar pedidos y cubrir sábado 05/12 + largo del lunes 07/12",
-   "progreso": 10,
-   "ultima_actividad": "2026-12-03T07:48:33-03:00",
+   "estado": "completado",
+   "tarea": "Ciclo 03/12: guiones verificados L003 (lun 07/12), S006 y S007 (sáb 05/12); S006/S007 con GATE PASS; L003 renderizando; calendario al 09/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-03T08:29:37-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,9 +19,9 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I005 (dormir) elegida para L003 y S007; tráiler S006 de L002; banco con 28 ideas disponibles",
+   "tarea": "I005 (dormir) elegida para L003 y S007; tráiler S006 de L002; banco con 27 ideas disponibles",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T07:54:40-03:00",
+   "ultima_actividad": "2026-12-03T08:29:37-03:00",
    "errores": [],
    "pendientes": []
   },
