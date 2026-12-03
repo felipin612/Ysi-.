@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-03T19:43:26-03:00",
+ "actualizado": "2026-12-03T20:00:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Ciclo 03/12: guiones verificados L003 (lun 07/12), S006 y S007 (sáb 05/12); S006/S007 con GATE PASS; L003 renderizando; calendario al 09/12",
+   "tarea": "Ciclo de estadísticas 03/12: informe enviado; P008 (L003) con error de push abierto",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T08:29:37-03:00",
+   "ultima_actividad": "2026-12-03T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -117,9 +117,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 02/12 (YouTube sin datos por timeout de Windsor) e informe diario enviado",
+   "tarea": "Estadísticas 03/12 e informe diario enviado (20:00); YouTube sin datos en Windsor",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T19:59:17-03:00",
+   "ultima_actividad": "2026-12-03T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },

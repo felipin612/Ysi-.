@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-12-03",
+  "actualizado": "2026-12-03T19:24:52-03:00",
+  "nota_actualizacion": "Hora de armado del snapshot (19:24 Argentina). Las consultas a Windsor se hicieron minutos antes, en esta misma sesión.",
+  "fuente": "Windsor.ai (cuenta trial: historial de 30 días, rango consultado 2026-11-04 a 2026-12-02)",
+  "youtube": {
+    "cuenta": "133864 (canal ¿Y SI...?)",
+    "estado": "sin datos todavía",
+    "motivo": "Windsor devuelve 0 filas para YouTube en 2026-11-04..2026-12-02 (por video y por canal) y sólo 1 fila para 2026-12-01 con vistas=0. Los campos pedidos existen (get_fields OK). Posible retraso de sincronización del conector o cuenta sin datos en el período. Se reintenta en el próximo ciclo.",
+    "por_formato": null,
+    "suscriptores": "sin datos todavía",
+    "retencion_visto_medio": "sin datos todavía",
+    "ctr": "no disponible en el conector (Windsor no ofrece CTR de miniaturas)"
+  },
+  "tiktok_organic": {
+    "cuenta": "¿Y SI…? (_0006O1V5rtEenyq7RJOlRAADhWECEENx8Ae)",
+    "consulta": "2026-12-03 (rango 2026-11-04..2026-12-02)",
+    "publicaciones": [
+      {
+        "video_id": "7714788051599379733",
+        "pieza": "S001",
+        "creado_windsor": "2026-12-02T19:17:53",
+        "duracion_s": 25.707,
+        "vistas": 355,
+        "likes": 16,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 5.36,
+        "tasa_visto_completo": 0.0517,
+        "alcance": null
+      }
+    ],
+    "seguidores": {
+      "ganados": "sin datos todavía",
+      "nota": "Windsor devuelve null/0 para seguidores; no es confiable todavía"
+    },
+    "muestra": "n=1 publicación"
+  },
+  "instagram": {
+    "cuenta": "ysi12337 (17841476029174752)",
+    "consulta": "2026-12-03 (rango 2026-11-04..2026-12-02)",
+    "publicaciones": [
+      {
+        "media_id": "18122950865601857",
+        "tipo": "REELS",
+        "pieza": "S001",
+        "publicado_windsor_utc": "2026-12-02T19:19:06",
+        "vistas": 117,
+        "alcance": 107,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": "sin datos todavía",
+        "comentarios": "sin datos todavía",
+        "tiempo_medio_reproduccion_ms": 6758,
+        "tasa_salto_3s": 0.43
+      }
+    ],
+    "cuenta_diaria": {
+      "seguidores": "sin datos todavía",
+      "alcance": "sin datos todavía"
+    },
+    "muestra": "n=1 publicación"
+  },
+  "buffer_referencia": "data/posts/*.json (publicado vs programado) para la sección de publicación"
+}
