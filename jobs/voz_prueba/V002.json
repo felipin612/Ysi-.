@@ -1,0 +1,10 @@
+{"id": "V002",
+ "pedido": "Correo de Felipe 03/12/2026: copiar tonalidad y estilo de dos voces (audio_extraido.mp3 y puretts_audio.wav) para usarlas en los videos.",
+ "texto": "¿Y si mañana todos fuéramos millonarios? Parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan. Y lo que parecía riqueza se convierte en papel.",
+ "presets": [
+  {"nombre": "clon_A", "descripcion": "Voz 1 clonada (audio_extraido.mp3), ajuste equilibrado", "voz": {"referencia": "brand/voces/clon_a.wav", "exaggeration": 0.5, "cfg_weight": 0.5}},
+  {"nombre": "clon_A_fiel", "descripcion": "Voz 1 clonada, más pegada al ritmo y la entonación del original", "voz": {"referencia": "brand/voces/clon_a.wav", "exaggeration": 0.6, "cfg_weight": 0.3}},
+  {"nombre": "clon_B", "descripcion": "Voz 2 clonada (puretts_audio.wav), ajuste equilibrado", "voz": {"referencia": "brand/voces/clon_b.wav", "exaggeration": 0.5, "cfg_weight": 0.5}},
+  {"nombre": "clon_B_fiel", "descripcion": "Voz 2 clonada, más pegada al ritmo y la entonación del original", "voz": {"referencia": "brand/voces/clon_b.wav", "exaggeration": 0.6, "cfg_weight": 0.3}},
+  {"nombre": "A_actual", "descripcion": "Voz actual del canal, para comparar", "voz": {}}
+ ]}

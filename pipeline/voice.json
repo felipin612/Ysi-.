@@ -39,6 +39,20 @@
    "post": {
     "semitonos": 3
    }
+  },
+  "clon_a": {
+   "descripcion": "Voz 1 clonada del audio que mandó Felipe el 03/12 (audio_extraido.mp3). En prueba: no usar en publicaciones hasta que Felipe la apruebe.",
+   "referencia": "brand/voces/clon_a.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "estado": "prueba"
+  },
+  "clon_b": {
+   "descripcion": "Voz 2 clonada del audio que mandó Felipe el 03/12 (puretts_audio.wav, voz TTS de PureTTS). En prueba: no usar en publicaciones hasta que Felipe la apruebe.",
+   "referencia": "brand/voces/clon_b.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "estado": "prueba"
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."

@@ -11,10 +11,28 @@ import torch, torchaudio
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
 model.generate("Hola, esto es una prueba de voz.", language_id="es")
+conds_base = copy.deepcopy(model.conds)
+asr = None
+try:
+    from faster_whisper import WhisperModel
+    asr = WhisperModel(tts.VOICE.get("verificador", "small"), device="cpu", compute_type="int8")
+except Exception as e:
+    print("sin Whisper:", e)
+def oir(f):
+    if not asr:
+        return None
+    segs, _ = asr.transcribe(str(f), language="es")
+    return " ".join(x.text.strip() for x in segs)
 out = ROOT / "out/voz"; out.mkdir(parents=True, exist_ok=True)
 res = []
 for pr in job["presets"]:
     v = copy.deepcopy(tts.VOICE); v.update(pr.get("voz", {}))
+    # Voz clonada: se toma el timbre y la entonación de un audio de referencia (brand/voces/*.wav).
+    ref = v.get("referencia")
+    if ref and (ROOT / ref).exists():
+        model.prepare_conditionals(str(ROOT / ref), exaggeration=v["exaggeration"])
+    else:
+        model.conds = copy.deepcopy(conds_base)
     torch.manual_seed(7)
     # Igual que en producción: una frase por generación, unidas con una pausa breve.
     import re
@@ -26,13 +44,15 @@ for pr in job["presets"]:
     wav = torch.cat(partes, dim=-1)
     raw = out / f"{pr['nombre']}_raw.wav"; torchaudio.save(str(raw), wav, model.sr)
     mp3 = out / f"{pr['nombre']}.mp3"
-    chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0)) + "loudnorm=I=-16:TP=-1.5:LRA=11"
+    chain = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1," + tts.post_chain(v, v.get("tempo", {}).get("16:9", 1.0))[0] + "loudnorm=I=-16:TP=-1.5:LRA=11"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", chain, "-ar", "48000", "-b:a", "160k", str(mp3)], check=True)
     import librosa, numpy as np
     y, sr = librosa.load(str(mp3), sr=16000)
     f0, vf, _ = librosa.pyin(y, fmin=60, fmax=400, sr=sr)
     f = f0[vf]
     res.append({"preset": pr["nombre"], "descripcion": pr.get("descripcion", ""), "voz": pr.get("voz", {}),
-                "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2)})
+                "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2), "referencia": ref, "oido": oir(mp3)})
     print(res[-1], flush=True)
+refs = sorted({pr.get("voz", {}).get("referencia") for pr in job["presets"]} - {None})
+res.append({"referencias_transcritas": {r: oir(ROOT / r) for r in refs}})
 (out / "resumen.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
