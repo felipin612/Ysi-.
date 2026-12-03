@@ -3,22 +3,11 @@
  "piezas": [
   "D001"
  ],
- "estado": "listo",
- "intentos": 1,
+ "estado": "pendiente",
+ "intentos": 0,
  "creado": "2026-12-03T00:00:00-03:00",
  "creado_por": "director",
- "nota": "Muestra del estilo nuevo pedido por Felipe (no se publica).",
+ "nota": "Muestra del estilo nuevo pedido por Felipe (no se publica). | Segunda versión: subtítulos espaciados, gancho que no se corta, personaje en las cifras.",
  "inicio": "2026-12-02T22:52:56-03:00",
- "resultados": {
-  "D001": {
-   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/D001.mp4",
-   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/D001_mini.jpg",
-   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-D001/D001.mp4",
-   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-D001/D001_qc.jpg",
-   "duracion": 25.23,
-   "formato": "9:16",
-   "segundos": 399
-  }
- },
  "fin": "2026-12-02T22:59:35-03:00"
 }

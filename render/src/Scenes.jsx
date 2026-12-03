@@ -48,10 +48,16 @@ const Gancho = ({s, t}) => {
   const {u, vertical} = useUnit();
   const shake = f < 10 ? Math.sin(f * 2.2) * (10 - f) * 0.8 : 0;
   const zoom = interpolate(f, [0, 150], [1, 1.08]);
-  const len = String(s.texto || '').replace(/\*/g, '').length;
-  const big = vertical ? (len > 22 ? 84 : 100) : (len > 22 ? 104 : 128);
+  const plain = String(s.texto || '').replace(/\*/g, '');
+  const longest = Math.max(...plain.split(/\s+/).map((w) => w.length), 1);
+  const {width} = useVideoConfig();
+  const boxW = vertical ? width * 0.88 : width * 0.5;
+  // Tamaño que garantiza que ninguna palabra se corte y que el texto entre en ~3 líneas.
+  const fit = boxW / (Math.max(longest, Math.ceil(plain.length / 3)) * 0.66);
+  const big = Math.min(vertical ? 104 : 128, fit / u);
   return (
     <AbsoluteFill style={{transform: `scale(${zoom}) translateX(${shake}px)`}}>
+      <IconosFlotantes lista={s.iconos || []} u={u} quieto={f === 0} />
       <AbsoluteFill style={{flexDirection: vertical ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', padding: `${80 * u}px ${90 * u}px`, gap: 30 * u}}>
         <div style={{flex: vertical ? 'none' : 1.25, textAlign: vertical ? 'center' : 'left', maxWidth: '100%'}}>
           {s.etiqueta && <div style={{marginBottom: 24 * u}}><Etiqueta t={t} u={u} color={t.a3}>{s.etiqueta}</Etiqueta></div>}
@@ -69,7 +75,6 @@ const Gancho = ({s, t}) => {
             WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill', transform: `rotate(${-12 + Math.sin(f / 10) * 6}deg)`}}>¿?</div>
         </div>
       </AbsoluteFill>
-      <IconosFlotantes lista={s.iconos || []} u={u} quieto={f === 0} />
     </AbsoluteFill>
   );
 };
@@ -135,6 +140,8 @@ const Numero = ({s, t}) => {
         <div style={{fontFamily: FONT, fontWeight: 700, color: t.ink, fontSize: 52 * u}}><Rich text={s.etiqueta} accent={t.a2} /></div>
         {s.fuente && <div style={{fontFamily: FONT_BODY, color: t.cmuted, fontSize: 24 * u, marginTop: 10 * u}}>Fuente: {s.fuente}</div>}
       </Card></Rise>
+      {s.personaje !== false && <div style={{position: 'absolute', right: 40 * u, bottom: 120 * u}}><Rise delay={16}>
+        <Stickman {...personajeProps({pose: 'señala', ...s, flip: true}, t, 4)} size={300 * u} flip /></Rise></div>}
       <IconosFlotantes lista={s.iconos || []} u={u} />
     </AbsoluteFill>
   );

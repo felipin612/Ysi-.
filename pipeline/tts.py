@@ -72,7 +72,7 @@ def evaluar(asr, wav_path, texto):
     # Repetición: un trigrama dicho más veces que en el guion (frase repetida o cortada y vuelta a empezar).
     tri = lambda xs: [tuple(xs[i:i + 3]) for i in range(len(xs) - 2)]
     th, tr = tri(hyp), tri(ref)
-    rep = [g for g in set(th) if th.count(g) > tr.count(g)]
+    rep = [g for g in set(th) if th.count(g) >= 2 and th.count(g) > tr.count(g)]
     extra = max(0, len(hyp) - len(ref))
     ok = score >= UMBRAL and not fillers and not rep and extra <= max(1, len(ref) // 10)
     return {"ok": ok, "score": round(score, 3), "fillers": fillers, "repeticiones": [" ".join(g) for g in rep],

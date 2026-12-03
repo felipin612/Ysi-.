@@ -37,12 +37,12 @@ const Captions = ({s, t, frames, lead}) => {
   const pop = interpolate(f - g.from, [0, 4], [0.85, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 300 : 60) * u}}>
-      <div style={{transform: `scale(${pop})`, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `0 ${14 * u}px`, maxWidth: '88%',
+      <div style={{transform: `scale(${pop})`, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', maxWidth: '88%',
         fontFamily: FONT, fontWeight: 900, fontSize: (vertical ? 70 : 54) * u, lineHeight: 1.15, textTransform: 'uppercase'}}>
         {g.words.map((w, i) => {
           const on = f >= w.a && f < Math.max(w.b, w.a + 3);
           return <span key={i} style={{color: on ? t.accent : '#FFFFFF', WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill',
-            transform: on ? `scale(1.08) translateY(${-4 * u}px)` : undefined, display: 'inline-block'}}>{w.w.replace(/[*]/g, '')}</span>;
+            transform: on ? `scale(1.08) translateY(${-4 * u}px)` : undefined, display: 'inline-block', margin: `0 ${13 * u}px`}}>{w.w.replace(/[*]/g, '')}</span>;
         })}
       </div>
     </AbsoluteFill>
