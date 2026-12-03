@@ -25,4 +25,4 @@ Secciones, en este orden:
 
 **H. Plan para mañana**: cinco prioridades; videos a producir; videos a publicar (con horario); mejoras; problemas pendientes; oportunidades detectadas.
 
-Pie: enlace al panel (https://felipin612.github.io/Ysi-./ si GitHub Pages está activo) y al repo.
+Pie: enlace al panel https://raw.githack.com/felipin612/Ysi-./main/docs/index.html y al repo.

@@ -23,6 +23,9 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 - 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
 - 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
 
+## Panel web
+https://raw.githack.com/felipin612/Ysi-./main/docs/index.html (sin configuración; lee `data/panel.json` cada 60 s). Mantenerlo al día con `python pipeline/build_index.py` al final de cada ciclo.
+
 ## Cuentas (verificadas el 02/12/2026)
 - Buffer, organización "My organization" `6b0bbbd99ea3ef62a3632466` (plan gratis: 3 canales, 10 programados por canal):
   - YouTube "¿Y SI...?" canal Buffer `6b0bc0b48541f09ecbe00131` (YouTube UC7VI2pBAazr3BtPdbBitQLw)
