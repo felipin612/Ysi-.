@@ -39,11 +39,11 @@
     {
      "w": "tu",
      "t0": 0.232,
-     "t1": 0.321
+     "t1": 0.304
     },
     {
      "w": "sueldo",
-     "t0": 0.321,
+     "t0": 0.304,
      "t1": 0.589
     },
     {
@@ -64,22 +64,22 @@
     {
      "w": "en",
      "t0": 1.214,
-     "t1": 1.429
+     "t1": 1.446
     },
     {
      "w": "apenas",
-     "t0": 1.429,
-     "t1": 1.625
+     "t0": 1.446,
+     "t1": 1.643
     },
     {
      "w": "cuatro",
-     "t0": 1.625,
+     "t0": 1.643,
      "t1": 1.857
     },
     {
      "w": "días?",
      "t0": 1.857,
-     "t1": 2.464
+     "t1": 2.161
     }
    ],
    "verificacion_voz": {
@@ -89,7 +89,7 @@
     "oido": "y si tu sueldo valiera la mitad en apenas cuatro dias"
    },
    "audio": "media/D001/voz/s01.wav",
-   "dur": 3.08
+   "dur": 3.0
   },
   {
    "tipo": "escenario",
@@ -225,9 +225,9 @@
     }
    ],
    "verificacion_voz": {
-    "ok": false,
+    "ok": true,
     "score": 0.941,
-    "tomas": 4,
+    "tomas": 2,
     "oido": "los precios se duplicaban cada tres siete dias"
    },
    "audio": "media/D001/voz/s03.wav",
@@ -278,7 +278,7 @@
     {
      "w": "pan?",
      "t0": 1.25,
-     "t1": 1.429
+     "t1": 1.446
     }
    ],
    "verificacion_voz": {
@@ -403,11 +403,11 @@
     {
      "w": "gobierno",
      "t0": 0.804,
-     "t1": 1.0
+     "t1": 1.036
     },
     {
      "w": "pagaba",
-     "t0": 1.0,
+     "t0": 1.036,
      "t1": 1.446
     },
     {
@@ -530,6 +530,6 @@
    "dur": 3.0
   }
  ],
- "duracion_total": 25.23,
+ "duracion_total": 25.15,
  "musica": "musica/pad_ambar.wav"
 }
