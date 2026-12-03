@@ -3,135 +3,217 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Y SI...? · Panel de la productora</title>
+<title>¿Y SI...? · Productora</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0F0C24;--card:#1A163A;--card2:#221D4A;--line:#2E2860;--text:#F6F1E7;--muted:#A9A3D9;--amber:#FFB020;--cyan:#3DD6F5;--coral:#FF5A5F;--green:#38D39F;--grey:#6E6890}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}
-header{display:flex;align-items:center;gap:18px;padding:22px 32px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(15,12,36,.92);backdrop-filter:blur(8px);z-index:5}
-.logo{font-family:Lexend;font-weight:900;font-size:28px}.logo b{color:var(--amber)}
-.sub{color:var(--muted);font-size:13px}.live{margin-left:auto;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--grey)}.dot.on{background:var(--green);box-shadow:0 0 0 0 #38D39F88;animation:ping 2s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 8px #38D39F00}}
-nav{display:flex;gap:6px;padding:14px 32px;flex-wrap:wrap}nav button{background:none;border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:99px;font:600 14px Inter;cursor:pointer}
+/* VOICE: sala de control de una productora; IDEA: tablero de estudio con fichas de cada trabajador;
+   PICTURE: la mascota Curio de cada trabajador, que solo se mueve cuando trabaja; COLOUR: índigo profundo + ámbar + cian; TYPE: Lexend/Inter; LAYOUT: barra superior, pestañas, grillas. */
+:root{--bg:#0F0C24;--bg2:#15112F;--card:#1B1740;--card2:#231E52;--line:#2F2966;--text:#F6F1E7;--muted:#ABA5DA;--amber:#FFB020;--cyan:#3DD6F5;--coral:#FF5A5F;--green:#38D39F;--violet:#9B6BFF;--grey:#6E6890}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:120px}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#2A2170 0%,transparent 60%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:10;background:rgba(15,12,36,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;padding:14px max(3vw,14px);flex-wrap:wrap}
+.logo{font:900 26px Lexend}.logo b{color:var(--amber)}.sub{color:var(--muted);font-size:13px}
+.live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--grey)}.dot.on{background:var(--green);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 #38D39F99}70%{box-shadow:0 0 0 9px #38D39F00}}
+nav{display:flex;gap:6px;padding:0 max(3vw,14px) 12px;overflow-x:auto}
+nav button{flex:none;background:var(--card);border:1px solid var(--line);color:var(--muted);padding:9px 16px;border-radius:99px;font:600 14px Inter;cursor:pointer;min-height:40px}
 nav button.act{background:var(--amber);color:#14112B;border-color:var(--amber)}
-main{padding:8px 32px 60px}.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.g3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
-.k{font-family:Lexend;font-weight:900;font-size:34px}.kl{color:var(--muted);font-size:13px;margin-top:4px}
-h2{font-family:Lexend;font-size:20px;margin:28px 0 12px}
-table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
-.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600}
-.s-trabajando{background:#FFB02022;color:var(--amber)}.s-en_espera{background:#6E689033;color:#C9C4EA}.s-completado{background:#38D39F22;color:var(--green)}
-.s-con_errores{background:#FF5A5F22;color:var(--coral)}.s-necesita_intervencion{background:#FF5A5F;color:#fff}
-.w{display:flex;gap:14px;align-items:flex-start}.wn{font-family:Lexend;font-weight:700;font-size:16px}.wf{color:var(--muted);font-size:12.5px;margin:2px 0 8px}
-.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--amber)}
+nav button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+main{padding:12px max(3vw,14px) 60px;max-width:1400px;margin:0 auto}
+h2{font:700 20px Lexend;margin:26px 0 12px}h3{font:700 16px Lexend;margin:0 0 8px}
+.grid{display:grid;gap:14px}.k4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.w3{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}.two{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
+@media(max-width:600px){.two{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:16px}
+.k{font:900 32px Lexend;font-variant-numeric:tabular-nums}.kl{color:var(--muted);font-size:13px}
 .small{font-size:12.5px;color:var(--muted)}.err{color:var(--coral);font-size:12.5px}
-.empty{color:var(--muted);font-style:italic;padding:12px 0}
-/* Curio: mascota original. Solo se anima cuando el trabajador está trabajando. */
-.curio{width:58px;height:58px;flex:none;position:relative}
-.curio .h{position:absolute;inset:4px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFC54D,#F08A00);box-shadow:inset -4px -5px 0 #D97400}
-.curio .e{position:absolute;top:22px;width:7px;height:9px;border-radius:50%;background:#2A1A00}.curio .e.l{left:17px}.curio .e.r{right:17px}
-.curio .m{position:absolute;left:50%;bottom:13px;width:14px;height:3px;border-radius:3px;background:#2A1A00;transform:translateX(-50%)}
-.curio .q{position:absolute;left:50%;top:-2px;transform:translateX(-50%);font:900 17px Lexend;color:#fff;text-shadow:0 1px 0 #D97400}
-.curio.idle .h{filter:grayscale(.85) brightness(.7)}.curio.idle .e{height:2px;top:26px}
-.curio.work .h{animation:bob .9s ease-in-out infinite}.curio.work .q{animation:spin 1.6s linear infinite}.curio.work .e{animation:blink 3s infinite}
-.curio.done .m{width:16px;height:8px;border-radius:0 0 10px 10px;background:#2A1A00}
-.curio.bad .h{background:radial-gradient(circle at 35% 30%,#FF8A8D,#E0444A);box-shadow:inset -4px -5px 0 #B52F35}.curio.bad .m{transform:translateX(-50%) rotate(180deg);border-radius:10px 10px 0 0;height:6px;width:14px}
-.curio.help .q{content:"!";color:#fff;animation:pulse 1s infinite}
-@keyframes bob{50%{transform:translateY(-4px) rotate(-4deg)}}@keyframes spin{to{transform:translateX(-50%) rotateY(360deg)}}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}@keyframes pulse{50%{opacity:.3}}
-a{color:var(--cyan)}footer{color:var(--muted);font-size:12px;padding:0 32px 30px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:8px 7px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600;white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}
+.s-trabajando{background:#FFB02026;color:var(--amber)}.s-en_espera{background:#6E689040;color:#D2CDF2}.s-completado{background:#38D39F22;color:var(--green)}
+.s-con_errores{background:#FF5A5F26;color:var(--coral)}.s-necesita_intervencion{background:var(--coral);color:#fff}
+.bar{height:7px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber),#FF8A00);transition:width .6s}
+.empty{color:var(--muted);font-style:italic;padding:10px 0}
+/* Trabajador */
+.w{display:flex;gap:14px;align-items:flex-start}.wn{font:700 16px Lexend}.wf{color:var(--muted);font-size:12.5px;margin:2px 0 8px}
+.wk{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12.5px;margin-top:8px}.wk b{color:var(--muted);font-weight:600}
+.card.work{border-color:#FFB02088;box-shadow:0 0 0 1px #FFB02033,0 10px 30px -12px #FFB02055}
+.card.bad{border-color:#FF5A5F88}
+/* Curio: mascota de la marca. Solo se anima cuando el trabajador está trabajando. */
+.curio{width:64px;height:76px;flex:none}
+.curio svg{width:100%;height:100%;overflow:visible}
+.curio .body{transform-origin:32px 70px}
+.work .curio .body{animation:bob .8s ease-in-out infinite}.work .curio .arm{animation:wave .5s ease-in-out infinite alternate;transform-origin:44px 44px}
+.work .curio .q{animation:spin 1.4s linear infinite;transform-origin:32px 8px}
+.idle .curio{filter:grayscale(.75) brightness(.75)}.idle .curio .eye{transform:scaleY(.15);transform-origin:center}
+.bad .curio .head{fill:#FF8A8D}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-3deg)}}@keyframes wave{to{transform:rotate(-40deg)}}@keyframes spin{to{transform:rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.timeline{display:grid;gap:8px}
+.slot{display:grid;grid-template-columns:100px 60px 1fr auto;gap:10px;align-items:center;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+@media(max-width:600px){.slot{grid-template-columns:1fr auto}.slot .d,.slot .h{grid-column:1/-1}}
+.slot.hoy{border-color:var(--amber)}
+.report{white-space:pre-wrap;font-size:13.5px;line-height:1.6;max-height:70vh;overflow:auto}
+.fig{position:relative;height:180px}
+details summary{cursor:pointer;color:var(--cyan)}
+footer{color:var(--muted);font-size:12px;padding:0 max(3vw,14px) 30px;max-width:1400px;margin:0 auto}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo"><b>¿</b>Y SI...<b>?</b></div>
-  <div class="sub">Panel de la productora</div>
-  <div class="live"><span class="dot" id="dot"></span><span id="upd">conectando…</span></div>
+  <div class="top">
+    <div class="logo"><b>¿</b>Y SI...<b>?</b></div>
+    <div class="sub">Panel de la productora · 17 trabajadores</div>
+    <div class="live"><span class="dot" id="dot"></span><span id="upd">conectando…</span></div>
+  </div>
+  <nav id="tabs"></nav>
 </header>
-<nav id="tabs"></nav>
-<main id="view"></main>
-<footer>Datos reales leídos del repositorio cada 60 s (sin simulaciones). Fuente: <code>data/panel.json</code>.</footer>
+<main id="view"><div class="empty">Cargando datos reales del repositorio…</div></main>
+<footer>Datos reales de <code>data/panel.json</code> en el repositorio, leídos cada 60 s. Nada es simulado: si un dato no existe todavía, se dice.</footer>
 <script>
+{
 const REPO = 'felipin612/Ysi-.';
-const URL_DATA = `https://raw.githubusercontent.com/${REPO}/main/data/panel.json`;
-const TABS = [['general','General'],['trabajadores','Trabajadores'],['youtube','YouTube'],['tiktok','TikTok'],['instagram','Instagram'],['auto','Automatizaciones']];
-let tab = location.hash.slice(1) || 'general', D = null, lastOk = null;
-const $ = (h) => h; const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const ago = (iso) => { if (!iso) return '—'; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'ahora' : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m/60)} h` : `hace ${Math.round(m/1440)} d`; };
+const DATA = `https://raw.githubusercontent.com/${REPO}/main/data/panel.json`;
+const TABS = [['resumen','Resumen'],['trabajadores','Trabajadores'],['produccion','Producción'],['calendario','Calendario'],['youtube','YouTube'],['tiktok','TikTok'],['instagram','Instagram'],['automatizaciones','Automatizaciones'],['ideas','Ideas'],['informes','Informes']];
 const ESTADO = {trabajando:'Trabajando',en_espera:'En espera',completado:'Completado',con_errores:'Con errores',necesita_intervencion:'Necesita intervención'};
-const CUR = {trabajando:'work',en_espera:'idle',completado:'done',con_errores:'bad',necesita_intervencion:'bad help'};
-const curio = (st) => `<div class="curio ${CUR[st]||'idle'}"><div class="h"></div><div class="e l"></div><div class="e r"></div><div class="m"></div><div class="q">${st==='necesita_intervencion'?'!':'?'}</div></div>`;
+const COLORS = ['#3D8BFF','#FF5A5F','#38D39F','#FFB020','#9B6BFF','#FF8A3D'];
+let tab = (location.hash.slice(1) || 'resumen'), D = null, lastOk = null;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ago = iso => { if (!iso) return '—'; const m = Math.round((Date.now() - new Date(iso)) / 60000); if (isNaN(m)) return esc(iso); return m < 1 ? 'ahora' : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m/60)} h` : `hace ${Math.round(m/1440)} d`; };
+const fmtN = v => typeof v === 'number' ? v.toLocaleString('es-AR', {maximumFractionDigits: 2}) : esc(v);
+const hhmm = iso => { try { return new Date(iso).toLocaleString('es-AR', {timeZone:'America/Argentina/Buenos_Aires', day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'}); } catch { return esc(iso); } };
+const nombre = id => (D.trabajadores.find(w => w.id === id) || {}).nombre || id;
 
-function tabs(){ document.getElementById('tabs').innerHTML = TABS.map(([k,l]) => `<button class="${k===tab?'act':''}" onclick="go('${k}')">${l}</button>`).join(''); }
-function go(k){ tab = k; location.hash = k; tabs(); render(); }
+function curio(i, st){
+  const c = COLORS[i % COLORS.length];
+  const mouth = st === 'con_errores' || st === 'necesita_intervencion' ? 'M25 25 Q32 20 39 25' : st === 'completado' ? 'M24 22 Q32 31 40 22' : 'M26 24 H38';
+  return `<div class="curio"><svg viewBox="0 0 64 76" aria-hidden="true"><ellipse cx="32" cy="73" rx="16" ry="3" fill="#00000055"/><g class="body">
+    <path d="M24 40 Q32 36 40 40 L38 62 Q32 64 26 62Z" fill="${c}"/><path d="M28 62 L26 71 M36 62 L38 71" stroke="#F6F1E7" stroke-width="4" stroke-linecap="round"/>
+    <path d="M24 44 L16 56" stroke="#F2C7A5" stroke-width="4" stroke-linecap="round"/><path class="arm" d="M40 44 L50 34" stroke="#F2C7A5" stroke-width="4" stroke-linecap="round"/>
+    <circle class="head" cx="32" cy="22" r="15" fill="#F2C7A5"/><path d="M17 20 Q18 6 32 7 Q46 6 47 20 Q42 12 32 13 Q22 12 17 20Z" fill="#2B1E16"/>
+    <ellipse class="eye" cx="27" cy="20" rx="2" ry="2.6" fill="#1D1A2B"/><ellipse class="eye" cx="37" cy="20" rx="2" ry="2.6" fill="#1D1A2B"/>
+    <path d="${mouth}" stroke="#1D1A2B" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text class="q" x="32" y="56" font-size="12" font-weight="900" text-anchor="middle" fill="#FFB020" font-family="Lexend">?</text></g>
+    ${st === 'trabajando' ? '<text class="q" x="52" y="10" font-size="13" font-weight="900" fill="#FFB020" font-family="Lexend">?</text>' : ''}
+    ${st === 'necesita_intervencion' ? '<text x="50" y="12" font-size="16" font-weight="900" fill="#FF5A5F" font-family="Lexend">!</text>' : ''}</svg></div>`;
+}
 
+function tabs(){ document.getElementById('tabs').innerHTML = TABS.map(([k,l]) => `<button class="${k===tab?'act':''}" data-t="${k}">${l}</button>`).join(''); }
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tab = b.dataset.t; location.hash = tab; tabs(); render(); });
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== tab && TABS.some(t => t[0] === h)) { tab = h; tabs(); render(); } });
+
+const W = () => Object.entries(D.estado.trabajadores || {});
 function kpis(){
-  const W = D.estado.trabajadores || {}; const vals = Object.values(W);
-  const c = (s) => vals.filter(v => v.estado === s).length;
-  const hoy = new Date().toISOString().slice(0,10);
-  const pubHoy = D.posts.filter(p => (p.programado||'').slice(0,10) === hoy).length;
+  const vals = W().map(([,v]) => v); const c = s => vals.filter(v => v.estado === s).length;
+  const hoy = new Date().toLocaleDateString('en-CA', {timeZone:'America/Argentina/Buenos_Aires'});
+  const pubs = D.posts.filter(p => p.estado === 'publicado').length;
+  const prog = D.posts.filter(p => p.estado === 'programado').length;
+  const hoyN = D.posts.filter(p => (p.programado||'').slice(0,10) === hoy).length;
   const errs = D.eventos.filter(e => ['error','critico'].includes(e.nivel)).length;
-  return `<div class="grid g4">
-   <div class="card"><div class="k" style="color:var(--amber)">${c('trabajando')}</div><div class="kl">trabajando ahora</div></div>
-   <div class="card"><div class="k">${D.pedidos.filter(p=>p.estado==='listo').length}/${D.pedidos.length}</div><div class="kl">pedidos listos / total</div></div>
-   <div class="card"><div class="k">${D.posts.length}</div><div class="kl">publicaciones registradas (${pubHoy} hoy)</div></div>
-   <div class="card"><div class="k" style="color:${errs?'var(--coral)':'var(--green)'}">${errs}</div><div class="kl">errores recientes</div></div>
-   <div class="card"><div class="k" style="color:${c('necesita_intervencion')?'var(--coral)':'var(--text)'}">${c('necesita_intervencion')}</div><div class="kl">necesitan intervención</div></div></div>`;
+  const listos = D.pedidos.filter(p => p.estado === 'listo').length;
+  const box = (k, l, col) => `<div class="card"><div class="k" style="color:${col||'var(--text)'}">${k}</div><div class="kl">${l}</div></div>`;
+  return `<div class="grid k4">${box(c('trabajando'),'trabajando ahora','var(--amber)')}${box(`${listos}/${D.pedidos.length}`,'pedidos listos / total')}${box(pubs,'publicaciones hechas','var(--green)')}${box(prog,`programadas (${hoyN} hoy)`,'var(--cyan)')}${box(errs,'errores recientes',errs?'var(--coral)':'var(--green)')}${box(c('necesita_intervencion'),'necesitan intervención',c('necesita_intervencion')?'var(--coral)':'var(--text)')}</div>`;
 }
-function events(n=12){
+function eventos(n=12){
   const ev = D.eventos.slice(-n).reverse();
-  return ev.length ? `<table><tr><th>Cuándo</th><th>Nivel</th><th>Origen</th><th>Qué pasó</th><th>Solución</th></tr>${ev.map(e=>`<tr><td class="small">${ago(e.t)}</td><td><span class="pill ${e.nivel==='info'?'s-completado':e.nivel==='aviso'?'s-trabajando':'s-con_errores'}">${esc(e.nivel)}</span></td><td>${esc(e.origen)}</td><td>${esc(e.mensaje)}</td><td class="small">${esc(e.solucion)}</td></tr>`).join('')}</table>` : '<div class="empty">Sin eventos todavía.</div>';
+  if (!ev.length) return '<div class="empty">Sin eventos todavía.</div>';
+  return `<div class="scroll"><table><tr><th>Cuándo</th><th>Nivel</th><th>Origen</th><th>Qué pasó</th><th>Solución</th></tr>${ev.map(e => `<tr><td class="small">${ago(e.t)}</td><td><span class="pill ${e.nivel==='info'?'s-completado':e.nivel==='aviso'?'s-trabajando':'s-con_errores'}">${esc(e.nivel)}</span></td><td>${esc(nombre(e.origen))}</td><td>${esc(e.mensaje)}</td><td class="small">${esc(e.solucion)}</td></tr>`).join('')}</table></div>`;
 }
-function activity(n=10){
+function actividad(n=12){
   const h = D.historial.slice(-n).reverse();
-  return h.length ? `<table>${h.map(x=>`<tr><td class="small" style="width:110px">${ago(x.t)}</td><td><b>${esc(nombre(x.trabajador))}</b> · ${esc((x.datos||[]).slice(0,2).join(' · '))}</td></tr>`).join('')}</table>` : '<div class="empty">Sin actividad.</div>';
+  if (!h.length) return '<div class="empty">Sin actividad.</div>';
+  return `<table>${h.map(x => `<tr><td class="small" style="width:100px">${ago(x.t)}</td><td><b>${esc(nombre(x.trabajador))}</b> · ${esc((x.datos||[]).slice(0,2).join(' · '))}</td></tr>`).join('')}</table>`;
 }
-const nombre = (id) => (D.trabajadores.find(w => w.id === id) || {}).nombre || id;
-function workers(){
-  const W = D.estado.trabajadores || {};
-  return `<div class="grid g3">${D.trabajadores.map(w => { const s = W[w.id] || {}; const st = s.estado || 'en_espera';
-    return `<div class="card"><div class="w">${curio(st)}<div style="flex:1"><div class="wn">${esc(w.nombre)}</div><div class="wf">${esc(w.funcion)}</div>
-    <span class="pill s-${st}">${ESTADO[st]}</span> <span class="small">· ${ago(s.ultima_actividad)}</span>
-    <div style="margin-top:8px;font-size:14px">${esc(s.tarea || '—')}</div><div class="bar"><i style="width:${s.progreso||0}%"></i></div>
-    ${(s.pendientes||[]).length ? `<div class="small">Pendiente: ${s.pendientes.map(esc).join(' · ')}</div>` : ''}
-    ${(s.errores||[]).length ? `<div class="err">Último error: ${esc(s.errores.at(-1).error)} (${ago(s.errores.at(-1).t)})</div>` : ''}
+function trabajadores(filtro){
+  const S = D.estado.trabajadores || {};
+  const list = D.trabajadores.filter(w => !filtro || (S[w.id]||{}).estado === filtro);
+  if (!list.length) return '<div class="empty">Ningún trabajador en este estado.</div>';
+  return `<div class="grid w3">${list.map((w, i) => { const s = S[w.id] || {}; const st = s.estado || 'en_espera';
+    const cls = st === 'trabajando' ? 'work' : st === 'en_espera' ? 'idle' : (st === 'con_errores' || st === 'necesita_intervencion') ? 'bad' : '';
+    const last = (s.errores||[]).at(-1);
+    return `<div class="card ${cls}"><div class="w">${curio(D.trabajadores.indexOf(w), st)}<div style="flex:1">
+      <div class="wn">${esc(w.nombre)}</div><div class="wf">${esc(w.funcion)}</div>
+      <span class="pill s-${st}">${ESTADO[st]||esc(st)}</span>
+      <div style="margin-top:8px;font-size:14px">${esc(s.tarea || 'Sin tarea en curso')}</div>
+      <div class="bar"><i style="width:${Math.max(0,Math.min(100,s.progreso||0))}%"></i></div>
+      <div class="wk"><b>Última actividad</b><span>${s.ultima_actividad ? `${hhmm(s.ultima_actividad)} (${ago(s.ultima_actividad)})` : '—'}</span>
+      <b>Objetivo</b><span>${esc(w.objetivo)}</span><b>Herramientas</b><span>${esc((w.herramientas||[]).join(' · '))}</span>
+      ${(s.pendientes||[]).length ? `<b>Pendiente</b><span>${s.pendientes.map(esc).join(' · ')}</span>` : ''}</div>
+      ${last ? `<div class="err" style="margin-top:6px">Último error: ${esc(last.error)} (${ago(last.t)})</div>` : ''}
     </div></div></div>`; }).join('')}</div>`;
 }
 function pedidos(){
-  return D.pedidos.length ? `<table><tr><th>Pedido</th><th>Piezas</th><th>Estado</th><th>Intentos</th><th>Detalle</th></tr>${D.pedidos.slice().reverse().map(p=>`<tr><td>${p.id}</td><td>${p.piezas.map(x=>`${x}${D.qc[x]?` <span class="pill ${D.qc[x].resultado==='PASS'?'s-completado':'s-con_errores'}">${D.qc[x].resultado}</span>`:''}`).join('<br>')}</td><td><span class="pill ${p.estado==='listo'?'s-completado':p.estado==='fallo'?'s-con_errores':'s-trabajando'}">${esc(p.estado)}</span></td><td>${p.intentos||0}</td><td class="small">${esc(p.error||'')}${Object.entries(p.resultados||{}).map(([k,r])=>`<div>${k}: ${Math.round(r.duracion)} s · <a href="${r.video_url}" target="_blank">video</a></div>`).join('')}</td></tr>`).join('')}</table>` : '<div class="empty">Sin pedidos.</div>';
+  if (!D.pedidos.length) return '<div class="empty">Sin pedidos.</div>';
+  return `<div class="scroll"><table><tr><th>Pedido</th><th>Piezas</th><th>Estado</th><th>Intentos</th><th>Resultado</th></tr>${D.pedidos.slice().reverse().map(p => `<tr><td>${esc(p.id)}</td><td>${(p.piezas||[]).map(x => `${esc(x)} <span class="small">${esc(D.titulos[x]||'')}</span>${D.qc[x]?` <span class="pill ${D.qc[x].resultado==='PASS'?'s-completado':'s-con_errores'}">${esc(D.qc[x].resultado)}</span>`:''}`).join('<br>')}</td><td><span class="pill ${p.estado==='listo'?'s-completado':p.estado==='fallo'?'s-con_errores':'s-trabajando'}">${esc(p.estado)}</span></td><td class="n">${p.intentos||0}</td><td class="small">${p.error?`<span class="err">${esc(p.error)}</span><br>`:''}${Object.entries(p.resultados||{}).map(([k,r]) => `${esc(k)}: ${Math.round(r.duracion||0)} s · <a href="${esc(r.archivo||r.video_url)}" target="_blank" rel="noopener">video</a>${r.hoja_control?` · <a href="${esc(r.hoja_control)}" target="_blank" rel="noopener">control</a>`:''}`).join('<br>')}</td></tr>`).join('')}</table></div>`;
 }
-function plat(pl, label){
-  const P = D.posts.filter(p => p.plataforma === pl);
-  const st = D.stats && D.stats[pl];
-  return `<h2>${label}: estadísticas</h2>${st ? `<div class="grid g4">${Object.entries(st.totales||{}).map(([k,v])=>`<div class="card"><div class="k">${Number(v).toLocaleString('es-AR')}</div><div class="kl">${esc(k)}</div></div>`).join('')}</div><div class="small" style="margin-top:8px">Actualizado: ${esc(st.actualizado||D.stats.actualizado)} · periodo ${esc(st.periodo||'')}</div>` : '<div class="empty">Todavía no hay estadísticas (el Analista toma la primera foto a las 19:30).</div>'}
-  <h2>${label}: publicaciones y calendario</h2>${P.length ? `<table><tr><th>Pieza</th><th>Título</th><th>Formato</th><th>Programado</th><th>Estado</th></tr>${P.slice().sort((a,b)=>(b.programado||'').localeCompare(a.programado||'')).map(p=>`<tr><td>${p.id}</td><td>${esc(p.titulo)}</td><td>${p.formato==='9:16'?'Corto':'Largo'}</td><td class="small">${esc((p.programado||'').replace('T',' ').slice(0,16))}</td><td><span class="pill ${p.estado==='publicado'?'s-completado':p.estado==='fallido'?'s-con_errores':'s-trabajando'}">${esc(p.estado)}</span></td></tr>`).join('')}</table>` : '<div class="empty">Sin publicaciones registradas.</div>'}`;
+function calendario(){
+  const c = D.calendario; if (!c || !c.slots) return '<div class="empty">Sin calendario.</div>';
+  const hoy = new Date().toLocaleDateString('en-CA', {timeZone:'America/Argentina/Buenos_Aires'});
+  const post = (pz) => D.posts.filter(p => p.id === pz);
+  return `<div class="small" style="margin-bottom:10px">Actualizado ${hhmm(c.actualizado)}. ${esc(c.nota||'')}</div><div class="timeline">${c.slots.map(s => { const ps = post(s.pieza);
+    const est = ps.length ? (ps.every(p => p.estado === 'publicado') ? '<span class="pill s-completado">publicado</span>' : '<span class="pill s-trabajando">programado</span>') : (s.pieza ? '<span class="pill s-en_espera">sin programar</span>' : '<span class="pill s-con_errores">sin pieza</span>');
+    return `<div class="slot ${s.fecha===hoy?'hoy':''}"><div class="d">${esc(s.fecha)}</div><div class="h">${esc(s.hora)}</div><div><b>${esc(s.pieza||'—')}</b> · ${s.tipo==='largo'?'Largo':'Corto'} · ${esc((s.plataformas||[]).join(', '))}<div class="small">${esc(D.titulos[s.pieza]||s.nota||'')}</div></div><div>${est}</div></div>`; }).join('')}</div>`;
+}
+const PLAT = {youtube:['youtube','YouTube'], tiktok:['tiktok_organic','TikTok'], instagram:['instagram','Instagram']};
+function plataforma(k){
+  const [sk, label] = PLAT[k];
+  const hist = (D.stats_historial||[]).filter(x => x[sk]);
+  const last = hist.at(-1); const st = last && last[sk];
+  let html = `<h2>${label} · estadísticas</h2>`;
+  if (!st) html += `<div class="card empty">Todavía no hay estadísticas guardadas para ${label}. El Analista toma una foto por día a las 19:30.</div>`;
+  else {
+    const scal = Object.entries(st).filter(([,v]) => typeof v === 'number');
+    const nested = Object.entries(st).filter(([,v]) => v && typeof v === 'object' && !Array.isArray(v));
+    html += `<div class="small" style="margin-bottom:8px">Foto del ${esc(last.fecha)} · actualizada ${hhmm(last.actualizado)} · fuente: ${esc(last.fuente||'Windsor.ai')}</div>`;
+    if (st.estado) html += `<div class="card" style="margin-bottom:12px"><b>${esc(st.estado)}</b>${st.motivo?`<div class="small">${esc(st.motivo)}</div>`:''}</div>`;
+    const tiles = scal.concat(...nested.map(([n,o]) => Object.entries(o).filter(([,v]) => typeof v === 'number').map(([kk,v]) => [`${n.replace(/_/g,' ')}: ${kk.replace(/_/g,' ')}`, v])));
+    if (tiles.length) html += `<div class="grid k4">${tiles.map(([kk,v]) => `<div class="card"><div class="k">${fmtN(v)}</div><div class="kl">${esc(kk.replace(/_/g,' '))}</div></div>`).join('')}</div>`;
+    const pubs = st.publicaciones || st.videos || [];
+    if (pubs.length) { const cols = [...new Set(pubs.flatMap(p => Object.keys(p)))].filter(c => !/^(nota)$/.test(c));
+      html += `<h2>${label} · por publicación</h2><div class="card scroll"><table><tr>${cols.map(c => `<th>${esc(c.replace(/_/g,' '))}</th>`).join('')}</tr>${pubs.map(p => `<tr>${cols.map(c => `<td class="${typeof p[c]==='number'?'n':''}">${typeof p[c]==='number'?fmtN(p[c]):esc(p[c])}</td>`).join('')}</tr>`).join('')}</table></div>`; }
+    if (hist.length > 1) html += `<div class="small" style="margin-top:8px">${hist.length} fotos diarias guardadas.</div>`;
+  }
+  const P = D.posts.filter(p => p.plataforma === k);
+  html += `<h2>${label} · publicaciones</h2>${P.length ? `<div class="card scroll"><table><tr><th>Pieza</th><th>Título</th><th>Formato</th><th>Programado</th><th>Estado</th></tr>${P.slice().sort((a,b) => (b.programado||'').localeCompare(a.programado||'')).map(p => `<tr><td>${esc(p.id)}</td><td>${esc(p.titulo)}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">ver</a>`:''}</td><td>${p.formato==='9:16'?'Corto':'Largo'}</td><td class="small">${hhmm(p.programado)}</td><td><span class="pill ${p.estado==='publicado'?'s-completado':p.estado==='fallido'?'s-con_errores':'s-trabajando'}">${esc(p.estado)}</span></td></tr>`).join('')}</table></div>` : '<div class="card empty">Sin publicaciones registradas.</div>'}`;
+  return html;
+}
+function ideas(){
+  const b = D.banco || []; if (!b.length) return '<div class="empty">Banco vacío.</div>';
+  return `<div class="card scroll"><table><tr><th>Idea</th><th>Nicho</th><th>Puntaje</th><th>Estado</th></tr>${b.map(i => `<tr><td>${esc(i.titulo_provisional)}</td><td>${esc(i.categoria)}</td><td class="n">${fmtN(i.puntaje_total)}</td><td><span class="pill ${i.estado==='banco'?'s-en_espera':i.estado==='publicado'?'s-completado':'s-trabajando'}">${esc(i.estado)}</span></td></tr>`).join('')}</table></div>`;
 }
 function render(){
   if (!D) return;
-  const v = document.getElementById('view');
-  if (tab === 'general') v.innerHTML = `<h2>Estado de la productora</h2>${kpis()}<h2>Actividad reciente</h2><div class="card">${activity()}</div><h2>Errores y eventos</h2><div class="card">${events(8)}</div>`;
-  if (tab === 'trabajadores') v.innerHTML = `<h2>Trabajadores (${D.trabajadores.length})</h2>${workers()}`;
-  if (tab === 'youtube') v.innerHTML = plat('youtube','YouTube');
-  if (tab === 'tiktok') v.innerHTML = plat('tiktok','TikTok');
-  if (tab === 'instagram') v.innerHTML = plat('instagram','Instagram');
-  if (tab === 'auto') v.innerHTML = `<h2>Pedidos de producción (GitHub Actions)</h2><div class="card">${pedidos()}</div><h2>Eventos</h2><div class="card">${events(30)}</div><h2>Banco de ideas (top)</h2><div class="card"><table><tr><th>Idea</th><th>Nicho</th><th>Puntaje</th><th>Estado</th></tr>${D.banco.slice(0,15).map(i=>`<tr><td>${esc(i.titulo_provisional)}</td><td>${i.categoria}</td><td>${i.puntaje_total}</td><td>${esc(i.estado)}</td></tr>`).join('')}</table></div>`;
+  const v = document.getElementById('view'); let h = '';
+  if (tab === 'resumen') h = `<h2>Estado de la productora</h2>${kpis()}<div class="grid two" style="margin-top:14px"><div><h2>Trabajando ahora</h2>${trabajadores('trabajando')}</div><div><h2>Actividad reciente</h2><div class="card">${actividad()}</div></div></div><h2>Errores y avisos</h2><div class="card">${eventos(8)}</div>`;
+  if (tab === 'trabajadores') h = `<h2>Trabajadores (${D.trabajadores.length})</h2><div class="small" style="margin-bottom:10px">La mascota de cada trabajador solo se mueve cuando está trabajando. En espera: gris. Con errores: rojo.</div>${trabajadores()}`;
+  if (tab === 'produccion') h = `<h2>Pedidos de producción</h2><div class="card">${pedidos()}</div>`;
+  if (tab === 'calendario') h = `<h2>Calendario de publicación</h2>${calendario()}`;
+  if (PLAT[tab]) h = plataforma(tab);
+  if (tab === 'automatizaciones') h = `<h2>Eventos del sistema</h2><div class="card">${eventos(40)}</div><h2>Reglas del control de calidad</h2><div class="card scroll"><table>${(D.reglas||[]).map(r => `<tr><td><b>${esc(r.id)}</b></td><td>${esc(r.texto)}</td><td class="small">${r.auto?'automática':'manual'}</td></tr>`).join('')}</table></div><h2>Tareas programadas</h2><div class="card small">07:47 Producción · 15:13 Publicación y vigilancia · 19:23 Estadísticas e informe (20:00) · cada hora de 8 a 23: Correo de Felipe. Todo corre en la nube, con la computadora apagada.</div>`;
+  if (tab === 'ideas') h = `<h2>Banco de ideas</h2>${ideas()}<h2>Investigaciones</h2><div class="card">${(D.research||[]).map(r => `<div style="padding:6px 0;border-bottom:1px solid var(--line)"><a href="https://github.com/${REPO}/blob/main/research/${encodeURIComponent(r.archivo)}" target="_blank" rel="noopener">${esc(r.titulo)}</a></div>`).join('') || '<div class="empty">Sin investigaciones.</div>'}</div>`;
+  if (tab === 'informes') h = `<h2>Último informe diario</h2>${D.ultimo_informe ? `<div class="card report">${esc(D.ultimo_informe)}</div>` : '<div class="card empty">Todavía no hay informes.</div>'}<h2>Historial</h2><div class="card">${(D.informes||[]).slice().reverse().map(r => `<div style="padding:5px 0"><a href="https://github.com/${REPO}/blob/main/data/reports/${encodeURIComponent(r)}.md" target="_blank" rel="noopener">Informe ${esc(r)}</a></div>`).join('')}</div>`;
+  v.innerHTML = h;
 }
 async function load(){
   try {
-    const r = await fetch(`${URL_DATA}?t=${Date.now()}`, {cache: 'no-store'});
-    if (!r.ok) throw new Error(r.status);
+    const r = await fetch(`${DATA}?t=${Date.now()}`, {cache:'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
     D = await r.json(); lastOk = new Date();
     document.getElementById('dot').className = 'dot on';
-    document.getElementById('upd').textContent = `datos generados ${ago(D.generado)} · leído ${lastOk.toLocaleTimeString('es-AR')}`;
+    document.getElementById('upd').textContent = `datos de ${hhmm(D.generado)} (${ago(D.generado)}) · leído ${lastOk.toLocaleTimeString('es-AR')}`;
     render();
   } catch (e) {
     document.getElementById('dot').className = 'dot';
     document.getElementById('upd').textContent = `sin conexión con los datos (${e.message})` + (lastOk ? ` · último ${lastOk.toLocaleTimeString('es-AR')}` : '');
   }
 }
+if (!TABS.some(t => t[0] === tab)) tab = 'resumen';
 tabs(); load(); setInterval(load, 60000);
+}
 </script>
 </body>
 </html>

@@ -36,7 +36,24 @@ def main():
             titles[m.parent.name] = json.loads(m.read_text()).get("titulo")
         except Exception:
             pass
-    panel = {"generado": now, "trabajadores": workers, "estado": state, "pedidos": jobs, "posts": posts, "qc": qc, "titulos": titles,
+    stats_hist = []
+    for f in stats_files[-14:]:
+        try:
+            stats_hist.append(json.loads(f.read_text()))
+        except Exception:
+            pass
+    cal = json.loads((d / "calendar.json").read_text()) if (d / "calendar.json").exists() else None
+    research = []
+    for f in sorted((ROOT / "research").glob("*.md")):
+        first = f.read_text().splitlines()[0].lstrip("# ").strip() if f.read_text().strip() else f.stem
+        research.append({"archivo": f.name, "titulo": first})
+    last_report = (d / "reports" / f"{reports[-1]}.md").read_text() if reports else None
+    try:
+        rules = json.loads((ROOT / "pipeline/rules.json").read_text())["reglas"]
+    except Exception:
+        rules = []
+    panel = {"calendario": cal, "stats_historial": stats_hist, "research": research, "ultimo_informe": last_report, "reglas": rules,
+             "generado": now, "trabajadores": workers, "estado": state, "pedidos": jobs, "posts": posts, "qc": qc, "titulos": titles,
              "eventos": jl(d / "events"), "historial": jl(d / "history", 120), "stats": stats, "informes": reports,
              "banco": json.loads((ROOT / "ideas/banco.json").read_text())["ideas"][:40]}
     (d / "panel.json").write_text(json.dumps(panel, ensure_ascii=False))

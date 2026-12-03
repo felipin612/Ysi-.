@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:50:14-03:00",
+ "actualizado": "2026-12-02T22:52:46-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -125,9 +125,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 02/12 15:15: últimos 10 runs de Producción sin fallos (4 cancelados por relanzamiento, ninguno failure); ningún pedido pendiente ni en reintentar",
+   "tarea": "Panel web completo publicado (10 secciones, datos reales cada 60 s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T15:14:46-03:00",
+   "ultima_actividad": "2026-12-02T22:52:46-03:00",
    "errores": [],
    "pendientes": []
   },
