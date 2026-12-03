@@ -1,0 +1,16 @@
+name: Crear voces de referencia
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q piper-tts librosa numpy
+          python pipeline/make_refs.py
+          git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
+          git add brand/voces && git commit -qm "Voces de referencia (mujer, hombre) desde Piper sharvard" && git pull -q --rebase -X theirs && git push -q

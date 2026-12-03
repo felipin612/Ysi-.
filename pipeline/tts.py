@@ -1,26 +1,31 @@
 #!/usr/bin/env python3
-"""Narración con Chatterbox Multilingual (gratis, CPU) para ¿Y SI...?.
+"""Narración con Chatterbox Multilingual (gratis, CPU) para ¿Y SI...?, con verificación automática.
 
 Uso: python pipeline/tts.py jobs/tts/<archivo>.json
-Formato del job:
-{"out_dir": "media/<ID>/voz", "items": [{"name": "s01", "text": "...", "exaggeration": 0.5, "cfg_weight": 0.5}], "done": false}
+Job: {"out_dir": "media/<ID>/voz", "formato": "16:9", "items": [{"name": "s01", "text": "...", "voz": "narrador", "exaggeration": 0.5}], "done": false}
 
-Al terminar marca "done": true, escribe la duración de cada audio y deja la firma
-"motor": "chatterbox-multilingual" que el control de calidad exige (regla R08).
+Cada frase generada se transcribe con Whisper (faster-whisper, gratis, CPU) y se compara con el guion:
+- si aparecen muletillas (eh, mm…), palabras repetidas, frases cortadas o texto que no está en el guion, se regenera
+  (hasta 3 veces más) y se queda la mejor toma;
+- el audio se recorta exactamente al final de la última palabra (elimina balbuceos finales);
+- se guardan los tiempos de cada palabra para los subtítulos sincronizados.
+Perfiles de voz en pipeline/voice.json ("perfiles"). La firma "motor": "chatterbox-multilingual" la exige R08.
 """
-import json, sys, time, pathlib, subprocess
+import copy, difflib, json, pathlib, re, subprocess, sys, time, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 VOICE = json.loads((ROOT / "pipeline/voice.json").read_text())
+FILLERS = {"eh", "ehh", "ehhh", "em", "emm", "mm", "mmm", "hm", "hmm", "ah", "ahh", "uh", "um", "mhm"}
+UMBRAL = 0.86
 
 
 def post_chain(v, tempo):
-    """Procesado de locutor: tono más grave (rubberband conserva los formantes), EQ cálida y compresión suave."""
+    """Procesado opcional por perfil: tono (rubberband), EQ de radio y compresión suave."""
     post = v.get("post") or {}
     f = []
     st = post.get("semitonos", 0)
     if st:
-        f.append(f"rubberband=pitch={2 ** (st / 12):.4f}:formant=preserved")
+        f.append(f"rubberband=pitch={2 ** (st / 12):.4f}:formant={post.get('formantes', 'preserved')}")
     t = tempo * post.get("tempo_extra", 1.0)
     if abs(t - 1) > 0.005:
         f.append(f"atempo={t:.3f}")
@@ -28,7 +33,91 @@ def post_chain(v, tempo):
         f += ["highpass=f=70", "equalizer=f=120:t=q:w=1:g=3.5", "equalizer=f=350:t=q:w=1.2:g=-2",
               "equalizer=f=3200:t=q:w=1:g=2", "lowpass=f=13000",
               "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2"]
-    return "".join(x + "," for x in f)
+    return "".join(x + "," for x in f), t
+
+
+def norm_tokens(s):
+    """Minúsculas, sin acentos ni signos, números a palabras ("3,7" -> "tres coma siete")."""
+    try:
+        from num2words import num2words
+    except Exception:
+        num2words = None
+    s = s.lower().replace("%", " por ciento ")
+
+    def num(m):
+        txt = m.group(0)
+        if not num2words:
+            return txt
+        try:
+            if "," in txt:
+                a, b = txt.split(",", 1)
+                return f"{num2words(int(a.replace('.', '') or 0), lang='es')} coma {' '.join(num2words(int(d), lang='es') for d in b if d.isdigit())}"
+            return num2words(int(txt.replace(".", "")), lang="es")
+        except Exception:
+            return txt
+    s = re.sub(r"\d[\d.]*(,\d+)?", num, s)
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.findall(r"[a-zñ]+", s)
+
+
+def evaluar(asr, wav_path, texto):
+    segs, _ = asr.transcribe(str(wav_path), language="es", word_timestamps=True, beam_size=1, vad_filter=False,
+                             condition_on_previous_text=False)
+    words = [w for s in segs for w in (s.words or [])]
+    hyp = norm_tokens(" ".join(w.word for w in words))
+    ref = norm_tokens(texto)
+    score = difflib.SequenceMatcher(None, ref, hyp).ratio() if ref else 0
+    fillers = [t for t in hyp if t in FILLERS and t not in ref]
+    # Repetición: un trigrama dicho más veces que en el guion (frase repetida o cortada y vuelta a empezar).
+    tri = lambda xs: [tuple(xs[i:i + 3]) for i in range(len(xs) - 2)]
+    th, tr = tri(hyp), tri(ref)
+    rep = [g for g in set(th) if th.count(g) > tr.count(g)]
+    extra = max(0, len(hyp) - len(ref))
+    ok = score >= UMBRAL and not fillers and not rep and extra <= max(1, len(ref) // 10)
+    return {"ok": ok, "score": round(score, 3), "fillers": fillers, "repeticiones": [" ".join(g) for g in rep],
+            "extra": extra, "hyp": " ".join(hyp), "words": [(w.word.strip(), float(w.start), float(w.end)) for w in words]}
+
+
+def alinear(texto, words, corte, tempo):
+    """Tiempos para cada palabra del GUION (no de la transcripción), relativos al audio final."""
+    script = texto.replace("*", "").split()
+    if not script or not words:
+        return []
+    # Cada palabra puede expandirse a varios tokens ("3,7" -> tres coma siete): se reparte su tiempo entre ellos.
+    def expand(items):
+        toks = []
+        for i, (w, a, b) in enumerate(items):
+            parts = norm_tokens(w) or [""]
+            step = (b - a) / len(parts)
+            toks += [(t, a + step * k, a + step * (k + 1), i) for k, t in enumerate(parts)]
+        return toks
+    st = expand([(w, 0, 0) for w in script])
+    ht = expand(words)
+    times = [None] * len(script)
+    for a, b, n in difflib.SequenceMatcher(None, [t[0] for t in st], [t[0] for t in ht], autojunk=False).get_matching_blocks():
+        for k in range(n):
+            si = st[a + k][3]
+            t0, t1 = ht[b + k][1], ht[b + k][2]
+            times[si] = (min(t0, times[si][0]), max(t1, times[si][1])) if times[si] else (t0, t1)
+    known = [i for i, t in enumerate(times) if t]
+    if not known:
+        t0, t1 = words[0][1], words[-1][2]
+        step = (t1 - t0) / len(script)
+        times = [(t0 + step * i, t0 + step * (i + 1)) for i in range(len(script))]
+    else:
+        for i in range(len(times)):
+            if times[i] is None:
+                prev = max([k for k in known if k < i], default=None)
+                nxt = min([k for k in known if k > i], default=None)
+                a = times[prev][1] if prev is not None else words[0][1]
+                b = times[nxt][0] if nxt is not None else words[-1][2]
+                gap = list(range(prev + 1 if prev is not None else 0, nxt if nxt is not None else len(times)))
+                step = (b - a) / max(1, len(gap))
+                j = gap.index(i)
+                times[i] = (a + step * j, a + step * (j + 1))
+    return [{"w": w, "t0": round(max(0, (t[0] - corte) / tempo), 3), "t1": round(max(0, (t[1] - corte) / tempo), 3)}
+            for w, t in zip(script, times)]
 
 
 def main(job_path):
@@ -38,49 +127,73 @@ def main(job_path):
         print("ya hecho"); return
     import torch, torchaudio
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    torch.set_num_threads(max(1, torch.get_num_threads()))
+    from faster_whisper import WhisperModel
     model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    ref = VOICE.get("referencia")
-    ref = str(ROOT / ref) if ref and (ROOT / ref).exists() else None
+    asr = WhisperModel(VOICE.get("verificador", "small"), device="cpu", compute_type="int8")
+    lang = VOICE.get("idioma", "es")
+    model.generate("Hola, esto es una prueba de voz.", language_id=lang)   # calentamiento (la 1.ª sale lenta)
+    conds_base = copy.deepcopy(model.conds)
+    perfiles = VOICE.get("perfiles", {})
     out = ROOT / job["out_dir"]; out.mkdir(parents=True, exist_ok=True)
-    # Calentamiento: la primera generación del modelo sale lenta; se descarta.
-    model.generate("Hola, esto es una prueba de voz.", language_id=VOICE.get("idioma", "es"))
-    results = []
-    tempo = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
-    t0 = time.time()
-    for it in job["items"]:
+    tempo_fmt = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
+    t0, perfil_actual, res_by_idx = time.time(), None, {}
+    # Se agrupan por perfil para no cambiar de voz de referencia a cada frase.
+    orden = sorted(range(len(job["items"])), key=lambda i: job["items"][i].get("voz", "narrador"))
+    for idx in orden:
+        it = job["items"][idx]
+        pname = it.get("voz", "narrador") if it.get("voz", "narrador") in perfiles or it.get("voz") is None else "narrador"
+        p = dict(VOICE, **perfiles.get(pname, {}))
+        if pname != perfil_actual:
+            ref = p.get("referencia")
+            if ref and (ROOT / ref).exists():
+                model.prepare_conditionals(str(ROOT / ref), exaggeration=p["exaggeration"])
+            else:
+                model.conds = copy.deepcopy(conds_base)
+            perfil_actual = pname
         wav_path = out / f"{it['name']}.wav"
-        kw = dict(language_id=VOICE.get("idioma", "es"),
-                  exaggeration=it.get("exaggeration", VOICE["exaggeration"]),
-                  cfg_weight=it.get("cfg_weight", VOICE["cfg_weight"]),
-                  temperature=VOICE.get("temperature", 0.8))
-        if ref:
-            kw["audio_prompt_path"] = ref
-        wav = model.generate(it["text"], **kw)
-        # Si sale demasiado lenta (< 1,9 palabras/s, señal de relleno o balbuceo), se regenera hasta 2 veces y se queda la más corta.
-        words = len(it["text"].split())
-        for intento in range(2):
-            if words < 4 or wav.shape[-1] / model.sr <= words / 1.9:
+        raw = out / f"{it['name']}.raw.wav"
+        tomas = []
+        for intento in range(4):
+            kw = dict(language_id=lang, exaggeration=it.get("exaggeration", p["exaggeration"]),
+                      cfg_weight=p["cfg_weight"], temperature=p.get("temperature", 0.8))
+            if intento:
+                kw.update(temperature=max(0.45, 0.8 - 0.12 * intento), cfg_weight=min(0.7, p["cfg_weight"] + 0.07 * intento))
+            torch.manual_seed(1000 * intento + idx)
+            wav = model.generate(it["text"], **kw)
+            cand = out / f"{it['name']}.t{intento}.wav"
+            torchaudio.save(str(cand), wav, model.sr)
+            ev = evaluar(asr, cand, it["text"])
+            ev["archivo"] = cand
+            tomas.append(ev)
+            print(f"{it['name']} toma {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']}", flush=True)
+            if ev["ok"]:
                 break
-            print(f"{it['name']}: lenta ({wav.shape[-1] / model.sr:.1f}s para {words} palabras), regenerando ({intento + 1}/2)", flush=True)
-            kw2 = dict(kw, exaggeration=min(0.9, kw["exaggeration"] + 0.15 * (intento + 1)), cfg_weight=max(0.25, kw["cfg_weight"] - 0.1))
-            wav2 = model.generate(it["text"], **kw2)
-            if wav2.shape[-1] < wav.shape[-1]:
-                wav = wav2
-        torchaudio.save(str(wav_path), wav, model.sr)
-        # Recorta silencio inicial y normaliza a -16 LUFS (voz de YouTube).
-        tmp = wav_path.with_suffix(".tmp.wav")
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav_path), "-af",
-                        f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,{post_chain(VOICE, tempo)}loudnorm=I=-16:TP=-1.5:LRA=11",
-                        "-ar", "48000", str(tmp)], check=True)
-        tmp.replace(wav_path)
+        best = max(tomas, key=lambda e: (e["ok"], e["score"] - 0.05 * len(e["fillers"]) - 0.05 * len(e["repeticiones"])))
+        best["archivo"].replace(raw)
+        for e in tomas:
+            if e["archivo"].exists():
+                e["archivo"].unlink()
+        ws = best["words"]
+        ini = max(0.0, ws[0][1] - 0.06) if ws else 0.0
+        fin = (ws[-1][2] + 0.12) if ws else None
+        chain, tempo = post_chain(p, tempo_fmt)
+        trim = f"atrim=start={ini:.3f}" + (f":end={fin:.3f}" if fin else "") + ",asetpts=PTS-STARTPTS,"
+        fade = f"afade=t=out:st={max(0, (fin - ini) - 0.06):.3f}:d=0.06," if fin else ""
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
+                        f"{trim}{fade}{chain}loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", str(wav_path)], check=True)
+        raw.unlink()
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav_path)]).decode().strip())
-        results.append({"name": it["name"], "file": str(wav_path.relative_to(ROOT)), "dur": round(dur, 2)})
-        print(f"{it['name']}: {dur:.1f}s ({time.time() - t0:.0f}s acumulado)", flush=True)
-    job.update(done=True, motor="chatterbox-multilingual", voz=VOICE["nombre"], results=results,
+        res_by_idx[idx] = {"name": it["name"], "file": str(wav_path.relative_to(ROOT)), "dur": round(dur, 2), "voz": pname,
+                           "verificacion": {"ok": best["ok"], "score": best["score"], "tomas": len(tomas), "oido": best["hyp"]},
+                           "palabras": alinear(it["text"], ws, ini, tempo)}
+        print(f"{it['name']}: {dur:.1f}s, {'OK' if best['ok'] else 'MEJOR TOMA (no perfecta)'} ({time.time() - t0:.0f}s)", flush=True)
+    results = [res_by_idx[i] for i in range(len(job["items"]))]
+    malas = [r["name"] for r in results if not r["verificacion"]["ok"]]
+    job.update(done=True, motor="chatterbox-multilingual", voz=VOICE["nombre"], results=results, frases_dudosas=malas,
                finished=time.strftime("%Y-%m-%dT%H:%M:%S%z"), seconds=round(time.time() - t0))
     job_file.write_text(json.dumps(job, ensure_ascii=False, indent=1))
-    (out / "_motor.json").write_text(json.dumps({"motor": "chatterbox-multilingual", "voz": VOICE["nombre"]}))
+    (out / "_motor.json").write_text(json.dumps({"motor": "chatterbox-multilingual", "voz": VOICE["nombre"], "verificado_con": "faster-whisper",
+                                                 "frases_dudosas": malas}))
 
 
 if __name__ == "__main__":

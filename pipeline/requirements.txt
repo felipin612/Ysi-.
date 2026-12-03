@@ -2,3 +2,5 @@
 torch==2.6.0
 torchaudio==2.6.0
 chatterbox-tts
+faster-whisper
+num2words

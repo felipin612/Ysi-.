@@ -10,5 +10,36 @@
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
- }
+ },
+ "verificador": "small",
+ "perfiles": {
+  "narrador": {
+   "descripcion": "Voz principal del canal (A, elegida por Felipe el 02/12)."
+  },
+  "mujer": {
+   "descripcion": "Voz femenina para personajes y diálogos.",
+   "referencia": "brand/voces/mujer.wav",
+   "exaggeration": 0.55,
+   "cfg_weight": 0.5
+  },
+  "hombre": {
+   "descripcion": "Segunda voz masculina (distinta del narrador) para diálogos.",
+   "referencia": "brand/voces/hombre.wav",
+   "exaggeration": 0.55,
+   "cfg_weight": 0.5
+  },
+  "grave": {
+   "descripcion": "Narrador más grave: personajes mayores, villanos, tono solemne.",
+   "post": {
+    "semitonos": -3
+   }
+  },
+  "aguda": {
+   "descripcion": "Narrador más agudo: personaje joven o cómico.",
+   "post": {
+    "semitonos": 3
+   }
+  }
+ },
+ "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."
 }
