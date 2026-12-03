@@ -33,3 +33,11 @@
 {"t": "2026-12-03T15:17:31-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S006/S007 programados 05/12", "100"]}
 {"t": "2026-12-03T15:17:31-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["en_espera", "P008 (L003) resubido con 10 escenas más; producción en curso", "60"]}
 {"t": "2026-12-03T15:17:31-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "L003 alargado a ~635 s estimados (R02)", "100"]}
+{"t": "2026-12-03T15:20:29-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L003", "10"]}
+{"t": "2026-12-03T17:27:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L003"]}
+{"t": "2026-12-03T17:27:55-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L003 (637s)", "40"]}
+{"t": "2026-12-03T17:52:57-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L003"]}
+{"t": "2026-12-03T17:52:57-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Miniatura L003", "50"]}
+{"t": "2026-12-03T17:53:02-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Miniatura L003"]}
+{"t": "2026-12-03T17:53:02-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L003", "50"]}
+{"t": "2026-12-03T17:55:07-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L003: GATE PASS"]}

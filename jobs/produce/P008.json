@@ -3,12 +3,13 @@
  "piezas": [
   "L003"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "fallo",
+ "intentos": 2,
  "creado": "2026-12-03T09:30:00-03:00",
  "creado_por": "director",
  "nota": "Largo del lunes 07/12 18:00: L003 ¿Y si dejaras de dormir? (I005, nicho A, tema noche; anterior L002 stickman). 98 escenas, ~1.970 palabras (~11 min estimados). Subido >= 48 h antes. Reintento 03/12 tarde: R02 falló (570,5 s < 600 s); se agregaron 10 escenas narrativas sin datos nuevos (108 escenas, ~635 s estimados).",
- "inicio": "2026-12-03T08:28:11-03:00",
+ "inicio": "2026-12-03T15:20:29-03:00",
  "resultados": {},
- "error_anterior": "RuntimeError: GATE FAIL L003"
+ "error_anterior": "RuntimeError: GATE FAIL L003",
+ "error": "CalledProcessError: Command '('git', 'push', '-qf', 'origin', 'pub-tmp:publicar')' returned non-zero exit status 1."
 }
