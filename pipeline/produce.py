@@ -48,12 +48,17 @@ def producir_pieza(pieza):
     run(sys.executable, "pipeline/tts.py", f"jobs/tts/{pieza}.json")
     state("set", "voz", "completado", f"Narración {pieza}")
     run(sys.executable, "pipeline/assemble.py", "dur", str(sbp.relative_to(ROOT)))
+    # Crédito obligatorio (CC BY 3.0) si se usaron las voces adicionales basadas en Piper sharvard.
+    voice = json.loads((ROOT / "pipeline/voice.json").read_text())
+    if any(s.get("voz") in ("mujer", "hombre") for s in json.loads(sbp.read_text())["escenas"]) and voice["credito_voces"] not in meta.get("descripcion", ""):
+        meta["descripcion"] = meta.get("descripcion", "").rstrip() + "\n\n" + voice["credito_voces"]
+        metap.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     sb = json.loads(sbp.read_text())
     vertical = sb.get("formato") == "9:16"
     first, longest = sb["escenas"][0]["dur"], max(s["dur"] for s in sb["escenas"])
-    if first > 4.5 or longest > (6 if vertical else 14):
+    if first > 5.5 or longest > (6 if vertical else 14):
         largas = [s["id"] for s in sb["escenas"] if s["dur"] > (6 if vertical else 14)]
-        raise RuntimeError(f"Ritmo {pieza}: primera escena {first}s (máx 4.5), escenas demasiado largas {largas}. El Guionista debe acortar o dividir esas narraciones.")
+        raise RuntimeError(f"Ritmo {pieza}: primera escena {first}s (máx 5.5), escenas demasiado largas {largas}. El Guionista debe acortar o dividir esas narraciones.")
     if sb.get("musica_auto", True) and not sb.get("musica"):
         sb["musica"] = "musica/pad_ambar.wav"
         sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))

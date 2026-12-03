@@ -14,6 +14,15 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 8. Reintentos con límite: máximo 2 por pedido/publicación. Después, evento `error` y aviso en el informe (o alerta si es crítico).
 9. Ser honesto en el informe: nada se declara hecho si no se verificó.
 
+## Órdenes de Felipe (vigentes; cumplirlas en todos los ciclos)
+- 03/12 · Felipe no interviene en nada (miniaturas incluidas). El primer cuadro del video ES la miniatura (escena `gancho`); al programar en Buffer se usa `assets[].video.metadata.thumbnailOffset: 0`. Nunca pedirle tareas manuales salvo que sea imposible de otra forma, y en ese caso explicar por qué.
+- 03/12 · Publicaciones lo más dinámicas y atractivas posible, con gancho de 5 segundos.
+- 03/12 · Estilo visual: flat motion, vector plano, stickman a color (temas flat, stickman, noche). Videos no vacíos ni planos, sin relleno innecesario. Detalle en `pipeline/SCHEMA.md`.
+- 03/12 · Si hacen falta otras voces (femenina, grave, aguda…), crearlas con el motor de voz propio y usarlas (perfiles en `pipeline/voice.json`).
+- 03/12 · La voz no debe trabarse (eh, mm) ni repetir frases cortadas: verificación automática con Whisper en `pipeline/tts.py`.
+- 03/12 · Correo: Jarvis lee los mails de Felipe (tarea "Correo de Felipe", cada hora 8–23), hace lo que pide y responde. Etiqueta Gmail `YSI/Procesado`.
+- 02/12 · Voz del narrador: la A (por defecto de Chatterbox), sin procesado.
+
 ## Cuentas (verificadas el 02/12/2026)
 - Buffer, organización "My organization" `6b0bbbd99ea3ef62a3632466` (plan gratis: 3 canales, 10 programados por canal):
   - YouTube "¿Y SI...?" canal Buffer `6b0bc0b48541f09ecbe00131` (YouTube UC7VI2pBAazr3BtPdbBitQLw)
@@ -35,15 +44,16 @@ Dueño: Felipe ("el señor"). Idioma de todo el contenido: español neutro. Zona
 1. Investigador de temas elige del banco (`ideas/banco.json`, mayor puntaje que respete el reparto por nicho y que no repita nicho en dos largos seguidos).
 2. Guionista escribe `media/<ID>/storyboard.json` + `media/<ID>/meta.json` (formato en `pipeline/SCHEMA.md`). IDs: largos L###, cortos S###.
 3. Verificador busca cada dato (WebSearch/WebFetch, fuentes primarias o reconocidas), corrige y pone `"verificado": true` + bloque `verificacion`.
-4. Director creativo fija `tema` rotando (flat, stickman, infografia, cine); R03 exige que un largo no repita el tema del anterior.
+4. Director creativo fija `tema` rotando (flat, stickman, noche), escenarios, personajes e íconos; R03 exige que un largo no repita el tema del anterior.
 5. Se sube `jobs/produce/P###.json` con `"estado": "pendiente"` → Actions hace voz (Chatterbox), render (Remotion), miniatura, control de calidad y crea el release `p-<ID>`.
 6. Si el pedido queda en `reintentar`: revisar `error`, arreglar storyboard y volver a subir el pedido con `"estado": "pendiente"` (el push lo dispara). Si queda en `fallo`: evento + informe.
 7. Control de calidad visual: antes de programar, abrir `hoja_control` del pedido (12 fotogramas) y revisar que no haya textos cortados, superpuestos o ilegibles. Si hay un problema: no publicar, arreglar y volver a producir.
 8. Responsables de plataforma programan en Buffer con `customScheduled` usando `video_url` (URL directa de la rama `publicar`) y `miniatura_url` del pedido:
+   - En todos los videos: `assets: [{video: {url, metadata: {thumbnailOffset: 0}}}]` (el primer cuadro es la miniatura). Piezas con `"demo": true` en meta NUNCA se publican.
    - YouTube largo: `type: regularVideo`, `categoryId` de meta, `isAiGenerated: true`, `madeForKids: false`, título y descripción de meta.
    - YouTube Short: `type: short`, mismas reglas. Cuando el largo relacionado ya esté publicado, agregar su enlace en la descripción del Short con Windsor `execute_action` youtube `update_video_details` (no hay herramienta para comentarios propios ni para el "video relacionado": eso queda como tarea manual opcional de Felipe en YouTube Studio).
    - Alternativa para YouTube: Windsor `upload_video` (archivo ≤ 100 MB; permite etiquetas, categoría y `publish_at` con `privacy_status: private`). Usarla si Buffer falla o para largos con etiquetas. Nunca subir por las dos vías la misma pieza.
-   - Miniaturas personalizadas: ninguna herramienta conectada puede subirlas (ni Buffer ni Windsor). La miniatura queda en el release (`miniatura_url`) y se lista en el informe para que Felipe la suba en YouTube Studio (requiere canal verificado por teléfono).
+   - Miniaturas: ninguna herramienta conectada sube miniaturas personalizadas, así que el primer cuadro del video se diseña como miniatura (escena `gancho`) y se marca con `thumbnailOffset: 0`. No pedirle a Felipe que suba miniaturas.
    - Instagram: `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`, texto = `leyenda`.
    - TikTok: `isAiGenerated: true`, texto = `leyenda`.
 9. Tras confirmar en Buffer que la publicación quedó programada (o publicada), registrar: `python pipeline/gate.py record out/<ID>.mp4 <plataforma> <post_id> <ID>` — en la nube no hay mp4 local: usar `python pipeline/posts.py add <ID> <plataforma> <post_id_buffer> <fecha_programada>`.

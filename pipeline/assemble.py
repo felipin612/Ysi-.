@@ -8,7 +8,7 @@ fija la duración real de cada escena según su audio.
 import json, pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-MIN_DUR = {"titulo": 2.2, "numero": 2.8, "barras": 4.5, "linea": 4.5, "lista": 4.0, "linea_tiempo": 5.0, "iconos": 4.0,
+MIN_DUR = {"gancho": 3.0, "dialogo": 2.5, "escenario": 2.5, "titulo": 2.2, "numero": 2.8, "barras": 4.5, "linea": 4.5, "lista": 4.0, "linea_tiempo": 5.0, "iconos": 4.0,
            "comparacion": 4.5, "cita": 4.0, "cierre": 3.0, "pregunta": 2.5, "personaje": 2.5, "planeta": 3.0, "texto": 2.5}
 
 
@@ -20,7 +20,7 @@ def tts(sb_path):
     for i, s in enumerate(sb["escenas"], 1):
         s.setdefault("id", f"s{i:02d}")
         if s.get("narracion"):
-            items.append({"name": s["id"], "text": s["narracion"].replace("*", ""),
+            items.append({"name": s["id"], "text": s["narracion"].replace("*", ""), "voz": s.get("voz", "narrador"),
                           "exaggeration": s.get("emocion", sb.get("emocion", 0.55))})
     sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
     job = {"id": sid, "formato": sb.get("formato", "16:9"), "out_dir": f"media/{sid}/voz", "items": items, "done": False}
@@ -35,7 +35,12 @@ def dur(sb_path):
     sb = json.loads(sbp.read_text())
     sid = sb["id"]
     lead = sb.get("respiro", 0.15)
+    jp = ROOT / f"jobs/tts/{sid}.json"
+    res = {r["name"]: r for r in json.loads(jp.read_text()).get("results", [])} if jp.exists() else {}
     for s in sb["escenas"]:
+        if s["id"] in res:
+            s["palabras"] = res[s["id"]].get("palabras", [])
+            s["verificacion_voz"] = res[s["id"]].get("verificacion")
         wav = ROOT / f"media/{sid}/voz/{s['id']}.wav"
         if s.get("narracion") and wav.exists():
             a = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)]).decode())

@@ -1,0 +1,105 @@
+{
+ "id": "D001",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "ciudad",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-03",
+  "notas": "Datos ya verificados en S002/L001: Hanke y Krus 2013 (3,7 días); Smithsonian 2023 (pan > 100.000 millones de marcos, nov. 1923)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Tu sueldo, a la *mitad* en 4 días",
+   "etiqueta": "ALEMANIA 1923",
+   "pose": "sorpresa",
+   "objeto": "dinero",
+   "iconos": [
+    "dinero",
+    "reloj",
+    "baja"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Y si tu sueldo valiera la mitad en apenas cuatro días?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "corre",
+   "objeto": "dinero",
+   "texto": "Cobrar y correr",
+   "iconos": [
+    "pan",
+    "reloj"
+   ],
+   "escenario": "ciudad",
+   "narracion": "En Alemania, la gente cobraba y salía corriendo a gastar."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3.7,
+   "decimales": 1,
+   "sufijo": " días",
+   "etiqueta": "para que los precios se *duplicaran*",
+   "fuente": "Hanke y Krus (2013)",
+   "iconos": [
+    "reloj",
+    "sube"
+   ],
+   "narracion": "Los precios se duplicaban cada tres coma siete días."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "sostiene",
+    "objeto": "pan"
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 4
+   },
+   "habla": "b",
+   "globo": "¿Cien mil *millones* por un pan?",
+   "voz": "mujer",
+   "escenario": "ciudad",
+   "narracion": "¿Cien mil millones por un pan?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Medio kilo de pan:",
+    "más de *100.000 millones* de marcos"
+   ],
+   "pose": "explica",
+   "objeto": "pan",
+   "escenario": "interior",
+   "fuente": "Smithsonian Magazine (2023)",
+   "narracion": "Así costaba medio kilo de pan en noviembre de mil novecientos veintitrés."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "globo": "El gobierno pagaba deudas *imprimiendo billetes*",
+   "iconos": [
+    "fabrica",
+    "dinero"
+   ],
+   "escenario": "campo",
+   "narracion": "La causa: el gobierno pagaba sus deudas imprimiendo billetes."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *todos* fuéramos millonarios mañana?",
+   "etiqueta": "PARA PENSAR",
+   "escenario": "abstracto",
+   "narracion": "Entonces, ¿qué pasaría si mañana todos fuéramos millonarios?"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Seguinos para más preguntas",
+   "narracion": "Seguinos para descubrirlo."
+  }
+ ]
+}

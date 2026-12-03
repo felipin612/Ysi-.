@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T19:59:17-03:00",
+ "actualizado": "2026-12-02T22:50:14-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -50,10 +50,10 @@
    "pendientes": []
   },
   "animacion": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
+   "estado": "trabajando",
+   "tarea": "Estilo nuevo: fondos ilustrados, stickman a color, 39 íconos",
+   "progreso": 80,
+   "ultima_actividad": "2026-12-02T22:50:14-03:00",
    "errores": [],
    "pendientes": []
   },

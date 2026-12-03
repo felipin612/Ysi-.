@@ -1,46 +1,66 @@
 # Formato de guion (storyboard) y meta
 
+## Estilo obligatorio (orden de Felipe, 03/12/2026)
+- **Flat motion / vector plano / stickman a color.** Temas: `flat` (día), `stickman` (pastel cálido), `noche` (azul profundo). Rotar (R03).
+- **Nada vacío ni plano:** cada escena tiene un escenario ilustrado (`escenario`), y al menos 1 de cada 2 escenas tiene personaje (`pose`, `objeto`) o íconos (`iconos`). Sin relleno innecesario: máximo 3 íconos por escena.
+- **Gancho de 5 segundos:** la escena 1 es `gancho` (≤ 5,5 s, ≤ 14 palabras): pregunta o dato imposible de ignorar + personaje reaccionando + 1–3 íconos. Su primer cuadro sirve de miniatura.
+- **Dinamismo:** no repetir el mismo tipo de escena seguido; un `personaje`, `dialogo` o `escenario` cada 3–4 escenas; preguntas abiertas que se responden más adelante.
+
 ## media/<ID>/storyboard.json
 ```json
 {
- "id": "L002", "formato": "16:9" | "9:16", "tema": "flat" | "stickman" | "infografia" | "cine",
+ "id": "L002", "formato": "16:9" | "9:16", "tema": "flat" | "stickman" | "noche", "escenario": "ciudad",
  "categoria": "A-G", "idea": "I0xx", "verificado": true,
  "verificacion": {"por": "verificador", "fecha": "AAAA-MM-DD", "notas": "qué se comprobó y dónde"},
  "emocion": 0.55,
- "escenas": [ {"tipo": "...", "narracion": "texto hablado", ...props} ]
+ "escenas": [ {"tipo": "...", "narracion": "texto hablado", "voz": "narrador", "escenario": "...", ...props} ]
 }
 ```
-- `narracion`: lo que dice la voz. Máximo ~30 palabras por escena (R07: ≤ 14 s en largos, ≤ 6 s en Shorts → ~12 palabras).
-- La primera escena dura ≤ 4,5 s y tiene ≤ 8 palabras (ideal 5-6) y es titulo, pregunta, numero o personaje (R06).
-- `*palabra*` resalta en color de acento. `dur`, `audio` e `id` los completa el sistema.
-- Escenas con cifras (numero, barras, linea, iconos) llevan `fuente` (R09). Ejemplos ilustrativos: dilo en pantalla y en `fuente`.
-- Números en la narración: escritos en palabras ("tres coma siete días") para que la voz los lea bien.
+- `narracion`: lo que dice la voz (≤ 30 palabras por escena en largos, ≤ 12–14 en Shorts). Números en palabras ("tres coma siete").
+- `voz` (opcional): `narrador` (por defecto), `mujer`, `hombre`, `grave`, `aguda`. Usar las otras voces para personajes y diálogos (p. ej. `dialogo` con `habla: "b"` y `voz: "mujer"`). Las voces `mujer`/`hombre` agregan solas el crédito CC BY a la descripción.
+- `*palabra*` resalta en color de acento. `dur`, `audio`, `palabras` e `id` los completa el sistema.
+- Escenas con cifras (numero, barras, linea, iconos) llevan `fuente` (R09). Ejemplos ilustrativos: decirlo en pantalla y en `fuente`.
+- Toda frase de voz se verifica con Whisper (sin muletillas, repeticiones ni cortes) y se regenera si falla.
+
+## Escenarios (`escenario`)
+ciudad, campo, espacio, interior (u oficina), laboratorio, antiguo, abstracto.
+
+## Personajes (stickman a color)
+`pose`: neutral, piensa, sorpresa, señala, camina, corre, triste, feliz, explica, sostiene · `objeto`: ícono en la mano ·
+`ropa` (0–5, color de remera), `tono` (0–3, piel), `peinado` (0–3), `expresion` (sonrisa, feliz, sorpresa, triste, piensa), `flip`.
+
+## Íconos (`iconos`, `objeto`, `objeto_grande`, `iconos_items`)
+dinero, moneda, bombilla, cerebro, reloj, globo, casa, auto, pan, corazon, rayo, libro, cohete, lupa, grafico, baja, sube, estrella, fuego, gota,
+arbol, telefono, check, cruz, pregunta, alerta, escudo, llave, trofeo, ojo, planeta, luna, sol, personas, balanza, bandera, calendario, fabrica, ciencia.
+`modo_iconos`: flotar (por defecto), lluvia, fila.
 
 ## Tipos de escena
 | tipo | props |
 |---|---|
-| titulo | texto, sub? |
-| pregunta | texto, etiqueta? |
-| texto | lineas[] (la primera grande) o texto |
-| numero | valor, prefijo?, sufijo?, decimales?, etiqueta, fuente |
-| barras | titulo, datos[{nombre, valor, etiqueta_valor?}], fuente |
-| linea | titulo, datos[{nombre, valor, etiqueta_valor?}], fuente |
-| comparacion | titulo?, a{titulo, puntos[]}, b{titulo, puntos[]} |
-| lista | titulo?, items[] |
-| linea_tiempo | titulo?, hitos[{fecha, texto}] (3-5) |
-| iconos | titulo, total, marcados, columnas, fuente |
-| personaje | pose (neutral, piensa, sorpresa, señala, camina, triste, feliz), globo?, flip? |
-| cita | texto, autor (solo citas verificadas; si es paráfrasis, decirlo en autor) |
+| gancho | texto (3–7 palabras gigantes), etiqueta?, numero? (en vez del personaje), pose?, objeto?, objeto_grande?, iconos[] |
+| titulo | texto, sub?, iconos? |
+| pregunta | texto, etiqueta?, pose?, iconos? |
+| texto | lineas[] (la primera grande) o texto; pose?/objeto? (personaje al lado; `personaje: false` lo quita) |
+| numero | valor, prefijo?, sufijo?, decimales?, etiqueta, fuente, iconos? |
+| barras / linea | titulo, datos[{nombre, valor, etiqueta_valor?}], fuente |
+| comparacion | titulo?, a{titulo, puntos[], icono?}, b{titulo, puntos[], icono?} |
+| lista | titulo?, items[], iconos_items[]? |
+| linea_tiempo | titulo?, hitos[{fecha, texto}] (3–5) |
+| iconos | titulo, total, marcados, columnas, fuente ("1 de cada N") |
+| personaje | pose, globo?, objeto?, iconos?, modo_iconos? |
+| dialogo | a{pose, ropa…}, b{pose, ropa…}, habla: "a"/"b", globo |
+| escenario | pose (camina/corre se desplazan), objeto?, texto? (cartel), iconos?, modo_iconos? |
+| cita | texto, autor (solo citas verificadas; si es paráfrasis, decirlo) |
 | planeta | texto?, color?, luna? |
 | cierre | texto? |
-
-Ritmo recomendado: no más de 2 escenas seguidas del mismo tipo; un `personaje` o `pregunta` cada ~5 escenas en los largos (reenganche); preguntas abiertas que se responden más adelante.
 
 ## media/<ID>/meta.json
 ```json
 {"id": "L002", "idea": "I0xx", "categoria": "A-G", "titulo": "≤ 70 caracteres, sin mayúsculas gritadas",
  "descripcion": "... \n\nFuentes:\n- ...", "etiquetas": ["..."], "categoria_youtube": "27",
- "leyenda": "texto para TikTok/Reels con hashtags", "largo_relacionado": "L00x (solo Shorts)",
- "miniatura": {"texto": "≤ 4 palabras *acento*", "etiqueta": "opcional", "numero": "o", "pose": "o", "planeta": "#color", "tema": "flat"}}
+ "leyenda": "texto para TikTok/Reels con hashtags", "largo_relacionado": "L00x (solo Shorts que salen de un largo)",
+ "miniatura": {"texto": "≤ 4 palabras *acento*", "etiqueta": "opcional", "numero": "o", "pose": "o", "objeto_grande": "ícono", "iconos": [], "tema": "flat"},
+ "demo": false}
 ```
+`demo: true` = pieza de muestra: se produce pero NUNCA se publica.
 Categorías de YouTube: 27 Educación, 28 Ciencia y tecnología, 22 Personas y blogs, 24 Entretenimiento.

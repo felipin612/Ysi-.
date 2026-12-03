@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
  "reglas": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "R03",
    "auto": true,
-   "texto": "Rotación de estilo: un largo no puede usar el mismo tema visual que el largo anterior."
+   "texto": "Rotación de estilo: un largo no puede usar el mismo tema visual que el largo anterior. Temas vigentes (orden de Felipe 03/12): flat, stickman, noche."
   },
   {
    "id": "R04",
@@ -30,7 +30,7 @@
   {
    "id": "R06",
    "auto": true,
-   "texto": "Gancho: la primera escena dura <= 4.5 s, su narración tiene <= 8 palabras y su tipo es titulo, pregunta, numero o personaje. (Calibrada el 02/12 con la velocidad real de Chatterbox: antes 3.5 s; ver research/r002.)"
+   "texto": "Gancho (orden de Felipe 03/12: gancho de 5 s): la primera escena dura <= 5.5 s, tiene <= 14 palabras y es de tipo gancho (preferido), titulo, pregunta, numero o personaje. Su primer cuadro ya está completo porque funciona como miniatura."
   },
   {
    "id": "R07",

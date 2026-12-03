@@ -100,8 +100,8 @@ def check(video, sb_path, meta_path):
 
     first = sb["escenas"][0]
     nw = len(str(first.get("narracion", "")).split())
-    ok("R06", first.get("dur", 99) <= 4.5 and nw <= 8 and first.get("tipo") in ("titulo", "pregunta", "numero", "personaje"),
-       f"primera escena {first.get('tipo')} {first.get('dur')}s, {nw} palabras (máx 4.5 s y 8 palabras)")
+    ok("R06", first.get("dur", 99) <= 5.5 and nw <= 14 and first.get("tipo") in ("gancho", "titulo", "pregunta", "numero", "personaje"),
+       f"gancho: {first.get('tipo')} {first.get('dur')}s, {nw} palabras (máx 5.5 s y 14 palabras)")
     mx = max(s.get("dur", 0) for s in sb["escenas"])
     ok("R07", mx <= (6 if vertical else 14), f"escena más larga {mx}s")
 

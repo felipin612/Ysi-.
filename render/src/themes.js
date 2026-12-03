@@ -1,40 +1,42 @@
-// Estilos visuales de ¿Y SI...?. La rotación es obligatoria (regla R03): nunca dos largos seguidos con el mismo tema.
-// Todos comparten la firma de marca (¿? ámbar y tipografía Lexend) para que el canal se reconozca.
+// Estilos visuales de ¿Y SI...?. Orden de Felipe (03/12): flat motion, vector plano, stickman a color.
+// Rotación obligatoria entre estos 3 temas (R03). Todos comparten la firma de marca (¿? ámbar, Lexend).
 export const BRAND = {
-  ambar: '#FFB020',
-  indigo: '#14112B',
-  crema: '#F6F1E7',
-  cian: '#3DD6F5',
-  coral: '#FF5A5F',
-  verde: '#38D39F',
+  ambar: '#FFB020', indigo: '#14112B', crema: '#F6F1E7', cian: '#3DD6F5', coral: '#FF5A5F', verde: '#38D39F',
+};
+
+const base = {
+  cmuted: '#5E6280',
+  piel: ['#F2C7A5', '#D9A07A', '#A8704C', '#7A4B32'],
+  ropa: ['#FF5A5F', '#3D8BFF', '#38D39F', '#FFB020', '#9B6BFF', '#FF8A3D'],
+  pelo: ['#2B1E16', '#5A3A22', '#C98A3B', '#1D1A2B'],
 };
 
 export const THEMES = {
-  // Motion graphics 2D plano: fondos de color sólido, formas geométricas, mucho contraste.
+  // Flat vector de día: cielo celeste, colores saturados, tarjetas blancas.
   flat: {
-    bg: '#1B1640', bg2: '#26205A', text: '#F6F1E7', muted: '#A9A3D9',
-    accent: BRAND.ambar, a2: BRAND.cian, a3: BRAND.coral, ok: BRAND.verde,
-    shapes: true, grain: false, ink: '#F6F1E7',
+    ...base, nombre: 'flat', escenario: 'ciudad',
+    cielo: ['#7CC8FF', '#CDEBFF'], suelo: '#6BCB77', suelo2: '#4FAF5C', lejos: '#9DB8E8', cerca: '#5F7FD1',
+    bg: '#CDEBFF', bg2: '#7CC8FF', text: '#14112B', muted: '#4B4F6B', card: '#FFFFFF',
+    accent: '#FF8A00', a2: '#3D8BFF', a3: '#FF5A5F', ok: '#22B573', ink: '#1D1A2B', sol: '#FFD23F',
   },
-  // Stickman sobre papel: fondo crema, trazo de tinta, toques de color.
+  // Stickman a color sobre fondos pastel cálidos.
   stickman: {
-    bg: '#F6F1E7', bg2: '#ECE4D3', text: '#1D1A2B', muted: '#6E6880',
-    accent: '#E08A00', a2: '#1E8FB0', a3: '#E0444A', ok: '#1F9E70',
-    shapes: false, grain: true, ink: '#1D1A2B',
+    ...base, nombre: 'stickman', escenario: 'campo',
+    cielo: ['#FFD9A8', '#FFF1DD'], suelo: '#9ED36A', suelo2: '#7DBA4C', lejos: '#F4B183', cerca: '#E58E5A',
+    bg: '#FFF1DD', bg2: '#FFD9A8', text: '#1D1A2B', muted: '#5E5470', card: '#FFFFFF',
+    accent: '#E8590C', a2: '#2F80ED', a3: '#E0444A', ok: '#1F9E70', ink: '#1D1A2B', sol: '#FFB020',
   },
-  // Infografía de datos: fondo claro frío y gráficos protagonistas (finanzas, economía).
-  infografia: {
-    bg: '#EEF3F8', bg2: '#DCE6F0', text: '#0F1B2D', muted: '#5B6B80',
-    accent: '#F29D00', a2: '#1769E0', a3: '#E5484D', ok: '#12A66A',
-    shapes: true, grain: false, ink: '#0F1B2D',
-  },
-  // Cinemático oscuro: negro profundo, viñeta, luz cálida (historia, misterios, espacio).
-  cine: {
-    bg: '#07070C', bg2: '#141420', text: '#F2EDE4', muted: '#8E8A9C',
-    accent: BRAND.ambar, a2: '#7AA7FF', a3: '#FF6B4A', ok: '#5AD1A0',
-    shapes: false, grain: true, ink: '#F2EDE4', vignette: true,
+  // Flat vector de noche: azul profundo (nunca negro), luces cálidas. Para espacio, historia y misterio.
+  noche: {
+    ...base, nombre: 'noche', escenario: 'espacio',
+    cielo: ['#1B2A6B', '#3A4FA8'], suelo: '#2E3A7A', suelo2: '#242E63', lejos: '#3F4E9C', cerca: '#2A3577',
+    bg: '#22306E', bg2: '#3A4FA8', text: '#FFFFFF', muted: '#C6CDF2', card: '#FFFFFF',
+    accent: '#FFB020', a2: '#3DD6F5', a3: '#FF6B6B', ok: '#5AD1A0', ink: '#14112B', sol: '#FFE08A',
   },
 };
+// Compatibilidad con guiones anteriores.
+THEMES.infografia = THEMES.flat;
+THEMES.cine = THEMES.noche;
 
 export const FONT = "'Lexend', sans-serif";
 export const FONT_BODY = "'Inter', sans-serif";

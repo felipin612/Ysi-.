@@ -1,0 +1,14 @@
+{
+ "id": "D001",
+ "demo": true,
+ "titulo": "Muestra del estilo nuevo (no se publica)",
+ "descripcion": "Pieza de muestra para Felipe.\n\nFuentes:\n- Hanke y Krus (2013)\n- Smithsonian Magazine (2023)",
+ "categoria": "E",
+ "miniatura": {
+  "texto": "Tu sueldo a la *mitad*",
+  "etiqueta": "1923",
+  "pose": "sorpresa",
+  "objeto_grande": "dinero",
+  "tema": "stickman"
+ }
+}

@@ -1,82 +1,93 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {Background, SCENES} from './Scenes.jsx';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {SCENES, ESCENARIO_DEF} from './Scenes.jsx';
+import {Fondo} from './Fondos.jsx';
 import {THEMES, FONT} from './themes.js';
 
 const FPS = 30;
 export const sceneFrames = (s) => Math.max(15, Math.round((s.dur || 4) * FPS));
 
-// Subtítulos por frases cortas (máx. ~5 palabras); el tiempo se reparte en proporción a las letras.
-const chunkCaptions = (text, frames) => {
-  const words = String(text || '').replace(/\*/g, '').split(/\s+/).filter(Boolean);
-  if (!words.length) return [];
-  const chunks = [];
-  let cur = [];
-  for (const w of words) {
-    cur.push(w);
-    if (cur.length >= 5 || /[.,;:?!]$/.test(w)) { chunks.push(cur.join(' ')); cur = []; }
+// Subtítulos tipo karaoke: grupos de hasta 4 palabras y la palabra que suena resaltada.
+// Con 'palabras' (tiempos reales medidos por Whisper) la sincronía es exacta; sin ellos se reparte por letras.
+const grupos = (s, frames) => {
+  let ws = (s.palabras || []).map((p) => ({w: p.w, a: Math.round(p.t0 * FPS), b: Math.round(p.t1 * FPS)}));
+  if (!ws.length) {
+    const words = String(s.narracion || '').replace(/\*/g, '').split(/\s+/).filter(Boolean);
+    const total = words.reduce((a, w) => a + w.length + 1, 0) || 1;
+    let acc = 0;
+    ws = words.map((w) => { const a = Math.round((acc / total) * frames); acc += w.length + 1; return {w, a, b: Math.round((acc / total) * frames)}; });
   }
-  if (cur.length) chunks.push(cur.join(' '));
-  const total = chunks.reduce((a, c) => a + c.length, 0);
-  let acc = 0;
-  return chunks.map((c) => {
-    const from = Math.round((acc / total) * frames);
-    acc += c.length;
-    return {from, to: Math.round((acc / total) * frames), text: c};
+  const out = [];
+  let cur = [];
+  ws.forEach((w, i) => {
+    cur.push(w);
+    if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === ws.length - 1) { out.push(cur); cur = []; }
   });
+  return out.map((g, i) => ({words: g, from: g[0].a, to: i < out.length - 1 ? out[i + 1][0].a : g[g.length - 1].b + 12}));
 };
 
 const Captions = ({s, t, frames, lead}) => {
-  const f = useCurrentFrame();
+  const f = useCurrentFrame() - lead;
   const {width, height} = useVideoConfig();
   const u = Math.min(width, height) / 1080;
   const vertical = height > width;
   const speech = Math.max(1, frames - lead - Math.round((s.pausa ?? 0.35) * FPS));
-  const cur = chunkCaptions(s.narracion, speech).find((c) => f - lead >= c.from && f - lead < c.to);
-  if (!cur) return null;
+  const g = grupos(s, speech).find((c) => f >= c.from && f < c.to);
+  if (!g) return null;
+  const pop = interpolate(f - g.from, [0, 4], [0.85, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 330 : 70) * u}}>
-      <div style={{fontFamily: FONT, fontWeight: 800, fontSize: (vertical ? 62 : 46) * u, color: '#FFFFFF', background: 'rgba(10,8,25,0.72)',
-        padding: `${10 * u}px ${26 * u}px`, borderRadius: 16 * u, textAlign: 'center', maxWidth: '86%', lineHeight: 1.2}}>
-        {cur.text}
+    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 300 : 60) * u}}>
+      <div style={{transform: `scale(${pop})`, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `0 ${14 * u}px`, maxWidth: '88%',
+        fontFamily: FONT, fontWeight: 900, fontSize: (vertical ? 70 : 54) * u, lineHeight: 1.15, textTransform: 'uppercase'}}>
+        {g.words.map((w, i) => {
+          const on = f >= w.a && f < Math.max(w.b, w.a + 3);
+          return <span key={i} style={{color: on ? t.accent : '#FFFFFF', WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill',
+            transform: on ? `scale(1.08) translateY(${-4 * u}px)` : undefined, display: 'inline-block'}}>{w.w.replace(/[*]/g, '')}</span>;
+        })}
       </div>
     </AbsoluteFill>
   );
 };
 
-// Barrido de color entre escenas (6 frames), firma de transición de la marca.
+// Transición: barrido de color con el ¿? de marca (cada 3 escenas) o zoom rápido (el resto).
 const Wipe = ({t}) => {
   const f = useCurrentFrame();
-  const x = interpolate(f, [0, 6, 12], [-100, 0, 100]);
-  return <AbsoluteFill style={{background: t.accent, transform: `translateX(${x}%)`}} />;
+  const x = interpolate(f, [0, 7, 14], [-110, 0, 110]);
+  return (
+    <AbsoluteFill style={{background: t.accent, transform: `translateX(${x}%) skewX(-8deg)`, justifyContent: 'center', alignItems: 'center'}}>
+      <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 260, color: '#fff'}}>¿?</div>
+    </AbsoluteFill>
+  );
+};
+
+const SceneFrame = ({s, sb, t, d, i}) => {
+  const f = useCurrentFrame();
+  const Comp = SCENES[s.tipo] || SCENES.texto;
+  const esc = s.escenario || (s.tipo === 'gancho' ? sb.escenario : null) || ESCENARIO_DEF[s.tipo] || sb.escenario || t.escenario;
+  // Cámara: entrada con zoom y empuje lento durante la escena (nada queda quieto).
+  const enter = i === 0 ? 1 : interpolate(f, [0, 8], [1.08, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const push = interpolate(f, [0, d], [1, 1.05]);
+  const pan = interpolate(f, [0, d], [0, i % 2 ? -18 : 18]);
+  return (
+    <AbsoluteFill style={{transform: `scale(${enter * push}) translateX(${pan}px)`}}>
+      <Fondo t={t} escenario={esc} />
+      <Comp s={s} t={t} />
+    </AbsoluteFill>
+  );
 };
 
 export const Video = ({sb}) => {
-  const f = useCurrentFrame();
   const t = THEMES[sb.tema] || THEMES.flat;
   const lead = Math.round((sb.respiro ?? 0.15) * FPS);
   let start = 0;
-  const seqs = sb.escenas.map((s, i) => {
-    const d = sceneFrames(s);
-    const from = start;
-    start += d;
-    return {s, from, d, i};
-  });
-  const total = start;
-  const zoom = interpolate(f, [0, total], [1, 1.04]);
+  const seqs = sb.escenas.map((s, i) => { const d = sceneFrames(s); const from = start; start += d; return {s, from, d, i}; });
   return (
     <AbsoluteFill style={{background: t.bg}}>
-      <Background t={t} />
-      <AbsoluteFill style={{transform: `scale(${zoom})`}}>
-        {seqs.map(({s, from, d, i}) => {
-          const Comp = SCENES[s.tipo] || SCENES.texto;
-          return (
-            <Sequence key={i} from={from} durationInFrames={d} name={`${s.id || i}-${s.tipo}`}>
-              <Comp s={s} t={t} />
-            </Sequence>
-          );
-        })}
-      </AbsoluteFill>
+      {seqs.map(({s, from, d, i}) => (
+        <Sequence key={i} from={from} durationInFrames={d} name={`${s.id || i}-${s.tipo}`}>
+          <SceneFrame s={s} sb={sb} t={t} d={d} i={i} />
+        </Sequence>
+      ))}
       {seqs.map(({s, from, d, i}) => (
         <Sequence key={`a${i}`} from={from} durationInFrames={d}>
           {s.audio && <Sequence from={lead}><Audio src={staticFile(s.audio)} /></Sequence>}
@@ -84,10 +95,13 @@ export const Video = ({sb}) => {
         </Sequence>
       ))}
       {seqs.slice(1).map(({from, i}) => (
-        <Sequence key={`w${i}`} from={from - 6} durationInFrames={12}>
-          {sb.sfx !== false && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.35} />}
+        <Sequence key={`w${i}`} from={from - 7} durationInFrames={14}>
+          {sb.sfx !== false && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />}
           {(sb.transiciones ?? 'barrido') === 'barrido' && i % 3 === 0 && <Wipe t={t} />}
         </Sequence>
+      ))}
+      {sb.sfx !== false && seqs.map(({from, i}) => (
+        <Sequence key={`p${i}`} from={from + 6} durationInFrames={10}><Audio src={staticFile('sfx/pop.wav')} volume={0.22} /></Sequence>
       ))}
       {sb.musica && <Audio src={staticFile(sb.musica)} volume={sb.volumen_musica ?? 0.08} loop />}
     </AbsoluteFill>
