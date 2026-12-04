@@ -32,5 +32,13 @@
  "publicar": {
   "youtube": "2026-12-07T18:00:00-03:00"
  },
- "demo": false
+ "demo": false,
+ "gancho": {
+  "elegido": "¿Y si dejaras de dormir? Esto le pasa a tu cerebro.",
+  "alternativas": [
+   "Un chico de 17 años estuvo 11 días sin dormir.",
+   "A las 17 horas sin dormir manejas como si hubieras bebido."
+  ],
+  "tipo": "pregunta directa"
+ }
 }

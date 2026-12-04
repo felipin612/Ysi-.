@@ -86,6 +86,32 @@ def anteponer_portada(mp4, png, cuadros=PORTADA_CUADROS):
     tmp.replace(mp4)
 
 
+MAX_MB = 95  # GitHub rechaza archivos > 100 MB en un push (P008/L003 pesaba 153 MB y falló 2 veces) y Windsor upload_video admite ≤ 100 MB
+
+
+def ajustar_peso(mp4, max_mb=MAX_MB):
+    """Si el MP4 pasa de max_mb, lo recodifica en dos pasadas a la tasa justa para quedar debajo (misma resolución, 30 fps, AAC 128k)."""
+    size = mp4.stat().st_size
+    if size <= max_mb * 1024 * 1024:
+        return
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                               capture_output=True, text=True).stdout.strip())
+    total_k = max_mb * 8 * 1024 * 1024 * 0.95 / dur / 1000
+    v_k = int(total_k - 128)
+    print(f"[peso] {mp4.name}: {size / 1048576:.0f} MB > {max_mb} MB -> video {v_k} kb/s (2 pasadas)", flush=True)
+    tmp = mp4.with_name(mp4.stem + "_w.mp4")
+    log = str(mp4.with_name(mp4.stem + "_2pass"))
+    run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-c:v", "libx264", "-preset", "medium", "-b:v", f"{v_k}k",
+        "-pass", "1", "-passlogfile", log, "-an", "-f", "mp4", "/dev/null")
+    run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-c:v", "libx264", "-preset", "medium", "-b:v", f"{v_k}k",
+        "-maxrate", f"{int(v_k * 1.5)}k", "-bufsize", f"{v_k * 2}k", "-pass", "2", "-passlogfile", log, "-r", "30", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(tmp))
+    tmp.replace(mp4)
+    print(f"[peso] {mp4.name}: ahora {mp4.stat().st_size / 1048576:.0f} MB", flush=True)
+    if mp4.stat().st_size > 100 * 1024 * 1024:
+        raise RuntimeError(f"{mp4.name} sigue pesando más de 100 MB tras recodificar")
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -117,6 +143,7 @@ def producir_pieza(pieza):
     state("set", "miniaturas", "trabajando", f"Portada y miniatura {pieza}", 50)
     png, portada_jpg = portada(pieza, meta, sb)
     anteponer_portada(mp4, png)
+    ajustar_peso(mp4)
     jpg = thumbnail(pieza, meta)
     state("set", "miniaturas", "completado", f"Portada {pieza} (primer cuadro del video)")
     state("set", "calidad", "trabajando", f"Control de calidad {pieza}", 50)
@@ -153,12 +180,31 @@ def publicar(paths, keep=20):
     if wt.exists():
         subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
     run("git", "worktree", "add", "-f", "--detach", str(wt), "origin/publicar" if has else "HEAD")
-    existing = sorted((p for p in wt.iterdir() if p.is_file() and p.suffix in (".mp4", ".jpg")), key=lambda p: p.stat().st_mtime)
+    # Tras un checkout todos los archivos tienen la misma fecha: se ordena por pieza (demos primero, luego por número)
+    # y NUNCA se borran archivos de piezas con publicaciones programadas en data/posts (Buffer los descarga al publicar).
+    protegidas = set()
+    for pp in (ROOT / "data/posts").glob("*.json"):
+        try:
+            d = json.loads(pp.read_text())
+            if d.get("estado") != "publicado":
+                protegidas.add(d.get("id"))
+        except Exception:
+            pass
+    nuevos = {p.name for p in paths}
+    def orden(p):
+        pid = p.name.split("_")[0].split(".")[0]
+        return (0 if pid.startswith("D") else 1, int("".join(c for c in pid if c.isdigit()) or 0), pid)
+    existing = sorted((p for p in wt.iterdir() if p.is_file() and p.suffix in (".mp4", ".jpg") and p.name not in nuevos), key=orden)
     for p in wt.iterdir():
         if p.name != ".git" and p.suffix not in (".mp4", ".jpg"):
             subprocess.run(["rm", "-rf", str(p)])
-    for p in existing[:-keep] if len(existing) > keep else []:
-        p.unlink()
+    sobran = len(existing) + len(nuevos) - keep
+    for p in existing:
+        if sobran <= 0:
+            break
+        if p.name.split("_")[0].split(".")[0] in protegidas:
+            continue
+        p.unlink(); sobran -= 1
     for p in paths:
         subprocess.run(["cp", str(p), str(wt / p.name)], check=True)
     run("git", "checkout", "-q", "--orphan", "pub-tmp", cwd=wt)

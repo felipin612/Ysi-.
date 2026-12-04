@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-03T21:47:45-03:00",
+ "actualizado": "2026-12-04T07:50:23-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Ciclo de estadísticas 03/12: informe enviado; P008 (L003) con error de push abierto",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-03T20:00:31-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 04/12: arreglo P008, tendencias, cortos del 06/12",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-04T07:49:52-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -124,10 +124,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "en_espera",
-   "tarea": "P008 (L003) resubido con 10 escenas más; producción en curso",
-   "progreso": 60,
-   "ultima_actividad": "2026-12-03T15:17:31-03:00",
+   "estado": "completado",
+   "tarea": "produce.py: tope de 95 MB por video y limpieza segura de la rama publicar",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-04T07:50:23-03:00",
    "errores": [],
    "pendientes": []
   },

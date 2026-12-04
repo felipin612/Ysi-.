@@ -1,0 +1,11 @@
+{
+ "id": "P009",
+ "piezas": [
+  "L003"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-04T07:55:00-03:00",
+ "creado_por": "director",
+ "nota": "Pedido nuevo para L003 (lunes 07/12 18:00) tras arreglar la causa de P008: el MP4 pesaba 153 MB y GitHub rechaza archivos > 100 MB en el push a 'publicar'. produce.py ahora recodifica a ≤ 95 MB (2 pasadas) y protege los archivos de piezas con posts programados. Storyboard sin cambios (verificado 03/12); la voz sale con el narrador vigente (Charon, orden del 04/12). P008 quedó en fallo con sus 2 intentos agotados."
+}
