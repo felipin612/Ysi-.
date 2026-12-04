@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-04T15:51:35-03:00",
+ "actualizado": "2026-12-04T20:00:40-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 04/12: arreglado el push de videos >100 MB (P009 rehace L003), S008/S009 para el 06/12 (P010), t001 de tendencias, L002 reprogramado tras fallo en Buffer y alerta enviada",
+   "tarea": "Informe diario 04/12 enviado a Felipe 20:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T07:55:12-03:00",
+   "ultima_actividad": "2026-12-04T20:00:40-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -117,9 +117,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 03/12 e informe diario enviado (20:00); YouTube sin datos en Windsor",
+   "tarea": "Stats 04/12 (YouTube sin datos por cuota); informe enviado 20:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T20:00:31-03:00",
+   "ultima_actividad": "2026-12-04T20:00:40-03:00",
    "errores": [],
    "pendientes": []
   },

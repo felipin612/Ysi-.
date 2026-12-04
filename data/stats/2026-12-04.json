@@ -1,0 +1,152 @@
+{
+  "fecha": "2026-12-04",
+  "actualizado": "2026-12-04T19:26:45-03:00",
+  "nota_actualizacion": "Hora real de las consultas a Windsor (ventana 2026-11-04 a 2026-12-04). YouTube no se pudo consultar: cuota diaria de la API de YouTube agotada en Windsor (se renueva a medianoche Pacific, 02:00 hora Argentina del 05/12).",
+  "fuente": "Windsor.ai (cuenta trial, historial 30 días) + Buffer (estado de publicaciones, consulta 19:26)",
+  "youtube": {
+    "cuenta": "133864 (canal ¿Y SI...?)",
+    "estado": "sin datos todavía",
+    "motivo": "Error de cuota diaria de la API de YouTube en Windsor (2 intentos, ambos fallidos). No hay vistas, minutos, suscriptores ni retención de hoy.",
+    "por_formato": null,
+    "suscriptores": "sin datos todavía",
+    "retencion_visto_medio": "sin datos todavía",
+    "ctr": "no disponible en el conector (Windsor no ofrece CTR de miniaturas)"
+  },
+  "tiktok_organic": {
+    "cuenta": "¿Y SI…? (_0006O1V5rtEenyq7RJOlRAADhWECEENx8Ae)",
+    "fuente_hora": "Windsor, consulta 19:2x hora Argentina",
+    "publicaciones": [
+      {
+        "video_id": "7714788051599379733",
+        "pieza": "S001",
+        "creado_utc": "2026-12-02T19:17:53",
+        "duracion_s": 25.707,
+        "vistas": 355,
+        "likes": 16,
+        "comentarios": 0,
+        "compartidos": 0,
+        "alcance": 107,
+        "tiempo_medio_visto_s": 5.34,
+        "tasa_visto_completo": 0.0508
+      },
+      {
+        "video_id": "7715232655398194453",
+        "pieza": "S002",
+        "creado_utc": "2026-12-04T00:02:48",
+        "duracion_s": 29.803,
+        "vistas": 130,
+        "likes": 6,
+        "comentarios": 0,
+        "compartidos": 0,
+        "alcance": "sin datos todavía",
+        "tiempo_medio_visto_s": 4.34,
+        "tasa_visto_completo": 0.0444
+      },
+      {
+        "video_id": "7715110534353374465",
+        "pieza": "S004",
+        "creado_utc": "2026-12-03T16:09:12",
+        "duracion_s": 44.587,
+        "vistas": 148,
+        "likes": 8,
+        "comentarios": 0,
+        "compartidos": 0,
+        "alcance": "sin datos todavía",
+        "tiempo_medio_visto_s": 7.47,
+        "tasa_visto_completo": 0.0306
+      },
+      {
+        "video_id": "7715383314344873222",
+        "pieza": "S005",
+        "creado_utc": "2026-12-04T09:47:48",
+        "duracion_s": 44.545,
+        "vistas": 114,
+        "likes": 4,
+        "comentarios": 0,
+        "compartidos": 0,
+        "alcance": "sin datos todavía",
+        "tiempo_medio_visto_s": 6.3,
+        "tasa_visto_completo": 0.0238
+      }
+    ],
+    "totales": {
+      "vistas": 747
+    },
+    "seguidores": {
+      "ganados": "sin datos todavía",
+      "nota": "no consultado en este ciclo"
+    },
+    "muestra": "n=4 publicaciones"
+  },
+  "instagram": {
+    "cuenta": "ysi12337 (17841476029174752)",
+    "fuente_hora": "Windsor, consulta 19:2x hora Argentina",
+    "publicaciones": [
+      {
+        "media_id": "18122950865601857",
+        "tipo": "REELS",
+        "pieza": "S001",
+        "publicado_utc": "2026-12-02T19:19:06",
+        "vistas": 117,
+        "alcance": 108,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": "sin datos todavía",
+        "comentarios": "sin datos todavía",
+        "tiempo_medio_reproduccion_ms": 6758,
+        "tasa_salto_3s": 0.43
+      },
+      {
+        "media_id": "18002773116020621",
+        "tipo": "REELS",
+        "pieza": "S002",
+        "publicado_utc": "2026-12-03T22:31:12",
+        "vistas": 4,
+        "alcance": 3,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": "sin datos todavía",
+        "comentarios": "sin datos todavía",
+        "tiempo_medio_reproduccion_ms": 961,
+        "tasa_salto_3s": 0.75
+      },
+      {
+        "media_id": "18348759124256120",
+        "tipo": "REELS",
+        "pieza": "S004",
+        "publicado_utc": "2026-12-03T15:33:39",
+        "vistas": 26,
+        "alcance": 22,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": "sin datos todavía",
+        "comentarios": "sin datos todavía",
+        "tiempo_medio_reproduccion_ms": 5197,
+        "tasa_salto_3s": 0.609
+      },
+      {
+        "media_id": "17976812379179493",
+        "tipo": "REELS",
+        "pieza": "S005 (por hora de publicación; no confirmado en Buffer)",
+        "publicado_utc": "2026-12-04T01:22:18",
+        "vistas": 16,
+        "alcance": 16,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": "sin datos todavía",
+        "comentarios": "sin datos todavía",
+        "tiempo_medio_reproduccion_ms": 4910,
+        "tasa_salto_3s": 0.813
+      }
+    ],
+    "totales": {
+      "vistas": 163
+    },
+    "seguidores": {
+      "ganados": "sin datos todavía",
+      "nota": "no consultado en este ciclo"
+    },
+    "muestra": "n=4 publicaciones"
+  },
+  "buffer_referencia": "Consulta Buffer 19:26 (org My organization): L002 YouTube enviado 04/12 18:02; S005 TikTok enviado 04/12 06:49 (calendario 12:30); S003 YouTube/Instagram 19:30 y TikTok 21:00 pendientes hoy; S006 y S007 pendientes 05/12."
+}

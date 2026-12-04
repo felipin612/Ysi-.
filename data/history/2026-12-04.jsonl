@@ -37,3 +37,7 @@
 {"t": "2026-12-04T15:51:27-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S008 (primer cuadro del video)"]}
 {"t": "2026-12-04T15:51:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S008", "50"]}
 {"t": "2026-12-04T15:51:35-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S008: GATE PASS"]}
+{"t": "2026-12-04T19:24:10-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas Windsor y análisis del día", "10"]}
+{"t": "2026-12-04T19:24:10-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 20:00", "10"]}
+{"t": "2026-12-04T20:00:40-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Stats 04/12 (YouTube sin datos por cuota); informe enviado 20:00", "100"]}
+{"t": "2026-12-04T20:00:40-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 04/12 enviado a Felipe 20:00", "100"]}
