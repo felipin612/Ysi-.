@@ -39,6 +39,53 @@ def thumbnail(pieza, meta):
     return jpg
 
 
+PORTADA_CUADROS = 2  # cuadros fijos de portada al inicio del video (2/30 s ≈ 0,07 s: el espectador no lo nota)
+
+
+def spec_portada(meta, sb):
+    """Diseño de la portada: meta['miniatura'] si existe; si no, el gancho del storyboard."""
+    spec = meta.get("miniatura")
+    if not spec:
+        g = sb["escenas"][0]
+        spec = {k: g[k] for k in ("texto", "etiqueta", "numero", "pose", "objeto_grande", "iconos", "color", "escenario") if g.get(k)}
+        spec.setdefault("texto", meta.get("titulo", ""))
+    return spec
+
+
+def portada(pieza, meta, sb):
+    """Portada en el formato del video (9:16 o 16:9). Orden de Felipe 03/12 (correo): cada video lleva portada propia.
+    Se graba como primeros cuadros del MP4, así TikTok/Instagram la usan con thumbnailOffset 0."""
+    spec = spec_portada(meta, sb)
+    psb = {"id": f"{pieza}_portada", "tema": meta.get("tema_miniatura", spec.get("tema", sb.get("tema", "flat"))),
+           "formato": sb.get("formato", "16:9"), "subtitulos": False, "sfx": False, "musica_auto": False,
+           "escenas": [dict(spec, tipo="miniatura", dur=2)]}
+    p = ROOT / f"media/{pieza}/portada_sb.json"
+    p.write_text(json.dumps(psb, ensure_ascii=False))
+    png = ROOT / f"out/{pieza}_portada.png"
+    run("node", "render.mjs", str(p), "x", f"--still={png}@0", cwd=ROOT / "render")
+    jpg = png.with_suffix(".jpg")
+    run("ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "2", str(jpg))
+    return png, jpg
+
+
+def anteponer_portada(mp4, png, cuadros=PORTADA_CUADROS):
+    """Pone la portada como primeros `cuadros` del video (con silencio del mismo largo) y reemplaza el MP4."""
+    pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", str(mp4)], capture_output=True, text=True).stdout)
+    v = next(s for s in pr["streams"] if s["codec_type"] == "video")
+    a = next(s for s in pr["streams"] if s["codec_type"] == "audio")
+    w, h, sr = v["width"], v["height"], a["sample_rate"]
+    tmp = mp4.with_name(mp4.stem + "_cp.mp4")
+    seg = cuadros / 30
+    fc = (f"[0:v]scale={w}:{h},setsar=1,fps=30,format=yuv420p,trim=end_frame={cuadros},setpts=PTS-STARTPTS[pv];"
+          f"[1:a]atrim=0:{seg:.4f},asetpts=PTS-STARTPTS[pa];[2:v]setsar=1,format=yuv420p[mv];"
+          f"[pv][pa][mv][2:a]concat=n=2:v=1:a=1[v][a]")
+    run("ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-framerate", "30", "-i", str(png),
+        "-f", "lavfi", "-i", f"anullsrc=r={sr}:cl=stereo", "-i", str(mp4), "-filter_complex", fc,
+        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-r", "30",
+        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp))
+    tmp.replace(mp4)
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -67,9 +114,11 @@ def producir_pieza(pieza):
     mp4 = ROOT / f"out/{pieza}.mp4"
     run("node", "render.mjs", str(sbp), str(mp4), cwd=ROOT / "render")
     state("set", "editor", "completado", f"Render {pieza}")
-    state("set", "miniaturas", "trabajando", f"Miniatura {pieza}", 50)
+    state("set", "miniaturas", "trabajando", f"Portada y miniatura {pieza}", 50)
+    png, portada_jpg = portada(pieza, meta, sb)
+    anteponer_portada(mp4, png)
     jpg = thumbnail(pieza, meta)
-    state("set", "miniaturas", "completado", f"Miniatura {pieza}")
+    state("set", "miniaturas", "completado", f"Portada {pieza} (primer cuadro del video)")
     state("set", "calidad", "trabajando", f"Control de calidad {pieza}", 50)
     r = run(sys.executable, "pipeline/gate.py", "check", str(mp4), str(sbp), str(metap), check=False)
     if r.returncode != 0:
@@ -84,14 +133,14 @@ def producir_pieza(pieza):
     run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-vf",
         f"fps=1/{step:.2f},scale={'270' if cols == 6 else '480'}:-1,tile={cols}x{-(-n // cols)}", "-frames:v", "1", "-q:v", "4", str(qc_jpg))
     tag = f"p-{pieza}"
-    files = [str(mp4), str(qc_jpg)] + ([str(jpg)] if jpg else [])
+    files = [str(mp4), str(qc_jpg), str(portada_jpg)] + ([str(jpg)] if jpg else [])
     subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag", "-R", REPO], cwd=ROOT, capture_output=True)
     run("gh", "release", "create", tag, *files, "-R", REPO, "--title", f"{pieza} · {meta.get('titulo', '')}"[:120],
         "--notes", f"Pieza lista para publicar. Control de calidad: PASS ({now()}).", "--latest=false")
     base = f"https://github.com/{REPO}/releases/download/{tag}/"
     pub = publicar([mp4] + ([jpg] if jpg else []))
     return {"video_url": pub[mp4.name], "miniatura_url": pub.get(jpg.name) if jpg else None,
-            "archivo": base + mp4.name, "hoja_control": base + qc_jpg.name,
+            "archivo": base + mp4.name, "hoja_control": base + qc_jpg.name, "portada": base + portada_jpg.name,
             "duracion": sb["duracion_total"], "formato": sb.get("formato")}
 
 

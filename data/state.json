@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T20:06:43-03:00",
+ "actualizado": "2026-12-03T21:47:45-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -83,9 +83,9 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Miniatura L003",
+   "tarea": "Portadas automáticas activadas (produce.py)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T17:53:02-03:00",
+   "ultima_actividad": "2026-12-03T21:47:45-03:00",
    "errores": [],
    "pendientes": []
   },

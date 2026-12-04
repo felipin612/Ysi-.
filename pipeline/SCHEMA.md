@@ -3,7 +3,7 @@
 ## Estilo obligatorio (orden de Felipe, 03/12/2026)
 - **Flat motion / vector plano / stickman a color.** Temas: `flat` (día), `stickman` (pastel cálido), `noche` (azul profundo). Rotar (R03).
 - **Nada vacío ni plano:** cada escena tiene un escenario ilustrado (`escenario`), y al menos 1 de cada 2 escenas tiene personaje (`pose`, `objeto`) o íconos (`iconos`). Sin relleno innecesario: máximo 3 íconos por escena.
-- **Gancho de 5 segundos:** la escena 1 es `gancho` (≤ 5,5 s, ≤ 14 palabras): pregunta o dato imposible de ignorar + personaje reaccionando + 1–3 íconos. Su primer cuadro sirve de miniatura.
+- **Gancho de 5 segundos:** la escena 1 es `gancho` (≤ 5,5 s, ≤ 14 palabras): pregunta o dato imposible de ignorar + personaje reaccionando + 1–3 íconos. Además, `meta.miniatura` es OBLIGATORIO: `produce.py` dibuja con él la PORTADA en el formato del video y la pone como primeros 2 cuadros (orden de Felipe 03/12, `research/r004_portadas.md`). Portada = 2–4 palabras enormes con *acento*, etiqueta (año/lugar/cifra), personaje con emoción clara e ícono grande; que se entienda en un vistazo en el feed.
 - **Duración de los largos (orden de Felipe, 03/12/2026):** entre 10:00 y 14:59 (600–899 s; R02 lo controla). Con escenas de ≤ 14 s hacen falta unas 60–90 escenas y ~1.500–2.200 palabras de narración. Llegar con contenido real (más casos, ejemplos, preguntas y escenarios), nunca con relleno ni escenas estiradas. Si un tema no da para 10 minutos con datos verificados, se elige otro o se combinan dos ángulos del mismo tema.
 - **Dinamismo:** no repetir el mismo tipo de escena seguido; un `personaje`, `dialogo` o `escenario` cada 3–4 escenas; preguntas abiertas que se responden más adelante.
 
