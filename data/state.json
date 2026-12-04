@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-04T07:53:42-03:00",
+ "actualizado": "2026-12-04T07:55:12-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 04/12: arreglo P008, tendencias, cortos del 06/12",
-   "progreso": 10,
-   "ultima_actividad": "2026-12-04T07:49:52-03:00",
+   "estado": "completado",
+   "tarea": "Producción 04/12: arreglado el push de videos >100 MB (P009 rehace L003), S008/S009 para el 06/12 (P010), t001 de tendencias, L002 reprogramado tras fallo en Buffer y alerta enviada",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-04T07:55:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "en_espera",
-   "tarea": "Próxima investigación: 04/12 (cada 2–5 días)",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-03T11:24:18-03:00",
+   "estado": "completado",
+   "tarea": "t001 (04/12): gancho en 3 s y re-gancho a mitad de Shorts; 3 ideas nuevas (I039-I041). Próxima: 06-09/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-04T07:54:25-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -90,10 +90,10 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "completado",
-   "tarea": "S006/S007 programados 05/12; enlace de L001 en S001",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-03T15:17:30-03:00",
+   "estado": "con_errores",
+   "tarea": "L002 falló por límite diario; reprogramado 18:00 (reintento 1/2)",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-04T07:54:58-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"

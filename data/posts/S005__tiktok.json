@@ -4,7 +4,7 @@
  "post_id": "6b102bffbfff7be03bea84eb",
  "programado": "2026-12-04T13:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-02T11:32:50-03:00",
  "sha256": "79d30e702744ab81f4fdb69d1b6f35abbce46c39cbde7fc4b98e517bae6229f0",
  "formato": "9:16",
@@ -13,5 +13,7 @@
  "idea": "I020",
  "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
  "duracion": null,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "publicado": "2026-12-04T06:49:30-03:00",
+ "nota": "Buffer lo publicó antes de su horario (12:30/13:00 del 04/12); detectado en el ciclo de producción del 04/12"
 }

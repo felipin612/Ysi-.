@@ -827,6 +827,69 @@
    "creada": "2026-12-04",
    "creada_por": "jarvis (orden de Felipe 04/12)",
    "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I039",
+   "categoria": "H",
+   "titulo_provisional": "¿Por qué en Navidad comemos vitel toné con 30 grados? El origen de la mesa fría argentina",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 8,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 77.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-04",
+   "creada_por": "tendencias (t001)",
+   "nota": "Oportuno: publicar 18-23/12 (búsquedas de 'vitel toné receta' crecieron 4.400 % el 31/12/2025 según El Cronista/Google Trends). Origen piemontés por verificar."
+  },
+  {
+   "id": "I040",
+   "categoria": "H",
+   "titulo_provisional": "¿De dónde salió el aguinaldo? La historia del sueldo extra de diciembre",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-04",
+   "creada_por": "tendencias (t001)",
+   "nota": "Oportuno en diciembre (segunda cuota del SAC). Fechas y normas por verificar en fuentes oficiales."
+  },
+  {
+   "id": "I041",
+   "categoria": "A",
+   "titulo_provisional": "¿Y si dejaras el celular un mes? Lo que dicen los estudios (con un giro)",
+   "serie": "hipoteticos",
+   "puntajes": {
+    "viral": 9,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 8,
+    "facilidad": 7,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 76.0,
+   "estado": "banco",
+   "formato": "largo",
+   "creada": "2026-12-04",
+   "creada_por": "tendencias (t001)",
+   "nota": "Formato hipotético 'día por día' como L003; datos por verificar (estudios controlados, no encuestas)."
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos."
