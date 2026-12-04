@@ -1,0 +1,140 @@
+{
+ "id": "S009",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "campo",
+ "categoria": "H",
+ "idea": "I035",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-04",
+  "notas": "argentina.gob.ar/pais/mate: Ley 26.871 (3/7/2013) declara al mate infusión nacional; Ley 27.117 fija el 30/11 en conmemoración del nacimiento de Andrés Guacurarí y Artigas; según el INYM, yerba presente en más del 90 % de los hogares y 6,4 kg por habitante por año (sin año en la página); Argentina principal productor y exportador mundial. Revista Mercado (27/11/2026, datos INYM): consumo interno 2025 = 266.788.512 kg; exportaciones 2025 = 57.980.911 kg, el mayor registro desde que hay estadísticas; Ley 27.117 sancionada en 2014, Andresito nacido el 30/11/1778. Cifras redondeadas con 'casi'."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "267 millones de *kilos*",
+   "etiqueta": "YERBA · 2025",
+   "pose": "sorpresa",
+   "objeto": "gota",
+   "iconos": [
+    "bandera",
+    "alerta"
+   ],
+   "escenario": "campo",
+   "fuente": "INYM vía Revista Mercado (27/11/2026)",
+   "narracion": "Argentina tomó casi doscientos sesenta y siete millones de kilos de yerba."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más del *90 %*",
+    "de los hogares"
+   ],
+   "pose": "feliz",
+   "objeto": "casa",
+   "escenario": "ciudad",
+   "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
+   "narracion": "Está en más del noventa por ciento de los hogares."
+  },
+  {
+   "tipo": "numero",
+   "valor": 6.4,
+   "decimales": 1,
+   "sufijo": " kg",
+   "etiqueta": "por habitante *por año*",
+   "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
+   "iconos": [
+    "personas",
+    "calendario"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Unos seis coma cuatro kilos por persona cada año."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Oficial *por ley*?",
+   "pose": "piensa",
+   "iconos": [
+    "balanza"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Pero hay algo que pocos saben: el mate es oficial por ley."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "El mate en la ley",
+   "hitos": [
+    {
+     "fecha": "2013",
+     "texto": "Ley 26.871: infusión nacional"
+    },
+    {
+     "fecha": "2014",
+     "texto": "Ley 27.117: Día del Mate"
+    },
+    {
+     "fecha": "2015",
+     "texto": "Primer Día Nacional del Mate"
+    }
+   ],
+   "fuente": "argentina.gob.ar/pais/mate (datos del INYM) · Revista Mercado (27/11/2026)",
+   "escenario": "abstracto",
+   "narracion": "En dos mil trece, una ley lo declaró infusión nacional."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "30 de noviembre",
+    "*Día del Mate*"
+   ],
+   "pose": "feliz",
+   "objeto": "calendario",
+   "escenario": "campo",
+   "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
+   "narracion": "Y desde dos mil quince tiene su día: el treinta de noviembre."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "globo": "Andresito, *1778*",
+   "objeto": "bandera",
+   "ropa": 4,
+   "escenario": "antiguo",
+   "fuente": "Revista Mercado (27/11/2026) · argentina.gob.ar/pais/mate (datos del INYM)",
+   "narracion": "Ese día nació el caudillo Andresito Guacurarí."
+  },
+  {
+   "tipo": "numero",
+   "valor": 58,
+   "sufijo": " millones kg",
+   "etiqueta": "exportados en 2025: *récord*",
+   "fuente": "INYM vía Revista Mercado (27/11/2026)",
+   "iconos": [
+    "globo",
+    "trofeo"
+   ],
+   "escenario": "campo",
+   "narracion": "Y exportó un récord: casi cincuenta y ocho millones de kilos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Principal productor",
+    "y *exportador* mundial"
+   ],
+   "pose": "explica",
+   "objeto": "trofeo",
+   "escenario": "campo",
+   "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
+   "narracion": "Argentina es el principal productor y exportador de yerba del mundo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuántos *mates* hoy?",
+   "narracion": "¿Y tú, cuántos mates llevas hoy? Te leo en los comentarios."
+  }
+ ]
+}

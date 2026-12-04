@@ -83,7 +83,8 @@
    ],
    "piezas": [
     "L002",
-    "S004"
+    "S004",
+    "S008"
    ]
   },
   {
@@ -755,11 +756,14 @@
     "serie": 8
    },
    "puntaje_total": 75.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-04",
    "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion.",
+   "piezas": [
+    "S009"
+   ]
   },
   {
    "id": "I036",

@@ -1,0 +1,36 @@
+{
+ "id": "S009",
+ "idea": "I035",
+ "categoria": "H",
+ "titulo": "267 millones de kilos de yerba: el mate en números",
+ "descripcion": "En 2025 Argentina consumió casi 267 millones de kilos de yerba mate y exportó un récord de casi 58 millones. Está en más del 90 % de los hogares, es infusión nacional por ley desde 2013 y cada 30 de noviembre tiene su día.\n\nFuentes:\n- Argentina.gob.ar, \"El mate\" (datos del Instituto Nacional de la Yerba Mate, INYM). https://www.argentina.gob.ar/pais/mate\n- Revista Mercado (27/11/2026). Día Nacional del Mate: exportaciones récord… (datos del INYM). https://mercado.com.ar/agenda/dia-nacional-del-mate-exportaciones-record-mitos-revisados-y-un-desafio-de-degustacion\n- Ley 26.871 (2013) y Ley 27.117 (2014).\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #mate #argentina #curiosidades",
+ "etiquetas": [
+  "mate",
+  "yerba mate",
+  "Argentina",
+  "Día del Mate",
+  "datos argentinos",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "267 millones de kilos de yerba en un año 🧉 ¿Sabías que el mate es oficial por ley? ¿Cuántos llevas hoy? #mate #argentina #curiosidades #datos #aprendeentiktok",
+ "miniatura": {
+  "texto": "267 millones de *kilos*",
+  "etiqueta": "YERBA · 2025",
+  "pose": "sorpresa",
+  "objeto_grande": "gota",
+  "iconos": [
+   "bandera"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "Argentina tomó casi doscientos sesenta y siete millones de kilos de yerba.",
+  "alternativas": [
+   "El mate es oficial por ley. Y casi nadie lo sabe.",
+   "Nueve de cada diez casas tienen esto en la cocina."
+  ],
+  "tipo": "cifra enorme"
+ },
+ "demo": false
+}

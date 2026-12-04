@@ -1,0 +1,37 @@
+{
+ "id": "S008",
+ "idea": "I030",
+ "categoria": "C",
+ "largo_relacionado": "L002",
+ "titulo": "Pidió tocar una serpiente 15 veces: la mujer que no siente miedo",
+ "descripcion": "S.M. tiene destruidas sus dos amígdalas. En una tienda de mascotas sostuvo una serpiente más de tres minutos y pidió quince veces tocar una más grande; en una casa embrujada caminó delante de todos. Parece un superpoder… hasta que ves lo que le costó. Video completo en el canal: ¿Y si no pudieras sentir miedo?\n\nFuentes:\n- Feinstein, J. S., Adolphs, R., Damasio, A. y Tranel, D. (2011). The human amygdala and the induction and experience of fear. Current Biology 21(1), 34-38. https://pmc.ncbi.nlm.nih.gov/articles/PMC3030206\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #psicología #cerebro #miedo",
+ "etiquetas": [
+  "paciente S.M.",
+  "amígdala",
+  "miedo",
+  "cerebro",
+  "psicología",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Pidió tocar una serpiente 15 veces 🐍 y su miedo nunca pasó de 2/10. ¿Superpoder o peligro? Video completo en YouTube: ¿Y SI...? #psicologia #cerebro #miedo #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "Cero *miedo*",
+  "etiqueta": "15 veces",
+  "pose": "sorpresa",
+  "objeto_grande": "alerta",
+  "iconos": [
+   "ojo"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Pidió quince veces tocar una serpiente más grande.",
+  "alternativas": [
+   "Su miedo, de cero a diez, nunca pasó de dos.",
+   "Esta mujer no siente miedo. Y eso casi la mata."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

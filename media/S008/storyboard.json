@@ -1,0 +1,142 @@
+{
+ "id": "S008",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "ciudad",
+ "categoria": "C",
+ "idea": "I030",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-04",
+  "notas": "Todos los datos salen de L002 (verificado el 02/12 con el texto completo de Feinstein et al. 2011, PMC3030206): tienda de mascotas, >3 min con la serpiente, 15 pedidos de tocar una más grande, miedo ≤ 2/10, casa embrujada Waverly Hills (encabezó al grupo), diario de 3 meses con miedo promedio 0 %, amenazas con cuchillo y arma de fuego, dificultad para detectar amenazas y aprender a evitar el peligro. Ángulo distinto de S006 (que contó el giro del CO2)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "15 veces *la serpiente*",
+   "etiqueta": "SIN MIEDO",
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "iconos": [
+    "ojo",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Pidió quince veces tocar una serpiente más grande.",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Me llaman *S.M.*",
+   "objeto": "cerebro",
+   "ropa": 3,
+   "escenario": "ciudad",
+   "narracion": "Se llama S.M. Al final verás por qué es peligroso."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sus dos amígdalas",
+    "*destruidas*"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "Una enfermedad rara destruyó sus dos amígdalas."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "prefijo": "+",
+   "sufijo": " min",
+   "etiqueta": "con una *serpiente* en las manos",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "interior",
+   "narracion": "Sostuvo una serpiente durante más de tres minutos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 2,
+   "sufijo": "/10",
+   "etiqueta": "su miedo *máximo*",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "iconos": [
+    "check"
+   ],
+   "escenario": "interior",
+   "narracion": "Su miedo, de cero a diez, nunca pasó de dos."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Casa embrujada",
+   "iconos": [
+    "luna",
+    "alerta"
+   ],
+   "modo_iconos": "flotar",
+   "escenario": "antiguo",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "En una casa embrujada, caminó delante de todo el grupo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 0,
+   "sufijo": " %",
+   "etiqueta": "miedo promedio en *3 meses* de diario",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "iconos": [
+    "calendario",
+    "libro"
+   ],
+   "escenario": "interior",
+   "narracion": "Tres meses anotando sus emociones: miedo promedio, cero por ciento."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Un *superpoder*?",
+   "pose": "piensa",
+   "iconos": [
+    "estrella"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Suena a superpoder? Espera."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Amenazada con",
+    "*cuchillo y arma*"
+   ],
+   "pose": "triste",
+   "objeto": "alerta",
+   "escenario": "ciudad",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "La amenazaron con un cuchillo y con un arma de fuego."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "No ve venir",
+    "el *peligro*"
+   ],
+   "pose": "piensa",
+   "objeto": "ojo",
+   "escenario": "ciudad",
+   "fuente": "Feinstein, Adolphs, Damasio y Tranel (2011), Current Biology 21(1):34-38",
+   "narracion": "Le cuesta ver venir el peligro y aprender a evitarlo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "El miedo *te cuida*",
+   "narracion": "El miedo te cuida. La historia completa está en el canal."
+  }
+ ]
+}
