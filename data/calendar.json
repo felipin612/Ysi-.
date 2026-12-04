@@ -140,7 +140,10 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "L003 ¿Y si dejaras de dormir? (I005, hipotéticos, tema noche). Pedido subido el 03/12 (>= 48 h antes). 04/12: P008 falló por peso (153 MB > 100 MB); se vuelve a producir como P009 con voz Charon."
+   "nota": "L003 ¿Y si dejaras de dormir? (I005, hipotéticos, tema noche). Pedido subido el 03/12 (>= 48 h antes). 04/12: P008 falló por peso (153 MB > 100 MB); se vuelve a producir como P009 con voz Charon. | 04/12 15:17: P009 listo, hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, lunes 18:00).",
+   "buffer": {
+    "youtube": "6b1303a488def3dc6eb9cb12"
+   }
   },
   {
    "fecha": "2026-12-09",

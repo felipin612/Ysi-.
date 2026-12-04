@@ -21,3 +21,7 @@
 {"t": "2026-12-04T14:59:37-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S009 (primer cuadro del video)"]}
 {"t": "2026-12-04T14:59:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S009", "50"]}
 {"t": "2026-12-04T14:59:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "S009: GATE FAIL", "100", "S009 no pasó el control (ver data/qc/S009.json)"]}
+{"t": "2026-12-04T15:17:22-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 04/12 tarde: S009 falló R04 (sonoridad); produce.py masteriza audio a -15 LUFS; P010 reenviado (intento 2/2)", "100"]}
+{"t": "2026-12-04T15:17:22-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "L003 programado lun 07/12 18:00; S002 con enlace a L001; L002 sale hoy 18:00 (reintento 1/2 tras límite diario)", "100"]}
+{"t": "2026-12-04T15:17:22-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["en_espera", "S003 hoy 21:00; S006/S007 programados 05/12", "100"]}
+{"t": "2026-12-04T15:17:22-03:00", "trabajador": "instagram", "accion": "set", "datos": ["en_espera", "S003 hoy 19:30; S006/S007 programados 05/12", "100"]}
