@@ -25,7 +25,78 @@
    ],
    "escenario": "campo",
    "fuente": "INYM vía Revista Mercado (27/11/2026)",
-   "narracion": "Argentina tomó casi doscientos sesenta y siete millones de kilos de yerba."
+   "narracion": "Argentina tomó casi doscientos sesenta y siete millones de kilos de yerba.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Argentina",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "tomó",
+     "t0": 0.429,
+     "t1": 0.768
+    },
+    {
+     "w": "casi",
+     "t0": 0.768,
+     "t1": 0.875
+    },
+    {
+     "w": "doscientos",
+     "t0": 0.875,
+     "t1": 1.129
+    },
+    {
+     "w": "sesenta",
+     "t0": 1.129,
+     "t1": 1.384
+    },
+    {
+     "w": "y",
+     "t0": 1.384,
+     "t1": 1.638
+    },
+    {
+     "w": "siete",
+     "t0": 1.638,
+     "t1": 1.893
+    },
+    {
+     "w": "millones",
+     "t0": 1.893,
+     "t1": 2.179
+    },
+    {
+     "w": "de",
+     "t0": 2.179,
+     "t1": 2.375
+    },
+    {
+     "w": "kilos",
+     "t0": 2.375,
+     "t1": 2.554
+    },
+    {
+     "w": "de",
+     "t0": 2.554,
+     "t1": 2.714
+    },
+    {
+     "w": "yerba.",
+     "t0": 2.714,
+     "t1": 3.018
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "argentina tomo casi doscientos sesenta y siete millones de kilos de hierba"
+   },
+   "audio": "media/S009/voz/s01.wav",
+   "dur": 3.63
   },
   {
    "tipo": "texto",
@@ -37,7 +108,68 @@
    "objeto": "casa",
    "escenario": "ciudad",
    "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
-   "narracion": "Está en más del noventa por ciento de los hogares."
+   "narracion": "Está en más del noventa por ciento de los hogares.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Está",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "en",
+     "t0": 0.393,
+     "t1": 0.536
+    },
+    {
+     "w": "más",
+     "t0": 0.536,
+     "t1": 0.732
+    },
+    {
+     "w": "del",
+     "t0": 0.732,
+     "t1": 0.946
+    },
+    {
+     "w": "noventa",
+     "t0": 0.946,
+     "t1": 1.304
+    },
+    {
+     "w": "por",
+     "t0": 1.304,
+     "t1": 1.509
+    },
+    {
+     "w": "ciento",
+     "t0": 1.509,
+     "t1": 1.714
+    },
+    {
+     "w": "de",
+     "t0": 1.714,
+     "t1": 2.054
+    },
+    {
+     "w": "los",
+     "t0": 2.054,
+     "t1": 2.161
+    },
+    {
+     "w": "hogares.",
+     "t0": 2.161,
+     "t1": 2.607
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "esta en mas del noventa por ciento de los hogares"
+   },
+   "audio": "media/S009/voz/s02.wav",
+   "dur": 3.23
   },
   {
    "tipo": "numero",
@@ -51,7 +183,63 @@
     "calendario"
    ],
    "escenario": "ciudad",
-   "narracion": "Unos seis coma cuatro kilos por persona cada año."
+   "narracion": "Unos seis coma cuatro kilos por persona cada año.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Unos",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "seis",
+     "t0": 0.214,
+     "t1": 0.446
+    },
+    {
+     "w": "coma",
+     "t0": 0.446,
+     "t1": 0.446
+    },
+    {
+     "w": "cuatro",
+     "t0": 0.446,
+     "t1": 0.946
+    },
+    {
+     "w": "kilos",
+     "t0": 0.946,
+     "t1": 1.196
+    },
+    {
+     "w": "por",
+     "t0": 1.196,
+     "t1": 1.446
+    },
+    {
+     "w": "persona",
+     "t0": 1.446,
+     "t1": 1.821
+    },
+    {
+     "w": "cada",
+     "t0": 1.821,
+     "t1": 2.0
+    },
+    {
+     "w": "año.",
+     "t0": 2.0,
+     "t1": 2.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 2,
+    "oido": "unos seis cuatro kilos por persona cada ano"
+   },
+   "audio": "media/S009/voz/s03.wav",
+   "dur": 2.9
   },
   {
    "tipo": "pregunta",
@@ -61,7 +249,78 @@
     "balanza"
    ],
    "escenario": "ciudad",
-   "narracion": "Pero hay algo que pocos saben: el mate es oficial por ley."
+   "narracion": "Pero hay algo que pocos saben: el mate es oficial por ley.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "hay",
+     "t0": 0.196,
+     "t1": 0.429
+    },
+    {
+     "w": "algo",
+     "t0": 0.429,
+     "t1": 0.643
+    },
+    {
+     "w": "que",
+     "t0": 0.643,
+     "t1": 0.768
+    },
+    {
+     "w": "pocos",
+     "t0": 0.768,
+     "t1": 1.071
+    },
+    {
+     "w": "saben:",
+     "t0": 1.071,
+     "t1": 1.268
+    },
+    {
+     "w": "el",
+     "t0": 1.554,
+     "t1": 1.696
+    },
+    {
+     "w": "mate",
+     "t0": 1.696,
+     "t1": 1.911
+    },
+    {
+     "w": "es",
+     "t0": 1.911,
+     "t1": 2.054
+    },
+    {
+     "w": "oficial",
+     "t0": 2.054,
+     "t1": 2.446
+    },
+    {
+     "w": "por",
+     "t0": 2.446,
+     "t1": 2.679
+    },
+    {
+     "w": "ley.",
+     "t0": 2.679,
+     "t1": 2.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero hay algo que pocos saben el mate es oficial por ley"
+   },
+   "audio": "media/S009/voz/s04.wav",
+   "dur": 3.45
   },
   {
    "tipo": "linea_tiempo",
@@ -82,7 +341,68 @@
    ],
    "fuente": "argentina.gob.ar/pais/mate (datos del INYM) · Revista Mercado (27/11/2026)",
    "escenario": "abstracto",
-   "narracion": "En dos mil trece, una ley lo declaró infusión nacional."
+   "narracion": "En dos mil trece, una ley lo declaró infusión nacional.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "dos",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "mil",
+     "t0": 0.375,
+     "t1": 0.571
+    },
+    {
+     "w": "trece,",
+     "t0": 0.571,
+     "t1": 0.768
+    },
+    {
+     "w": "una",
+     "t0": 1.161,
+     "t1": 1.375
+    },
+    {
+     "w": "ley",
+     "t0": 1.375,
+     "t1": 1.536
+    },
+    {
+     "w": "lo",
+     "t0": 1.536,
+     "t1": 1.679
+    },
+    {
+     "w": "declaró",
+     "t0": 1.679,
+     "t1": 2.036
+    },
+    {
+     "w": "infusión",
+     "t0": 2.036,
+     "t1": 2.5
+    },
+    {
+     "w": "nacional.",
+     "t0": 2.5,
+     "t1": 2.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil trece una ley lo declaro infusion nacional"
+   },
+   "audio": "media/S009/voz/s05.wav",
+   "dur": 5.0
   },
   {
    "tipo": "texto",
@@ -94,7 +414,78 @@
    "objeto": "calendario",
    "escenario": "campo",
    "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
-   "narracion": "Y desde dos mil quince tiene su día: el treinta de noviembre."
+   "narracion": "Y desde dos mil quince tiene su día: el treinta de noviembre.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "desde",
+     "t0": 0.143,
+     "t1": 0.286
+    },
+    {
+     "w": "dos",
+     "t0": 0.286,
+     "t1": 0.411
+    },
+    {
+     "w": "mil",
+     "t0": 0.411,
+     "t1": 0.536
+    },
+    {
+     "w": "quince",
+     "t0": 0.536,
+     "t1": 0.661
+    },
+    {
+     "w": "tiene",
+     "t0": 0.661,
+     "t1": 1.107
+    },
+    {
+     "w": "su",
+     "t0": 1.107,
+     "t1": 1.25
+    },
+    {
+     "w": "día:",
+     "t0": 1.25,
+     "t1": 1.446
+    },
+    {
+     "w": "el",
+     "t0": 1.446,
+     "t1": 1.643
+    },
+    {
+     "w": "treinta",
+     "t0": 1.643,
+     "t1": 1.857
+    },
+    {
+     "w": "de",
+     "t0": 1.857,
+     "t1": 2.018
+    },
+    {
+     "w": "noviembre.",
+     "t0": 2.018,
+     "t1": 2.393
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y desde dos mil quince tiene su dia es treinta de noviembre"
+   },
+   "audio": "media/S009/voz/s06.wav",
+   "dur": 3.0
   },
   {
    "tipo": "personaje",
@@ -104,7 +495,53 @@
    "ropa": 4,
    "escenario": "antiguo",
    "fuente": "Revista Mercado (27/11/2026) · argentina.gob.ar/pais/mate (datos del INYM)",
-   "narracion": "Ese día nació el caudillo Andresito Guacurarí."
+   "narracion": "Ese día nació el caudillo Andresito Guacurarí.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "día",
+     "t0": 0.268,
+     "t1": 0.446
+    },
+    {
+     "w": "nació",
+     "t0": 0.446,
+     "t1": 0.75
+    },
+    {
+     "w": "el",
+     "t0": 0.75,
+     "t1": 0.839
+    },
+    {
+     "w": "caudillo",
+     "t0": 0.839,
+     "t1": 1.179
+    },
+    {
+     "w": "Andresito",
+     "t0": 1.179,
+     "t1": 1.679
+    },
+    {
+     "w": "Guacurarí.",
+     "t0": 1.679,
+     "t1": 2.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 4,
+    "oido": "ese dia nacio el caudillo andresito wakurari"
+   },
+   "audio": "media/S009/voz/s07.wav",
+   "dur": 2.82
   },
   {
    "tipo": "numero",
@@ -117,7 +554,73 @@
     "trofeo"
    ],
    "escenario": "campo",
-   "narracion": "Y exportó un récord: casi cincuenta y ocho millones de kilos."
+   "narracion": "Y exportó un récord: casi cincuenta y ocho millones de kilos.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "exportó",
+     "t0": 0.196,
+     "t1": 0.661
+    },
+    {
+     "w": "un",
+     "t0": 0.661,
+     "t1": 0.732
+    },
+    {
+     "w": "récord:",
+     "t0": 0.732,
+     "t1": 0.982
+    },
+    {
+     "w": "casi",
+     "t0": 0.982,
+     "t1": 1.321
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.321,
+     "t1": 1.679
+    },
+    {
+     "w": "y",
+     "t0": 1.679,
+     "t1": 2.107
+    },
+    {
+     "w": "ocho",
+     "t0": 2.107,
+     "t1": 2.25
+    },
+    {
+     "w": "millones",
+     "t0": 2.25,
+     "t1": 2.518
+    },
+    {
+     "w": "de",
+     "t0": 2.518,
+     "t1": 2.679
+    },
+    {
+     "w": "kilos.",
+     "t0": 2.679,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y exporto un record casi cincuenta y ocho millones de kilos"
+   },
+   "audio": "media/S009/voz/s08.wav",
+   "dur": 3.47
   },
   {
    "tipo": "texto",
@@ -129,12 +632,146 @@
    "objeto": "trofeo",
    "escenario": "campo",
    "fuente": "argentina.gob.ar/pais/mate (datos del INYM)",
-   "narracion": "Argentina es el principal productor y exportador de yerba del mundo."
+   "narracion": "Argentina es el principal productor y exportador de yerba del mundo.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Argentina",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "es",
+     "t0": 0.393,
+     "t1": 0.696
+    },
+    {
+     "w": "el",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "principal",
+     "t0": 0.804,
+     "t1": 1.143
+    },
+    {
+     "w": "productor",
+     "t0": 1.143,
+     "t1": 1.696
+    },
+    {
+     "w": "y",
+     "t0": 1.696,
+     "t1": 1.786
+    },
+    {
+     "w": "exportador",
+     "t0": 1.786,
+     "t1": 2.286
+    },
+    {
+     "w": "de",
+     "t0": 2.286,
+     "t1": 2.429
+    },
+    {
+     "w": "yerba",
+     "t0": 2.429,
+     "t1": 2.696
+    },
+    {
+     "w": "del",
+     "t0": 2.696,
+     "t1": 2.839
+    },
+    {
+     "w": "mundo.",
+     "t0": 2.839,
+     "t1": 3.071
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "argentina es el principal productor y exportador de hierba del mundo"
+   },
+   "audio": "media/S009/voz/s09.wav",
+   "dur": 3.69
   },
   {
    "tipo": "cierre",
    "texto": "¿Cuántos *mates* hoy?",
-   "narracion": "¿Y tú, cuántos mates llevas hoy? Te leo en los comentarios."
+   "narracion": "¿Y tú, cuántos mates llevas hoy? Te leo en los comentarios.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "tú,",
+     "t0": 0.179,
+     "t1": 0.357
+    },
+    {
+     "w": "cuántos",
+     "t0": 0.589,
+     "t1": 0.893
+    },
+    {
+     "w": "mates",
+     "t0": 0.893,
+     "t1": 1.089
+    },
+    {
+     "w": "llevas",
+     "t0": 1.089,
+     "t1": 1.446
+    },
+    {
+     "w": "hoy?",
+     "t0": 1.446,
+     "t1": 1.625
+    },
+    {
+     "w": "Te",
+     "t0": 1.857,
+     "t1": 1.946
+    },
+    {
+     "w": "leo",
+     "t0": 1.946,
+     "t1": 2.179
+    },
+    {
+     "w": "en",
+     "t0": 2.179,
+     "t1": 2.232
+    },
+    {
+     "w": "los",
+     "t0": 2.232,
+     "t1": 2.321
+    },
+    {
+     "w": "comentarios.",
+     "t0": 2.321,
+     "t1": 2.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y tu cuantos mates llevas hoy te leo en los comentarios"
+   },
+   "audio": "media/S009/voz/s10.wav",
+   "dur": 3.34
   }
- ]
+ ],
+ "duracion_total": 34.53,
+ "musica": "musica/pad_ambar.wav"
 }

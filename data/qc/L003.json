@@ -144,8 +144,8 @@
  {
   "id": "L003",
   "video": "/home/runner/work/Ysi-./Ysi-./out/L003.mp4",
-  "sha256": "3d47817713696f0d10759d05c969b9b7a15b861234dc1a28557f3eab67d52f83",
-  "fecha": "2026-12-04T11:13:11-03:00",
+  "sha256": "250a414faf52255b112cb9df576c403bff2df17ec7cdb264625ff086be5a6e59",
+  "fecha": "2026-12-04T14:44:55-03:00",
   "resultado": "PASS",
   "reglas": [
    {
@@ -206,7 +206,7 @@
    {
     "regla": "R12",
     "ok": true,
-    "detalle": "3d47817713696f0d"
+    "detalle": "250a414faf52255b"
    }
   ],
   "duracion": 715.09,
