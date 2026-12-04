@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T07:55:12-03:00",
+ "actualizado": "2026-12-04T11:13:11-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Voces nuevas: clon A fiel + grave/aguda/mujer/hombre (muestras V003 enviadas a Felipe)",
+   "tarea": "Narración L003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T20:06:43-03:00",
+   "ultima_actividad": "2026-12-04T10:34:17-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -77,15 +77,15 @@
    "estado": "completado",
    "tarea": "Render L003",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T17:52:57-03:00",
+   "ultima_actividad": "2026-12-04T11:00:36-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portadas automáticas activadas (produce.py)",
+   "tarea": "Portada L003 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T21:47:45-03:00",
+   "ultima_actividad": "2026-12-04T11:11:24-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -135,7 +135,7 @@
    "estado": "completado",
    "tarea": "L003: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-03T17:55:07-03:00",
+   "ultima_actividad": "2026-12-04T11:13:11-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

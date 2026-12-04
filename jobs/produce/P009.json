@@ -3,9 +3,23 @@
  "piezas": [
   "L003"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-04T07:55:00-03:00",
  "creado_por": "director",
- "nota": "Pedido nuevo para L003 (lunes 07/12 18:00) tras arreglar la causa de P008: el MP4 pesaba 153 MB y GitHub rechaza archivos > 100 MB en el push a 'publicar'. produce.py ahora recodifica a ≤ 95 MB (2 pasadas) y protege los archivos de piezas con posts programados. Storyboard sin cambios (verificado 03/12); la voz sale con el narrador vigente (Charon, orden del 04/12). P008 quedó en fallo con sus 2 intentos agotados."
+ "nota": "Pedido nuevo para L003 (lunes 07/12 18:00) tras arreglar la causa de P008: el MP4 pesaba 153 MB y GitHub rechaza archivos > 100 MB en el push a 'publicar'. produce.py ahora recodifica a ≤ 95 MB (2 pasadas) y protege los archivos de piezas con posts programados. Storyboard sin cambios (verificado 03/12); la voz sale con el narrador vigente (Charon, orden del 04/12). P008 quedó en fallo con sus 2 intentos agotados.",
+ "inicio": "2026-12-04T07:53:06-03:00",
+ "resultados": {
+  "L003": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L003.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L003_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L003/L003.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L003/L003_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L003/L003_portada.jpg",
+   "duracion": 714.86,
+   "formato": "16:9",
+   "segundos": 12059
+  }
+ },
+ "fin": "2026-12-04T11:14:05-03:00"
 }

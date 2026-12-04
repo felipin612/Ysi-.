@@ -1,10 +1,10 @@
 {"t": "2026-12-04T07:49:52-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 04/12: arreglo P008, tendencias, cortos del 06/12", "10"]}
 {"t": "2026-12-04T07:50:23-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "produce.py: tope de 95 MB por video y limpieza segura de la rama publicar", "100"]}
-{"t": "2026-12-04T07:53:38-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "06/12: I035 (mate, cat. H) para S009 y I030 (tráiler L002) para S008; banco con 33 ideas disponibles", "100"]}
-{"t": "2026-12-04T07:53:38-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S008 y S009 escritos (3 ganchos en meta, bucle abierto y cierre en bucle)", "100"]}
-{"t": "2026-12-04T07:53:38-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S009: argentina.gob.ar (INYM, leyes 26.871/27.117) y Revista Mercado 27/11/2026; S008: datos de L002 (Feinstein 2011)", "100"]}
-{"t": "2026-12-04T07:53:38-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: S009 flat, S008 stickman (S007 noche); L003 noche", "100"]}
-{"t": "2026-12-04T07:53:42-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "06/12: I035 (mate, cat. H) para S009 y I030 (tráiler L002) para S008; banco con 34 ideas disponibles", "100"]}
-{"t": "2026-12-04T07:54:25-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t001 (04/12): gancho en 3 s y re-gancho a mitad de Shorts; 3 ideas nuevas (I039-I041). Próxima: 06-09/12", "100"]}
-{"t": "2026-12-04T07:54:58-03:00", "trabajador": "youtube", "accion": "set", "datos": ["con_errores", "L002 falló por límite diario; reprogramado 18:00 (reintento 1/2)", "50"]}
-{"t": "2026-12-04T07:55:12-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 04/12: arreglado el push de videos >100 MB (P009 rehace L003), S008/S009 para el 06/12 (P010), t001 de tendencias, L002 reprogramado tras fallo en Buffer y alerta enviada", "100"]}
+{"t": "2026-12-04T07:53:06-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L003", "10"]}
+{"t": "2026-12-04T10:34:17-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L003"]}
+{"t": "2026-12-04T10:34:23-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L003 (715s)", "40"]}
+{"t": "2026-12-04T11:00:36-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L003"]}
+{"t": "2026-12-04T11:00:37-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L003", "50"]}
+{"t": "2026-12-04T11:11:24-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L003 (primer cuadro del video)"]}
+{"t": "2026-12-04T11:11:24-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L003", "50"]}
+{"t": "2026-12-04T11:13:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L003: GATE PASS"]}
