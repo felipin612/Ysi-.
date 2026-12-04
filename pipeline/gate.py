@@ -76,8 +76,10 @@ def check(video, sb_path, meta_path):
     want = (1080, 1920) if vertical else (1920, 1080)
     ok("R01", (p["w"], p["h"]) == want and abs(p["fps"] - 30) < 0.01 and p["vcodec"] == "h264" and p["acodec"] == "aac",
        f"{p['w']}x{p['h']} {p['fps']:.2f}fps {p['vcodec']}/{p['acodec']}")
-    lo, hi = (20, 59.5) if vertical else (600, 899)  # largos 10:00-14:59 (orden de Felipe 03/12)
-    ok("R02", lo <= p["dur"] <= hi, f"{p['dur']:.1f}s (permitido {lo}-{hi})")
+    explicativo = sb.get("tipo_largo") == "explicativo"
+    # Largos 10:00-14:59 (orden de Felipe 03/12). Explicativos: 13:00 en adelante (orden 04/12), tope 20:00 por el límite de 300 min de Actions.
+    lo, hi = (20, 59.5) if vertical else ((780, 1200) if explicativo else (600, 899))
+    ok("R02", lo <= p["dur"] <= hi, f"{p['dur']:.1f}s (permitido {lo}-{hi}{', explicativo' if explicativo else ''})")
 
     if not vertical:
         prev = sorted((ROOT / "data/posts").glob("*.json"))

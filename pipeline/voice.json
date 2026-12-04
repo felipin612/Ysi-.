@@ -2,11 +2,11 @@
  "nombre": "clon-a-fiel",
  "motor": "chatterbox-multilingual",
  "idioma": "es",
- "referencia": "brand/voces/clon_a.wav",
- "exaggeration": 0.6,
+ "referencia": "brand/voces/gemini_charon.wav",
+ "exaggeration": 0.5,
  "cfg_weight": 0.3,
  "temperature": 0.8,
- "notas": "Orden de Felipe (03/12, correo): a partir de ahora TODOS los videos usan el CLON A FIEL (referencia brand/voces/clon_a.wav, exaggeration 0.6, cfg_weight 0.3), voz fluida sin pausas ni tartamudeos (tts.py regenera toda frase con muletillas, repeticiones o pausas largas). Las demás voces (grave, aguda, mujer, hombre) salen del mismo estilo. Ganchos de Shorts: exaggeration 0.65. Historia/misterio: 0.5. Reemplaza la voz A por defecto (02/12). Las voces Piper anteriores quedan como mujer_sharvard/hombre_sharvard, sin uso. ACTUALIZACIÓN 03/12 (correo de Felipe): NO usar las voces grave, aguda ni mujer (suenan robóticas); quedan con estado 'prohibida' y tts.py las reemplaza por el narrador. Voces permitidas: narrador (clon A fiel) y hombre (clon B fiel).",
+ "notas": "ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (referencias muy cortas: calidad por verificar). ACHIRD: el archivo que llegó está dañado (11 KB), sin uso hasta que Felipe lo reenvíe. Siguen PROHIBIDAS grave, aguda y mujer (voces procesadas, 03/12). El clon A (brand/voces/clon_a.wav) queda como perfil 'clon_a' (aprobada, ya no es la voz por defecto). 'hombre' = clon B. Reemplaza la orden del 03/12 (clon A por defecto). Pendiente: prueba de oído de Charon en Chatterbox (workflow voz_prueba) y ajustar exaggeration según resultado.",
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
@@ -14,7 +14,7 @@
  "verificador": "small",
  "perfiles": {
   "narrador": {
-   "descripcion": "Voz principal del canal: CLON A FIEL (orden de Felipe 03/12)."
+   "descripcion": "Voz principal explicativa: CHARON (orden de Felipe 04/12). Hereda la referencia gemini_charon.wav."
   },
   "grave": {
    "descripcion": "(PROHIBIDA por orden de Felipe 03/12: suena robótica) Clon A fiel más grave: personajes mayores, villanos, tono solemne.",
@@ -45,7 +45,10 @@
    "cfg_weight": 0.3
   },
   "clon_a": {
-   "descripcion": "Alias del narrador (clon A fiel). Aprobado por Felipe el 03/12.",
+   "descripcion": "Clon A fiel (voz por defecto hasta el 03/12). Disponible como voz secundaria.",
+   "referencia": "brand/voces/clon_a.wav",
+   "exaggeration": 0.6,
+   "cfg_weight": 0.3,
    "estado": "aprobada"
   },
   "clon_b": {
@@ -68,6 +71,66 @@
    "exaggeration": 0.55,
    "cfg_weight": 0.5,
    "credito": true
+  },
+  "charon": {
+   "descripcion": "Alias del narrador (Charon).",
+   "estado": "aprobada"
+  },
+  "gemini_sulafat": {
+   "descripcion": "Voz femenina enviada por Felipe el 04/12 (sulafat). Referencia de 9-12 s.",
+   "referencia": "brand/voces/gemini_sulafat.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "gemini_achernar": {
+   "descripcion": "Voz femenina enviada por Felipe el 04/12 (achernar). Referencia de 9-12 s.",
+   "referencia": "brand/voces/gemini_achernar.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "gemini_vindemiatrix": {
+   "descripcion": "Voz femenina enviada por Felipe el 04/12 (vindemiatrix). Referencia de 9-12 s.",
+   "referencia": "brand/voces/gemini_vindemiatrix.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "gemini_gacrux": {
+   "descripcion": "Voz femenina enviada por Felipe el 04/12 (gacrux). Referencia de 9-12 s.",
+   "referencia": "brand/voces/gemini_gacrux.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "gemini_despina": {
+   "descripcion": "Voz femenina enviada por Felipe el 04/12 (despina). Referencia de 9-12 s.",
+   "referencia": "brand/voces/gemini_despina.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "aprobada"
+  },
+  "gemini_orus": {
+   "descripcion": "Voz masculina enviada por Felipe el 04/12 (orus). Referencia de solo 2-3 s: calidad por verificar.",
+   "referencia": "brand/voces/gemini_orus.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "por_probar"
+  },
+  "gemini_algieba": {
+   "descripcion": "Voz masculina enviada por Felipe el 04/12 (algieba). Referencia de solo 2-3 s: calidad por verificar.",
+   "referencia": "brand/voces/gemini_algieba.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "por_probar"
+  },
+  "gemini_fenrir": {
+   "descripcion": "Voz masculina enviada por Felipe el 04/12 (fenrir). Referencia de solo 2-3 s: calidad por verificar.",
+   "referencia": "brand/voces/gemini_fenrir.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "estado": "por_probar"
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."

@@ -1,0 +1,88 @@
+{
+ "id": "V004",
+ "pedido": "Correo de Felipe 04/12/2026: voces nuevas (Charon = narrador principal). Muestras con Chatterbox clonando las referencias que envió.",
+ "texto": "¿Y si mañana todos fuéramos millonarios? Parece un sueño. Pero la historia nos muestra que, cuando el dinero se multiplica sin que crezcan las cosas, los precios despiertan.",
+ "presets": [
+  {
+   "nombre": "narrador_charon",
+   "descripcion": "Charon (nueva voz principal)",
+   "voz": {
+    "referencia": "brand/voces/gemini_charon.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_sulafat",
+   "descripcion": "sulafat",
+   "voz": {
+    "referencia": "brand/voces/gemini_sulafat.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_achernar",
+   "descripcion": "achernar",
+   "voz": {
+    "referencia": "brand/voces/gemini_achernar.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_vindemiatrix",
+   "descripcion": "vindemiatrix",
+   "voz": {
+    "referencia": "brand/voces/gemini_vindemiatrix.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_gacrux",
+   "descripcion": "gacrux",
+   "voz": {
+    "referencia": "brand/voces/gemini_gacrux.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_despina",
+   "descripcion": "despina",
+   "voz": {
+    "referencia": "brand/voces/gemini_despina.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_orus",
+   "descripcion": "orus",
+   "voz": {
+    "referencia": "brand/voces/gemini_orus.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_algieba",
+   "descripcion": "algieba",
+   "voz": {
+    "referencia": "brand/voces/gemini_algieba.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  },
+  {
+   "nombre": "gemini_fenrir",
+   "descripcion": "fenrir",
+   "voz": {
+    "referencia": "brand/voces/gemini_fenrir.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3
+   }
+  }
+ ]
+}

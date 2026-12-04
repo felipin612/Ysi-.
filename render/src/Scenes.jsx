@@ -47,7 +47,10 @@ const Gancho = ({s, t}) => {
   const f = useCurrentFrame();
   const {u, vertical} = useUnit();
   const shake = f < 10 ? Math.sin(f * 2.2) * (10 - f) * 0.8 : 0;
-  const zoom = interpolate(f, [0, 150], [1, 1.08]);
+  // Gancho vivo desde el cuadro 1 (el cuadro 0 queda en escala 1 = portada limpia): zoom lento más fuerte + golpe de zoom a ~1,4 s y ~3 s
+  // (interrupción de patrón, orden de Felipe 04/12).
+  const punch = (a) => interpolate(f, [a, a + 3, a + 9], [0, 0.06, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const zoom = interpolate(f, [0, 150], [1, 1.14]) + punch(42) + punch(90);
   const plain = String(s.texto || '').replace(/\*/g, '');
   const longest = Math.max(...plain.split(/\s+/).map((w) => w.length), 1);
   const {width} = useVideoConfig();

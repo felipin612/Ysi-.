@@ -655,6 +655,175 @@
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
    "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+  },
+  {
+   "id": "I031",
+   "categoria": "H",
+   "titulo_provisional": "¿Por qué el asado argentino es mucho más que comida? Historia y ciencia de la parrilla",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 78.5,
+   "estado": "banco",
+   "formato": "largo",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I032",
+   "categoria": "H",
+   "titulo_provisional": "¿Cómo cambió la economía argentina desde 1900? Qué se sabe, con datos y fuentes",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 9,
+    "original": 8,
+    "narrativa": 9,
+    "facilidad": 6,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 81.5,
+   "estado": "banco",
+   "formato": "explicativo",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I033",
+   "categoria": "H",
+   "titulo_provisional": "¿Cómo nació el dulce de leche? Las historias que se cuentan y lo que sí se sabe",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 7,
+    "original": 8,
+    "narrativa": 8,
+    "facilidad": 7,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 77.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I034",
+   "categoria": "H",
+   "titulo_provisional": "¿Por qué en Argentina los precios cambian tan rápido? La inflación explicada con ejemplos reales",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 9,
+    "interes": 9,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 6,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 79.5,
+   "estado": "banco",
+   "formato": "explicativo",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I035",
+   "categoria": "H",
+   "titulo_provisional": "El mate: de bebida guaraní a símbolo del país, ¿cuánto se toma de verdad?",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 7,
+    "original": 8,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 75.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I036",
+   "categoria": "H",
+   "titulo_provisional": "Los récords de Argentina que casi nadie conoce (geografía, ciencia y deporte)",
+   "serie": "datos-argentinos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 7,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I037",
+   "categoria": "A",
+   "titulo_provisional": "¿Cómo funciona de verdad el dinero? El video explicativo completo, de la moneda al banco central",
+   "serie": "explicativos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 9,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 6,
+    "competencia": 6,
+    "serie": 9
+   },
+   "puntaje_total": 77.5,
+   "estado": "banco",
+   "formato": "explicativo",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+  },
+  {
+   "id": "I038",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué estudiar así no funciona? La ciencia del aprendizaje explicada a fondo",
+   "serie": "explicativos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 9,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 6,
+    "competencia": 6,
+    "serie": 9
+   },
+   "puntaje_total": 77.5,
+   "estado": "banco",
+   "formato": "explicativo",
+   "creada": "2026-12-04",
+   "creada_por": "jarvis (orden de Felipe 04/12)",
+   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
   }
- ]
+ ],
+ "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos."
 }
