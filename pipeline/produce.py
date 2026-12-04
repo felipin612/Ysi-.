@@ -6,7 +6,7 @@ Cada pieza vive en media/<pieza>/ con storyboard.json (lo escribe el Guionista) 
 Pasos por pieza: voz -> duraciones -> render -> miniatura -> control de calidad -> release p-<pieza>.
 Límite de reintentos: 2 por pedido (regla de automatizaciones). Nunca publica: solo deja el video listo.
 """
-import json, os, pathlib, subprocess, sys, time, traceback, datetime
+import json, os, pathlib, re, subprocess, sys, time, traceback, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO = os.environ.get("GITHUB_REPOSITORY", "felipin612/ysi-.")
@@ -112,6 +112,29 @@ def ajustar_peso(mp4, max_mb=MAX_MB):
         raise RuntimeError(f"{mp4.name} sigue pesando más de 100 MB tras recodificar")
 
 
+def masterizar_audio(mp4, objetivo=-15.0, pico=-1.5):
+    """Normaliza la sonoridad integrada del MP4 final (loudnorm en 2 pasadas, video copiado sin recodificar).
+    Motivo (04/12, P010/S009): con la voz Charon la mezcla final quedó en -18.8 LUFS y R04 exige -18..-12;
+    la normalización por frase de tts.py no garantiza la sonoridad del video completo (música, silencios, portada)."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(mp4), "-af",
+                        f"loudnorm=I={objetivo}:TP={pico}:LRA=11:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr)
+    if not m:
+        print(f"[master] {mp4.name}: no se pudo medir la sonoridad; se deja como está", flush=True)
+        return
+    j = json.loads(m.group(0))
+    print(f"[master] {mp4.name}: {j['input_i']} LUFS, pico {j['input_tp']} dBTP -> {objetivo} LUFS", flush=True)
+    af = (f"loudnorm=I={objetivo}:TP={pico}:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
+          f"measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
+    sr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate",
+                                    "-of", "json", str(mp4)], capture_output=True, text=True).stdout)["streams"][0]["sample_rate"]
+    tmp = mp4.with_name(mp4.stem + "_m.mp4")
+    run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy",
+        "-af", af, "-ar", str(sr), "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(tmp))
+    tmp.replace(mp4)
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -144,6 +167,7 @@ def producir_pieza(pieza):
     png, portada_jpg = portada(pieza, meta, sb)
     anteponer_portada(mp4, png)
     ajustar_peso(mp4)
+    masterizar_audio(mp4)
     jpg = thumbnail(pieza, meta)
     state("set", "miniaturas", "completado", f"Portada {pieza} (primer cuadro del video)")
     state("set", "calidad", "trabajando", f"Control de calidad {pieza}", 50)

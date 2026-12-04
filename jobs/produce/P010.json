@@ -4,12 +4,12 @@
   "S009",
   "S008"
  ],
- "estado": "reintentar",
+ "estado": "pendiente",
  "intentos": 1,
  "creado": "2026-12-04T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del domingo 06/12: S009 (categoría H, el mate en números, 12:30) y S008 (tráiler de L002, ángulo tienda de mascotas/casa embrujada, 19:30; sale después del estreno de L002 del 04/12). Primeros cortos con voz Charon.",
+ "nota": "Cortos del domingo 06/12: S009 (categoría H, el mate en números, 12:30) y S008 (tráiler de L002, ángulo tienda de mascotas/casa embrujada, 19:30; sale después del estreno de L002 del 04/12). Primeros cortos con voz Charon. | 04/12 13:30: intento 1 falló R04 (S009 -18.8 LUFS, mínimo -18). Causa: no había normalización de sonoridad del video final. Arreglo: produce.py masteriza el audio a -15 LUFS / -1.5 dBTP (loudnorm 2 pasadas) antes del GATE. Reintento 2 de 2.",
  "inicio": "2026-12-04T14:45:50-03:00",
  "resultados": {},
- "error": "RuntimeError: GATE FAIL S009"
+ "error_anterior": "RuntimeError: GATE FAIL S009"
 }
