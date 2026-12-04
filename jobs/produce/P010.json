@@ -4,12 +4,34 @@
   "S009",
   "S008"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-04T08:20:00-03:00",
  "creado_por": "director",
  "nota": "Cortos del domingo 06/12: S009 (categoría H, el mate en números, 12:30) y S008 (tráiler de L002, ángulo tienda de mascotas/casa embrujada, 19:30; sale después del estreno de L002 del 04/12). Primeros cortos con voz Charon. | 04/12 13:30: intento 1 falló R04 (S009 -18.8 LUFS, mínimo -18). Causa: no había normalización de sonoridad del video final. Arreglo: produce.py masteriza el audio a -15 LUFS / -1.5 dBTP (loudnorm 2 pasadas) antes del GATE. Reintento 2 de 2.",
- "inicio": "2026-12-04T14:45:50-03:00",
- "resultados": {},
- "error_anterior": "RuntimeError: GATE FAIL S009"
+ "inicio": "2026-12-04T15:18:44-03:00",
+ "resultados": {
+  "S009": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S009.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S009_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S009/S009.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S009/S009_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S009/S009_portada.jpg",
+   "duracion": 34.55,
+   "formato": "9:16",
+   "segundos": 945
+  },
+  "S008": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S008.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S008_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S008/S008.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S008/S008_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S008/S008_portada.jpg",
+   "duracion": 35.53,
+   "formato": "9:16",
+   "segundos": 1037
+  }
+ },
+ "error_anterior": "RuntimeError: GATE FAIL S009",
+ "fin": "2026-12-04T15:51:46-03:00"
 }

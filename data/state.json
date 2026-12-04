@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T15:17:22-03:00",
+ "actualizado": "2026-12-04T15:51:35-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Narración S009",
+   "tarea": "Narración S008",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T14:57:52-03:00",
+   "ultima_actividad": "2026-12-04T15:49:16-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S009",
+   "tarea": "Render S008",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T14:59:12-03:00",
+   "ultima_actividad": "2026-12-04T15:50:52-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S009 (primer cuadro del video)",
+   "tarea": "Portada S008 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T14:59:37-03:00",
+   "ultima_actividad": "2026-12-04T15:51:27-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -132,10 +132,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "con_errores",
-   "tarea": "S009: GATE FAIL",
+   "estado": "completado",
+   "tarea": "S008: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T14:59:44-03:00",
+   "ultima_actividad": "2026-12-04T15:51:35-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
