@@ -1,0 +1,94 @@
+{
+ "id": "V006",
+ "pedido": "Correo de Felipe 05/12/2026 12:19: la voz Charon 'natural' (V005) sigue sonando muy robótica; hacerla más natural, tomarse el tiempo. Si no se logra, alternativa ElevenLabs (solo la voz).",
+ "cambios": "Texto entero en una sola generación (antes frase por frase con silencios fijos), sin reducción de ruido espectral ni compuerta (posible sonido metálico), referencia con pausas recortadas para que Chatterbox tome más voz en sus ventanas de 6 y 10 s, cfg_weight 0.5 (valor por defecto del modelo).",
+ "texto": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+ "presets": [
+  {
+   "nombre": "charon_arg_n1",
+   "descripcion": "Texto entero, exaggeration 0.5, cfg 0.5",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon_denso.wav"
+   }
+  },
+  {
+   "nombre": "charon_arg_n2",
+   "descripcion": "Texto entero, otra toma (semilla distinta)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon_denso.wav",
+    "semilla": 21
+   }
+  },
+  {
+   "nombre": "charon_arg_n3",
+   "descripcion": "Texto entero, más cálida: exaggeration 0.6, cfg 0.4, temperatura 0.85",
+   "voz": {
+    "cfg_weight": 0.4,
+    "exaggeration": 0.6,
+    "temperature": 0.85,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon_denso.wav"
+   }
+  },
+  {
+   "nombre": "charon_arg_n4",
+   "descripcion": "Texto entero, más pausada: exaggeration 0.45, cfg 0.6, temperatura 0.75",
+   "voz": {
+    "cfg_weight": 0.6,
+    "exaggeration": 0.45,
+    "temperature": 0.75,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon_denso.wav"
+   }
+  },
+  {
+   "nombre": "charon_arg_n5",
+   "descripcion": "Frase por frase con pausa corta (0.22 s), exaggeration 0.5, cfg 0.5",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": true,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon_denso.wav",
+    "pausa": 0.22
+   }
+  },
+  {
+   "nombre": "charon_arg_n6",
+   "descripcion": "Texto entero con la referencia original (sin recortar pausas)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/arg_charon.wav"
+   }
+  }
+ ]
+}

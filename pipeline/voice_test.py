@@ -33,14 +33,21 @@ for pr in job["presets"]:
         model.prepare_conditionals(str(ROOT / ref), exaggeration=v["exaggeration"])
     else:
         model.conds = copy.deepcopy(conds_base)
-    torch.manual_seed(7)
+    torch.manual_seed(int(v.get("semilla", 7)))
     # Igual que en producción: una frase por generación, unidas con una pausa breve.
     import re
-    frases = [f for f in re.split(r"(?<=[.?!])\s+", job["texto"]) if f.strip()]
+    # "por_frase": false genera el texto entero de una vez: la entonación fluye entre frases
+    # (más natural; pedido de Felipe 05/12 15:19 "suena robótica"). "pausa": silencio entre frases.
+    texto = job.get("texto_preset", {}).get(pr["nombre"], job["texto"])
+    frases = [f for f in re.split(r"(?<=[.?!])\s+", texto) if f.strip()] if v.get("por_frase", True) else [texto]
+    kw = dict(exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
+    for k in ("repetition_penalty", "min_p", "top_p"):
+        if k in v:
+            kw[k] = v[k]
     partes = []
     for fr in frases:
-        w = model.generate(fr, language_id="es", exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
-        partes += [w, torch.zeros(1, int(model.sr * 0.35))]
+        w = model.generate(fr, language_id="es", **kw)
+        partes += [w, torch.zeros(1, int(model.sr * v.get("pausa", 0.35)))]
     wav = torch.cat(partes, dim=-1)
     raw = out / f"{pr['nombre']}_raw.wav"; torchaudio.save(str(raw), wav, model.sr)
     mp3 = out / f"{pr['nombre']}.mp3"
@@ -50,6 +57,8 @@ for pr in job["presets"]:
     y, sr = librosa.load(str(mp3), sr=16000)
     f0, vf, _ = librosa.pyin(y, fmin=60, fmax=400, sr=sr)
     f = f0[vf]
+    # Variación de entonación en semitonos (desvío): una voz plana/robótica da valores bajos.
+    f0_var = round(float(np.std(12 * np.log2(f / np.median(f)))), 2) if len(f) else None
     # Control de ruido a banda completa (48 kHz). Antes se medía a 16 kHz y no se veía el pitido de
     # 12 kHz que Felipe escuchó el 05/12. tono_agudo_db: energía > 10,5 kHz; fondo_db: 10 % más silencioso.
     y48, _ = librosa.load(str(mp3), sr=48000)
@@ -59,7 +68,7 @@ for pr in job["presets"]:
     fondo = float(np.percentile(rms, 10))
     res.append({"preset": pr["nombre"], "descripcion": pr.get("descripcion", ""), "voz": pr.get("voz", {}),
                 "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2), "referencia": ref, "oido": oir(mp3),
-                "tono_agudo_db": round(float(agudo), 1), "fondo_db": round(fondo, 1),
+                "f0_variacion_st": f0_var, "tono_agudo_db": round(float(agudo), 1), "fondo_db": round(fondo, 1),
                 "ruido_ok": bool(agudo < -30 and fondo < -50)})
     print(res[-1], flush=True)
 refs = sorted({pr.get("voz", {}).get("referencia") for pr in job["presets"]} - {None})

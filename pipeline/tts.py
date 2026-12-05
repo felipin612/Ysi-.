@@ -39,6 +39,10 @@ def post_chain(v, tempo):
         # Regla: nunca un lowpass >= 0,45 * frecuencia de muestreo. Dos lowpass a 10,5 kHz son seguros.
         f += ["highpass=f=70", "afftdn=nr=12:nf=-40:tn=1", "lowpass=f=10500", "lowpass=f=10500",
               "agate=threshold=0.008:ratio=3:attack=3:release=180:range=0.12"]
+    if post.get("suave"):
+        # Limpieza mínima sin reducción espectral ni compuerta (afftdn/agate pueden sonar metálicos
+        # o "robóticos"): solo graves bajo 60 Hz y agudos sobre 10,5 kHz. Seguro a 24 y 48 kHz.
+        f += ["highpass=f=60", "lowpass=f=10500"]
     if post.get("eq") == "radio":
         f += ["highpass=f=70", "equalizer=f=120:t=q:w=1:g=3.5", "equalizer=f=350:t=q:w=1.2:g=-2",
               "equalizer=f=3200:t=q:w=1:g=2", "lowpass=f=13000",
