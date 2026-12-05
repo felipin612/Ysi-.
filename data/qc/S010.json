@@ -69,5 +69,76 @@
   ],
   "duracion": 38.5,
   "lufs": -15.1
+ },
+ {
+  "id": "S010",
+  "video": "/home/claude/audio/out/S010_limpio.mp4",
+  "sha256": "32974ca8d2ae3314ca6d74e28fbe800392ef9cca1a9fd90b55fbe56a773ce1d0",
+  "fecha": "2026-12-05T19:51:55-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "38.5s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.2 LUFS, pico -1.2 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.1s, 8 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 5.0s"
+   },
+   {
+    "regla": "R08",
+    "ok": false,
+    "detalle": "carpetas de voz ['media/S010/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 70 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 38.48s vs escenas 38.40s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "32974ca8d2ae3314"
+   }
+  ],
+  "duracion": 38.48,
+  "lufs": -15.2
  }
 ]
