@@ -1,0 +1,171 @@
+{
+ "id": "V009",
+ "pedido": "Correo de Felipe 05/12/2026 15:12 (hora ARG): 'Necesito que empieces a utilizar estas voces: Nahuel (voz principal), Juanchiofamerica, Santo, CARLOS REARTE, Mirta, Milagros y alguna que creas que vaya a quedar bien'. Se graba en ElevenLabs (plan gratis, créditos gratis, 7 x 352 = 2.464 caracteres, sin pago) UNA referencia de ~20-24 s por voz y se clona con Chatterbox (costo cero). Extra elegida por Jarvis: Juanma (la de más entonación en las mediciones V008).",
+ "referencias_elevenlabs": {
+  "el_nahuel": {
+   "voz": "Nahuel - Upbeat and Charismatic",
+   "voice_id": "AYsCmpDhPcHnzDaY1aUt",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 20.94,
+   "rol": "narrador principal"
+  },
+  "el_juanchi": {
+   "voz": "Juanchiofamerica (Juanchi - Expressive, Warm)",
+   "voice_id": "CzkPDbeaChfMe9viILX7",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 22.38,
+   "rol": "secundaria"
+  },
+  "el_santo": {
+   "voz": "Santo - Narration",
+   "voice_id": "CNBiCLtxaJJKQwl4Hq2q",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 21.22,
+   "rol": "secundaria"
+  },
+  "el_carlos": {
+   "voz": "CARLOS REARTE - noticias - podcast",
+   "voice_id": "SkFOGqulyTgnT5QVvUQl",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 18.53,
+   "rol": "secundaria"
+  },
+  "el_mirta": {
+   "voz": "Mirta - Rich and Soulful",
+   "voice_id": "ZxwBjAVRQs7nFLdaWAy9",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 24.15,
+   "rol": "secundaria (mujer)"
+  },
+  "el_milagros": {
+   "voz": "Milagros - Rich and Compelling",
+   "voice_id": "laldjpULk2bQUHATxZoS",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 23.45,
+   "rol": "secundaria (mujer)"
+  },
+  "el_juanma": {
+   "voz": "Juanma - Deep Cinematic, Argentina",
+   "voice_id": "N6aRe3hk1YqaHDtQpTAH",
+   "modelo": "eleven_multilingual_v2",
+   "duracion_s": 20.85,
+   "rol": "secundaria (elegida por Jarvis)"
+  }
+ },
+ "texto_referencia": "¿Y si te dijera que lo más interesante de una historia nunca está al principio? Quedate un minuto, porque esto tiene vueltas. Acá no vamos a repetir lo que ya sabés: vamos a mirar cada detalle con calma, pieza por pieza, hasta que todo encaje. Y cuando creas que ya entendiste, viene la parte que nadie te contó. Así que preparate, che, que arrancamos.",
+ "texto": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+ "presets": [
+  {
+   "nombre": "clon_nahuel",
+   "descripcion": "Chatterbox con referencia ElevenLabs Nahuel - Upbeat and Charismatic (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_nahuel.wav"
+   }
+  },
+  {
+   "nombre": "clon_nahuel_n4",
+   "descripcion": "Nahuel más pausado (exag 0.45, cfg 0.6, temp 0.75)",
+   "voz": {
+    "cfg_weight": 0.6,
+    "exaggeration": 0.45,
+    "temperature": 0.75,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_nahuel.wav"
+   }
+  },
+  {
+   "nombre": "clon_juanchi",
+   "descripcion": "Chatterbox con referencia ElevenLabs Juanchiofamerica (Juanchi - Expressive, Warm) (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_juanchi.wav"
+   }
+  },
+  {
+   "nombre": "clon_santo",
+   "descripcion": "Chatterbox con referencia ElevenLabs Santo - Narration (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_santo.wav"
+   }
+  },
+  {
+   "nombre": "clon_carlos",
+   "descripcion": "Chatterbox con referencia ElevenLabs CARLOS REARTE - noticias - podcast (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_carlos.wav"
+   }
+  },
+  {
+   "nombre": "clon_mirta",
+   "descripcion": "Chatterbox con referencia ElevenLabs Mirta - Rich and Soulful (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_mirta.wav"
+   }
+  },
+  {
+   "nombre": "clon_milagros",
+   "descripcion": "Chatterbox con referencia ElevenLabs Milagros - Rich and Compelling (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_milagros.wav"
+   }
+  },
+  {
+   "nombre": "clon_juanma",
+   "descripcion": "Chatterbox con referencia ElevenLabs Juanma - Deep Cinematic, Argentina (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {
+    "cfg_weight": 0.5,
+    "exaggeration": 0.5,
+    "temperature": 0.8,
+    "por_frase": false,
+    "post": {
+     "suave": true
+    },
+    "referencia": "brand/voces/el_juanma.wav"
+   }
+  }
+ ]
+}
