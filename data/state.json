@@ -1,164 +1,164 @@
 {
- "actualizado": "2026-12-05T08:51:45-03:00",
- "trabajadores": {
-  "director": {
-   "estado": "completado",
-   "tarea": "05/12: S009/S008 programados (06/12, 3 plataformas); pedido P011 (S010 Yamaguchi, S011 tráiler L003) para 07/12; alerta por S003 de YouTube (límite diario); L004 del 09/12 queda para el ciclo del 06/12",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:52:12-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "tendencias": {
-   "estado": "completado",
-   "tarea": "t001 (04/12): gancho en 3 s y re-gancho a mitad de Shorts; 3 ideas nuevas (I039-I041). Próxima: 06-09/12",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-04T07:54:25-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "temas": {
-   "estado": "completado",
-   "tarea": "07/12: I020 (Yamaguchi, cat. E) para S010 e I005 (tráiler L003) para S011; banco con 37 ideas disponibles",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:25-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "guionista": {
-   "estado": "completado",
-   "tarea": "S010 y S011 escritos (3 ganchos en meta, bucle abierto y cierre en bucle)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:18-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "verificador": {
-   "estado": "completado",
-   "tarea": "S010: Wikipedia, Guinness WR y Japan Times (NPR bloqueado); S011: datos de L003 (Van Dongen 2003, Williamson y Feyer 2000)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:18-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "creativo": {
-   "estado": "completado",
-   "tarea": "Temas: S010 noche, S011 flat (S008 stickman, S009 flat)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:18-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "animacion": {
-   "estado": "completado",
-   "tarea": "Blender integrado: 8 presets 3D listos para los próximos guiones",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:51:45-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "motion": {
-   "estado": "en_espera",
-   "tarea": "",
-   "progreso": 0,
-   "ultima_actividad": null,
-   "errores": [],
-   "pendientes": []
-  },
-  "voz": {
-   "estado": "completado",
-   "tarea": "Narración S011",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:16:06-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "editor": {
-   "estado": "completado",
-   "tarea": "Render S011",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:17:25-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "miniaturas": {
-   "estado": "completado",
-   "tarea": "Portada S011 (primer cuadro del video)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:17:56-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "youtube": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
-   "errores": [],
-   "pendientes": [
-    "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
-   ]
-  },
-  "tiktok": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "instagram": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "analista": {
-   "estado": "completado",
-   "tarea": "Stats 04/12 (YouTube sin datos por cuota); informe enviado 20:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-04T20:00:40-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "automatizaciones": {
-   "estado": "completado",
-   "tarea": "Vigilancia 04/12 tarde: S009 falló R04 (sonoridad); produce.py masteriza audio a -15 LUFS; P010 reenviado (intento 2/2)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-04T15:17:22-03:00",
-   "errores": [],
-   "pendientes": []
-  },
-  "calidad": {
-   "estado": "completado",
-   "tarea": "S011: GATE PASS",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:18:03-03:00",
-   "errores": [
-    {
-     "t": "2026-12-02T07:28:49-03:00",
-     "error": "S001 no pasó el control (ver data/qc/S001.json)"
+  "actualizado": "2026-12-05T11:47:25-03:00",
+  "trabajadores": {
+    "director": {
+      "estado": "completado",
+      "tarea": "05/12: S009/S008 programados (06/12, 3 plataformas); pedido P011 (S010 Yamaguchi, S011 tráiler L003) para 07/12; alerta por S003 de YouTube (límite diario); L004 del 09/12 queda para el ciclo del 06/12",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:52:12-03:00",
+      "errores": [],
+      "pendientes": []
     },
-    {
-     "t": "2026-12-02T08:27:44-03:00",
-     "error": "S004 no pasó el control (ver data/qc/S004.json)"
+    "tendencias": {
+      "estado": "completado",
+      "tarea": "t001 (04/12): gancho en 3 s y re-gancho a mitad de Shorts; 3 ideas nuevas (I039-I041). Próxima: 06-09/12",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-04T07:54:25-03:00",
+      "errores": [],
+      "pendientes": []
     },
-    {
-     "t": "2026-12-02T12:44:56-03:00",
-     "error": "L002 no pasó el control (ver data/qc/L002.json)"
+    "temas": {
+      "estado": "completado",
+      "tarea": "07/12: I020 (Yamaguchi, cat. E) para S010 e I005 (tráiler L003) para S011; banco con 37 ideas disponibles",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:25-03:00",
+      "errores": [],
+      "pendientes": []
     },
-    {
-     "t": "2026-12-03T10:52:13-03:00",
-     "error": "L003 no pasó el control (ver data/qc/L003.json)"
+    "guionista": {
+      "estado": "completado",
+      "tarea": "S010 y S011 escritos (3 ganchos en meta, bucle abierto y cierre en bucle)",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:18-03:00",
+      "errores": [],
+      "pendientes": []
     },
-    {
-     "t": "2026-12-04T14:59:44-03:00",
-     "error": "S009 no pasó el control (ver data/qc/S009.json)"
+    "verificador": {
+      "estado": "completado",
+      "tarea": "S010: Wikipedia, Guinness WR y Japan Times (NPR bloqueado); S011: datos de L003 (Van Dongen 2003, Williamson y Feyer 2000)",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:18-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "creativo": {
+      "estado": "completado",
+      "tarea": "Temas: S010 noche, S011 flat (S008 stickman, S009 flat)",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:18-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "animacion": {
+      "estado": "completado",
+      "tarea": "Blender integrado: 8 presets 3D listos para los próximos guiones",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T08:51:45-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "motion": {
+      "estado": "en_espera",
+      "tarea": "",
+      "progreso": 0,
+      "ultima_actividad": null,
+      "errores": [],
+      "pendientes": []
+    },
+    "voz": {
+      "estado": "completado",
+      "tarea": "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T11:47:25-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "editor": {
+      "estado": "completado",
+      "tarea": "Render S011",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T08:17:25-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "miniaturas": {
+      "estado": "completado",
+      "tarea": "Portada S011 (primer cuadro del video)",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T08:17:56-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "youtube": {
+      "estado": "en_espera",
+      "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:58-03:00",
+      "errores": [],
+      "pendientes": [
+        "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
+      ]
+    },
+    "tiktok": {
+      "estado": "en_espera",
+      "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:58-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "instagram": {
+      "estado": "en_espera",
+      "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T07:51:58-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "analista": {
+      "estado": "completado",
+      "tarea": "Stats 04/12 (YouTube sin datos por cuota); informe enviado 20:00",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-04T20:00:40-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "automatizaciones": {
+      "estado": "completado",
+      "tarea": "Vigilancia 04/12 tarde: S009 falló R04 (sonoridad); produce.py masteriza audio a -15 LUFS; P010 reenviado (intento 2/2)",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-04T15:17:22-03:00",
+      "errores": [],
+      "pendientes": []
+    },
+    "calidad": {
+      "estado": "completado",
+      "tarea": "S011: GATE PASS",
+      "progreso": 100,
+      "ultima_actividad": "2026-12-05T08:18:03-03:00",
+      "errores": [
+        {
+          "t": "2026-12-02T07:28:49-03:00",
+          "error": "S001 no pasó el control (ver data/qc/S001.json)"
+        },
+        {
+          "t": "2026-12-02T08:27:44-03:00",
+          "error": "S004 no pasó el control (ver data/qc/S004.json)"
+        },
+        {
+          "t": "2026-12-02T12:44:56-03:00",
+          "error": "L002 no pasó el control (ver data/qc/L002.json)"
+        },
+        {
+          "t": "2026-12-03T10:52:13-03:00",
+          "error": "L003 no pasó el control (ver data/qc/L003.json)"
+        },
+        {
+          "t": "2026-12-04T14:59:44-03:00",
+          "error": "S009 no pasó el control (ver data/qc/S009.json)"
+        }
+      ],
+      "pendientes": []
     }
-   ],
-   "pendientes": []
   }
- }
 }

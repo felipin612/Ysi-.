@@ -133,7 +133,7 @@
    "estado": "por_probar"
   },
   "arg_charon": {
-   "descripcion": "Charon con acento argentino (referencia enviada por Felipe 05/12). EN PRUEBA: no usar en publicaciones hasta que Felipe apruebe las muestras V005.",
+   "descripcion": "Charon con acento argentino (referencia enviada por Felipe 05/12). Felipe 05/12 14:32: 'la de charon argentino está perfecta' pero con zumbido; zumbido corregido (muestras V005 *_sin_zumbido). EN PRUEBA hasta que Felipe confirme la muestra limpia y para qué se usa.",
    "referencia": "brand/voces/arg_charon.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.3,

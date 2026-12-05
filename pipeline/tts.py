@@ -33,7 +33,11 @@ def post_chain(v, tempo):
     if post.get("limpieza"):
         # Orden de Felipe 05/12: "que sea la voz, nada de ruiditos tras de la voz como zumbidos".
         # Quita graves (zumbido/hum), siseo de fondo y ruido entre frases sin tocar el timbre.
-        f += ["highpass=f=70", "afftdn=nr=12:nf=-40:tn=1", "lowpass=f=12000",
+        # 05/12 (2.º correo): Felipe oyó un ZUMBIDO fuerte. Causa: "lowpass=f=12000" sobre audio de
+        # Chatterbox a 24 kHz cae justo en la frecuencia de Nyquist; con afftdn delante el filtro se
+        # vuelve inestable y genera un pitido de 12 kHz que crece hasta tapar la voz.
+        # Regla: nunca un lowpass >= 0,45 * frecuencia de muestreo. Dos lowpass a 10,5 kHz son seguros.
+        f += ["highpass=f=70", "afftdn=nr=12:nf=-40:tn=1", "lowpass=f=10500", "lowpass=f=10500",
               "agate=threshold=0.008:ratio=3:attack=3:release=180:range=0.12"]
     if post.get("eq") == "radio":
         f += ["highpass=f=70", "equalizer=f=120:t=q:w=1:g=3.5", "equalizer=f=350:t=q:w=1.2:g=-2",

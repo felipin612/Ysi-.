@@ -50,8 +50,17 @@ for pr in job["presets"]:
     y, sr = librosa.load(str(mp3), sr=16000)
     f0, vf, _ = librosa.pyin(y, fmin=60, fmax=400, sr=sr)
     f = f0[vf]
+    # Control de ruido a banda completa (48 kHz). Antes se medía a 16 kHz y no se veía el pitido de
+    # 12 kHz que Felipe escuchó el 05/12. tono_agudo_db: energía > 10,5 kHz; fondo_db: 10 % más silencioso.
+    y48, _ = librosa.load(str(mp3), sr=48000)
+    S = np.abs(np.fft.rfft(y48)) ** 2; fr = np.fft.rfftfreq(len(y48), 1 / 48000)
+    agudo = 10 * np.log10(S[fr > 10500].sum() / (S.sum() + 1e-20) + 1e-20)
+    tr = y48[: len(y48) // 960 * 960].reshape(-1, 960); rms = 20 * np.log10(np.sqrt((tr ** 2).mean(1)) + 1e-9)
+    fondo = float(np.percentile(rms, 10))
     res.append({"preset": pr["nombre"], "descripcion": pr.get("descripcion", ""), "voz": pr.get("voz", {}),
-                "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2), "referencia": ref, "oido": oir(mp3)})
+                "f0_mediana_hz": round(float(np.median(f)), 1) if len(f) else None, "duracion_s": round(len(y) / sr, 2), "referencia": ref, "oido": oir(mp3),
+                "tono_agudo_db": round(float(agudo), 1), "fondo_db": round(fondo, 1),
+                "ruido_ok": bool(agudo < -30 and fondo < -50)})
     print(res[-1], flush=True)
 refs = sorted({pr.get("voz", {}).get("referencia") for pr in job["presets"]} - {None})
 res.append({"referencias_transcritas": {r: oir(ROOT / r) for r in refs}})

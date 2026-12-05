@@ -20,3 +20,5 @@
 {"t": "2026-12-05T08:17:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S011", "50"]}
 {"t": "2026-12-05T08:18:03-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S011: GATE PASS"]}
 {"t": "2026-12-05T08:51:45-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Blender integrado: 8 presets 3D listos para los próximos guiones", "100"]}
+{"t": "2026-12-05T11:47:22-03:00", "trabajador": "voces", "accion": "set", "datos": ["completado", "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido", "100"]}
+{"t": "2026-12-05T11:47:25-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido", "100"]}
