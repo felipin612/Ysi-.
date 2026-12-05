@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T07:51:18-03:00",
+ "actualizado": "2026-12-05T07:52:12-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 05/12: revisión, calendario 06-09/12, programación",
-   "progreso": 10,
-   "ultima_actividad": "2026-12-05T07:48:18-03:00",
+   "estado": "completado",
+   "tarea": "05/12: S009/S008 programados (06/12, 3 plataformas); pedido P011 (S010 Yamaguchi, S011 tráiler L003) para 07/12; alerta por S003 de YouTube (límite diario); L004 del 09/12 queda para el ciclo del 06/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-05T07:52:12-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,9 +19,9 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "07/12: I020 (Yamaguchi, cat. E) para S010 e I005 (tráiler L003) para S011; banco con 33 ideas disponibles",
+   "tarea": "07/12: I020 (Yamaguchi, cat. E) para S010 e I005 (tráiler L003) para S011; banco con 37 ideas disponibles",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:18-03:00",
+   "ultima_actividad": "2026-12-05T07:51:25-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "en_espera",
-   "tarea": "L003 programado lun 07/12 18:00; S002 con enlace a L001; L002 sale hoy 18:00 (reintento 1/2 tras límite diario)",
+   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T15:17:22-03:00",
+   "ultima_actividad": "2026-12-05T07:51:58-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "en_espera",
-   "tarea": "S003 hoy 21:00; S006/S007 programados 05/12",
+   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T15:17:22-03:00",
+   "ultima_actividad": "2026-12-05T07:51:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "en_espera",
-   "tarea": "S003 hoy 19:30; S006/S007 programados 05/12",
+   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T15:17:22-03:00",
+   "ultima_actividad": "2026-12-05T07:51:58-03:00",
    "errores": [],
    "pendientes": []
   },
