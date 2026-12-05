@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T16:01:28-03:00",
+ "actualizado": "2026-12-05T19:27:18-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "V008 enviada a Felipe: 105 voces argentinas para elegir",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T14:19:48-03:00",
+   "estado": "trabajando",
+   "tarea": "Informe diario 05/12: revisión y envío 20:00",
+   "progreso": 40,
+   "ultima_actividad": "2026-12-05T19:25:52-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -116,10 +116,10 @@
    "pendientes": []
   },
   "analista": {
-   "estado": "completado",
-   "tarea": "Stats 04/12 (YouTube sin datos por cuota); informe enviado 20:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-04T20:00:40-03:00",
+   "estado": "trabajando",
+   "tarea": "Stats 05/12 guardadas; redactando informe",
+   "progreso": 75,
+   "ultima_actividad": "2026-12-05T19:27:18-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,0 +1,221 @@
+{
+  "fecha": "2026-12-05",
+  "actualizado": "2026-12-05T19:27:18-03:00",
+  "nota_actualizacion": "Hora real de las consultas a Windsor (ART). YouTube: canal OK (solo 02/12 y 03/12 devueltos); por video falló 2 veces por cuota diaria de la API de YouTube en Windsor (la cuota se renueva a medianoche Pacific). Seguidores de TikTok e Instagram: Windsor devuelve 0 en ambos, no se toma como dato real.",
+  "fuente": "Windsor.ai (cuentas 133864 youtube; tiktok_organic ¿Y SI…?; instagram ysi12337)",
+  "youtube": {
+    "cuenta": "133864 (canal ¿Y SI...?)",
+    "estado": "parcial",
+    "canal_diario": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 113,
+        "minutos_vistos": 9,
+        "engaged_views": 36,
+        "suscriptores_ganados": 0,
+        "suscriptores_perdidos": 0,
+        "duracion_media_vista_s": 15.0,
+        "porcentaje_visto_medio": 28.88
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 1093,
+        "minutos_vistos": 212,
+        "engaged_views": 408,
+        "suscriptores_ganados": 3,
+        "suscriptores_perdidos": 0,
+        "duracion_media_vista_s": 31.18,
+        "porcentaje_visto_medio": 57.9
+      }
+    ],
+    "fechas_sin_dato": [
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "por_video": "sin datos todavía (cuota diaria de la API de YouTube en Windsor, 2 intentos fallidos)",
+    "shorts_vs_largos": "sin datos todavía",
+    "ctr": "no disponible en el conector (Windsor no ofrece CTR de miniaturas)"
+  },
+  "tiktok_organic": {
+    "cuenta": "¿Y SI…? (_0006O1V5rtEenyq7RJOlRAADhWECEENx8Ae)",
+    "fuente_hora": "Windsor, consulta ART 19:2x-19:3x",
+    "seguidores": "sin dato fiable (Windsor devuelve 0 en todas las fechas)",
+    "publicaciones": [
+      {
+        "pieza": "S001",
+        "video_id": "7714788051599379733",
+        "publicado_utc": "2026-12-02T19:17:53",
+        "duracion_s": 25.7,
+        "vistas": 355,
+        "likes": 16,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 5.34,
+        "tasa_visto_completo": 0.0507
+      },
+      {
+        "pieza": "S004",
+        "video_id": "7715110534353374465",
+        "publicado_utc": "2026-12-03T16:09:12",
+        "duracion_s": 44.6,
+        "vistas": 149,
+        "likes": 8,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 7.44,
+        "tasa_visto_completo": 0.0305
+      },
+      {
+        "pieza": "S002",
+        "video_id": "7715232655398194453",
+        "publicado_utc": "2026-12-04T00:02:48",
+        "duracion_s": 29.8,
+        "vistas": 130,
+        "likes": 6,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 4.34,
+        "tasa_visto_completo": 0.0444
+      },
+      {
+        "pieza": "S005",
+        "video_id": "7715383314344873222",
+        "publicado_utc": "2026-12-04T09:47:48",
+        "duracion_s": 44.5,
+        "vistas": 115,
+        "likes": 4,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 6.25,
+        "tasa_visto_completo": 0.0235
+      },
+      {
+        "pieza": "S003",
+        "video_id": "7715604023453158676",
+        "publicado_utc": "2026-12-05T00:04:08",
+        "duracion_s": 29.95,
+        "vistas": 284,
+        "likes": 10,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 5.45,
+        "tasa_visto_completo": 0.0386
+      },
+      {
+        "pieza": "S006",
+        "video_id": "7715851255234432277",
+        "publicado_utc": "2026-12-05T16:03:15",
+        "duracion_s": 32.2,
+        "vistas": 326,
+        "likes": 18,
+        "comentarios": 0,
+        "compartidos": 0,
+        "tiempo_medio_visto_s": 5.32,
+        "tasa_visto_completo": 0.0253
+      }
+    ],
+    "totales": {
+      "vistas": 1359,
+      "likes": 62,
+      "comentarios": 0,
+      "compartidos": 0,
+      "n": 6
+    }
+  },
+  "instagram": {
+    "cuenta": "ysi12337 (17841476029174752)",
+    "fuente_hora": "Windsor, consulta ART 19:2x-19:3x",
+    "seguidores": "sin dato fiable (Windsor devuelve 0)",
+    "cuenta_diaria": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 117,
+        "alcance": 107,
+        "me_gusta": 0,
+        "guardados": 0
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 42,
+        "alcance": 39,
+        "me_gusta": 0,
+        "guardados": 0
+      },
+      {
+        "fecha": "2026-12-04",
+        "vistas": 25,
+        "alcance": 24,
+        "me_gusta": 0,
+        "guardados": 0
+      },
+      {
+        "fecha": "2026-12-05",
+        "vistas": 135,
+        "alcance": 119,
+        "me_gusta": 1,
+        "guardados": 0
+      }
+    ],
+    "reels": [
+      {
+        "pieza": "S001",
+        "fecha": "2026-12-02",
+        "vistas": 117,
+        "alcance": 108,
+        "guardados": 0,
+        "salto_3s": 0.43,
+        "tiempo_medio_reproduccion_s": 6.76
+      },
+      {
+        "pieza": "S002",
+        "fecha": "2026-12-03",
+        "vistas": 4,
+        "alcance": 4,
+        "guardados": 0,
+        "salto_3s": 0.75,
+        "tiempo_medio_reproduccion_s": 2.18
+      },
+      {
+        "pieza": "S004",
+        "fecha": "2026-12-03",
+        "vistas": 26,
+        "alcance": 22,
+        "guardados": 0,
+        "salto_3s": 0.609,
+        "tiempo_medio_reproduccion_s": 5.2
+      },
+      {
+        "pieza": "S003",
+        "fecha": "2026-12-04",
+        "vistas": 20,
+        "alcance": 19,
+        "guardados": 0,
+        "salto_3s": 0.65,
+        "tiempo_medio_reproduccion_s": 6.6
+      },
+      {
+        "pieza": "S005",
+        "fecha": "2026-12-04",
+        "vistas": 18,
+        "alcance": 18,
+        "guardados": 0,
+        "salto_3s": 0.833,
+        "tiempo_medio_reproduccion_s": 4.46
+      },
+      {
+        "pieza": "S006",
+        "fecha": "2026-12-05",
+        "vistas": 136,
+        "alcance": 118,
+        "guardados": 0,
+        "salto_3s": 0.347,
+        "tiempo_medio_reproduccion_s": 10.09
+      }
+    ],
+    "totales_reels": {
+      "vistas": 321,
+      "alcance": 289,
+      "n": 6
+    }
+  }
+}
