@@ -1,0 +1,20 @@
+{
+ "id": "V007",
+ "pedido": "Correo de Felipe 05/12/2026 12:39: 'me convencen todas menos la tercera, pero no del todo, haz lo de elevenlabs que me propusiste y comparo todas las voces entre si'. Se genera en ElevenLabs (plan gratis, créditos gratis, 2 x 352 = 704 caracteres, sin pago) UNA grabación de referencia de ~25 s por voz argentina de la biblioteca, y se clona con Chatterbox (costo cero) para usarla en los guiones hechos fuera de ElevenLabs.",
+ "referencias_elevenlabs": {
+  "el_claudio": {"voz": "Claudiio Antoci - Warm, Mature & Versatile (biblioteca ElevenLabs, es-argentine)", "voice_id": "hVXoK5zuQfMOQB7NrIFY", "modelo": "eleven_multilingual_v2", "duracion_s": 24.85},
+  "el_reynaldo": {"voz": "Reynaldo - Deep (biblioteca ElevenLabs, es-argentine, rioplatense)", "voice_id": "MY8TS35U6LtDduDuWErc", "modelo": "eleven_multilingual_v2", "duracion_s": 25.26},
+  "texto": "¿Y si te dijera que lo más interesante de una historia nunca está al principio? Quedate un minuto, porque esto tiene vueltas. Acá no vamos a repetir lo que ya sabés: vamos a mirar cada detalle con calma, pieza por pieza, hasta que todo encaje. Y cuando creas que ya entendiste, viene la parte que nadie te contó. Así que preparate, che, que arrancamos."
+ },
+ "texto": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+ "presets": [
+  {"nombre": "clon_claudio_n1", "descripcion": "Chatterbox con referencia ElevenLabs Claudio; como charon_arg_n1 (texto entero, exag 0.5, cfg 0.5)",
+   "voz": {"cfg_weight": 0.5, "exaggeration": 0.5, "temperature": 0.8, "por_frase": false, "post": {"suave": true}, "referencia": "brand/voces/el_claudio.wav"}},
+  {"nombre": "clon_claudio_n4", "descripcion": "Chatterbox con referencia Claudio; como charon_arg_n4 (más pausada: exag 0.45, cfg 0.6, temp 0.75)",
+   "voz": {"cfg_weight": 0.6, "exaggeration": 0.45, "temperature": 0.75, "por_frase": false, "post": {"suave": true}, "referencia": "brand/voces/el_claudio.wav"}},
+  {"nombre": "clon_reynaldo_n1", "descripcion": "Chatterbox con referencia ElevenLabs Reynaldo; como charon_arg_n1",
+   "voz": {"cfg_weight": 0.5, "exaggeration": 0.5, "temperature": 0.8, "por_frase": false, "post": {"suave": true}, "referencia": "brand/voces/el_reynaldo.wav"}},
+  {"nombre": "clon_reynaldo_n4", "descripcion": "Chatterbox con referencia Reynaldo; como charon_arg_n4",
+   "voz": {"cfg_weight": 0.6, "exaggeration": 0.45, "temperature": 0.75, "por_frase": false, "post": {"suave": true}, "referencia": "brand/voces/el_reynaldo.wav"}}
+ ]
+}
