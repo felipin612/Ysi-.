@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T13:45:38-03:00",
+ "actualizado": "2026-12-05T14:19:48-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "V008: clonando 105 voces argentinas para que Felipe elija",
-   "progreso": 50,
-   "ultima_actividad": "2026-12-05T13:45:38-03:00",
+   "estado": "completado",
+   "tarea": "V008 enviada a Felipe: 105 voces argentinas para elegir",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-05T14:19:48-03:00",
    "errores": [],
    "pendientes": []
   },
