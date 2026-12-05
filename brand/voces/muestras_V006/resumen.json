@@ -1,0 +1,142 @@
+[
+ {
+  "preset": "charon_arg_n1",
+  "descripcion": "Texto entero, exaggeration 0.5, cfg 0.5",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon_denso.wav"
+  },
+  "f0_mediana_hz": 131.6,
+  "duracion_s": 9.53,
+  "referencia": "brand/voces/arg_charon_denso.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás, y eso, che, es todo un arte.",
+  "f0_variacion_st": 4.85,
+  "tono_agudo_db": -46.5,
+  "fondo_db": -61.7,
+  "ruido_ok": true
+ },
+ {
+  "preset": "charon_arg_n2",
+  "descripcion": "Texto entero, otra toma (semilla distinta)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon_denso.wav",
+   "semilla": 21
+  },
+  "f0_mediana_hz": 126.4,
+  "duracion_s": 10.53,
+  "referencia": "brand/voces/arg_charon_denso.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo repósito, acá no gana el que tiene las mejores cartas. Gana es que mejor convence a los demás. Y eso, che, es todo un arte.",
+  "f0_variacion_st": 4.99,
+  "tono_agudo_db": -44.2,
+  "fondo_db": -61.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "charon_arg_n3",
+  "descripcion": "Texto entero, más cálida: exaggeration 0.6, cfg 0.4, temperatura 0.85",
+  "voz": {
+   "cfg_weight": 0.4,
+   "exaggeration": 0.6,
+   "temperature": 0.85,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon_denso.wav"
+  },
+  "f0_mediana_hz": 120.7,
+  "duracion_s": 9.59,
+  "referencia": "brand/voces/arg_charon_denso.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cactus, gana el que mejor convence a las demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 4.83,
+  "tono_agudo_db": -44.6,
+  "fondo_db": -63.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "charon_arg_n4",
+  "descripcion": "Texto entero, más pausada: exaggeration 0.45, cfg 0.6, temperatura 0.75",
+  "voz": {
+   "cfg_weight": 0.6,
+   "exaggeration": 0.45,
+   "temperature": 0.75,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon_denso.wav"
+  },
+  "f0_mediana_hz": 130.1,
+  "duracion_s": 8.98,
+  "referencia": "brand/voces/arg_charon_denso.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás, y eso Che es todo un arte.",
+  "f0_variacion_st": 5.27,
+  "tono_agudo_db": -46.4,
+  "fondo_db": -61.4,
+  "ruido_ok": true
+ },
+ {
+  "preset": "charon_arg_n5",
+  "descripcion": "Frase por frase con pausa corta (0.22 s), exaggeration 0.5, cfg 0.5",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": true,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon_denso.wav",
+   "pausa": 0.22
+  },
+  "f0_mediana_hz": 135.5,
+  "duracion_s": 10.74,
+  "referencia": "brand/voces/arg_charon_denso.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 5.39,
+  "tono_agudo_db": -46.8,
+  "fondo_db": -68.3,
+  "ruido_ok": true
+ },
+ {
+  "preset": "charon_arg_n6",
+  "descripcion": "Texto entero con la referencia original (sin recortar pausas)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/arg_charon.wav"
+  },
+  "f0_mediana_hz": 130.9,
+  "duracion_s": 8.6,
+  "referencia": "brand/voces/arg_charon.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito. Acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che es todo un arte.",
+  "f0_variacion_st": 5.06,
+  "tono_agudo_db": -45.7,
+  "fondo_db": -57.4,
+  "ruido_ok": true
+ },
+ {
+  "referencias_transcritas": {
+   "brand/voces/arg_charon.wav": "Cerrá un segundo los ojos y pensá en cuántas veces seguiste de largo sin frenar. A veces, entender una historia no es correr hasta el final. Es animarse a hacer una pausa y escuchar lo que pasa en el medio.",
+   "brand/voces/arg_charon_denso.wav": "Cerrá un segundo los ojos y pensá en cuántas veces seguiste de largo sin frenar. A veces entender una historia no es correr hasta el final, es animarse a hacer una pausa y escuchar lo que pasa en el medio."
+  }
+ }
+]

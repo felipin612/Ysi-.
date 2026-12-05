@@ -23,3 +23,4 @@
 {"t": "2026-12-05T11:47:22-03:00", "trabajador": "voces", "accion": "set", "datos": ["completado", "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido", "100"]}
 {"t": "2026-12-05T11:47:25-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido", "100"]}
 {"t": "2026-12-05T12:20:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "V006: Charon argentino más natural (6 variantes en Actions)", "30"]}
+{"t": "2026-12-05T12:36:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "V006 listo: 6 variantes de Charon argentino; enviadas n1, n4, n5 a Felipe (n2 y n3 descartadas por errores de pronunciación)", "80"]}
