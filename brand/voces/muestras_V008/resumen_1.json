@@ -1,0 +1,423 @@
+[
+ {
+  "preset": "mirta_zxwb_clon",
+  "descripcion": "Mirta - Rich and Soulful (ZxwBjAVRQs7nFLdaWAy9)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/mirta_zxwb.wav"
+  },
+  "f0_mediana_hz": 196.1,
+  "duracion_s": 9.82,
+  "referencia": "out/ref/mirta_zxwb.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 3.57,
+  "tono_agudo_db": -41.3,
+  "fondo_db": -64.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "rocio_r6lp_clon",
+  "descripcion": "Rocío - Warm and Captivating (r6LPHDJdODV14IiyK4z4)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/rocio_r6lp.wav"
+  },
+  "f0_mediana_hz": 196.1,
+  "duracion_s": 10.5,
+  "referencia": "out/ref/rocio_r6lp.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 3.86,
+  "tono_agudo_db": -39.4,
+  "fondo_db": -61.5,
+  "ruido_ok": true
+ },
+ {
+  "preset": "juanchiofamerica_czkp_clon",
+  "descripcion": "Juanchiofamerica (CzkPDbeaChfMe9viILX7)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/juanchiofamerica_czkp.wav"
+  },
+  "f0_mediana_hz": 141.9,
+  "duracion_s": 9.93,
+  "referencia": "out/ref/juanchiofamerica_czkp.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás, y eso, Che es todo un arte.",
+  "f0_variacion_st": 4.6,
+  "tono_agudo_db": -45.2,
+  "fondo_db": -57.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "natali_xlje_clon",
+  "descripcion": "Natali - Bienestar y Corporativo (xLJeSgze3ILKo6rGXhqH)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/natali_xlje.wav"
+  },
+  "f0_mediana_hz": 242.8,
+  "duracion_s": 9.14,
+  "referencia": "out/ref/natali_xlje.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che, es todo un arte.",
+  "f0_variacion_st": 5.73,
+  "tono_agudo_db": -41.5,
+  "fondo_db": -65.6,
+  "ruido_ok": true
+ },
+ {
+  "preset": "jagay_6jq3_clon",
+  "descripcion": "Jagay – Deep, Warm Rioplatense Narrator (6Jq3XJ9putvRGLuqYYRX)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/jagay_6jq3.wav"
+  },
+  "f0_mediana_hz": 116.9,
+  "duracion_s": 9.62,
+  "referencia": "out/ref/jagay_6jq3.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 3.28,
+  "tono_agudo_db": -45.0,
+  "fondo_db": -55.3,
+  "ruido_ok": true
+ },
+ {
+  "preset": "mauricio_jigv_clon",
+  "descripcion": "Mauricio - Publicidad cálida | Argentina (jIgvw3W75cbd6IP0JYwL)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/mauricio_jigv.wav"
+  },
+  "f0_mediana_hz": 215.7,
+  "duracion_s": 9.9,
+  "referencia": "out/ref/mauricio_jigv.wav",
+  "oido": "¿Y si te dijera que el tuco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che es todo un arte.",
+  "f0_variacion_st": 4.51,
+  "tono_agudo_db": -42.9,
+  "fondo_db": -53.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "masy_x6gc_clon",
+  "descripcion": "MASY (x6gcQQnht9kyuC1BTUOM)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/masy_x6gc.wav"
+  },
+  "f0_mediana_hz": 147.7,
+  "duracion_s": 8.87,
+  "referencia": "out/ref/masy_x6gc.wav",
+  "oido": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 4.31,
+  "tono_agudo_db": -41.0,
+  "fondo_db": -58.7,
+  "ruido_ok": true
+ },
+ {
+  "preset": "barbie_mpte_clon",
+  "descripcion": "Barbie – Fresh & Friendly Social Ads (mPteaOsPT4FrQ0lJIVEm)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/barbie_mpte.wav"
+  },
+  "f0_mediana_hz": 208.9,
+  "duracion_s": 9.62,
+  "referencia": "out/ref/barbie_mpte.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, dan el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 4.41,
+  "tono_agudo_db": -46.2,
+  "fondo_db": -53.6,
+  "ruido_ok": true
+ },
+ {
+  "preset": "geremias_lnrs_clon",
+  "descripcion": "Geremias (lnrShIcOmPuQ4s55nFiA)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/geremias_lnrs.wav"
+  },
+  "f0_mediana_hz": 144.4,
+  "duracion_s": 7.44,
+  "referencia": "out/ref/geremias_lnrs.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+  "f0_variacion_st": 2.23,
+  "tono_agudo_db": -51.4,
+  "fondo_db": -48.3,
+  "ruido_ok": false
+ },
+ {
+  "preset": "ezek_bolo_clon",
+  "descripcion": "EzeK (Bolo9TuKD94c3ztuJyD8)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/ezek_bolo.wav"
+  },
+  "f0_mediana_hz": 108.2,
+  "duracion_s": 8.44,
+  "referencia": "out/ref/ezek_bolo.wav",
+  "oido": "Y si te dijera que el chuco se juega mintiendo propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás y eso Che es todo un arte.",
+  "f0_variacion_st": 3.31,
+  "tono_agudo_db": -42.4,
+  "fondo_db": -58.0,
+  "ruido_ok": true
+ },
+ {
+  "preset": "lisandro_nntk_clon",
+  "descripcion": "Lisandro - Mellow and Suave (nnTkGIqnpqpdIrWbRAtF)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/lisandro_nntk.wav"
+  },
+  "f0_mediana_hz": 128.6,
+  "duracion_s": 8.08,
+  "referencia": "out/ref/lisandro_nntk.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es toda una arte.",
+  "f0_variacion_st": 5.16,
+  "tono_agudo_db": -42.1,
+  "fondo_db": -65.4,
+  "ruido_ok": true
+ },
+ {
+  "preset": "leandro_6nvi_clon",
+  "descripcion": "Leandro - Versatile and Charismatic (6NviSCQ9jcQTnryEFRc1)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/leandro_6nvi.wav"
+  },
+  "f0_mediana_hz": 108.5,
+  "duracion_s": 7.84,
+  "referencia": "out/ref/leandro_6nvi.wav",
+  "oido": "Y si te dijera que el truco se juega a mi Nintendo a propósito, acá no ganan que tienen las mejores cartas, ganan que mejor convencen a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 4.89,
+  "tono_agudo_db": -47.5,
+  "fondo_db": -58.8,
+  "ruido_ok": true
+ },
+ {
+  "preset": "tomas_qk4x_clon",
+  "descripcion": "Tomas - Argentina y Uruguaya (QK4xDwo9ESPHA4JNUpX3)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/tomas_qk4x.wav"
+  },
+  "f0_mediana_hz": 122.1,
+  "duracion_s": 9.64,
+  "referencia": "out/ref/tomas_qk4x.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 3.0,
+  "tono_agudo_db": -49.2,
+  "fondo_db": -56.0,
+  "ruido_ok": true
+ },
+ {
+  "preset": "lucia_ya5j_clon",
+  "descripcion": "Lucia (yA5jrK1S9cpCAojBYyMu)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/lucia_ya5j.wav"
+  },
+  "f0_mediana_hz": 204.2,
+  "duracion_s": 10.34,
+  "referencia": "out/ref/lucia_ya5j.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che, es todo un arte.",
+  "f0_variacion_st": 3.31,
+  "tono_agudo_db": -44.4,
+  "fondo_db": -49.6,
+  "ruido_ok": false
+ },
+ {
+  "preset": "matias_34ru_clon",
+  "descripcion": "Matias Rella (34RuvBpKQDapycxZnrDJ)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/matias_34ru.wav"
+  },
+  "f0_mediana_hz": 189.4,
+  "duracion_s": 8.05,
+  "referencia": "out/ref/matias_34ru.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás, y eso Che es todo un arte.",
+  "f0_variacion_st": 3.57,
+  "tono_agudo_db": -52.2,
+  "fondo_db": -60.4,
+  "ruido_ok": true
+ },
+ {
+  "preset": "agustin_d09e_clon",
+  "descripcion": "Agustin - Energetic Argentinian (D09EpJbk4um1HKSpeTSc)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/agustin_d09e.wav"
+  },
+  "f0_mediana_hz": 251.4,
+  "duracion_s": 9.91,
+  "referencia": "out/ref/agustin_d09e.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che es todo un arte.",
+  "f0_variacion_st": 3.97,
+  "tono_agudo_db": -44.0,
+  "fondo_db": -61.1,
+  "ruido_ok": true
+ },
+ {
+  "preset": "franco_pbi4_clon",
+  "descripcion": "Franco - Vendedor de negocios (PBi4M0xL4G7oVYxKgqww)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/franco_pbi4.wav"
+  },
+  "f0_mediana_hz": 102.7,
+  "duracion_s": 7.67,
+  "referencia": "out/ref/franco_pbi4.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana que tiene las mejores cartas, gana que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 5.32,
+  "tono_agudo_db": -56.5,
+  "fondo_db": -55.3,
+  "ruido_ok": true
+ },
+ {
+  "preset": "leonardo_ccdl_clon",
+  "descripcion": "Leonardo (CcdlbriUyto64GgLEqRP)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "out/ref/leonardo_ccdl.wav"
+  },
+  "f0_mediana_hz": 137.0,
+  "duracion_s": 9.24,
+  "referencia": "out/ref/leonardo_ccdl.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+  "f0_variacion_st": 3.5,
+  "tono_agudo_db": -50.7,
+  "fondo_db": -51.7,
+  "ruido_ok": true
+ },
+ {
+  "referencias_transcritas": {
+   "out/ref/agustin_d09e.wav": "Atención, atención, esta oportunidad es única y es ahora, compra con descuento, llevate calidad garantizada y sorprendete, no esperes más.",
+   "out/ref/barbie_mpte.wav": "Para, mira esto, lo probé sin esperar demasiado y ahora lo uso todos los días, es práctico, queda hermoso y posta hace la diferencia.",
+   "out/ref/ezek_bolo.wav": "El comienzo siempre es hoy.",
+   "out/ref/franco_pbi4.wav": "y uno tiene suerte, una fantasía solitaria puede transformar totalmente un millón de realidades.",
+   "out/ref/geremias_lnrs.wav": "no se ahogen el uno al otro, nadie puede crecer a la sombra.",
+   "out/ref/jagay_6jq3.wav": "La voz puede transmitir confianza, despertar emociones y contar historias, porque comunicar no es solo hablar, es lograr que alguien sienta.",
+   "out/ref/juanchiofamerica_czkp.wav": "Un hombre que no confía en sí mismo nunca podrá confiar realmente en alguien más.",
+   "out/ref/leandro_6nvi.wav": "Podés usar esta voz para todo tipo de usos. Tus agentes de IA van a sonar muy bien.",
+   "out/ref/leonardo_ccdl.wav": "Debes aceptar el cambio como regla, pero no como tu gobernante.",
+   "out/ref/lisandro_nntk.wav": "Un hombre que no confía en sí mismo, nunca podrá confiar realmente en alguien más.",
+   "out/ref/lucia_ya5j.wav": "Lucía combina calidez y presencia, logrando que cada mensaje suene auténtico y memorable.",
+   "out/ref/masy_x6gc.wav": "El campo enseña que todo tiene su tiempo de espera.",
+   "out/ref/matias_34ru.wav": "Todos piensan en cambiar el mundo, pero nadie piensa en cambiarse a sí mismo.",
+   "out/ref/mauricio_jigv.wav": "Si un negocio pasa desapercibido, se terminó. Con impulso tu marca suena fuerte y vende todos los días.",
+   "out/ref/mirta_zxwb.wav": "es fatal entrar en cualquier guerra sin la voluntad de ganarla.",
+   "out/ref/natali_xlje.wav": "El fuego del hogar reúne más que cualquier otra cosa.",
+   "out/ref/rocio_r6lp.wav": "Debes aceptar el cambio como regla, pero no como tu gobernante.",
+   "out/ref/tomas_qk4x.wav": "Mira que sirvo para vender y atender clientes, igual estará aquí, usámenos más que no hay drama."
+  }
+ },
+ {
+  "no_descargadas": []
+ }
+]
