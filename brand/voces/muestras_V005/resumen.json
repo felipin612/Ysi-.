@@ -1,0 +1,72 @@
+[
+ {
+  "preset": "arg_charon_natural",
+  "descripcion": "Charon argentino (natural, exaggeration 0.5), con limpieza de ruido",
+  "voz": {
+   "referencia": "brand/voces/arg_charon.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   }
+  },
+  "f0_mediana_hz": 120.4,
+  "duracion_s": 11.11,
+  "referencia": "brand/voces/arg_charon.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte."
+ },
+ {
+  "preset": "arg_charon_expresiva",
+  "descripcion": "Charon argentino (expresiva, exaggeration 0.65), con limpieza de ruido",
+  "voz": {
+   "referencia": "brand/voces/arg_charon.wav",
+   "exaggeration": 0.65,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   }
+  },
+  "f0_mediana_hz": 117.9,
+  "duracion_s": 10.82,
+  "referencia": "brand/voces/arg_charon.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, Che, es todo un arte."
+ },
+ {
+  "preset": "arg_sadaltager_natural",
+  "descripcion": "Sadaltager argentino (natural, exaggeration 0.5), con limpieza de ruido",
+  "voz": {
+   "referencia": "brand/voces/arg_sadaltager.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   }
+  },
+  "f0_mediana_hz": 113.9,
+  "duracion_s": 13.17,
+  "referencia": "brand/voces/arg_sadaltager.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, Che, es todo un arte."
+ },
+ {
+  "preset": "arg_sadaltager_expresiva",
+  "descripcion": "Sadaltager argentino (expresiva, exaggeration 0.65), con limpieza de ruido",
+  "voz": {
+   "referencia": "brand/voces/arg_sadaltager.wav",
+   "exaggeration": 0.65,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   }
+  },
+  "f0_mediana_hz": 114.3,
+  "duracion_s": 13.03,
+  "referencia": "brand/voces/arg_sadaltager.wav",
+  "oido": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso che, es todo un arte."
+ },
+ {
+  "referencias_transcritas": {
+   "brand/voces/arg_charon.wav": "Cerrá un segundo los ojos y pensá en cuántas veces seguiste de largo sin frenar. A veces, entender una historia no es correr hasta el final. Es animarse a hacer una pausa y escuchar lo que pasa en el medio.",
+   "brand/voces/arg_sadaltager.wav": "Cerrá un segundo los ojos y pensá, ¿en cuántas veces seguiste de largo sin frenar? A veces, entender una historia no es correr hasta el final, es animarse a hacer una pausa y escuchar lo que pasa en el medio."
+  }
+ }
+]
