@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T12:59:50-03:00",
+ "actualizado": "2026-12-05T13:45:38-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "05/12: S009/S008 programados (06/12, 3 plataformas); pedido P011 (S010 Yamaguchi, S011 tráiler L003) para 07/12; alerta por S003 de YouTube (límite diario); L004 del 09/12 queda para el ciclo del 06/12",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:52:12-03:00",
+   "estado": "trabajando",
+   "tarea": "V008: clonando 105 voces argentinas para que Felipe elija",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-05T13:45:38-03:00",
    "errores": [],
    "pendientes": []
   },

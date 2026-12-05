@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voces argentinas</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--mut:#6b6b70;--acc:#2a6df4;--ok:#1f8a4c;--bad:#c0392b;--line:#e3e1dc}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e22;--ink:#ececef;--mut:#9a9aa3;--acc:#6f9bff;--ok:#4cc27f;--bad:#ff7a6b;--line:#2c2c32}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:1100px;margin:auto}h1{margin:0 0 4px;font-size:24px}p.sub{margin:0;color:var(--mut)}
+.bar{max-width:1100px;margin:10px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
+.bar button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{max-width:1100px;margin:auto;padding:0 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.c h2{font-size:16px;margin:0 0 2px;display:flex;gap:8px;align-items:baseline}.n{font-variant-numeric:tabular-nums;color:var(--acc);font-weight:700}
+.d{color:var(--mut);font-size:13px;margin:0 0 8px}.l{font-size:12px;color:var(--mut);margin-top:6px}
+audio{width:100%;height:36px}.m{font-size:12px;color:var(--mut);margin-top:6px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+</style>
+</head>
+<body>
+<header><h1>Voces argentinas de ElevenLabs</h1>
+<p class="sub" id="sub">Cargando…</p></header>
+<div class="bar" id="bar"></div>
+<main id="g"></main>
+<script>
+const JOB='../jobs/voz_elevenlabs/V008.json', DIR='../brand/voces/muestras_V008/';
+let voces=[], res={}, filtro='todas';
+async function cargar(){
+  voces=(await (await fetch(JOB)).json()).voces;
+  for(let k=0;k<6;k++){try{const r=await (await fetch(DIR+'resumen_'+k+'.json')).json();
+    r.forEach(x=>{if(x.preset)res[x.preset.replace(/_clon$/,'')]=x})}catch(e){}}
+  const hechas=Object.keys(res).length;
+  document.getElementById('sub').textContent=voces.length+' voces · '+hechas+' clonadas. Arriba: la voz real de ElevenLabs. Abajo: nuestro clon gratis diciendo la misma frase. Para elegir, responda el correo con los números.';
+  const bar=document.getElementById('bar');
+  ['todas','hombre','mujer'].forEach(f=>{const b=document.createElement('button');b.textContent=f==='todas'?'Todas':f==='hombre'?'Hombres':'Mujeres';
+    b.onclick=()=>{filtro=f;pintar()};b.dataset.f=f;bar.appendChild(b)});
+  pintar();
+}
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function pintar(){
+  document.querySelectorAll('.bar button').forEach(b=>b.classList.toggle('on',b.dataset.f===filtro));
+  const g=document.getElementById('g');g.innerHTML='';
+  voces.forEach((v,i)=>{
+    if(filtro!=='todas'&&v.genero!==filtro)return;
+    const r=res[v.nombre];const c=document.createElement('div');c.className='c';
+    let m='';
+    if(r){m='Entonación: '+(r.f0_variacion_st??'–')+' st · ruido: <span class="'+(r.ruido_ok?'ok">limpio':'bad">revisar')+'</span>';
+      if(r.oido)m+='<br>Se entiende: “'+esc(r.oido)+'”'}
+    c.innerHTML='<h2><span class="n">'+(i+1)+'</span>'+esc(v.voz)+'</h2><p class="d">'+esc(v.genero)+(v.edad?' · '+esc(v.edad):'')+' — '+esc(v.descripcion)+'</p>'+
+      '<div class="l">Voz real (muestra ElevenLabs)</div><audio controls preload="none" src="'+DIR+v.nombre+'_original.mp3"></audio>'+
+      (r?'<div class="l">Nuestro clon (gratis)</div><audio controls preload="none" src="'+DIR+v.nombre+'_clon.mp3"></audio><div class="m">'+m+'</div>':'<div class="m">Clon pendiente</div>');
+    g.appendChild(c)});
+}
+cargar();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+name: Voces argentinas por lote (preview ElevenLabs + clon Chatterbox)
+# Clona TODAS las voces de un pedido jobs/voz_elevenlabs/V###.json con "voces" usando la muestra pública
+# de cada voz (0 créditos de ElevenLabs) y Chatterbox (costo cero). Corre en fragmentos paralelos.
+on:
+  workflow_dispatch:
+    inputs:
+      job: {description: 'Pedido (jobs/voz_elevenlabs/V###.json)', required: true}
+permissions: {contents: write}
+jobs:
+  clonar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {frag: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11', cache: pip, cache-dependency-path: pipeline/requirements.txt}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: hf-chatterbox-mtl-v1}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r pipeline/requirements.txt librosa
+      - name: Clonar fragmento
+        run: python pipeline/voces_lote.py ${{ inputs.job }} ${{ matrix.frag }} 6
+      - name: Guardar muestras
+        run: |
+          ID=$(python -c "import json;print(json.load(open('${{ inputs.job }}'))['id'])")
+          git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
+          git add brand/voces/muestras_$ID && git commit -qm "Muestras $ID (fragmento ${{ matrix.frag }}): voces argentinas ElevenLabs clonadas con Chatterbox"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep $((RANDOM % 20 + 5)); done

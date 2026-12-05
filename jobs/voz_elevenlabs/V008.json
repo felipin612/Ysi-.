@@ -1,0 +1,963 @@
+{
+ "id": "V008",
+ "pedido": "Correo de Felipe 05/12/2026 13:21 (16:21 UTC): 'estan bien, pero necesito otro acento, agarra todos los acentos argentinos de elevenlabs y haz tu trabajo de recien, luego pasamelas y te digo cuales usamos'.",
+ "metodo": "Se toman TODAS las voces de la biblioteca de ElevenLabs con acento argentino/rioplatense (filtro es + argentine, 05/12/2026: 107 resultados; se excluyen Claudio y Reynaldo, ya probadas en V007, y Zoe, que es latinoamericana neutra). Como referencia se usa la muestra pública gratuita de cada voz (preview_url, 0 créditos): con los ~6.000 créditos gratis que quedan solo alcanzaría para ~16 grabaciones. Cada voz se clona con Chatterbox (costo cero) diciendo la misma frase del truco que V006/V007. Cuando Felipe elija, a las elegidas se les graba una referencia propia de 25 s con créditos gratis (como V007) para mejorar el clon.",
+ "texto": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+ "voz_base": {
+  "cfg_weight": 0.5,
+  "exaggeration": 0.5,
+  "temperature": 0.8,
+  "por_frase": false,
+  "post": {
+   "suave": true
+  }
+ },
+ "fragmentos": 6,
+ "voces": [
+  {
+   "nombre": "delfina_1109",
+   "voz": "Delfina - Gentle and Bright",
+   "voice_id": "1109HrZokF5kFYLOwVM4",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "A gentle, bright young Argentine Spanish female voice with a soft, youthful warmth, lovely for children's stories, audiobooks and narration.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1109HrZokF5kFYLOwVM4/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiZTI0ODlkZmQtYTc2NS00ZDVkLTg4NmYtYWM3M2QzYTRhZGY2Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "mirta_zxwb",
+   "voz": "Mirta - Rich and Soulful",
+   "voice_id": "ZxwBjAVRQs7nFLdaWAy9",
+   "genero": "mujer",
+   "edad": "middle_aged",
+   "descripcion": "A rich, soulful middle-aged Argentine Spanish female voice with a deep, lightly raspy tone that draws listeners into novels and narration.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/ZxwBjAVRQs7nFLdaWAy9/9f3c91ed-cea0-4060-aa54-fb05068ca6df.mp3"
+  },
+  {
+   "nombre": "baltasar_if7m",
+   "voz": "Baltasar - Mellow and Inviting",
+   "voice_id": "IF7mT3AwLR3Ujpny8Lb3",
+   "genero": "hombre",
+   "edad": "middle_aged",
+   "descripcion": "A mellow, inviting middle-aged Argentine Spanish male voice with a relaxed, slightly breathy warmth, made for audiobooks and long-form stories.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/IF7mT3AwLR3Ujpny8Lb3/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiODI4ZmEzOTgtMTJhMy00MzBkLTliZTktMTZkNTY3YWJlZmQ1Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "milagros_lald",
+   "voz": "Milagros - Rich and Compelling",
+   "voice_id": "laldjpULk2bQUHATxZoS",
+   "genero": "mujer",
+   "edad": "middle_aged",
+   "descripcion": "A rich, compelling middle-aged Argentinian female voice with a deep, smooth tone that gives adverts and campaigns a premium feel.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/laldjpULk2bQUHATxZoS/1b8a9dc5-0b20-4a35-aed7-d94fc15cdf7d.mp3"
+  },
+  {
+   "nombre": "florencia_s0zw",
+   "voz": "Florencia - Polished and Confident",
+   "voice_id": "S0ZwT9UrXW0aXD1IpCkF",
+   "genero": "mujer",
+   "edad": "middle_aged",
+   "descripcion": "A polished, confident middle-aged Argentinian Spanish female voice with a Rioplatense lilt, made for commercials, brand films and promos.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/S0ZwT9UrXW0aXD1IpCkF/a6107a1f-042d-42b7-94f9-782dd2aafc9e.mp3"
+  },
+  {
+   "nombre": "nahuel_aysc",
+   "voz": "Nahuel - Upbeat and Charismatic",
+   "voice_id": "AYsCmpDhPcHnzDaY1aUt",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "An upbeat, charismatic young Argentinian male voice with a natural Rioplatense swing, perfect for youthful ads, launches and social campaigns.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/AYsCmpDhPcHnzDaY1aUt/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiZDY2NTM3ZGQtN2I4Ni00YTQ1LTlmZDgtYWY5ZTA2ZjZmNDZlLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "gonzalo_mggt",
+   "voz": "Gonzalo - Energetic and Assured",
+   "voice_id": "MGGTGrV62sRHdmd7Jywh",
+   "genero": "hombre",
+   "edad": "middle_aged",
+   "descripcion": "An energetic, assured middle-aged Argentinian Spanish male voice with a bright edge, ideal for radio spots, promos and product launches.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/MGGTGrV62sRHdmd7Jywh/86f81ce4-6e1c-422c-a02b-64119ba99d33.mp3"
+  },
+  {
+   "nombre": "rocio_r6lp",
+   "voz": "Rocío - Warm and Captivating",
+   "voice_id": "r6LPHDJdODV14IiyK4z4",
+   "genero": "mujer",
+   "edad": "middle_aged",
+   "descripcion": "A warm, captivating middle-aged Argentinian Spanish female voice with a slightly raspy depth, made for audiobooks and immersive storytelling.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/r6LPHDJdODV14IiyK4z4/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiZmIzNjZmZjMtMzFmZi00M2NhLWFkZjEtYmQ1NTc0MDc5YmY1Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "andrea_cpyv",
+   "voz": "Andrea – Voz Argentina",
+   "voice_id": "cpyVq55GSZbVc2KGJvmt",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Voz femenina adulta, español argentino rioplatense, tono cálido, natural y expresivo. Ideal para narración de audiolibros.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/fd60a47299514fc4999198d4f9eb8252/voices/cpyVq55GSZbVc2KGJvmt/a1ed1f04-b7b3-4a70-87f5-fc5249954068.mp3"
+  },
+  {
+   "nombre": "tomas_g7zv",
+   "voz": "Tomas",
+   "voice_id": "g7zVL4nBvxHZG9QXy1mM",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "una voz 100% argentina. calma pero con fondo",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4fae7fdaf8464ea5b1f04cb8c05af650/voices/g7zVL4nBvxHZG9QXy1mM/03488886-a00c-48fc-ae99-feff085b2c9d.mp3"
+  },
+  {
+   "nombre": "luciano_o9hw",
+   "voz": "Luciano Vignolo V3",
+   "voice_id": "O9HwbX9rbQPRXs00ekmd",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Una voz genial",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a8bebe5bee4f44339944a45670d44bb4/voices/O9HwbX9rbQPRXs00ekmd/35014fe3-2ee8-4690-8f63-53666d5320a1.mp3"
+  },
+  {
+   "nombre": "rafael_ne5l",
+   "voz": "Rafael",
+   "voice_id": "Ne5lkCOR0C6ZYz9ulbrG",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Natural",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2c4d3a5e442f41e6a5be30de1768f223/voices/Ne5lkCOR0C6ZYz9ulbrG/c73f3782-361c-49ec-81b2-0a4322dc225d.mp3"
+  },
+  {
+   "nombre": "lucas_re0t",
+   "voz": "Lucas - Warm & Reflective",
+   "voice_id": "re0TIEv8CfCZJ9nnGeLn",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "A young adult male voice with a naturally deep, warm tone and a subtle raspy texture. Calm, introspective, and articulate, with a relaxed pace and a slightly me",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/71dafdf74efd4392bdca5d175fdd217d/voices/re0TIEv8CfCZJ9nnGeLn/a2ff53e8-5812-4ae2-ae39-2e9297cac29b.mp3"
+  },
+  {
+   "nombre": "juanchiofamerica_czkp",
+   "voz": "Juanchiofamerica",
+   "voice_id": "CzkPDbeaChfMe9viILX7",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz masculina argentina, cálida y expresiva, con acento rioplatense natural. Cercana, carismática y versátil; transmite humor, emoción y confianza. Ideal para r",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2254efef0aab414098a52a02adcfbe41/voices/CzkPDbeaChfMe9viILX7/f86e28ff-04ef-44cf-8a86-7d52c1ad7f8f.mp3"
+  },
+  {
+   "nombre": "martin_lnsq",
+   "voz": "Martin calbucoy",
+   "voice_id": "Lnsq2I8TzeNpjACvFQ3h",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "una voz humana y calida",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/49c4121047a447e3aebc07235d456223/voices/Lnsq2I8TzeNpjACvFQ3h/5e5dcb80-512b-460e-bfa1-c2aae761ee78.mp3"
+  },
+  {
+   "nombre": "maxiaraya2027_7waq",
+   "voz": "MaxiAraya2027",
+   "voice_id": "7waQscF7Fw0I2p5o3FGm",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Voz ideal para narración, entretenimiento, noticias, videojuegos y más.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/251315923dbb4e5295a7820b847d7bfb/voices/7waQscF7Fw0I2p5o3FGm/DBbbIo5Gd3CkvWcBHhbH.mp3"
+  },
+  {
+   "nombre": "patricio_8cqz",
+   "voz": "Patricio",
+   "voice_id": "8cQzlh6lShmndqJg4Yxw",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "una voz que es levemente ronca con una caracteristica argentina,",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8b68910713104a1d9e0f8ce867f60eb7/voices/8cQzlh6lShmndqJg4Yxw/nD9K15qAzvAfdvgeb9sq.mp3"
+  },
+  {
+   "nombre": "santo_cnbi",
+   "voz": "Santo",
+   "voice_id": "CNBiCLtxaJJKQwl4Hq2q",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Español rioplatense (argentino). Tono directo, cercano y con energía, como en reels de Instagram sobre inteligencia artificial y tecnología.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/49de857031884f98913c1ddeaa8882d2/voices/CNBiCLtxaJJKQwl4Hq2q/e8ee1c0c-4f45-4926-8a1b-3a7f5b802987.mp3"
+  },
+  {
+   "nombre": "carlos_skfo",
+   "voz": "CARLOS REARTE - noticias - podcast",
+   "voice_id": "SkFOGqulyTgnT5QVvUQl",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "TONO MEDIO",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/SkFOGqulyTgnT5QVvUQl/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIzMTA3NWM5MDBjZmI0MjI2YTMzYTFkZTM3ODI0MjViNiIsImZpbGVuYW1lIjoiYjJmZjdkNDctZGQ5YS00ZTE3LWI3ZGEtZDRkN2ZiYzdkMjNiLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "natali_xlje",
+   "voz": "Natali - Bienestar y Corporativo",
+   "voice_id": "xLJeSgze3ILKo6rGXhqH",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Voz femenina en español rioplatense. Tono cálido, sereno, empático y altamente profesional. Diseñada para nichos de alta retención: bienestar (mindfulness, medi",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4bf137195b5b4c7d902fae252e653883/voices/xLJeSgze3ILKo6rGXhqH/8360b9ce-fb45-48ee-8be5-95d2ff760c45.mp3"
+  },
+  {
+   "nombre": "tomas_gpnj",
+   "voz": "Tomás - Friendly High pitched Argentine",
+   "voice_id": "gpNJzVUAYfxYn4LZQs0k",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Vibrant, male, high pitched friendly Argentine voice. Best suited for friendly characters, story telling and charismatic/joyful conversations.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/43d3978a095f4aa5abf0d0055563ac4f/voices/gpNJzVUAYfxYn4LZQs0k/7e9e4b88-9b42-4ba6-a53f-97f32dc3d39b.mp3"
+  },
+  {
+   "nombre": "renzo_vnto",
+   "voz": "Renzo - Tranquilo y ameno",
+   "voice_id": "vNtowgv1Szxvy9Z3tlRf",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Esta voz es una voz relajada, de un argentino promedio en sus 23 años",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c1af855cd7454f0caca344ef5e377080/voices/vNtowgv1Szxvy9Z3tlRf/5e96c842-9c9a-41cc-be24-c7e3b9cb5de3.mp3"
+  },
+  {
+   "nombre": "nicolas_5v6y",
+   "voz": "Nicolás - Calm and Natural",
+   "voice_id": "5v6YSGBv8Rbr7ufiFR1t",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "A warm, natural, and inviting voice with a relaxed, modern vibe. Perfect for conversational narration, e-learning, lifestyle content, and podcasts looking for a",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/116e23a77f1c4a0cae0dfa851f92f5c0/voices/5v6YSGBv8Rbr7ufiFR1t/hZWGFJF8pebIQ8Mcbpay.mp3"
+  },
+  {
+   "nombre": "fede_ftg2",
+   "voz": "Fede",
+   "voice_id": "ftg21RYfzul4HCMjaJwz",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Relajado- Natural",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/66c8c7f5acb1495097068bba8f563b35/voices/ftg21RYfzul4HCMjaJwz/34c3fd75-c07e-46a5-9854-8e475993af42.mp3"
+  },
+  {
+   "nombre": "julieta_yltq",
+   "voz": "Julieta - Argentine Warm & Friendly",
+   "voice_id": "YLtqUTaEXb7a9MAYuJu4",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Voz femenina joven adulta con acento argentino rioplatense, cálida, cercana y muy expresiva. Ritmo fluido y conversacional, como si le hablara directo al oyente",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/95196ab66f3742b7a5e2835d9d019332/voices/YLtqUTaEXb7a9MAYuJu4/f301497a-830d-4f4b-a636-1791e6b6269c.mp3"
+  },
+  {
+   "nombre": "jagay_6jq3",
+   "voz": "Jagay – Deep, Warm Rioplatense Narrator",
+   "voice_id": "6Jq3XJ9putvRGLuqYYRX",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Deep, warm male baritone with a Rioplatense (Uruguayan/Argentine) Spanish accent. Resonant, natural and trustworthy, with clear diction. Moves easily from intim",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ee6f1caf9035409c966db773972ddcc4/voices/6Jq3XJ9putvRGLuqYYRX/bGFFnVf6iY6LzS1kudLN.mp3"
+  },
+  {
+   "nombre": "cande_yfyk",
+   "voz": "Cande - La amiga porteña",
+   "voice_id": "yFykvY9iSJewrANOC0cU",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Casual, cercana y sin tono de locutora. Voz joven porteña con acento rioplatense para publicidad conversacional: avisos para redes sociales, pauta digital, vide",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/e12aad3b0be7482181e7bd4b92bfc275/voices/yFykvY9iSJewrANOC0cU/i1I4wkRoN9iWC6ExCoCM.mp3"
+  },
+  {
+   "nombre": "carlos_n0bf",
+   "voz": "Carlos - Argentinian Narrator",
+   "voice_id": "n0bF9TsFNliKzI7wyJ2H",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Male voice in Argentinian Spanish with a measured pace and thoughtful delivery. Well suited to audiobooks, essays, documentaries, and educational content. A dis",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1d610f555b67479fa151a95255bd1c44/voices/n0bF9TsFNliKzI7wyJ2H/d660198e-0559-450f-b215-09c364cc3bbc.mp3"
+  },
+  {
+   "nombre": "kadrath_85il",
+   "voz": "Kadrath - Spanish Storyteller",
+   "voice_id": "85ilFs2t5qHaaSGUtLFW",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "A captivating male Spanish voice with an authentic Argentinian accent. Deep, expressive, energetic, and naturally charismatic. Perfect for cinematic storytellin",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c89fc5b4b97548bba02dee9302a6f517/voices/85ilFs2t5qHaaSGUtLFW/AlmowwvZ2tuxYd8dBXcR.mp3"
+  },
+  {
+   "nombre": "paul_dchy",
+   "voz": "Paul - Argentino Uruguayo",
+   "voice_id": "dChy4ih9MLx375Se3g65",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Voz de hombre joven, estilo rioplatense (uruguayo argentino). Conversacional y de narración.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7e1dc94337074a54beae9e74af7c78b9/voices/dChy4ih9MLx375Se3g65/7ixZuESGazA21t6SJIeF.mp3"
+  },
+  {
+   "nombre": "paula_gw0p",
+   "voz": "PAULA",
+   "voice_id": "Gw0PmOYeUACNaayaqvtE",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Voz amigable, cancheras, pero formal, para usar ne renders, videos de viajes, real state",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d87e02a1b22540d481ce4acae1fc3ecb/voices/Gw0PmOYeUACNaayaqvtE/e49d2854-a073-41b0-ae47-030aea713cab.mp3"
+  },
+  {
+   "nombre": "mauricio_jigv",
+   "voz": "Mauricio - Publicidad cálida | Argentina",
+   "voice_id": "jIgvw3W75cbd6IP0JYwL",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz masculina argentina (español rioplatense), cálida, segura y cercana. Ideal para publicidad, spots de radio, TV y redes sociales, locución comercial, videos ",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d20879c53a494c56825b6074c0eb8a87/voices/jIgvw3W75cbd6IP0JYwL/Iu97uZ7GhtvPR0dAWcGF.mp3"
+  },
+  {
+   "nombre": "juanma_n6ar",
+   "voz": "Juanma - Deep Cinematic | Argentina",
+   "voice_id": "N6aRe3hk1YqaHDtQpTAH",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Deep, resonant Argentine male narrator with a calm, cinematic authority. Slow, measured pacing and a warm low register: ideal for movie trailers, documentaries,",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4b4bc8e723a440c1b764967cccdc0eb8/voices/N6aRe3hk1YqaHDtQpTAH/6c471221-7d60-4c51-b819-f77a4152ea2c.mp3"
+  },
+  {
+   "nombre": "aletto_foxj",
+   "voz": "Aletto",
+   "voice_id": "foxJlVNfFrdD4oog5Ra7",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Una voz masculina y argentina. Lector y tranquilo.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/foxJlVNfFrdD4oog5Ra7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIzODEyY2ZkMDdlMWM0Y2U0YmQ1NzVjZTBmMTczYjE3YyIsImZpbGVuYW1lIjoiZTM5MWFhM2EtY2YzNC00ZDAyLThmMTQtOTQ1NDU4YzliOWVlLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "marcelo_uutf",
+   "voz": "Marcelo",
+   "voice_id": "UutFQgqcb6VAueuyyY5p",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "hombre 44 años argentino viviendo en españa",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/34441d0f83fa4beb9668d4300c47a935/voices/UutFQgqcb6VAueuyyY5p/b6fcad23-1cf8-47b5-b886-9bc5f4b73aa3.mp3"
+  },
+  {
+   "nombre": "sol_ijxn",
+   "voz": "Sol - Warm Publicity | Argentina",
+   "voice_id": "ijxn8I4NzJccD2Sa7lcj",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Voz femenina argentina, cálida y persuasiva, con cercanía natural. Ideal para publicidad, avisos de radio y video, locución comercial, narración, podcasts y con",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/14b2d6aa3754483a8f4425bd68c68eb6/voices/ijxn8I4NzJccD2Sa7lcj/CjuLlpj6nHwb4AqaLeYW.mp3"
+  },
+  {
+   "nombre": "franco_jbwm",
+   "voz": "Franco - Confident Publicity | Argentina",
+   "voice_id": "jbWMqMKDKL7X0v1DXTHH",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz masculina argentina, madura y segura, con calidez cercana. Ideal para publicidad, avisos de radio y video, locución comercial, narración, podcasts y conteni",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4b4bc8e723a440c1b764967cccdc0eb8/voices/jbWMqMKDKL7X0v1DXTHH/elNAZTSOkWSAK9tArr4e.mp3"
+  },
+  {
+   "nombre": "masy_x6gc",
+   "voz": "MASY",
+   "voice_id": "x6gcQQnht9kyuC1BTUOM",
+   "genero": "",
+   "edad": "",
+   "descripcion": "Voz en español de Argentina, con mi acento argentino natural y un estilo cercano, conversacional y expresivo. Para narrar videos de videojuegos, noticias y entr",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3777b7bad76d423da990d97ca4396acb/voices/x6gcQQnht9kyuC1BTUOM/fc62a3d8-3321-46ed-a2e8-c651e27a6af0.mp3"
+  },
+  {
+   "nombre": "agustina_tzvh",
+   "voz": "Agustina - Poised and Personable",
+   "voice_id": "TZvhlMgMw2P4gPSuD8v7",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "A clear, middle-aged Argentine female voice with a polished Buenos Aires accent and a calm, confident cadence. Her attentive, reassuring tone builds instant tru",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/TZvhlMgMw2P4gPSuD8v7/fa9962d6-454f-4599-940e-a2a00032d1b8.mp3"
+  },
+  {
+   "nombre": "martina_oq8k",
+   "voz": "Martina - Warm and Easygoing",
+   "voice_id": "oq8K6jJPiW08295EbH2y",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "A friendly, young Argentine female voice with the characteristic Rioplatense melody and a relaxed, natural rhythm. She sounds like a trusted friend on the other",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/oq8K6jJPiW08295EbH2y/3e446ff2-2ee7-42a6-bb4b-00848b01e385.mp3"
+  },
+  {
+   "nombre": "uriel_s9xw",
+   "voz": "Uriel-Raspy and Husky texture",
+   "voice_id": "S9xWbRwkWxZfSdk9ZG27",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Deep, raspy Argentine Spanish male voice with a warm, husky texture. Energetic, upbeat and optimistic — it sounds like someone genuinely excited to tell you som",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/39e477e3fc854ad1859a1e2110e7f1c7/voices/S9xWbRwkWxZfSdk9ZG27/6FYEZk3qWHMHhDtVNeWu.mp3"
+  },
+  {
+   "nombre": "octavio_ymww",
+   "voz": "Octavio - Calm Narrator",
+   "voice_id": "YmwwQQdY9i3i0hBWn1SD",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz masculina cálida y grave con acento argentino natural. Cercana, clara y con personalidad: suena a una persona real, no a un locutor robótico. Ideal para nar",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/e300fdb8f8334f429807739c3158d10a/voices/YmwwQQdY9i3i0hBWn1SD/bb901f15-78f9-4ea6-a4ab-1c3684f6a94d.mp3"
+  },
+  {
+   "nombre": "chelo_sxii",
+   "voz": "Chelo - Young, Publicity and Characters",
+   "voice_id": "SxiIZdPt3fsiAenlubTX",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Voz masculina rioplatense (Argentina), cálida y con autoridad natural: ideal para publicidad, marketing y locución de marca. Tono cercano y confiable, ritmo nat",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2550823b38a04302b19541fe6669879d/voices/SxiIZdPt3fsiAenlubTX/dfeb7587-eb88-413f-8992-809a7e3d02f8.mp3"
+  },
+  {
+   "nombre": "barbie_mpte",
+   "voz": "Barbie – Fresh & Friendly Social Ads",
+   "voice_id": "mPteaOsPT4FrQ0lJIVEm",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "A bright, warm, and naturally engaging female voice with an authentic Argentinian Spanish accent. Perfect for social media ads, Instagram Reels, TikTok, UGC con",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/be033692024c4470a846f9294f4e8c06/voices/mPteaOsPT4FrQ0lJIVEm/HKKIqmc03LfxdTdAPqed.mp3"
+  },
+  {
+   "nombre": "pedro_o00t",
+   "voz": "Pedro - Deep, Confident, Smooth",
+   "voice_id": "O00tZiHVGzUDE9eqys2a",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "A smooth and deep narrator voice. It balances a dramatic weight for fantasy lore with a clear, engaging tone for non-fiction storytelling.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/139b478ebcb74e95b8e10e84dc2f79d5/voices/O00tZiHVGzUDE9eqys2a/a856abee-91f8-4dc8-af41-f5b7a36ed640.mp3"
+  },
+  {
+   "nombre": "gabi_8jv0",
+   "voz": "Gabi - Friendly, Publicity and Casual | Argentina",
+   "voice_id": "8jv0VaaN6d7mWZAeGj79",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Voz femenina cálida y persuasiva, ideal para publicidad y contenido de marca. Con el acento auténtico de Argentina y Uruguay — perfecta para campañas que buscan",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f7ad454510f484f8dfc901553cb090f/voices/8jv0VaaN6d7mWZAeGj79/rs8n8CDS5pM53VQFYnsc.mp3"
+  },
+  {
+   "nombre": "maria_ijtt",
+   "voz": "María Clara",
+   "voice_id": "Ijttjw6CdvycjUKTr2EW",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Argentina - profunda - educativa",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1eecc542daad4e4a976be115d1227ea1/voices/Ijttjw6CdvycjUKTr2EW/75d4c4df-544c-47d0-bd53-660e1814710d.mp3"
+  },
+  {
+   "nombre": "diego_5da4",
+   "voz": "Diego - Friendly, Publicity and Casual | Argentina",
+   "voice_id": "5da4nOCHLuswM3TyAUSo",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz cálida y accesible perfecta para narraciones conversacionales, podcasts y contenido comercial. Natural y convincente para proyectos que necesitan un tono ce",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f7ad454510f484f8dfc901553cb090f/voices/5da4nOCHLuswM3TyAUSo/bGAk3U4aKvyYK59fcXQb.mp3"
+  },
+  {
+   "nombre": "voz_gscu",
+   "voz": "Voz Franco Profesional",
+   "voice_id": "gScuWMB6Yxc0HpzZu7Xv",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Calmada, Joven, Cálida, Amigable, Juguetón.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/19e9e8f3ee1b4c0396e829dfc3d1addd/voices/gScuWMB6Yxc0HpzZu7Xv/e94b2741-29f4-4453-9534-8dbddfc032a2.mp3"
+  },
+  {
+   "nombre": "geremias_lnrs",
+   "voz": "Geremias",
+   "voice_id": "lnrShIcOmPuQ4s55nFiA",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Voz con acento Argentino, es una voz prolija y estable. Ideal para Atención telefónica o agentes de voz",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/e1fe1706e9c440f8a1d4703e01f66457/voices/lnrShIcOmPuQ4s55nFiA/aeb36d6f-7b56-49f5-8719-62d678564902.mp3"
+  },
+  {
+   "nombre": "andres_xzuw",
+   "voz": "Andrés - Natural & tranquilo",
+   "voice_id": "xzUwWse1B1nyc4pXhaLG",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Voz argentina natural y calma, especial para conversaciones",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2d4fe437350c4706b8796da063518705/voices/xzUwWse1B1nyc4pXhaLG/d9d1b954-0ff8-4189-a272-0da8d215cd79.mp3"
+  },
+  {
+   "nombre": "pablo_jxkq",
+   "voz": "Pablo, Argentino, Córdoba",
+   "voice_id": "JXKQ929SO0LLl7spbEAI",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz argentino, de Córdoba.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JXKQ929SO0LLl7spbEAI/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyYTk1NDljZjJmMDk0NTE1ODliMmVmNGU3ZTJmYTg2ZiIsImZpbGVuYW1lIjoiZDBmOTc4OTctZmZlOS00MWYwLTg3NjktN2EzMmQzZWQ3NmE1Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "sofia_h60r",
+   "voz": "Sofía - Natural and Expressive",
+   "voice_id": "h60rOzgfLmYsntfqgGu2",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "A vibrant Argentine female voice with a natural Rioplatense accent and real charisma. Sofía brings a natural personality to character work, animation, audiobook",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/46729e6e72e74a6abe515a26bd5f16b2/voices/h60rOzgfLmYsntfqgGu2/5fUPdPyMf2BPhm3UPNWm.mp3"
+  },
+  {
+   "nombre": "melody_5ufz",
+   "voz": "Melody - Meditativa y Suave",
+   "voice_id": "5UFzavnH3OCXmnkfTBPr",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Voz femenina argentina con una calidez natural y cadencia melódica. Su ritmo suave y pausado, sumado a un sutil tono rioplatense, es ideal para acompañar conten",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1943fd292baf4a76a4615183b0d4c1e4/voices/5UFzavnH3OCXmnkfTBPr/PP4an3zdwHzjWCV6XbEB.mp3"
+  },
+  {
+   "nombre": "bornices_pk2m",
+   "voz": "Bornices",
+   "voice_id": "PK2M4NgDdFrytPlY6hF2",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz de locutor y abogado paranaense, claro, estudiado, grabe, ocurrente.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1a1b310e32c941be9498ce84d43a5680/voices/PK2M4NgDdFrytPlY6hF2/55a4c061-b098-4dcd-b6dd-320d686d5554.mp3"
+  },
+  {
+   "nombre": "ezek_bolo",
+   "voz": "EzeK",
+   "voice_id": "Bolo9TuKD94c3ztuJyD8",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Terror, suspenso, de naracción, Latina. EzeK -Professional Latin American Spanish - Young male with a neutral Elegant Latin-American accent. Great for commerci",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cf4f8a8258a04c9ca35a8aa7fab45f17/voices/Bolo9TuKD94c3ztuJyD8/255f5fdf-12b3-4810-b863-0ec7da49f60f.mp3"
+  },
+  {
+   "nombre": "nieve_nafx",
+   "voz": "Nieve - Argentinian Grandmother",
+   "voice_id": "nAFxIJGj7iSTeltygOfB",
+   "genero": "mujer",
+   "edad": "old",
+   "descripcion": "Abuela argentina con voz candida, decidida y agradable. Ideal para contar historias, crear contenido comercial, narrar y charlar.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a81cffb0e9d040f3bb0eb2db26c4603d/voices/nAFxIJGj7iSTeltygOfB/ywHX7pYF0WbKuamEHkAK.mp3"
+  },
+  {
+   "nombre": "isabela_1ctz",
+   "voz": "Isabela - Meditations & ASMR - Spanish",
+   "voice_id": "1ctzUhkgUOhdrYPLo67n",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Soft, deep, and soothing Spanish female voice. Perfect for guided meditations, mindfulness, positive affirmations, wellness content, and ASMR. Warm tone, slow p",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1ctzUhkgUOhdrYPLo67n/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI2MTgzZWJiODMzNTI0NmM5ODBhN2JiMzgzMDE5OTQ5NSIsImZpbGVuYW1lIjoiNjE4YTc1OGMtOWRlOS00YTgwLWJlMmQtZTdiNmRjMmJmMjI5Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "maxiargames2026_rooc",
+   "voz": "MaxiArgames2026",
+   "voice_id": "rooCDyI2p1wGjgC5O5lH",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Voz de mediana edad ideal para narraciones de entretenimiento, publicidad y podcast. ",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/rooCDyI2p1wGjgC5O5lH/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhYTQyNjIzMjc0Mjk0MDNjOTE2ODM3NzczMmU5ODAxZCIsImZpbGVuYW1lIjoiOGIwMTgzMTUtMmNjZi00OWRkLWFmYmQtOWZmYjU3MmI0N2VhLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "martin_9fg0",
+   "voz": "Martin - Atención al cliente - Comercial",
+   "voice_id": "9FG0AH71kXEuvM9IJg7u",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Argentino Cordobés especializado en atención al cliente, departamento comercial y creación de anuncios y publicidad.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f9590bfc718348809e87f3fa22597916/voices/9FG0AH71kXEuvM9IJg7u/6JYAorXnwPUjjFXRftbk.mp3"
+  },
+  {
+   "nombre": "ramiro_mijj",
+   "voz": "Ramiro - Rugged and Friendly",
+   "voice_id": "MiJJKGin5bH1BLsDszL2",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "A natural, male voice with a warm, earthy texture. He has an authentic, unpolished charm that makes his Argentinian accent feel grounded and very relatable.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/MiJJKGin5bH1BLsDszL2/48e146e7-8ea2-4c57-8bba-3a7dad5ab0a1.mp3"
+  },
+  {
+   "nombre": "lisandro_nntk",
+   "voz": "Lisandro - Mellow and Suave",
+   "voice_id": "nnTkGIqnpqpdIrWbRAtF",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Smooth, deep-toned male voice with a relaxed Argentinian lilt.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nnTkGIqnpqpdIrWbRAtF/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiYTUwNTA0N2QtNjE3Mi00MzM1LWFlMjktZjE4NjA5M2ZmODRmLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "renzo_achf",
+   "voz": "Renzo - Bold and Urban",
+   "voice_id": "acHf5gp7AGOY30tJjvD4",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Confident, energetic, modern, street-smart male voice.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/acHf5gp7AGOY30tJjvD4/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiNWY1NDVmYmItZTBhYS00ZGZlLTk1MGUtM2NhYWU5NzE2MmRiLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "bautista_hw05",
+   "voz": "Bautista - Smooth and Articulated",
+   "voice_id": "Hw05DSJqSd5iZ9AswbcE",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Clear, standard Argentine accent, neutral and professional.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/Hw05DSJqSd5iZ9AswbcE/61e25a9e-605f-4446-9ce3-ed31d9f1ba13.mp3"
+  },
+  {
+   "nombre": "facundo_qnvu",
+   "voz": "Facundo - Rhythmic and Expressive",
+   "voice_id": "qnvusyIjzlSoWYJ0C2Nm",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Young Argentinian male, melodic intonation, relaxed confident flow.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/qnvusyIjzlSoWYJ0C2Nm/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoiZmRkYzViMTktNzkwYy00OGE1LWFhNDYtMDg2OTM4NDlmZjk5Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "fabricio_g7ay",
+   "voz": "Fabricio",
+   "voice_id": "G7aYGgO2QAqZxJTPIPu0",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Voz perfecta para narración de historias.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c2490ec04843437da087f5576f69ba6e/voices/G7aYGgO2QAqZxJTPIPu0/e3cc7ed7-1e38-4c07-a205-b9dbb8fa90c6.mp3"
+  },
+  {
+   "nombre": "martin_vudq",
+   "voz": "Martin Kalbin - Argentinian Narrator Locutor Nacional",
+   "voice_id": "vUDqkM079lgh7IBce6ei",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Warm, natural narrator for documentaries, YouTube and educational content.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/vUDqkM079lgh7IBce6ei/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNjE2YjA5NDI2YzA0NGYyYmRjY2I4YTE5ZDI3NjZlZiIsImZpbGVuYW1lIjoiN0FkU2ZTRzlJdGtjdmtYbEJTZE8ubXAzIiwidGltZXN0YW1wIjoxNzk2NDg2NDAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "nombre": "leandro_6nvi",
+   "voz": "Leandro - Versatile and Charismatic",
+   "voice_id": "6NviSCQ9jcQTnryEFRc1",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Argentinean natural conversations and narrations.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/97e7cd8fda10448aa0609fc086ad929e/voices/6NviSCQ9jcQTnryEFRc1/miqrn856NSZNgOY7XDuT.mp3"
+  },
+  {
+   "nombre": "roma_6mo5",
+   "voz": "Roma",
+   "voice_id": "6Mo5ciGH5nWiQacn5FYk",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Soft husky voice.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b278ac7736434d48b8a05b2a6162de00/voices/6Mo5ciGH5nWiQacn5FYk/o4HrLH8KpxJUp60etPjT.mp3"
+  },
+  {
+   "nombre": "maxiaraya2026_c22c",
+   "voz": "MaxiAraya2026",
+   "voice_id": "C22CAiFV8Zbbir1IaT0c",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Narrar entretenimiento, noticias, podcast.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/9021edbec18348acbc3628e859b6652a/voices/C22CAiFV8Zbbir1IaT0c/d4fb05f1-302d-4fb8-a5af-4291d1241639.mp3"
+  },
+  {
+   "nombre": "nicolas_a4rn",
+   "voz": "Nicolas (conversacional)",
+   "voice_id": "a4Rnq6xoXLwW9h60Ay5h",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Conversational voice for AI agents.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d21bacf95e7d4ef08010e68db0ac913d/voices/a4Rnq6xoXLwW9h60Ay5h/KlnIKfIfrm0ODxPl8SRl.mp3"
+  },
+  {
+   "nombre": "thibisay_knhu",
+   "voz": "Thibisay - Uruguaya",
+   "voice_id": "knhUzs4lao5jJEzGotGw",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Amena, narrativa, con expresión. Uruguaya.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/00c5507c5159433db2c331ee63aa1e5f/voices/knhUzs4lao5jJEzGotGw/035815f4-7fe0-4c7a-9711-d621d124169f.mp3"
+  },
+  {
+   "nombre": "eduardo_hwlk",
+   "voz": "Eduardo",
+   "voice_id": "hWlKHuPiFgEVc4rtnFfm",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Porteño (CABA), composed, confident, refined.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/user_3501kems97ype9gazjy2kdjbfajf/voices/hWlKHuPiFgEVc4rtnFfm/c025815a-f911-481c-a438-c85be4de627c.mp3"
+  },
+  {
+   "nombre": "tomas_qk4x",
+   "voz": "Tomas - Argentina y Uruguaya",
+   "voice_id": "QK4xDwo9ESPHA4JNUpX3",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "La mejor voz rioplatense.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/vJtTMMvU5CQG2SY5r4VxTvat2Rx2/voices/QK4xDwo9ESPHA4JNUpX3/Cre2oN0Rp6hskV93Wzjs.mp3"
+  },
+  {
+   "nombre": "meditacion_chvf",
+   "voz": "Meditacion Vale",
+   "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Soft, calm voice.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/NorLMfGgkMMGrUk0ZuCp2VfCknB2/voices/ChvF2eSRaJsHDVJhdmbG/z4wkAZobXyRGkNDpa3l8.mp3"
+  },
+  {
+   "nombre": "lionel_mjtz",
+   "voz": "Lionel - Narración Natural y Versátil",
+   "voice_id": "MjtZn5tagxL1RO6w9ER5",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Narraciones, podcasts, videos explicativos, noticias, contenido educativo.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/3SWThpvbqxbZFLbRo1ZVuBgGc6e2/voices/MjtZn5tagxL1RO6w9ER5/by3frysDeAgaG5nJFJ5w.mp3"
+  },
+  {
+   "nombre": "juan_dgjl",
+   "voz": "Juan Voice",
+   "voice_id": "dGjL92Li0y7ZUQ3MESQW",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Nice voice from Argentina.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/dGjL92Li0y7ZUQ3MESQW/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoieTIyR1UzVlptOWRGMnNOT2lRUk5zUXJwcGdxMiIsImZpbGVuYW1lIjoiYTM0ZTdjZTEtYjcyNC00MTViLTk0ZTAtYTcxYjQyODhlMWU5Lm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "dante_dzzy",
+   "voz": "Dante",
+   "voice_id": "DzZyY3xqjLUXGaT9wykC",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Juvenil, rioplatense, claro, expresivo y natural.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/eb1278ae24e04dc8b03b502f86d61a85/voices/DzZyY3xqjLUXGaT9wykC/1126d8a0-bf1d-4afe-98bc-215e1f4f0de5.mp3"
+  },
+  {
+   "nombre": "malena_p7aw",
+   "voz": "Malena - Conversacional y Dinámica",
+   "voice_id": "p7AwDmKvTdoHTBuueGvP",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Joven, rioplatense, conversacional, cálido y seguro.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/gkFSLrd1S7Tejj8VJeufmv1AhIa2/voices/p7AwDmKvTdoHTBuueGvP/UrhVDNheUgtbkyKfM34s.mp3"
+  },
+  {
+   "nombre": "lucia_ya5j",
+   "voz": "Lucia",
+   "voice_id": "yA5jrK1S9cpCAojBYyMu",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Warm, expressive, Argentine rhythm.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/0Fxn4XyfXfQ0sQ4RXHblZGBnRP23/voices/yA5jrK1S9cpCAojBYyMu/6m8A8BPRqNphBM5Isxsv.mp3"
+  },
+  {
+   "nombre": "fran_0bu1",
+   "voz": "Fran - leve acento argentino",
+   "voice_id": "0bu1GUsOfNJYyXbmSTxD",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Trascendente, emotiva y profunda, leve acento argentino.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/TPj3HkebxDUp3IP7u2nKS6dlz2p1/voices/0bu1GUsOfNJYyXbmSTxD/2957c082-24d5-4a5f-b18a-eeb3d4172c23.mp3"
+  },
+  {
+   "nombre": "ianga_sqoa",
+   "voz": "Ianga",
+   "voice_id": "sqoAbxNYZX3JdDUTNetR",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Warm.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/frGZAaLSbwSnptpmoWLrmc0JVVN2/voices/sqoAbxNYZX3JdDUTNetR/d9d2bd4c-cf4f-4787-95cf-d77f0beeece9.mp3"
+  },
+  {
+   "nombre": "regis_zr7e",
+   "voz": "Regis",
+   "voice_id": "zR7eV8hMFnxhSSAcCYW0",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Friendly, Argentine accent, 45 years old.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/22bfc85b69e540b99a99db2b0a48d2a5/voices/zR7eV8hMFnxhSSAcCYW0/TXGltEqh5EGSRDj2MLzT.mp3"
+  },
+  {
+   "nombre": "franco_16ux",
+   "voz": "Franco Marketing Digital",
+   "voice_id": "16UXUey4OpoKrC9IiRNt",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Joven de Argentina, 30 años, marketing.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/IwDjpTZAjyd2i55mgIqufMRqNKv1/voices/16UXUey4OpoKrC9IiRNt/7f7d40a0-5f14-4988-9633-81f81a8218f7.mp3"
+  },
+  {
+   "nombre": "axel_4mu4",
+   "voz": "Axel Rivero",
+   "voice_id": "4MU4KuyBUkhjjKBMLEod",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Profesional.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/7eOdMHaaKRVYTlf63xn54VEOiLX2/voices/4MU4KuyBUkhjjKBMLEod/OgN8HnuTrP9LxVfdHyIv.mp3"
+  },
+  {
+   "nombre": "matias_34ru",
+   "voz": "Matias Rella",
+   "voice_id": "34RuvBpKQDapycxZnrDJ",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Joven profesor, explica con energía y entusiasmo.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/34RuvBpKQDapycxZnrDJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiQXRUQURyUFF6ZmE5b01JRTNJazFRQllvbW1GMiIsImZpbGVuYW1lIjoiMjNiMTUxZGQtNWY4OC00Y2JkLWE4NmUtNTlmYjQ5ODM4MWIxLm1wMyIsInRpbWVzdGFtcCI6MTc5NjQ4NjQwMDAwMDAwMH0%3D"
+  },
+  {
+   "nombre": "santiago_o1cn",
+   "voz": "Santiago - acento porteño",
+   "voice_id": "O1CnH2NGEehfL1nmYACp",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Clear Buenos Aires accent; narration, educational content.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/aSYT58K69ZamoAYLV7V1J2N96c82/voices/O1CnH2NGEehfL1nmYACp/o33G19XR3SpwFu8rLho3.mp3"
+  },
+  {
+   "nombre": "maxiaraya_s4w8",
+   "voz": "MaxiAraya",
+   "voice_id": "s4W8kh4jMEsHFHA7NqXQ",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Noticias, podcast y entretenimiento.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BI9h6tPRmrNX5rHpXkqNE1USrZ53/voices/s4W8kh4jMEsHFHA7NqXQ/e48ec66d-6a8f-40cd-a4ae-41f9780d9b8b.mp3"
+  },
+  {
+   "nombre": "nikolas_padr",
+   "voz": "Nikolas Kafka - Conversational Course Host",
+   "voice_id": "PadrefepT3XCgwEQJiux",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Young adult, conversational, content creation.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/jXFOHwMvSLNpsc44E7f1YNLs6pc2/voices/PadrefepT3XCgwEQJiux/lCYiJ6jLWaN8UIZYkL9O.mp3"
+  },
+  {
+   "nombre": "franco_kuls",
+   "voz": "Franco - Argentino de Córdoba",
+   "voice_id": "kulszILr6ees0ArU8miO",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Acento cordobés, friendly, expressive.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/VfsDPFixuoMJkHhujWAsAUsYq2K2/voices/kulszILr6ees0ArU8miO/7fXlPYg5TFfkoVl4TcHn.mp3"
+  },
+  {
+   "nombre": "agus_vgek",
+   "voz": "Agus - Friendly Argentinian",
+   "voice_id": "vgekQLm3GYiKMHUnPVvY",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Young, fast-talking, humor.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/syDDJCB90SgFJWng2wa02Kh3r403/voices/vgekQLm3GYiKMHUnPVvY/i8tIdGYAhrTR4dgmOndy.mp3"
+  },
+  {
+   "nombre": "agustin_d09e",
+   "voz": "Agustin - Energetic Argentinian",
+   "voice_id": "D09EpJbk4um1HKSpeTSc",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Energetic porteño, loud, clear.",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/D09EpJbk4um1HKSpeTSc/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiTk9oYXhkWlpSbFBudEZVMHlnVU12TUFhRzN3MSIsImZpbGVuYW1lIjoiSUlCeldTeTRuOGRwRVZJaVl1eVoubXAzIiwidGltZXN0YW1wIjoxNzk2NDg2NDAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "nombre": "argentinian_gbtp",
+   "voz": "Argentinian Documentary and Radio Voice",
+   "voice_id": "gBTPbHzRd0ZmV75Z5Zk4",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Warm, broadcast tone; documentaries, YouTube narration.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/987bfb8d7c144d958725ed3bf6dc9129/voices/gBTPbHzRd0ZmV75Z5Zk4/aJ208uEuqwVx3I5Lyl43.mp3"
+  },
+  {
+   "nombre": "agustin_byvr",
+   "voz": "Agustin - Conversational and Expressive",
+   "voice_id": "ByVRQtaK1WDOvTmP1PKO",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Natural, conversational, warm.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/OoUbVaZDhHRXnydQUjPhTA6PrkH3/voices/ByVRQtaK1WDOvTmP1PKO/VQdRLzsWp3iInOpSD38S.mp3"
+  },
+  {
+   "nombre": "melanie_bn1b",
+   "voz": "Melanie - Ecommerce Voice",
+   "voice_id": "bN1bDXgDIGX5lw0rtY2B",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Cálida, clara y profesional.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/43695948437e4361a2c19a30c2cc683d/voices/bN1bDXgDIGX5lw0rtY2B/FJ1Y4CpyLteHcuZfnh1z.mp3"
+  },
+  {
+   "nombre": "mariana_9rvd",
+   "voz": "Mariana - Intimate and Assertive",
+   "voice_id": "9rvdnhrYoXoUt4igKpBw",
+   "genero": "mujer",
+   "edad": "middle-aged",
+   "descripcion": "Grave, clara y emocional; narración.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/L2B5JJnBamUGYrPZi70BRhGxUGo2/voices/9rvdnhrYoXoUt4igKpBw/eJt2Mk4mAxdLDY9DMynR.mp3"
+  },
+  {
+   "nombre": "agustin_kqss",
+   "voz": "Agustin - Argentino",
+   "voice_id": "KqSsYz0buWgkvSbaGn1n",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Powerful, authentic Buenos Aires accent; news, narration.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/zliG3bXB5DMgehBuHNu9L90TEUw1/voices/KqSsYz0buWgkvSbaGn1n/1rjRgHddGGBN6U7gXBsf.mp3"
+  },
+  {
+   "nombre": "franco_pbi4",
+   "voz": "Franco - Vendedor de negocios",
+   "voice_id": "PBi4M0xL4G7oVYxKgqww",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Emprendedor argentino, ventas.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/LuwAleF8mnNPBg6DqOtaMVJwCSH3/voices/PBi4M0xL4G7oVYxKgqww/15f641c4-d1cf-47e4-ae1a-70eec980666c.mp3"
+  },
+  {
+   "nombre": "alphatone_ab1i",
+   "voz": "AlphaTone Voice - Argentine accents",
+   "voice_id": "AB1IS77tR10t1pvLXl5T",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Argentine mixed with Spain accent; relaxed pace.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/9a4cab5934ba46edbccdf8c3d15ba979/voices/AB1IS77tR10t1pvLXl5T/5q71INtf60Hf8FK6VzH4.mp3"
+  },
+  {
+   "nombre": "ignacio_avfw",
+   "voz": "Ignacio",
+   "voice_id": "AvFwmpNEfWWu5mtNDqhH",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Young Argentine, rioplatense; audiobooks and narration.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/pn11VtN07oV9WRhBkh8S7f8ZJUp2/voices/AvFwmpNEfWWu5mtNDqhH/4f593b6b-7e0a-464a-ad0b-fb81d584bedd.mp3"
+  },
+  {
+   "nombre": "javier_frrt",
+   "voz": "Javier - Narrativo, Confiado, Persuasivo",
+   "voice_id": "FrrTxu4nrplZwLlMy2kD",
+   "genero": "hombre",
+   "edad": "young",
+   "descripcion": "Argentine neutral, narrative, confident.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/7mhM7E4uFIhBOrAim6DsQH0JC272/voices/FrrTxu4nrplZwLlMy2kD/a2b3e898-f587-498d-8a8d-755d9e37a76b.mp3"
+  },
+  {
+   "nombre": "malena_1wxz",
+   "voz": "Malena Tango",
+   "voice_id": "1WXz8v08ntDcSTeVXMN2",
+   "genero": "mujer",
+   "edad": "",
+   "descripcion": "Clara, melodiosa, acento porteño.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/90932f25215b4b9b9ca8f35638a9c72b/voices/1WXz8v08ntDcSTeVXMN2/9RGvzjSE7lfsbXtm03Vv.mp3"
+  },
+  {
+   "nombre": "lalo_xmoc",
+   "voz": "LALO PROFESIONAL - norte argentino",
+   "voice_id": "XmoCtjPCefjeLDu0eMSl",
+   "genero": "hombre",
+   "edad": "",
+   "descripcion": "Argentino del norte, cálida, serena.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/177a9d7b075f4792b12bf9877b357e8b/voices/XmoCtjPCefjeLDu0eMSl/PL71q1UwlXw2AIFxtvtG.mp3"
+  },
+  {
+   "nombre": "leonardo_ccdl",
+   "voz": "Leonardo",
+   "voice_id": "CcdlbriUyto64GgLEqRP",
+   "genero": "hombre",
+   "edad": "middle-aged",
+   "descripcion": "Graves dulces; audiolibros y clases educativas.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/5KF1xWnqpUPpxx1QHjXfTU3YdV63/voices/CcdlbriUyto64GgLEqRP/7102c57c-42e6-48cb-b719-66b2cb8f03b4.mp3"
+  },
+  {
+   "nombre": "valeria_9opk",
+   "voz": "Valeria",
+   "voice_id": "9oPKasc15pfAbMr7N6Gs",
+   "genero": "mujer",
+   "edad": "young",
+   "descripcion": "Young female, casual; reels, YouTube narration.",
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/74218f2ac8c845e09511f93dea3ce3dd/voices/9oPKasc15pfAbMr7N6Gs/MP7B0Mq8wUSWAbA8lZ5X.mp3"
+  }
+ ]
+}
