@@ -136,8 +136,8 @@ def masterizar_audio(mp4, objetivo=-15.0, pico=-1.5):
 
 
 # Blender (orden de Felipe 05/12): escenas con "fondo3d" o tipo "escena3d" llevan un clip 3D renderizado con
-# pipeline/blender3d.py. Tope de segundos 3D por pieza para no pasar el tiempo de Actions (~1 s de máquina por cuadro).
-MAX_3D_S = {"16:9": 150, "9:16": 30}
+# pipeline/blender3d.py. Tope de segundos 3D por pieza para no pasar el tiempo de Actions (medido en Actions: ~12 s de máquina por segundo de clip 3D).
+MAX_3D_S = {"16:9": 120, "9:16": 30}
 
 
 def fondos_3d(pieza, sbp):

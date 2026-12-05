@@ -5,9 +5,9 @@
 ## Qué se hizo
 - `pipeline/blender3d.py`: genera escenas 3D con Blender 4.5 (módulo oficial `bpy` de PyPI, libre y gratis). 8 presets: planeta, ciudad, dinero, cohete, campo, cerebro, reloj, grafico. Cámara animada y objetos en movimiento en todos.
 - Estilo: sombreado plano "low-poly" (3 tonos por cara según su orientación, sin luces que hagan ruido) + contorno de tinta (casco invertido) y cielo degradado. Usa las paletas de los temas flat, stickman y noche, así combina con el resto del video.
-- Render: Cycles en CPU, 3 muestras, 720p a 15 cuadros/s (el MP4 sale a 30 cps). Medido en la nube: ~1,4 s por cuadro con 2 núcleos (los runners de Actions tienen 4). Un clip de 10 s ≈ 1–2 min.
+- Render: Cycles en CPU, 3 muestras, 720p a 15 cuadros/s (el MP4 sale a 30 cps). Medido en Actions (05/12, release blender-muestras): ~50 s por clip de 4 s, o sea ~12 s de máquina por segundo de 3D. Un clip de 10 s ≈ 2 min.
 - Integración: storyboard `fondo3d` / `escena3d` → `produce.py` (paso `fondos_3d`, antes del render) → Remotion usa el clip como fondo (`OffthreadVideo`) y dibuja encima textos, stickman, íconos y subtítulos. Probado de punta a punta en la nube con un Short de prueba (gancho sobre lluvia de monedas 3D + planeta 3D).
-- Topes para no pasar los 300 min de Actions: 150 s de 3D por largo, 30 s por Short. Si Blender falla, la escena usa el fondo plano y queda un aviso.
+- Topes para no pasar los 300 min de Actions: 120 s de 3D por largo, 30 s por Short. Si Blender falla, la escena usa el fondo plano y queda un aviso.
 - `produce.yml` instala Blender en un entorno aparte (`~/bpy`, con caché) para no romper la voz (Chatterbox/torch).
 - `blender_muestras.yml` publica la hoja de muestras en el release `blender-muestras`.
 
