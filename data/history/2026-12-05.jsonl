@@ -24,3 +24,5 @@
 {"t": "2026-12-05T11:47:25-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Zumbido de 12 kHz quitado de las muestras V005 (Charon/Sadaltager argentino); filtro de limpieza corregido", "100"]}
 {"t": "2026-12-05T12:20:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "V006: Charon argentino más natural (6 variantes en Actions)", "30"]}
 {"t": "2026-12-05T12:36:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "V006 listo: 6 variantes de Charon argentino; enviadas n1, n4, n5 a Felipe (n2 y n3 descartadas por errores de pronunciación)", "80"]}
+{"t": "2026-12-05T12:44:13-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "V007: clon Chatterbox desde referencias ElevenLabs (Claudio, Reynaldo)", "50"]}
+{"t": "2026-12-05T12:59:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "V007 enviada a Felipe: clones Chatterbox de Claudio y Reynaldo (ElevenLabs) + originales; esperando elección", "100"]}

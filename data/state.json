@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T12:36:21-03:00",
+ "actualizado": "2026-12-05T12:59:50-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "en_espera",
-   "tarea": "V006 listo: 6 variantes de Charon argentino; enviadas n1, n4, n5 a Felipe (n2 y n3 descartadas por errores de pronunciación)",
-   "progreso": 80,
-   "ultima_actividad": "2026-12-05T12:36:21-03:00",
+   "tarea": "V007 enviada a Felipe: clones Chatterbox de Claudio y Reynaldo (ElevenLabs) + originales; esperando elección",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-05T12:59:50-03:00",
    "errores": [],
    "pendientes": []
   },

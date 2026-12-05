@@ -151,6 +151,30 @@
     "limpieza": true
    },
    "estado": "en_prueba"
+  },
+  "el_claudio": {
+   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Claudiio Antoci', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. EN PRUEBA hasta que Felipe elija.",
+   "referencia": "brand/voces/el_claudio.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "estado": "en_prueba"
+  },
+  "el_reynaldo": {
+   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Reynaldo - Deep', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. EN PRUEBA hasta que Felipe elija.",
+   "referencia": "brand/voces/el_reynaldo.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "estado": "en_prueba"
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."
