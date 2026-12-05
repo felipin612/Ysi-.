@@ -1,0 +1,96 @@
+[
+ {
+  "preset": "clon_claudio_n1",
+  "descripcion": "Chatterbox con referencia ElevenLabs Claudio; como charon_arg_n1 (texto entero, exag 0.5, cfg 0.5)",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/el_claudio.wav"
+  },
+  "f0_mediana_hz": 176.7,
+  "duracion_s": 10.44,
+  "referencia": "brand/voces/el_claudio.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso, Che, es todo un arte.",
+  "f0_variacion_st": 3.51,
+  "tono_agudo_db": -47.6,
+  "fondo_db": -55.3,
+  "ruido_ok": true
+ },
+ {
+  "preset": "clon_claudio_n4",
+  "descripcion": "Chatterbox con referencia Claudio; como charon_arg_n4 (más pausada: exag 0.45, cfg 0.6, temp 0.75)",
+  "voz": {
+   "cfg_weight": 0.6,
+   "exaggeration": 0.45,
+   "temperature": 0.75,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/el_claudio.wav"
+  },
+  "f0_mediana_hz": 174.7,
+  "duracion_s": 10.32,
+  "referencia": "brand/voces/el_claudio.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito. Acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás. Y eso Che es todo un arte.",
+  "f0_variacion_st": 3.16,
+  "tono_agudo_db": -48.0,
+  "fondo_db": -49.3,
+  "ruido_ok": false
+ },
+ {
+  "preset": "clon_reynaldo_n1",
+  "descripcion": "Chatterbox con referencia ElevenLabs Reynaldo; como charon_arg_n1",
+  "voz": {
+   "cfg_weight": 0.5,
+   "exaggeration": 0.5,
+   "temperature": 0.8,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/el_reynaldo.wav"
+  },
+  "f0_mediana_hz": 103.3,
+  "duracion_s": 9.46,
+  "referencia": "brand/voces/el_reynaldo.wav",
+  "oido": "Y si te dijera que el truco se juega mintiendo a propósito, acá no gana el que tiene las mejores cartas, acá no el que mejor convence a los demás, y eso Che es todo un arde.",
+  "f0_variacion_st": 3.72,
+  "tono_agudo_db": -47.4,
+  "fondo_db": -55.5,
+  "ruido_ok": true
+ },
+ {
+  "preset": "clon_reynaldo_n4",
+  "descripcion": "Chatterbox con referencia Reynaldo; como charon_arg_n4",
+  "voz": {
+   "cfg_weight": 0.6,
+   "exaggeration": 0.45,
+   "temperature": 0.75,
+   "por_frase": false,
+   "post": {
+    "suave": true
+   },
+   "referencia": "brand/voces/el_reynaldo.wav"
+  },
+  "f0_mediana_hz": 112.0,
+  "duracion_s": 9.09,
+  "referencia": "brand/voces/el_reynaldo.wav",
+  "oido": "Y si te dijera que el truco se juega minkeando a propósito, acá no gana el que tiene las mejores cartas, gana el que mejor convence a los demás, y eso Che es todo un arte.",
+  "f0_variacion_st": 3.44,
+  "tono_agudo_db": -49.6,
+  "fondo_db": -56.3,
+  "ruido_ok": true
+ },
+ {
+  "referencias_transcritas": {
+   "brand/voces/el_claudio.wav": "Y si te dijera que lo más interesante de una historia nunca está al principio, quédate un minuto porque esto tiene vueltas. Acá no vamos a repetir lo que ya sabes. Vamos a mirar cada detalle con calma, pieza por pieza, hasta que todo encaje. Y cuando creas que ya entendiste, viene la parte que nadie te contó. Así que prepárate, che, que arrancamos.",
+   "brand/voces/el_reynaldo.wav": "Y si te dijera que lo mas interesante de una historia, nunca esta al principio, quédate un minuto porque esto tiene vueltas. Acá no vamos a repetir lo que ya sabes, vamos a mirar cada detalle con calma, pieza por pieza, hasta que todo encaje. Y cuando creas que ya entendiste viene la parte que nadie te contó, asi que preparate che que arrancamos."
+  }
+ }
+]
