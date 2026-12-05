@@ -1,0 +1,51 @@
+name: Blender · muestras 3D
+
+# Renderiza los presets 3D de pipeline/blender3d.py (Blender oficial como módulo de Python, gratis) en 16:9 y 9:16
+# y publica una hoja de muestras + los clips en el release 'blender-muestras'. Sirve para revisar el estilo
+# antes de usarlos en un video. Se dispara al cambiar el script o a mano.
+on:
+  push:
+    paths: ['pipeline/blender3d.py', '.github/workflows/blender_muestras.yml']
+  workflow_dispatch:
+
+permissions: {contents: write}
+
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Caché de Blender (bpy)
+        uses: actions/cache@v4
+        with: {path: ~/bpy, key: bpy-4.5.0-py311-v1}
+      - name: Blender y ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          [ -x ~/bpy/bin/python ] || python -m venv ~/bpy
+          ~/bpy/bin/python -c "import bpy" 2>/dev/null || ~/bpy/bin/pip install -q bpy==4.5.0
+          ~/bpy/bin/python -c "import bpy; print('Blender', bpy.app.version_string)"
+      - name: Render de muestras
+        run: |
+          mkdir -p out/b3d
+          i=0; temas=(flat stickman noche)
+          for p in $(~/bpy/bin/python pipeline/blender3d.py lista); do
+            t=${temas[$((i % 3))]}; i=$((i+1))
+            start=$(date +%s)
+            ~/bpy/bin/python pipeline/blender3d.py $p $t 16:9 4 out/b3d/${p}_16x9.mp4 2>&1 | grep -E "^ok|Error|error" || true
+            ~/bpy/bin/python pipeline/blender3d.py $p $t 9:16 4 out/b3d/${p}_9x16.mp4 2>&1 | grep -E "^ok|Error|error" || true
+            echo "$p ($t): $(( $(date +%s) - start )) s para 2 clips de 4 s"
+          done
+          ls out/b3d
+          for f in out/b3d/*_16x9.mp4; do ffmpeg -loglevel error -y -ss 2.5 -i $f -frames:v 1 -vf scale=480:-2 ${f%.mp4}.png; done
+          for f in out/b3d/*_9x16.mp4; do ffmpeg -loglevel error -y -ss 2.5 -i $f -frames:v 1 -vf scale=270:-2 ${f%.mp4}.png; done
+          ffmpeg -loglevel error -y -pattern_type glob -i 'out/b3d/*_16x9.png' -vf tile=4x2 out/b3d/hoja_16x9.jpg
+          ffmpeg -loglevel error -y -pattern_type glob -i 'out/b3d/*_9x16.png' -vf tile=8x1 out/b3d/hoja_9x16.jpg
+      - name: Release
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release delete blender-muestras -y --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create blender-muestras out/b3d/hoja_*.jpg out/b3d/*.mp4 -R "$GITHUB_REPOSITORY" --latest=false \
+            --title "Blender · muestras 3D" --notes "Presets de pipeline/blender3d.py en 16:9 y 9:16 ($(date -u +%F))."

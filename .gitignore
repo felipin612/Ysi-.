@@ -6,3 +6,4 @@ media/*/mini_sb.json
 __pycache__/
 *.tmp.wav
 .DS_Store
+render/public/3d/

@@ -135,6 +135,43 @@ def masterizar_audio(mp4, objetivo=-15.0, pico=-1.5):
     tmp.replace(mp4)
 
 
+# Blender (orden de Felipe 05/12): escenas con "fondo3d" o tipo "escena3d" llevan un clip 3D renderizado con
+# pipeline/blender3d.py. Tope de segundos 3D por pieza para no pasar el tiempo de Actions (~1 s de máquina por cuadro).
+MAX_3D_S = {"16:9": 150, "9:16": 30}
+
+
+def fondos_3d(pieza, sbp):
+    sb = json.loads(sbp.read_text())
+    fmt = sb.get("formato", "16:9")
+    tope, usado, hechos = MAX_3D_S.get(fmt, 60), 0.0, 0
+    for i, s in enumerate(sb["escenas"]):
+        preset = s.get("fondo3d") or ("auto" if s.get("tipo") == "escena3d" else None)
+        if not preset:
+            continue
+        if preset == "auto":
+            preset = s.get("escenario") or sb.get("escenario") or "planeta"
+        dur = float(s.get("dur", 4))
+        if usado + dur > tope:
+            print(f"3D: tope de {tope}s alcanzado; escena {s.get('id', i)} queda con fondo plano", flush=True)
+            s.pop("fondo3d_src", None)
+            continue
+        rel = f"3d/{pieza}/{s.get('id', f's{i:02d}')}.mp4"
+        out = ROOT / "render/public" / rel
+        try:
+            r = run(os.environ.get("BLENDER_PY", sys.executable), "pipeline/blender3d.py", preset, s.get("tema3d") or sb.get("tema", "flat"), fmt,
+                    f"{dur + 0.5:.2f}", str(out), f"--semilla={i + 1}", check=False).returncode
+        except OSError:
+            r = 1
+        if r == 0 and out.exists():
+            s["fondo3d_src"], usado, hechos = rel, usado + dur, hechos + 1
+        else:  # nunca frena la pieza: si Blender falla, la escena usa el fondo plano
+            s.pop("fondo3d_src", None)
+            state("event", "aviso", "animacion", f"{pieza}: Blender falló en la escena {s.get('id', i)} ({preset})", "Queda con fondo plano; revisar el log de Actions")
+    sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
+    if hechos:
+        state("set", "animacion", "completado", f"{pieza}: {hechos} escenas 3D con Blender ({usado:.0f}s)")
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -158,6 +195,8 @@ def producir_pieza(pieza):
     if sb.get("musica_auto", True) and not sb.get("musica"):
         sb["musica"] = "musica/pad_ambar.wav"
         sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
+    fondos_3d(pieza, sbp)
+    sb = json.loads(sbp.read_text())
     state("set", "editor", "trabajando", f"Render {pieza} ({sb['duracion_total']:.0f}s)", 40)
     (ROOT / "out").mkdir(exist_ok=True)
     mp4 = ROOT / f"out/{pieza}.mp4"

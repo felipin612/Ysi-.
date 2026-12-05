@@ -82,9 +82,11 @@
   {
    "id": "animacion",
    "nombre": "Especialista en animación",
-   "funcion": "Personajes (Curio), planetas, escenas narrativas y mejoras del motor de render.",
+   "funcion": "Escenas 3D con Blender (pipeline/blender3d.py, herramienta principal desde 05/12), personajes, planetas, escenas narrativas y mejoras del motor de render.",
    "herramientas": [
-    "Remotion (render/)"
+    "Blender 4.5 (bpy, Cycles CPU)",
+    "Remotion (render/)",
+    "Node.js / Three.js"
    ],
    "objetivo": "Ampliar el repertorio de escenas cada semana.",
    "ciclos": [

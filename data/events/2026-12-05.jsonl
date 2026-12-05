@@ -1,1 +1,2 @@
 {"t": "2026-12-05T08:18:12-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P011 listo: S010, S011", "solucion": ""}
+{"t": "2026-12-05T08:51:45-03:00", "nivel": "info", "origen": "director", "mensaje": "Felipe pidió usar Blender (principal), Node.js y Three.js para los videos", "solucion": "Blender 4.5 integrado: pipeline/blender3d.py (8 presets 3D), fondo3d/escena3d en storyboards, produce.yml instala bpy, muestras en release blender-muestras (r006)"}

@@ -433,7 +433,18 @@ const Cierre = ({s, t}) => {
 // Miniatura 16:9 (imagen fija): reutiliza el diseño del gancho, sin movimiento.
 const Miniatura = ({s, t}) => <Gancho s={s} t={t} />;
 
+// Escena 3D (Blender): el clip de fondo es el protagonista; encima solo un cartel opcional.
+const Escena3D = ({s, t}) => {
+  const {u, vertical} = useUnit();
+  return (
+    <AbsoluteFill style={{alignItems: 'center'}}>
+      {s.texto && <Rise style={{position: 'absolute', top: (vertical ? 240 : 80) * u}}><Etiqueta t={t} u={u}>{String(s.texto).replace(/\*/g, '')}</Etiqueta></Rise>}
+    </AbsoluteFill>
+  );
+};
+
 export const SCENES = {
+  escena3d: Escena3D,
   gancho: Gancho, miniatura: Miniatura, titulo: Titulo, texto: Texto, numero: Numero, barras: Barras, linea: Linea, comparacion: Comparacion,
   lista: Lista, linea_tiempo: LineaTiempo, iconos: Iconos, personaje: Personaje, dialogo: Dialogo, escenario: Escenario, cita: Cita,
   planeta: Planeta, pregunta: Pregunta, cierre: Cierre,

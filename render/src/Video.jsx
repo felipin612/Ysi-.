@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {SCENES, ESCENARIO_DEF} from './Scenes.jsx';
 import {Fondo} from './Fondos.jsx';
 import {THEMES, FONT} from './themes.js';
@@ -70,7 +70,10 @@ const SceneFrame = ({s, sb, t, d, i}) => {
   const pan = interpolate(f, [0, d], [0, i % 2 ? -18 : 18]);
   return (
     <AbsoluteFill style={{transform: `scale(${enter * push}) translateX(${pan}px)`}}>
-      <Fondo t={t} escenario={esc} />
+      {s.fondo3d_src
+        // Fondo 3D renderizado con Blender (pipeline/blender3d.py): reemplaza al fondo plano; el contenido va encima.
+        ? <AbsoluteFill><OffthreadVideo src={staticFile(s.fondo3d_src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
+        : <Fondo t={t} escenario={esc} />}
       <Comp s={s} t={t} />
     </AbsoluteFill>
   );

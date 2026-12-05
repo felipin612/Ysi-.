@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T08:18:03-03:00",
+ "actualizado": "2026-12-05T08:51:45-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Estilo nuevo listo (flat vector, stickman a color, gancho 5 s)",
+   "tarea": "Blender integrado: 8 presets 3D listos para los próximos guiones",
    "progreso": 100,
-   "ultima_actividad": "2026-12-02T23:18:53-03:00",
+   "ultima_actividad": "2026-12-05T08:51:45-03:00",
    "errores": [],
    "pendientes": []
   },

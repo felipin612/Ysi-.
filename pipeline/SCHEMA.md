@@ -68,6 +68,14 @@ arbol, telefono, check, cruz, pregunta, alerta, escudo, llave, trofeo, ojo, plan
 | cita | texto, autor (solo citas verificadas; si es paráfrasis, decirlo) |
 | planeta | texto?, color?, luna? |
 | cierre | texto? |
+| escena3d | texto? (cartel arriba), fondo3d? (preset; si falta, sale del `escenario`). Solo el clip 3D de Blender, sin tarjetas |
+
+## Escenas 3D con Blender (orden de Felipe, 05/12/2026: Blender como herramienta principal)
+- Cualquier escena puede llevar `"fondo3d": "<preset>"`: en vez del fondo plano, `produce.py` renderiza con Blender (`pipeline/blender3d.py`) un clip 3D de la duración de la escena, con los colores del `tema`, y Remotion dibuja encima lo de siempre (textos, stickman, íconos, subtítulos). `"fondo3d": "auto"` toma el preset del `escenario`.
+- Presets: `planeta` (globo low-poly girando con luna y anillo), `ciudad` (avenida con edificios y autos, cámara avanzando), `dinero` (lluvia de monedas, pilas y billete), `cohete` (despegue entre nubes y estrellas), `campo` (lomas, árboles, casa, camino), `cerebro` (dos hemisferios con chispas que orbitan), `reloj` (agujas girando, cubos flotando), `grafico` (barras 3D que crecen + flecha). `tema3d` opcional cambia la paleta solo de esa escena.
+- Estilo: low-poly plano con 3 tonos por cara y contorno de tinta, para que combine con el flat/stickman. 720p a 15 cuadros/s (Remotion lo escala); ~1 s de máquina por cuadro.
+- Cuánto usar: Shorts 1–3 escenas 3D (tope 30 s; ideal el gancho o el giro), largos 6–12 (tope 150 s; gancho, re-ganchos y cambios de capítulo). Lo que pase el tope queda con fondo plano automáticamente. Si Blender falla, la escena sale con fondo plano y queda un aviso: nunca frena la pieza.
+- Muestras de todos los presets: workflow `blender_muestras.yml` → release `blender-muestras` (hojas `hoja_16x9.jpg` y `hoja_9x16.jpg`). Nuevos presets se agregan en `blender3d.py` (lista `PRESETS`).
 
 ## media/<ID>/meta.json
 ```json

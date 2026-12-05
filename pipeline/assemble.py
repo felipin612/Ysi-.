@@ -8,7 +8,7 @@ fija la duración real de cada escena según su audio.
 import json, pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-MIN_DUR = {"gancho": 3.0, "dialogo": 2.5, "escenario": 2.5, "titulo": 2.2, "numero": 2.8, "barras": 4.5, "linea": 4.5, "lista": 4.0, "linea_tiempo": 5.0, "iconos": 4.0,
+MIN_DUR = {"escena3d": 3.0, "gancho": 3.0, "dialogo": 2.5, "escenario": 2.5, "titulo": 2.2, "numero": 2.8, "barras": 4.5, "linea": 4.5, "lista": 4.0, "linea_tiempo": 5.0, "iconos": 4.0,
            "comparacion": 4.5, "cita": 4.0, "cierre": 3.0, "pregunta": 2.5, "personaje": 2.5, "planeta": 3.0, "texto": 2.5}
 
 
