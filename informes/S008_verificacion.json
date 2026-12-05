@@ -1,0 +1,20 @@
+{
+ "reduccion_piso_ruido_db": {
+  "80-500Hz": 3.4,
+  "500-2000Hz": 16.1,
+  "2000-5000Hz": 20.5,
+  "5000-10000Hz": 20.9,
+  "10000-16000Hz": 22.3
+ },
+ "cambio_energia_voz_db": {
+  "80-500Hz": -0.08,
+  "500-2000Hz": -0.14,
+  "2000-5000Hz": -0.28,
+  "5000-10000Hz": -0.49,
+  "10000-16000Hz": -2.45
+ },
+ "snr_antes_db": 34.4,
+ "snr_despues_db": 40.9,
+ "correlacion_onda": 0.999,
+ "muestras_iguales": true
+}
