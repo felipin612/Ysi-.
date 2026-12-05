@@ -131,6 +131,26 @@
    "exaggeration": 0.5,
    "cfg_weight": 0.3,
    "estado": "por_probar"
+  },
+  "arg_charon": {
+   "descripcion": "Charon con acento argentino (referencia enviada por Felipe 05/12). EN PRUEBA: no usar en publicaciones hasta que Felipe apruebe las muestras V005.",
+   "referencia": "brand/voces/arg_charon.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   },
+   "estado": "en_prueba"
+  },
+  "arg_sadaltager": {
+   "descripcion": "Sadaltager con acento argentino (referencia enviada por Felipe 05/12). EN PRUEBA: no usar en publicaciones hasta que Felipe apruebe las muestras V005.",
+   "referencia": "brand/voces/arg_sadaltager.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
+   "post": {
+    "limpieza": true
+   },
+   "estado": "en_prueba"
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."

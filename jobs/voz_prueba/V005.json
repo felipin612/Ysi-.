@@ -1,0 +1,55 @@
+{
+ "id": "V005",
+ "pedido": "Correo de Felipe 05/12/2026 11:09: clonar dos voces con acento argentino (Charon y Sadaltager) y mandarle muestras antes de usarlas; sin zumbidos ni ruidos de fondo.",
+ "texto": "¿Y si te dijera que el truco se juega mintiendo a propósito? Acá no gana el que tiene las mejores cartas. Gana el que mejor convence a los demás. Y eso, che, es todo un arte.",
+ "presets": [
+  {
+   "nombre": "arg_charon_natural",
+   "descripcion": "Charon argentino (natural, exaggeration 0.5), con limpieza de ruido",
+   "voz": {
+    "referencia": "brand/voces/arg_charon.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3,
+    "post": {
+     "limpieza": true
+    }
+   }
+  },
+  {
+   "nombre": "arg_charon_expresiva",
+   "descripcion": "Charon argentino (expresiva, exaggeration 0.65), con limpieza de ruido",
+   "voz": {
+    "referencia": "brand/voces/arg_charon.wav",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "post": {
+     "limpieza": true
+    }
+   }
+  },
+  {
+   "nombre": "arg_sadaltager_natural",
+   "descripcion": "Sadaltager argentino (natural, exaggeration 0.5), con limpieza de ruido",
+   "voz": {
+    "referencia": "brand/voces/arg_sadaltager.wav",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.3,
+    "post": {
+     "limpieza": true
+    }
+   }
+  },
+  {
+   "nombre": "arg_sadaltager_expresiva",
+   "descripcion": "Sadaltager argentino (expresiva, exaggeration 0.65), con limpieza de ruido",
+   "voz": {
+    "referencia": "brand/voces/arg_sadaltager.wav",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "post": {
+     "limpieza": true
+    }
+   }
+  }
+ ]
+}

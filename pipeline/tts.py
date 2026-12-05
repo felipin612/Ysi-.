@@ -30,6 +30,11 @@ def post_chain(v, tempo):
     t = tempo * post.get("tempo_extra", 1.0)
     if abs(t - 1) > 0.005:
         f.append(f"atempo={t:.3f}")
+    if post.get("limpieza"):
+        # Orden de Felipe 05/12: "que sea la voz, nada de ruiditos tras de la voz como zumbidos".
+        # Quita graves (zumbido/hum), siseo de fondo y ruido entre frases sin tocar el timbre.
+        f += ["highpass=f=70", "afftdn=nr=12:nf=-40:tn=1", "lowpass=f=12000",
+              "agate=threshold=0.008:ratio=3:attack=3:release=180:range=0.12"]
     if post.get("eq") == "radio":
         f += ["highpass=f=70", "equalizer=f=120:t=q:w=1:g=3.5", "equalizer=f=350:t=q:w=1.2:g=-2",
               "equalizer=f=3200:t=q:w=1:g=2", "lowpass=f=13000",
