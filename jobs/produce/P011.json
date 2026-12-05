@@ -4,9 +4,33 @@
   "S010",
   "S011"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-05T08:10:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del lunes 07/12: S010 (I020, Tsutomu Yamaguchi, categoría E, tema noche, 12:30; Instagram y TikTok) y S011 (tráiler de L003 con el giro de las 6 horas, tema flat, 19:30; sale después del estreno de L003 de las 18:00). Voz Charon."
+ "nota": "Cortos del lunes 07/12: S010 (I020, Tsutomu Yamaguchi, categoría E, tema noche, 12:30; Instagram y TikTok) y S011 (tráiler de L003 con el giro de las 6 horas, tema flat, 19:30; sale después del estreno de L003 de las 18:00). Voz Charon.",
+ "inicio": "2026-12-05T07:53:30-03:00",
+ "resultados": {
+  "S010": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S010.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S010_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S010/S010.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S010/S010_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S010/S010_portada.jpg",
+   "duracion": 38.4,
+   "formato": "9:16",
+   "segundos": 854
+  },
+  "S011": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S011.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S011_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S011/S011.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S011/S011_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S011/S011_portada.jpg",
+   "duracion": 31.1,
+   "formato": "9:16",
+   "segundos": 627
+  }
+ },
+ "fin": "2026-12-05T08:18:12-03:00"
 }
