@@ -4,7 +4,7 @@
  "post_id": "6b1016edec24354a478e2ab4",
  "programado": "2026-12-04T19:30:00-03:00",
  "url": null,
- "estado": "error",
+ "estado": "publicado",
  "registrado": "2026-12-02T10:02:47-03:00",
  "sha256": "a1b60552da3acef915e3dc282907a60582c0f73f49ff01876ad1c3730150ca5d",
  "formato": "9:16",
@@ -14,5 +14,20 @@
  "titulo": "El país donde los precios se duplicaban cada 15 horas",
  "duracion": null,
  "largo_relacionado": "L001",
- "error": "Buffer 04/12 19:30: 'The daily posting limit for this channel has been reached' (3.er post de YouTube del día)"
+ "error": "",
+ "cambios": [
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "publicado_en": "2026-12-05T10:52:53-03:00"
+  },
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "error": ""
+  }
+ ],
+ "publicado_en": "2026-12-05T10:52:53-03:00"
 }

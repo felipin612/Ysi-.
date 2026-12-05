@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:19:48-03:00",
+ "actualizado": "2026-12-05T15:16:01-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,28 +90,28 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+   "estado": "completado",
+   "tarea": "S011 programado 07/12 19:30; enlaces de largos en S003/S006 pendientes (cuota Windsor)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
+   "ultima_actividad": "2026-12-05T15:16:01-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
    ]
   },
   "tiktok": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+   "estado": "completado",
+   "tarea": "S010 (07/12 13:00) y S011 (07/12 21:00) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
+   "ultima_actividad": "2026-12-05T15:16:01-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "en_espera",
-   "tarea": "S009 y S008 programados para 06/12 (12:30/13:00 y 19:30/21:00); L003 lun 18:00",
+   "estado": "completado",
+   "tarea": "S010 (07/12 12:30) y S011 (07/12 19:30) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T07:51:58-03:00",
+   "ultima_actividad": "2026-12-05T15:16:01-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -125,9 +125,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 04/12 tarde: S009 falló R04 (sonoridad); produce.py masteriza audio a -15 LUFS; P010 reenviado (intento 2/2)",
+   "tarea": "Vigilancia 05/12 tarde: Actions sin fallos, Buffer sin errores, P011 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-04T15:17:22-03:00",
+   "ultima_actividad": "2026-12-05T15:16:01-03:00",
    "errores": [],
    "pendientes": []
   },

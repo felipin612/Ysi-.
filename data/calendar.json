@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-05T08:10:00-03:00",
+ "actualizado": "2026-12-05T15:16:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -151,7 +151,11 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "I020 Tsutomu Yamaguchi (cat. E, tema noche). Pedido P011. Sin YouTube: el 07/12 YouTube ya tiene L003 18:00 y S011 19:30 (Buffer rechazó el 3.er post de YouTube del 04/12 por límite diario)."
+   "nota": "I020 Tsutomu Yamaguchi (cat. E, tema noche). Pedido P011. Sin YouTube: el 07/12 YouTube ya tiene L003 18:00 y S011 19:30 (Buffer rechazó el 3.er post de YouTube del 04/12 por límite diario). | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+   "buffer": {
+    "instagram": "6b1454bd6f7991d6c5cd09b9",
+    "tiktok": "6b1454beb4760ec00e0268cb"
+   }
   },
   {
    "fecha": "2026-12-07",
@@ -176,7 +180,12 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "tráiler de L003 (sale después del estreno de las 18:00), tema flat. Pedido P011."
+   "nota": "tráiler de L003 (sale después del estreno de las 18:00), tema flat. Pedido P011. | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+   "buffer": {
+    "youtube": "6b1454bf6f7991d6c5cd0a14",
+    "instagram": "6b1454bfb4760ec00e026973",
+    "tiktok": "6b1454c06f7991d6c5cd0ad9"
+   }
   },
   {
    "fecha": "2026-12-09",

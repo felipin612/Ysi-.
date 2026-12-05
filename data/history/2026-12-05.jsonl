@@ -28,3 +28,7 @@
 {"t": "2026-12-05T12:59:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "V007 enviada a Felipe: clones Chatterbox de Claudio y Reynaldo (ElevenLabs) + originales; esperando elección", "100"]}
 {"t": "2026-12-05T13:45:38-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "V008: clonando 105 voces argentinas para que Felipe elija", "50"]}
 {"t": "2026-12-05T14:19:48-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "V008 enviada a Felipe: 105 voces argentinas para elegir", "100"]}
+{"t": "2026-12-05T15:16:01-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S011 programado 07/12 19:30; enlaces de largos en S003/S006 pendientes (cuota Windsor)", "100"]}
+{"t": "2026-12-05T15:16:01-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S010 (07/12 12:30) y S011 (07/12 19:30) programados", "100"]}
+{"t": "2026-12-05T15:16:01-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S010 (07/12 13:00) y S011 (07/12 21:00) programados", "100"]}
+{"t": "2026-12-05T15:16:01-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 05/12 tarde: Actions sin fallos, Buffer sin errores, P011 programado", "100"]}

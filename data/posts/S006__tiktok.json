@@ -4,7 +4,7 @@
  "post_id": "6b11b20f3ce872cc389b973f",
  "programado": "2026-12-05T13:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-03T15:16:55-03:00",
  "sha256": "f89f2522e61cb64b460ffdb1b58d25fe1fcf893b54bbb844be7994f8dcb351a2",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I030",
  "titulo": "La mujer que no siente miedo entró en pánico. ¿Qué pasó?",
  "duracion": 32.21,
- "largo_relacionado": "L002"
+ "largo_relacionado": "L002",
+ "cambios": [
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "publicado_en": "2026-12-05T13:04:20-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-05T13:04:20-03:00"
 }

@@ -4,7 +4,7 @@
  "post_id": "6b10527ca54634fe07e569d8",
  "programado": "2026-12-04T18:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-02T14:16:56-03:00",
  "sha256": "a5c4b2aad0159599f8b1e1718e621a6b3990d5d40c3b38ed053ea422671ecc4d",
  "formato": "16:9",
@@ -14,5 +14,16 @@
  "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
  "duracion": 354.01,
  "largo_relacionado": null,
- "nota": "04/12 06:48: Buffer intentó publicarlo antes de hora y falló ('daily posting limit for this channel has been reached'). Reprogramado a 04/12 18:00 (reintento 1 de 2)"
+ "nota": "04/12 06:48: Buffer intentó publicarlo antes de hora y falló ('daily posting limit for this channel has been reached'). Reprogramado a 04/12 18:00 (reintento 1 de 2)",
+ "cambios": [
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-05T15:15:42-03:00",
+   "publicado_en": "2026-12-04T18:02:13-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-04T18:02:13-03:00"
 }
