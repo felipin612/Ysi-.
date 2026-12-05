@@ -1,0 +1,36 @@
+{
+ "id": "S010",
+ "idea": "I020",
+ "categoria": "E",
+ "titulo": "Sobrevivió a las dos bombas atómicas: la historia de Tsutomu Yamaguchi",
+ "descripcion": "Tsutomu Yamaguchi tenía 29 años y estaba en Hiroshima por un viaje de trabajo el 6 de agosto de 1945. La bomba estalló a unos 3 km. Herido, volvió a Nagasaki, y el 9 de agosto, mientras le contaba a su jefe lo que había visto, cayó la segunda bomba, otra vez a unos 3 km. En 2009 Japón lo reconoció oficialmente como sobreviviente de las dos. Murió en 2010, a los 93 años.\n\nFuentes:\n- Guinness World Records: First confirmed person to survive two nuclear attacks. https://www.guinnessworldrecords.com/world-records/first-confirmed-person-to-survive-two-nuclear-attacks\n- The Japan Times (26/03/2009). Man, 93, officially declared survivor of both bombs. https://www.japantimes.co.jp/news/2009/03/26/national/man-93-officially-declared-survivor-of-both-bombs\n- Wikipedia: Tsutomu Yamaguchi. https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #historia #japón #curiosidades",
+ "etiquetas": [
+  "Tsutomu Yamaguchi",
+  "Hiroshima",
+  "Nagasaki",
+  "historia",
+  "Segunda Guerra Mundial",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Sobrevivió a Hiroshima… y tres días después a Nagasaki 😶 La historia de Tsutomu Yamaguchi. ¿Suerte o destino? #historia #japon #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "Sobrevivió *dos veces*",
+  "etiqueta": "1945",
+  "pose": "sorpresa",
+  "objeto_grande": "alerta",
+  "iconos": [
+   "fuego"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "Sobrevivió a dos bombas atómicas. En tres días.",
+  "alternativas": [
+   "Hiroshima no lo mató. Tres días después, vino Nagasaki.",
+   "Le estaba contando a su jefe lo de Hiroshima… y cayó otra bomba."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

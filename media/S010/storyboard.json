@@ -1,0 +1,162 @@
+{
+ "id": "S010",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "ciudad",
+ "categoria": "E",
+ "idea": "I020",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-05",
+  "notas": "Wikipedia 'Tsutomu Yamaguchi' (nació 16/03/1916 → 29 años en ago-1945; Mitsubishi Heavy Industries, viaje de trabajo; a 3 km en Hiroshima y otra vez a 3 km en Nagasaki; tímpanos rotos y quemaduras graves en la parte superior izquierda del cuerpo; 9/8/1945 ~11:00 le estaba describiendo la explosión de Hiroshima a su supervisor; reconocido por el gobierno de Japón como sobreviviente de Hiroshima en marzo de 2009, único reconocido oficialmente por ambas; murió 04/01/2010 a los 93 de cáncer de estómago). Guinness World Records (viaje de trabajo 06/08/1945, 'within 3 km of ground zero' en ambas ciudades, quemaduras en la parte superior del cuerpo, reconocimiento marzo 2009, murió 04/01/2010). The Japan Times 26/03/2009 (quemaduras graves, viaje de trabajo, confirmado oficialmente; 'el primero' según funcionario de Nagasaki). No se usa la fecha exacta del regreso a Nagasaki (Guinness dice 8/8, Wikipedia implica 7/8): se dice 'volvió a su ciudad'. NPR no se pudo leer (robots)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Sobrevivió a *dos bombas*",
+   "etiqueta": "JAPÓN · 1945",
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "iconos": [
+    "fuego",
+    "calendario"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Sobrevivió a dos bombas atómicas. En tres días."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Tsutomu, *29 años*",
+   "objeto": "libro",
+   "ropa": 3,
+   "escenario": "interior",
+   "fuente": "Wikipedia: Tsutomu Yamaguchi",
+   "narracion": "Se llamaba Tsutomu Yamaguchi. Tenía veintinueve años."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Viaje de trabajo",
+    "Hiroshima, *6 de agosto*"
+   ],
+   "fuente": "Guinness World Records: First confirmed person to survive two nuclear attacks · The Japan Times (26/03/2009)",
+   "pose": "camina",
+   "objeto": "casa",
+   "escenario": "ciudad",
+   "narracion": "Estaba en Hiroshima por un viaje de trabajo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " km",
+   "etiqueta": "de la *explosión*",
+   "fuente": "Guinness World Records: First confirmed person to survive two nuclear attacks · Wikipedia: Tsutomu Yamaguchi",
+   "iconos": [
+    "fuego",
+    "alerta"
+   ],
+   "narracion": "La bomba estalló a unos tres kilómetros de él."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Quemaduras graves",
+    "y *tímpanos rotos*"
+   ],
+   "fuente": "Wikipedia: Tsutomu Yamaguchi · The Japan Times (26/03/2009)",
+   "pose": "triste",
+   "objeto": "fuego",
+   "ropa": 3,
+   "escenario": "ciudad",
+   "narracion": "Quemaduras graves. Los tímpanos, rotos."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "De vuelta en *Nagasaki*",
+   "iconos": [
+    "casa"
+   ],
+   "escenario": "campo",
+   "narracion": "Herido, volvió a su ciudad: Nagasaki."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿A *salvo*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Estaba a salvo? El nueve de agosto fue a trabajar."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "explica",
+    "ropa": 3
+   },
+   "b": {
+    "pose": "piensa",
+    "ropa": 1
+   },
+   "habla": "a",
+   "globo": "¡Una sola *bomba*!",
+   "escenario": "interior",
+   "narracion": "Le estaba contando a su jefe lo de Hiroshima…"
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " km",
+   "etiqueta": "otra vez, de la *segunda bomba*",
+   "fuente": "Guinness World Records: First confirmed person to survive two nuclear attacks · Wikipedia: Tsutomu Yamaguchi",
+   "iconos": [
+    "alerta",
+    "fuego"
+   ],
+   "narracion": "cuando cayó la segunda. Otra vez, a tres kilómetros."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Tsutomu Yamaguchi",
+   "hitos": [
+    {
+     "fecha": "1945",
+     "texto": "Hiroshima y Nagasaki"
+    },
+    {
+     "fecha": "2009",
+     "texto": "Japón lo reconoce: *las dos*"
+    },
+    {
+     "fecha": "2010",
+     "texto": "Muere a los 93 años"
+    }
+   ],
+   "fuente": "Wikipedia: Tsutomu Yamaguchi · Guinness World Records: First confirmed person to survive two nuclear attacks",
+   "narracion": "En dos mil nueve, Japón lo reconoció oficialmente por las dos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Vivió hasta",
+    "los *93 años*"
+   ],
+   "fuente": "Wikipedia: Tsutomu Yamaguchi · Guinness World Records: First confirmed person to survive two nuclear attacks",
+   "pose": "feliz",
+   "objeto": "corazon",
+   "ropa": 3,
+   "escenario": "campo",
+   "narracion": "Y vivió hasta los noventa y tres años."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Suerte o *destino*?",
+   "narracion": "Dos bombas, tres días. ¿Suerte o destino?"
+  }
+ ]
+}

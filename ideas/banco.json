@@ -148,7 +148,10 @@
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003.",
+   "piezas": [
+    "S011"
+   ]
   },
   {
    "id": "I019",
@@ -358,9 +361,12 @@
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Probada en Short S005 (verificado); si rinde, pasa a largo.",
+   "nota": "Probada en Short S005 (verificado); si rinde, pasa a largo. | 05/12: S010 (Short independiente, verificado: Wikipedia, Guinness, Japan Times). Si se hace el largo, el Short funciona como adelanto.",
    "pruebas_short": [
     "S005"
+   ],
+   "piezas": [
+    "S010"
    ]
   },
   {

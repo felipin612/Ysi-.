@@ -1,0 +1,37 @@
+{
+ "id": "S011",
+ "idea": "I005",
+ "categoria": "A",
+ "largo_relacionado": "L003",
+ "titulo": "Dormir 6 horas durante dos semanas: lo que le hace a tu cerebro",
+ "descripcion": "¿Seis horas por noche alcanzan? En un estudio de 2003 publicado en la revista Sleep, 48 adultos sanos pasaron 14 días con 4, 6 u 8 horas en la cama. El grupo de 6 horas terminó con fallas de atención y memoria equivalentes a hasta dos noches sin dormir… y casi no lo notaba. Video completo en el canal: ¿Y si dejaras de dormir?\n\nFuentes:\n- Van Dongen, H. P. A. et al. (2003). The cumulative cost of additional wakefulness. Sleep 26(2). https://ntrs.nasa.gov/citations/20040087752\n- Williamson, A. M. y Feyer, A. M. (2000). Occupational and Environmental Medicine 57(10). https://pubmed.ncbi.nlm.nih.gov/10984335/\n\nEste video es divulgativo y no reemplaza la consulta médica.\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #sueño #cerebro #ciencia",
+ "etiquetas": [
+  "sueño",
+  "dormir poco",
+  "cerebro",
+  "Van Dongen",
+  "ciencia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Duermes 6 horas? 😴 Tras 14 días, tu cerebro rinde como si no hubieras dormido 2 noches… y casi no lo notas. Video completo en YouTube: ¿Y SI...? #sueño #cerebro #ciencia #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "6 horas *no alcanzan*",
+  "etiqueta": "14 días",
+  "pose": "sorpresa",
+  "objeto_grande": "reloj",
+  "iconos": [
+   "luna"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "Si duermes seis horas, esto le pasa a tu cerebro.",
+  "alternativas": [
+   "Dormir seis horas es como no dormir dos noches.",
+   "Crees que estás descansado. Las pruebas dicen otra cosa."
+  ],
+  "tipo": "promesa con giro"
+ },
+ "demo": false
+}

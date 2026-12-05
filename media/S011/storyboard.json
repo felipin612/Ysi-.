@@ -1,0 +1,131 @@
+{
+ "id": "S011",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "ciudad",
+ "categoria": "A",
+ "idea": "I005",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-05",
+  "notas": "Datos tomados de L003 (verificados el 03/12): Van Dongen et al. 2003, Sleep 26(2), vía NASA NTRS: 48 adultos sanos de 21 a 38 años, 4/6/8 h en la cama durante 14 días; con 6 h, déficits equivalentes a hasta 2 noches sin dormir; los sujetos casi no se daban cuenta ('largely unaware'). Williamson y Feyer 2000 (PubMed 10984335): 17–19 h despierto ≥ desempeño con 0,05 % de alcohol en sangre en algunas pruebas. Se revisó hoy que el texto del Short no agrega cifras nuevas."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "6 horas *no alcanzan*",
+   "etiqueta": "14 DÍAS",
+   "pose": "sorpresa",
+   "objeto": "reloj",
+   "iconos": [
+    "luna",
+    "alerta"
+   ],
+   "escenario": "interior",
+   "narracion": "Si duermes seis horas, esto le pasa a tu cerebro."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "48 adultos sanos",
+    "revista *Sleep*, 2003"
+   ],
+   "fuente": "Van Dongen et al. (2003), Sleep 26(2)",
+   "pose": "explica",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "narracion": "Un estudio lo probó con cuarenta y ocho adultos sanos."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Durante 14 días",
+   "a": {
+    "titulo": "Grupos",
+    "puntos": [
+     "4, 6 u 8 horas",
+     "en la cama"
+    ],
+    "icono": "calendario"
+   },
+   "b": {
+    "titulo": "Otro grupo",
+    "puntos": [
+     "3 noches",
+     "sin dormir"
+    ],
+    "icono": "luna"
+   },
+   "narracion": "Dos semanas durmiendo cuatro, seis u ocho horas."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y el de *6 horas*?",
+   "pose": "piensa",
+   "objeto": "reloj",
+   "escenario": "interior",
+   "narracion": "¿Y el grupo de seis horas? Parecía estar bien."
+  },
+  {
+   "tipo": "numero",
+   "valor": 2,
+   "sufijo": " noches",
+   "etiqueta": "sin dormir: así *terminaron*",
+   "fuente": "Van Dongen et al. (2003), Sleep 26(2)",
+   "iconos": [
+    "luna",
+    "baja"
+   ],
+   "narracion": "Terminó como si hubiera pasado dos noches sin dormir."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Atención y memoria",
+    "*en caída*"
+   ],
+   "fuente": "Van Dongen et al. (2003), Sleep 26(2)",
+   "pose": "triste",
+   "objeto": "cerebro",
+   "escenario": "ciudad",
+   "narracion": "Fallas de atención y de memoria, día tras día."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Yo estoy *bien*",
+   "objeto": "check",
+   "ropa": 1,
+   "escenario": "ciudad",
+   "narracion": "Lo peor: casi ninguno se daba cuenta."
+  },
+  {
+   "tipo": "numero",
+   "valor": 17,
+   "sufijo": " horas",
+   "etiqueta": "despierto: como *0,05 %* de alcohol",
+   "fuente": "Williamson y Feyer (2000), Occup Environ Med",
+   "iconos": [
+    "auto",
+    "alerta"
+   ],
+   "narracion": "Y con diecisiete horas despierto, rindes como alguien que bebió."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Video completo *en el canal*",
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "ciudad",
+   "narracion": "El video completo ya está en el canal."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuántas horas *duermes*?",
+   "narracion": "Y tú, ¿cuántas horas dormiste anoche?"
+  }
+ ]
+}

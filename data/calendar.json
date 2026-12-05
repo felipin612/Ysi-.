@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-04T08:20:00-03:00",
+ "actualizado": "2026-12-05T08:10:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -134,6 +134,17 @@
   },
   {
    "fecha": "2026-12-07",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": "S010",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "I020 Tsutomu Yamaguchi (cat. E, tema noche). Pedido P011. Sin YouTube: el 07/12 YouTube ya tiene L003 18:00 y S011 19:30 (Buffer rechazó el 3.er post de YouTube del 04/12 por límite diario)."
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "18:00",
    "tipo": "largo",
    "pieza": "L003",
@@ -146,6 +157,18 @@
    }
   },
   {
+   "fecha": "2026-12-07",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S011",
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "tráiler de L003 (sale después del estreno de las 18:00), tema flat. Pedido P011."
+  },
+  {
    "fecha": "2026-12-09",
    "hora": "18:00",
    "tipo": "largo",
@@ -153,7 +176,7 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "pendiente: pedido a más tardar el 07/12 18:00; nicho distinto de A, tema distinto de noche"
+   "nota": "pendiente: pedido a más tardar el 07/12 18:00; nicho distinto de A, tema distinto de noche | 05/12: lo escribe el ciclo de Producción del 06/12 (plazo 07/12 18:00). Candidatas: I021 aztecas (E) o I008 leer mentes (C), tema flat o stickman."
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás."
