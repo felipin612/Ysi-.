@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:16:01-03:00",
+ "actualizado": "2026-12-05T16:01:28-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "en_espera",
-   "tarea": "V007 enviada a Felipe: clones Chatterbox de Claudio y Reynaldo (ElevenLabs) + originales; esperando elección",
+   "estado": "completado",
+   "tarea": "V009: Nahuel narrador + 6 voces argentinas aprobadas (clon Chatterbox, ruido OK)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T12:59:50-03:00",
+   "ultima_actividad": "2026-12-05T16:01:28-03:00",
    "errores": [],
    "pendientes": []
   },

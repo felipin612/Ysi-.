@@ -2,11 +2,11 @@
  "nombre": "clon-a-fiel",
  "motor": "chatterbox-multilingual",
  "idioma": "es",
- "referencia": "brand/voces/gemini_charon.wav",
+ "referencia": "brand/voces/el_nahuel.wav",
  "exaggeration": 0.5,
- "cfg_weight": 0.3,
+ "cfg_weight": 0.5,
  "temperature": 0.8,
- "notas": "ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (referencias muy cortas: calidad por verificar). ACHIRD: el archivo que llegó está dañado (11 KB), sin uso hasta que Felipe lo reenvíe. Siguen PROHIBIDAS grave, aguda y mujer (voces procesadas, 03/12). El clon A (brand/voces/clon_a.wav) queda como perfil 'clon_a' (aprobada, ya no es la voz por defecto). 'hombre' = clon B. Reemplaza la orden del 03/12 (clon A por defecto). Pendiente: prueba de oído de Charon en Chatterbox (workflow voz_prueba) y ajustar exaggeration según resultado.",
+ "notas": "ORDEN DE FELIPE 05/12 (correo 15:12): voces argentinas. NARRADOR PRINCIPAL = NAHUEL (referencia brand/voces/el_nahuel.wav: grabación de ~21 s hecha con créditos GRATIS de ElevenLabs y clonada con Chatterbox, costo cero; muestras V009). Voces secundarias aprobadas para diálogos y secciones: el_juanchi (Juanchiofamerica), el_santo, el_carlos (Carlos Rearte), el_mirta y el_milagros (mujeres), el_juanma (elegida por Jarvis a pedido de Felipe). Charon (gemini_charon.wav) deja de ser el narrador: queda como perfil 'charon'. Siguen PROHIBIDAS grave, aguda y mujer. Los guiones NO se generan en ElevenLabs (solo las referencias). Toda voz: post.suave (sin zumbidos) y control ruido_ok antes de mandar muestras. Historial: ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (r",
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
@@ -14,7 +14,10 @@
  "verificador": "small",
  "perfiles": {
   "narrador": {
-   "descripcion": "Voz principal explicativa: CHARON (orden de Felipe 04/12). Hereda la referencia gemini_charon.wav."
+   "descripcion": "Voz principal explicativa: NAHUEL argentino (orden de Felipe 05/12 15:12). Hereda la referencia brand/voces/el_nahuel.wav.",
+   "post": {
+    "suave": true
+   }
   },
   "grave": {
    "descripcion": "(PROHIBIDA por orden de Felipe 03/12: suena robótica) Clon A fiel más grave: personajes mayores, villanos, tono solemne.",
@@ -73,7 +76,10 @@
    "credito": true
   },
   "charon": {
-   "descripcion": "Alias del narrador (Charon).",
+   "descripcion": "Charon (narrador del 04/12 al 05/12). Voz secundaria aprobada.",
+   "referencia": "brand/voces/gemini_charon.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.3,
    "estado": "aprobada"
   },
   "gemini_sulafat": {
@@ -153,7 +159,7 @@
    "estado": "en_prueba"
   },
   "el_claudio": {
-   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Claudiio Antoci', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. EN PRUEBA hasta que Felipe elija.",
+   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Claudiio Antoci', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. No elegida por Felipe (05/12 15:12 eligió otras): sin uso.",
    "referencia": "brand/voces/el_claudio.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.5,
@@ -162,10 +168,10 @@
    "post": {
     "suave": true
    },
-   "estado": "en_prueba"
+   "estado": "sin_uso"
   },
   "el_reynaldo": {
-   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Reynaldo - Deep', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. EN PRUEBA hasta que Felipe elija.",
+   "descripcion": "Referencia de 25 s generada en ElevenLabs (voz de biblioteca 'Reynaldo - Deep', rioplatense, créditos gratis, 05/12) y clonada con Chatterbox. Muestras V007. No elegida por Felipe (05/12 15:12 eligió otras): sin uso.",
    "referencia": "brand/voces/el_reynaldo.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.5,
@@ -174,8 +180,88 @@
    "post": {
     "suave": true
    },
-   "estado": "en_prueba"
+   "estado": "sin_uso"
+  },
+  "el_nahuel": {
+   "descripcion": "Nahuel - Upbeat and Charismatic: joven, carismático, rioplatense. NARRADOR PRINCIPAL. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_nahuel.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_juanchi": {
+   "descripcion": "Juanchiofamerica: cálida y expresiva, rioplatense. Segunda voz masculina para diálogos. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_juanchi.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_santo": {
+   "descripcion": "Santo: directa y cercana, rioplatense (la más pareja de entonación). Voz secundaria. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_santo.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_carlos": {
+   "descripcion": "Carlos Rearte: tono medio de noticiero/podcast. Voz secundaria (datos, citas, 'noticiero'). Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_carlos.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_mirta": {
+   "descripcion": "Mirta: femenina, madura, cálida y algo ronca. Voz femenina secundaria. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_mirta.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_milagros": {
+   "descripcion": "Milagros: femenina, grave y pareja, tono publicitario. Voz femenina secundaria. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_milagros.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_juanma": {
+   "descripcion": "Juanma - Deep Cinematic: grave y de cine, la de más entonación. Elegida por Jarvis (Felipe pidió 'alguna que creas que vaya a quedar bien'). Ideal para re-ganchos y momentos dramáticos. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "referencia": "brand/voces/el_juanma.wav",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
   }
  },
- "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0)."
+ "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
+ "post": {
+  "suave": true
+ }
 }

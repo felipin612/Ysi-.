@@ -158,8 +158,8 @@ def main(job_path):
     for idx in orden:
         it = job["items"][idx]
         pname = it.get("voz", "narrador") if it.get("voz", "narrador") in perfiles or it.get("voz") is None else "narrador"
-        if perfiles.get(pname, {}).get("estado") == "prohibida":   # orden de Felipe 03/12: grave/aguda/mujer no se usan
-            print(f"[tts] voz '{pname}' prohibida -> narrador ({it['name']})"); pname = "narrador"
+        if perfiles.get(pname, {}).get("estado") in ("prohibida", "en_prueba", "sin_uso"):   # 03/12 grave/aguda/mujer prohibidas; voces sin aprobar de Felipe tampoco se usan (05/12)
+            print(f"[tts] voz '{pname}' no aprobada -> narrador ({it['name']})"); pname = "narrador"
         p = dict(VOICE, **perfiles.get(pname, {}))
         if pname != perfil_actual:
             ref = p.get("referencia")

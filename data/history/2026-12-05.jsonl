@@ -32,3 +32,4 @@
 {"t": "2026-12-05T15:16:01-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S010 (07/12 12:30) y S011 (07/12 19:30) programados", "100"]}
 {"t": "2026-12-05T15:16:01-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S010 (07/12 13:00) y S011 (07/12 21:00) programados", "100"]}
 {"t": "2026-12-05T15:16:01-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 05/12 tarde: Actions sin fallos, Buffer sin errores, P011 programado", "100"]}
+{"t": "2026-12-05T16:01:28-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "V009: Nahuel narrador + 6 voces argentinas aprobadas (clon Chatterbox, ruido OK)", "100"]}
