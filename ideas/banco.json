@@ -896,7 +896,197 @@
    "creada": "2026-12-04",
    "creada_por": "tendencias (t001)",
    "nota": "Formato hipotético 'día por día' como L003; datos por verificar (estudios controlados, no encuestas)."
+  },
+  {
+   "id": "I042",
+   "categoria": "H",
+   "titulo_provisional": "El truco: el juego de cartas donde mentir es parte de las reglas",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 9,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 79.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Origen (naipes españoles, juegos de envite), señas, por qué se miente. Datos por verificar con fuentes históricas; no inventar fechas de origen. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I043",
+   "categoria": "H",
+   "titulo_provisional": "La birome: el invento que se perfeccionó en Buenos Aires",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 7
+   },
+   "puntaje_total": 76.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "László Bíró y la patente argentina; verificar fechas y patente con fuentes primarias. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I044",
+   "categoria": "H",
+   "titulo_provisional": "Las huellas digitales como prueba: el método que salió de La Plata (Vucetich)",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 8,
+    "narrativa": 8,
+    "facilidad": 7,
+    "competencia": 8,
+    "serie": 7
+   },
+   "puntaje_total": 78.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Juan Vucetich, dactiloscopia, caso Rojas; verificar fechas y detalles con fuentes reconocidas. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I045",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el cielo es azul pero el atardecer es rojo? Explicado en 60 segundos",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 5,
+    "narrativa": 7,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Dispersión de Rayleigh; serie 'datos del mundo'. Fuente: divulgación de NASA u otra institución científica. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I046",
+   "categoria": "A",
+   "titulo_provisional": "El pulpo tiene tres corazones y sangre azul: ¿para qué le sirven?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 9,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 77.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Serie 'datos del mundo'; verificar con fuentes de biología marina. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I047",
+   "categoria": "E",
+   "titulo_provisional": "¿Por qué el teclado no está en orden alfabético? La historia del QWERTY",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Máquina de escribir de Sholes; hay mitos (que se diseñó para 'escribir lento'): separar lo comprobado de lo que se cuenta. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I048",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué los flamencos son rosados? No nacen así",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 7,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 9,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 72.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Pigmentos de la dieta (carotenoides); serie 'datos del mundo'; verificar con fuentes de zoología. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I049",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué los aviones vuelan tan alto? Lo que pasa a 10.000 metros",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 7
+   },
+   "puntaje_total": 72.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Altitud de crucero, aire menos denso, consumo; verificar cifras con fuentes aeronáuticas. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I050",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 73.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-05",
+   "creada_por": "director (correo de Felipe 05/12)",
+   "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir."
   }
  ],
- "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos."
+ "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",
+ "nota_datos_05_12": "Orden de Felipe 05/12: se pueden sumar más datos argentinos (truco, etc.), pero también datos de otros temas, no solo de Argentina. Serie 'datos' (cortos de curiosidades) mezcla H con A-G; H sigue en aprox. 1 de cada 5 piezas."
 }
