@@ -36,3 +36,5 @@
 {"t": "2026-12-05T19:25:52-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Stats 05/12 (Windsor) e informe diario", "40"]}
 {"t": "2026-12-05T19:25:52-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 05/12: revisión y envío 20:00", "40"]}
 {"t": "2026-12-05T19:27:18-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Stats 05/12 guardadas; redactando informe", "75"]}
+{"t": "2026-12-05T19:57:37-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Stats 05/12 y informe enviado a Felipe", "100"]}
+{"t": "2026-12-05T19:57:37-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 05/12 enviado a Felipe (20:00)", "100"]}

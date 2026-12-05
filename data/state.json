@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T19:27:18-03:00",
+ "actualizado": "2026-12-05T19:57:37-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Informe diario 05/12: revisión y envío 20:00",
-   "progreso": 40,
-   "ultima_actividad": "2026-12-05T19:25:52-03:00",
+   "estado": "completado",
+   "tarea": "Informe diario 05/12 enviado a Felipe (20:00)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-05T19:57:37-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -116,10 +116,10 @@
    "pendientes": []
   },
   "analista": {
-   "estado": "trabajando",
-   "tarea": "Stats 05/12 guardadas; redactando informe",
-   "progreso": 75,
-   "ultima_actividad": "2026-12-05T19:27:18-03:00",
+   "estado": "completado",
+   "tarea": "Stats 05/12 y informe enviado a Felipe",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-05T19:57:37-03:00",
    "errores": [],
    "pendientes": []
   },
