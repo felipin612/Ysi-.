@@ -32,29 +32,46 @@ def estimar(mezcla, sb, sfx_dir):
     N, ch = mezcla.shape
     src = {k: cargar(f"{sfx_dir}/{k}.wav", ch) for k in ("whoosh", "pop")}
     pista = np.zeros_like(mezcla); inf = []
-    for nombre, t0, dur in eventos(sb):
-        s = src[nombre][: int(round(dur * SR))]          # Remotion corta el efecto al largo de la Sequence
-        n0 = int(round(t0 * SR)); L = len(s)
-        mejor = None
-        for d in range(-int(0.06 * SR), int(0.06 * SR) + 1, 8):
-            a = n0 + d
-            if a < 0 or a + L > N: continue
-            seg = mezcla[a:a + L]
-            g = float((seg * s).sum() / ((s * s).sum() + 1e-20))
-            if mejor is None or abs(g) > abs(mejor[1]): mejor = (a, g)
-        if mejor is None: continue
-        # refinamiento a 1 muestra
-        a0 = mejor[0]; best = mejor
-        for a in range(a0 - 8, a0 + 9):
-            if a < 0 or a + L > N: continue
-            seg = mezcla[a:a + L]; g = float((seg * s).sum() / ((s * s).sum() + 1e-20))
-            if abs(g) > abs(best[1]): best = (a, g)
-        a, g = best
-        seg = mezcla[a:a + L]; res = seg - g * s
+    deriva = 0                      # corrimiento acumulado (muestras): los cortes reales se corren por redondeo
+    evs = eventos(sb)
+    # 1) whoosh: ajuste de tiempo (±120 ms alrededor de la deriva acumulada) y ganancia por mínimos cuadrados
+    w_ok = []
+    for nombre, t0, dur in evs:
+        if nombre != "whoosh":
+            continue
+        s = src["whoosh"][: int(round(dur * SR))]; L = len(s)
+        n0 = int(round(t0 * SR)) + deriva
+        def ajuste(a):
+            seg = mezcla[a:a + L]; return float((seg * s).sum() / ((s * s).sum() + 1e-20))
+        cand = [a for a in range(n0 - int(0.12 * SR), n0 + int(0.12 * SR) + 1, 8) if 0 <= a and a + L <= N]
+        a = max(cand, key=lambda a: abs(ajuste(a)))
+        a = max([b for b in range(a - 8, a + 9) if 0 <= b and b + L <= N], key=lambda b: abs(ajuste(b)))
+        g = ajuste(a); seg = mezcla[a:a + L]; res = seg - g * s
         expl = 1 - (res ** 2).sum() / ((seg ** 2).sum() + 1e-20)
+        if expl < 0.3:
+            raise RuntimeError(f"whoosh no encontrado en {t0:.2f} s (explicada {expl:.3f}): no se procesa para no tocar los efectos")
+        deriva = a - int(round(t0 * SR))
         pista[a:a + L] += g * s
-        inf.append({"efecto": nombre, "t": round(a / SR, 3), "desvio_ms": round((a - int(round(t0 * SR))) / SR * 1000, 1),
+        w_ok.append((t0, a, g))
+        inf.append({"efecto": "whoosh", "t": round(a / SR, 3), "desvio_ms": round(deriva / SR * 1000, 1),
                     "ganancia": round(g, 4), "energia_explicada": round(float(expl), 3)})
+    # 2) pop: el render lo pone 13 cuadros después del whoosh de su escena, a volumen 0,22 (whoosh 0,30).
+    #    Tiempo y ganancia se toman del whoosh más cercano (el pop cae sobre la voz y no se puede ajustar solo).
+    if w_ok:
+        for nombre, t0, dur in evs:
+            if nombre != "pop":
+                continue
+            s = src["pop"][: int(round(dur * SR))]; L = len(s)
+            tw, aw, gw = min(w_ok, key=lambda w: abs(w[0] - t0))
+            a = int(round(t0 * SR)) + (aw - int(round(tw * SR)))
+            g = gw * 0.22 / 0.30
+            if a < 0 or a + L > N:
+                continue
+            seg = mezcla[a:a + L]; res = seg - g * s
+            red = 10 * np.log10((seg ** 2).sum() / ((res ** 2).sum() + 1e-20))
+            pista[a:a + L] += g * s
+            inf.append({"efecto": "pop", "t": round(a / SR, 3), "desvio_ms": round((a - int(round(t0 * SR))) / SR * 1000, 1),
+                        "ganancia": round(g, 4), "reduccion_db_al_restar": round(float(red), 2)})
     return pista, inf
 
 if __name__ == "__main__":
