@@ -1,0 +1,92 @@
+{
+ "pieza": "S010",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.522,
+  "BAK": 3.968,
+  "OVRL": 3.23,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.501,
+   "BAK": 4.11,
+   "OVRL": 3.271,
+   "tramos": 4
+  },
+  "limite_30dB": {
+   "SIG": 3.493,
+   "BAK": 4.072,
+   "OVRL": 3.247,
+   "tramos": 4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.514,
+  "BAK": 4.098,
+  "OVRL": 3.282,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.3,
+  "despues": -11.3,
+  "reduccion_db": 11.0,
+  "cuadros": 350
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.16,
+   "300-1000Hz": 42.52,
+   "1000-3000Hz": 34.37,
+   "3000-6000Hz": 14.4,
+   "6000-10000Hz": 9.14,
+   "10000-16000Hz": 3.72
+  },
+  "despues": {
+   "80-300Hz": 38.98,
+   "300-1000Hz": 42.25,
+   "1000-3000Hz": 34.06,
+   "3000-6000Hz": 13.78,
+   "6000-10000Hz": 7.4,
+   "10000-16000Hz": -4.25
+  },
+  "cambio_db": {
+   "80-300Hz": -0.18,
+   "300-1000Hz": -0.27,
+   "1000-3000Hz": -0.31,
+   "3000-6000Hz": -0.62,
+   "6000-10000Hz": -1.74,
+   "10000-16000Hz": -7.97
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -28.3,
+  "correlacion_con_espectro_de_voz": 0.955
+ },
+ "whisper": {
+  "palabras_antes": 93,
+  "palabras_despues": 92,
+  "diferencia": 0.0486,
+  "antes": "sobrevivió a dos bombas atómicas en tres días. Se llamaba Tsutomu Yamaguchi. Tenía 29 años. Estaba en Hiroshima por un viaje de trabajo. La bomba estalló a unos tres kilómetros de él. Que maduras graves. Los tímpanos rotos. Herido. Volvió a su ciudad Nagasaki. Estaba salvo. El 9 de agosto fue a trabajar. Le estaba contando a su jefe lo de Hiroshima. Cuando cayó la segunda, otra vez a tres kilómetr",
+  "despues": "sobrevivió a dos bombas atómicas en tres días. Se llamaba Tsutomu y Amaguchi. Tenía 29 años. Estaba en Hiroshima por un viaje de trabajo. La bomba estalló a unos tres kilómetros de él, quemaduras graves, los tímpanos rotos. Herido, volvió a su ciudad Nagasaki. Estaba salvo. El 9 de agosto fue trabajado. Le estaba contando a su jefe lo de Hiroshima. Cuando cayó la segunda, otra vez a tres kilómetro"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.1,
+  "final_lufs": -15.2,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "cantidad": 23,
+  "whoosh_desvio_max_ms": 0.0
+ },
+ "formato": {
+  "duracion_antes": 38.5,
+  "duracion_despues": 38.485,
+  "cuadros_antes": 1154,
+  "cuadros_despues": 1154,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 170,
+  "video_md5_igual": true
+ }
+}

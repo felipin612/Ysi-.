@@ -1,0 +1,92 @@
+{
+ "pieza": "S009",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.535,
+  "BAK": 3.985,
+  "OVRL": 3.266,
+  "tramos": 3
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.585,
+   "BAK": 4.158,
+   "OVRL": 3.381,
+   "tramos": 3
+  },
+  "limite_30dB": {
+   "SIG": 3.58,
+   "BAK": 4.133,
+   "OVRL": 3.364,
+   "tramos": 3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.588,
+  "BAK": 4.106,
+  "OVRL": 3.361,
+  "tramos": 3
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.0,
+  "despues": -13.8,
+  "reduccion_db": 13.8,
+  "cuadros": 289
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.75,
+   "300-1000Hz": 42.18,
+   "1000-3000Hz": 33.75,
+   "3000-6000Hz": 16.38,
+   "6000-10000Hz": 9.68,
+   "10000-16000Hz": 3.72
+  },
+  "despues": {
+   "80-300Hz": 39.56,
+   "300-1000Hz": 41.91,
+   "1000-3000Hz": 33.45,
+   "3000-6000Hz": 15.73,
+   "6000-10000Hz": 8.29,
+   "10000-16000Hz": -3.24
+  },
+  "cambio_db": {
+   "80-300Hz": -0.19,
+   "300-1000Hz": -0.27,
+   "1000-3000Hz": -0.3,
+   "3000-6000Hz": -0.65,
+   "6000-10000Hz": -1.39,
+   "10000-16000Hz": -6.96
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -28.8,
+  "correlacion_con_espectro_de_voz": 0.974
+ },
+ "whisper": {
+  "palabras_antes": 95,
+  "palabras_despues": 95,
+  "diferencia": 0.0105,
+  "antes": "Argentina tomó casi 267 millones de kilos de hierba. Está en más del 90% de los hogares. Unos 6,4 kilos por persona cada año. Pero hay algo que pocos saben. El mate es oficial por ley. En 2013, una ley lo declaró Infusión Nacional. Y desde 2015 tiene su día es 30 de noviembre. Ese día nació el caudillo Andresito Uakurari y exportó un récord casi 50 y 8 millones de kilos. Argentina es el principal ",
+  "despues": "Argentina tomó casi 267 millones de kilos de hierba. Está en más del 90% de los hogares. Unos 6,4 kilos por persona cada año. Pero hay algo que pocos saben. El mate es oficial por ley. En 2013, una ley lo declaró Infusión Nacional. Y desde 2015 tiene su día es 30 de noviembre. Ese día nació el caudillo Andresito Huacurari y exportó un récord casi 50 y 8 millones de kilos. Argentina es el principal"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.3,
+  "final_lufs": -15.1,
+  "final_tp": -1.3
+ },
+ "efectos": {
+  "cantidad": 19,
+  "whoosh_desvio_max_ms": 0.0
+ },
+ "formato": {
+  "duracion_antes": 34.7,
+  "duracion_despues": 34.688,
+  "cuadros_antes": 1040,
+  "cuadros_despues": 1040,
+  "aac_kbps_antes": 116,
+  "aac_kbps_despues": 177,
+  "video_md5_igual": true
+ }
+}

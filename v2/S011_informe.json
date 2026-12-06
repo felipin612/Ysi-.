@@ -1,0 +1,92 @@
+{
+ "pieza": "S011",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.426,
+  "BAK": 3.871,
+  "OVRL": 3.13,
+  "tramos": 3
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.515,
+   "BAK": 4.135,
+   "OVRL": 3.307,
+   "tramos": 3
+  },
+  "limite_30dB": {
+   "SIG": 3.504,
+   "BAK": 4.093,
+   "OVRL": 3.279,
+   "tramos": 3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.537,
+  "BAK": 4.132,
+  "OVRL": 3.324,
+  "tramos": 3
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.5,
+  "despues": -13.7,
+  "reduccion_db": 13.2,
+  "cuadros": 284
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.43,
+   "300-1000Hz": 42.61,
+   "1000-3000Hz": 33.95,
+   "3000-6000Hz": 15.18,
+   "6000-10000Hz": 9.54,
+   "10000-16000Hz": 3.67
+  },
+  "despues": {
+   "80-300Hz": 39.21,
+   "300-1000Hz": 42.32,
+   "1000-3000Hz": 33.61,
+   "3000-6000Hz": 14.63,
+   "6000-10000Hz": 7.9,
+   "10000-16000Hz": -5.46
+  },
+  "cambio_db": {
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.29,
+   "1000-3000Hz": -0.34,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -1.64,
+   "10000-16000Hz": -9.13
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -27.6,
+  "correlacion_con_espectro_de_voz": 0.966
+ },
+ "whisper": {
+  "palabras_antes": 85,
+  "palabras_despues": 85,
+  "diferencia": 0.0588,
+  "antes": "Si duerme 6 horas, esto le pasa a tu cerebro. Un estudio lo probó con 48 adultos sanos. Dos semanas durmiendo 4, 6 u 8 horas. Y el grupo de 6 horas parecía estar bien. Terminó como si hubiera pasado dos noches sin dormir. Fallas de atención y de memoria, día tras día. Lo peor, casi ninguno se da a cuen. Y con 17 horas despierto, rindes como alguien que bebió. El vídeo completo ya está en el canal.",
+  "despues": "Si duerme seis horas, esto le pasa a tu cerebro. Un estudio lo probó con 48 adultos sanos. Dos semanas durmiendo cuatro, seis u ocho horas. Y el grupo de seis horas parecía estar bien. Terminó como si hubiera pasado dos noches sin dormir. Fallas de atención y de memoria, día tras día. Lo peor, casi ninguno se da a cuen. Y con 17 horas despierto, rindes como alguien que bebió. El vídeo completo ya "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.3,
+  "final_lufs": -15.0,
+  "final_tp": -1.3
+ },
+ "efectos": {
+  "cantidad": 19,
+  "whoosh_desvio_max_ms": 0.0
+ },
+ "formato": {
+  "duracion_antes": 31.2,
+  "duracion_despues": 31.189,
+  "cuadros_antes": 935,
+  "cuadros_despues": 935,
+  "aac_kbps_antes": 112,
+  "aac_kbps_despues": 173,
+  "video_md5_igual": true
+ }
+}
