@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b13ecc167dfba605a88fe1c",
  "programado": "2026-12-06T12:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/uj9XcuB1IXo",
+ "estado": "publicado",
  "registrado": "2026-12-05T07:51:57-03:00",
  "sha256": "e433d2dd71a8588a1ee6f2eebe36bfb933c90f1bc1f5262f844f4edeedc1f3e3",
  "formato": "9:16",
@@ -13,5 +13,25 @@
  "idea": "I035",
  "titulo": "267 millones de kilos de yerba: el mate en números",
  "duracion": 34.55,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-06T15:15:58-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-06T15:15:58-03:00",
+   "publicado_en": "2026-12-06T12:30:48-03:00"
+  },
+  {
+   "t": "2026-12-06T15:17:15-03:00",
+   "video_id": "uj9XcuB1IXo"
+  },
+  {
+   "t": "2026-12-06T15:17:15-03:00",
+   "url": "https://www.youtube.com/shorts/uj9XcuB1IXo"
+  }
+ ],
+ "publicado_en": "2026-12-06T12:30:48-03:00",
+ "video_id": "uj9XcuB1IXo"
 }

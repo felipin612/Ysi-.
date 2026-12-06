@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:15:09-03:00",
+ "actualizado": "2026-12-06T15:17:15-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S012 y S013 programados para el 08/12 (registro con posts.py pendiente de data/qc)",
+   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:43:51-03:00",
+   "ultima_actividad": "2026-12-06T15:17:15-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S010 (07/12 13:00) y S011 (07/12 21:00) programados",
+   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T15:16:01-03:00",
+   "ultima_actividad": "2026-12-06T15:17:15-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S010 (07/12 12:30) y S011 (07/12 19:30) programados",
+   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T15:16:01-03:00",
+   "ultima_actividad": "2026-12-06T15:17:15-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -124,10 +124,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "trabajando",
-   "tarea": "Reintento P013 (L004) tras GATE FAIL R06",
+   "estado": "en_espera",
+   "tarea": "P013 (L004) en producción (intento 2/2), run 47684088926",
    "progreso": 50,
-   "ultima_actividad": "2026-12-06T15:15:09-03:00",
+   "ultima_actividad": "2026-12-06T15:17:15-03:00",
    "errores": [],
    "pendientes": []
   },
