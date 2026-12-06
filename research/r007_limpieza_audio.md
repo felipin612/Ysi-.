@@ -39,3 +39,22 @@ En las frases, lo que se quitó queda unos 30 dB por debajo de la voz y casi no 
 
 ## Causa de fondo (para piezas nuevas)
 El ruido nace en cada frase de Chatterbox. Propuesta: aplicar este mismo filtro a cada frase en `tts.py` (o a la pista de voz antes del render), para que las piezas nuevas ya salgan limpias y pasen el GATE normal. No se activó sin aprobación porque cambia el sonido de todo lo que se produzca.
+
+## v2 (06/12/2026): DeepFilterNet3 con efectos protegidos
+Revisé la v1 antes de responderle a Felipe. Mejoraba los números de las pausas, pero en el espectrograma el manto de ruido **durante** la voz casi no bajaba: lo que Felipe oye "mientras hablan". Además, la música `pad_ambar.wav` que la v1 protegía no está en ninguna de estas mezclas (explica 0,04 % de la energía).
+
+Método nuevo (`pipeline/limpiar_audio_df.py`, workflow `audio_limpio.yml`, corre gratis en Actions):
+1. Resta los efectos: los whoosh se ajustan en tiempo y ganancia siguiendo la deriva de los cortes (L003 se corre hasta 167 ms al final). Los pops se ubican a 13 cuadros de su whoosh, con la ganancia de ese whoosh × 0,22/0,30. El proceso se detiene si falta un efecto.
+2. Limpia la voz con DeepFilterNet3 (48 kHz). Compara la variante sin límite con la de -30 dB y elige por DNSMOS sin bajar la calidad de voz (SIG). En las 5 piezas ganó la variante sin límite.
+3. Vuelve a sumar los efectos tal cual, iguala la sonoridad (±0,1 LU) y copia el video bit a bit (md5 igual).
+
+| Pieza | DNSMOS total | Fondo (BAK) | Voz (SIG) | Soplido entre palabras | Voz < 6 kHz | Whisper |
+|---|---|---|---|---|---|---|
+| S008 | 3,18 → 3,32 | 3,99 → 4,15 | 3,45 → 3,53 | −10,5 dB | ≤ 0,5 dB | mismas palabras |
+| S009 | 3,27 → 3,39 | 4,00 → 4,13 | 3,54 → 3,61 | −13,8 dB | ≤ 0,6 dB | idéntico |
+| S010 | 3,19 → 3,27 | 3,90 → 4,09 | 3,52 → 3,51 | −11,0 dB | ≤ 0,6 dB | mismas palabras |
+| S011 | 3,13 → 3,34 | 3,89 → 4,14 | 3,42 → 3,55 | −13,0 dB | ≤ 0,6 dB | mismas palabras (solo "6"/"seis") |
+| L003 | 3,21 → 3,34 | 3,98 → 4,13 | 3,49 → 3,56 | −6,4 dB | ≤ 0,4 dB | mismas palabras |
+
+Arriba de 10 kHz la energía baja 4 a 9 dB. La voz de Chatterbox sale a 24 kHz y no tiene contenido propio arriba de 12 kHz, así que lo que hay ahí es ruido o artefacto del remuestreo.
+GATE: todas las reglas OK menos R08 (firma de voz del runner). Se pidió a Felipe autorización expresa para reemplazar.

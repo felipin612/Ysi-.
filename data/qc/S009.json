@@ -211,5 +211,76 @@
   ],
   "duracion": 34.69,
   "lufs": -15.2
+ },
+ {
+  "id": "S009",
+  "video": "/tmp/claude-0/-home-claude/fb09e2e5-0d22-54db-863d-5b8d8250e8e4/scratchpad/au/v2/S009_limpio.mp4",
+  "sha256": "d0798d0cc904eb11db3e83e51517f448cc4ba5deb71fc29da1bc357fd09c6713",
+  "fecha": "2026-12-06T00:17:30-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "34.7s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.1 LUFS, pico -1.3 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.63s, 12 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 5.0s"
+   },
+   {
+    "regla": "R08",
+    "ok": false,
+    "detalle": "carpetas de voz ['media/S009/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 50 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 34.69s vs escenas 34.60s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "d0798d0cc904eb11"
+   }
+  ],
+  "duracion": 34.69,
+  "lufs": -15.1
  }
 ]
