@@ -172,6 +172,54 @@ def fondos_3d(pieza, sbp):
         state("set", "animacion", "completado", f"{pieza}: {hechos} escenas 3D con Blender ({usado:.0f}s)")
 
 
+# Limpieza de voz dentro de la producción (Felipe, correo 06/12 00:28: "sí, activalo").
+# Misma limpieza v2 que se aplicó a los videos programados (pipeline/limpiar_audio_df.py: resta efectos,
+# DeepFilterNet3 sobre la voz, repone efectos, iguala sonoridad, video copiado bit a bit). Corre ANTES del GATE,
+# así la pieza limpia pasa el control normal (R08 incluido). Entorno aparte (DF_PY) para no chocar con la voz.
+# Solo se acepta si las medidas lo confirman; si no, queda el audio original y se avisa (nunca se frena la pieza).
+def limpiar_voz(pieza, mp4, sbp):
+    py = os.environ.get("DF_PY")
+    if not py or not pathlib.Path(py).exists():
+        print(f"[limpieza] {pieza}: sin entorno DeepFilterNet (DF_PY); queda el audio original", flush=True)
+        state("event", "aviso", "voz", f"{pieza}: no se limpió el audio (falta el entorno DeepFilterNet)", "Revisar el paso 'DeepFilterNet' de produce.yml")
+        return False
+    out = mp4.with_name(mp4.stem + "_limpio.mp4")
+    inf = mp4.with_name(mp4.stem + "_audio.json")
+    r = subprocess.run([py, "pipeline/limpiar_audio_df.py", str(mp4), str(sbp), str(out), str(inf)], cwd=ROOT)
+    motivo = None
+    if r.returncode != 0 or not inf.exists() or not out.exists():
+        motivo = f"el proceso terminó con código {r.returncode}"
+    else:
+        rep = json.loads(inf.read_text())
+        red = rep["soplido_entre_palabras_2_12kHz_db_relativo"]["reduccion_db"]
+        sig0, sig1 = rep["dnsmos_antes"]["SIG"], rep["dnsmos_final"]["SIG"]
+        ovr0, ovr1 = rep["dnsmos_antes"]["OVRL"], rep["dnsmos_final"]["OVRL"]
+        dif = rep.get("whisper", {}).get("diferencia")
+        fmt = rep["formato"]
+        if not fmt["video_md5_igual"]:
+            motivo = "la imagen cambió"
+        elif abs(fmt["duracion_despues"] - fmt["duracion_antes"]) > 0.2:
+            motivo = "cambió la duración"
+        elif red < 3:
+            motivo = f"el soplido bajó solo {red} dB"
+        elif sig1 < sig0 - 0.05 or ovr1 < ovr0:
+            motivo = f"DNSMOS no mejoró (SIG {sig0}->{sig1}, OVRL {ovr0}->{ovr1})"
+        elif dif is None or dif > 0.10:
+            motivo = f"Whisper no confirma las mismas palabras (diferencia {dif})"
+        rep["aceptada"] = motivo is None
+        rep["motivo_rechazo"] = motivo
+        (ROOT / "data/qc").mkdir(parents=True, exist_ok=True)
+        (ROOT / f"data/qc/{pieza}_audio.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1))
+    if motivo:
+        print(f"[limpieza] {pieza}: NO se aplica ({motivo}); queda el audio original", flush=True)
+        state("event", "aviso", "voz", f"{pieza}: limpieza de audio no aplicada ({motivo})", f"Revisar data/qc/{pieza}_audio.json")
+        out.unlink(missing_ok=True)
+        return False
+    out.replace(mp4)
+    print(f"[limpieza] {pieza}: aplicada (soplido -{red} dB, DNSMOS OVRL {ovr0}->{ovr1})", flush=True)
+    return True
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -207,6 +255,13 @@ def producir_pieza(pieza):
     anteponer_portada(mp4, png)
     ajustar_peso(mp4)
     masterizar_audio(mp4)
+    state("set", "voz", "trabajando", f"Limpieza de audio {pieza} (DeepFilterNet3)", 55)
+    try:
+        limpia = limpiar_voz(pieza, mp4, sbp)
+    except Exception as e:  # la limpieza nunca frena una pieza: queda el audio original
+        limpia = False
+        state("event", "aviso", "voz", f"{pieza}: error en la limpieza de audio ({str(e)[:120]})", "Queda el audio original; revisar el log de produce.yml")
+    state("set", "voz", "completado", f"Limpieza de audio {pieza}: {'aplicada' if limpia else 'no aplicada'}")
     jpg = thumbnail(pieza, meta)
     state("set", "miniaturas", "completado", f"Portada {pieza} (primer cuadro del video)")
     state("set", "calidad", "trabajando", f"Control de calidad {pieza}", 50)
@@ -224,6 +279,7 @@ def producir_pieza(pieza):
         f"fps=1/{step:.2f},scale={'270' if cols == 6 else '480'}:-1,tile={cols}x{-(-n // cols)}", "-frames:v", "1", "-q:v", "4", str(qc_jpg))
     tag = f"p-{pieza}"
     files = [str(mp4), str(qc_jpg), str(portada_jpg)] + ([str(jpg)] if jpg else [])
+    files += [str(f) for f in (mp4.with_name(f"{pieza}_espectro_antes_despues.jpg"), mp4.with_name(f"{pieza}_antes.mp3"), mp4.with_name(f"{pieza}_despues.mp3")) if f.exists()]
     subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag", "-R", REPO], cwd=ROOT, capture_output=True)
     run("gh", "release", "create", tag, *files, "-R", REPO, "--title", f"{pieza} · {meta.get('titulo', '')}"[:120],
         "--notes", f"Pieza lista para publicar. Control de calidad: PASS ({now()}).", "--latest=false")

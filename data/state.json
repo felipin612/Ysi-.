@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T08:43:51-03:00",
+ "actualizado": "2026-12-06T08:46:00-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "V009: Nahuel narrador + 6 voces argentinas aprobadas (clon Chatterbox, ruido OK)",
+   "tarea": "Audio limpio v2 en Buffer (12 publicaciones) y limpieza integrada en produce.py",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T16:01:28-03:00",
+   "ultima_actividad": "2026-12-06T08:46:00-03:00",
    "errores": [],
    "pendientes": []
   },

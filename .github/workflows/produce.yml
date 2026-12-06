@@ -40,8 +40,23 @@ jobs:
           [ -x ~/bpy/bin/python ] || python -m venv ~/bpy
           ~/bpy/bin/python -c "import bpy" 2>/dev/null || ~/bpy/bin/pip install -q bpy==4.5.0
           ~/bpy/bin/python -c "import bpy; print('Blender', bpy.app.version_string)"
+      - name: Caché de DeepFilterNet (limpieza de voz)
+        uses: actions/cache@v4
+        with: {path: "~/dfenv\n~/.cache/DeepFilterNet", key: dfenv-df3-torch260-py311-v1}
+      - name: DeepFilterNet (limpieza de voz, orden de Felipe 06/12)
+        continue-on-error: true
+        run: |
+          # Entorno aparte (numpy<2) para no chocar con la voz. Si falla, produce.py deja el audio original y avisa.
+          [ -x ~/dfenv/bin/python ] || python -m venv ~/dfenv
+          if ! ~/dfenv/bin/python -c "import df, speechmos, faster_whisper, librosa" 2>/dev/null; then
+            ~/dfenv/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            ~/dfenv/bin/pip install -q "numpy<2" deepfilternet soundfile librosa speechmos onnxruntime faster-whisper scipy
+          fi
+          F=$(~/dfenv/bin/python -c "import df,os;print(os.path.dirname(df.__file__))")/io.py
+          sed -i 's/^from torchaudio.backend.common import AudioMetaData/try:\n    from torchaudio.backend.common import AudioMetaData\nexcept Exception:\n    AudioMetaData = object/' $F
+          ~/dfenv/bin/python -c "from df.enhance import init_df; init_df(log_level='ERROR'); print('DeepFilterNet3 listo')"
       - name: Producir pedidos pendientes
-        env: {GH_TOKEN: '${{ github.token }}', ONLY_ID: '${{ inputs.id }}', BLENDER_PY: '/home/runner/bpy/bin/python'}
+        env: {GH_TOKEN: '${{ github.token }}', ONLY_ID: '${{ inputs.id }}', BLENDER_PY: '/home/runner/bpy/bin/python', DF_PY: '/home/runner/dfenv/bin/python'}
         run: python pipeline/produce.py
       - name: Guardar resultados
         if: always()
