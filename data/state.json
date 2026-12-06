@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:23:39-03:00",
+ "actualizado": "2026-12-06T12:45:50-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Narración L004",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-06T11:22:35-03:00",
+   "estado": "en_espera",
+   "tarea": "r008: alternativas a Chatterbox, esperando decisión de Felipe",
+   "progreso": 0,
+   "ultima_actividad": "2026-12-06T12:45:50-03:00",
    "errores": [],
    "pendientes": []
   },
