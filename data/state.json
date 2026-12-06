@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-06T08:04:32-03:00",
+ "actualizado": "2026-12-06T08:43:51-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Pedidos P012 (S012, S013) y P013 (L004) subidos; esperando producción",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "estado": "completado",
+   "tarea": "06/12: t002 hecha; S012, S013 (08/12) producidos y programados; L004 aztecas (09/12) en producción (P013); calendario a 7 días; banco 47 ideas",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-06T08:43:51-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S011 programado 07/12 19:30; enlaces de largos en S003/S006 pendientes (cuota Windsor)",
+   "tarea": "S012 y S013 programados para el 08/12 (registro con posts.py pendiente de data/qc)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T15:16:01-03:00",
+   "ultima_actividad": "2026-12-06T08:43:51-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
