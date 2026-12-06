@@ -1,0 +1,1308 @@
+{
+ "id": "L004",
+ "formato": "16:9",
+ "tema": "flat",
+ "escenario": "antiguo",
+ "categoria": "E",
+ "idea": "I021",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-06",
+  "notas": "Fuentes abiertas el 06/12: PBS The Conquistadors (11 naves, ~530 europeos, 16 caballos, 14 piezas de artillería); El Universal (fondeo 21/04/1519); Britannica Mexico City/History (fundación 1325, 100.000–200.000+ hab., 3 calzadas, chinampas) y Fall of Tenochtitlan (bergantín: 1 cañón y 25 hombres; captura de Cuauhtémoc 13/08/1521; ~240.000 mexicas muertos, estimación); WHE Fall of Tenochtitlan (>200.000 hab.; 8 y 14/11/1519; Otumba 07/07/1520; 13 bergantines 28/04/1521; 700 infantes, 118 ballesteros/arcabuceros, 86 caballos, 18 cañones); Statista/Harvard-NBER (París ~225.000, Nápoles ~110.000 hacia 1500); Fordham Sourcebook/McEvedy (Sevilla 23.000–49.000 en 1483); Navarrete UNAM (las naves no se quemaron: se barrenaron/encallaron); Cortés, Segunda carta (Sevilla y Córdoba; >60.000 en Tlatelolco, cifra de Cortés); Bernal Díaz cap. 92 (en dos días no se podría ver todo); UNAM-IIH 1978 (acueducto de Chapultepec ~1466 'según la mayoría'); Restall UNAM (5 versiones de la muerte de Moctezuma; la de los capitanes españoles la más persuasiva); Gaceta UNAM y cronistas para la Noche Triste (Cortés 154, Gómara y Bernal ~450; aliados >2.000 según Cortés, ~4.000 según Gómara); Guevara UNAM y EBSCO (viruela con Narváez 1520, ~60 días en la ciudad, Sahagún, un tercio a la mitad de la población, estimación discutida; Eguía 'según algunas fuentes'); Britannica/México Desconocido (Cuitláhuac, ~80 días); Ríos Saloma UNAM (75 días según Cortés, 93 según Bernal); Restall Seven Myths (<1 % españoles, ~200.000 aliados) y Brokmann (100.000–300.000); Carballo, OUP Blog 2021 ('would have been impossible', traducido); WHE Pizarro (168 hombres, Cajamarca nov. 1532; guerra civil y epidemia) y Britannica (cifras distintas → 'unos 170'); McCaa, U. Minnesota (Cook y Borah 18–30 M, Rosenblat 4,5 M, Zambardino 5–10 M en 1519; 1,1–1,7 M hacia 1595). Toda la historia alternativa se presenta en pantalla y en voz como especulación."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "narracion": "Unos quinientos soldados contra una de las ciudades más grandes del mundo. ¿Cómo pudo pasar?",
+   "texto": "¿Y si *ganaban*?",
+   "etiqueta": "1519",
+   "pose": "sorpresa",
+   "objeto": "escudo",
+   "iconos": [
+    "bandera",
+    "personas"
+   ],
+   "escenario": "antiguo",
+   "fondo3d": "ciudad"
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "Imagina una ciudad construida en medio de un lago, con calzadas, canales y templos que se ven desde kilómetros.",
+   "pose": "camina",
+   "texto": "Tenochtitlan",
+   "iconos": [
+    "casa",
+    "gota"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Ahora imagina que un grupo de extranjeros llega con caballos y cañones. Y que, dos años después, esa ciudad ya no existe como la conocían.",
+   "texto": "¿Cómo *cayó*?",
+   "etiqueta": "1521",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Hoy hacemos la pregunta al revés: ¿y si los aztecas hubieran derrotado a Hernán Cortés?",
+   "texto": "¿Y si los aztecas *ganaban*?",
+   "sub": "historia real + historia alternativa",
+   "iconos": [
+    "escudo",
+    "pregunta"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y al final te cuento el dato que cambia toda la historia. Spoiler: no es lo que te enseñaron en la escuela.",
+   "lineas": [
+    "Al final:",
+    "el dato que *lo cambia todo*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "lista",
+   "narracion": "Vamos por partes: la ciudad, la llegada, los momentos en que todo pudo salir distinto, y lo que habría pasado después.",
+   "titulo": "En este video",
+   "items": [
+    "La ciudad",
+    "La llegada",
+    "Los momentos clave",
+    "El otro final"
+   ],
+   "iconos_items": [
+    "casa",
+    "bandera",
+    "reloj",
+    "pregunta"
+   ]
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo uno. La ciudad en el lago.",
+   "texto": "1 · La ciudad *en el lago*",
+   "iconos": [
+    "gota",
+    "casa"
+   ],
+   "fondo3d": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Tenochtitlan fue fundada en el año mil trescientos veinticinco, sobre islotes del lago de Texcoco, en el valle de México.",
+   "lineas": [
+    "Fundada en *1325*",
+    "lago de Texcoco"
+   ],
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "pose": "explica",
+   "objeto": "calendario",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y un dato para ubicarte: la actual Ciudad de México está construida justo encima de sus ruinas.",
+   "lineas": [
+    "Hoy: *Ciudad de México*",
+    "sobre sus ruinas"
+   ],
+   "fuente": "Britannica: Mexico City (History)",
+   "pose": "señala",
+   "objeto": "casa",
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "numero",
+   "narracion": "¿Cuánta gente vivía ahí? Las estimaciones van de cien mil a trescientas mil personas. La cifra más citada ronda las doscientas mil.",
+   "valor": 200000,
+   "prefijo": "~",
+   "etiqueta": "habitantes (estimaciones: 100.000 a 300.000)",
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan · World History Encyclopedia: The Fall of Tenochtitlan",
+   "iconos": [
+    "personas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "¿Eso es mucho? Para la época, muchísimo. Comparémosla con las grandes ciudades de Europa.",
+   "texto": "¿Eso es *mucho*?",
+   "pose": "piensa",
+   "iconos": [
+    "balanza"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "barras",
+   "narracion": "Hacia el año mil quinientos, París, la ciudad más grande de Europa occidental, tenía unos doscientos veinticinco mil habitantes. Nápoles, unos ciento diez mil.",
+   "titulo": "Habitantes hacia 1500 (estimaciones)",
+   "datos": [
+    {
+     "nombre": "Tenochtitlan",
+     "valor": 200000,
+     "etiqueta_valor": "~200.000"
+    },
+    {
+     "nombre": "París",
+     "valor": 225000,
+     "etiqueta_valor": "~225.000"
+    },
+    {
+     "nombre": "Nápoles",
+     "valor": 110000,
+     "etiqueta_valor": "~110.000"
+    }
+   ],
+   "fuente": "Statista (Harvard/NBER): ciudades de Europa occidental, 1500 · Britannica: Mexico City (History) · Fall of Tenochtitlan"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y Sevilla, el puerto desde donde salían los barcos hacia América, tenía bastante menos: entre veinte y cincuenta mil, según las estimaciones de esa época.",
+   "lineas": [
+    "Sevilla: *mucho* más chica",
+    "estimaciones de fines del siglo XV"
+   ],
+   "fuente": "McEvedy, citado en Fordham Medieval Sourcebook",
+   "pose": "señala",
+   "objeto": "bandera",
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "cita",
+   "narracion": "El propio Cortés, en una carta al rey, escribió que la ciudad era tan grande como Sevilla y Córdoba juntas.",
+   "texto": "Tan grande como Sevilla y Córdoba",
+   "autor": "Hernán Cortés, Segunda carta de relación (1520)",
+   "fuente": "Cortés, Segunda carta de relación (1520), vía Noticonquista UNAM"
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "La ciudad se unía a tierra firme por tres grandes calzadas: una al norte, una al sur y una al oeste.",
+   "pose": "camina",
+   "texto": "3 *calzadas*",
+   "iconos": [
+    "auto",
+    "gota"
+   ],
+   "escenario": "antiguo",
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Para comer, usaban chinampas: parcelas de cultivo levantadas sobre el agua del lago, donde sembraban maíz, frijol, calabaza y chile.",
+   "lineas": [
+    "Chinampas",
+    "maíz · frijol · *calabaza* · chile"
+   ],
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "pose": "sostiene",
+   "objeto": "arbol",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Ojo con un mito: no eran jardines flotantes. Eran campos fijos, construidos capa por capa con lodo y vegetación.",
+   "lineas": [
+    "No flotaban",
+    "eran *campos fijos*"
+   ],
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y tomaban agua dulce de un acueducto que bajaba desde Chapultepec. Según la mayoría de las fuentes, funcionaba desde mil cuatrocientos sesenta y seis.",
+   "lineas": [
+    "Acueducto de Chapultepec",
+    "desde *1466*"
+   ],
+   "fuente": "García Quintana y Romero Galván (UNAM-IIH, 1978)",
+   "pose": "explica",
+   "objeto": "gota",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "dialogo",
+   "narracion": "Imagina el mercado de Tlatelolco. Cortés escribió que cada día había más de sesenta mil personas comprando y vendiendo.",
+   "a": {
+    "pose": "sostiene",
+    "objeto": "pan"
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 3
+   },
+   "habla": "b",
+   "globo": "¿*Sesenta mil*?",
+   "escenario": "ciudad",
+   "fuente": "Cortés, Segunda carta de relación (1520), vía Noticonquista UNAM (cifra de Cortés)"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Puede que exagerara para impresionar al rey. Pero el soldado Bernal Díaz, que también estuvo ahí, dijo que en dos días no se podía recorrer todo.",
+   "lineas": [
+    "Bernal Díaz:",
+    "\"en dos días no se podría *ver todo*\""
+   ],
+   "fuente": "Bernal Díaz del Castillo, Historia verdadera, cap. 92",
+   "pose": "piensa",
+   "objeto": "libro",
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "O sea: no hablamos de un pueblo atrasado. Hablamos de una gran capital, con ingeniería, comercio y un ejército temido en toda la región.",
+   "pose": "explica",
+   "globo": "Una *gran capital*",
+   "iconos": [
+    "casa",
+    "escudo",
+    "moneda"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Entonces, ¿cómo terminó derrotada por unos pocos cientos de extranjeros? Esa es la pregunta. Y la respuesta tiene trampa.",
+   "texto": "La respuesta *tiene trampa*",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "alerta"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo dos. La llegada.",
+   "texto": "2 · La *llegada*",
+   "sub": "1519",
+   "iconos": [
+    "bandera",
+    "calendario"
+   ],
+   "fondo3d": "planeta"
+  },
+  {
+   "tipo": "lista",
+   "narracion": "En mil quinientos diecinueve, Cortés salió de Cuba con once barcos, unos quinientos treinta europeos, dieciséis caballos y catorce cañones pequeños.",
+   "titulo": "La expedición de 1519",
+   "items": [
+    "11 barcos",
+    "~530 europeos",
+    "16 caballos",
+    "14 cañones pequeños"
+   ],
+   "iconos_items": [
+    "bandera",
+    "personas",
+    "rayo",
+    "fuego"
+   ],
+   "fuente": "PBS, The Conquistadors: The Fall of the Aztecs"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "La noche del veintiuno de abril de mil quinientos diecinueve, la flota fondeó frente a la costa donde hoy está Veracruz.",
+   "lineas": [
+    "21 de abril de *1519*",
+    "costa de Veracruz"
+   ],
+   "fuente": "El Universal: 500 años de la llegada de Cortés a Chalchicueyecan",
+   "pose": "señala",
+   "objeto": "bandera",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y aquí aparece una frase famosa: Cortés quemó las naves para que nadie pudiera volver. ¿Lo hizo de verdad?",
+   "lineas": [
+    "\"Quemar las naves\"",
+    "¿*verdad* o mito?"
+   ],
+   "pose": "piensa",
+   "objeto": "fuego",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "No. Según el historiador Federico Navarrete, de la UNAM, no quemó ninguna. Las hizo encallar y agujerear, y usó su madera y sus herrajes.",
+   "lineas": [
+    "No las quemó:",
+    "las *encalló y agujereó*"
+   ],
+   "fuente": "Navarrete, F. (UNAM, Noticonquista): Quemar las naves",
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "El mensaje era el mismo: no hay vuelta atrás. Quinientos hombres, lejos de casa, sin barcos para escapar.",
+   "pose": "triste",
+   "globo": "Sin *vuelta atrás*",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "campo"
+  },
+  {
+   "tipo": "numero",
+   "narracion": "Haz la cuenta: unas doscientas mil personas en la ciudad contra unos quinientos treinta europeos. Casi cuatrocientas por cada soldado.",
+   "valor": 377,
+   "prefijo": "~",
+   "sufijo": " a 1",
+   "etiqueta": "habitantes por cada europeo (cálculo con estimaciones)",
+   "fuente": "Cálculo propio: ~200.000 (Britannica/WHE) ÷ ~530 (PBS)",
+   "iconos": [
+    "personas",
+    "balanza"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Y aquí aparece la primera bifurcación. ¿Por qué un ejército tan pequeño pudo avanzar cientos de kilómetros hacia el interior?",
+   "texto": "Bifurcación *1*",
+   "etiqueta": "¿Y SI...?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "calendario"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Porque no avanzó solo. En el camino se encontró con pueblos sometidos o enfrentados a los mexicas. El más importante: Tlaxcala.",
+   "lineas": [
+    "No avanzó *solo*",
+    "Tlaxcala"
+   ],
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021",
+   "pose": "explica",
+   "objeto": "personas",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Los tlaxcaltecas llevaban años en guerra con Tenochtitlan. Primero pelearon contra los españoles. Después se aliaron con ellos.",
+   "lineas": [
+    "Primero: *enemigos*",
+    "después: aliados"
+   ],
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021",
+   "pose": "explica",
+   "objeto": "escudo",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "Guarda este dato, porque va a volver al final. Ahora sigamos el camino hacia la gran ciudad.",
+   "pose": "camina",
+   "texto": "Hacia *Tenochtitlan*",
+   "iconos": [
+    "casa"
+   ],
+   "escenario": "campo",
+   "fondo3d": "campo"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo tres. El encuentro.",
+   "texto": "3 · El *encuentro*",
+   "sub": "8 de noviembre de 1519",
+   "iconos": [
+    "personas",
+    "calendario"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "El ocho de noviembre de mil quinientos diecinueve, Moctezuma segundo recibió a Cortés en la entrada de Tenochtitlan.",
+   "lineas": [
+    "8 de noviembre de *1519*",
+    "Moctezuma recibe a Cortés"
+   ],
+   "fuente": "World History Encyclopedia: The Fall of Tenochtitlan",
+   "pose": "explica",
+   "objeto": "calendario",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "dialogo",
+   "narracion": "Los españoles fueron alojados en un palacio, dentro de la ciudad. Eran invitados. Pero eso duró muy poco.",
+   "a": {
+    "pose": "feliz",
+    "ropa": 4
+   },
+   "b": {
+    "pose": "neutral",
+    "ropa": 1
+   },
+   "habla": "a",
+   "globo": "*Bienvenidos*",
+   "voz": "el_carlos",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Apenas seis días después, el catorce de noviembre, Cortés tomó a Moctezuma como rehén.",
+   "lineas": [
+    "14 de noviembre",
+    "Moctezuma, *rehén*"
+   ],
+   "fuente": "World History Encyclopedia: The Fall of Tenochtitlan",
+   "pose": "sorpresa",
+   "objeto": "llave",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Antes de seguir, una pregunta para ti: si fueras Moctezuma, ¿qué habrías hecho con esos extranjeros? Piénsalo un segundo.",
+   "texto": "¿Y si fueras *Moctezuma*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "estrella"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Piénsalo: el gobernante del imperio más poderoso de la región, prisionero en su propia ciudad, de un grupo de extranjeros.",
+   "pose": "sorpresa",
+   "globo": "¿Prisionero en *su* ciudad?",
+   "iconos": [
+    "alerta",
+    "casa"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Moctezuma murió a fines de junio de mil quinientos veinte. ¿Cómo? Ni siquiera eso está claro.",
+   "lineas": [
+    "Junio de *1520*",
+    "una muerte sin aclarar"
+   ],
+   "fuente": "Restall, M.: The Murder of Montezuma (Noticonquista UNAM)",
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "lista",
+   "narracion": "El historiador Matthew Restall reunió cinco versiones distintas, que van desde una pedrada de su propio pueblo hasta un asesinato por parte de los españoles.",
+   "titulo": "5 versiones de su muerte",
+   "items": [
+    "Piedra de su pueblo (Cortés)",
+    "Lapidación",
+    "Dejó de comer",
+    "Cuauhtémoc",
+    "Los capitanes españoles"
+   ],
+   "iconos_items": [
+    "alerta",
+    "alerta",
+    "pan",
+    "personas",
+    "escudo"
+   ],
+   "fuente": "Restall, M.: The Murder of Montezuma (Noticonquista UNAM)"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Para Restall, la más convincente es la última: que lo mataron los españoles. Pero la versión que Cortés mandó a España fue la primera.",
+   "lineas": [
+    "La más *convincente*:",
+    "lo mataron los españoles"
+   ],
+   "fuente": "Restall, M.: The Murder of Montezuma (Noticonquista UNAM)",
+   "pose": "señala",
+   "objeto": "lupa",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Y aquí viene el momento en que todo pudo terminar. Porque la ciudad se levantó contra los invasores.",
+   "texto": "La ciudad *se levanta*",
+   "pose": "sorpresa",
+   "iconos": [
+    "fuego",
+    "alerta"
+   ],
+   "escenario": "antiguo",
+   "fondo3d": "ciudad"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo cuatro. La noche en que los aztecas ganaron.",
+   "texto": "4 · La noche en que *ganaron*",
+   "sub": "30 de junio de 1520",
+   "iconos": [
+    "luna",
+    "trofeo"
+   ]
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "Noche del treinta de junio al uno de julio de mil quinientos veinte. Los españoles intentan escapar de la ciudad en silencio, por una calzada.",
+   "pose": "corre",
+   "texto": "Huida por la *calzada*",
+   "iconos": [
+    "luna",
+    "gota"
+   ],
+   "escenario": "antiguo",
+   "fuente": "Noche Triste: Gaceta UNAM · cifras de cronistas (Cortés, Gómara, Bernal Díaz)"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Pero los descubren. Desde canoas y desde la calzada los atacan por todos lados. Muchos caen al agua, cargados de oro.",
+   "pose": "sorpresa",
+   "globo": "¡Nos *descubrieron*!",
+   "objeto": "moneda",
+   "iconos": [
+    "gota",
+    "alerta"
+   ],
+   "escenario": "antiguo",
+   "voz": "el_juanchi"
+  },
+  {
+   "tipo": "barras",
+   "narracion": "¿Cuántos españoles murieron? Depende de a quién le preguntes. Cortés habló de ciento cincuenta y cuatro. Gómara y Bernal Díaz, de unos cuatrocientos cincuenta.",
+   "titulo": "Españoles muertos en la Noche Triste, según cada cronista",
+   "datos": [
+    {
+     "nombre": "Cortés",
+     "valor": 154,
+     "etiqueta_valor": "154"
+    },
+    {
+     "nombre": "Gómara",
+     "valor": 450,
+     "etiqueta_valor": "~450"
+    },
+    {
+     "nombre": "Bernal Díaz",
+     "valor": 450,
+     "etiqueta_valor": "~450"
+    }
+   ],
+   "fuente": "Noche Triste: Gaceta UNAM · cifras de cronistas (Cortés, Gómara, Bernal Díaz)"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y murieron también miles de aliados indígenas: más de dos mil, según Cortés. Unos cuatro mil, según Gómara.",
+   "lineas": [
+    "Aliados muertos:",
+    "entre *2.000 y 4.000*"
+   ],
+   "fuente": "Noche Triste: Gaceta UNAM · cifras de cronistas (Cortés, Gómara, Bernal Díaz)",
+   "pose": "triste",
+   "objeto": "personas",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Los españoles la llamaron la Noche Triste. Para los mexicas, fue una victoria. Habían echado a los invasores de su ciudad.",
+   "lineas": [
+    "Para ellos: Noche Triste",
+    "para los mexicas: *victoria*"
+   ],
+   "pose": "feliz",
+   "objeto": "trofeo",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Ponte en el lugar de un guerrero mexica esa madrugada. Los invasores que tenían preso a tu gobernante huyen derrotados por el lago. Parece el final de la guerra.",
+   "pose": "feliz",
+   "globo": "¿Se *terminó*?",
+   "iconos": [
+    "luna",
+    "trofeo"
+   ],
+   "escenario": "antiguo",
+   "voz": "el_santo"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Aquí está la segunda bifurcación, y es enorme. ¿Y si los mexicas hubieran perseguido a los sobrevivientes hasta el final?",
+   "texto": "Bifurcación *2*",
+   "etiqueta": "¿Y SI...?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "escudo"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Una semana después, el siete de julio, hubo una gran batalla en Otumba. Los españoles, heridos y agotados, lograron abrirse paso.",
+   "lineas": [
+    "7 de julio de 1520",
+    "batalla de *Otumba*"
+   ],
+   "fuente": "World History Encyclopedia: The Fall of Tenochtitlan",
+   "pose": "corre",
+   "objeto": "escudo",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Si ese día hubieran perdido, Cortés probablemente no habría vuelto. Esa es la primera versión de nuestra historia alternativa. Pero ojo: es especulación.",
+   "pose": "explica",
+   "globo": "Esto es *especulación*",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Los sobrevivientes llegaron a Tlaxcala. Y sus aliados, en vez de entregarlos, los recibieron. Otra vez, la alianza salvó a Cortés.",
+   "lineas": [
+    "Refugio en *Tlaxcala*",
+    "la alianza los salva"
+   ],
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021",
+   "pose": "explica",
+   "objeto": "casa",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Pero en ese momento, Tenochtitlan ya tenía un enemigo mucho más peligroso dentro de sus murallas. Uno que nadie podía ver.",
+   "lineas": [
+    "Un enemigo",
+    "*invisible*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo cinco. El enemigo invisible.",
+   "texto": "5 · El enemigo *invisible*",
+   "sub": "1520",
+   "iconos": [
+    "alerta",
+    "gota"
+   ],
+   "fondo3d": "cerebro"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "En mil quinientos veinte llegó a la costa otra expedición española, la de Pánfilo de Narváez. Con ella, según los cronistas, llegó la viruela.",
+   "lineas": [
+    "1520: expedición de Narváez",
+    "llega la *viruela*"
+   ],
+   "fuente": "Guevara (Noticonquista UNAM): la pandemia de 1520 · EBSCO Research Starters",
+   "pose": "explica",
+   "objeto": "alerta",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Bernal Díaz escribió que Narváez trajo a un hombre africano enfermo de viruela. Algunas fuentes dan su nombre: Francisco de Eguía.",
+   "lineas": [
+    "Según Bernal Díaz:",
+    "un enfermo en la *expedición*"
+   ],
+   "fuente": "Noticonquista UNAM (Nava): los africanos · EBSCO Research Starters",
+   "pose": "piensa",
+   "objeto": "libro",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Los pueblos de América nunca habían tenido contacto con esa enfermedad. No tenían ninguna defensa contra ella.",
+   "lineas": [
+    "Sin contacto previo",
+    "sin *defensas*"
+   ],
+   "fuente": "Guevara (Noticonquista UNAM): la pandemia de 1520 · EBSCO Research Starters",
+   "pose": "triste",
+   "objeto": "escudo",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "numero",
+   "narracion": "En Tenochtitlan, la epidemia duró unos sesenta días. Según el fraile Bernardino de Sahagún, empezó hacia septiembre de mil quinientos veinte.",
+   "valor": 60,
+   "sufijo": " días",
+   "etiqueta": "duró la epidemia en la ciudad",
+   "fuente": "Guevara (Noticonquista UNAM): la pandemia de 1520 · EBSCO Research Starters",
+   "iconos": [
+    "calendario",
+    "alerta"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "narracion": "¿Cuántos murieron? Los historiadores no se ponen de acuerdo. Las estimaciones van de un tercio a la mitad de la población.",
+   "valor": 50,
+   "prefijo": "33 a ",
+   "sufijo": " %",
+   "etiqueta": "de la población (estimaciones discutidas)",
+   "fuente": "Guevara (Noticonquista UNAM): la pandemia de 1520 · EBSCO Research Starters",
+   "iconos": [
+    "personas",
+    "baja"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y entre los muertos estuvo el nuevo gobernante, Cuitláhuac, que había dirigido la victoria de la Noche Triste. Gobernó unos ochenta días.",
+   "lineas": [
+    "Muere *Cuitláhuac*",
+    "unos 80 días de gobierno"
+   ],
+   "fuente": "Britannica: Cuitláhuac · México Desconocido",
+   "pose": "triste",
+   "objeto": "estrella",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Imagina defender tu ciudad mientras una enfermedad desconocida mata a tus vecinos, a tus soldados y a tu líder. Al mismo tiempo.",
+   "pose": "triste",
+   "globo": "Todo *a la vez*",
+   "iconos": [
+    "alerta",
+    "personas"
+   ],
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Tercera bifurcación: ¿y si la viruela no hubiera llegado en ese momento? Ahí, muchos historiadores creen que la historia se rompe.",
+   "texto": "Bifurcación *3*",
+   "etiqueta": "¿Y SI...?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "gota"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Porque la epidemia no solo mató gente. Desordenó la defensa, la comida y el gobierno, justo cuando Cortés preparaba su regreso.",
+   "lineas": [
+    "Desorden en la defensa",
+    "la comida y *el gobierno*"
+   ],
+   "fuente": "Guevara (Noticonquista UNAM): la pandemia de 1520 · EBSCO Research Starters",
+   "pose": "explica",
+   "objeto": "alerta",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo seis. El sitio.",
+   "texto": "6 · El *sitio*",
+   "sub": "1521",
+   "iconos": [
+    "escudo",
+    "reloj"
+   ],
+   "fondo3d": "reloj"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Cortés volvió con un plan nuevo: atacar la ciudad desde el agua. El veintiocho de abril de mil quinientos veintiuno botó trece bergantines en el lago.",
+   "lineas": [
+    "28 de abril de 1521",
+    "*13 bergantines* en el lago"
+   ],
+   "fuente": "World History Encyclopedia: The Fall of Tenochtitlan",
+   "pose": "señala",
+   "objeto": "bandera",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Cada bergantín llevaba un cañón y unos veinticinco hombres. Con ellos podía cortar las canoas que traían comida y agua a la ciudad.",
+   "lineas": [
+    "1 cañón y ~25 hombres",
+    "por *bergantín*"
+   ],
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "pose": "explica",
+   "objeto": "fuego",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "lista",
+   "narracion": "Su ejército español había crecido: unos setecientos soldados de a pie, ciento dieciocho ballesteros y arcabuceros, ochenta y seis caballos y dieciocho cañones.",
+   "titulo": "Fuerza española en 1521",
+   "items": [
+    "~700 de a pie",
+    "118 ballesteros y arcabuceros",
+    "86 caballos",
+    "18 cañones"
+   ],
+   "iconos_items": [
+    "personas",
+    "rayo",
+    "rayo",
+    "fuego"
+   ],
+   "fuente": "World History Encyclopedia: The Fall of Tenochtitlan"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Sigue siendo poco para tomar una ciudad de cientos de miles. A menos que no estés solo. Y no lo estaba.",
+   "pose": "señala",
+   "globo": "No estaba *solo*",
+   "iconos": [
+    "personas"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "comparacion",
+   "narracion": "¿Cuánto duró el sitio? Otra vez, las fuentes no coinciden. Cortés contó setenta y cinco días. Bernal Díaz, noventa y tres.",
+   "titulo": "Duración del sitio",
+   "a": {
+    "titulo": "Cortés",
+    "puntos": [
+     "75 días"
+    ],
+    "icono": "calendario"
+   },
+   "b": {
+    "titulo": "Bernal Díaz",
+    "puntos": [
+     "93 días"
+    ],
+    "icono": "calendario"
+   },
+   "fuente": "Ríos Saloma (Noticonquista UNAM): el sitio · Britannica: Fall of Tenochtitlan"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Fueron semanas de combates casa por casa, con la ciudad sin agua dulce, con hambre y con la epidemia todavía presente.",
+   "lineas": [
+    "Sin agua dulce",
+    "con *hambre*"
+   ],
+   "fuente": "Ríos Saloma (Noticonquista UNAM): el sitio · Britannica: Fall of Tenochtitlan",
+   "pose": "triste",
+   "objeto": "gota",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Imagina vivir dentro de ese sitio: los canales cortados, las canoas que ya no llegan, y cada día un barrio menos en manos de los tuyos.",
+   "pose": "triste",
+   "globo": "Cada día *un barrio menos*",
+   "iconos": [
+    "casa",
+    "baja"
+   ],
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "El trece de agosto de mil quinientos veintiuno, el último gobernante, Cuauhtémoc, fue capturado cuando intentaba escapar en canoa.",
+   "lineas": [
+    "13 de agosto de *1521*",
+    "capturan a Cuauhtémoc"
+   ],
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "pose": "triste",
+   "objeto": "llave",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "numero",
+   "narracion": "Las estimaciones de muertos mexicas en el sitio son terribles. La enciclopedia Britannica habla de unos doscientos cuarenta mil.",
+   "valor": 240000,
+   "prefijo": "~",
+   "etiqueta": "mexicas muertos (estimación de Britannica)",
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan",
+   "iconos": [
+    "baja",
+    "personas"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Es una estimación, no un conteo. Pero da una idea del tamaño de la tragedia: una de las ciudades más grandes del mundo, destruida en meses.",
+   "lineas": [
+    "Es una *estimación*",
+    "no un conteo"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "ciudad"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Y ahora, el dato que te prometí. El que cambia toda la historia.",
+   "texto": "El *giro*",
+   "iconos": [
+    "alerta",
+    "pregunta"
+   ],
+   "fondo3d": "ciudad"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "¿Quién conquistó Tenochtitlan? La respuesta de la escuela es: Cortés y unos cientos de españoles. ¿Y si esa respuesta fuera incompleta?",
+   "texto": "¿Quién *ganó* de verdad?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "lupa"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "iconos",
+   "narracion": "Según el historiador Matthew Restall, en el ataque final, menos del uno por ciento de los atacantes eran españoles.",
+   "titulo": "Atacantes en el asalto final",
+   "total": 100,
+   "marcados": 1,
+   "columnas": 10,
+   "fuente": "Restall, Seven Myths of the Spanish Conquest (OUP, 2003) · Noticonquista UNAM (menos de 1 de cada 100)"
+  },
+  {
+   "tipo": "numero",
+   "narracion": "Restall calcula unos doscientos mil aliados indígenas en el asalto final. Otras estimaciones van de cien mil a trescientos mil.",
+   "valor": 200000,
+   "prefijo": "~",
+   "etiqueta": "aliados indígenas (estimaciones: 100.000 a 300.000)",
+   "fuente": "Restall, Seven Myths of the Spanish Conquest (OUP, 2003) · Noticonquista UNAM · Brokmann (Noticonquista UNAM)",
+   "iconos": [
+    "personas",
+    "escudo"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Tlaxcaltecas, texcocanos y muchos otros pueblos. Para ellos, no era la conquista de España. Era la caída de un imperio que los dominaba.",
+   "lineas": [
+    "Para ellos:",
+    "la caída de *su enemigo*"
+   ],
+   "fuente": "Restall, Seven Myths of the Spanish Conquest (OUP, 2003) · Noticonquista UNAM",
+   "pose": "explica",
+   "objeto": "personas",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "cita",
+   "narracion": "El arqueólogo David Carballo, de la Universidad de Boston, lo resume así: sin los aliados, la conquista habría sido imposible.",
+   "texto": "Sin los aliados, la conquista habría sido imposible",
+   "autor": "David Carballo, Boston University (traducción)",
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Entonces, la pregunta del video cambia. No es solo ¿y si los aztecas hubieran ganado? Es ¿y si sus vecinos no se hubieran unido a Cortés?",
+   "pose": "sorpresa",
+   "globo": "¿Y si *nadie* lo ayudaba?",
+   "iconos": [
+    "pregunta",
+    "personas"
+   ],
+   "escenario": "interior"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Capítulo siete. El otro final. A partir de aquí, todo es especulación: nadie puede saber qué habría pasado.",
+   "texto": "7 · El *otro final*",
+   "sub": "especulación",
+   "iconos": [
+    "pregunta",
+    "estrella"
+   ],
+   "fondo3d": "planeta"
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "Imagina que Cortés muere en la Noche Triste, o en Otumba. Tenochtitlan sigue en pie, y sus gobernantes ya saben que vienen extranjeros por el mar.",
+   "pose": "camina",
+   "texto": "Escenario *A*",
+   "iconos": [
+    "casa",
+    "bandera"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "¿Se termina ahí? Muy probablemente no. España ya estaba en el Caribe, y otras expediciones seguían llegando.",
+   "lineas": [
+    "¿Fin de la historia?",
+    "*probablemente no*"
+   ],
+   "pose": "piensa",
+   "objeto": "bandera",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Mira lo que pasó pocos años después en Perú. En mil quinientos treinta y dos, Francisco Pizarro llegó a Cajamarca con unos ciento setenta hombres.",
+   "lineas": [
+    "Perú, *1532*",
+    "Pizarro: ~170 hombres"
+   ],
+   "fuente": "World History Encyclopedia: Pizarro & the Fall of the Inca Empire · Britannica: Battle of Cajamarca",
+   "pose": "señala",
+   "objeto": "globo",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y encontró al imperio inca debilitado por una guerra civil y por una epidemia que, años antes, había matado a su emperador.",
+   "lineas": [
+    "Guerra civil",
+    "+ *epidemia*"
+   ],
+   "fuente": "World History Encyclopedia: Pizarro & the Fall of the Inca Empire",
+   "pose": "explica",
+   "objeto": "alerta",
+   "escenario": "campo"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "¿Notas el patrón? Pocos extranjeros, una enfermedad nueva y un imperio dividido. En México y en Perú se repitió.",
+   "pose": "explica",
+   "globo": "El mismo *patrón*",
+   "iconos": [
+    "personas",
+    "alerta",
+    "escudo"
+   ],
+   "escenario": "interior"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Entonces, en nuestro escenario alternativo, la gran pregunta no es si llegarían más europeos. Es si los mexicas lograrían adaptarse a tiempo.",
+   "texto": "¿Se *adaptarían*?",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "pregunta"
+   ],
+   "escenario": "abstracto"
+  },
+  {
+   "tipo": "lista",
+   "narracion": "Algunas ideas que se discuten cuando se imagina ese escenario: cambiar de alianzas con sus vecinos, conseguir caballos y armas, o negociar con los recién llegados.",
+   "titulo": "Escenario A: lo que podrían intentar",
+   "items": [
+    "Mejores alianzas",
+    "Caballos y armas",
+    "Negociar"
+   ],
+   "iconos_items": [
+    "personas",
+    "escudo",
+    "balanza"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Pero hay un problema que ninguna victoria militar resolvía: la viruela y otras enfermedades iban a llegar igual, con o sin Cortés.",
+   "lineas": [
+    "El problema que *ninguna victoria*",
+    "podía resolver"
+   ],
+   "pose": "triste",
+   "objeto": "alerta",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y algo más: los pueblos vecinos ya habrían visto que el imperio podía tambalear. Una victoria no borra eso. Otra vez, esto es especulación.",
+   "lineas": [
+    "Los vecinos *ya lo vieron*",
+    "(especulación)"
+   ],
+   "pose": "piensa",
+   "objeto": "personas",
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "¿Cuánto cayó la población del centro de México en el siglo dieciséis? Las estimaciones son tan distintas que vale la pena verlas juntas.",
+   "lineas": [
+    "La caída de la población",
+    "*siglo XVI*"
+   ],
+   "pose": "piensa",
+   "objeto": "grafico",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "barras",
+   "narracion": "Cook y Borah calcularon entre dieciocho y treinta millones en mil quinientos diecinueve. Otros autores, como Zambardino, entre cinco y diez millones.",
+   "titulo": "Población del centro de México en 1519 (millones, según cada autor)",
+   "datos": [
+    {
+     "nombre": "Cook y Borah",
+     "valor": 25,
+     "etiqueta_valor": "18 a 30"
+    },
+    {
+     "nombre": "Zambardino",
+     "valor": 7.5,
+     "etiqueta_valor": "5 a 10"
+    },
+    {
+     "nombre": "Rosenblat",
+     "valor": 4.5,
+     "etiqueta_valor": "4,5"
+    }
+   ],
+   "fuente": "McCaa, R. (Univ. of Minnesota): estimaciones de población de México"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y para fines de ese siglo, hacia mil quinientos noventa y cinco, las estimaciones bajan a uno o dos millones. Sea cual sea la cifra inicial, la caída fue brutal.",
+   "lineas": [
+    "Hacia 1595:",
+    "*1 a 2 millones*"
+   ],
+   "fuente": "McCaa, R. (Univ. of Minnesota): estimaciones de población de México (Cook y Borah, Zambardino)",
+   "pose": "triste",
+   "objeto": "baja",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "Por eso, en casi cualquier versión alternativa, la epidemia cambia el juego. Lo que no sabemos es quién habría gobernado después.",
+   "pose": "piensa",
+   "globo": "¿Quién *gobernaría*?",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior"
+  },
+  {
+   "tipo": "escenario",
+   "narracion": "Escenario B: imagina un estado mexica que sobrevive, comercia con Europa y conserva su lengua, su ciudad y sus templos. Un México con Tenochtitlan en pie.",
+   "pose": "camina",
+   "texto": "Escenario *B*",
+   "iconos": [
+    "casa",
+    "moneda",
+    "globo"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Es una posibilidad, no un hecho. Dependería de demasiadas decisiones que nunca ocurrieron, de un lado y del otro del océano.",
+   "lineas": [
+    "Posible",
+    "pero *no seguro*"
+   ],
+   "pose": "explica",
+   "objeto": "balanza",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "personaje",
+   "narracion": "La verdad es que nadie puede responder esta pregunta con certeza. Y desconfía de quien te diga que sí.",
+   "pose": "señala",
+   "globo": "Nadie lo *sabe*",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "interior"
+  },
+  {
+   "tipo": "titulo",
+   "narracion": "Resumamos. Lo que sí sabemos.",
+   "texto": "Lo que *sí sabemos*",
+   "iconos": [
+    "check",
+    "libro"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "narracion": "Era una megaciudad. Sus defensores ganaron la Noche Triste. La viruela la debilitó. Y cayó ante una enorme alianza de pueblos indígenas, con unos cientos de españoles.",
+   "titulo": "En resumen",
+   "items": [
+    "Una megaciudad",
+    "Ganaron la Noche Triste",
+    "La viruela la debilitó",
+    "Cayó ante una gran alianza"
+   ],
+   "iconos_items": [
+    "casa",
+    "trofeo",
+    "alerta",
+    "personas"
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "narracion": "¿Entonces lo que te enseñaron estaba mal? No del todo. Estaba incompleto: le faltaban los miles de protagonistas que pelearon junto a Cortés.",
+   "a": {
+    "pose": "piensa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 5
+   },
+   "habla": "b",
+   "globo": "¿Me lo contaron *incompleto*?",
+   "voz": "el_mirta",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "texto",
+   "narracion": "Y lo de quemar las naves, recuerda: nunca pasó. Las hundieron, que no es lo mismo.",
+   "lineas": [
+    "Bonus:",
+    "las naves *no se quemaron*"
+   ],
+   "fuente": "Navarrete, F. (UNAM, Noticonquista): Quemar las naves",
+   "pose": "feliz",
+   "objeto": "check",
+   "escenario": "interior"
+  },
+  {
+   "tipo": "pregunta",
+   "narracion": "Volvamos al principio. Unos quinientos soldados contra una de las ciudades más grandes del mundo. Ahora ya sabes que esa no era toda la historia.",
+   "texto": "No era *toda la historia*",
+   "pose": "sorpresa",
+   "iconos": [
+    "casa",
+    "personas"
+   ],
+   "escenario": "antiguo"
+  },
+  {
+   "tipo": "cierre",
+   "narracion": "Y tú, ¿qué crees? ¿Qué habría pasado si los aztecas ganaban? Te leo en los comentarios. Esto fue ¿Y si...? Preguntas que te hacen pensar.",
+   "texto": "¿Y si *ganaban*?"
+  }
+ ]
+}

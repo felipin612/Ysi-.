@@ -1,0 +1,39 @@
+{
+ "id": "L004",
+ "idea": "I021",
+ "categoria": "E",
+ "titulo": "¿Y si los aztecas hubieran derrotado a Cortés? Lo que casi pasó",
+ "descripcion": "¿Cómo pudieron unos 500 soldados derrotar a una de las ciudades más grandes del mundo? Recorremos la historia real de Tenochtitlan (1519–1521): la ciudad en el lago, el mito de \"quemar las naves\", la muerte de Moctezuma, la Noche Triste en que los mexicas ganaron, la epidemia de viruela y el sitio final. Y al final, el dato que cambia la historia: quiénes eran en realidad la mayoría de los atacantes.\n\nLa segunda parte del video es historia alternativa: especulación sobre qué podría haber pasado, presentada como tal.\n\nCapítulos:\n0:00 ¿Y si los aztecas ganaban?\nLa ciudad en el lago · La llegada · El encuentro · La Noche Triste · El enemigo invisible · El sitio · El giro · El otro final\n\nFuentes:\n- Britannica, Mexico City: History. https://www.britannica.com/place/Mexico-City/History\n- Britannica, Fall of Tenochtitlan. https://www.britannica.com/event/Fall-of-Tenochtitlan\n- World History Encyclopedia, The Fall of Tenochtitlan. https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/\n- PBS, Conquistadors: The Fall of the Aztecs. https://www.pbs.org/conquistadors/cortes/cortes_b01.html\n- El Universal, 500 años de la llegada de Cortés a Chalchicueyecan. https://www.eluniversal.com.mx/cultura/500-anos-de-la-llegada-de-cortes-chalchicueyecan/\n- Statista (datos Harvard/NBER), ciudades más grandes de Europa occidental en 1500. https://statista.com/statistics/1021988/thirty-largest-cities-western-europe-1500\n- Fordham Medieval Sourcebook (McEvedy), población urbana de Europa. https://sourcebooks.web.fordham.edu/source/europe-populationurbanareas500-1500.asp\n- Navarrete, F. Quemar las naves. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2019-07/navarrete_-_quemar_las_naves_-_final.pdf\n- Cortés, H. Segunda carta de relación (1520), Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2020-10/martinez-segunda-carta-de-relacion-final.pdf\n- García Quintana y Romero Galván (UNAM-IIH, 1978). https://historicas.unam.mx/publicaciones/publicadigital/libros/061/061_04_03_Hegemonia.pdf\n- Restall, M. The Murder of Montezuma. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2020-06/restall_-_the_murder_-_final.pdf\n- Gaceta UNAM, La Noche Triste. https://www.gaceta.unam.mx/la-noche-triste-espanola/\n- Guevara, La pandemia de 1520. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2020-03/guevara_-_pandemia_-_final.pdf\n- EBSCO Research Starters, Aztec Empire smallpox epidemic. https://www.ebsco.com/research-starters/history/aztec-empire-smallpox-epidemic\n- Ríos Saloma, El sitio. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2021-05/rios-el-sitio-final.pdf\n- Restall, M. Seven Myths of the Spanish Conquest (Oxford University Press, 2003); Noticonquista, UNAM. https://www.noticonquista.unam.mx/amoxtli/2703/2699\n- Brokmann, El impacto militar. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2021-08/brokmann-impacto-militar-final.pdf\n- Carballo, D. Native conquistadors (OUP Blog, 2021). https://blog.oup.com/2021/08/native-conquistadors-the-role-of-tlaxcala-in-the-fall-of-the-aztec-empire/\n- World History Encyclopedia, Pizarro & the Fall of the Inca Empire. https://www.worldhistory.org/article/915/pizarro--the-fall-of-the-inca-empire/\n- McCaa, R. (University of Minnesota), estimaciones de población de México. https://users.pop.umn.edu/%7Ermccaa/mxpoprev/table2.htm\n\nLas cifras de los cronistas (Cortés, Bernal Díaz, Gómara) y las de población son estimaciones; en el video se muestran como tales.\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#historia #aztecas #tenochtitlan #mexico #curiosidades",
+ "etiquetas": [
+  "aztecas",
+  "Tenochtitlan",
+  "Hernán Cortés",
+  "Moctezuma",
+  "Noche Triste",
+  "historia alternativa",
+  "conquista de México",
+  "historia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Y si los aztecas hubieran ganado? 🏛️ Unos 500 soldados contra una de las ciudades más grandes del mundo… y el dato que cambia toda la historia. #historia #aztecas #curiosidades #tenochtitlan",
+ "miniatura": {
+  "texto": "¿Y si *ganaban*?",
+  "etiqueta": "AZTECAS · 1521",
+  "pose": "sorpresa",
+  "objeto_grande": "escudo",
+  "iconos": [
+   "bandera"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "Unos quinientos soldados contra una de las ciudades más grandes del mundo. ¿Cómo pudo pasar?",
+  "alternativas": [
+   "Los aztecas ganaron una batalla que pudo cambiar la historia. Y casi nadie la recuerda.",
+   "Te dijeron que Cortés conquistó México con quinientos hombres. Faltaba un detalle enorme."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

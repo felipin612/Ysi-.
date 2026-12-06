@@ -1,0 +1,158 @@
+{
+ "id": "S012",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "abstracto",
+ "categoria": "A",
+ "idea": "I005",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-06",
+  "notas": "Datos tomados de L003 (verificados el 03/12): delfines con sueño unihemisférico y el ojo de la mitad despierta abierto (Scientific American, Mascetti); fragatas: vuelos sin escalas de hasta 10 días, en tierra más de 12 h de sueño por día, en vuelo 42 min por día en promedio (Max Planck 2016, Rattenborg et al., Nat Commun). Se revisó hoy que el Short no agrega cifras nuevas."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Medio cerebro *dormido*",
+   "etiqueta": "DELFINES",
+   "pose": "sorpresa",
+   "objeto": "cerebro",
+   "iconos": [
+    "gota",
+    "ojo"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "cerebro",
+   "narracion": "Este animal duerme con medio cerebro despierto."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Suben a *respirar*",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Los delfines tienen que subir a respirar."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Si duermen del todo,",
+    "*podrían ahogarse*"
+   ],
+   "pose": "piensa",
+   "objeto": "alerta",
+   "escenario": "abstracto",
+   "fuente": "Scientific American (Mascetti): Meet the animals that sleep with one eye open",
+   "narracion": "Si se durmieran por completo, podrían ahogarse."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Su truco",
+   "a": {
+    "titulo": "Una mitad",
+    "puntos": [
+     "descansa"
+    ],
+    "icono": "luna"
+   },
+   "b": {
+    "titulo": "La otra",
+    "puntos": [
+     "vigila"
+    ],
+    "icono": "ojo"
+   },
+   "fuente": "Scientific American (Mascetti): Meet the animals that sleep with one eye open",
+   "narracion": "Su truco: una mitad del cerebro descansa y la otra vigila."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¡Un ojo *abierto*!",
+   "objeto": "ojo",
+   "ropa": 2,
+   "escenario": "abstracto",
+   "fuente": "Scientific American (Mascetti): Meet the animals that sleep with one eye open",
+   "narracion": "Y el ojo de la mitad despierta queda abierto."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y en el *aire*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "cohete",
+   "narracion": "Pero hay un ave que hace algo todavía más raro."
+  },
+  {
+   "tipo": "numero",
+   "valor": 10,
+   "sufijo": " días",
+   "etiqueta": "volando *sin escalas*",
+   "fuente": "Instituto Max Planck (2016), Rattenborg et al., Nature Communications",
+   "iconos": [
+    "globo",
+    "calendario"
+   ],
+   "narracion": "Las fragatas vuelan hasta diez días seguidos sobre el océano."
+  },
+  {
+   "tipo": "numero",
+   "valor": 42,
+   "sufijo": " min",
+   "etiqueta": "de sueño por día *en vuelo*",
+   "fuente": "Instituto Max Planck (2016), Rattenborg et al., Nature Communications",
+   "iconos": [
+    "luna",
+    "reloj"
+   ],
+   "narracion": "En vuelo duermen apenas cuarenta y dos minutos por día."
+  },
+  {
+   "tipo": "numero",
+   "valor": 12,
+   "prefijo": "+",
+   "sufijo": " h",
+   "etiqueta": "de sueño por día *en tierra*",
+   "fuente": "Instituto Max Planck (2016), Rattenborg et al., Nature Communications",
+   "iconos": [
+    "casa",
+    "luna"
+   ],
+   "narracion": "En tierra, más de doce horas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nadie deja",
+    "de *dormir*"
+   ],
+   "pose": "piensa",
+   "objeto": "luna",
+   "escenario": "interior",
+   "narracion": "Ni ellos dejan de dormir. ¿Y si tú lo intentaras?",
+   "voz": "el_milagros"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Video completo *en el canal*",
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Lo que le pasaría a tu cerebro, en el video completo del canal."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Medio cerebro *despierto*?",
+   "narracion": "¿Podrías dormir con medio cerebro despierto?"
+  }
+ ]
+}

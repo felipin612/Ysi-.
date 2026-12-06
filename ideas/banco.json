@@ -52,11 +52,14 @@
     "serie": 9
    },
    "puntaje_total": 81.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 06/12: elegida para L004 (miércoles 09/12, tema flat); datos verificados en media/L004.",
+   "piezas": [
+    "L004"
+   ]
   },
   {
    "id": "I030",
@@ -148,9 +151,10 @@
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003.",
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003. | 06/12: S012, tráiler de L003 (delfines y fragatas).",
    "piezas": [
-    "S011"
+    "S011",
+    "S012"
    ]
   },
   {
@@ -1017,11 +1021,14 @@
     "serie": 8
    },
    "puntaje_total": 75.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Máquina de escribir de Sholes; hay mitos (que se diseñó para 'escribir lento'): separar lo comprobado de lo que se cuenta. Todo dato se verifica antes de producir."
+   "nota": "Máquina de escribir de Sholes; hay mitos (que se diseñó para 'escribir lento'): separar lo comprobado de lo que se cuenta. Todo dato se verifica antes de producir. | 06/12: S013 (martes 08/12 12:30), verificado con Smithsonian, OUP y UW-Madison.",
+   "piezas": [
+    "S013"
+   ]
   },
   {
    "id": "I048",
@@ -1085,6 +1092,69 @@
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
    "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir."
+  },
+  {
+   "id": "I051",
+   "categoria": "H",
+   "titulo_provisional": "El día más caluroso en la historia de Buenos Aires (y qué le hace ese calor al cuerpo)",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 7
+   },
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-06",
+   "creada_por": "tendencias (t002)",
+   "nota": "t002: oportuno 15-31/12. El récord (40,5 °C, 18/12/1995 según Meteored citando al SMN) debe verificarse en el SMN antes de producir."
+  },
+  {
+   "id": "I052",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué gastamos de más en diciembre? La psicología de las compras de fin de año",
+   "serie": "explicativos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 6,
+    "serie": 7
+   },
+   "puntaje_total": 71.5,
+   "estado": "banco",
+   "formato": "largo",
+   "creada": "2026-12-06",
+   "creada_por": "tendencias (t002)",
+   "nota": "t002: oportuno hasta el 24/12. Cifras de TikTok (iProfesional 03/12/2026) son datos de la propia empresa: aclararlo en pantalla. Estudios de comportamiento por verificar."
+  },
+  {
+   "id": "I053",
+   "categoria": "A",
+   "titulo_provisional": "¿Y si Navidad cayera en invierno en el sur? Por qué comemos comida fría con 30 grados",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 7,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 7
+   },
+   "puntaje_total": 71.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-06",
+   "creada_por": "tendencias (t002)",
+   "nota": "t002: se complementa con I039 (vitel toné); no producir las dos la misma semana. Datos por verificar."
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

@@ -1,0 +1,149 @@
+{
+ "id": "S013",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "interior",
+ "categoria": "E",
+ "idea": "I047",
+ "verificado": true,
+ "emocion": 0.55,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-06",
+  "notas": "Smithsonian (Fact or fiction? The legend of the QWERTY keyboard): Sholes patentó la máquina en 1868; primer teclado parecido a un piano, alfabético; la teoría de los atascos es 'contentious' y no explica por qué E y R están juntas; Yasuoka y Yasuoka (Universidad de Kioto, 2011) atribuyen el QWERTY a los operadores de telégrafo; Remington la vendía desde 1874 a 125 dólares. OUP Blog 2018: patente del 23/06/1868. UW-Madison (Wisconsin 101) coincide en que la teoría de atascos no explica E-R. No se afirma que se diseñó 'para escribir lento' (mito)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Por qué *QWERTY*?",
+   "etiqueta": "TU TECLADO",
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "iconos": [
+    "telefono",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "fondo3d": "reloj",
+   "narracion": "¿Por qué tu teclado no está en orden alfabético?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*1868*",
+    "patente de la máquina de escribir"
+   ],
+   "pose": "explica",
+   "objeto": "libro",
+   "escenario": "antiguo",
+   "fuente": "OUP Blog (2018): Nine striking facts about the history of the typewriter · Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
+   "narracion": "En mil ochocientos sesenta y ocho, Christopher Sholes patentó su máquina de escribir."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "globo": "Teclas como *un piano*",
+   "objeto": "libro",
+   "ropa": 3,
+   "escenario": "antiguo",
+   "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
+   "narracion": "Su primer teclado parecía un piano, con las letras en orden alfabético."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Después: *QWERTY*",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Unos años después, las letras aparecieron mezcladas. ¿Por qué?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La historia famosa:",
+    "*evitar atascos*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "voz": "el_juanchi",
+   "narracion": "La explicación famosa: separar letras para que las teclas no se trabaran."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero la E y la R",
+    "están *juntas*"
+   ],
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "interior",
+   "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
+   "narracion": "Pero no cierra: la E y la R, muy usadas, están pegadas."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Entonces *qué*?",
+   "pose": "piensa",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "ciudad",
+   "narracion": "Otra pista viene de un lugar inesperado: el telégrafo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Kioto, *2011*",
+    "dos investigadores"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "laboratorio",
+   "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard (Yasuoka y Yasuoka, Universidad de Kioto, 2011)",
+   "narracion": "En dos mil once, dos investigadores de Kioto revisaron esa historia."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¡Los *telegrafistas*!",
+   "objeto": "telefono",
+   "ropa": 1,
+   "escenario": "interior",
+   "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
+   "narracion": "Según ellos, el teclado cambió por lo que necesitaban los telegrafistas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "1874: Remington la vende",
+    "a *125 dólares*"
+   ],
+   "pose": "sostiene",
+   "objeto": "dinero",
+   "escenario": "ciudad",
+   "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
+   "narracion": "En mil ochocientos setenta y cuatro, Remington la vendía a ciento veinticinco dólares."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más de 150 años",
+    "y *sigue ahí*"
+   ],
+   "pose": "feliz",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "Cálculo: 1874 → 2026",
+   "narracion": "Más de ciento cincuenta años después, lo seguimos usando."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Por qué *QWERTY*?",
+   "narracion": "Y ahora, cada vez que mires tu teclado, te vas a preguntar por qué."
+  }
+ ]
+}

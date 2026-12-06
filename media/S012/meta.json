@@ -1,0 +1,38 @@
+{
+ "id": "S012",
+ "idea": "I005",
+ "categoria": "A",
+ "largo_relacionado": "L003",
+ "titulo": "El animal que duerme con medio cerebro despierto",
+ "descripcion": "Los delfines duermen con una mitad del cerebro y vigilan con la otra, con un ojo abierto. Y las fragatas duermen apenas 42 minutos por día mientras vuelan hasta 10 días sobre el océano. Ni ellos dejan de dormir. Video completo en el canal: ¿Y si dejaras de dormir?\n\nFuentes:\n- Scientific American (G. Mascetti): Meet the animals that literally sleep with one eye open. https://www.scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open/\n- Max Planck Society (2016): Frigatebirds sleep in flight (Rattenborg et al., Nature Communications). https://www.mpg.de/10673637/frigatebirds-sleep\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #delfines #sueño #animales #ciencia",
+ "etiquetas": [
+  "delfines",
+  "sueño",
+  "animales",
+  "fragatas",
+  "cerebro",
+  "ciencia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🐬 Los delfines duermen con MEDIO cerebro… y un ojo abierto. Y hay un ave que duerme 42 minutos por día mientras vuela. Video completo en YouTube: ¿Y SI...? #animales #delfines #ciencia #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "Medio cerebro *dormido*",
+  "etiqueta": "DELFINES",
+  "pose": "sorpresa",
+  "objeto_grande": "cerebro",
+  "iconos": [
+   "ojo"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Este animal duerme con medio cerebro despierto.",
+  "alternativas": [
+   "Hay un ave que duerme cuarenta y dos minutos por día… volando.",
+   "Si este animal se durmiera del todo, se ahogaría."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

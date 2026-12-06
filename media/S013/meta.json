@@ -1,0 +1,36 @@
+{
+ "id": "S013",
+ "idea": "I047",
+ "categoria": "E",
+ "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+ "descripcion": "El primer teclado de máquina de escribir parecía un piano y tenía las letras en orden alfabético. ¿Por qué terminamos con QWERTY? La historia de los atascos es famosa, pero no explica todo: la E y la R están juntas. Una investigación de la Universidad de Kioto (2011) apunta a los telegrafistas.\n\nFuentes:\n- Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard. https://www.smithsonianmag.com/innovation/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/\n- Oxford University Press Blog (2018): Nine striking facts about the history of the typewriter. https://blog.oup.com/2018/06/nine-striking-facts-history-typewriter/\n- Wisconsin 101 (UW-Madison): Was QWERTY designed to slow down the typist? https://wi101.wisc.edu/qwerty-keyboard-and-morse-code/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #historia #teclado #qwerty #curiosidades",
+ "etiquetas": [
+  "QWERTY",
+  "teclado",
+  "máquina de escribir",
+  "historia",
+  "Sholes",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "⌨️ ¿Por qué tu teclado no está en orden alfabético? La historia que te contaron no cierra… #historia #curiosidades #qwerty #teclado #aprendeentiktok",
+ "miniatura": {
+  "texto": "¿Por qué *QWERTY*?",
+  "etiqueta": "1868",
+  "pose": "piensa",
+  "objeto_grande": "pregunta",
+  "iconos": [
+   "telefono"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "¿Por qué tu teclado no está en orden alfabético?",
+  "alternativas": [
+   "La historia que te contaron sobre tu teclado probablemente es falsa.",
+   "Tu teclado tiene más de ciento cincuenta años de historia escondida."
+  ],
+  "tipo": "pregunta directa"
+ },
+ "demo": false
+}
