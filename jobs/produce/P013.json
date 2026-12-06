@@ -3,12 +3,24 @@
  "piezas": [
   "L004"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-06T09:31:00-03:00",
  "creado_por": "director",
  "nota": "Largo del miércoles 09/12 18:00: L004 ¿Y si los aztecas hubieran derrotado a Cortés? (I021, cat. E, tema flat; L003 fue noche). 106 escenas, ~2.140 palabras (objetivo ~11–12 min), 10 escenas 3D (gancho, capítulos y re-ganchos). Pedido subido > 48 h antes. Voz Nahuel + el_carlos, el_juanchi, el_santo, el_mirta. Reintento 06/12 tarde (ciclo de vigilancia): R06 falló (gancho de 15 palabras, máx 14) → gancho 'Unos quinientos soldados contra una de las mayores ciudades del mundo. ¿Cómo pudo pasar?' (14 palabras, mismo dato); el cierre en bucle se ajustó igual.",
- "inicio": "2026-12-06T08:42:37-03:00",
- "resultados": {},
- "error_anterior": "RuntimeError: GATE FAIL L004"
+ "inicio": "2026-12-06T15:18:08-03:00",
+ "resultados": {
+  "L004": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L004.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L004_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L004/L004.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L004/L004_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L004/L004_portada.jpg",
+   "duracion": 686.23,
+   "formato": "16:9",
+   "segundos": 10027
+  }
+ },
+ "error_anterior": "RuntimeError: GATE FAIL L004",
+ "fin": "2026-12-06T18:05:15-03:00"
 }

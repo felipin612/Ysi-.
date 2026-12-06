@@ -34,7 +34,14 @@
 {"t": "2026-12-06T12:23:39-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L004: GATE FAIL", "100", "L004 no pasó el control (ver data/qc/L004.json)"]}
 {"t": "2026-12-06T12:45:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "r008: alternativas a Chatterbox, esperando decisión de Felipe", "0"]}
 {"t": "2026-12-06T15:15:09-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["trabajando", "Reintento P013 (L004) tras GATE FAIL R06", "50"]}
-{"t": "2026-12-06T15:17:15-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados", "100"]}
-{"t": "2026-12-06T15:17:15-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados", "100"]}
-{"t": "2026-12-06T15:17:15-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados", "100"]}
-{"t": "2026-12-06T15:17:15-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["en_espera", "P013 (L004) en producción (intento 2/2), run 47684088926", "50"]}
+{"t": "2026-12-06T15:18:08-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L004", "10"]}
+{"t": "2026-12-06T17:16:34-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L004"]}
+{"t": "2026-12-06T17:24:54-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L004: 10 escenas 3D con Blender (42s)"]}
+{"t": "2026-12-06T17:24:54-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L004 (686s)", "40"]}
+{"t": "2026-12-06T17:49:33-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L004"]}
+{"t": "2026-12-06T17:49:33-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L004", "50"]}
+{"t": "2026-12-06T17:57:40-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L004 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-06T18:02:51-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L004: no aplicada"]}
+{"t": "2026-12-06T18:02:54-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L004 (primer cuadro del video)"]}
+{"t": "2026-12-06T18:02:54-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L004", "50"]}
+{"t": "2026-12-06T18:04:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L004: GATE PASS"]}

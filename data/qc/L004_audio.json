@@ -1,0 +1,102 @@
+{
+ "pieza": "L004",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.338,
+  "BAK": 4.026,
+  "OVRL": 3.096,
+  "tramos": 69
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.402,
+   "BAK": 4.129,
+   "OVRL": 3.195,
+   "tramos": 69
+  },
+  "limite_30dB": {
+   "SIG": 3.404,
+   "BAK": 4.12,
+   "OVRL": 3.192,
+   "tramos": 69
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.409,
+  "BAK": 4.133,
+  "OVRL": 3.202,
+  "tramos": 69
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.0,
+  "despues": -4.9,
+  "reduccion_db": 1.9,
+  "cuadros": 2343
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.0,
+   "300-1000Hz": 43.03,
+   "1000-3000Hz": 34.11,
+   "3000-6000Hz": 23.91,
+   "6000-10000Hz": 13.48,
+   "10000-16000Hz": 1.9
+  },
+  "despues": {
+   "80-300Hz": 37.78,
+   "300-1000Hz": 42.77,
+   "1000-3000Hz": 33.8,
+   "3000-6000Hz": 23.6,
+   "6000-10000Hz": 13.31,
+   "10000-16000Hz": 0.31
+  },
+  "cambio_db": {
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.26,
+   "1000-3000Hz": -0.31,
+   "3000-6000Hz": -0.31,
+   "6000-10000Hz": -0.17,
+   "10000-16000Hz": -1.59
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -26.7,
+  "correlacion_con_espectro_de_voz": 0.991
+ },
+ "whisper": {
+  "palabras_antes": 2076,
+  "palabras_despues": 2081,
+  "diferencia": 0.0161,
+  "antes": "unos 500 soldados contra una de las mayores ciudades del mundo. ¿Cómo pudo pasar? Imagina una ciudad construida en medio de un lago, con calzadas, canales y templos que se ven desde kilómetros. Ahora imagina que un grupo de extranjeros llega con caballos y cañones. Y que dos años después, esa ciudad ya no existe como la conocían. Hoy hacemos la pregunta al revés. ¿Y si los aztecas hubieran derrota",
+  "despues": "unos 500 soldados contra una de las mayores ciudades del mundo. ¿Cómo pudo pasar? Imagina una ciudad construida en medio de un lago, con calzadas, canales y templos que se ven desde kilómetros. Ahora imagina que un grupo de extranjeros llega con caballos y cañones. Y que dos años después, esa ciudad ya no existe como la conocían. Hoy hacemos la pregunta al revés. ¿Y si los aztecas hubieran derrota"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.6,
+  "final_lufs": -15.0,
+  "final_tp": -1.6
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 106,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 105,
+  "deriva_max_ms": 34.2,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 686.4,
+  "duracion_despues": 686.4,
+  "cuadros_antes": 20591,
+  "cuadros_despues": 20591,
+  "aac_kbps_antes": 117,
+  "aac_kbps_despues": 109,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 1.9 dB"
+}

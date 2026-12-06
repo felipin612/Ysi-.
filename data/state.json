@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:17:15-03:00",
+ "actualizado": "2026-12-06T18:04:11-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -53,7 +53,7 @@
    "estado": "completado",
    "tarea": "L004: 10 escenas 3D con Blender (42s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T11:37:18-03:00",
+   "ultima_actividad": "2026-12-06T17:24:54-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "en_espera",
-   "tarea": "r008: alternativas a Chatterbox, esperando decisión de Felipe",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-06T12:45:50-03:00",
+   "estado": "completado",
+   "tarea": "Limpieza de audio L004: no aplicada",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-06T18:02:51-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -77,7 +77,7 @@
    "estado": "completado",
    "tarea": "Render L004",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T12:07:19-03:00",
+   "ultima_actividad": "2026-12-06T17:49:33-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -85,7 +85,7 @@
    "estado": "completado",
    "tarea": "Portada L004 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T12:21:34-03:00",
+   "ultima_actividad": "2026-12-06T18:02:54-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -132,10 +132,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "con_errores",
-   "tarea": "L004: GATE FAIL",
+   "estado": "completado",
+   "tarea": "L004: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T12:23:39-03:00",
+   "ultima_actividad": "2026-12-06T18:04:11-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
