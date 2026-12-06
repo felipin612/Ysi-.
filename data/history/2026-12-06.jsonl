@@ -45,3 +45,9 @@
 {"t": "2026-12-06T18:02:54-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L004 (primer cuadro del video)"]}
 {"t": "2026-12-06T18:02:54-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L004", "50"]}
 {"t": "2026-12-06T18:04:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L004: GATE PASS"]}
+{"t": "2026-12-06T19:24:32-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas Windsor 05-06/12 e informe diario", "30"]}
+{"t": "2026-12-06T19:24:32-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 06/12: consolidar estado y enviar correo 20:00", "40"]}
+{"t": "2026-12-06T19:27:31-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 06/12 guardadas (YouTube parcial); redactando análisis e informe", "70"]}
+{"t": "2026-12-06T19:27:31-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "P013 (L004) listo 18:05 con GATE PASS; sin pendientes", "100"]}
+{"t": "2026-12-06T20:00:12-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 06/12 (YouTube parcial por cuota) e informe diario enviado 20:00", "100"]}
+{"t": "2026-12-06T20:00:12-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 06/12 enviado 20:00; plan 07/12: programar L004 en el ciclo de 08:00", "100"]}

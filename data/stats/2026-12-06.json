@@ -1,0 +1,273 @@
+{
+  "fecha": "2026-12-06",
+  "actualizado": "2026-12-06T19:27:31-03:00",
+  "nota_actualizacion": "Hora real de las consultas a Windsor (ART), ~19:25–19:40. Cada plataforma va por separado; no se suman métricas distintas.",
+  "fuente": "Windsor.ai: youtube (cuenta 133864), tiktok_organic (¿Y SI…?), instagram (ysi12337)",
+  "youtube": {
+    "estado": "parcial",
+    "canal_diario": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 112,
+        "minutos_vistos": 9,
+        "engaged_views": 36,
+        "suscriptores_ganados": 0,
+        "suscriptores_perdidos": 0,
+        "duracion_media_vista_s": 15.0,
+        "porcentaje_visto_medio": 28.88
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 1093,
+        "minutos_vistos": 212,
+        "engaged_views": 408,
+        "suscriptores_ganados": 3,
+        "suscriptores_perdidos": 0,
+        "duracion_media_vista_s": 31.18,
+        "porcentaje_visto_medio": 57.9
+      },
+      {
+        "fecha": "2026-12-04",
+        "vistas": 128,
+        "minutos_vistos": 57,
+        "engaged_views": 59,
+        "suscriptores_ganados": 1,
+        "suscriptores_perdidos": 0,
+        "duracion_media_vista_s": 57.97,
+        "porcentaje_visto_medio": 31.22
+      }
+    ],
+    "fechas_sin_dato": [
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "por_video": "sin datos todavía (cuota diaria de la API de YouTube en Windsor agotada; 3 intentos fallidos hoy)",
+    "shorts_vs_largos": "sin datos todavía",
+    "ctr": "no disponible en el conector (Windsor no ofrece CTR de miniaturas)",
+    "nota": "La cifra del 02/12 pasó de 113 a 112 vistas en la nueva consulta (recálculo de YouTube)."
+  },
+  "tiktok_organic": {
+    "estado": "parcial",
+    "vistas_diarias": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 145,
+        "likes": 9,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 550,
+        "likes": 17,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-04",
+        "vistas": 365,
+        "likes": 11,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-05",
+        "vistas": 978,
+        "likes": 40,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-06",
+        "vistas": "parcial (día en curso, sin cerrar)",
+        "likes": "parcial"
+      }
+    ],
+    "seguidores": "sin dato fiable: Windsor devuelve 0 en todas las fechas (no se toma como dato real)",
+    "por_publicacion": [
+      {
+        "texto": "267 millones de kilos de yerba… (mate, 06/12)",
+        "vistas": 537,
+        "likes": 31,
+        "comentarios": 3,
+        "vista_completa_pct": 2.86,
+        "tiempo_medio_s": 8.73,
+        "duracion_s": 34.7
+      },
+      {
+        "texto": "Pidió tocar una serpiente 15 veces… (06/12)",
+        "vistas": 464,
+        "likes": 33,
+        "comentarios": 0,
+        "vista_completa_pct": 8.59,
+        "tiempo_medio_s": 8.96,
+        "duracion_s": 35.6,
+        "nota": "no figura como publicada en data/posts; confirmar en Buffer"
+      },
+      {
+        "texto": "11 días sin dormir… (Randy Gardner, 05-06/12)",
+        "vistas": 457,
+        "likes": 11,
+        "comentarios": 0,
+        "vista_completa_pct": 5.56,
+        "tiempo_medio_s": 7.14,
+        "duracion_s": 31.9
+      },
+      {
+        "texto": "Nada la asustaba… (05/12)",
+        "vistas": 416,
+        "likes": 26,
+        "comentarios": 0,
+        "vista_completa_pct": 3.16,
+        "tiempo_medio_s": 5.86,
+        "duracion_s": 32.2
+      },
+      {
+        "texto": "Un billete de 100 billones… (02/12)",
+        "vistas": 355,
+        "likes": 16,
+        "comentarios": 0,
+        "vista_completa_pct": 5.04,
+        "tiempo_medio_s": 5.32,
+        "duracion_s": 25.7
+      },
+      {
+        "texto": "Hungría 1946… (05/12)",
+        "vistas": 334,
+        "likes": 10,
+        "comentarios": 0,
+        "vista_completa_pct": 3.67,
+        "tiempo_medio_s": 5.23,
+        "duracion_s": 30.0
+      },
+      {
+        "texto": "Ella no puede sentir miedo… (03/12)",
+        "vistas": 149,
+        "likes": 8,
+        "comentarios": 0,
+        "vista_completa_pct": 3.03,
+        "tiempo_medio_s": 7.41,
+        "duracion_s": 44.6
+      },
+      {
+        "texto": "Alemania 1923… (04/12)",
+        "vistas": 130,
+        "likes": 6,
+        "comentarios": 0,
+        "vista_completa_pct": 4.4,
+        "tiempo_medio_s": 4.32,
+        "duracion_s": 29.8
+      },
+      {
+        "texto": "Sobrevivió a Hiroshima… (04/12)",
+        "vistas": 116,
+        "likes": 4,
+        "comentarios": 0,
+        "vista_completa_pct": 2.33,
+        "tiempo_medio_s": 6.21,
+        "duracion_s": 44.5
+      }
+    ]
+  },
+  "instagram": {
+    "estado": "parcial",
+    "diario": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 117,
+        "alcance": 107,
+        "cuentas_interactuaron": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 42,
+        "alcance": 39,
+        "cuentas_interactuaron": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-04",
+        "vistas": 25,
+        "alcance": 24,
+        "cuentas_interactuaron": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-05",
+        "vistas": 255,
+        "alcance": 227,
+        "cuentas_interactuaron": 1,
+        "likes": 1,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      {
+        "fecha": "2026-12-06",
+        "vistas": "270 parcial (día en curso)",
+        "alcance": "243 parcial",
+        "cuentas_interactuaron": 1,
+        "likes": 1
+      }
+    ],
+    "seguidores": "sin dato fiable: followers_count devuelve 0; follower_count_1d vacío",
+    "por_publicacion": [
+      {
+        "texto": "Pidió tocar una serpiente… (06/12)",
+        "vistas": 148,
+        "alcance": 127,
+        "likes": "sin dato en Windsor"
+      },
+      {
+        "texto": "Nada la asustaba… (05/12)",
+        "vistas": 136,
+        "alcance": 118
+      },
+      {
+        "texto": "11 días sin dormir… (05/12)",
+        "vistas": 120,
+        "alcance": 108
+      },
+      {
+        "texto": "267 millones de kilos de yerba… (06/12)",
+        "vistas": 124,
+        "alcance": 116
+      },
+      {
+        "texto": "Un billete de 100 billones… (02/12)",
+        "vistas": 117,
+        "alcance": 108
+      },
+      {
+        "texto": "Ella no puede sentir miedo… (03/12)",
+        "vistas": 26,
+        "alcance": 22
+      },
+      {
+        "texto": "Sobrevivió a Hiroshima… (04/12)",
+        "vistas": 18,
+        "alcance": 18
+      },
+      {
+        "texto": "Hungría 1946… (04/12)",
+        "vistas": 20,
+        "alcance": 19
+      },
+      {
+        "texto": "Alemania 1923… (03/12)",
+        "vistas": 4,
+        "alcance": 4
+      }
+    ]
+  }
+}

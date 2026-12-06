@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-06T18:04:11-03:00",
+ "actualizado": "2026-12-06T20:00:12-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "06/12: t002 hecha; S012, S013 (08/12) producidos y programados; L004 aztecas (09/12) en producción (P013); calendario a 7 días; banco 47 ideas",
+   "tarea": "Informe diario 06/12 enviado 20:00; plan 07/12: programar L004 en el ciclo de 08:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:43:51-03:00",
+   "ultima_actividad": "2026-12-06T20:00:12-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -117,17 +117,17 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Stats 05/12 y informe enviado a Felipe",
+   "tarea": "Estadísticas 06/12 (YouTube parcial por cuota) e informe diario enviado 20:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T19:57:37-03:00",
+   "ultima_actividad": "2026-12-06T20:00:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "en_espera",
-   "tarea": "P013 (L004) en producción (intento 2/2), run 47684088926",
-   "progreso": 50,
-   "ultima_actividad": "2026-12-06T15:17:15-03:00",
+   "estado": "completado",
+   "tarea": "P013 (L004) listo 18:05 con GATE PASS; sin pendientes",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-06T19:27:31-03:00",
    "errores": [],
    "pendientes": []
   },
