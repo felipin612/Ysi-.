@@ -5,6 +5,30 @@
 {"t": "2026-12-06T08:04:32-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "L004: Britannica, WHE, PBS, UNAM Noticonquista, Restall, McCaa; S013: Smithsonian, OUP, UW-Madison; S012: datos de L003", "100"]}
 {"t": "2026-12-06T08:04:32-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: S013 noche, S012 stickman, L004 flat (L003 fue noche); 3D: 2 en S012, 2 en S013, 10 en L004", "100"]}
 {"t": "2026-12-06T08:04:32-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Pedidos P012 (S012, S013) y P013 (L004) subidos; esperando producción", "70"]}
-{"t": "2026-12-06T08:43:51-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S012 y S013 programados para el 08/12 (registro con posts.py pendiente de data/qc)", "100"]}
-{"t": "2026-12-06T08:43:51-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "06/12: t002 hecha; S012, S013 (08/12) producidos y programados; L004 aztecas (09/12) en producción (P013); calendario a 7 días; banco 47 ideas", "100"]}
-{"t": "2026-12-06T08:46:00-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Audio limpio v2 en Buffer (12 publicaciones) y limpieza integrada en produce.py", "100"]}
+{"t": "2026-12-06T08:06:53-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S012", "10"]}
+{"t": "2026-12-06T08:20:09-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S012"]}
+{"t": "2026-12-06T08:21:51-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S012: 2 escenas 3D con Blender (6s)"]}
+{"t": "2026-12-06T08:21:51-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S012 (37s)", "40"]}
+{"t": "2026-12-06T08:23:41-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S012"]}
+{"t": "2026-12-06T08:23:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S012", "50"]}
+{"t": "2026-12-06T08:24:15-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S012 (primer cuadro del video)"]}
+{"t": "2026-12-06T08:24:15-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S012", "50"]}
+{"t": "2026-12-06T08:24:24-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S012: GATE PASS"]}
+{"t": "2026-12-06T08:24:41-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S013", "10"]}
+{"t": "2026-12-06T08:37:30-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S013"]}
+{"t": "2026-12-06T08:39:32-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S013: 2 escenas 3D con Blender (6s)"]}
+{"t": "2026-12-06T08:39:32-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S013 (46s)", "40"]}
+{"t": "2026-12-06T08:41:38-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S013"]}
+{"t": "2026-12-06T08:41:38-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S013", "50"]}
+{"t": "2026-12-06T08:42:17-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S013 (primer cuadro del video)"]}
+{"t": "2026-12-06T08:42:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S013", "50"]}
+{"t": "2026-12-06T08:42:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S013: GATE PASS"]}
+{"t": "2026-12-06T08:42:38-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L004", "10"]}
+{"t": "2026-12-06T11:22:35-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L004"]}
+{"t": "2026-12-06T11:37:18-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L004: 10 escenas 3D con Blender (42s)"]}
+{"t": "2026-12-06T11:37:18-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L004 (687s)", "40"]}
+{"t": "2026-12-06T12:07:19-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L004"]}
+{"t": "2026-12-06T12:07:19-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L004", "50"]}
+{"t": "2026-12-06T12:21:34-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L004 (primer cuadro del video)"]}
+{"t": "2026-12-06T12:21:34-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L004", "50"]}
+{"t": "2026-12-06T12:23:39-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L004: GATE FAIL", "100", "L004 no pasó el control (ver data/qc/L004.json)"]}

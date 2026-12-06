@@ -25,7 +25,64 @@
    ],
    "escenario": "interior",
    "fondo3d": "reloj",
-   "narracion": "¿Por qué tu teclado no está en orden alfabético?"
+   "narracion": "¿Por qué tu teclado no está en orden alfabético?",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "qué",
+     "t0": 0.214,
+     "t1": 0.357
+    },
+    {
+     "w": "tu",
+     "t0": 0.357,
+     "t1": 0.482
+    },
+    {
+     "w": "teclado",
+     "t0": 0.482,
+     "t1": 0.857
+    },
+    {
+     "w": "no",
+     "t0": 0.857,
+     "t1": 0.964
+    },
+    {
+     "w": "está",
+     "t0": 0.964,
+     "t1": 1.125
+    },
+    {
+     "w": "en",
+     "t0": 1.125,
+     "t1": 1.214
+    },
+    {
+     "w": "orden",
+     "t0": 1.214,
+     "t1": 1.339
+    },
+    {
+     "w": "alfabético?",
+     "t0": 1.339,
+     "t1": 1.893
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que tu teclado no esta en orden alfabetico"
+   },
+   "audio": "media/S013/voz/s01.wav",
+   "dur": 3.0,
+   "fondo3d_src": "3d/S013/s01.mp4"
   },
   {
    "tipo": "texto",
@@ -37,7 +94,83 @@
    "objeto": "libro",
    "escenario": "antiguo",
    "fuente": "OUP Blog (2018): Nine striking facts about the history of the typewriter · Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
-   "narracion": "En mil ochocientos sesenta y ocho, Christopher Sholes patentó su máquina de escribir."
+   "narracion": "En mil ochocientos sesenta y ocho, Christopher Sholes patentó su máquina de escribir.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "mil",
+     "t0": 0.179,
+     "t1": 0.439
+    },
+    {
+     "w": "ochocientos",
+     "t0": 0.439,
+     "t1": 0.7
+    },
+    {
+     "w": "sesenta",
+     "t0": 0.7,
+     "t1": 0.961
+    },
+    {
+     "w": "y",
+     "t0": 0.961,
+     "t1": 1.221
+    },
+    {
+     "w": "ocho,",
+     "t0": 1.221,
+     "t1": 1.482
+    },
+    {
+     "w": "Christopher",
+     "t0": 1.839,
+     "t1": 2.339
+    },
+    {
+     "w": "Sholes",
+     "t0": 2.339,
+     "t1": 2.839
+    },
+    {
+     "w": "patentó",
+     "t0": 2.839,
+     "t1": 3.393
+    },
+    {
+     "w": "su",
+     "t0": 3.393,
+     "t1": 3.482
+    },
+    {
+     "w": "máquina",
+     "t0": 3.482,
+     "t1": 3.714
+    },
+    {
+     "w": "de",
+     "t0": 3.714,
+     "t1": 3.893
+    },
+    {
+     "w": "escribir.",
+     "t0": 3.893,
+     "t1": 4.25
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil ochocientos sesenta y ocho christopher sholes patento su maquina de escribir"
+   },
+   "audio": "media/S013/voz/s02.wav",
+   "dur": 4.86
   },
   {
    "tipo": "personaje",
@@ -47,7 +180,78 @@
    "ropa": 3,
    "escenario": "antiguo",
    "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
-   "narracion": "Su primer teclado parecía un piano, con las letras en orden alfabético."
+   "narracion": "Su primer teclado parecía un piano, con las letras en orden alfabético.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "primer",
+     "t0": 0.232,
+     "t1": 0.482
+    },
+    {
+     "w": "teclado",
+     "t0": 0.482,
+     "t1": 0.893
+    },
+    {
+     "w": "parecía",
+     "t0": 0.893,
+     "t1": 1.196
+    },
+    {
+     "w": "un",
+     "t0": 1.196,
+     "t1": 1.304
+    },
+    {
+     "w": "piano,",
+     "t0": 1.304,
+     "t1": 1.571
+    },
+    {
+     "w": "con",
+     "t0": 1.732,
+     "t1": 1.839
+    },
+    {
+     "w": "las",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "letras",
+     "t0": 1.964,
+     "t1": 2.286
+    },
+    {
+     "w": "en",
+     "t0": 2.286,
+     "t1": 2.5
+    },
+    {
+     "w": "orden",
+     "t0": 2.5,
+     "t1": 2.661
+    },
+    {
+     "w": "alfabético.",
+     "t0": 2.661,
+     "t1": 3.143
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "su primer teclado parecia un piano con las letras en orden alfabetico"
+   },
+   "audio": "media/S013/voz/s03.wav",
+   "dur": 3.76
   },
   {
    "tipo": "escenario",
@@ -57,7 +261,63 @@
     "pregunta"
    ],
    "escenario": "ciudad",
-   "narracion": "Unos años después, las letras aparecieron mezcladas. ¿Por qué?"
+   "narracion": "Unos años después, las letras aparecieron mezcladas. ¿Por qué?",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Unos",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "años",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "después,",
+     "t0": 0.411,
+     "t1": 0.732
+    },
+    {
+     "w": "las",
+     "t0": 0.732,
+     "t1": 1.125
+    },
+    {
+     "w": "letras",
+     "t0": 1.125,
+     "t1": 1.393
+    },
+    {
+     "w": "aparecieron",
+     "t0": 1.393,
+     "t1": 1.839
+    },
+    {
+     "w": "mezcladas.",
+     "t0": 1.839,
+     "t1": 2.321
+    },
+    {
+     "w": "¿Por",
+     "t0": 2.464,
+     "t1": 2.607
+    },
+    {
+     "w": "qué?",
+     "t0": 2.607,
+     "t1": 2.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "unos anos despues las letas aparecieron mezcladas por que"
+   },
+   "audio": "media/S013/voz/s04.wav",
+   "dur": 3.33
   },
   {
    "tipo": "texto",
@@ -69,7 +329,78 @@
    "objeto": "alerta",
    "escenario": "interior",
    "voz": "el_juanchi",
-   "narracion": "La explicación famosa: separar letras para que las teclas no se trabaran."
+   "narracion": "La explicación famosa: separar letras para que las teclas no se trabaran.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "explicación",
+     "t0": 0.196,
+     "t1": 0.714
+    },
+    {
+     "w": "famosa:",
+     "t0": 0.714,
+     "t1": 1.232
+    },
+    {
+     "w": "separar",
+     "t0": 1.607,
+     "t1": 2.036
+    },
+    {
+     "w": "letras",
+     "t0": 2.036,
+     "t1": 2.482
+    },
+    {
+     "w": "para",
+     "t0": 2.482,
+     "t1": 2.857
+    },
+    {
+     "w": "que",
+     "t0": 2.857,
+     "t1": 2.982
+    },
+    {
+     "w": "las",
+     "t0": 2.982,
+     "t1": 3.125
+    },
+    {
+     "w": "teclas",
+     "t0": 3.125,
+     "t1": 3.554
+    },
+    {
+     "w": "no",
+     "t0": 3.554,
+     "t1": 3.714
+    },
+    {
+     "w": "se",
+     "t0": 3.714,
+     "t1": 3.839
+    },
+    {
+     "w": "trabaran.",
+     "t0": 3.839,
+     "t1": 4.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "la explicacion famosa separar letras para que las teclas no se trabajan"
+   },
+   "audio": "media/S013/voz/s05.wav",
+   "dur": 4.88
   },
   {
    "tipo": "texto",
@@ -81,7 +412,78 @@
    "objeto": "cruz",
    "escenario": "interior",
    "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
-   "narracion": "Pero no cierra: la E y la R, muy usadas, están pegadas."
+   "narracion": "Pero no cierra: la E y la R, muy usadas, están pegadas.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "no",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "cierra:",
+     "t0": 0.268,
+     "t1": 0.589
+    },
+    {
+     "w": "la",
+     "t0": 0.589,
+     "t1": 0.911
+    },
+    {
+     "w": "E",
+     "t0": 0.911,
+     "t1": 1.071
+    },
+    {
+     "w": "y",
+     "t0": 1.071,
+     "t1": 1.304
+    },
+    {
+     "w": "la",
+     "t0": 1.304,
+     "t1": 1.357
+    },
+    {
+     "w": "R,",
+     "t0": 1.357,
+     "t1": 1.411
+    },
+    {
+     "w": "muy",
+     "t0": 1.411,
+     "t1": 1.714
+    },
+    {
+     "w": "usadas,",
+     "t0": 1.714,
+     "t1": 2.196
+    },
+    {
+     "w": "están",
+     "t0": 2.196,
+     "t1": 2.536
+    },
+    {
+     "w": "pegadas.",
+     "t0": 2.536,
+     "t1": 3.054
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "pero no cierra la e y las muy usadas estan pegadas"
+   },
+   "audio": "media/S013/voz/s06.wav",
+   "dur": 3.67
   },
   {
    "tipo": "pregunta",
@@ -92,7 +494,64 @@
    ],
    "escenario": "abstracto",
    "fondo3d": "ciudad",
-   "narracion": "Otra pista viene de un lugar inesperado: el telégrafo."
+   "narracion": "Otra pista viene de un lugar inesperado: el telégrafo.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Otra",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "pista",
+     "t0": 0.286,
+     "t1": 0.5
+    },
+    {
+     "w": "viene",
+     "t0": 0.5,
+     "t1": 0.732
+    },
+    {
+     "w": "de",
+     "t0": 0.732,
+     "t1": 0.893
+    },
+    {
+     "w": "un",
+     "t0": 0.893,
+     "t1": 0.982
+    },
+    {
+     "w": "lugar",
+     "t0": 0.982,
+     "t1": 1.179
+    },
+    {
+     "w": "inesperado:",
+     "t0": 1.179,
+     "t1": 1.75
+    },
+    {
+     "w": "el",
+     "t0": 1.893,
+     "t1": 1.982
+    },
+    {
+     "w": "telégrafo.",
+     "t0": 1.982,
+     "t1": 2.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "otra pista viene de un lugar inesperado el telegrafo"
+   },
+   "audio": "media/S013/voz/s07.wav",
+   "dur": 3.09,
+   "fondo3d_src": "3d/S013/s07.mp4"
   },
   {
    "tipo": "texto",
@@ -104,7 +563,73 @@
    "objeto": "lupa",
    "escenario": "laboratorio",
    "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard (Yasuoka y Yasuoka, Universidad de Kioto, 2011)",
-   "narracion": "En dos mil once, dos investigadores de Kioto revisaron esa historia."
+   "narracion": "En dos mil once, dos investigadores de Kioto revisaron esa historia.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "dos",
+     "t0": 0.179,
+     "t1": 0.369
+    },
+    {
+     "w": "mil",
+     "t0": 0.369,
+     "t1": 0.56
+    },
+    {
+     "w": "once,",
+     "t0": 0.56,
+     "t1": 0.75
+    },
+    {
+     "w": "dos",
+     "t0": 1.036,
+     "t1": 1.304
+    },
+    {
+     "w": "investigadores",
+     "t0": 1.304,
+     "t1": 1.929
+    },
+    {
+     "w": "de",
+     "t0": 1.929,
+     "t1": 2.071
+    },
+    {
+     "w": "Kioto",
+     "t0": 2.071,
+     "t1": 2.286
+    },
+    {
+     "w": "revisaron",
+     "t0": 2.286,
+     "t1": 2.804
+    },
+    {
+     "w": "esa",
+     "t0": 2.804,
+     "t1": 2.964
+    },
+    {
+     "w": "historia.",
+     "t0": 2.964,
+     "t1": 3.232
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "en dos mil once dos investigadores de kyoto revisaron esa historia"
+   },
+   "audio": "media/S013/voz/s08.wav",
+   "dur": 3.84
   },
   {
    "tipo": "personaje",
@@ -114,7 +639,73 @@
    "ropa": 1,
    "escenario": "interior",
    "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
-   "narracion": "Según ellos, el teclado cambió por lo que necesitaban los telegrafistas."
+   "narracion": "Según ellos, el teclado cambió por lo que necesitaban los telegrafistas.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Según",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "ellos,",
+     "t0": 0.304,
+     "t1": 0.518
+    },
+    {
+     "w": "el",
+     "t0": 0.821,
+     "t1": 0.893
+    },
+    {
+     "w": "teclado",
+     "t0": 0.893,
+     "t1": 1.268
+    },
+    {
+     "w": "cambió",
+     "t0": 1.268,
+     "t1": 1.518
+    },
+    {
+     "w": "por",
+     "t0": 1.518,
+     "t1": 1.625
+    },
+    {
+     "w": "lo",
+     "t0": 1.625,
+     "t1": 1.696
+    },
+    {
+     "w": "que",
+     "t0": 1.696,
+     "t1": 1.786
+    },
+    {
+     "w": "necesitaban",
+     "t0": 1.786,
+     "t1": 2.214
+    },
+    {
+     "w": "los",
+     "t0": 2.214,
+     "t1": 2.321
+    },
+    {
+     "w": "telegrafistas.",
+     "t0": 2.321,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "segun ellos el teclado cambio por lo que necesitaban los telegafistas"
+   },
+   "audio": "media/S013/voz/s09.wav",
+   "dur": 3.48
   },
   {
    "tipo": "texto",
@@ -126,7 +717,83 @@
    "objeto": "dinero",
    "escenario": "ciudad",
    "fuente": "Smithsonian Magazine: Fact or fiction? The legend of the QWERTY keyboard",
-   "narracion": "En mil ochocientos setenta y cuatro, Remington la vendía a ciento veinticinco dólares."
+   "narracion": "En mil ochocientos setenta y cuatro, Remington la vendía a ciento veinticinco dólares.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "mil",
+     "t0": 0.196,
+     "t1": 0.454
+    },
+    {
+     "w": "ochocientos",
+     "t0": 0.454,
+     "t1": 0.711
+    },
+    {
+     "w": "setenta",
+     "t0": 0.711,
+     "t1": 0.968
+    },
+    {
+     "w": "y",
+     "t0": 0.968,
+     "t1": 1.225
+    },
+    {
+     "w": "cuatro,",
+     "t0": 1.225,
+     "t1": 1.482
+    },
+    {
+     "w": "Remington",
+     "t0": 1.732,
+     "t1": 2.214
+    },
+    {
+     "w": "la",
+     "t0": 2.214,
+     "t1": 2.375
+    },
+    {
+     "w": "vendía",
+     "t0": 2.375,
+     "t1": 2.679
+    },
+    {
+     "w": "a",
+     "t0": 2.679,
+     "t1": 2.875
+    },
+    {
+     "w": "ciento",
+     "t0": 2.875,
+     "t1": 3.17
+    },
+    {
+     "w": "veinticinco",
+     "t0": 3.17,
+     "t1": 3.464
+    },
+    {
+     "w": "dólares.",
+     "t0": 3.464,
+     "t1": 4.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil ochocientos setenta y cuatro remington la vendia a ciento veinticinco dolares"
+   },
+   "audio": "media/S013/voz/s10.wav",
+   "dur": 4.62
   },
   {
    "tipo": "texto",
@@ -138,12 +805,151 @@
    "objeto": "telefono",
    "escenario": "interior",
    "fuente": "Cálculo: 1874 → 2026",
-   "narracion": "Más de ciento cincuenta años después, lo seguimos usando."
+   "narracion": "Más de ciento cincuenta años después, lo seguimos usando.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Más",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "de",
+     "t0": 0.25,
+     "t1": 0.339
+    },
+    {
+     "w": "ciento",
+     "t0": 0.339,
+     "t1": 0.58
+    },
+    {
+     "w": "cincuenta",
+     "t0": 0.58,
+     "t1": 0.821
+    },
+    {
+     "w": "años",
+     "t0": 0.821,
+     "t1": 1.25
+    },
+    {
+     "w": "después,",
+     "t0": 1.25,
+     "t1": 1.625
+    },
+    {
+     "w": "lo",
+     "t0": 1.625,
+     "t1": 2.107
+    },
+    {
+     "w": "seguimos",
+     "t0": 2.107,
+     "t1": 2.429
+    },
+    {
+     "w": "usando.",
+     "t0": 2.429,
+     "t1": 2.696
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 2,
+    "oido": "mas de ciento cincuenta anos despues los seguimos usando"
+   },
+   "audio": "media/S013/voz/s11.wav",
+   "dur": 3.31
   },
   {
    "tipo": "cierre",
    "texto": "¿Por qué *QWERTY*?",
-   "narracion": "Y ahora, cada vez que mires tu teclado, te vas a preguntar por qué."
+   "narracion": "Y ahora, cada vez que mires tu teclado, te vas a preguntar por qué.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "ahora,",
+     "t0": 0.179,
+     "t1": 0.482
+    },
+    {
+     "w": "cada",
+     "t0": 0.696,
+     "t1": 0.857
+    },
+    {
+     "w": "vez",
+     "t0": 0.857,
+     "t1": 1.054
+    },
+    {
+     "w": "que",
+     "t0": 1.054,
+     "t1": 1.196
+    },
+    {
+     "w": "mires",
+     "t0": 1.196,
+     "t1": 1.429
+    },
+    {
+     "w": "tu",
+     "t0": 1.429,
+     "t1": 1.518
+    },
+    {
+     "w": "teclado,",
+     "t0": 1.518,
+     "t1": 1.964
+    },
+    {
+     "w": "te",
+     "t0": 2.107,
+     "t1": 2.161
+    },
+    {
+     "w": "vas",
+     "t0": 2.161,
+     "t1": 2.304
+    },
+    {
+     "w": "a",
+     "t0": 2.304,
+     "t1": 2.393
+    },
+    {
+     "w": "preguntar",
+     "t0": 2.393,
+     "t1": 2.786
+    },
+    {
+     "w": "por",
+     "t0": 2.786,
+     "t1": 2.911
+    },
+    {
+     "w": "qué.",
+     "t0": 2.911,
+     "t1": 3.054
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahora cada vez que mires tu teclado te vas a preguntar por que"
+   },
+   "audio": "media/S013/voz/s12.wav",
+   "dur": 3.67
   }
- ]
+ ],
+ "duracion_total": 45.51,
+ "musica": "musica/pad_ambar.wav"
 }

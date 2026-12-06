@@ -4,9 +4,33 @@
   "S012",
   "S013"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-06T09:30:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del martes 08/12: S013 (I047 QWERTY, cat. E, tema noche, 12:30 YT+IG / 13:00 TikTok) y S012 (tráiler de L003: delfines y fragatas, tema stickman, 19:30 YT+IG / 21:00 TikTok; L003 se estrena el 07/12 18:00). Voz Nahuel + secundarias aprobadas. Gancho con fondo3d."
+ "nota": "Cortos del martes 08/12: S013 (I047 QWERTY, cat. E, tema noche, 12:30 YT+IG / 13:00 TikTok) y S012 (tráiler de L003: delfines y fragatas, tema stickman, 19:30 YT+IG / 21:00 TikTok; L003 se estrena el 07/12 18:00). Voz Nahuel + secundarias aprobadas. Gancho con fondo3d.",
+ "inicio": "2026-12-06T08:06:53-03:00",
+ "resultados": {
+  "S012": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S012.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S012_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S012/S012.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S012/S012_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S012/S012_portada.jpg",
+   "duracion": 36.7,
+   "formato": "9:16",
+   "segundos": 1068
+  },
+  "S013": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S013.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S013_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S013/S013.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S013/S013_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S013/S013_portada.jpg",
+   "duracion": 45.51,
+   "formato": "9:16",
+   "segundos": 1076
+  }
+ },
+ "fin": "2026-12-06T08:42:37-03:00"
 }

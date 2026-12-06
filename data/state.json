@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T08:46:00-03:00",
+ "actualizado": "2026-12-06T12:23:39-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Blender integrado: 8 presets 3D listos para los próximos guiones",
+   "tarea": "L004: 10 escenas 3D con Blender (42s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:51:45-03:00",
+   "ultima_actividad": "2026-12-06T11:37:18-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Audio limpio v2 en Buffer (12 publicaciones) y limpieza integrada en produce.py",
+   "tarea": "Narración L004",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:46:00-03:00",
+   "ultima_actividad": "2026-12-06T11:22:35-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S011",
+   "tarea": "Render L004",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:17:25-03:00",
+   "ultima_actividad": "2026-12-06T12:07:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S011 (primer cuadro del video)",
+   "tarea": "Portada L004 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:17:56-03:00",
+   "ultima_actividad": "2026-12-06T12:21:34-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -132,10 +132,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "S011: GATE PASS",
+   "estado": "con_errores",
+   "tarea": "L004: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2026-12-05T08:18:03-03:00",
+   "ultima_actividad": "2026-12-06T12:23:39-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
@@ -156,6 +156,10 @@
     {
      "t": "2026-12-04T14:59:44-03:00",
      "error": "S009 no pasó el control (ver data/qc/S009.json)"
+    },
+    {
+     "t": "2026-12-06T12:23:39-03:00",
+     "error": "L004 no pasó el control (ver data/qc/L004.json)"
     }
    ],
    "pendientes": []

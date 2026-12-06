@@ -1,0 +1,785 @@
+{
+ "id": "S012",
+ "formato": "9:16",
+ "out_dir": "media/S012/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Este animal duerme con medio cerebro despierto.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Los delfines tienen que subir a respirar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Si se durmieran por completo, podrían ahogarse.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Su truco: una mitad del cerebro descansa y la otra vigila.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Y el ojo de la mitad despierta queda abierto.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Pero hay un ave que hace algo todavía más raro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Las fragatas vuelan hasta diez días seguidos sobre el océano.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "En vuelo duermen apenas cuarenta y dos minutos por día.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "En tierra, más de doce horas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Ni ellos dejan de dormir. ¿Y si tú lo intentaras?",
+   "voz": "el_milagros",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Lo que le pasaría a tu cerebro, en el video completo del canal.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "¿Podrías dormir con medio cerebro despierto?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S012/voz/s01.wav",
+   "dur": 2.1,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "este animal duerme con medio cerebro despierto"
+   },
+   "palabras": [
+    {
+     "w": "Este",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "animal",
+     "t0": 0.25,
+     "t1": 0.5
+    },
+    {
+     "w": "duerme",
+     "t0": 0.5,
+     "t1": 0.821
+    },
+    {
+     "w": "con",
+     "t0": 0.821,
+     "t1": 0.964
+    },
+    {
+     "w": "medio",
+     "t0": 0.964,
+     "t1": 1.179
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.179,
+     "t1": 1.554
+    },
+    {
+     "w": "despierto.",
+     "t0": 1.554,
+     "t1": 1.982
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S012/voz/s02.wav",
+   "dur": 2.0,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los delfines tienen que subir a respirar"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "delfines",
+     "t0": 0.196,
+     "t1": 0.607
+    },
+    {
+     "w": "tienen",
+     "t0": 0.607,
+     "t1": 0.911
+    },
+    {
+     "w": "que",
+     "t0": 0.911,
+     "t1": 1.089
+    },
+    {
+     "w": "subir",
+     "t0": 1.089,
+     "t1": 1.286
+    },
+    {
+     "w": "a",
+     "t0": 1.286,
+     "t1": 1.446
+    },
+    {
+     "w": "respirar.",
+     "t0": 1.446,
+     "t1": 1.893
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S012/voz/s03.wav",
+   "dur": 2.24,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si se durmieran por completo podrian ahogarse"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "se",
+     "t0": 0.161,
+     "t1": 0.286
+    },
+    {
+     "w": "durmieran",
+     "t0": 0.286,
+     "t1": 0.625
+    },
+    {
+     "w": "por",
+     "t0": 0.625,
+     "t1": 0.786
+    },
+    {
+     "w": "completo,",
+     "t0": 0.786,
+     "t1": 1.214
+    },
+    {
+     "w": "podrían",
+     "t0": 1.5,
+     "t1": 1.768
+    },
+    {
+     "w": "ahogarse.",
+     "t0": 1.768,
+     "t1": 2.143
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S012/voz/s04.wav",
+   "dur": 3.0,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "su truco una mitad del cerebro descansa y la otra vigila"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "truco:",
+     "t0": 0.232,
+     "t1": 0.607
+    },
+    {
+     "w": "una",
+     "t0": 0.804,
+     "t1": 0.929
+    },
+    {
+     "w": "mitad",
+     "t0": 0.929,
+     "t1": 1.161
+    },
+    {
+     "w": "del",
+     "t0": 1.161,
+     "t1": 1.357
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.357,
+     "t1": 1.696
+    },
+    {
+     "w": "descansa",
+     "t0": 1.696,
+     "t1": 2.143
+    },
+    {
+     "w": "y",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "la",
+     "t0": 2.232,
+     "t1": 2.321
+    },
+    {
+     "w": "otra",
+     "t0": 2.321,
+     "t1": 2.464
+    },
+    {
+     "w": "vigila.",
+     "t0": 2.464,
+     "t1": 2.893
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S012/voz/s05.wav",
+   "dur": 2.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el ojo de la mitad despierta queda abierto"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "el",
+     "t0": 0.089,
+     "t1": 0.196
+    },
+    {
+     "w": "ojo",
+     "t0": 0.196,
+     "t1": 0.429
+    },
+    {
+     "w": "de",
+     "t0": 0.429,
+     "t1": 0.518
+    },
+    {
+     "w": "la",
+     "t0": 0.518,
+     "t1": 0.589
+    },
+    {
+     "w": "mitad",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "despierta",
+     "t0": 0.768,
+     "t1": 1.411
+    },
+    {
+     "w": "queda",
+     "t0": 1.411,
+     "t1": 1.554
+    },
+    {
+     "w": "abierto.",
+     "t0": 1.554,
+     "t1": 1.982
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S012/voz/s06.wav",
+   "dur": 2.13,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "pero hay un ave que hace algo todavia mas raro"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "hay",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "un",
+     "t0": 0.304,
+     "t1": 0.446
+    },
+    {
+     "w": "ave",
+     "t0": 0.446,
+     "t1": 0.607
+    },
+    {
+     "w": "que",
+     "t0": 0.607,
+     "t1": 0.786
+    },
+    {
+     "w": "hace",
+     "t0": 0.786,
+     "t1": 0.964
+    },
+    {
+     "w": "algo",
+     "t0": 0.964,
+     "t1": 1.214
+    },
+    {
+     "w": "todavía",
+     "t0": 1.214,
+     "t1": 1.518
+    },
+    {
+     "w": "más",
+     "t0": 1.518,
+     "t1": 1.732
+    },
+    {
+     "w": "raro.",
+     "t0": 1.732,
+     "t1": 2.018
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S012/voz/s07.wav",
+   "dur": 2.89,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las fragatas vuelan hasta diez dias seguidos sobre el oceano"
+   },
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "fragatas",
+     "t0": 0.214,
+     "t1": 0.661
+    },
+    {
+     "w": "vuelan",
+     "t0": 0.661,
+     "t1": 1.018
+    },
+    {
+     "w": "hasta",
+     "t0": 1.018,
+     "t1": 1.196
+    },
+    {
+     "w": "diez",
+     "t0": 1.196,
+     "t1": 1.411
+    },
+    {
+     "w": "días",
+     "t0": 1.411,
+     "t1": 1.679
+    },
+    {
+     "w": "seguidos",
+     "t0": 1.679,
+     "t1": 2.143
+    },
+    {
+     "w": "sobre",
+     "t0": 2.143,
+     "t1": 2.321
+    },
+    {
+     "w": "el",
+     "t0": 2.321,
+     "t1": 2.446
+    },
+    {
+     "w": "océano.",
+     "t0": 2.446,
+     "t1": 2.786
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S012/voz/s08.wav",
+   "dur": 2.21,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en vuelo duermen apenas cuarenta y dos minutos por dia"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "vuelo",
+     "t0": 0.179,
+     "t1": 0.464
+    },
+    {
+     "w": "duermen",
+     "t0": 0.464,
+     "t1": 0.768
+    },
+    {
+     "w": "apenas",
+     "t0": 0.768,
+     "t1": 0.893
+    },
+    {
+     "w": "cuarenta",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "y",
+     "t0": 1.036,
+     "t1": 1.179
+    },
+    {
+     "w": "dos",
+     "t0": 1.179,
+     "t1": 1.321
+    },
+    {
+     "w": "minutos",
+     "t0": 1.321,
+     "t1": 1.696
+    },
+    {
+     "w": "por",
+     "t0": 1.696,
+     "t1": 1.929
+    },
+    {
+     "w": "día.",
+     "t0": 1.929,
+     "t1": 2.107
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S012/voz/s09.wav",
+   "dur": 1.82,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en tierra mas de doce horas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "tierra,",
+     "t0": 0.214,
+     "t1": 0.518
+    },
+    {
+     "w": "más",
+     "t0": 0.518,
+     "t1": 0.946
+    },
+    {
+     "w": "de",
+     "t0": 0.946,
+     "t1": 1.161
+    },
+    {
+     "w": "doce",
+     "t0": 1.161,
+     "t1": 1.411
+    },
+    {
+     "w": "horas.",
+     "t0": 1.411,
+     "t1": 1.696
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S012/voz/s10.wav",
+   "dur": 2.87,
+   "voz": "el_milagros",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ni ellos dejan de dormir y si tu lo intentaras"
+   },
+   "palabras": [
+    {
+     "w": "Ni",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "ellos",
+     "t0": 0.232,
+     "t1": 0.446
+    },
+    {
+     "w": "dejan",
+     "t0": 0.446,
+     "t1": 0.768
+    },
+    {
+     "w": "de",
+     "t0": 0.768,
+     "t1": 0.857
+    },
+    {
+     "w": "dormir.",
+     "t0": 0.857,
+     "t1": 1.107
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.107,
+     "t1": 1.804
+    },
+    {
+     "w": "si",
+     "t0": 1.804,
+     "t1": 1.946
+    },
+    {
+     "w": "tú",
+     "t0": 1.946,
+     "t1": 2.107
+    },
+    {
+     "w": "lo",
+     "t0": 2.107,
+     "t1": 2.214
+    },
+    {
+     "w": "intentaras?",
+     "t0": 2.214,
+     "t1": 2.75
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S012/voz/s11.wav",
+   "dur": 2.88,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo que le pasaria a tu cerebro en el video completo del canal"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "que",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "le",
+     "t0": 0.286,
+     "t1": 0.375
+    },
+    {
+     "w": "pasaría",
+     "t0": 0.375,
+     "t1": 0.821
+    },
+    {
+     "w": "a",
+     "t0": 0.821,
+     "t1": 0.911
+    },
+    {
+     "w": "tu",
+     "t0": 0.911,
+     "t1": 1.0
+    },
+    {
+     "w": "cerebro,",
+     "t0": 1.0,
+     "t1": 1.429
+    },
+    {
+     "w": "en",
+     "t0": 1.429,
+     "t1": 1.643
+    },
+    {
+     "w": "el",
+     "t0": 1.643,
+     "t1": 1.732
+    },
+    {
+     "w": "video",
+     "t0": 1.732,
+     "t1": 1.946
+    },
+    {
+     "w": "completo",
+     "t0": 1.946,
+     "t1": 2.321
+    },
+    {
+     "w": "del",
+     "t0": 2.321,
+     "t1": 2.536
+    },
+    {
+     "w": "canal.",
+     "t0": 2.536,
+     "t1": 2.768
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S012/voz/s12.wav",
+   "dur": 2.16,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "podrias dormir con medio cerebro despierto"
+   },
+   "palabras": [
+    {
+     "w": "¿Podrías",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "dormir",
+     "t0": 0.411,
+     "t1": 0.696
+    },
+    {
+     "w": "con",
+     "t0": 0.696,
+     "t1": 0.946
+    },
+    {
+     "w": "medio",
+     "t0": 0.946,
+     "t1": 1.196
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.196,
+     "t1": 1.643
+    },
+    {
+     "w": "despierto?",
+     "t0": 1.643,
+     "t1": 2.054
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-06T11:20:07+0000",
+ "seconds": 727
+}
