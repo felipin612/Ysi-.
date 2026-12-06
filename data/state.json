@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:45:50-03:00",
+ "actualizado": "2026-12-06T15:15:09-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -124,10 +124,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "completado",
-   "tarea": "Vigilancia 05/12 tarde: Actions sin fallos, Buffer sin errores, P011 programado",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-05T15:16:01-03:00",
+   "estado": "trabajando",
+   "tarea": "Reintento P013 (L004) tras GATE FAIL R06",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-06T15:15:09-03:00",
    "errores": [],
    "pendientes": []
   },

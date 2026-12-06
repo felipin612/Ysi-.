@@ -15,7 +15,7 @@
  "escenas": [
   {
    "tipo": "gancho",
-   "narracion": "Unos quinientos soldados contra una de las ciudades más grandes del mundo. ¿Cómo pudo pasar?",
+   "narracion": "Unos quinientos soldados contra una de las mayores ciudades del mundo. ¿Cómo pudo pasar?",
    "texto": "¿Y si *ganaban*?",
    "etiqueta": "1519",
    "pose": "sorpresa",
@@ -12894,7 +12894,7 @@
   },
   {
    "tipo": "pregunta",
-   "narracion": "Volvamos al principio. Unos quinientos soldados contra una de las ciudades más grandes del mundo. Ahora ya sabes que esa no era toda la historia.",
+   "narracion": "Volvamos al principio. Unos quinientos soldados contra una de las mayores ciudades del mundo. Ahora ya sabes que esa no era toda la historia.",
    "texto": "No era *toda la historia*",
    "pose": "sorpresa",
    "iconos": [

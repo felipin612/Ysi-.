@@ -33,3 +33,4 @@
 {"t": "2026-12-06T12:21:34-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L004", "50"]}
 {"t": "2026-12-06T12:23:39-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L004: GATE FAIL", "100", "L004 no pasó el control (ver data/qc/L004.json)"]}
 {"t": "2026-12-06T12:45:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["en_espera", "r008: alternativas a Chatterbox, esperando decisión de Felipe", "0"]}
+{"t": "2026-12-06T15:15:09-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["trabajando", "Reintento P013 (L004) tras GATE FAIL R06", "50"]}
