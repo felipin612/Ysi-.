@@ -1,0 +1,105 @@
+{
+ "pieza": "S013",
+ "variante_elegida": "limite_30dB",
+ "dnsmos_antes": {
+  "SIG": 3.326,
+  "BAK": 3.939,
+  "OVRL": 3.056,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.385,
+   "BAK": 4.154,
+   "OVRL": 3.185,
+   "tramos": 5
+  },
+  "limite_30dB": {
+   "SIG": 3.395,
+   "BAK": 4.139,
+   "OVRL": 3.187,
+   "tramos": 5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.408,
+  "BAK": 4.131,
+  "OVRL": 3.195,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.1,
+  "despues": -7.3,
+  "reduccion_db": 6.2,
+  "cuadros": 371
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.88,
+   "300-1000Hz": 42.81,
+   "1000-3000Hz": 34.21,
+   "3000-6000Hz": 25.68,
+   "6000-10000Hz": 12.68,
+   "10000-16000Hz": 2.47
+  },
+  "despues": {
+   "80-300Hz": 37.69,
+   "300-1000Hz": 42.56,
+   "1000-3000Hz": 33.94,
+   "3000-6000Hz": 25.39,
+   "6000-10000Hz": 12.12,
+   "10000-16000Hz": -2.92
+  },
+  "cambio_db": {
+   "80-300Hz": -0.19,
+   "300-1000Hz": -0.25,
+   "1000-3000Hz": -0.27,
+   "3000-6000Hz": -0.29,
+   "6000-10000Hz": -0.56,
+   "10000-16000Hz": -5.39
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -29.5,
+  "correlacion_con_espectro_de_voz": 0.986
+ },
+ "whisper": {
+  "palabras_antes": 121,
+  "palabras_despues": 121,
+  "diferencia": 0.0,
+  "antes": "¿Por qué tu teclado no está en orden alfabético? En 1868, Christopher Sholes patentó su máquina de escribir. Su primer teclado parecía un piano, con las letras en orden alfabético. Unos años después, las letras aparecieron mezcladas. ¿Por qué? La explicación famosa, separar letras para que las teclas no se trabaran. Pero no cierra, la E y las muy usadas están pegadas. Otra pista viene de un lugar ",
+  "despues": "¿Por qué tu teclado no está en orden alfabético? En 1868, Christopher Sholes patentó su máquina de escribir. Su primer teclado parecía un piano, con las letras en orden alfabético. Unos años después, las letras aparecieron mezcladas. ¿Por qué? La explicación famosa, separar letras para que las teclas no se trabaran. Pero no cierra, la E y las muy usadas están pegadas. Otra pista viene de un lugar "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.7,
+  "final_lufs": -15.0,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 11,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 0.631,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0.0,
+  "whoosh_quitados": true,
+  "whoosh_no_encontrados": [
+   19.667
+  ],
+  "whoosh_restantes_antes": [
+   7.7,
+   14.8
+  ],
+  "whoosh_restantes_despues": [],
+  "whoosh_residuo_max_pct": 0.4
+ },
+ "formato": {
+  "duracion_antes": 45.589,
+  "duracion_despues": 45.589,
+  "cuadros_antes": 1367,
+  "cuadros_despues": 1367,
+  "aac_kbps_antes": 121,
+  "aac_kbps_despues": 186,
+  "video_md5_igual": true
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "pieza": "L003",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.485,
+  "BAK": 3.984,
+  "OVRL": 3.213,
+  "tramos": 72
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.56,
+   "BAK": 4.156,
+   "OVRL": 3.352,
+   "tramos": 72
+  },
+  "limite_30dB": {
+   "SIG": 3.556,
+   "BAK": 4.145,
+   "OVRL": 3.344,
+   "tramos": 72
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.562,
+  "BAK": 4.159,
+  "OVRL": 3.355,
+  "tramos": 72
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.4,
+  "despues": -11.3,
+  "reduccion_db": 6.9,
+  "cuadros": 4752
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.54,
+   "300-1000Hz": 40.7,
+   "1000-3000Hz": 32.64,
+   "3000-6000Hz": 14.17,
+   "6000-10000Hz": 8.01,
+   "10000-16000Hz": 0.13
+  },
+  "despues": {
+   "80-300Hz": 37.32,
+   "300-1000Hz": 40.43,
+   "1000-3000Hz": 32.32,
+   "3000-6000Hz": 13.73,
+   "6000-10000Hz": 7.33,
+   "10000-16000Hz": -3.58
+  },
+  "cambio_db": {
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.27,
+   "1000-3000Hz": -0.32,
+   "3000-6000Hz": -0.44,
+   "6000-10000Hz": -0.68,
+   "10000-16000Hz": -3.71
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -26.9,
+  "correlacion_con_espectro_de_voz": 0.994
+ },
+ "whisper": {
+  "palabras_antes": 2154,
+  "palabras_despues": 2156,
+  "diferencia": 0.0251,
+  "antes": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir, ni una siesta, ni un parpadeo largo. Sólo seguir despierto, a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta, pero ¿y si no pararás? ¿Cuánto aguanta a un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrerlo día por ",
+  "despues": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir, ni una siesta, ni un parpadeo largo. Solo seguir despierto, a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta. Pero ¿y si no pararás? ¿Cuánto aguanta un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrer lo día por d"
+ },
+ "sonoridad": {
+  "original_lufs": -16.9,
+  "original_tp": -3.9,
+  "final_lufs": -16.9,
+  "final_tp": -4.0
+ },
+ "efectos": {
+  "whoosh": 107,
+  "pop": 108,
+  "whoosh_energia_explicada_min": 0.791,
+  "pops_que_bajan_energia_al_restar": 108,
+  "deriva_max_ms": 166.7,
+  "whoosh_quitados": true,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": [
+   16.2,
+   47.6,
+   55.0,
+   121.8,
+   144.9,
+   156.7,
+   183.1,
+   190.3,
+   197.6,
+   242.7,
+   247.2,
+   276.9,
+   312.9,
+   328.7,
+   367.2,
+   379.0,
+   426.7,
+   434.8,
+   455.2,
+   480.9,
+   488.1,
+   493.9,
+   543.1,
+   561.3,
+   576.7,
+   620.1,
+   625.0,
+   639.7,
+   662.5,
+   680.2,
+   685.9,
+   706.6
+  ],
+  "whoosh_restantes_despues": [],
+  "whoosh_residuo_max_pct": 0.7
+ },
+ "formato": {
+  "duracion_antes": 715.093,
+  "duracion_despues": 715.093,
+  "cuadros_antes": 21452,
+  "cuadros_despues": 21452,
+  "aac_kbps_antes": 120,
+  "aac_kbps_despues": 115,
+  "video_md5_igual": true
+ }
+}
