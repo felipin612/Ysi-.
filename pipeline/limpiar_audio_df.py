@@ -12,7 +12,12 @@ Solo cambia la pista de audio. Pasos por video:
  6. Remux: pista de video copiada bit a bit, AAC a igual o mayor tasa que el original.
  7. Verificación: DNSMOS antes/después (SIG = voz, BAK = fondo, OVRL = total), ruido entre palabras,
     cambio de espectro de la voz, transcripción con Whisper antes/después, duración y cuadros iguales.
-Uso: limpiar_audio_df.py <original.mp4> <storyboard.json> <salida.mp4> <informe.json>
+Uso: limpiar_audio_df.py <original.mp4> <storyboard.json> <salida.mp4> <informe.json> [--quitar-whoosh]
+
+--quitar-whoosh (correo de Felipe 06/12 13:36: "elimina los woosh"): el original SÍ tiene whoosh (piezas renderizadas
+antes del 06/12). Se restan y en el paso 4 solo se reponen los pop. Un whoosh que no aparece no frena el proceso (no hay
+nada que quitar ahí) y queda en el informe. Verificación extra: se busca whoosh en TODA la mezcla final
+("whoosh_restantes" = puntos donde el molde del whoosh explica >= 30 % de la energía; debe ser 0).
 """
 import json, subprocess, sys, tempfile, hashlib
 from pathlib import Path
@@ -136,14 +141,49 @@ def palabras_distintas(a, b):
     return round(1 - sm.ratio(), 4), len(na), len(nb)
 
 
-def main(src, sb_path, dst, informe):
+def whoosh_restantes(mezcla, sfx_dir, umbral=0.3):
+    """Busca el molde del whoosh en toda la mezcla (pasos de 10 ms). Devuelve los tiempos (s) donde explica >= umbral."""
+    w = ef.cargar(f"{sfx_dir}/whoosh.wav", 2)[: int(round(14 / ef.FPS * SR))]
+    L = len(w); ww = (w * w).sum() + 1e-20
+    hall = []
+    for a in range(0, len(mezcla) - L, SR // 100):
+        seg = mezcla[a:a + L]; e = (seg * seg).sum()
+        if e < 1e-9:
+            continue
+        g = (seg * w).sum() / ww
+        expl = 1 - ((seg - g * w) ** 2).sum() / e
+        if g > 0 and expl >= umbral:
+            hall.append(round(a / SR, 2))
+    return hall
+
+
+def residuo_whoosh(mezcla, ev, sfx_dir):
+    """En cada whoosh que se quitó, cuánto del molde queda en la mezcla final (ganancia ajustada / ganancia original, %).
+    0 % = no queda nada; la voz o la música de fondo dan unos pocos % de ruido de medida."""
+    w = ef.cargar(f"{sfx_dir}/whoosh.wav", 2)[: int(round(14 / ef.FPS * SR))]
+    L = len(w); ww = (w * w).sum() + 1e-20; peor = 0.0
+    for e in ev:
+        if e["efecto"] != "whoosh" or e.get("no_encontrado"):
+            continue
+        a = e["muestra"]
+        g = max((abs((mezcla[b:b + L] * w).sum() / ww) for b in range(max(0, a - 48), a + 49) if b + L <= len(mezcla)), default=0)
+        peor = max(peor, g / abs(e["ganancia"]))
+    return round(100 * peor, 1)
+
+
+def main(src, sb_path, dst, informe, *opciones):
     src, dst = Path(src), Path(dst)
+    quitar_w = "--quitar-whoosh" in opciones
     sb = json.load(open(sb_path))
     info = probe(src)
     x = ef.cargar(src, 2)
     N = len(x)
-    efectos, ev = ef.estimar(x, sb, ROOT / "render/public/sfx")
+    if quitar_w:
+        efectos, ev, solo_w = ef.estimar(x, sb, ROOT / "render/public/sfx", whoosh=True, tolerante=True)
+    else:
+        efectos, ev, solo_w = ef.estimar(x, sb, ROOT / "render/public/sfx")
     voz = x - efectos
+    repuestos = efectos - solo_w if quitar_w else efectos   # lo que vuelve a la mezcla (sin whoosh si se quitan)
 
     variantes = {}
     for lim in (None, 30):
@@ -159,7 +199,7 @@ def main(src, sb_path, dst, informe):
     elegida = max(ok, key=lambda k: medidas[k]["OVRL"])
     yv = variantes[elegida]
 
-    mezcla = yv + efectos
+    mezcla = yv + repuestos
     tmp = Path(tempfile.mkdtemp())
     sf.write(tmp / "orig.wav", x, SR, subtype="FLOAT")
     sf.write(tmp / "nuevo.wav", mezcla, SR, subtype="FLOAT")
@@ -185,7 +225,7 @@ def main(src, sb_path, dst, informe):
     xf = ef.cargar(dst, 2)[:N]
     if len(xf) < N:
         xf = np.vstack([xf, np.zeros((N - len(xf), 2))])
-    vf = xf - efectos * 10 ** (g / 20)
+    vf = xf - repuestos * 10 ** (g / 20)
     mos_desp = dnsmos(vf.mean(1))
     esp0, X0, vz, f = espectro_voz(ref_mono, ref_mono)
     esp1, X1, _, _ = espectro_voz(vf.mean(1) * 10 ** (-g / 20), ref_mono)
@@ -219,9 +259,14 @@ def main(src, sb_path, dst, informe):
         "whisper": tr,
         "sonoridad": {"original_lufs": round(I0, 2), "original_tp": round(tp0, 2), "final_lufs": round(I2, 2), "final_tp": round(tp2, 2)},
         "efectos": {"whoosh": sum(e["efecto"] == "whoosh" for e in ev), "pop": sum(e["efecto"] == "pop" for e in ev),
-                    "whoosh_energia_explicada_min": min([e["energia_explicada"] for e in ev if e["efecto"] == "whoosh"] or [1]),
+                    "whoosh_energia_explicada_min": min([e["energia_explicada"] for e in ev if e["efecto"] == "whoosh" and not e.get("no_encontrado")] or [1]),
                     "pops_que_bajan_energia_al_restar": sum(e.get("reduccion_db_al_restar", 0) > 0 for e in ev if e["efecto"] == "pop"),
-                    "deriva_max_ms": max([abs(e["desvio_ms"]) for e in ev] or [0])},
+                    "deriva_max_ms": max([abs(e.get("desvio_ms", 0)) for e in ev] or [0]),
+                    "whoosh_quitados": quitar_w,
+                    "whoosh_no_encontrados": [e["t"] for e in ev if e["efecto"] == "whoosh" and e.get("no_encontrado")],
+                    "whoosh_restantes_antes": whoosh_restantes(x, ROOT / "render/public/sfx") if quitar_w else None,
+                    "whoosh_restantes_despues": whoosh_restantes(xf, ROOT / "render/public/sfx") if quitar_w else None,
+                    "whoosh_residuo_max_pct": residuo_whoosh(xf * 10 ** (-g / 20), ev, ROOT / "render/public/sfx") if quitar_w else None},
         "formato": {"duracion_antes": info["dur"], "duracion_despues": info2["dur"], "cuadros_antes": info["frames"],
                     "cuadros_despues": info2["frames"], "aac_kbps_antes": info["a_br"] // 1000, "aac_kbps_despues": info2["a_br"] // 1000,
                     "video_md5_igual": md5_video(src) == md5_video(dst)},
@@ -239,4 +284,4 @@ def main(src, sb_path, dst, informe):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:])

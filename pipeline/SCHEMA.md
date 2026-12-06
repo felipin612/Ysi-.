@@ -19,6 +19,7 @@ Felipe vio en YouTube, Instagram y TikTok que la mayoría se va sin terminar el 
 6. **Cierre en bucle:** el último cuadro/frase conecta con el primero para que el video se repita solo.
 7. **Gancho visual:** primer cuadro completo (portada), personaje con emoción clara, texto ≤ 4–5 palabras enormes, 1 ícono grande; el gancho se mueve desde el cuadro 1 (zoom lento, golpe de zoom a ~1,5 s, íconos que rebotan).
 8. **Seguimiento:** el Analista compara retención por tipo de gancho cuando haya ≥ 5 piezas por tipo y escribe la conclusión en `research/`.
+- **Sin whoosh de transición (orden de Felipe, 06/12/2026 13:36: "el woosh de transición no queda bien, eliminalo"):** el render ya NO pone el whoosh entre escenas (`render/src/Video.jsx`; solo sonaría con `"whoosh": true` en el storyboard, que NO se usa). Quedan el barrido visual, el pop suave de entrada de cada escena y la música. La interrupción de patrón se logra con imagen (escena, zoom, personaje, ícono), no con whoosh.
 - **Dinamismo:** no repetir el mismo tipo de escena seguido; un `personaje`, `dialogo` o `escenario` cada 3–4 escenas; preguntas abiertas que se responden más adelante.
 
 ## media/<ID>/storyboard.json

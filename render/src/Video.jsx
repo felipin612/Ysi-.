@@ -99,7 +99,8 @@ export const Video = ({sb}) => {
       ))}
       {seqs.slice(1).map(({from, i}) => (
         <Sequence key={`w${i}`} from={from - 7} durationInFrames={14}>
-          {sb.sfx !== false && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />}
+          {/* Whoosh de transición: APAGADO por defecto desde el 06/12 (Felipe: "no queda bien, elimina los woosh"). Solo con "whoosh": true. */}
+          {sb.sfx !== false && sb.whoosh === true && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />}
           {(sb.transiciones ?? 'barrido') === 'barrido' && i % 3 === 0 && <Wipe t={t} />}
         </Sequence>
       ))}

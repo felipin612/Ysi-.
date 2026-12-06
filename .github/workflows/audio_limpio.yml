@@ -2,13 +2,17 @@ name: Audio limpio (DeepFilterNet)
 # Pedido de Felipe 05/12 19:16: quitar el zumbido/soplido de las voces de los videos programados.
 # Solo cambia la pista de audio: resta los efectos, limpia la voz con DeepFilterNet3 (libre, costo cero),
 # vuelve a sumar los efectos, iguala sonoridad y copia el video bit a bit. Originales intactos (rama publicar).
-# Resultado: rama audio-limpio, carpeta v2/ (videos, informes, muestras mp3, espectrogramas).
+# Resultado: rama audio-limpio, carpeta v2/ (o v3/ con sin_whoosh: además quita los whoosh, Felipe 06/12 13:36).
 on:
   workflow_dispatch:
     inputs:
       piezas: {description: 'IDs separados por espacio', required: true, default: 'S009 S008 S010 S011 L003'}
+      sin_whoosh: {description: 'Quitar los whoosh de transición (Felipe 06/12 13:36) -> carpeta v3/', type: boolean, default: false}
 concurrency: {group: audio-limpio, cancel-in-progress: false}
 permissions: {contents: write}
+env:
+  V: ${{ inputs.sin_whoosh && 'v3' || 'v2' }}
+  OPC: ${{ inputs.sin_whoosh && '--quitar-whoosh' || '' }}
 jobs:
   limpiar:
     runs-on: ubuntu-latest
@@ -30,18 +34,18 @@ jobs:
       - name: Originales desde la rama publicar
         run: |
           git fetch -q origin publicar audio-limpio
-          mkdir -p orig out/v2
+          mkdir -p orig out/$V
           for id in ${{ inputs.piezas }}; do git show origin/publicar:$id.mp4 > orig/$id.mp4; done
           ls -la orig
       - name: Limpiar y verificar
         run: |
           for id in ${{ inputs.piezas }}; do
             echo "== $id"
-            python pipeline/limpiar_audio_df.py orig/$id.mp4 media/$id/storyboard.json out/v2/${id}_limpio.mp4 out/v2/${id}_informe.json
+            python pipeline/limpiar_audio_df.py orig/$id.mp4 media/$id/storyboard.json out/$V/${id}_limpio.mp4 out/$V/${id}_informe.json $OPC || echo "FALLO $id"
           done
       - name: Guardar en rama audio-limpio
         run: |
           git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
           git worktree add -q ../al origin/audio-limpio
-          mkdir -p ../al/v2 && cp out/v2/* ../al/v2/
-          cd ../al && git add v2 && git commit -qm "Audio limpio v2 (DeepFilterNet3): ${{ inputs.piezas }}" && git push -q origin HEAD:audio-limpio
+          mkdir -p ../al/$V && cp out/$V/* ../al/$V/
+          cd ../al && git add $V && git commit -qm "Audio limpio $V (DeepFilterNet3${{ inputs.sin_whoosh && ', sin whoosh' || '' }}): ${{ inputs.piezas }}" && git push -q origin HEAD:audio-limpio
