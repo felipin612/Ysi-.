@@ -28,7 +28,10 @@ def main():
     reports = [f.stem for f in sorted((d / "reports").glob("*.md"))] if (d / "reports").exists() else []
     qc = {}
     for f in sorted((d / "qc").glob("*.json")) if (d / "qc").exists() else []:
-        last = json.loads(f.read_text())[-1]
+        data = json.loads(f.read_text())
+        if not isinstance(data, list) or not data:
+            continue  # informes de audio (p. ej. L004_audio.json) no son historial de control
+        last = data[-1]
         qc[f.stem] = {"resultado": last["resultado"], "fecha": last["fecha"], "fallas": [r["regla"] for r in last.get("reglas", []) if not r["ok"]]}
     titles = {}
     for m in (ROOT / "media").glob("*/meta.json"):
