@@ -2,35 +2,35 @@
  "pieza": "S008",
  "variante_elegida": "sin_limite",
  "dnsmos_antes": {
-  "SIG": 3.444,
-  "BAK": 3.971,
-  "OVRL": 3.172,
+  "SIG": 3.452,
+  "BAK": 3.986,
+  "OVRL": 3.184,
   "tramos": 4
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.516,
-   "BAK": 4.162,
-   "OVRL": 3.32,
+   "SIG": 3.526,
+   "BAK": 4.164,
+   "OVRL": 3.329,
    "tramos": 4
   },
   "limite_30dB": {
-   "SIG": 3.51,
+   "SIG": 3.515,
    "BAK": 4.149,
-   "OVRL": 3.308,
+   "OVRL": 3.313,
    "tramos": 4
   }
  },
  "dnsmos_final": {
-  "SIG": 3.517,
-  "BAK": 4.135,
-  "OVRL": 3.306,
+  "SIG": 3.53,
+  "BAK": 4.146,
+  "OVRL": 3.324,
   "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
   "antes": -0.7,
-  "despues": -11.4,
-  "reduccion_db": 10.7,
+  "despues": -11.2,
+  "reduccion_db": 10.5,
   "cuadros": 327
  },
  "voz_por_banda_dbfs": {
@@ -43,32 +43,32 @@
    "10000-16000Hz": 3.79
   },
   "despues": {
-   "80-300Hz": 39.34,
+   "80-300Hz": 39.33,
    "300-1000Hz": 42.17,
    "1000-3000Hz": 33.82,
    "3000-6000Hz": 17.13,
-   "6000-10000Hz": 9.01,
-   "10000-16000Hz": -4.36
+   "6000-10000Hz": 9.02,
+   "10000-16000Hz": -4.12
   },
   "cambio_db": {
-   "80-300Hz": -0.2,
+   "80-300Hz": -0.21,
    "300-1000Hz": -0.26,
    "1000-3000Hz": -0.31,
    "3000-6000Hz": -0.47,
-   "6000-10000Hz": -1.31,
-   "10000-16000Hz": -8.15
+   "6000-10000Hz": -1.3,
+   "10000-16000Hz": -7.91
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -27.9,
-  "correlacion_con_espectro_de_voz": 0.976
+  "nivel_relativo_a_voz_db": -27.8,
+  "correlacion_con_espectro_de_voz": 0.975
  },
  "whisper": {
-  "palabras_antes": 102,
+  "palabras_antes": 100,
   "palabras_despues": 99,
-  "diferencia": 0.0647,
-  "antes": "pidió quince veces tocar una serpiente más grande. Se llama C.M. Al final verás por qué es peligroso. Una enfermedad rara destruyó sus dos amigdalas. Sostuvo una serpiente durante más de tres minutos. Su miedo de cero a diez nunca pasó de dos. En una casa embrujada, caminó delante de todo el grupo. Tres meses anotando sus emociones, miedo promedio, cero por cien. Suena a a su palpoder, espera. La ",
-  "despues": "pidió 15 veces tocar una serpiente más grande. Se llama CM, al final verás por qué es peligroso. Una enfermedad rara destruyó sus dos amigdalas. Sostuvo una serpiente durante más de tres minutos. Su miedo de cero a diez nunca pasó de dos. En una casa embrujada, caminó delante de todo el grupo. Tres meses anotando sus emociones, miedo promedio, cero por ciento. Suena a superpoder, espera. La amenaz"
+  "diferencia": 0.0352,
+  "antes": "pidió quince veces tocar una serpiente más grande. Se llama CM, al final verás por qué es peligroso. Una enfermedad rara destruyó sus dos amigdalas. Sostuvo una serpiente durante más de tres minutos. Su miedo de cero a diez nunca pasó de dos. En una casa embrujada, caminó delante de todo el grupo. Tres meses anotando sus emociones, miedo promedio, cero por cien. Suena a super poder, espera. La ame",
+  "despues": "pidió 15 veces tocar una serpiente más grande. Se llama CM, al final verás por qué es peligroso. Una enfermedad rara destruyó sus dos amigdalas. Sostuvo una serpiente durante más de tres minutos. Su miedo, de cero a diez, nunca pasó de dos. En una casa embrujada, caminó delante de todo el grupo. Tres meses anotando sus emociones, miedo promedio, cero por ciento. Suena a superpoder, espera. La amen"
  },
  "sonoridad": {
   "original_lufs": -15.0,
@@ -77,8 +77,11 @@
   "final_tp": -1.4
  },
  "efectos": {
-  "cantidad": 21,
-  "whoosh_desvio_max_ms": 0.0
+  "whoosh": 10,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 0.784,
+  "pops_que_bajan_energia_al_restar": 11,
+  "deriva_max_ms": 0.0
  },
  "formato": {
   "duracion_antes": 35.7,

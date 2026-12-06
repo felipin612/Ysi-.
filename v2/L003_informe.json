@@ -2,73 +2,73 @@
  "pieza": "L003",
  "variante_elegida": "sin_limite",
  "dnsmos_antes": {
-  "SIG": 3.482,
-  "BAK": 3.929,
-  "OVRL": 3.181,
+  "SIG": 3.485,
+  "BAK": 3.984,
+  "OVRL": 3.213,
   "tramos": 72
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.543,
-   "BAK": 4.131,
-   "OVRL": 3.326,
+   "SIG": 3.56,
+   "BAK": 4.156,
+   "OVRL": 3.352,
    "tramos": 72
   },
   "limite_30dB": {
-   "SIG": 3.547,
-   "BAK": 4.121,
-   "OVRL": 3.325,
+   "SIG": 3.556,
+   "BAK": 4.145,
+   "OVRL": 3.344,
    "tramos": 72
   }
  },
  "dnsmos_final": {
-  "SIG": 3.547,
-  "BAK": 4.116,
-  "OVRL": 3.323,
+  "SIG": 3.559,
+  "BAK": 4.126,
+  "OVRL": 3.339,
   "tramos": 72
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -3.9,
-  "despues": -10.5,
-  "reduccion_db": 6.6,
-  "cuadros": 4259
+  "antes": -4.4,
+  "despues": -10.8,
+  "reduccion_db": 6.4,
+  "cuadros": 4752
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 37.53,
-   "300-1000Hz": 40.69,
-   "1000-3000Hz": 32.63,
+   "80-300Hz": 37.54,
+   "300-1000Hz": 40.7,
+   "1000-3000Hz": 32.64,
    "3000-6000Hz": 14.17,
-   "6000-10000Hz": 8.0,
+   "6000-10000Hz": 8.01,
    "10000-16000Hz": 0.13
   },
   "despues": {
    "80-300Hz": 37.32,
-   "300-1000Hz": 40.41,
-   "1000-3000Hz": 32.3,
-   "3000-6000Hz": 13.71,
-   "6000-10000Hz": 7.29,
-   "10000-16000Hz": -3.43
+   "300-1000Hz": 40.43,
+   "1000-3000Hz": 32.31,
+   "3000-6000Hz": 13.73,
+   "6000-10000Hz": 7.32,
+   "10000-16000Hz": -3.58
   },
   "cambio_db": {
-   "80-300Hz": -0.21,
-   "300-1000Hz": -0.28,
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.27,
    "1000-3000Hz": -0.33,
-   "3000-6000Hz": -0.46,
-   "6000-10000Hz": -0.71,
-   "10000-16000Hz": -3.56
+   "3000-6000Hz": -0.44,
+   "6000-10000Hz": -0.69,
+   "10000-16000Hz": -3.71
   }
  },
  "quitado": {
   "nivel_relativo_a_voz_db": -27.0,
-  "correlacion_con_espectro_de_voz": 0.995
+  "correlacion_con_espectro_de_voz": 0.994
  },
  "whisper": {
-  "palabras_antes": 2163,
-  "palabras_despues": 2160,
-  "diferencia": 0.0349,
-  "antes": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir, ni una siesta, ni un parpadeo largo. Solo seguir despierto, a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta. Pero ¿y si no pararás? ¿Cuánto aguanta un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrer lo día por d",
-  "despues": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir. Ni una siesta, ni un parpadeo largo. Solo seguir despierto a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta. Pero, ¿y si no pararás? ¿Cuánto aguanta un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrer lo día por d"
+  "palabras_antes": 2154,
+  "palabras_despues": 2159,
+  "diferencia": 0.0281,
+  "antes": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir, ni una siesta, ni un parpadeo largo. Sólo seguir despierto, a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta, pero ¿y si no pararás? ¿Cuánto aguanta a un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrerlo día por ",
+  "despues": "Y si dejaras de dormir, esto le pasa a tu cerebro. Imagina que esta noche decides no dormir. Ni una siesta, ni un parpadeo largo. Solo seguir despierto, a ver qué pasa. Suena fácil. Mucha gente ya pasó una noche en vela por un examen o una fiesta. Pero ¿y si no pararás? ¿Cuánto aguanta a un ser humano sin dormir? ¿Y qué le pasa hora por hora a su cerebro? En este video, vamos a recorrerlo día por "
  },
  "sonoridad": {
   "original_lufs": -16.9,
@@ -77,8 +77,11 @@
   "final_tp": -4.0
  },
  "efectos": {
-  "cantidad": 215,
-  "whoosh_desvio_max_ms": 58.7
+  "whoosh": 107,
+  "pop": 108,
+  "whoosh_energia_explicada_min": 0.791,
+  "pops_que_bajan_energia_al_restar": 108,
+  "deriva_max_ms": 166.7
  },
  "formato": {
   "duracion_antes": 715.093,
