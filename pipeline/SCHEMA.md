@@ -22,6 +22,19 @@ Felipe vio en YouTube, Instagram y TikTok que la mayoría se va sin terminar el 
 - **Sin whoosh de transición (orden de Felipe, 06/12/2026 13:36: "el woosh de transición no queda bien, eliminalo"):** el render ya NO pone el whoosh entre escenas (`render/src/Video.jsx`; solo sonaría con `"whoosh": true` en el storyboard, que NO se usa). Quedan el barrido visual, el pop suave de entrada de cada escena y la música. La interrupción de patrón se logra con imagen (escena, zoom, personaje, ícono), no con whoosh.
 - **Dinamismo:** no repetir el mismo tipo de escena seguido; un `personaje`, `dialogo` o `escenario` cada 3–4 escenas; preguntas abiertas que se responden más adelante.
 
+## Ilustraciones y stickers temáticos (orden de Felipe, 07/12/2026)
+Felipe: "que los videos no sean solamente imágenes de fondo con narración": dibujos, íconos y stickers que acompañan la voz y dependen del tema (Argentina: mate, termo, yerba, parrilla, bife, chorizo, empanada, alfajor, bandera_arg, mapa_arg, sol_mayo, pelota · economía: billetes, bolsa_dinero, banco, calculadora, alcancia, tarjeta, precio · historia: pergamino, mapa_antiguo, columna, espada, casco, corona, barco, castillo, piramide, canon · ciencia: atomo, molecula, adn, telescopio, microscopio, iman, dinosaurio, bacteria, pildora, termometro, hielo, nube, volcan · curiosidades y animales: pulpo, tiburon, medusa, langosta, almeja, rata_topo, pez, gato, perro, pajaro, flamenco, huella, cama, zzz, cafe, nota_musical, camara, regalo, dado, diamante, zapatilla, avion, pulgar, reloj_arena, vela, exclamacion). Todos sirven también en `iconos`, `objeto` y `objeto_grande`. Código: `render/src/Ilustraciones.jsx`; hoja de muestra: correr el script de la sección siguiente o mirar una hoja de control.
+- **Por escena:** `"stickers": ["mate", {"n": "bife", "en": "asado"}, {"n": "billetes", "t": 1.2, "pos": 1, "anim": "sello"}]`. `en` = el sticker aparece cuando la voz dice esa palabra (tiempos de Whisper); `t` = segundo de la escena; sin nada, se reparten. Entradas que rotan solas: pop, cae, gira, desliza, sello; después flotan y se balancean, y se van al final de la escena.
+- **Automático:** `produce.py` corre `pipeline/ilustraciones.py` antes del render: en las escenas sin `stickers` busca palabras de la narración con dibujo y agrega hasta 2 (1 en Shorts). No repite un dibujo en 4 escenas seguidas ni más de 3 veces por largo (1 por Short); no toca la escena 1 (portada), ni barras/líneas/listas/línea de tiempo/comparación/cita/3D/cierre, ni escenas con 2 o más íconos; nunca 3 escenas seguidas con stickers automáticos. `"stickers": []` apaga una escena; `"ilustraciones": false` apaga el video. Probar sin escribir: `python pipeline/ilustraciones.py media/<ID>/storyboard.json --seco`.
+- **Guionista:** poner a mano `stickers` en las escenas clave (gancho de capítulo, dato fuerte, re-gancho) eligiendo dibujos del tema del video; el automático completa el resto. Ilustración = relación directa con lo que se dice; nada de relleno.
+- **Estética coherente por video:** `estilo_ilustraciones` en el storyboard (si falta, sale del tema): `sticker` (borde blanco, tema flat), `doodle` (contorno de tinta que "tiembla" como dibujo a mano, tema stickman), `brillo` (halo suave, tema noche).
+- **Sin saturar:** máx. 3 por escena en 16:9 y 2 en 9:16, en la franja de arriba (16:9) o en los bordes a media altura (9:16), lejos de subtítulos, tarjetas y personajes; en diálogos, en la esquina opuesta al globo.
+- **Nuevos dibujos:** se agregan en `ILU` (viewBox 0–100, vector plano, contorno #1D1A2B) y, si corresponde, sus palabras en `DICC` de `pipeline/ilustraciones.py`. El Especialista en animación suma dibujos nuevos cada semana para que no se repitan siempre los mismos.
+
+## Shorts de datos curiosos y remisión al largo (orden de Felipe, 07/12/2026)
+- Los Shorts son sobre todo de la serie **datos curiosos** (cualquier tema; H sigue en ~1 de cada 5). Los largos, del tema que elija el Director.
+- Un Short con tema distinto de los largos **no** dice "la historia completa está en YouTube", "video completo en el canal" ni nada parecido (ni en la voz, ni en pantalla, ni en descripción/leyenda). Solo un tráiler con `largo_relacionado` (mismo tema, sale después del estreno) puede remitir al largo. R15 del GATE lo controla.
+
 ## media/<ID>/storyboard.json
 ```json
 {
@@ -48,6 +61,7 @@ ciudad, campo, espacio, interior (u oficina), laboratorio, antiguo, abstracto.
 ## Íconos (`iconos`, `objeto`, `objeto_grande`, `iconos_items`)
 dinero, moneda, bombilla, cerebro, reloj, globo, casa, auto, pan, corazon, rayo, libro, cohete, lupa, grafico, baja, sube, estrella, fuego, gota,
 arbol, telefono, check, cruz, pregunta, alerta, escudo, llave, trofeo, ojo, planeta, luna, sol, personas, balanza, bandera, calendario, fabrica, ciencia.
+Más todas las ilustraciones temáticas de la sección "Ilustraciones y stickers temáticos" (07/12).
 `modo_iconos`: flotar (por defecto), lluvia, fila.
 
 ## Tipos de escena
@@ -70,6 +84,8 @@ arbol, telefono, check, cruz, pregunta, alerta, escudo, llave, trofeo, ojo, plan
 | planeta | texto?, color?, luna? |
 | cierre | texto? |
 | escena3d | texto? (cartel arriba), fondo3d? (preset; si falta, sale del `escenario`). Solo el clip 3D de Blender, sin tarjetas |
+
+Cualquier escena acepta además `stickers` (ver "Ilustraciones y stickers temáticos").
 
 ## Escenas 3D con Blender (orden de Felipe, 05/12/2026: Blender como herramienta principal)
 - Cualquier escena puede llevar `"fondo3d": "<preset>"`: en vez del fondo plano, `produce.py` renderiza con Blender (`pipeline/blender3d.py`) un clip 3D de la duración de la escena, con los colores del `tema`, y Remotion dibuja encima lo de siempre (textos, stickman, íconos, subtítulos). `"fondo3d": "auto"` toma el preset del `escenario`.

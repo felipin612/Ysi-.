@@ -1,0 +1,11 @@
+{
+ "id": "P015",
+ "piezas": [
+  "L005"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-07T09:05:00-03:00",
+ "creado_por": "director",
+ "nota": "Largo del viernes 11/12 18:00 (pedido >= 48 h antes, orden de Felipe 07/12: 'empezá con los largos'): L005 ¿Y si pudieras vivir 500 años? (I003, cat. A, tema stickman; L004 fue flat y cat. E). 110 escenas, ~2.190 palabras (objetivo ~11–12 min), 10 escenas 3D. Primera pieza con las ilustraciones/stickers temáticos nuevos (orden de Felipe 07/12): estilo doodle, stickers propios en escenas clave + automáticos de pipeline/ilustraciones.py. Voz Nahuel + el_mirta, el_juanchi, el_santo, el_milagros, el_carlos. Sin whoosh."
+}

@@ -243,6 +243,10 @@ def producir_pieza(pieza):
     if sb.get("musica_auto", True) and not sb.get("musica"):
         sb["musica"] = "musica/pad_ambar.wav"
         sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
+    # Ilustraciones/stickers temáticos que acompañan la narración (orden de Felipe 07/12). Nunca frena la pieza.
+    r_ilu = run(sys.executable, "pipeline/ilustraciones.py", str(sbp.relative_to(ROOT)), check=False)
+    if r_ilu.returncode != 0:
+        state("event", "aviso", "animacion", f"{pieza}: no se pudieron asignar ilustraciones automáticas", "Sale sin stickers automáticos; revisar pipeline/ilustraciones.py")
     fondos_3d(pieza, sbp)
     sb = json.loads(sbp.read_text())
     state("set", "editor", "trabajando", f"Render {pieza} ({sb['duracion_total']:.0f}s)", 40)

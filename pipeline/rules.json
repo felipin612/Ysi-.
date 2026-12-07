@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
  "reglas": [
   {
@@ -71,6 +71,11 @@
    "id": "R14",
    "auto": false,
    "texto": "Etiqueta de contenido sintético/alterado activada cuando corresponda (voz sintética). Confirma: Responsable de YouTube."
+  },
+  {
+   "id": "R15",
+   "auto": true,
+   "texto": "Remisión al largo (orden de Felipe 07/12): un Short/Reel/TikTok sin 'largo_relacionado' (tema distinto de los largos, p. ej. la serie de datos curiosos) no puede decir en la narración, los textos en pantalla, la descripción ni la leyenda que 'la historia completa' o 'el video completo' está en YouTube o en el canal. Regla agregada por orden del dueño (más estricta), no para que pase un video."
   }
  ]
 }

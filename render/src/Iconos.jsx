@@ -1,3 +1,4 @@
+import {ILU} from './Ilustraciones.jsx';
 import React from 'react';
 import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 
@@ -43,10 +44,11 @@ const I = {
   fabrica: () => (<g><path d="M10 88 V46 L30 58 V46 L50 58 V46 L70 58 V22 H84 V88 Z" fill="#9AA3B5" /><rect x="22" y="68" width="12" height="10" fill="#FFD23F" /><rect x="44" y="68" width="12" height="10" fill="#FFD23F" /><rect x="66" y="68" width="12" height="10" fill="#FFD23F" /></g>),
   ciencia: () => (<g><path d="M40 10 H60 M44 10 V40 L18 84 Q16 90 22 90 H78 Q84 90 82 84 L56 40 V10" fill="#CDEBFF" stroke="#1D1A2B" strokeWidth="4" strokeLinejoin="round" /><path d="M26 72 H74 L80 86 H20 Z" fill="#38D39F" /><circle cx="44" cy="62" r="4" fill="#38D39F" /><circle cx="56" cy="54" r="3" fill="#38D39F" /></g>),
 };
-export const ICONOS = Object.keys(I);
+export const ICONOS = [...Object.keys(I), ...Object.keys(ILU)];
+export const iconoBase = (n) => I[n];
 
 export const Icono = ({nombre, size = 120, style}) => {
-  const C = I[nombre] || I.pregunta;
+  const C = I[nombre] || ILU[nombre] || I.pregunta;
   return <svg width={size} height={size} viewBox="0 0 100 100" style={{overflow: 'visible', ...style}}><C /></svg>;
 };
 

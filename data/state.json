@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:35:51-03:00",
+ "actualizado": "2026-12-07T09:05:33-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -27,17 +27,17 @@
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S014 (pulpo, 11 escenas) y S015 (tráiler L004, 11 escenas) con 3 ganchos en meta",
+   "tarea": "Guion L005 ¿Y si pudieras vivir 500 años? (110 escenas)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T07:52:10-03:00",
+   "ultima_actividad": "2026-12-07T09:05:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S014: Smithsonian, Live Science, Scientific American, IPM; S015: datos de L004 (PBS, Britannica, Restall, Carballo)",
+   "tarea": "Datos de L005 verificados (25 fuentes abiertas)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T07:52:10-03:00",
+   "ultima_actividad": "2026-12-07T09:05:33-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S015: 2 escenas 3D con Blender (7s)",
+   "tarea": "Ilustraciones y stickers temáticos: 68 dibujos + asignación automática",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T08:32:17-03:00",
+   "ultima_actividad": "2026-12-07T09:05:33-03:00",
    "errores": [],
    "pendientes": []
   },

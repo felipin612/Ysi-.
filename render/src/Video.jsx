@@ -3,6 +3,11 @@ import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, 
 import {SCENES, ESCENARIO_DEF} from './Scenes.jsx';
 import {Fondo} from './Fondos.jsx';
 import {THEMES, FONT} from './themes.js';
+import {CapaStickers} from './Ilustraciones.jsx';
+import {iconoBase} from './Iconos.jsx';
+
+// Estilo de las ilustraciones según el tema del video (coherencia visual, orden de Felipe 07/12): se puede fijar con sb.estilo_ilustraciones.
+const ESTILO_ILU = {flat: 'sticker', stickman: 'doodle', noche: 'brillo'};
 
 const FPS = 30;
 export const sceneFrames = (s) => Math.max(15, Math.round((s.dur || 4) * FPS));
@@ -94,6 +99,7 @@ export const Video = ({sb}) => {
       {seqs.map(({s, from, d, i}) => (
         <Sequence key={`a${i}`} from={from} durationInFrames={d}>
           {s.audio && <Sequence from={lead}><Audio src={staticFile(s.audio)} /></Sequence>}
+          {sb.ilustraciones !== false && <CapaStickers s={s} i={i} lead={lead} d={d} estilo={sb.estilo_ilustraciones || ESTILO_ILU[sb.tema] || 'sticker'} resolver={iconoBase} />}
           {sb.subtitulos !== false && <Captions s={s} t={t} frames={d} lead={lead} />}
         </Sequence>
       ))}

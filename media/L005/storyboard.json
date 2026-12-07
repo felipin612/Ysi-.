@@ -1,0 +1,1396 @@
+{
+ "id": "L005",
+ "formato": "16:9",
+ "tema": "stickman",
+ "escenario": "abstracto",
+ "categoria": "A",
+ "idea": "I003",
+ "verificado": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-07",
+  "notas": "Fuentes abiertas el 07/12 (WebFetch): Guinness (Calment 122 años y 164 días, 1875–1997, Arles; Ming 507 años, Bangor, corregida de 405–410 en 2013, extraída en 2006 al norte de Islandia); ONU WPP 2024 Summary of Results (esperanza de vida 73,3 años en 2024; 8.200 M de personas); Banco Mundial vía FRED (Argentina 77,4 en 2023 y 77,5 en 2024); Our World in Data (32 años en 1900, 73 en 2023); VIMS sobre Nielsen et al. Science 2016 (392 ± 120 años, ~5 m, madurez de hembras 156 ± 22 años → dicho 'unos 150 o más'); USDA Methuselah (más de 4.789 años, muestras de 1957); Britannica Immortal jellyfish (vuelve a pólipo; solo si no es comida ni muere de enfermedad); Smithsonian (langostas: 10–15 % mueren al mudar, cifra de Carl Wilson, Maine); ASU Embryo Project (Hayflick 1964, 40–60 divisiones); NHGRI (telómeros se acortan en cada división); Uri Alon, Weizmann (Gompertz: el riesgo se duplica cada ~8 años en adultos); OMS Dementia (57 M en 2021, casi 10 M casos nuevos/año); BrightFocus citando a los CDC (alzhéimer se duplica cada 5 años después de los 65); Education Week 1990 (Franklin: 1.000 libras a cada ciudad, Boston ~US$ 4,5 M y Filadelfia ~US$ 520.000 en 1990); StatisticsTimes con datos ONU WPP 2024 y Our World in Data (~132 M nacimientos y ~62 M muertes en 2024); Britannica (Lipperhey 1608, patente rechazada; Watt 1769; Wright 17/12/1903, primer vuelo 120 pies = 36,6 m); NASA (Eagle 20/07/1969); Cleveland Clinic (~100.000 latidos por día, más de 2.600 millones en una vida); NINDS (un tercio del tiempo durmiendo); eLife 2018 Ruby, Smith y Buffenstein (más de 30 años, el riesgo de morir no aumenta con la edad, 'non-aging mammal') y GeroScience 2024 (récord publicado previo 37 años; uno del laboratorio llegó a 40). Cálculos propios: 1.000 × 1,05^100 = 131.501; 1.000 × 1,05^500 = 39,3 billones (millones de millones); 132 M × 10 años = 1.320 M; 500/3 ≈ 165 años durmiendo; 500 − 65 = 435. Los capítulos 4 a 6 son especulación y se dice en voz y en pantalla."
+ },
+ "emocion": 0.55,
+ "estilo_ilustraciones": "doodle",
+ "escenas": [
+  {
+   "texto": "¿*500* años?",
+   "etiqueta": "¿Y si...?",
+   "pose": "sorpresa",
+   "objeto": "reloj",
+   "iconos": [
+    "tiburon",
+    "reloj_arena"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "reloj",
+   "tipo": "gancho",
+   "narracion": "Hay un tiburón que podría tener unos cuatrocientos años. ¿Y si tú vivieras quinientos?"
+  },
+  {
+   "pose": "camina",
+   "texto": "Recién *empezando*",
+   "iconos": [
+    "vela",
+    "estrella"
+   ],
+   "escenario": "ciudad",
+   "tipo": "escenario",
+   "narracion": "Imagina cumplir cien años y estar recién empezando. Tener por delante otros cuatro siglos de vida, con el cuerpo de un joven."
+  },
+  {
+   "texto": "¿Qué *cambiaría*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Suena perfecto. Pero ¿qué le pasaría a tu dinero, a tu cerebro, a tu familia y al mundo entero?"
+  },
+  {
+   "texto": "¿Y si vivieras *500 años*?",
+   "sub": "ciencia real + imaginación",
+   "iconos": [
+    "reloj_arena",
+    "cerebro"
+   ],
+   "tipo": "titulo",
+   "narracion": "Hoy lo pensamos en serio: ¿y si pudieras vivir quinientos años?"
+  },
+  {
+   "lineas": [
+    "Al final:",
+    "el animal que *no envejece*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "final"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Y al final te cuento qué animal, según la ciencia, no envejece como nosotros. Spoiler: no es la tortuga."
+  },
+  {
+   "titulo": "En este video",
+   "items": [
+    "Una vida hoy",
+    "Por qué envejecemos",
+    "Los que ya lo logran",
+    "Dinero, mente y mundo"
+   ],
+   "iconos_items": [
+    "reloj",
+    "adn",
+    "tiburon",
+    "personas"
+   ],
+   "tipo": "lista",
+   "narracion": "Vamos por partes: cuánto dura hoy una vida, por qué envejecemos, quién ya lo logra, y qué pasaría con tu dinero, tu mente y el mundo."
+  },
+  {
+   "texto": "1 · Una vida *hoy*",
+   "iconos": [
+    "reloj",
+    "corazon"
+   ],
+   "fondo3d": "planeta",
+   "tipo": "titulo",
+   "narracion": "Capítulo uno. Cuánto dura una vida hoy."
+  },
+  {
+   "valor": 73.3,
+   "decimales": 1,
+   "sufijo": " años",
+   "etiqueta": "esperanza de vida mundial al nacer (2024)",
+   "fuente": "ONU, World Population Prospects 2024: Summary of Results",
+   "iconos": [
+    "personas"
+   ],
+   "tipo": "numero",
+   "narracion": "Hoy, una persona en el mundo vive en promedio setenta y tres años. Es la esperanza de vida al nacer que calculó la ONU para dos mil veinticuatro."
+  },
+  {
+   "lineas": [
+    "Argentina: *~77 años*",
+    "Banco Mundial, 2023–2024"
+   ],
+   "fuente": "Banco Mundial (SP.DYN.LE00.IN) vía FRED: esperanza de vida en Argentina",
+   "pose": "explica",
+   "objeto": "bandera_arg",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "En Argentina es un poco más: alrededor de setenta y siete años, según el Banco Mundial."
+  },
+  {
+   "texto": "¿Y en *1900*?",
+   "pose": "piensa",
+   "iconos": [
+    "calendario"
+   ],
+   "escenario": "antiguo",
+   "tipo": "pregunta",
+   "narracion": "¿Y hace un siglo? La diferencia es enorme."
+  },
+  {
+   "titulo": "Esperanza de vida mundial al nacer",
+   "datos": [
+    {
+     "nombre": "1900",
+     "valor": 32,
+     "etiqueta_valor": "32 años"
+    },
+    {
+     "nombre": "2023",
+     "valor": 73,
+     "etiqueta_valor": "73 años"
+    }
+   ],
+   "fuente": "Our World in Data: Life expectancy (Riley 2005; ONU WPP 2024)",
+   "tipo": "barras",
+   "narracion": "En mil novecientos, el promedio mundial era de apenas treinta y dos años. En poco más de un siglo, la esperanza de vida se duplicó."
+  },
+  {
+   "lineas": [
+    "Promedio bajo ≠",
+    "todos morían *a los 30*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Ojo: ese promedio bajo no quiere decir que todos murieran a los treinta. Pesaban muchísimo las muertes de bebés y de niños."
+  },
+  {
+   "valor": 122,
+   "sufijo": " años",
+   "etiqueta": "y 164 días: Jeanne Calment (1875–1997)",
+   "fuente": "Guinness World Records: Oldest person ever",
+   "iconos": [
+    "trofeo"
+   ],
+   "tipo": "numero",
+   "narracion": "Y el récord humano comprobado lo tiene una francesa, Jeanne Calment: vivió ciento veintidós años y ciento sesenta y cuatro días."
+  },
+  {
+   "lineas": [
+    "*1875 – 1997*",
+    "Arles, Francia"
+   ],
+   "fuente": "Guinness World Records: Oldest person ever",
+   "pose": "explica",
+   "objeto": "calendario",
+   "escenario": "antiguo",
+   "tipo": "texto",
+   "narracion": "Nació en mil ochocientos setenta y cinco y murió en mil novecientos noventa y siete, en Arles, Francia. Nadie con récord comprobado vivió más."
+  },
+  {
+   "texto": "*4 veces* el récord",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj_arena"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Ahora pensemos en quinientos años. Son cuatro veces el récord. Casi siete vidas promedio, una detrás de otra."
+  },
+  {
+   "lineas": [
+    "~*100.000* latidos",
+    "por día"
+   ],
+   "fuente": "Cleveland Clinic: Facts about the heart",
+   "pose": "sostiene",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Pongámoslo en cosas cotidianas. Tu corazón late unas cien mil veces por día."
+  },
+  {
+   "lineas": [
+    "Una vida: *+2.600 millones*",
+    "de latidos"
+   ],
+   "fuente": "Cleveland Clinic: Facts about the heart",
+   "pose": "explica",
+   "objeto": "corazon",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "En una vida normal suma más de dos mil seiscientos millones de latidos. En quinientos años, tu corazón tendría que hacer muchas veces ese trabajo."
+  },
+  {
+   "pose": "feliz",
+   "globo": "¿*165* años dormido?",
+   "objeto": "cama",
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "interior",
+   "fuente": "NINDS (NIH): Brain Basics: Understanding Sleep (un tercio del tiempo; cuenta propia)",
+   "tipo": "personaje",
+   "narracion": "Y pasamos alrededor de un tercio de la vida durmiendo. De quinientos años, cerca de ciento sesenta y cinco serían de cama."
+  },
+  {
+   "lineas": [
+    "El primer *problema*"
+   ],
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Pero hay un problema antes de todo eso. Para llegar a quinientos, primero habría que resolver por qué envejecemos."
+  },
+  {
+   "texto": "2 · Por qué *envejecemos*",
+   "iconos": [
+    "adn",
+    "reloj_arena"
+   ],
+   "fondo3d": "cerebro",
+   "tipo": "titulo",
+   "narracion": "Capítulo dos. Por qué envejecemos."
+  },
+  {
+   "lineas": [
+    "Células que se *dividen*"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "células"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Tu cuerpo se renueva todo el tiempo: las células se dividen para reemplazar a las que se gastan."
+  },
+  {
+   "lineas": [
+    "1964: Leonard *Hayflick*",
+    "las divisiones no son infinitas"
+   ],
+   "fuente": "Arizona State University, Embryo Project: Hayflick (1964)",
+   "pose": "señala",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "En mil novecientos sesenta y cuatro, el biólogo Leonard Hayflick descubrió algo inquietante: esas divisiones no son infinitas."
+  },
+  {
+   "valor": 50,
+   "prefijo": "~",
+   "sufijo": " divisiones",
+   "etiqueta": "entre 40 y 60 (límite de Hayflick)",
+   "fuente": "Arizona State University, Embryo Project: Hayflick (1964)",
+   "iconos": [
+    "microscopio"
+   ],
+   "tipo": "numero",
+   "narracion": "Las células humanas normales que estudió dejaban de dividirse después de unas cuarenta a sesenta veces. Hoy se lo conoce como límite de Hayflick."
+  },
+  {
+   "lineas": [
+    "*Telómeros*",
+    "la punta del cordón"
+   ],
+   "fuente": "NHGRI (NIH): Telomere",
+   "pose": "sostiene",
+   "objeto": "adn",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "zapatilla",
+     "en": "cordón"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Una de las razones está en las puntas de los cromosomas. Se llaman telómeros, y funcionan como el plástico de la punta de un cordón."
+  },
+  {
+   "lineas": [
+    "Cada división:",
+    "telómeros *más cortos*"
+   ],
+   "fuente": "NHGRI (NIH): Telomere",
+   "pose": "explica",
+   "objeto": "baja",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Cada vez que una célula se divide, los telómeros se acortan un poco. Cuando ya están muy cortos, la célula deja de dividirse."
+  },
+  {
+   "pose": "piensa",
+   "globo": "Un reloj *adentro*",
+   "objeto": "reloj_arena",
+   "escenario": "laboratorio",
+   "tipo": "personaje",
+   "narracion": "Es como un reloj de arena escondido en cada célula. Y no es la única causa: el envejecimiento tiene muchas piezas que todavía se estudian."
+  },
+  {
+   "texto": "La ley de *Gompertz*",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Ahora, el dato que más asusta sobre envejecer. Tiene nombre propio."
+  },
+  {
+   "lineas": [
+    "El riesgo de morir",
+    "se *duplica* cada ~8 años"
+   ],
+   "fuente": "Uri Alon, Weizmann Institute: Universal patterns of aging (ley de Gompertz)",
+   "pose": "explica",
+   "objeto": "sube",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "La ley de Gompertz dice que, de adulto, tu riesgo de morir se duplica aproximadamente cada ocho años."
+  },
+  {
+   "titulo": "Riesgo relativo (ejemplo ilustrativo)",
+   "datos": [
+    {
+     "nombre": "30",
+     "valor": 1,
+     "etiqueta_valor": "x1"
+    },
+    {
+     "nombre": "38",
+     "valor": 2,
+     "etiqueta_valor": "x2"
+    },
+    {
+     "nombre": "46",
+     "valor": 4,
+     "etiqueta_valor": "x4"
+    },
+    {
+     "nombre": "54",
+     "valor": 8,
+     "etiqueta_valor": "x8"
+    }
+   ],
+   "fuente": "Ejemplo ilustrativo con la ley de Gompertz (duplica cada ~8 años): Uri Alon, Weizmann Institute: Universal patterns of aging (ley de Gompertz)",
+   "tipo": "barras",
+   "narracion": "Un ejemplo: si a los treinta tu riesgo vale uno, a los treinta y ocho vale dos, a los cuarenta y seis, cuatro. Y a los cincuenta y cuatro, ocho."
+  },
+  {
+   "lineas": [
+    "La clave: *dejar de envejecer*"
+   ],
+   "pose": "señala",
+   "objeto": "reloj_arena",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Con esa curva, es casi imposible llegar a quinientos. Por eso la verdadera pregunta no es vivir más años. Es dejar de envejecer."
+  },
+  {
+   "texto": "¿Alguien lo *logró*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "huella"
+   ],
+   "escenario": "campo",
+   "tipo": "pregunta",
+   "narracion": "¿Y existe algún ser vivo que lo haya logrado? Ahí la naturaleza nos tiene preparadas varias sorpresas."
+  },
+  {
+   "texto": "3 · Los que *ya lo logran*",
+   "iconos": [
+    "tiburon",
+    "arbol"
+   ],
+   "fondo3d": "planeta",
+   "tipo": "titulo",
+   "narracion": "Capítulo tres. Los que ya lo logran."
+  },
+  {
+   "pose": "camina",
+   "texto": "Tiburón de *Groenlandia*",
+   "iconos": [
+    "tiburon",
+    "hielo"
+   ],
+   "escenario": "campo",
+   "fuente": "VIMS (sobre Nielsen et al., Science 2016): Old and cold",
+   "tipo": "escenario",
+   "narracion": "Empecemos por el tiburón del principio. Vive en las aguas heladas del Ártico y del Atlántico Norte: el tiburón de Groenlandia."
+  },
+  {
+   "valor": 392,
+   "sufijo": " años",
+   "etiqueta": "edad estimada (± 120 años)",
+   "fuente": "VIMS (sobre Nielsen et al., Science 2016): Old and cold",
+   "iconos": [
+    "tiburon"
+   ],
+   "tipo": "numero",
+   "narracion": "En dos mil dieciséis, un equipo estimó la edad del ejemplar más grande que estudiaron: unos trescientos noventa y dos años, con un margen de ciento veinte."
+  },
+  {
+   "lineas": [
+    "~*5 metros*",
+    "nacido hace siglos"
+   ],
+   "fuente": "VIMS (sobre Nielsen et al., Science 2016): Old and cold (cuenta propia sobre 392 ± 120 años)",
+   "pose": "explica",
+   "objeto": "tiburon",
+   "escenario": "campo",
+   "tipo": "texto",
+   "narracion": "Midió unos cinco metros. Con ese margen, podría haber nacido en algún momento entre los siglos dieciséis y dieciocho."
+  },
+  {
+   "lineas": [
+    "Madurez: *~150 años*",
+    "o más"
+   ],
+   "fuente": "VIMS (sobre Nielsen et al., Science 2016): Old and cold (156 ± 22 años)",
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "escenario": "campo",
+   "tipo": "texto",
+   "narracion": "Y algo que da escalofríos: las hembras recién tendrían crías cuando pasan los ciento cincuenta años, más o menos."
+  },
+  {
+   "a": {
+    "pose": "explica",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 4
+   },
+   "habla": "b",
+   "globo": "¿*150* años para crecer?",
+   "voz": "el_mirta",
+   "escenario": "interior",
+   "tipo": "dialogo",
+   "narracion": "Imagina tener que esperar ciento cincuenta años para ser adulto. Ni siquiera Jeanne Calment llegaba a la mitad de la adolescencia de un tiburón."
+  },
+  {
+   "lineas": [
+    "La almeja *Ming*",
+    "Islandia, 2006"
+   ],
+   "fuente": "Guinness World Records: Oldest animal ever (Bangor University, 2013)",
+   "pose": "sostiene",
+   "objeto": "almeja",
+   "escenario": "campo",
+   "tipo": "texto",
+   "narracion": "Otro récord: una almeja sacada del fondo del mar al norte de Islandia en dos mil seis. La llamaron Ming."
+  },
+  {
+   "valor": 507,
+   "sufijo": " años",
+   "etiqueta": "almeja Ming: el animal más longevo comprobado",
+   "fuente": "Guinness World Records: Oldest animal ever (Bangor University, 2013)",
+   "iconos": [
+    "almeja",
+    "trofeo"
+   ],
+   "tipo": "numero",
+   "narracion": "Investigadores de la Universidad de Bangor contaron sus anillos de crecimiento, como los de un árbol. Resultado: quinientos siete años."
+  },
+  {
+   "lineas": [
+    "*405* → *507* años",
+    "corrección de 2013"
+   ],
+   "fuente": "Guinness World Records: Oldest animal ever (Bangor University, 2013)",
+   "pose": "señala",
+   "objeto": "almeja",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Primero habían calculado unos cuatrocientos cinco. En dos mil trece corrigieron la cifra. Ming ya había superado la meta de este video."
+  },
+  {
+   "pose": "camina",
+   "texto": "El pino *Matusalén*",
+   "iconos": [
+    "arbol"
+   ],
+   "escenario": "campo",
+   "fuente": "USDA: Methuselah (muestras de 1957)",
+   "tipo": "escenario",
+   "narracion": "Y si salimos del mundo animal, los números explotan. En las montañas de California hay un pino llamado Matusalén."
+  },
+  {
+   "valor": 4789,
+   "prefijo": "+",
+   "sufijo": " años",
+   "etiqueta": "pino Matusalén (medido en 1957)",
+   "fuente": "USDA: Methuselah (muestras de 1957)",
+   "iconos": [
+    "arbol",
+    "reloj_arena"
+   ],
+   "tipo": "numero",
+   "narracion": "Con muestras tomadas en mil novecientos cincuenta y siete, se calculó que tenía más de cuatro mil setecientos ochenta y nueve años."
+  },
+  {
+   "lineas": [
+    "Vivo desde la época",
+    "de las *pirámides*"
+   ],
+   "fuente": "USDA: Methuselah (muestras de 1957) (más de 4.789 años en 1957)",
+   "pose": "sorpresa",
+   "objeto": "piramide",
+   "escenario": "antiguo",
+   "tipo": "texto",
+   "narracion": "Ya estaba vivo cuando se construían las pirámides de Egipto. Y sigue en pie."
+  },
+  {
+   "texto": "¿La medusa *inmortal*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "medusa"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Pero hay un animal que parece haber hecho trampa. Lo llaman la medusa inmortal."
+  },
+  {
+   "lineas": [
+    "Turritopsis *dohrnii*",
+    "vuelve a ser pólipo"
+   ],
+   "fuente": "Britannica: Immortal jellyfish",
+   "pose": "explica",
+   "objeto": "medusa",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Se llama Turritopsis dohrnii. Cuando envejece o sufre un golpe fuerte, puede volver a una etapa anterior de su vida: el pólipo."
+  },
+  {
+   "pose": "feliz",
+   "globo": "¡Volver a *empezar*!",
+   "objeto": "medusa",
+   "iconos": [
+    "estrella"
+   ],
+   "escenario": "campo",
+   "fuente": "Britannica: Immortal jellyfish",
+   "tipo": "personaje",
+   "narracion": "Es como si una mariposa pudiera volver a ser oruga y empezar de nuevo. Y ese ciclo puede repetirse una y otra vez."
+  },
+  {
+   "lineas": [
+    "Inmortal ≠",
+    "*indestructible*"
+   ],
+   "fuente": "Britannica: Immortal jellyfish",
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Pero tiene letra chica: solo si nadie se la come y no la mata una enfermedad. Inmortal no significa indestructible."
+  },
+  {
+   "lineas": [
+    "Mito: la langosta *inmortal*"
+   ],
+   "fuente": "Smithsonian Magazine: Lobsters Aren't Actually Immortal",
+   "pose": "piensa",
+   "objeto": "langosta",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "cruz",
+     "en": "mito"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Y un mito que circula mucho: la langosta inmortal. No lo es. Cada muda le exige más energía que la anterior."
+  },
+  {
+   "valor": 15,
+   "prefijo": "10–",
+   "sufijo": " %",
+   "etiqueta": "de las langostas muere al mudar cada año",
+   "fuente": "Smithsonian Magazine: Lobsters Aren't Actually Immortal",
+   "iconos": [
+    "langosta"
+   ],
+   "tipo": "numero",
+   "narracion": "Según un biólogo de Maine, entre el diez y el quince por ciento de las langostas muere cada año al mudar el caparazón."
+  },
+  {
+   "lineas": [
+    "Larga vida: sí",
+    "Eterna: *no*"
+   ],
+   "fuente": "Smithsonian Magazine: Lobsters Aren't Actually Immortal",
+   "pose": "triste",
+   "objeto": "langosta",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Las más viejas se quedan sin energía para mudar, y su caparazón gastado se llena de infecciones. Larga vida, sí. Eterna, no."
+  },
+  {
+   "lineas": [
+    "Supongamos que *se puede*"
+   ],
+   "pose": "señala",
+   "objeto": "bombilla",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "Entonces, la naturaleza ya demostró que se puede vivir siglos. Supongamos que la ciencia lo consigue para nosotros. ¿Qué pasa después?"
+  },
+  {
+   "texto": "4 · Tu *dinero*",
+   "sub": "especulación con cuentas reales",
+   "iconos": [
+    "billetes",
+    "alcancia"
+   ],
+   "fondo3d": "dinero",
+   "tipo": "titulo",
+   "narracion": "Capítulo cuatro. Tu dinero. Desde acá, imaginamos: nadie vivió quinientos años para contarlo."
+  },
+  {
+   "lineas": [
+    "*1.000* dólares",
+    "al 5 % anual"
+   ],
+   "fuente": "Ejemplo ilustrativo (cálculo propio)",
+   "pose": "sostiene",
+   "objeto": "dinero",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "alcancia",
+     "en": "guardas"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Empecemos con una cuenta simple. Guardas mil dólares y ganan un cinco por ciento de interés por año, y nunca los tocas."
+  },
+  {
+   "valor": 131501,
+   "prefijo": "US$ ",
+   "etiqueta": "en 100 años (ejemplo, 5 % compuesto)",
+   "fuente": "Cálculo propio: 1.000 × 1,05^100",
+   "iconos": [
+    "sube"
+   ],
+   "tipo": "numero",
+   "narracion": "Como el interés se suma cada año sobre lo anterior, en cien años tendrías unos ciento treinta y un mil dólares."
+  },
+  {
+   "valor": 39.3,
+   "decimales": 1,
+   "prefijo": "US$ ",
+   "sufijo": " billones",
+   "etiqueta": "en 500 años (39,3 millones de millones)",
+   "fuente": "Cálculo propio: 1.000 × 1,05^500",
+   "iconos": [
+    "bolsa_dinero",
+    "diamante"
+   ],
+   "tipo": "numero",
+   "narracion": "Y en quinientos años, unos treinta y nueve millones de millones de dólares. Una cifra con catorce dígitos."
+  },
+  {
+   "texto": "Alguien ya *lo intentó*",
+   "pose": "sorpresa",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "antiguo",
+   "tipo": "pregunta",
+   "narracion": "¿Suena a fantasía? Alguien ya intentó algo parecido. Y fue un personaje muy famoso."
+  },
+  {
+   "lineas": [
+    "Benjamin *Franklin*",
+    "1.000 libras a cada ciudad"
+   ],
+   "fuente": "Education Week (abril de 1990): Benjamin Franklin's Penny Saved",
+   "pose": "explica",
+   "objeto": "pergamino",
+   "escenario": "antiguo",
+   "tipo": "texto",
+   "narracion": "Benjamin Franklin, uno de los fundadores de Estados Unidos, dejó en su testamento mil libras a Boston y mil a Filadelfia."
+  },
+  {
+   "lineas": [
+    "Crecer *200 años*"
+   ],
+   "fuente": "Education Week (abril de 1990): Benjamin Franklin's Penny Saved",
+   "pose": "señala",
+   "objeto": "calendario",
+   "escenario": "antiguo",
+   "tipo": "texto",
+   "narracion": "La idea era que el dinero creciera durante doscientos años, prestándose a jóvenes trabajadores, y recién después se usara."
+  },
+  {
+   "titulo": "Fondos de Franklin hacia 1990",
+   "datos": [
+    {
+     "nombre": "Boston",
+     "valor": 4500000,
+     "etiqueta_valor": "~US$ 4,5 M"
+    },
+    {
+     "nombre": "Filadelfia",
+     "valor": 520000,
+     "etiqueta_valor": "~US$ 520.000"
+    }
+   ],
+   "fuente": "Education Week (abril de 1990): Benjamin Franklin's Penny Saved",
+   "tipo": "barras",
+   "narracion": "En mil novecientos noventa, el fondo de Boston valía unos cuatro millones y medio de dólares. El de Filadelfia, unos quinientos veinte mil."
+  },
+  {
+   "lineas": [
+    "Mismo inicio,",
+    "resultados *muy distintos*"
+   ],
+   "pose": "piensa",
+   "objeto": "balanza",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Mismo punto de partida, resultados muy distintos. El interés compuesto funciona, pero en la vida real las cosas se gastan, se pierden y se administran mal."
+  },
+  {
+   "pose": "piensa",
+   "globo": "¿*500 años* en un banco?",
+   "objeto": "banco",
+   "escenario": "ciudad",
+   "voz": "el_juanchi",
+   "tipo": "personaje",
+   "narracion": "Ahora imagínalo en tu vida. ¿Confiarías tus ahorros a un banco durante quinientos años? ¿Y a una moneda?"
+  },
+  {
+   "lineas": [
+    "Hace 500 años: *1525*"
+   ],
+   "pose": "explica",
+   "objeto": "moneda",
+   "escenario": "antiguo",
+   "stickers": [
+    {
+     "n": "espada",
+     "en": "guerras"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Quinientos años atrás era mil quinientos veinticinco. Casi ninguna moneda de esa época sigue en uso. Tu fortuna tendría que sobrevivir a guerras, crisis y gobiernos."
+  },
+  {
+   "a": {
+    "pose": "feliz",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 3
+   },
+   "habla": "a",
+   "globo": "¿*435* años de vacaciones?",
+   "voz": "el_santo",
+   "escenario": "interior",
+   "tipo": "dialogo",
+   "narracion": "Y otra pregunta incómoda: si vives quinientos años, ¿cuándo te jubilas? ¿A los sesenta y cinco, y después cuatrocientos años de vacaciones?"
+  },
+  {
+   "lineas": [
+    "Trabajar *siglos*",
+    "muchas profesiones"
+   ],
+   "pose": "explica",
+   "objeto": "fabrica",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "Ningún sistema de jubilaciones aguantaría eso. Lo más probable es que trabajaras durante siglos, cambiando de profesión muchas veces."
+  },
+  {
+   "lineas": [
+    "Médico → arquitecta →",
+    "*astronauta*"
+   ],
+   "pose": "feliz",
+   "objeto": "libro",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "pildora",
+     "en": "médico"
+    },
+    {
+     "n": "cohete",
+     "en": "astronauta"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Podrías ser médico cien años, después arquitecta, después cocinero, después astronauta. Estudiar se volvería algo de toda la vida, literalmente."
+  },
+  {
+   "texto": "El problema está *adentro*",
+   "pose": "sorpresa",
+   "iconos": [
+    "cerebro",
+    "alerta"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "cerebro",
+   "tipo": "pregunta",
+   "narracion": "Pero el dinero es lo de menos. El verdadero problema de vivir quinientos años podría estar dentro de tu cabeza."
+  },
+  {
+   "texto": "5 · Tu *cerebro*",
+   "iconos": [
+    "cerebro"
+   ],
+   "tipo": "titulo",
+   "narracion": "Capítulo cinco. Tu cerebro."
+  },
+  {
+   "valor": 57,
+   "sufijo": " millones",
+   "etiqueta": "personas con demencia en el mundo (2021)",
+   "fuente": "OMS: Dementia (nota descriptiva)",
+   "iconos": [
+    "cerebro",
+    "personas"
+   ],
+   "tipo": "numero",
+   "narracion": "Hoy, según la Organización Mundial de la Salud, unos cincuenta y siete millones de personas en el mundo viven con demencia."
+  },
+  {
+   "lineas": [
+    "~*10 millones*",
+    "de casos nuevos por año"
+   ],
+   "fuente": "OMS: Dementia (nota descriptiva)",
+   "pose": "triste",
+   "objeto": "cerebro",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Y cada año aparecen casi diez millones de casos nuevos. La edad es el mayor factor de riesgo."
+  },
+  {
+   "fuente": "BrightFocus Foundation (cita a los CDC): Alzheimer's Disease Facts & Figures",
+   "pose": "explica",
+   "objeto": "sube",
+   "escenario": "laboratorio",
+   "tipo": "personaje",
+   "narracion": "En el caso del alzhéimer, la cantidad de personas que lo tienen se duplica cada cinco años a partir de los sesenta y cinco.",
+   "globo": "Se *duplica* cada 5 años"
+  },
+  {
+   "lineas": [
+    "Sin un cerebro joven,",
+    "sería una *trampa*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Por eso, una vida de quinientos años solo tiene sentido si el cerebro también deja de envejecer. Si no, sería una trampa."
+  },
+  {
+   "texto": "¿Cuánto se puede *recordar*?",
+   "pose": "piensa",
+   "iconos": [
+    "cerebro",
+    "libro"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Supongamos que sí, que tu cerebro se mantiene sano. Aparece otra pregunta: ¿cuánto se puede recordar?"
+  },
+  {
+   "lineas": [
+    "¿Qué almorzaste",
+    "hace *3 años*?"
+   ],
+   "pose": "piensa",
+   "objeto": "pan",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "calendario",
+     "en": "martes"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Nadie conoce el límite exacto. Pero ya hoy olvidamos casi todo lo que vivimos. ¿Recuerdas qué almorzaste un martes de hace tres años?"
+  },
+  {
+   "pose": "triste",
+   "globo": "¿Esa era *yo*?",
+   "objeto": "pergamino",
+   "escenario": "antiguo",
+   "voz": "el_milagros",
+   "tipo": "personaje",
+   "narracion": "Con quinientos años, tu infancia quedaría tan lejos como hoy está para nosotros la época de los virreyes. Quizás la recordarías como un cuento ajeno."
+  },
+  {
+   "lineas": [
+    "Ver a otros *envejecer*"
+   ],
+   "pose": "triste",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Y algo más difícil. Verías envejecer a quienes no tuvieran el tratamiento. Amigos, parejas, quizás generaciones enteras."
+  },
+  {
+   "a": {
+    "pose": "feliz",
+    "ropa": 0
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 5
+   },
+   "habla": "b",
+   "globo": "¿*500 años* juntos?",
+   "voz": "el_mirta",
+   "escenario": "ciudad",
+   "tipo": "dialogo",
+   "narracion": "Pensemos en el amor. Si prometes amor hasta que la muerte los separe, ¿estás prometiendo quinientos años?"
+  },
+  {
+   "lineas": [
+    "*15 generaciones*",
+    "al mismo tiempo"
+   ],
+   "pose": "feliz",
+   "objeto": "personas",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "regalo",
+     "en": "conocer"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Podrías conocer a tus tataranietos, y a los hijos de ellos. Familias de diez o quince generaciones vivas al mismo tiempo."
+  },
+  {
+   "pose": "piensa",
+   "objeto": "camara",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "sol",
+     "en": "veranos"
+    }
+   ],
+   "tipo": "personaje",
+   "narracion": "Y quizás el aburrimiento. ¿Cuántas veces podrías ver tu película favorita? ¿Cuántos veranos seguirían pareciendo especiales?",
+   "globo": "¿Y el *aburrimiento*?"
+  },
+  {
+   "lineas": [
+    "10 idiomas, música,",
+    "*todo el planeta*"
+   ],
+   "pose": "feliz",
+   "objeto": "globo",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "instrumentos"
+    },
+    {
+     "n": "avion",
+     "en": "rincón"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Pero hay un lado brillante: tendrías tiempo para aprender diez idiomas, tocar varios instrumentos y conocer cada rincón del planeta."
+  },
+  {
+   "texto": "6 · El *mundo*",
+   "sub": "especulación",
+   "iconos": [
+    "globo",
+    "personas"
+   ],
+   "fondo3d": "planeta",
+   "tipo": "titulo",
+   "narracion": "Capítulo seis. El mundo. ¿Qué pasaría si todos viviéramos quinientos años?"
+  },
+  {
+   "valor": 8.2,
+   "decimales": 1,
+   "sufijo": " mil millones",
+   "etiqueta": "población mundial (2024)",
+   "fuente": "ONU, World Population Prospects 2024: Summary of Results",
+   "iconos": [
+    "personas",
+    "globo"
+   ],
+   "tipo": "numero",
+   "narracion": "Hoy somos unos ocho mil doscientos millones de personas, según la ONU."
+  },
+  {
+   "titulo": "Nacimientos y muertes por año (2024)",
+   "datos": [
+    {
+     "nombre": "Nacimientos",
+     "valor": 132,
+     "etiqueta_valor": "~132 M"
+    },
+    {
+     "nombre": "Muertes",
+     "valor": 62,
+     "etiqueta_valor": "~62 M"
+    }
+   ],
+   "fuente": "ONU, WPP 2024 · StatisticsTimes (datos ONU WPP 2024) · Our World in Data: births and deaths",
+   "tipo": "barras",
+   "narracion": "Cada año nacen unos ciento treinta y dos millones de bebés y mueren unos sesenta y dos millones de personas."
+  },
+  {
+   "lineas": [
+    "Casi nadie *muere de viejo*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "personas",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "Ahora imagina que, de un día para otro, casi nadie muere de viejo. La población crecería mucho más rápido que hoy."
+  },
+  {
+   "valor": 1.3,
+   "decimales": 1,
+   "prefijo": "+",
+   "sufijo": " mil millones",
+   "etiqueta": "en 10 años (cuenta ilustrativa: 132 M × 10)",
+   "fuente": "Cuenta ilustrativa con datos de nacimientos de la ONU (WPP 2024)",
+   "iconos": [
+    "sube"
+   ],
+   "tipo": "numero",
+   "narracion": "Cuenta simple: si siguieran naciendo ciento treinta y dos millones de bebés por año y casi nadie muriera, en diez años sumaríamos más de mil trescientos millones."
+  },
+  {
+   "lineas": [
+    "Comida, agua, vivienda,",
+    "*energía*"
+   ],
+   "pose": "piensa",
+   "objeto": "casa",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "agua"
+    }
+   ],
+   "tipo": "texto",
+   "narracion": "Habría que repensar la comida, el agua, las viviendas y la energía. Quizás muchos países pondrían reglas sobre cuántos hijos tener."
+  },
+  {
+   "pose": "camina",
+   "texto": "¿El mismo presidente *300 años*?",
+   "iconos": [
+    "corona"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "tipo": "escenario",
+   "narracion": "Y la política cambiaría por completo. Imagina que el mismo presidente gobernara durante tres siglos."
+  },
+  {
+   "lineas": [
+    "Fortunas que *nunca* se heredan"
+   ],
+   "pose": "señala",
+   "objeto": "bolsa_dinero",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "O que los dueños de las grandes fortunas nunca las heredaran a nadie. La riqueza podría concentrarse durante siglos en las mismas manos."
+  },
+  {
+   "texto": "¿Para *todos*?",
+   "pose": "piensa",
+   "iconos": [
+    "balanza",
+    "dinero"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Y la pregunta más dura: ¿quién podría pagar el tratamiento? ¿Todos, o solo unos pocos?"
+  },
+  {
+   "lineas": [
+    "500 años vs. 70 años"
+   ],
+   "pose": "triste",
+   "objeto": "balanza",
+   "escenario": "ciudad",
+   "tipo": "texto",
+   "narracion": "Un mundo donde algunos viven quinientos años y otros setenta sería uno de los más desiguales de la historia."
+  },
+  {
+   "texto": "Lo que verías en *una vida*",
+   "pose": "feliz",
+   "iconos": [
+    "ojo",
+    "estrella"
+   ],
+   "escenario": "abstracto",
+   "tipo": "pregunta",
+   "narracion": "Pero miremos el lado fascinante. Piensa en todo lo que vería una sola persona en quinientos años."
+  },
+  {
+   "titulo": "Una sola vida desde 1525",
+   "hitos": [
+    {
+     "fecha": "1608",
+     "texto": "Telescopio (Lipperhey)"
+    },
+    {
+     "fecha": "1769",
+     "texto": "Máquina de vapor (Watt)"
+    },
+    {
+     "fecha": "1903",
+     "texto": "Primer avión (Wright)"
+    },
+    {
+     "fecha": "1969",
+     "texto": "La Luna"
+    }
+   ],
+   "fuente": "Britannica: Hans Lippershey · Watt steam engine · Wright flyer of 1903 · NASA: One Small Step",
+   "tipo": "linea_tiempo",
+   "narracion": "Alguien nacido en mil quinientos veinticinco habría visto nacer el telescopio, la máquina de vapor de Watt, el primer avión y la llegada a la Luna."
+  },
+  {
+   "lineas": [
+    "1608: *telescopio*",
+    "patente rechazada"
+   ],
+   "fuente": "Britannica: Hans Lippershey",
+   "pose": "explica",
+   "objeto": "telescopio",
+   "escenario": "antiguo",
+   "tipo": "texto",
+   "narracion": "En mil seiscientos ocho, un fabricante de lentes holandés, Hans Lipperhey, pidió la patente de un telescopio. Se la negaron."
+  },
+  {
+   "fuente": "Britannica: Watt steam engine",
+   "pose": "señala",
+   "objeto": "fabrica",
+   "escenario": "antiguo",
+   "tipo": "personaje",
+   "narracion": "En mil setecientos sesenta y nueve, James Watt patentó su mejora de la máquina de vapor. Empezaba a cambiar la industria.",
+   "globo": "1769: *vapor*"
+  },
+  {
+   "fuente": "Britannica: Wright flyer of 1903",
+   "pose": "corre",
+   "escenario": "campo",
+   "tipo": "escenario",
+   "narracion": "El diecisiete de diciembre de mil novecientos tres, los hermanos Wright volaron por primera vez. El primer vuelo recorrió treinta y seis metros.",
+   "texto": "1903: *36 metros*",
+   "iconos": [
+    "avion"
+   ]
+  },
+  {
+   "lineas": [
+    "1969: *la Luna*",
+    "todo en una vida"
+   ],
+   "fuente": "NASA: 50 Years Ago, One Small Step",
+   "pose": "feliz",
+   "objeto": "cohete",
+   "escenario": "espacio",
+   "tipo": "texto",
+   "narracion": "Y el veinte de julio de mil novecientos sesenta y nueve, el módulo Eagle se posó en la Luna. Todo eso, en una sola vida."
+  },
+  {
+   "pose": "explica",
+   "globo": "Yo vi el *primer avión*",
+   "objeto": "avion",
+   "escenario": "interior",
+   "voz": "el_carlos",
+   "tipo": "personaje",
+   "narracion": "Imagina contarle a tus bisnietos que viste nacer el avión. Y que, cuando eras joven, todavía no existía la máquina de vapor."
+  },
+  {
+   "lineas": [
+    "Historia = *recuerdos*"
+   ],
+   "pose": "piensa",
+   "objeto": "libro",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Lo que para nosotros es historia en un libro, para esa persona serían recuerdos. O los recuerdos que le queden."
+  },
+  {
+   "texto": "El *giro*",
+   "iconos": [
+    "alerta",
+    "pregunta"
+   ],
+   "fondo3d": "reloj",
+   "tipo": "titulo",
+   "narracion": "Y ahora, el dato que te prometí al principio: el animal que, según la ciencia, no envejece como nosotros."
+  },
+  {
+   "lineas": [
+    "La rata topo *desnuda*"
+   ],
+   "fuente": "Ruby, Smith y Buffenstein, eLife 2018",
+   "pose": "sorpresa",
+   "objeto": "rata_topo",
+   "escenario": "campo",
+   "tipo": "texto",
+   "narracion": "No es la tortuga ni el tiburón. Es un roedor pequeño, rosado, casi sin pelo, que vive bajo tierra en África oriental: la rata topo desnuda."
+  },
+  {
+   "valor": 40,
+   "sufijo": " años",
+   "etiqueta": "la más longeva del laboratorio (récord publicado: 37)",
+   "fuente": "Ruby et al., GeroScience 2024",
+   "iconos": [
+    "rata_topo",
+    "trofeo"
+   ],
+   "tipo": "numero",
+   "narracion": "Para su tamaño, vive muchísimo: más de treinta años. El récord publicado era de treinta y siete, y una del laboratorio llegó a cuarenta."
+  },
+  {
+   "lineas": [
+    "Su riesgo de morir",
+    "*no aumenta* con la edad"
+   ],
+   "fuente": "Ruby, Smith y Buffenstein, eLife 2018",
+   "pose": "explica",
+   "objeto": "rata_topo",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Pero lo impresionante no es cuánto vive. Es que, según un estudio de dos mil dieciocho, su riesgo de morir no aumenta con la edad."
+  },
+  {
+   "titulo": "Riesgo de morir con la edad",
+   "a": {
+    "titulo": "Humanos",
+    "puntos": [
+     "se duplica cada ~8 años"
+    ],
+    "icono": "sube"
+   },
+   "b": {
+    "titulo": "Rata topo",
+    "puntos": [
+     "no aumenta con la edad"
+    ],
+    "icono": "rata_topo"
+   },
+   "fuente": "Uri Alon, Weizmann Institute: Universal patterns of aging (ley de Gompertz) · Ruby, Smith y Buffenstein, eLife 2018",
+   "tipo": "comparacion",
+   "narracion": "Recuerda la ley de Gompertz: en nosotros, ese riesgo se duplica cada ocho años, más o menos. En la rata topo, la curva se queda plana."
+  },
+  {
+   "lineas": [
+    "Un mamífero",
+    "que *no envejece*"
+   ],
+   "fuente": "Ruby, Smith y Buffenstein, eLife 2018",
+   "pose": "señala",
+   "objeto": "microscopio",
+   "escenario": "laboratorio",
+   "tipo": "texto",
+   "narracion": "Los autores la llamaron un mamífero que no envejece, en ese sentido. Por eso hoy se la estudia para entender cómo frenar el envejecimiento."
+  },
+  {
+   "lineas": [
+    "También muere,",
+    "pero *no se vuelve más frágil*"
+   ],
+   "fuente": "Ruby, Smith y Buffenstein, eLife 2018",
+   "pose": "explica",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Ojo: también muere. Por enfermedades, peleas o accidentes. Lo que no hace es volverse cada año más frágil, como nosotros."
+  },
+  {
+   "pose": "feliz",
+   "globo": "¿La clave es *ella*?",
+   "objeto": "rata_topo",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "campo",
+   "voz": "el_juanchi",
+   "tipo": "personaje",
+   "narracion": "Quizás la respuesta a vivir quinientos años no está en una medusa ni en un tiburón, sino en un ratoncito rosado bajo tierra."
+  },
+  {
+   "texto": "Lo que *sí sabemos*",
+   "iconos": [
+    "check",
+    "libro"
+   ],
+   "tipo": "titulo",
+   "narracion": "Lo que sí sabemos."
+  },
+  {
+   "titulo": "Resumen",
+   "items": [
+    "Promedio: 73 años",
+    "Récord: 122 años",
+    "Animales que viven siglos",
+    "500 años: todavía imposible"
+   ],
+   "iconos_items": [
+    "personas",
+    "trofeo",
+    "tiburon",
+    "pregunta"
+   ],
+   "fuente": "ONU, World Population Prospects 2024: Summary of Results · Guinness World Records: Oldest person ever",
+   "tipo": "lista",
+   "narracion": "Hoy vivimos unos setenta y tres años. El récord humano es de ciento veintidós. Algunos animales viven siglos. Y nadie sabe todavía cómo darnos quinientos."
+  },
+  {
+   "lineas": [
+    "Biología, dinero,",
+    "memoria, *justicia*"
+   ],
+   "pose": "piensa",
+   "objeto": "balanza",
+   "escenario": "interior",
+   "tipo": "texto",
+   "narracion": "Y si algún día se pudiera, el problema no sería solo de biología. Sería de dinero, de memoria, de justicia y de qué hacer con tanto tiempo."
+  },
+  {
+   "texto": "Sigue *nadando*",
+   "pose": "feliz",
+   "iconos": [
+    "tiburon",
+    "hielo"
+   ],
+   "escenario": "campo",
+   "fondo3d": "planeta",
+   "tipo": "pregunta",
+   "narracion": "Mientras tanto, en algún lugar del Ártico, un tiburón que quizás ya nadaba hace siglos sigue dando vueltas, muy despacio."
+  },
+  {
+   "texto": "¿Y si vivieras *500 años*?",
+   "tipo": "cierre",
+   "narracion": "Y tú, ¿qué harías con quinientos años? ¿Y si pudieras vivirlos? Te leo en los comentarios. Esto fue ¿Y si...? Preguntas que te hacen pensar."
+  }
+ ]
+}

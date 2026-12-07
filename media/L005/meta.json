@@ -1,0 +1,44 @@
+{
+ "id": "L005",
+ "idea": "I003",
+ "categoria": "A",
+ "titulo": "¿Y si pudieras vivir 500 años? Tu cuerpo, tu dinero y el mundo",
+ "descripcion": "¿Qué pasaría si pudieras vivir 500 años? Primero, la ciencia real: cuánto dura hoy una vida, por qué envejecemos (límite de Hayflick, telómeros y ley de Gompertz) y los seres vivos que ya viven siglos: el tiburón de Groenlandia, la almeja Ming, el pino Matusalén, la medusa \"inmortal\" y el mito de la langosta. Después imaginamos qué le pasaría a tu dinero, a tu cerebro y al mundo. Y al final, el animal que según la ciencia no envejece como nosotros.\n\nLos capítulos 4, 5 y 6 son especulación (nadie vivió 500 años): las cuentas de dinero y población son ejemplos ilustrativos, y se dice en el video.\n\nFuentes:\n- Guinness World Records, Oldest person ever (Jeanne Calment). https://guinnessworldrecords.com/world-records/oldest-person\n- ONU DESA, World Population Prospects 2024: Summary of Results. https://desapublications.un.org/file/20622/download\n- Banco Mundial (SP.DYN.LE00.IN) vía FRED, esperanza de vida en Argentina. https://fred.stlouisfed.org/data/SPDYNLE00INARG\n- Our World in Data, Life expectancy. https://ourworldindata.org/grapher/life-expectancy?time=1900\n- Cleveland Clinic, Facts about the heart. https://health.clevelandclinic.org/facts-about-the-heart\n- NINDS (NIH), Brain Basics: Understanding Sleep. https://www.ninds.nih.gov/Disorders/patient-caregiver-education/understanding-sleep\n- Arizona State University, Embryo Project: Hayflick (1964). https://embryo.asu.edu/pages/limited-vitro-lifetime-human-diploid-cell-strains-1964-leonard-hayflick\n- NHGRI (NIH), Telomere. https://www.genome.gov/genetics-glossary/Telomere\n- Alon, U. Universal patterns of aging (Weizmann Institute). https://www.weizmann.ac.il/mcb/alon/sites/mcb.alon/files/users/user56/Chapter%201%20-%20universal%20patterns%20of%20aging.pdf\n- VIMS, Old and cold: extreme longevity in Greenland sharks (Nielsen et al., Science 2016). https://www.vims.edu/newsandevents/topstories/2016/greenland_sharks.php\n- Guinness World Records, Oldest animal ever (almeja Ming, Bangor University). https://www.guinnessworldrecords.com/world-records/86633-longest-lived-animal\n- USDA, Methuselah. https://www.usda.gov/node/14838\n- Britannica, Immortal jellyfish. https://www.britannica.com/animal/immortal-jellyfish\n- Smithsonian Magazine, Lobsters Aren't Actually Immortal. https://www.smithsonianmag.com/science-nature/dont-listen-to-the-buzz-lobsters-arent-actually-immortal-88450872/\n- Education Week (1990), Benjamin Franklin's Penny Saved. https://www.edweek.org/education/benjamin-franklins-penny-saved-means-training-dollars-for-2-cities/1990/04\n- OMS, Dementia. https://www.who.int/news-room/fact-sheets/detail/dementia\n- BrightFocus Foundation, Alzheimer's Disease: Facts & Figures. https://www.brightfocus.org/alzheimers/facts-figures\n- StatisticsTimes (datos ONU WPP 2024), World death and birth rate. https://statisticstimes.com/demographics/world-death-and-birth-rate.php\n- Our World in Data, How many people die and how many are born each year? https://ourworldindata.org/births-and-deaths\n- Britannica, Hans Lippershey. https://www.britannica.com/biography/Hans-Lippershey\n- Britannica, Watt steam engine. https://britannica.com/technology/Watt-steam-engine\n- Britannica, Wright flyer of 1903. https://www.britannica.com/topic/Wright-flyer-of-1903\n- NASA, 50 Years Ago: One Small Step, One Giant Leap. https://www.nasa.gov/feature/50-years-ago-one-small-step-one-giant-leap\n- Ruby, Smith y Buffenstein (2018), eLife. https://pmc.ncbi.nlm.nih.gov/articles/PMC5783610\n- Ruby et al. (2024), GeroScience. https://pmc.ncbi.nlm.nih.gov/articles/PMC11336006\n\nVoz sintética (Chatterbox). Ilustraciones y animación propias.",
+ "etiquetas": [
+  "vivir 500 años",
+  "qué pasaría si",
+  "longevidad",
+  "envejecimiento",
+  "tiburón de Groenlandia",
+  "medusa inmortal",
+  "rata topo desnuda",
+  "telómeros",
+  "ciencia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Y si pudieras vivir 500 años? Hay un tiburón que podría tener unos 400 🦈 Video completo en YouTube: ¿Y SI...? #ciencia #longevidad #curiosidades #quépasaríasi",
+ "miniatura": {
+  "texto": "Vivir *500 años*",
+  "etiqueta": "¿y si...?",
+  "pose": "sorpresa",
+  "objeto_grande": "reloj_arena",
+  "iconos": [
+   "tiburon",
+   "cerebro"
+  ],
+  "tema": "stickman"
+ },
+ "publicar": {
+  "youtube": "2026-12-11T18:00:00-03:00"
+ },
+ "demo": false,
+ "gancho": {
+  "elegido": "Hay un tiburón que podría tener unos cuatrocientos años. ¿Y si tú vivieras quinientos?",
+  "alternativas": [
+   "El récord humano es de 122 años. ¿Y si vivieras 500?",
+   "Una almeja vivió 507 años. ¿Y tú?"
+  ],
+  "tipo": "dato imposible + pregunta directa"
+ }
+}

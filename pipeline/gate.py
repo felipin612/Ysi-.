@@ -134,6 +134,14 @@ def check(video, sb_path, meta_path):
     h = sha(video)
     ok("R12", h not in posted_hashes(), h[:16])
 
+    # R15 (orden de Felipe 07/12): un corto sin largo relacionado no remite al "video completo"/"historia completa".
+    if vertical and not meta.get("largo_relacionado"):
+        txt = json.dumps(sb.get("escenas", []), ensure_ascii=False) + " " + meta.get("descripcion", "") + " " + meta.get("leyenda", "")
+        remite = re.findall(r"(?i)(historia completa|video completo|v[ií]deo entero|completo en (el canal|youtube)|en el canal|en (nuestro )?youtube)", txt)
+        ok("R15", not remite, f"remisiones al largo sin largo_relacionado: {[m[0] for m in remite][:3]}")
+    else:
+        ok("R15", True, "no aplica (largo o corto con largo_relacionado)")
+
     passed = all(r["ok"] for r in res)
     out = ROOT / "data/qc"; out.mkdir(parents=True, exist_ok=True)
     rec = {"id": sb.get("id"), "video": str(video), "sha256": h, "fecha": NOW(), "resultado": "PASS" if passed else "FAIL", "reglas": res,
