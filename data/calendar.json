@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-06T09:40:00-03:00",
+ "actualizado": "2026-12-07T08:15:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -225,13 +225,13 @@
    "fecha": "2026-12-09",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S014",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente (ciclo del 07/12): candidata I046 pulpo (A, datos) o I050 bostezo (C)."
+   "nota": "I046 pulpo: tres corazones y sangre azul (cat. A, serie datos, tema stickman). Pedido P014 (07/12)."
   },
   {
    "fecha": "2026-12-09",
@@ -241,19 +241,22 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "L004 ¿Y si los aztecas hubieran derrotado a Cortés? (I021, cat. E, tema flat). Pedido P013 subido el 06/12 (>= 48 h antes)."
+   "nota": "L004 ¿Y si los aztecas hubieran derrotado a Cortés? (I021, cat. E, tema flat). Pedido P013 subido el 06/12 (>= 48 h antes). | 07/12 08:00: P013 listo (GATE PASS), hoja de control y portada revisadas, capítulos con tiempos en la descripción, PROGRAMADO en Buffer.",
+   "buffer": {
+    "youtube": "6b168f3d4d9287d7b74ce55e"
+   }
   },
   {
    "fecha": "2026-12-09",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S015",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente (ciclo del 07/12): tráiler de L004 (sale después del estreno de las 18:00)."
+   "nota": "tráiler de L004 (Cortés no conquistó solo; sale después del estreno de las 18:00), tema noche. Pedido P014 (07/12)."
   },
   {
    "fecha": "2026-12-10",

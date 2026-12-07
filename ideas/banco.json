@@ -58,7 +58,8 @@
    "creada_por": "investigador-temas",
    "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 06/12: elegida para L004 (miércoles 09/12, tema flat); datos verificados en media/L004.",
    "piezas": [
-    "L004"
+    "L004",
+    "S015"
    ]
   },
   {
@@ -1000,11 +1001,14 @@
     "serie": 8
    },
    "puntaje_total": 77.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Serie 'datos del mundo'; verificar con fuentes de biología marina. Todo dato se verifica antes de producir."
+   "nota": "Serie 'datos del mundo'; verificar con fuentes de biología marina. Todo dato se verifica antes de producir. | 07/12: S014 (miércoles 09/12 12:30), verificado con Smithsonian, Live Science, Scientific American e IPM.",
+   "piezas": [
+    "S014"
+   ]
   },
   {
    "id": "I047",

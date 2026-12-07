@@ -1,0 +1,37 @@
+{
+ "id": "S014",
+ "idea": "I046",
+ "categoria": "A",
+ "titulo": "El pulpo tiene tres corazones (y uno se detiene al nadar)",
+ "descripcion": "El pulpo tiene tres corazones: dos llevan la sangre por las branquias y uno la reparte por el cuerpo. Su sangre es azul por la hemocianina, una proteína con cobre que rinde más en agua fría y con poco oxígeno. Y cuando nada, su corazón principal deja de latir por un rato: por eso prefiere arrastrarse.\n\nFuentes:\n- Smithsonian Magazine: Ten wild facts about octopuses. https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/\n- Live Science: How many hearts does an octopus have? https://www.livescience.com/how-many-hearts-does-an-octopus-have\n- Scientific American (Octopus Chronicles): Octopuses survive sub-zero temps thanks to specialized blue blood. https://www.scientificamerican.com/blog/octopus-chronicles/octopuses-survive-sub-zero-temps-thanks-to-specialized-blue-blood/\n- Indiana Public Media, A Moment of Science (2024): You've gotta have hearts. https://www.ipm.org/show/amomentofscience/2024-09-10/youve-gotta-have-hearts\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #pulpo #animales #ciencia #curiosidades",
+ "etiquetas": [
+  "pulpo",
+  "tres corazones",
+  "sangre azul",
+  "hemocianina",
+  "animales",
+  "ciencia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🐙 El pulpo tiene TRES corazones, sangre azul… y uno de sus corazones se detiene cuando nada. #pulpo #animales #ciencia #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "*3* corazones",
+  "etiqueta": "PULPO",
+  "pose": "sorpresa",
+  "objeto_grande": "corazon",
+  "iconos": [
+   "gota"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Tiene tres corazones… y uno se detiene al nadar.",
+  "alternativas": [
+   "Su sangre es azul, y no es una metáfora.",
+   "Dos de cada tres de sus neuronas están en los brazos."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

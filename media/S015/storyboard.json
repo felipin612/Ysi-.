@@ -1,0 +1,134 @@
+{
+ "id": "S015",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "antiguo",
+ "categoria": "E",
+ "idea": "I021",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-07",
+  "notas": "Datos tomados de L004 (verificados el 06/12, ver media/L004/storyboard.json): PBS (expedición de 1519: ~530 europeos); Britannica y WHE (Tenochtitlan ~200.000 hab., estimaciones de 100.000 a 300.000; una de las mayores ciudades del mundo); Carballo, OUP Blog 2021 (tlaxcaltecas enemigos de los mexicas, aliados de Cortés; 'would have been impossible', traducido); Restall, Seven Myths (OUP 2003) y Noticonquista UNAM (menos del 1 % de los atacantes del asalto final eran españoles; ~200.000 aliados); Brokmann, Noticonquista UNAM (100.000 a 300.000). Se revisó hoy que el Short no agrega cifras nuevas."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Cortés *solo*?",
+   "etiqueta": "1521",
+   "pose": "señala",
+   "objeto": "escudo",
+   "iconos": [
+    "bandera",
+    "pregunta"
+   ],
+   "escenario": "antiguo",
+   "fondo3d": "ciudad",
+   "narracion": "Cortés no conquistó solo a los aztecas. Ni cerca."
+  },
+  {
+   "tipo": "numero",
+   "valor": 530,
+   "prefijo": "~",
+   "etiqueta": "europeos en *1519*",
+   "fuente": "PBS, The Conquistadors: The Fall of the Aztecs",
+   "iconos": [
+    "bandera",
+    "personas"
+   ],
+   "narracion": "Llegó en mil quinientos diecinueve con unos quinientos treinta europeos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 200000,
+   "prefijo": "~",
+   "etiqueta": "habitantes en *Tenochtitlan* (estimación)",
+   "fuente": "Britannica: Mexico City (History) · Fall of Tenochtitlan · World History Encyclopedia: The Fall of Tenochtitlan",
+   "iconos": [
+    "casa",
+    "personas"
+   ],
+   "narracion": "Enfrente, Tenochtitlan: unas doscientas mil personas, según las estimaciones."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo *cayó*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "antiguo",
+   "narracion": "Entonces, ¿cómo cayó una de las ciudades más grandes del mundo?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "No avanzó *solo*",
+    "Tlaxcala"
+   ],
+   "pose": "explica",
+   "objeto": "bandera",
+   "escenario": "campo",
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021",
+   "narracion": "No avanzó solo: los tlaxcaltecas, enemigos de los mexicas, se unieron."
+  },
+  {
+   "tipo": "iconos",
+   "titulo": "Atacantes en el asalto final",
+   "total": 100,
+   "marcados": 1,
+   "columnas": 10,
+   "fuente": "Restall, Seven Myths of the Spanish Conquest (OUP, 2003): menos de 1 de cada 100 eran españoles",
+   "narracion": "En el ataque final, menos de uno de cada cien era español."
+  },
+  {
+   "tipo": "numero",
+   "valor": 200000,
+   "prefijo": "~",
+   "etiqueta": "aliados indígenas (estimaciones: 100.000 a 300.000)",
+   "fuente": "Restall, Seven Myths of the Spanish Conquest (OUP, 2003) · Noticonquista UNAM · Brokmann (Noticonquista UNAM)",
+   "iconos": [
+    "personas",
+    "escudo"
+   ],
+   "narracion": "Unos doscientos mil aliados indígenas, según el historiador Matthew Restall."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Sin los aliados, la conquista habría sido imposible",
+   "autor": "David Carballo, Universidad de Boston (traducido)",
+   "fuente": "Carballo, D. (Boston University), OUP Blog 2021",
+   "voz": "el_carlos",
+   "narracion": "Según el arqueólogo David Carballo, sin aliados la conquista habría sido imposible."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *ganaban*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "pregunta",
+    "planeta"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "¿Y si los aztecas hubieran ganado? Lo imaginamos en el video completo."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Video completo *en el canal*",
+   "iconos": [
+    "libro"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Está en el canal: la historia real y el otro final posible."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cortés *solo*?",
+   "narracion": "Si te dicen que Cortés conquistó solo, ya sabes la verdad."
+  }
+ ],
+ "musica": "musica/pad_ambar.wav"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "S014",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "abstracto",
+ "categoria": "A",
+ "idea": "I046",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-07",
+  "notas": "Smithsonian (Ten wild facts about octopuses): tres corazones; dos mueven la sangre por las branquias y el tercero la manda a órganos y músculos; sangre azul por la hemocianina, proteína con cobre, más eficiente en ambientes extremos (agua muy fría, poco oxígeno); el corazón sistémico deja de latir cuando el pulpo nada, por eso prefiere arrastrarse, nadar lo agota; dos tercios de las neuronas están en los brazos. Live Science: corazones branquiales unidos a cada branquia; los corazones se detienen unos momentos al nadar. Scientific American (Octopus Chronicles): la hemocianina oxigena mejor que la hemoglobina con poco oxígeno y en frío. IPM (A Moment of Science, 2024) coincide con los tres corazones y la hemocianina. No se da cifra total de neuronas (no verificada en fuente primaria)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*3* corazones",
+   "etiqueta": "PULPO",
+   "pose": "sorpresa",
+   "objeto": "corazon",
+   "iconos": [
+    "corazon",
+    "gota"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "planeta",
+   "narracion": "Tiene tres corazones… y uno se detiene al nadar."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " corazones",
+   "etiqueta": "en un solo *pulpo*",
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses",
+   "iconos": [
+    "corazon",
+    "corazon"
+   ],
+   "narracion": "Sí, tres corazones. Pero no hacen lo mismo."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "El *reparto*",
+   "a": {
+    "titulo": "Dos chicos",
+    "puntos": [
+     "sangre a las branquias"
+    ],
+    "icono": "gota"
+   },
+   "b": {
+    "titulo": "Uno grande",
+    "puntos": [
+     "sangre a todo el cuerpo"
+    ],
+    "icono": "corazon"
+   },
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses · Live Science: How many hearts does an octopus have?",
+   "narracion": "Dos la llevan a las branquias. El tercero, a todo el cuerpo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Sangre *azul*?",
+   "pose": "piensa",
+   "iconos": [
+    "gota",
+    "pregunta"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Y esa sangre no es roja. Es azul."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Hemocianina*",
+    "una proteína con cobre"
+   ],
+   "pose": "explica",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses · Scientific American: Octopuses survive sub-zero temps thanks to specialized blue blood",
+   "narracion": "Su proteína tiene cobre: la hemocianina. Por eso se ve azul."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Ideal en agua *helada*",
+   "objeto": "gota",
+   "ropa": 4,
+   "escenario": "abstracto",
+   "fuente": "Scientific American: Octopuses survive sub-zero temps thanks to specialized blue blood · Smithsonian Magazine: Ten wild facts about octopuses",
+   "narracion": "En agua helada y con poco oxígeno, transporta el oxígeno mejor."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 1
+   },
+   "habla": "a",
+   "globo": "¿Y el que se *detiene*?",
+   "escenario": "interior",
+   "voz": "el_mirta",
+   "narracion": "¿Y el corazón que se detiene?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Al *nadar*",
+    "el corazón principal se detiene"
+   ],
+   "pose": "corre",
+   "objeto": "corazon",
+   "escenario": "abstracto",
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses · Live Science: How many hearts does an octopus have?",
+   "narracion": "Cuando nada, su corazón principal deja de latir por un rato."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Prefiere *arrastrarse*",
+   "iconos": [
+    "rayo"
+   ],
+   "escenario": "campo",
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses",
+   "narracion": "Por eso prefiere arrastrarse por el fondo: nadar lo agota."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*2 de cada 3* neuronas",
+    "están en sus brazos"
+   ],
+   "pose": "sorpresa",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "fondo3d": "cerebro",
+   "fuente": "Smithsonian Magazine: Ten wild facts about octopuses",
+   "narracion": "Bonus: dos de cada tres de sus neuronas están en los brazos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿*3* corazones?",
+   "narracion": "Tres corazones, sangre azul… y uno que se detiene al nadar."
+  }
+ ],
+ "musica": "musica/pad_ambar.wav"
+}

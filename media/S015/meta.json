@@ -1,0 +1,38 @@
+{
+ "id": "S015",
+ "idea": "I021",
+ "categoria": "E",
+ "largo_relacionado": "L004",
+ "titulo": "Cortés no conquistó solo a los aztecas: el dato que no te enseñaron",
+ "descripcion": "Cortés llegó en 1519 con unos 530 europeos. Tenochtitlan tenía unas 200.000 personas (estimación). ¿Cómo cayó? Porque no avanzó solo: según el historiador Matthew Restall, en el asalto final menos de 1 de cada 100 atacantes era español, junto a unos 200.000 aliados indígenas (las estimaciones van de 100.000 a 300.000). Video completo en el canal: ¿Y si los aztecas hubieran derrotado a Cortés?\n\nFuentes:\n- PBS, The Conquistadors: The Fall of the Aztecs. https://www.pbs.org/conquistadors/cortes/cortes_b01.html\n- Britannica, Mexico City: History. https://www.britannica.com/place/Mexico-City/History\n- World History Encyclopedia, The Fall of Tenochtitlan. https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/\n- Restall, M. Seven Myths of the Spanish Conquest (Oxford University Press, 2003); Noticonquista, UNAM. https://www.noticonquista.unam.mx/amoxtli/2703/2699\n- Brokmann, El impacto militar. Noticonquista, UNAM. https://www.noticonquista.unam.mx/sites/default/files/2021-08/brokmann-impacto-militar-final.pdf\n- Carballo, D. Native conquistadors (OUP Blog, 2021). https://blog.oup.com/2021/08/native-conquistadors-the-role-of-tlaxcala-in-the-fall-of-the-aztec-empire/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #historia #aztecas #tenochtitlan #mexico",
+ "etiquetas": [
+  "aztecas",
+  "Hernán Cortés",
+  "Tenochtitlan",
+  "Tlaxcala",
+  "conquista de México",
+  "historia",
+  "curiosidades"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "⚔️ Te contaron que Cortés conquistó a los aztecas con unos cientos de soldados. Falta la mitad de la historia… Video completo en YouTube: ¿Y SI...? #historia #aztecas #mexico #curiosidades #aprendeentiktok",
+ "miniatura": {
+  "texto": "¿Cortés *solo*?",
+  "etiqueta": "1521",
+  "pose": "señala",
+  "objeto_grande": "escudo",
+  "iconos": [
+   "bandera"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "Cortés no conquistó solo a los aztecas. Ni cerca.",
+  "alternativas": [
+   "Menos de uno de cada cien atacantes era español.",
+   "¿Quinientos soldados contra doscientas mil personas? Falta algo."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

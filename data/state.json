@@ -1,51 +1,51 @@
 {
- "actualizado": "2026-12-06T20:00:12-03:00",
+ "actualizado": "2026-12-07T07:52:10-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Informe diario 06/12 enviado 20:00; plan 07/12: programar L004 en el ciclo de 08:00",
+   "tarea": "07/12: L004 programado 09/12 18:00; P014 (S014 pulpo + S015 tráiler L004) subido para el 09/12; sin tendencias (t002 de ayer)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T20:00:12-03:00",
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "completado",
-   "tarea": "t002 (06/12): riesgo de 'contenido inauténtico' → variar estructura por pieza; YPP 2027; 3 ideas nuevas (I051-I053). Próxima: 08-11/12",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "estado": "en_espera",
+   "tarea": "Última investigación t002 (06/12); próxima 08-11/12",
+   "progreso": 0,
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "08/12: I047 QWERTY (S013) e I005 tráiler L003 (S012); 09/12: I021 aztecas (L004); banco con 47 ideas disponibles",
+   "tarea": "09/12: I046 pulpo (S014) e I021 tráiler L004 (S015); banco con 46 ideas disponibles",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S012, S013 y L004 (106 escenas, ~2.140 palabras, 7 capítulos con bifurcaciones) escritos con 3 ganchos en meta",
+   "tarea": "S014 (pulpo, 11 escenas) y S015 (tráiler L004, 11 escenas) con 3 ganchos en meta",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "L004: Britannica, WHE, PBS, UNAM Noticonquista, Restall, McCaa; S013: Smithsonian, OUP, UW-Madison; S012: datos de L003",
+   "tarea": "S014: Smithsonian, Live Science, Scientific American, IPM; S015: datos de L004 (PBS, Britannica, Restall, Carballo)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Temas: S013 noche, S012 stickman, L004 flat (L003 fue noche); 3D: 2 en S012, 2 en S013, 10 en L004",
+   "tarea": "Temas: S014 stickman, S015 noche (L004 flat); 3D: 2 por pieza (gancho + giro)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T08:04:32-03:00",
+   "ultima_actividad": "2026-12-07T07:52:10-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
+   "tarea": "L004 programado 09/12 18:00 (Buffer 6b168f3d)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T15:17:15-03:00",
+   "ultima_actividad": "2026-12-07T07:49:37-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
