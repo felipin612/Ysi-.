@@ -58,3 +58,7 @@
 {"t": "2026-12-07T15:46:17-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S015 (primer cuadro del video)"]}
 {"t": "2026-12-07T15:46:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S015", "50"]}
 {"t": "2026-12-07T15:46:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S015: GATE PASS"]}
+{"t": "2026-12-07T19:24:55-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 07/12 e informe diario (Windsor)", "30"]}
+{"t": "2026-12-07T19:24:55-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 07/12: estadísticas, análisis y correo 20:00", "40"]}
+{"t": "2026-12-07T20:00:30-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 07/12 y análisis; informe enviado 20:00", "100"]}
+{"t": "2026-12-07T20:00:30-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 07/12 enviado 20:00; S015 y Shorts 10-11/12 quedan para Producción", "100"]}

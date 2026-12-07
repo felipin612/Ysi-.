@@ -1,0 +1,82 @@
+{
+  "fecha": "2026-12-07",
+  "actualizado": "2026-12-07T19:28:00-03:00",
+  "nota_actualizacion": "Hora real de las consultas a Windsor (ART), ~19:20–19:28. Cada plataforma va por separado; no se suman métricas distintas.",
+  "fuente": "Windsor.ai: youtube (cuenta 133864), tiktok_organic (¿Y SI…?), instagram (ysi12337)",
+  "youtube": {
+    "estado": "parcial",
+    "canal_diario": [
+      {"fecha": "2026-12-02", "vistas": 112, "minutos_vistos": 9, "suscriptores_ganados": 0, "suscriptores_perdidos": 0, "duracion_media_vista_s": 15.0, "porcentaje_visto_medio": 28.88},
+      {"fecha": "2026-12-03", "vistas": 1093, "minutos_vistos": 212, "suscriptores_ganados": 3, "suscriptores_perdidos": 0, "duracion_media_vista_s": 31.18, "porcentaje_visto_medio": 57.9},
+      {"fecha": "2026-12-04", "vistas": 128, "minutos_vistos": 57, "suscriptores_ganados": 1, "suscriptores_perdidos": 0, "duracion_media_vista_s": 57.97, "porcentaje_visto_medio": 31.22},
+      {"fecha": "2026-12-05", "vistas": 2621, "minutos_vistos": 444, "suscriptores_ganados": 2, "suscriptores_perdidos": 0, "duracion_media_vista_s": 22.42, "porcentaje_visto_medio": 55.84}
+    ],
+    "fechas_sin_dato": ["2026-12-06"],
+    "nota_fechas": "06/12 sin dato: el caché de Windsor no se refresca en este plan (reintento con force_refresh devolvió el caché). Se reintenta mañana.",
+    "por_video": [
+      {"video": "tIeYCUdX4Vs", "titulo": "La mujer que no puede sentir miedo", "tipo": "shorts", "publicado": "2026-12-03", "vistas": 948, "minutos_vistos": 225, "porcentaje_visto_medio": 58.72},
+      {"video": "GRqMSTVGt9Q", "titulo": "La mujer que no siente miedo entró en pánico. ¿Qué pasó?", "tipo": "shorts", "publicado": "2026-12-05", "vistas": 1161, "minutos_vistos": 159, "porcentaje_visto_medio": 39.79},
+      {"video": "hMbqWBUfG4g", "titulo": "El chico que pasó 11 días sin dormir", "tipo": "shorts", "publicado": "2026-12-05", "vistas": 960, "minutos_vistos": 240, "porcentaje_visto_medio": 78.43},
+      {"video": "JaNip9b93g4", "titulo": "Este billete de 100 billones valía 33 dólares", "tipo": "shorts", "publicado": "2026-12-02", "vistas": 216, "minutos_vistos": 13, "porcentaje_visto_medio": 40.21},
+      {"video": "9I5YJ2A2dvs", "titulo": "El país donde los precios se duplicaban cada 15 horas", "tipo": "shorts", "publicado": "2026-12-05", "vistas": 335, "minutos_vistos": 16, "porcentaje_visto_medio": 40.26},
+      {"video": "7fFd96pcXfk", "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki", "tipo": "shorts", "publicado": "2026-12-04", "vistas": 173, "minutos_vistos": 13, "porcentaje_visto_medio": 36.25},
+      {"video": "5K74HIgItPI", "titulo": "Cuando los precios se duplicaban cada 3,7 días", "tipo": "shorts", "publicado": "2026-12-03", "vistas": 120, "minutos_vistos": 4, "porcentaje_visto_medio": 37.50},
+      {"video": "PrilYCGpiv0", "titulo": "¿Y si no pudieras sentir miedo? (L002, largo)", "tipo": "largo", "publicado": "2026-12-04", "vistas": 37, "minutos_vistos": 46, "porcentaje_visto_medio": 30.10},
+      {"video": "0A-4RIYacG4", "titulo": "¿Y si todos fuéramos millonarios mañana? (L001, largo)", "tipo": "largo", "publicado": "2026-12-02", "vistas": 4, "minutos_vistos": 0, "porcentaje_visto_medio": 5.93}
+    ],
+    "resumen_shorts_vs_largos": {
+      "shorts": {"n": 7, "vistas_totales": 3913, "vistas_promedio": 559, "porcentaje_visto_medio_promedio": 47.3},
+      "largos": {"n": 2, "vistas_totales": 41, "vistas_promedio": 21, "porcentaje_visto_medio_promedio": 18.0},
+      "nota": "Muestra insuficiente para concluir (n=2 largos). Se informa tal cual."
+    },
+    "ctr": "no disponible en el conector (Windsor no ofrece CTR de miniaturas)"
+  },
+  "tiktok_organic": {
+    "estado": "parcial",
+    "diario": [
+      {"fecha": "2026-12-02", "vistas": 145, "likes": 9, "comentarios": 0, "compartidos": 0},
+      {"fecha": "2026-12-03", "vistas": 550, "likes": 17, "comentarios": 0, "compartidos": 0},
+      {"fecha": "2026-12-04", "vistas": 365, "likes": 11, "comentarios": 0, "compartidos": 0},
+      {"fecha": "2026-12-05", "vistas": 978, "likes": 40, "comentarios": 0, "compartidos": 0},
+      {"fecha": "2026-12-06", "vistas": 2122, "likes": 87, "comentarios": 3, "compartidos": 1}
+    ],
+    "seguidores": "sin dato fiable: Windsor devuelve 0 en todas las fechas",
+    "por_publicacion": [
+      {"titulo": "267 millones de kilos de yerba… (06/12)", "vistas": 575, "likes": 32, "vista_completa_pct": 2.91, "tiempo_medio_s": 8.73},
+      {"titulo": "Pidió tocar una serpiente 15 veces… (06/12, S008)", "vistas": 503, "likes": 35, "vista_completa_pct": 9.18, "tiempo_medio_s": 9.52},
+      {"titulo": "11 días sin dormir… (05/12, S007)", "vistas": 461, "likes": 11, "vista_completa_pct": 5.51, "tiempo_medio_s": 7.13},
+      {"titulo": "Sobrevivió a Hiroshima… (07/12, S010)", "vistas": 455, "likes": 23, "vista_completa_pct": 7.50, "tiempo_medio_s": 8.38},
+      {"titulo": "Nada la asustaba… (05/12)", "vistas": 417, "likes": 26, "vista_completa_pct": 3.15, "tiempo_medio_s": 5.84},
+      {"titulo": "Hungría 1946: precios cada 15 horas (05/12)", "vistas": 335, "likes": 10, "vista_completa_pct": 3.66, "tiempo_medio_s": 5.23},
+      {"titulo": "Ella no puede sentir miedo (03/12)", "vistas": 150, "likes": 8, "vista_completa_pct": 3.00, "tiempo_medio_s": 7.35},
+      {"titulo": "Alemania 1923 (04/12)", "vistas": 132, "likes": 6, "vista_completa_pct": 4.35, "tiempo_medio_s": 4.30},
+      {"titulo": "Sobrevivió a Hiroshima… (04/12)", "vistas": 118, "likes": 4, "vista_completa_pct": 2.29, "tiempo_medio_s": 6.14},
+      {"titulo": "Un billete de 100 billones… (02/12)", "vistas": 356, "likes": 16, "vista_completa_pct": 5.03, "tiempo_medio_s": 5.34}
+    ],
+    "nota": "Vistas por publicación según TikTok vía Windsor (10 publicaciones). 'Pidió tocar una serpiente' corresponde a S008 (registrada como publicada el 06/12 16:47)."
+  },
+  "instagram": {
+    "estado": "parcial",
+    "diario": [
+      {"fecha": "2026-12-02", "vistas": 117, "alcance": 107, "cuentas_que_interactuaron": 0},
+      {"fecha": "2026-12-03", "vistas": 42, "alcance": 39, "cuentas_que_interactuaron": 0},
+      {"fecha": "2026-12-04", "vistas": 25, "alcance": 24, "cuentas_que_interactuaron": 0},
+      {"fecha": "2026-12-05", "vistas": 255, "alcance": 227, "cuentas_que_interactuaron": 1},
+      {"fecha": "2026-12-06", "vistas": 271, "alcance": 244, "cuentas_que_interactuaron": 1},
+      {"fecha": "2026-12-07", "vistas": 135, "alcance": 118, "cuentas_que_interactuaron": 2, "nota": "día en curso, parcial"}
+    ],
+    "seguidores": "sin dato fiable: Windsor devuelve vacío en nuevos seguidores",
+    "por_publicacion": [
+      {"titulo": "Sobrevivió a Hiroshima… (07/12, S010)", "vistas": 133, "alcance": 116, "tiempo_medio_reel_s": 8.98},
+      {"titulo": "Pidió tocar una serpiente… (06/12, S008)", "vistas": 149, "alcance": 128, "tiempo_medio_reel_s": 8.02},
+      {"titulo": "267 millones de kilos de yerba… (06/12)", "vistas": 124, "alcance": 116, "tiempo_medio_reel_s": 8.94},
+      {"titulo": "Nada la asustaba… (05/12)", "vistas": 136, "alcance": 118, "tiempo_medio_reel_s": 10.01},
+      {"titulo": "11 días sin dormir… (05/12)", "vistas": 122, "alcance": 110, "tiempo_medio_reel_s": 7.65},
+      {"titulo": "Hungría 1946 (04/12)", "vistas": 20, "alcance": 19, "tiempo_medio_reel_s": 6.60},
+      {"titulo": "Sobrevivió a Hiroshima… (04/12)", "vistas": 18, "alcance": 18, "tiempo_medio_reel_s": 4.46},
+      {"titulo": "Ella no puede sentir miedo (03/12)", "vistas": 26, "alcance": 22, "tiempo_medio_reel_s": 5.03},
+      {"titulo": "Alemania 1923 (03/12)", "vistas": 4, "alcance": 4, "tiempo_medio_reel_s": 2.18},
+      {"titulo": "Un billete de 100 billones… (02/12)", "vistas": 117, "alcance": 108, "tiempo_medio_reel_s": 6.76}
+    ]
+  }
+}
