@@ -47,3 +47,14 @@
 {"t": "2026-12-07T15:20:24-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S014 (09/12) y L005 (11/12) programados; S008 con enlace a L002; S008 publicado", "100"]}
 {"t": "2026-12-07T15:20:24-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S014 programado 09/12 12:30; S008 y S010 publicados", "100"]}
 {"t": "2026-12-07T15:20:24-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S014 programado 09/12 13:00; S008 y S010 publicados", "100"]}
+{"t": "2026-12-07T15:24:52-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S015", "10"]}
+{"t": "2026-12-07T15:40:11-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S015"]}
+{"t": "2026-12-07T15:42:25-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S015: 2 escenas 3D con Blender (7s)"]}
+{"t": "2026-12-07T15:42:25-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S015 (43s)", "40"]}
+{"t": "2026-12-07T15:44:41-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S015"]}
+{"t": "2026-12-07T15:44:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S015", "50"]}
+{"t": "2026-12-07T15:45:15-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S015 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-07T15:46:12-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S015: no aplicada"]}
+{"t": "2026-12-07T15:46:17-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S015 (primer cuadro del video)"]}
+{"t": "2026-12-07T15:46:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S015", "50"]}
+{"t": "2026-12-07T15:46:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S015: GATE PASS"]}
