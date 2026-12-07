@@ -31,3 +31,14 @@
 {"t": "2026-12-07T09:05:33-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guion L005 ¿Y si pudieras vivir 500 años? (110 escenas)", "100"]}
 {"t": "2026-12-07T09:05:33-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "Datos de L005 verificados (25 fuentes abiertas)", "100"]}
 {"t": "2026-12-07T09:05:33-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Ilustraciones y stickers temáticos: 68 dibujos + asignación automática", "100"]}
+{"t": "2026-12-07T09:08:15-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L005", "10"]}
+{"t": "2026-12-07T11:02:29-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L005"]}
+{"t": "2026-12-07T11:11:19-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L005: 10 escenas 3D con Blender (45s)"]}
+{"t": "2026-12-07T11:11:19-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L005 (688s)", "40"]}
+{"t": "2026-12-07T11:36:47-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L005"]}
+{"t": "2026-12-07T11:36:47-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L005", "50"]}
+{"t": "2026-12-07T11:45:35-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L005 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-07T11:50:48-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L005: no aplicada"]}
+{"t": "2026-12-07T11:50:52-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L005 (primer cuadro del video)"]}
+{"t": "2026-12-07T11:50:52-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L005", "50"]}
+{"t": "2026-12-07T11:52:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L005: GATE PASS"]}

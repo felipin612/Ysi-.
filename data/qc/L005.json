@@ -1,0 +1,78 @@
+[
+ {
+  "id": "L005",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/L005.mp4",
+  "sha256": "d1a446192a290d11e84b5afd9a877d28779188228a74cfc39cbf0bc4474f1dd3",
+  "fecha": "2026-12-07T11:52:17-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1920x1080 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "688.2s (permitido 600-899)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "tema stickman / anterior flat"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.0 LUFS, pico -2.2 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 4.47s, 14 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 8.88s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/L005/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 62 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 688.19s vs escenas 687.90s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "d1a446192a290d11"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "no aplica (largo o corto con largo_relacionado)"
+   }
+  ],
+  "duracion": 688.19,
+  "lufs": -15.0
+ }
+]
