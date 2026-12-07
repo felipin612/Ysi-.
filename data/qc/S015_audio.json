@@ -1,0 +1,102 @@
+{
+ "pieza": "S015",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.284,
+  "BAK": 4.031,
+  "OVRL": 3.048,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.372,
+   "BAK": 4.132,
+   "OVRL": 3.171,
+   "tramos": 4
+  },
+  "limite_30dB": {
+   "SIG": 3.373,
+   "BAK": 4.128,
+   "OVRL": 3.171,
+   "tramos": 4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.394,
+  "BAK": 4.139,
+  "OVRL": 3.194,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.9,
+  "despues": -5.7,
+  "reduccion_db": 1.8,
+  "cuadros": 102
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.94,
+   "300-1000Hz": 43.12,
+   "1000-3000Hz": 34.07,
+   "3000-6000Hz": 24.27,
+   "6000-10000Hz": 14.99,
+   "10000-16000Hz": 2.58
+  },
+  "despues": {
+   "80-300Hz": 38.72,
+   "300-1000Hz": 42.88,
+   "1000-3000Hz": 33.81,
+   "3000-6000Hz": 24.0,
+   "6000-10000Hz": 14.62,
+   "10000-16000Hz": 0.03
+  },
+  "cambio_db": {
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.24,
+   "1000-3000Hz": -0.26,
+   "3000-6000Hz": -0.27,
+   "6000-10000Hz": -0.37,
+   "10000-16000Hz": -2.55
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -30.1,
+  "correlacion_con_espectro_de_voz": 0.978
+ },
+ "whisper": {
+  "palabras_antes": 120,
+  "palabras_despues": 119,
+  "diferencia": 0.0209,
+  "antes": "Cortés no conquistó sólo a los Aztecas, ni cerca. Llegó en 1519 con unos 530 europeos. En frente, tenó a Titlán, unas 200 mil personas, según las estimaciones. Entonces, ¿cómo cayó una de las ciudades más grandes del mundo? Molodó, no avanzó solo. Los laxcaltecas, enemigos de los mexicas, se unieron. En el ataque final, menos de uno de cada 100 era español. Unos 200.000 aliados indígenas, según el",
+  "despues": "Cortés no conquistó sólo a los aztecas, ni cerca. Llegó en 1519 con unos 530 europeos. En frente, tenés Titlán, unas 200.000 personas, según las estimaciones. Entonces, ¿cómo cayó una de las ciudades más grandes del mundo? Molodó, no avanzó solo. Los laxcaltecas, enemigos de los mexicas, se unieron. En el ataque final, menos de uno de cada 100 era español. Unos 200.000 aliados indígenas, según el "
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -2.0,
+  "final_lufs": -14.9,
+  "final_tp": -2.0
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 11,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.456,
+  "duracion_despues": 43.456,
+  "cuadros_antes": 1303,
+  "cuadros_despues": 1303,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 167,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 1.8 dB"
+}

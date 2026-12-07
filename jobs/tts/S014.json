@@ -1,0 +1,782 @@
+{
+ "id": "S014",
+ "formato": "9:16",
+ "out_dir": "media/S014/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tiene tres corazones… y uno se detiene al nadar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Sí, tres corazones. Pero no hacen lo mismo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Dos la llevan a las branquias. El tercero, a todo el cuerpo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Y esa sangre no es roja. Es azul.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Su proteína tiene cobre: la hemocianina. Por eso se ve azul.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "En agua helada y con poco oxígeno, transporta el oxígeno mejor.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿Y el corazón que se detiene?",
+   "voz": "el_mirta",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Cuando nada, su corazón principal deja de latir por un rato.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Por eso prefiere arrastrarse por el fondo: nadar lo agota.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Bonus: dos de cada tres de sus neuronas están en los brazos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Tres corazones, sangre azul… y uno que se detiene al nadar.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S014/voz/s01.wav",
+   "dur": 2.14,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tiene tres corazones y uno se detiene al nadar"
+   },
+   "palabras": [
+    {
+     "w": "Tiene",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "tres",
+     "t0": 0.125,
+     "t1": 0.393
+    },
+    {
+     "w": "corazones…",
+     "t0": 0.393,
+     "t1": 1.107
+    },
+    {
+     "w": "y",
+     "t0": 1.107,
+     "t1": 1.232
+    },
+    {
+     "w": "uno",
+     "t0": 1.232,
+     "t1": 1.339
+    },
+    {
+     "w": "se",
+     "t0": 1.339,
+     "t1": 1.446
+    },
+    {
+     "w": "detiene",
+     "t0": 1.446,
+     "t1": 1.696
+    },
+    {
+     "w": "al",
+     "t0": 1.696,
+     "t1": 1.786
+    },
+    {
+     "w": "nadar.",
+     "t0": 1.786,
+     "t1": 2.036
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S014/voz/s02.wav",
+   "dur": 2.15,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si tres corazones pero no hacen lo mismo"
+   },
+   "palabras": [
+    {
+     "w": "Sí,",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "tres",
+     "t0": 0.446,
+     "t1": 0.536
+    },
+    {
+     "w": "corazones.",
+     "t0": 0.536,
+     "t1": 1.018
+    },
+    {
+     "w": "Pero",
+     "t0": 1.232,
+     "t1": 1.375
+    },
+    {
+     "w": "no",
+     "t0": 1.375,
+     "t1": 1.536
+    },
+    {
+     "w": "hacen",
+     "t0": 1.536,
+     "t1": 1.696
+    },
+    {
+     "w": "lo",
+     "t0": 1.696,
+     "t1": 1.821
+    },
+    {
+     "w": "mismo.",
+     "t0": 1.821,
+     "t1": 2.036
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S014/voz/s03.wav",
+   "dur": 3.15,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "dos la llevan a las branquias el tercero a todo el cuerpo"
+   },
+   "palabras": [
+    {
+     "w": "Dos",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "la",
+     "t0": 0.25,
+     "t1": 0.446
+    },
+    {
+     "w": "llevan",
+     "t0": 0.446,
+     "t1": 0.714
+    },
+    {
+     "w": "a",
+     "t0": 0.714,
+     "t1": 0.786
+    },
+    {
+     "w": "las",
+     "t0": 0.786,
+     "t1": 0.893
+    },
+    {
+     "w": "branquias.",
+     "t0": 0.893,
+     "t1": 1.357
+    },
+    {
+     "w": "El",
+     "t0": 1.607,
+     "t1": 1.839
+    },
+    {
+     "w": "tercero,",
+     "t0": 1.839,
+     "t1": 2.393
+    },
+    {
+     "w": "a",
+     "t0": 2.393,
+     "t1": 2.536
+    },
+    {
+     "w": "todo",
+     "t0": 2.536,
+     "t1": 2.679
+    },
+    {
+     "w": "el",
+     "t0": 2.679,
+     "t1": 2.804
+    },
+    {
+     "w": "cuerpo.",
+     "t0": 2.804,
+     "t1": 3.036
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S014/voz/s04.wav",
+   "dur": 2.07,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y esa sangre no es roja es azul"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "esa",
+     "t0": 0.161,
+     "t1": 0.339
+    },
+    {
+     "w": "sangre",
+     "t0": 0.339,
+     "t1": 0.625
+    },
+    {
+     "w": "no",
+     "t0": 0.625,
+     "t1": 0.821
+    },
+    {
+     "w": "es",
+     "t0": 0.821,
+     "t1": 0.929
+    },
+    {
+     "w": "roja.",
+     "t0": 0.929,
+     "t1": 1.482
+    },
+    {
+     "w": "Es",
+     "t0": 1.482,
+     "t1": 1.714
+    },
+    {
+     "w": "azul.",
+     "t0": 1.714,
+     "t1": 1.964
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S014/voz/s05.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "su proteina tiene cobre la emocionina por eso se ve azul"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "proteína",
+     "t0": 0.179,
+     "t1": 0.643
+    },
+    {
+     "w": "tiene",
+     "t0": 0.643,
+     "t1": 0.839
+    },
+    {
+     "w": "cobre:",
+     "t0": 0.839,
+     "t1": 1.214
+    },
+    {
+     "w": "la",
+     "t0": 1.339,
+     "t1": 1.411
+    },
+    {
+     "w": "hemocianina.",
+     "t0": 1.411,
+     "t1": 2.143
+    },
+    {
+     "w": "Por",
+     "t0": 2.143,
+     "t1": 2.268
+    },
+    {
+     "w": "eso",
+     "t0": 2.268,
+     "t1": 2.411
+    },
+    {
+     "w": "se",
+     "t0": 2.411,
+     "t1": 2.589
+    },
+    {
+     "w": "ve",
+     "t0": 2.589,
+     "t1": 2.679
+    },
+    {
+     "w": "azul.",
+     "t0": 2.679,
+     "t1": 2.875
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S014/voz/s06.wav",
+   "dur": 3.32,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 2,
+    "oido": "en agua helada y con poco oxigeno transporte el oxigeno mejor"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "agua",
+     "t0": 0.161,
+     "t1": 0.357
+    },
+    {
+     "w": "helada",
+     "t0": 0.357,
+     "t1": 0.804
+    },
+    {
+     "w": "y",
+     "t0": 0.804,
+     "t1": 0.946
+    },
+    {
+     "w": "con",
+     "t0": 0.946,
+     "t1": 1.107
+    },
+    {
+     "w": "poco",
+     "t0": 1.107,
+     "t1": 1.357
+    },
+    {
+     "w": "oxígeno,",
+     "t0": 1.357,
+     "t1": 2.036
+    },
+    {
+     "w": "transporta",
+     "t0": 2.036,
+     "t1": 2.607
+    },
+    {
+     "w": "el",
+     "t0": 2.607,
+     "t1": 2.643
+    },
+    {
+     "w": "oxígeno",
+     "t0": 2.643,
+     "t1": 3.018
+    },
+    {
+     "w": "mejor.",
+     "t0": 3.018,
+     "t1": 3.214
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S014/voz/s07.wav",
+   "dur": 1.48,
+   "voz": "el_mirta",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el corazon que se detiene"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "el",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "corazón",
+     "t0": 0.268,
+     "t1": 0.643
+    },
+    {
+     "w": "que",
+     "t0": 0.643,
+     "t1": 0.839
+    },
+    {
+     "w": "se",
+     "t0": 0.839,
+     "t1": 0.964
+    },
+    {
+     "w": "detiene?",
+     "t0": 0.964,
+     "t1": 1.357
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S014/voz/s08.wav",
+   "dur": 2.62,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "cuando nada su corazon principal deja de eratir por un rato"
+   },
+   "palabras": [
+    {
+     "w": "Cuando",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "nada,",
+     "t0": 0.196,
+     "t1": 0.536
+    },
+    {
+     "w": "su",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "corazón",
+     "t0": 0.893,
+     "t1": 1.107
+    },
+    {
+     "w": "principal",
+     "t0": 1.107,
+     "t1": 1.554
+    },
+    {
+     "w": "deja",
+     "t0": 1.554,
+     "t1": 1.768
+    },
+    {
+     "w": "de",
+     "t0": 1.768,
+     "t1": 1.893
+    },
+    {
+     "w": "latir",
+     "t0": 1.893,
+     "t1": 2.071
+    },
+    {
+     "w": "por",
+     "t0": 2.071,
+     "t1": 2.179
+    },
+    {
+     "w": "un",
+     "t0": 2.179,
+     "t1": 2.268
+    },
+    {
+     "w": "rato.",
+     "t0": 2.268,
+     "t1": 2.5
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S014/voz/s09.wav",
+   "dur": 2.79,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.737,
+    "tomas": 4,
+    "oido": "por eso prefiero arrastrarse por el fondo nadarlo agota"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "eso",
+     "t0": 0.196,
+     "t1": 0.357
+    },
+    {
+     "w": "prefiere",
+     "t0": 0.357,
+     "t1": 0.768
+    },
+    {
+     "w": "arrastrarse",
+     "t0": 0.768,
+     "t1": 1.304
+    },
+    {
+     "w": "por",
+     "t0": 1.304,
+     "t1": 1.464
+    },
+    {
+     "w": "el",
+     "t0": 1.464,
+     "t1": 1.571
+    },
+    {
+     "w": "fondo:",
+     "t0": 1.571,
+     "t1": 1.893
+    },
+    {
+     "w": "nadar",
+     "t0": 1.893,
+     "t1": 2.152
+    },
+    {
+     "w": "lo",
+     "t0": 2.152,
+     "t1": 2.411
+    },
+    {
+     "w": "agota.",
+     "t0": 2.411,
+     "t1": 2.679
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S014/voz/s10.wav",
+   "dur": 2.87,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "bonus dos de cada tres de sus neuronas estan en los brazos"
+   },
+   "palabras": [
+    {
+     "w": "Bonus:",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "dos",
+     "t0": 0.554,
+     "t1": 0.786
+    },
+    {
+     "w": "de",
+     "t0": 0.786,
+     "t1": 0.929
+    },
+    {
+     "w": "cada",
+     "t0": 0.929,
+     "t1": 1.071
+    },
+    {
+     "w": "tres",
+     "t0": 1.071,
+     "t1": 1.357
+    },
+    {
+     "w": "de",
+     "t0": 1.357,
+     "t1": 1.446
+    },
+    {
+     "w": "sus",
+     "t0": 1.446,
+     "t1": 1.536
+    },
+    {
+     "w": "neuronas",
+     "t0": 1.536,
+     "t1": 1.982
+    },
+    {
+     "w": "están",
+     "t0": 1.982,
+     "t1": 2.161
+    },
+    {
+     "w": "en",
+     "t0": 2.161,
+     "t1": 2.286
+    },
+    {
+     "w": "los",
+     "t0": 2.286,
+     "t1": 2.375
+    },
+    {
+     "w": "brazos.",
+     "t0": 2.375,
+     "t1": 2.75
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S014/voz/s11.wav",
+   "dur": 2.89,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tres corazones sangre azul y uno que se detiene al nadar"
+   },
+   "palabras": [
+    {
+     "w": "Tres",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "corazones,",
+     "t0": 0.161,
+     "t1": 0.804
+    },
+    {
+     "w": "sangre",
+     "t0": 0.857,
+     "t1": 1.161
+    },
+    {
+     "w": "azul…",
+     "t0": 1.161,
+     "t1": 1.464
+    },
+    {
+     "w": "y",
+     "t0": 1.464,
+     "t1": 1.821
+    },
+    {
+     "w": "uno",
+     "t0": 1.821,
+     "t1": 1.911
+    },
+    {
+     "w": "que",
+     "t0": 1.911,
+     "t1": 2.018
+    },
+    {
+     "w": "se",
+     "t0": 2.018,
+     "t1": 2.143
+    },
+    {
+     "w": "detiene",
+     "t0": 2.143,
+     "t1": 2.411
+    },
+    {
+     "w": "al",
+     "t0": 2.411,
+     "t1": 2.5
+    },
+    {
+     "w": "nadar.",
+     "t0": 2.5,
+     "t1": 2.786
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s09"
+ ],
+ "finished": "2026-12-07T11:09:23+0000",
+ "seconds": 771
+}

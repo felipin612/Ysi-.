@@ -4,9 +4,33 @@
   "S014",
   "S015"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-07T08:10:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del miércoles 09/12: S014 (I046 pulpo: tres corazones y sangre azul, cat. A, serie datos, tema stickman, 12:30 YT+IG / 13:00 TikTok) y S015 (tráiler de L004: Cortés no conquistó solo, cat. E, tema noche, 19:30 YT+IG / 21:00 TikTok; L004 se estrena el 09/12 18:00). Ganchos: dato imposible (S014) y contradicción (S015). Voz Nahuel + el_mirta (S014) y el_carlos (S015). Gancho con fondo3d y 2 escenas 3D por pieza. Sin whoosh."
+ "nota": "Cortos del miércoles 09/12: S014 (I046 pulpo: tres corazones y sangre azul, cat. A, serie datos, tema stickman, 12:30 YT+IG / 13:00 TikTok) y S015 (tráiler de L004: Cortés no conquistó solo, cat. E, tema noche, 19:30 YT+IG / 21:00 TikTok; L004 se estrena el 09/12 18:00). Ganchos: dato imposible (S014) y contradicción (S015). Voz Nahuel + el_mirta (S014) y el_carlos (S015). Gancho con fondo3d y 2 escenas 3D por pieza. Sin whoosh.",
+ "inicio": "2026-12-07T07:55:23-03:00",
+ "resultados": {
+  "S014": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S014.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S014_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S014/S014.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S014/S014_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S014/S014_portada.jpg",
+   "duracion": 35.85,
+   "formato": "9:16",
+   "segundos": 1218
+  },
+  "S015": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S015.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S015_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S015/S015.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S015/S015_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S015/S015_portada.jpg",
+   "duracion": 43.34,
+   "formato": "9:16",
+   "segundos": 1223
+  }
+ },
+ "fin": "2026-12-07T08:36:04-03:00"
 }

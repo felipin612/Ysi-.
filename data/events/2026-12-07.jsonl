@@ -1,1 +1,4 @@
 {"t": "2026-12-07T07:52:10-03:00", "nivel": "info", "origen": "director", "mensaje": "Ciclo 07/12: L004 programado en Buffer (YouTube 09/12 18:00) con capítulos; pedido P014 (S014 pulpo y S015 tráiler L004) subido para el 09/12", "solucion": ""}
+{"t": "2026-12-07T08:14:31-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "S014: limpieza de audio no aplicada (el soplido bajó solo 1.5 dB)", "solucion": "Revisar data/qc/S014_audio.json"}
+{"t": "2026-12-07T08:35:36-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "S015: limpieza de audio no aplicada (el soplido bajó solo 1.8 dB)", "solucion": "Revisar data/qc/S015_audio.json"}
+{"t": "2026-12-07T08:36:04-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P014 listo: S014, S015", "solucion": ""}
