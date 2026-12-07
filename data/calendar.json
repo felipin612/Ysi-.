@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-07T09:05:00-03:00",
+ "actualizado": "2026-12-07T15:25:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -231,7 +231,12 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "I046 pulpo: tres corazones y sangre azul (cat. A, serie datos, tema stickman). Pedido P014 (07/12)."
+   "nota": "I046 pulpo: tres corazones y sangre azul (cat. A, serie datos, tema stickman). Pedido P014 (07/12). | 07/12 15:20: hoja de control y portada revisadas (GATE PASS), PROGRAMADO en Buffer (el archivo se había borrado de la rama publicar y se repuso).",
+   "buffer": {
+    "youtube": "6b16f8aed77e45e9d1b048c2",
+    "instagram": "6b16f8afd77e45e9d1b04964",
+    "tiktok": "6b16f8b0fe1b18a6f1a67c5d"
+   }
   },
   {
    "fecha": "2026-12-09",
@@ -256,7 +261,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "tráiler de L004 (Cortés no conquistó solo; sale después del estreno de las 18:00), tema noche. Pedido P014 (07/12)."
+   "nota": "tráiler de L004 (Cortés no conquistó solo; sale después del estreno de las 18:00), tema noche. Pedido P014 (07/12). | 07/12 15:20: NO programado: tarjeta de íconos cortada en el cuadro vertical (escena s06). Arreglado el render; se vuelve a producir en P016 y se programa al quedar listo."
   },
   {
    "fecha": "2026-12-10",
@@ -302,7 +307,10 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "L005 ¿Y si pudieras vivir 500 años? (I003, cat. A, tema stickman). Pedido P015 subido el 07/12 (>= 48 h antes). Primera pieza con ilustraciones/stickers temáticos (orden de Felipe 07/12)."
+   "nota": "L005 ¿Y si pudieras vivir 500 años? (I003, cat. A, tema stickman). Pedido P015 subido el 07/12 (>= 48 h antes). Primera pieza con ilustraciones/stickers temáticos (orden de Felipe 07/12). | 07/12 15:20: P015 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, viernes 18:00).",
+   "buffer": {
+    "youtube": "6b16f8c0b7b5a4d8d64d090c"
+   }
   },
   {
    "fecha": "2026-12-11",

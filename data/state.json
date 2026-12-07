@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T11:52:17-03:00",
+ "actualizado": "2026-12-07T15:20:24-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "L004 programado 09/12 18:00 (Buffer 6b168f3d)",
+   "tarea": "S014 (09/12) y L005 (11/12) programados; S008 con enlace a L002; S008 publicado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T07:49:37-03:00",
+   "ultima_actividad": "2026-12-07T15:20:24-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
+   "tarea": "S014 programado 09/12 13:00; S008 y S010 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T15:17:15-03:00",
+   "ultima_actividad": "2026-12-07T15:20:24-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "Vigilancia 06/12 tarde: Buffer sin errores, estados actualizados",
+   "tarea": "S014 programado 09/12 12:30; S008 y S010 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T15:17:15-03:00",
+   "ultima_actividad": "2026-12-07T15:20:24-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -125,17 +125,17 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "P013 (L004) listo 18:05 con GATE PASS; sin pendientes",
+   "tarea": "Vigilancia 07/12 tarde: Actions OK; rama publicar reparada (S014 repuesto, protección de pedidos listos); P016 (S015) subido",
    "progreso": 100,
-   "ultima_actividad": "2026-12-06T19:27:31-03:00",
+   "ultima_actividad": "2026-12-07T15:20:24-03:00",
    "errores": [],
    "pendientes": []
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "L005: GATE PASS",
+   "tarea": "Hojas de control S014/L005 OK; S015 rechazado (íconos cortados) y render corregido",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T11:52:17-03:00",
+   "ultima_actividad": "2026-12-07T15:20:24-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

@@ -313,6 +313,16 @@ def publicar(paths, keep=20):
                 protegidas.add(d.get("id"))
         except Exception:
             pass
+    # También se protegen las piezas de pedidos 'listo' que todavía no tienen ninguna publicación registrada
+    # (07/12: S014 y S015 quedaron fuera de la rama al producirse L005 antes de programarlas).
+    con_posts = {pp.name.split("__")[0] for pp in (ROOT / "data/posts").glob("*.json")}
+    for jp in (ROOT / "jobs/produce").glob("*.json"):
+        try:
+            job = json.loads(jp.read_text())
+            if job.get("estado") == "listo":
+                protegidas.update(pz for pz in job.get("piezas", []) if pz not in con_posts)
+        except Exception:
+            pass
     nuevos = {p.name for p in paths}
     def orden(p):
         pid = p.name.split("_")[0].split(".")[0]

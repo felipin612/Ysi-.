@@ -42,3 +42,8 @@
 {"t": "2026-12-07T11:50:52-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L005 (primer cuadro del video)"]}
 {"t": "2026-12-07T11:50:52-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L005", "50"]}
 {"t": "2026-12-07T11:52:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L005: GATE PASS"]}
+{"t": "2026-12-07T15:20:24-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 07/12 tarde: Actions OK; rama publicar reparada (S014 repuesto, protección de pedidos listos); P016 (S015) subido", "100"]}
+{"t": "2026-12-07T15:20:24-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control S014/L005 OK; S015 rechazado (íconos cortados) y render corregido", "100"]}
+{"t": "2026-12-07T15:20:24-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S014 (09/12) y L005 (11/12) programados; S008 con enlace a L002; S008 publicado", "100"]}
+{"t": "2026-12-07T15:20:24-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S014 programado 09/12 12:30; S008 y S010 publicados", "100"]}
+{"t": "2026-12-07T15:20:24-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S014 programado 09/12 13:00; S008 y S010 publicados", "100"]}

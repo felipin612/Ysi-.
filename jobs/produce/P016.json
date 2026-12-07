@@ -1,0 +1,11 @@
+{
+ "id": "P016",
+ "piezas": [
+  "S015"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-07T15:25:00-03:00",
+ "creado_por": "automatizaciones",
+ "nota": "Reproducción de S015 (P014) por control visual: en la escena s06 (tipo 'iconos', 10 columnas) la tarjeta era más ancha que el cuadro vertical y cortaba el título, la grilla y la fuente, y el subtítulo tapaba la fuente. Corregido en render/src/Scenes.jsx (Iconos ajusta el tamaño al ancho real y deja más margen abajo en vertical); probado con un fotograma de Remotion. Mismo guion, GATE normal. Slot 09/12 19:30 (después del estreno de L004)."
+}

@@ -4,7 +4,7 @@
  "post_id": "6b1454bd6f7991d6c5cd09b9",
  "programado": "2026-12-07T12:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-05T15:15:42-03:00",
  "sha256": "14f7460c8dd56364c344db06789f9104c9ced5aa68b9feb785f188fc5042be0d",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I020",
  "titulo": "Sobrevivió a las dos bombas atómicas: la historia de Tsutomu Yamaguchi",
  "duracion": 38.4,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-07T15:19:00-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-07T15:19:00-03:00",
+   "publicado_en": "2026-12-07T12:57:46-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-07T12:57:46-03:00"
 }

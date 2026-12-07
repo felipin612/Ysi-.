@@ -122,7 +122,7 @@ const Texto = ({s, t}) => {
 const Numero = ({s, t}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const {u, width} = useUnit();
+  const {u, width, vertical} = useUnit();
   const target = Number(s.valor);
   const p = interpolate(f, [0, fps * 1.2], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const dec = s.decimales ?? (Number.isInteger(target) ? 0 : 1);
@@ -285,12 +285,15 @@ const LineaTiempo = ({s, t}) => {
 
 const Iconos = ({s, t}) => {
   const f = useCurrentFrame();
-  const {u} = useUnit();
+  const {u, width, vertical} = useUnit();
   const total = s.total || 100, marcados = s.marcados || 1, cols = s.columnas || 10;
-  const size = Math.min(70, 900 / cols) * u;
+  // La grilla tiene que entrar en el ancho real (márgenes 90u + borde y relleno de la tarjeta 53u por lado):
+  // en vertical (u = 1,22) 10 columnas de 70u se salían del cuadro (S015, 07/12).
+  const libre = width - 2 * 90 * u - 2 * 53 * u;
+  const size = Math.min(Math.min(70, 900 / cols) * u, libre / (cols + 0.3 * (cols - 1)));
   return (
-    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: `${80 * u}px ${90 * u}px ${170 * u}px`}}>
-      <Card t={t} u={u} style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: `${80 * u}px ${90 * u}px ${(vertical ? 300 : 170) * u}px`}}>
+      <Card t={t} u={u} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', maxWidth: '100%', boxSizing: 'border-box'}}>
         <div style={{fontFamily: FONT, fontWeight: 900, color: t.ink, fontSize: 58 * u, marginBottom: 34 * u, textAlign: 'center'}}><Rich text={s.titulo} accent={t.a3} /></div>
         <div style={{display: 'grid', gridTemplateColumns: `repeat(${cols}, ${size}px)`, gap: size * 0.3}}>
           {Array.from({length: total}).map((_, i) => {
@@ -300,7 +303,7 @@ const Iconos = ({s, t}) => {
               <circle cx="20" cy="11" r="8" fill={on ? t.a3 : '#C9CBD8'} /><path d="M6 38 Q6 22 20 22 Q34 22 34 38 Z" fill={on ? t.a3 : '#C9CBD8'} /></svg>);
           })}
         </div>
-        {s.fuente && <div style={{fontFamily: FONT_BODY, color: t.cmuted, fontSize: 24 * u, marginTop: 24 * u}}>Fuente: {s.fuente}</div>}
+        {s.fuente && <div style={{fontFamily: FONT_BODY, color: t.cmuted, fontSize: 24 * u, marginTop: 24 * u, maxWidth: cols * size * 1.3, textAlign: 'center'}}>Fuente: {s.fuente}</div>}
       </Card>
     </AbsoluteFill>
   );
