@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-07T20:00:30-03:00",
+ "actualizado": "2026-12-08T07:49:26-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 07/12 enviado 20:00; S015 y Shorts 10-11/12 quedan para Producción",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-07T20:00:30-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 08/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-08T07:48:32-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S014 (09/12) y L005 (11/12) programados; S008 con enlace a L002; S008 publicado",
+   "tarea": "S015 programado 09/12 19:30 (tráiler L004)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T15:20:24-03:00",
+   "ultima_actividad": "2026-12-08T07:49:26-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S014 programado 09/12 13:00; S008 y S010 publicados",
+   "tarea": "S015 programado 09/12 21:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T15:20:24-03:00",
+   "ultima_actividad": "2026-12-08T07:49:26-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S014 programado 09/12 12:30; S008 y S010 publicados",
+   "tarea": "S015 programado 09/12 19:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T15:20:24-03:00",
+   "ultima_actividad": "2026-12-08T07:49:26-03:00",
    "errores": [],
    "pendientes": []
   },
