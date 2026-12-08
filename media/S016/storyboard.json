@@ -25,7 +25,69 @@
    ],
    "escenario": "ciudad",
    "fondo3d": "dinero",
-   "narracion": "El aguinaldo nació por decreto, hace más de ochenta años."
+   "narracion": "El aguinaldo nació por decreto, hace más de ochenta años.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "aguinaldo",
+     "t0": 0.179,
+     "t1": 0.571
+    },
+    {
+     "w": "nació",
+     "t0": 0.571,
+     "t1": 0.786
+    },
+    {
+     "w": "por",
+     "t0": 0.786,
+     "t1": 0.911
+    },
+    {
+     "w": "decreto,",
+     "t0": 0.911,
+     "t1": 1.339
+    },
+    {
+     "w": "hace",
+     "t0": 1.339,
+     "t1": 1.554
+    },
+    {
+     "w": "más",
+     "t0": 1.554,
+     "t1": 1.75
+    },
+    {
+     "w": "de",
+     "t0": 1.75,
+     "t1": 1.839
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "años.",
+     "t0": 2.018,
+     "t1": 2.357
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "el aguinaldo nacio por decreto hace mas de ochenta anos"
+   },
+   "audio": "media/S016/voz/s01.wav",
+   "dur": 3.0,
+   "fondo3d_src": "3d/S016/s01.mp4"
   },
   {
    "tipo": "texto",
@@ -37,7 +99,73 @@
    "objeto": "pergamino",
    "escenario": "antiguo",
    "fuente": "Decreto-Ley 33.302/1945 (argentina.gob.ar)",
-   "narracion": "Fue el veinte de diciembre de mil novecientos cuarenta y cinco."
+   "narracion": "Fue el veinte de diciembre de mil novecientos cuarenta y cinco.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Fue",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "el",
+     "t0": 0.196,
+     "t1": 0.268
+    },
+    {
+     "w": "veinte",
+     "t0": 0.268,
+     "t1": 0.464
+    },
+    {
+     "w": "de",
+     "t0": 0.464,
+     "t1": 0.625
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.625,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.125
+    },
+    {
+     "w": "mil",
+     "t0": 1.125,
+     "t1": 1.346
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.346,
+     "t1": 1.568
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.568,
+     "t1": 1.789
+    },
+    {
+     "w": "y",
+     "t0": 1.789,
+     "t1": 2.011
+    },
+    {
+     "w": "cinco.",
+     "t0": 2.011,
+     "t1": 2.232
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "fue el veinte de diciembre de mil novecientos cuarenta y cinco"
+   },
+   "audio": "media/S016/voz/s02.wav",
+   "dur": 2.84
   },
   {
    "tipo": "personaje",
@@ -47,7 +175,58 @@
    "ropa": 2,
    "escenario": "antiguo",
    "fuente": "Decreto-Ley 33.302/1945 (argentina.gob.ar)",
-   "narracion": "Lo firmó el presidente de facto Edelmiro Farrell."
+   "narracion": "Lo firmó el presidente de facto Edelmiro Farrell.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "firmó",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "el",
+     "t0": 0.518,
+     "t1": 0.589
+    },
+    {
+     "w": "presidente",
+     "t0": 0.589,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.214
+    },
+    {
+     "w": "facto",
+     "t0": 1.214,
+     "t1": 1.482
+    },
+    {
+     "w": "Edelmiro",
+     "t0": 1.482,
+     "t1": 1.946
+    },
+    {
+     "w": "Farrell.",
+     "t0": 1.946,
+     "t1": 2.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.824,
+    "tomas": 4,
+    "oido": "lo firmo el presidente de facto del miro farrell"
+   },
+   "audio": "media/S016/voz/s03.wav",
+   "dur": 2.89
   },
   {
    "tipo": "numero",
@@ -58,7 +237,83 @@
    "iconos": [
     "calendario"
    ],
-   "narracion": "Al principio se pagaba una sola vez: el treinta y uno de diciembre."
+   "narracion": "Al principio se pagaba una sola vez: el treinta y uno de diciembre.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "principio",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "se",
+     "t0": 0.554,
+     "t1": 0.893
+    },
+    {
+     "w": "pagaba",
+     "t0": 0.893,
+     "t1": 1.304
+    },
+    {
+     "w": "una",
+     "t0": 1.304,
+     "t1": 1.589
+    },
+    {
+     "w": "sola",
+     "t0": 1.589,
+     "t1": 1.839
+    },
+    {
+     "w": "vez:",
+     "t0": 1.839,
+     "t1": 2.125
+    },
+    {
+     "w": "el",
+     "t0": 2.339,
+     "t1": 2.536
+    },
+    {
+     "w": "treinta",
+     "t0": 2.536,
+     "t1": 2.673
+    },
+    {
+     "w": "y",
+     "t0": 2.673,
+     "t1": 2.81
+    },
+    {
+     "w": "uno",
+     "t0": 2.81,
+     "t1": 2.946
+    },
+    {
+     "w": "de",
+     "t0": 2.946,
+     "t1": 3.411
+    },
+    {
+     "w": "diciembre.",
+     "t0": 3.411,
+     "t1": 3.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al principio se pagaba una sola vez el treinta y uno de diciembre"
+   },
+   "audio": "media/S016/voz/s04.wav",
+   "dur": 4.41
   },
   {
    "tipo": "texto",
@@ -70,7 +325,73 @@
    "objeto": "calculadora",
    "escenario": "interior",
    "fuente": "Decreto-Ley 33.302/1945 (argentina.gob.ar), art. 45",
-   "narracion": "Era la doceava parte de todo lo cobrado en el año."
+   "narracion": "Era la doceava parte de todo lo cobrado en el año.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Era",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "la",
+     "t0": 0.268,
+     "t1": 0.375
+    },
+    {
+     "w": "doceava",
+     "t0": 0.375,
+     "t1": 0.768
+    },
+    {
+     "w": "parte",
+     "t0": 0.768,
+     "t1": 1.036
+    },
+    {
+     "w": "de",
+     "t0": 1.036,
+     "t1": 1.232
+    },
+    {
+     "w": "todo",
+     "t0": 1.232,
+     "t1": 1.446
+    },
+    {
+     "w": "lo",
+     "t0": 1.446,
+     "t1": 1.571
+    },
+    {
+     "w": "cobrado",
+     "t0": 1.571,
+     "t1": 1.911
+    },
+    {
+     "w": "en",
+     "t0": 1.911,
+     "t1": 2.0
+    },
+    {
+     "w": "el",
+     "t0": 2.0,
+     "t1": 2.089
+    },
+    {
+     "w": "año.",
+     "t0": 2.089,
+     "t1": 2.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "era la doceava parte de todo lo cobrado en el ano"
+   },
+   "audio": "media/S016/voz/s05.wav",
+   "dur": 2.88
   },
   {
    "tipo": "pregunta",
@@ -81,7 +402,78 @@
     "calendario"
    ],
    "escenario": "interior",
-   "narracion": "¿Por qué un doceavo? Porque equivale a un mes más de sueldo."
+   "narracion": "¿Por qué un doceavo? Porque equivale a un mes más de sueldo.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "qué",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "un",
+     "t0": 0.304,
+     "t1": 0.411
+    },
+    {
+     "w": "doceavo?",
+     "t0": 0.411,
+     "t1": 0.804
+    },
+    {
+     "w": "Porque",
+     "t0": 1.196,
+     "t1": 1.357
+    },
+    {
+     "w": "equivale",
+     "t0": 1.357,
+     "t1": 1.732
+    },
+    {
+     "w": "a",
+     "t0": 1.732,
+     "t1": 1.786
+    },
+    {
+     "w": "un",
+     "t0": 1.786,
+     "t1": 1.857
+    },
+    {
+     "w": "mes",
+     "t0": 1.857,
+     "t1": 2.054
+    },
+    {
+     "w": "más",
+     "t0": 2.054,
+     "t1": 2.232
+    },
+    {
+     "w": "de",
+     "t0": 2.232,
+     "t1": 2.357
+    },
+    {
+     "w": "sueldo.",
+     "t0": 2.357,
+     "t1": 2.75
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que un doceavo porque equivale a un mes mas de sueldo"
+   },
+   "audio": "media/S016/voz/s06.wav",
+   "dur": 3.37
   },
   {
    "tipo": "texto",
@@ -93,7 +485,90 @@
    "objeto": "balanza",
    "escenario": "ciudad",
    "fuente": "Buenos Aires Times: Argentina's famed 'aguinaldo' bonus – an explainer",
-   "narracion": "Un año después, en mil novecientos cuarenta y seis, se convirtió en ley."
+   "narracion": "Un año después, en mil novecientos cuarenta y seis, se convirtió en ley.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "año",
+     "t0": 0.089,
+     "t1": 0.214
+    },
+    {
+     "w": "después,",
+     "t0": 0.214,
+     "t1": 0.464
+    },
+    {
+     "w": "en",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "mil",
+     "t0": 0.893,
+     "t1": 1.132
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.132,
+     "t1": 1.371
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.371,
+     "t1": 1.611
+    },
+    {
+     "w": "y",
+     "t0": 1.611,
+     "t1": 1.85
+    },
+    {
+     "w": "seis,",
+     "t0": 1.85,
+     "t1": 2.089
+    },
+    {
+     "w": "se",
+     "t0": 2.089,
+     "t1": 2.5
+    },
+    {
+     "w": "convirtió",
+     "t0": 2.5,
+     "t1": 2.875
+    },
+    {
+     "w": "en",
+     "t0": 2.875,
+     "t1": 2.946
+    },
+    {
+     "w": "ley.",
+     "t0": 2.946,
+     "t1": 3.071
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un ano despues en mil novecientos cuarenta y seis se convirtio en ley"
+   },
+   "audio": "media/S016/voz/s07.wav",
+   "dur": 3.69,
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "ley"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -105,7 +580,73 @@
    "objeto": "billetes",
    "escenario": "ciudad",
    "fuente": "Infobae (2024): Cuál es el origen del aguinaldo · Buenos Aires Times (Ley 17.620)",
-   "narracion": "En mil novecientos sesenta y ocho se dividió en dos pagos."
+   "narracion": "En mil novecientos sesenta y ocho se dividió en dos pagos.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "mil",
+     "t0": 0.179,
+     "t1": 0.382
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.382,
+     "t1": 0.586
+    },
+    {
+     "w": "sesenta",
+     "t0": 0.586,
+     "t1": 0.789
+    },
+    {
+     "w": "y",
+     "t0": 0.789,
+     "t1": 0.993
+    },
+    {
+     "w": "ocho",
+     "t0": 0.993,
+     "t1": 1.196
+    },
+    {
+     "w": "se",
+     "t0": 1.196,
+     "t1": 1.714
+    },
+    {
+     "w": "dividió",
+     "t0": 1.714,
+     "t1": 2.0
+    },
+    {
+     "w": "en",
+     "t0": 2.0,
+     "t1": 2.054
+    },
+    {
+     "w": "dos",
+     "t0": 2.054,
+     "t1": 2.161
+    },
+    {
+     "w": "pagos.",
+     "t0": 2.161,
+     "t1": 2.589
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos sesenta y ocho se dividio en dos pagos"
+   },
+   "audio": "media/S016/voz/s08.wav",
+   "dur": 3.2
   },
   {
    "tipo": "comparacion",
@@ -125,7 +666,73 @@
     "icono": "regalo"
    },
    "fuente": "Ley 23.041 (argentina.gob.ar)",
-   "narracion": "Hoy cada cuota es la mitad del mejor sueldo del semestre."
+   "narracion": "Hoy cada cuota es la mitad del mejor sueldo del semestre.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "cada",
+     "t0": 0.232,
+     "t1": 0.464
+    },
+    {
+     "w": "cuota",
+     "t0": 0.464,
+     "t1": 0.821
+    },
+    {
+     "w": "es",
+     "t0": 0.821,
+     "t1": 0.911
+    },
+    {
+     "w": "la",
+     "t0": 0.911,
+     "t1": 0.982
+    },
+    {
+     "w": "mitad",
+     "t0": 0.982,
+     "t1": 1.196
+    },
+    {
+     "w": "del",
+     "t0": 1.196,
+     "t1": 1.429
+    },
+    {
+     "w": "mejor",
+     "t0": 1.429,
+     "t1": 1.679
+    },
+    {
+     "w": "sueldo",
+     "t0": 1.679,
+     "t1": 2.089
+    },
+    {
+     "w": "del",
+     "t0": 2.089,
+     "t1": 2.196
+    },
+    {
+     "w": "semestre.",
+     "t0": 2.196,
+     "t1": 2.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "hoy cada cuota en la mitad del mejor sueldo del semestre"
+   },
+   "audio": "media/S016/voz/s09.wav",
+   "dur": 4.5
   },
   {
    "tipo": "texto",
@@ -137,7 +744,53 @@
    "objeto": "calendario",
    "escenario": "interior",
    "fuente": "Ley 27.073 (Biblioteca AFIP)",
-   "narracion": "Y la de diciembre vence el dieciocho."
+   "narracion": "Y la de diciembre vence el dieciocho.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "la",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "de",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.357,
+     "t1": 0.75
+    },
+    {
+     "w": "vence",
+     "t0": 0.964,
+     "t1": 1.196
+    },
+    {
+     "w": "el",
+     "t0": 1.196,
+     "t1": 1.25
+    },
+    {
+     "w": "dieciocho.",
+     "t0": 1.25,
+     "t1": 1.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "y la de diciembre vence el dieciocho"
+   },
+   "audio": "media/S016/voz/s10.wav",
+   "dur": 2.5
   },
   {
    "tipo": "pregunta",
@@ -148,7 +801,63 @@
     "pregunta"
    ],
    "escenario": "antiguo",
-   "narracion": "¿Y la palabra aguinaldo? Su origen no es seguro."
+   "narracion": "¿Y la palabra aguinaldo? Su origen no es seguro.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "la",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "palabra",
+     "t0": 0.268,
+     "t1": 0.536
+    },
+    {
+     "w": "aguinaldo?",
+     "t0": 0.536,
+     "t1": 1.25
+    },
+    {
+     "w": "Su",
+     "t0": 1.25,
+     "t1": 1.464
+    },
+    {
+     "w": "origen",
+     "t0": 1.464,
+     "t1": 1.929
+    },
+    {
+     "w": "no",
+     "t0": 1.929,
+     "t1": 2.179
+    },
+    {
+     "w": "es",
+     "t0": 2.179,
+     "t1": 2.304
+    },
+    {
+     "w": "seguro.",
+     "t0": 2.304,
+     "t1": 2.518
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "y la palabra guinaldo su origen no es seguro"
+   },
+   "audio": "media/S016/voz/s11.wav",
+   "dur": 3.12
   },
   {
    "tipo": "texto",
@@ -160,12 +869,161 @@
    "objeto": "libro",
    "escenario": "antiguo",
    "fuente": "Infobae (2024): Cuál es el origen del aguinaldo",
-   "narracion": "Una teoría dice que viene del latín hoc in anno: en este año."
+   "narracion": "Una teoría dice que viene del latín hoc in anno: en este año.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "teoría",
+     "t0": 0.25,
+     "t1": 0.643
+    },
+    {
+     "w": "dice",
+     "t0": 0.643,
+     "t1": 0.839
+    },
+    {
+     "w": "que",
+     "t0": 0.839,
+     "t1": 1.0
+    },
+    {
+     "w": "viene",
+     "t0": 1.0,
+     "t1": 1.179
+    },
+    {
+     "w": "del",
+     "t0": 1.179,
+     "t1": 1.339
+    },
+    {
+     "w": "latín",
+     "t0": 1.339,
+     "t1": 1.661
+    },
+    {
+     "w": "hoc",
+     "t0": 1.661,
+     "t1": 1.935
+    },
+    {
+     "w": "in",
+     "t0": 1.935,
+     "t1": 2.208
+    },
+    {
+     "w": "anno:",
+     "t0": 2.208,
+     "t1": 2.482
+    },
+    {
+     "w": "en",
+     "t0": 2.482,
+     "t1": 2.714
+    },
+    {
+     "w": "este",
+     "t0": 2.714,
+     "t1": 2.929
+    },
+    {
+     "w": "año.",
+     "t0": 2.929,
+     "t1": 3.161
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 4,
+    "oido": "una teoria dice que viene del latin ok inano en este ano"
+   },
+   "audio": "media/S016/voz/s12.wav",
+   "dur": 3.76
   },
   {
    "tipo": "cierre",
    "texto": "¿Sueldo *extra*?",
-   "narracion": "Llega cada diciembre desde entonces. ¿En qué vas a gastar el tuyo?"
+   "narracion": "Llega cada diciembre desde entonces. ¿En qué vas a gastar el tuyo?",
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "Llega",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "cada",
+     "t0": 0.304,
+     "t1": 0.464
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.464,
+     "t1": 0.875
+    },
+    {
+     "w": "desde",
+     "t0": 0.875,
+     "t1": 1.018
+    },
+    {
+     "w": "entonces.",
+     "t0": 1.018,
+     "t1": 1.446
+    },
+    {
+     "w": "¿En",
+     "t0": 1.679,
+     "t1": 1.75
+    },
+    {
+     "w": "qué",
+     "t0": 1.75,
+     "t1": 1.875
+    },
+    {
+     "w": "vas",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "a",
+     "t0": 1.964,
+     "t1": 2.054
+    },
+    {
+     "w": "gastar",
+     "t0": 2.054,
+     "t1": 2.304
+    },
+    {
+     "w": "el",
+     "t0": 2.304,
+     "t1": 2.375
+    },
+    {
+     "w": "tuyo?",
+     "t0": 2.375,
+     "t1": 2.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "llega cada diciembre desde entonces en que vas a captar el tuyo"
+   },
+   "audio": "media/S016/voz/s13.wav",
+   "dur": 3.25
   }
- ]
+ ],
+ "duracion_total": 43.41,
+ "musica": "musica/pad_ambar.wav"
 }

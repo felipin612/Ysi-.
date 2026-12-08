@@ -1,1 +1,6 @@
 {"t": "2026-12-08T08:03:25-03:00", "nivel": "info", "origen": "director", "mensaje": "Pedidos P017 (S016, S017 para 10/12) y P018 (L006 para 14/12) subidos", "solucion": "Verificación: correcciones aplicadas (efecto foco 23 %, 16 h de entrenamiento, dos cuotas por Ley 17.620 de 1968, bostezo fetal desde la semana 12)"}
+{"t": "2026-12-08T08:19:55-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "S016: limpieza de audio no aplicada (el soplido bajó solo 2.8 dB)", "solucion": "Revisar data/qc/S016_audio.json"}
+{"t": "2026-12-08T08:32:14-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "S017: limpieza de audio no aplicada (el soplido bajó solo 2.9 dB)", "solucion": "Revisar data/qc/S017_audio.json"}
+{"t": "2026-12-08T08:32:38-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P017 listo: S016, S017", "solucion": ""}
+{"t": "2026-12-08T10:33:42-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "L006: limpieza de audio no aplicada (el soplido bajó solo 1.9 dB)", "solucion": "Revisar data/qc/L006_audio.json"}
+{"t": "2026-12-08T10:35:47-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P018 listo: L006", "solucion": ""}

@@ -1,0 +1,102 @@
+{
+ "pieza": "S017",
+ "variante_elegida": "limite_30dB",
+ "dnsmos_antes": {
+  "SIG": 3.256,
+  "BAK": 3.943,
+  "OVRL": 2.984,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.262,
+   "BAK": 4.062,
+   "OVRL": 3.041,
+   "tramos": 5
+  },
+  "limite_30dB": {
+   "SIG": 3.267,
+   "BAK": 4.055,
+   "OVRL": 3.042,
+   "tramos": 5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.28,
+  "BAK": 4.068,
+  "OVRL": 3.059,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.3,
+  "despues": -5.2,
+  "reduccion_db": 2.9,
+  "cuadros": 136
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.45,
+   "300-1000Hz": 43.39,
+   "1000-3000Hz": 34.23,
+   "3000-6000Hz": 24.5,
+   "6000-10000Hz": 13.66,
+   "10000-16000Hz": 2.69
+  },
+  "despues": {
+   "80-300Hz": 38.25,
+   "300-1000Hz": 43.15,
+   "1000-3000Hz": 33.99,
+   "3000-6000Hz": 24.21,
+   "6000-10000Hz": 13.25,
+   "10000-16000Hz": 0.18
+  },
+  "cambio_db": {
+   "80-300Hz": -0.2,
+   "300-1000Hz": -0.24,
+   "1000-3000Hz": -0.24,
+   "3000-6000Hz": -0.29,
+   "6000-10000Hz": -0.41,
+   "10000-16000Hz": -2.51
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -30.6,
+  "correlacion_con_espectro_de_voz": 0.972
+ },
+ "whisper": {
+  "palabras_antes": 142,
+  "palabras_despues": 142,
+  "diferencia": 0.007,
+  "antes": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final. En un experimento, el 30% bostezó solo por leer sobre el tema. Un bostezo dura en promelio, unos 6 segundos, y empieza antes de nacer. Desde la semana 12 de embarazo, aproximó. Bostezamos por falta de oxígeno. Eso se creyó durante mucho tiempo. Pero respirar oxígeno puro no fenó los bostezos. Lo demostró Robert Provine. ",
+  "despues": "Leer sobre bostezo te puede hacer bostezar. Intenta aguantar hasta el final. En un experimento, el 30% bostezó solo por leer sobre el tema. Un bostezo dura, en promelio, unos 6 segundos, y empieza antes de nacer. Desde la semana 12 de embarazo, aproximó. Bostezamos por falta de oxígeno. Eso se creyó durante mucho tiempo. Pero respirar oxígeno puro no fenó los bostezos. Lo demostró Robert Provine. "
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.6,
+  "final_lufs": -14.9,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 13,
+  "deriva_max_ms": 32.5,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 50.09,
+  "duracion_despues": 50.09,
+  "cuadros_antes": 1502,
+  "cuadros_despues": 1502,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 2.9 dB"
+}

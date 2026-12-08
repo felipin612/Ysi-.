@@ -4,9 +4,33 @@
   "S016",
   "S017"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-08T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del jueves 10/12 (serie datos curiosos, sin remisión al largo, R15): S016 (I040 aguinaldo, cat. H, tema flat, 12:30 YT+IG / 13:00 TikTok; oportuno en diciembre) y S017 (I050 bostezo, cat. C, tema stickman, 19:30 YT+IG / 21:00 TikTok). Ganchos: dato imposible (S016) y pregunta directa/desafío (S017). Voz Nahuel + el_mirta (S017). Gancho con fondo3d. Ilustraciones automáticas. Sin whoosh."
+ "nota": "Cortos del jueves 10/12 (serie datos curiosos, sin remisión al largo, R15): S016 (I040 aguinaldo, cat. H, tema flat, 12:30 YT+IG / 13:00 TikTok; oportuno en diciembre) y S017 (I050 bostezo, cat. C, tema stickman, 19:30 YT+IG / 21:00 TikTok). Ganchos: dato imposible (S016) y pregunta directa/desafío (S017). Voz Nahuel + el_mirta (S017). Gancho con fondo3d. Ilustraciones automáticas. Sin whoosh.",
+ "inicio": "2026-12-08T08:06:12-03:00",
+ "resultados": {
+  "S016": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S016.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S016_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S016/S016.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S016/S016_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S016/S016_portada.jpg",
+   "duracion": 43.41,
+   "formato": "9:16",
+   "segundos": 891
+  },
+  "S017": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S017.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S017_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S017/S017.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S017/S017_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S017/S017_portada.jpg",
+   "duracion": 49.94,
+   "formato": "9:16",
+   "segundos": 695
+  }
+ },
+ "fin": "2026-12-08T08:32:38-03:00"
 }

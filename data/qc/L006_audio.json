@@ -1,0 +1,102 @@
+{
+ "pieza": "L006",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.31,
+  "BAK": 3.984,
+  "OVRL": 3.045,
+  "tramos": 66
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.385,
+   "BAK": 4.106,
+   "OVRL": 3.167,
+   "tramos": 66
+  },
+  "limite_30dB": {
+   "SIG": 3.385,
+   "BAK": 4.094,
+   "OVRL": 3.162,
+   "tramos": 66
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.38,
+  "BAK": 4.106,
+  "OVRL": 3.164,
+  "tramos": 66
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.7,
+  "despues": -5.6,
+  "reduccion_db": 1.9,
+  "cuadros": 2031
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.91,
+   "300-1000Hz": 43.08,
+   "1000-3000Hz": 34.16,
+   "3000-6000Hz": 24.0,
+   "6000-10000Hz": 13.96,
+   "10000-16000Hz": 1.78
+  },
+  "despues": {
+   "80-300Hz": 37.69,
+   "300-1000Hz": 42.82,
+   "1000-3000Hz": 33.86,
+   "3000-6000Hz": 23.7,
+   "6000-10000Hz": 13.85,
+   "10000-16000Hz": 0.4
+  },
+  "cambio_db": {
+   "80-300Hz": -0.22,
+   "300-1000Hz": -0.26,
+   "1000-3000Hz": -0.3,
+   "3000-6000Hz": -0.3,
+   "6000-10000Hz": -0.11,
+   "10000-16000Hz": -1.38
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -26.5,
+  "correlacion_con_espectro_de_voz": 0.988
+ },
+ "whisper": {
+  "palabras_antes": 2081,
+  "palabras_despues": 2079,
+  "diferencia": 0.024,
+  "antes": "Una máquina ya capta la idea de lo que piensas, y si tú pudieras, imagina despertarte mañana y escuchar, como una radio, lo que piensa cada persona que tiene cerca. Tu jefe, tu pareja, el vecino del ascensor. Durante 24 horas ningún secreto a salvo, suena superpoder, hoy lo pensamos en serio, y si pudieras leer las mentes durante un día, y al final te cuento por qué, después de ese día, quizás que",
+  "despues": "una máquina ya capta la idea de lo que piensas y si tú pudieras imagina despertarte mañana y escuchar como una radio lo que piensa cada persona que tiene cerca tu jefe tu pareja el vecino del ascensor durante 24 horas ningún secreto a salvo suena súper poder hoy lo pensamos en serio y si pudieras leer las mentes durante un día y al final te cuento por qué después de ese día quizás querrías apagarl"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.1,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 114,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 112,
+  "deriva_max_ms": 100.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 658.922,
+  "duracion_despues": 658.922,
+  "cuadros_antes": 19767,
+  "cuadros_despues": 19767,
+  "aac_kbps_antes": 116,
+  "aac_kbps_despues": 106,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 1.9 dB"
+}

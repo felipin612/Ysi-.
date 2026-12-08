@@ -25,7 +25,79 @@
    ],
    "escenario": "interior",
    "fondo3d": "cerebro",
-   "narracion": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final."
+   "narracion": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Leer",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "sobre",
+     "t0": 0.321,
+     "t1": 0.482
+    },
+    {
+     "w": "bostezos",
+     "t0": 0.482,
+     "t1": 0.982
+    },
+    {
+     "w": "te",
+     "t0": 0.982,
+     "t1": 1.143
+    },
+    {
+     "w": "puede",
+     "t0": 1.143,
+     "t1": 1.357
+    },
+    {
+     "w": "hacer",
+     "t0": 1.357,
+     "t1": 1.536
+    },
+    {
+     "w": "bostezar.",
+     "t0": 1.536,
+     "t1": 2.089
+    },
+    {
+     "w": "Intenta",
+     "t0": 2.339,
+     "t1": 2.75
+    },
+    {
+     "w": "aguantar",
+     "t0": 2.75,
+     "t1": 3.143
+    },
+    {
+     "w": "hasta",
+     "t0": 3.143,
+     "t1": 3.286
+    },
+    {
+     "w": "el",
+     "t0": 3.286,
+     "t1": 3.393
+    },
+    {
+     "w": "final.",
+     "t0": 3.393,
+     "t1": 3.554
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "leer sobre bostezos te puede hacer bostezar intenta aguantar hasta el final"
+   },
+   "audio": "media/S017/voz/s01.wav",
+   "dur": 4.16,
+   "fondo3d_src": "3d/S017/s01.mp4"
   },
   {
    "tipo": "numero",
@@ -36,7 +108,95 @@
    "iconos": [
     "libro"
    ],
-   "narracion": "En un experimento, el treinta por ciento bostezó solo por leer sobre el tema."
+   "narracion": "En un experimento, el treinta por ciento bostezó solo por leer sobre el tema.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "un",
+     "t0": 0.196,
+     "t1": 0.286
+    },
+    {
+     "w": "experimento,",
+     "t0": 0.286,
+     "t1": 1.125
+    },
+    {
+     "w": "el",
+     "t0": 1.286,
+     "t1": 1.393
+    },
+    {
+     "w": "treinta",
+     "t0": 1.393,
+     "t1": 1.679
+    },
+    {
+     "w": "por",
+     "t0": 1.679,
+     "t1": 1.83
+    },
+    {
+     "w": "ciento",
+     "t0": 1.83,
+     "t1": 1.982
+    },
+    {
+     "w": "bostezó",
+     "t0": 1.982,
+     "t1": 2.589
+    },
+    {
+     "w": "solo",
+     "t0": 2.589,
+     "t1": 2.821
+    },
+    {
+     "w": "por",
+     "t0": 2.821,
+     "t1": 2.982
+    },
+    {
+     "w": "leer",
+     "t0": 2.982,
+     "t1": 3.143
+    },
+    {
+     "w": "sobre",
+     "t0": 3.143,
+     "t1": 3.339
+    },
+    {
+     "w": "el",
+     "t0": 3.339,
+     "t1": 3.464
+    },
+    {
+     "w": "tema.",
+     "t0": 3.464,
+     "t1": 3.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 2,
+    "oido": "en un experimento el treinta por ciento vostezo solo por leer sobre el tema"
+   },
+   "audio": "media/S017/voz/s02.wav",
+   "dur": 4.3,
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "experimento"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -47,7 +207,65 @@
    "iconos": [
     "reloj"
    ],
-   "narracion": "Un bostezo dura, en promedio, unos seis segundos."
+   "narracion": "Un bostezo dura, en promedio, unos seis segundos.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "bostezo",
+     "t0": 0.179,
+     "t1": 0.607
+    },
+    {
+     "w": "dura,",
+     "t0": 0.607,
+     "t1": 0.839
+    },
+    {
+     "w": "en",
+     "t0": 0.839,
+     "t1": 1.179
+    },
+    {
+     "w": "promedio,",
+     "t0": 1.179,
+     "t1": 1.643
+    },
+    {
+     "w": "unos",
+     "t0": 1.643,
+     "t1": 1.857
+    },
+    {
+     "w": "seis",
+     "t0": 1.857,
+     "t1": 2.107
+    },
+    {
+     "w": "segundos.",
+     "t0": 2.107,
+     "t1": 2.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "un bostezo dura en promerio unos seis segundos"
+   },
+   "audio": "media/S017/voz/s03.wav",
+   "dur": 3.02,
+   "stickers": [
+    {
+     "n": "zzz",
+     "en": "bostezo"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -59,7 +277,78 @@
    "objeto": "corazon",
    "escenario": "abstracto",
    "fuente": "Provine (2005), Yawning, American Scientist",
-   "narracion": "Y empieza antes de nacer: desde la semana doce de embarazo, aproximadamente."
+   "narracion": "Y empieza antes de nacer: desde la semana doce de embarazo, aproximadamente.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "empieza",
+     "t0": 0.179,
+     "t1": 0.536
+    },
+    {
+     "w": "antes",
+     "t0": 0.536,
+     "t1": 0.893
+    },
+    {
+     "w": "de",
+     "t0": 0.893,
+     "t1": 1.054
+    },
+    {
+     "w": "nacer:",
+     "t0": 1.054,
+     "t1": 1.393
+    },
+    {
+     "w": "desde",
+     "t0": 1.607,
+     "t1": 1.768
+    },
+    {
+     "w": "la",
+     "t0": 1.768,
+     "t1": 1.964
+    },
+    {
+     "w": "semana",
+     "t0": 1.964,
+     "t1": 2.179
+    },
+    {
+     "w": "doce",
+     "t0": 2.179,
+     "t1": 2.429
+    },
+    {
+     "w": "de",
+     "t0": 2.429,
+     "t1": 2.607
+    },
+    {
+     "w": "embarazo,",
+     "t0": 2.607,
+     "t1": 3.107
+    },
+    {
+     "w": "aproximadamente.",
+     "t0": 3.107,
+     "t1": 3.536
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y empieza antes de nacer desde la semana dos de embarazo aproximadamente"
+   },
+   "audio": "media/S017/voz/s04.wav",
+   "dur": 4.15
   },
   {
    "tipo": "pregunta",
@@ -70,7 +359,73 @@
     "nube"
    ],
    "escenario": "campo",
-   "narracion": "¿Bostezamos por falta de oxígeno? Eso se creyó durante mucho tiempo."
+   "narracion": "¿Bostezamos por falta de oxígeno? Eso se creyó durante mucho tiempo.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Bostezamos",
+     "t0": 0,
+     "t1": 0.446
+    },
+    {
+     "w": "por",
+     "t0": 0.446,
+     "t1": 0.589
+    },
+    {
+     "w": "falta",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "de",
+     "t0": 0.768,
+     "t1": 0.857
+    },
+    {
+     "w": "oxígeno?",
+     "t0": 0.857,
+     "t1": 1.411
+    },
+    {
+     "w": "Eso",
+     "t0": 1.554,
+     "t1": 1.679
+    },
+    {
+     "w": "se",
+     "t0": 1.679,
+     "t1": 1.804
+    },
+    {
+     "w": "creyó",
+     "t0": 1.804,
+     "t1": 2.036
+    },
+    {
+     "w": "durante",
+     "t0": 2.036,
+     "t1": 2.196
+    },
+    {
+     "w": "mucho",
+     "t0": 2.196,
+     "t1": 2.482
+    },
+    {
+     "w": "tiempo.",
+     "t0": 2.482,
+     "t1": 2.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "vostezamos por falta de oxigeno eso se creyo durante mucho tiempo"
+   },
+   "audio": "media/S017/voz/s05.wav",
+   "dur": 3.38
   },
   {
    "tipo": "texto",
@@ -82,7 +437,85 @@
    "objeto": "cruz",
    "escenario": "laboratorio",
    "fuente": "Provine (2005), Yawning, American Scientist",
-   "narracion": "Pero respirar oxígeno puro no frenó los bostezos. Lo demostró Robert Provine."
+   "narracion": "Pero respirar oxígeno puro no frenó los bostezos. Lo demostró Robert Provine.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "respirar",
+     "t0": 0.125,
+     "t1": 0.643
+    },
+    {
+     "w": "oxígeno",
+     "t0": 0.643,
+     "t1": 1.232
+    },
+    {
+     "w": "puro",
+     "t0": 1.232,
+     "t1": 1.446
+    },
+    {
+     "w": "no",
+     "t0": 1.446,
+     "t1": 1.536
+    },
+    {
+     "w": "frenó",
+     "t0": 1.536,
+     "t1": 1.804
+    },
+    {
+     "w": "los",
+     "t0": 1.804,
+     "t1": 1.929
+    },
+    {
+     "w": "bostezos.",
+     "t0": 1.929,
+     "t1": 2.5
+    },
+    {
+     "w": "Lo",
+     "t0": 2.571,
+     "t1": 2.804
+    },
+    {
+     "w": "demostró",
+     "t0": 2.804,
+     "t1": 3.179
+    },
+    {
+     "w": "Robert",
+     "t0": 3.179,
+     "t1": 3.411
+    },
+    {
+     "w": "Provine.",
+     "t0": 3.411,
+     "t1": 3.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "pero respirar oxigeno puro no feno los bostezos lo demostro robert provine"
+   },
+   "audio": "media/S017/voz/s06.wav",
+   "dur": 4.45,
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "oxígeno"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -94,7 +527,80 @@
    "objeto": "termometro",
    "escenario": "laboratorio",
    "fuente": "ScienceDaily (2007): Yawning as a brain cooling mechanism",
-   "narracion": "Una hipótesis más nueva: el bostezo ayudaría a enfriar el cerebro."
+   "narracion": "Una hipótesis más nueva: el bostezo ayudaría a enfriar el cerebro.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "hipótesis",
+     "t0": 0.268,
+     "t1": 0.786
+    },
+    {
+     "w": "más",
+     "t0": 0.786,
+     "t1": 0.929
+    },
+    {
+     "w": "nueva:",
+     "t0": 0.929,
+     "t1": 1.196
+    },
+    {
+     "w": "el",
+     "t0": 1.554,
+     "t1": 1.696
+    },
+    {
+     "w": "bostezo",
+     "t0": 1.696,
+     "t1": 2.125
+    },
+    {
+     "w": "ayudaría",
+     "t0": 2.125,
+     "t1": 2.482
+    },
+    {
+     "w": "a",
+     "t0": 2.482,
+     "t1": 2.554
+    },
+    {
+     "w": "enfriar",
+     "t0": 2.554,
+     "t1": 2.893
+    },
+    {
+     "w": "el",
+     "t0": 2.893,
+     "t1": 2.964
+    },
+    {
+     "w": "cerebro.",
+     "t0": 2.964,
+     "t1": 3.339
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "una hipotesis mas nueva el bostezo ayudaria a enfriar el cerebro"
+   },
+   "audio": "media/S017/voz/s07.wav",
+   "dur": 3.95,
+   "stickers": [
+    {
+     "n": "cerebro",
+     "en": "cerebro"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -106,7 +612,78 @@
    "objeto": "personas",
    "escenario": "ciudad",
    "fuente": "Bartholomew y Cirulli (2014), PLoS ONE: 40–60 % de voluntarios sanos",
-   "narracion": "Y se contagia: entre cuatro y seis de cada diez adultos bostezan."
+   "narracion": "Y se contagia: entre cuatro y seis de cada diez adultos bostezan.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "se",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "contagia:",
+     "t0": 0.25,
+     "t1": 0.768
+    },
+    {
+     "w": "entre",
+     "t0": 0.768,
+     "t1": 1.054
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.054,
+     "t1": 1.339
+    },
+    {
+     "w": "y",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "seis",
+     "t0": 1.5,
+     "t1": 1.75
+    },
+    {
+     "w": "de",
+     "t0": 1.75,
+     "t1": 1.875
+    },
+    {
+     "w": "cada",
+     "t0": 1.875,
+     "t1": 2.071
+    },
+    {
+     "w": "diez",
+     "t0": 2.071,
+     "t1": 2.25
+    },
+    {
+     "w": "adultos",
+     "t0": 2.25,
+     "t1": 2.661
+    },
+    {
+     "w": "bostezan.",
+     "t0": 2.661,
+     "t1": 3.125
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y se contagia entre cuatro y seis de cada diez adultos bostezan"
+   },
+   "audio": "media/S017/voz/s08.wav",
+   "dur": 3.74
   },
   {
    "tipo": "dialogo",
@@ -122,7 +699,48 @@
    "globo": "¿Con *cualquiera*?",
    "escenario": "interior",
    "voz": "el_mirta",
-   "narracion": "¿Y se contagia igual con cualquiera?"
+   "narracion": "¿Y se contagia igual con cualquiera?",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "se",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "contagia",
+     "t0": 0.268,
+     "t1": 0.768
+    },
+    {
+     "w": "igual",
+     "t0": 0.768,
+     "t1": 0.964
+    },
+    {
+     "w": "con",
+     "t0": 0.964,
+     "t1": 1.179
+    },
+    {
+     "w": "cualquiera?",
+     "t0": 1.179,
+     "t1": 1.661
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y se contagia igual con cualquiera"
+   },
+   "audio": "media/S017/voz/s09.wav",
+   "dur": 2.5
   },
   {
    "tipo": "lista",
@@ -140,7 +758,78 @@
     "pregunta"
    ],
    "fuente": "Norscia y Palagi (2011), PLoS ONE",
-   "narracion": "No: primero con la familia, después amigos, conocidos y, al final, desconocidos."
+   "narracion": "No: primero con la familia, después amigos, conocidos y, al final, desconocidos.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "No:",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "primero",
+     "t0": 0.446,
+     "t1": 0.661
+    },
+    {
+     "w": "con",
+     "t0": 0.661,
+     "t1": 0.839
+    },
+    {
+     "w": "la",
+     "t0": 0.839,
+     "t1": 0.929
+    },
+    {
+     "w": "familia,",
+     "t0": 0.929,
+     "t1": 1.25
+    },
+    {
+     "w": "después",
+     "t0": 1.518,
+     "t1": 1.661
+    },
+    {
+     "w": "amigos,",
+     "t0": 1.661,
+     "t1": 2.054
+    },
+    {
+     "w": "conocidos",
+     "t0": 2.214,
+     "t1": 2.714
+    },
+    {
+     "w": "y,",
+     "t0": 2.714,
+     "t1": 3.036
+    },
+    {
+     "w": "al",
+     "t0": 3.232,
+     "t1": 3.357
+    },
+    {
+     "w": "final,",
+     "t0": 3.357,
+     "t1": 3.571
+    },
+    {
+     "w": "desconocidos.",
+     "t0": 3.839,
+     "t1": 4.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no primero con la familia despues amigos conocidos y al final desconocidos"
+   },
+   "audio": "media/S017/voz/s10.wav",
+   "dur": 5.0
   },
   {
    "tipo": "texto",
@@ -152,7 +841,78 @@
    "objeto": "estrella",
    "escenario": "campo",
    "fuente": "UConn Today (2010), Helt et al. · Anderson y Meno (2003)",
-   "narracion": "Los chicos recién empiezan a contagiarse hacia los cuatro o cinco años."
+   "narracion": "Los chicos recién empiezan a contagiarse hacia los cuatro o cinco años.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "chicos",
+     "t0": 0.196,
+     "t1": 0.446
+    },
+    {
+     "w": "recién",
+     "t0": 0.446,
+     "t1": 0.839
+    },
+    {
+     "w": "empiezan",
+     "t0": 0.839,
+     "t1": 1.304
+    },
+    {
+     "w": "a",
+     "t0": 1.304,
+     "t1": 1.357
+    },
+    {
+     "w": "contagiarse",
+     "t0": 1.357,
+     "t1": 1.893
+    },
+    {
+     "w": "hacia",
+     "t0": 1.893,
+     "t1": 2.0
+    },
+    {
+     "w": "los",
+     "t0": 2.0,
+     "t1": 2.143
+    },
+    {
+     "w": "cuatro",
+     "t0": 2.143,
+     "t1": 2.375
+    },
+    {
+     "w": "o",
+     "t0": 2.375,
+     "t1": 2.5
+    },
+    {
+     "w": "cinco",
+     "t0": 2.5,
+     "t1": 2.75
+    },
+    {
+     "w": "años.",
+     "t0": 2.75,
+     "t1": 3.018
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los chicos recien empiezan a contagiarse hacia los cuatro o cinco anos"
+   },
+   "audio": "media/S017/voz/s11.wav",
+   "dur": 3.63
   },
   {
    "tipo": "numero",
@@ -163,12 +923,146 @@
    "iconos": [
     "perro"
    ],
-   "narracion": "Y en un estudio, veintiún perros de veintinueve se contagiaron de una persona."
+   "narracion": "Y en un estudio, veintiún perros de veintinueve se contagiaron de una persona.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "en",
+     "t0": 0.089,
+     "t1": 0.179
+    },
+    {
+     "w": "un",
+     "t0": 0.179,
+     "t1": 0.268
+    },
+    {
+     "w": "estudio,",
+     "t0": 0.268,
+     "t1": 0.732
+    },
+    {
+     "w": "veintiún",
+     "t0": 0.732,
+     "t1": 1.375
+    },
+    {
+     "w": "perros",
+     "t0": 1.375,
+     "t1": 1.857
+    },
+    {
+     "w": "de",
+     "t0": 1.857,
+     "t1": 1.964
+    },
+    {
+     "w": "veintinueve",
+     "t0": 1.964,
+     "t1": 2.411
+    },
+    {
+     "w": "se",
+     "t0": 2.411,
+     "t1": 2.732
+    },
+    {
+     "w": "contagiaron",
+     "t0": 2.732,
+     "t1": 3.375
+    },
+    {
+     "w": "de",
+     "t0": 3.375,
+     "t1": 3.5
+    },
+    {
+     "w": "una",
+     "t0": 3.5,
+     "t1": 3.643
+    },
+    {
+     "w": "persona.",
+     "t0": 3.643,
+     "t1": 4.036
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "y en un estudio veintiuno perros de veintinueve se contagiaron de una persona"
+   },
+   "audio": "media/S017/voz/s12.wav",
+   "dur": 4.66
   },
   {
    "tipo": "cierre",
    "texto": "¿Ya *bostezaste*?",
-   "narracion": "¿Llegaste hasta aquí sin bostezar? Cuéntamelo en los comentarios."
+   "narracion": "¿Llegaste hasta aquí sin bostezar? Cuéntamelo en los comentarios.",
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "¿Llegaste",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "hasta",
+     "t0": 0.375,
+     "t1": 0.571
+    },
+    {
+     "w": "aquí",
+     "t0": 0.571,
+     "t1": 0.714
+    },
+    {
+     "w": "sin",
+     "t0": 0.714,
+     "t1": 0.857
+    },
+    {
+     "w": "bostezar?",
+     "t0": 0.857,
+     "t1": 1.339
+    },
+    {
+     "w": "Cuéntamelo",
+     "t0": 1.5,
+     "t1": 1.875
+    },
+    {
+     "w": "en",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "los",
+     "t0": 1.964,
+     "t1": 2.036
+    },
+    {
+     "w": "comentarios.",
+     "t0": 2.036,
+     "t1": 2.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "llegaste hasta aqui sin bostezar cuentamelo en los comentarios"
+   },
+   "audio": "media/S017/voz/s13.wav",
+   "dur": 3.0
   }
- ]
+ ],
+ "duracion_total": 49.94,
+ "musica": "musica/pad_ambar.wav"
 }

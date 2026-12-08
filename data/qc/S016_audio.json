@@ -1,0 +1,102 @@
+{
+ "pieza": "S016",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.269,
+  "BAK": 3.979,
+  "OVRL": 3.005,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.317,
+   "BAK": 4.04,
+   "OVRL": 3.08,
+   "tramos": 4
+  },
+  "limite_30dB": {
+   "SIG": 3.317,
+   "BAK": 4.017,
+   "OVRL": 3.069,
+   "tramos": 4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.335,
+  "BAK": 4.063,
+  "OVRL": 3.106,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.4,
+  "despues": -7.2,
+  "reduccion_db": 2.8,
+  "cuadros": 89
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.22,
+   "300-1000Hz": 43.39,
+   "1000-3000Hz": 34.47,
+   "3000-6000Hz": 24.69,
+   "6000-10000Hz": 14.1,
+   "10000-16000Hz": 2.81
+  },
+  "despues": {
+   "80-300Hz": 37.02,
+   "300-1000Hz": 43.15,
+   "1000-3000Hz": 34.21,
+   "3000-6000Hz": 24.38,
+   "6000-10000Hz": 13.72,
+   "10000-16000Hz": 0.13
+  },
+  "cambio_db": {
+   "80-300Hz": -0.2,
+   "300-1000Hz": -0.24,
+   "1000-3000Hz": -0.26,
+   "3000-6000Hz": -0.31,
+   "6000-10000Hz": -0.38,
+   "10000-16000Hz": -2.68
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -30.2,
+  "correlacion_con_espectro_de_voz": 0.973
+ },
+ "whisper": {
+  "palabras_antes": 128,
+  "palabras_despues": 128,
+  "diferencia": 0.0156,
+  "antes": "El Aguinaldo nació por decreto hace más de 80 años. Fue el 20 de diciembre de 1945. Lo firmó el presidente de facto del Miro Farrell. Al principio se pagaba una sola vez, el 31 de diciembre. Era la doceava parte de todo lo cobrado en el año. ¿Por qué un doceavo? Porque equivale a un mes más de sueldo. Un año después, en 1946 se convirtió en ley. En 1968 se dividió en dos pagos. Hoy cada cuota en l",
+  "despues": "El aguinaldo nació por decreto, hace más de 80 años. Fue el 20 de diciembre de 1945. Lo firmó el presidente de facto del Miro Farrell. Al principio se pagaba una sola vez, el 31 de diciembre. Era la doceava parte de todo lo cobrado en el año. ¿Por qué un doceavo? Porque equivale a un mes más de sueldo. Un año después, en 1946, se convirtió en ley. En 1968 se dividió en dos pagos. Hoy cada cuota es"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.3,
+  "final_lufs": -15.0,
+  "final_tp": -1.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.6,
+  "duracion_despues": 43.52,
+  "cuadros_antes": 1305,
+  "cuadros_despues": 1305,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 157,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 2.8 dB"
+}

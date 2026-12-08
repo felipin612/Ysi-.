@@ -1,0 +1,983 @@
+{
+ "id": "S016",
+ "formato": "9:16",
+ "out_dir": "media/S016/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El aguinaldo nació por decreto, hace más de ochenta años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Fue el veinte de diciembre de mil novecientos cuarenta y cinco.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Lo firmó el presidente de facto Edelmiro Farrell.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Al principio se pagaba una sola vez: el treinta y uno de diciembre.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Era la doceava parte de todo lo cobrado en el año.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "¿Por qué un doceavo? Porque equivale a un mes más de sueldo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Un año después, en mil novecientos cuarenta y seis, se convirtió en ley.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "En mil novecientos sesenta y ocho se dividió en dos pagos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Hoy cada cuota es la mitad del mejor sueldo del semestre.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Y la de diciembre vence el dieciocho.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "¿Y la palabra aguinaldo? Su origen no es seguro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Una teoría dice que viene del latín hoc in anno: en este año.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Llega cada diciembre desde entonces. ¿En qué vas a gastar el tuyo?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S016/voz/s01.wav",
+   "dur": 2.47,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "el aguinaldo nacio por decreto hace mas de ochenta anos"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "aguinaldo",
+     "t0": 0.179,
+     "t1": 0.571
+    },
+    {
+     "w": "nació",
+     "t0": 0.571,
+     "t1": 0.786
+    },
+    {
+     "w": "por",
+     "t0": 0.786,
+     "t1": 0.911
+    },
+    {
+     "w": "decreto,",
+     "t0": 0.911,
+     "t1": 1.339
+    },
+    {
+     "w": "hace",
+     "t0": 1.339,
+     "t1": 1.554
+    },
+    {
+     "w": "más",
+     "t0": 1.554,
+     "t1": 1.75
+    },
+    {
+     "w": "de",
+     "t0": 1.75,
+     "t1": 1.839
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "años.",
+     "t0": 2.018,
+     "t1": 2.357
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S016/voz/s02.wav",
+   "dur": 2.34,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "fue el veinte de diciembre de mil novecientos cuarenta y cinco"
+   },
+   "palabras": [
+    {
+     "w": "Fue",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "el",
+     "t0": 0.196,
+     "t1": 0.268
+    },
+    {
+     "w": "veinte",
+     "t0": 0.268,
+     "t1": 0.464
+    },
+    {
+     "w": "de",
+     "t0": 0.464,
+     "t1": 0.625
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.625,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.125
+    },
+    {
+     "w": "mil",
+     "t0": 1.125,
+     "t1": 1.346
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.346,
+     "t1": 1.568
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.568,
+     "t1": 1.789
+    },
+    {
+     "w": "y",
+     "t0": 1.789,
+     "t1": 2.011
+    },
+    {
+     "w": "cinco.",
+     "t0": 2.011,
+     "t1": 2.232
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S016/voz/s03.wav",
+   "dur": 2.39,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.824,
+    "tomas": 4,
+    "oido": "lo firmo el presidente de facto del miro farrell"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "firmó",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "el",
+     "t0": 0.518,
+     "t1": 0.589
+    },
+    {
+     "w": "presidente",
+     "t0": 0.589,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.214
+    },
+    {
+     "w": "facto",
+     "t0": 1.214,
+     "t1": 1.482
+    },
+    {
+     "w": "Edelmiro",
+     "t0": 1.482,
+     "t1": 1.946
+    },
+    {
+     "w": "Farrell.",
+     "t0": 1.946,
+     "t1": 2.286
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S016/voz/s04.wav",
+   "dur": 3.91,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al principio se pagaba una sola vez el treinta y uno de diciembre"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "principio",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "se",
+     "t0": 0.554,
+     "t1": 0.893
+    },
+    {
+     "w": "pagaba",
+     "t0": 0.893,
+     "t1": 1.304
+    },
+    {
+     "w": "una",
+     "t0": 1.304,
+     "t1": 1.589
+    },
+    {
+     "w": "sola",
+     "t0": 1.589,
+     "t1": 1.839
+    },
+    {
+     "w": "vez:",
+     "t0": 1.839,
+     "t1": 2.125
+    },
+    {
+     "w": "el",
+     "t0": 2.339,
+     "t1": 2.536
+    },
+    {
+     "w": "treinta",
+     "t0": 2.536,
+     "t1": 2.673
+    },
+    {
+     "w": "y",
+     "t0": 2.673,
+     "t1": 2.81
+    },
+    {
+     "w": "uno",
+     "t0": 2.81,
+     "t1": 2.946
+    },
+    {
+     "w": "de",
+     "t0": 2.946,
+     "t1": 3.411
+    },
+    {
+     "w": "diciembre.",
+     "t0": 3.411,
+     "t1": 3.804
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S016/voz/s05.wav",
+   "dur": 2.38,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "era la doceava parte de todo lo cobrado en el ano"
+   },
+   "palabras": [
+    {
+     "w": "Era",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "la",
+     "t0": 0.268,
+     "t1": 0.375
+    },
+    {
+     "w": "doceava",
+     "t0": 0.375,
+     "t1": 0.768
+    },
+    {
+     "w": "parte",
+     "t0": 0.768,
+     "t1": 1.036
+    },
+    {
+     "w": "de",
+     "t0": 1.036,
+     "t1": 1.232
+    },
+    {
+     "w": "todo",
+     "t0": 1.232,
+     "t1": 1.446
+    },
+    {
+     "w": "lo",
+     "t0": 1.446,
+     "t1": 1.571
+    },
+    {
+     "w": "cobrado",
+     "t0": 1.571,
+     "t1": 1.911
+    },
+    {
+     "w": "en",
+     "t0": 1.911,
+     "t1": 2.0
+    },
+    {
+     "w": "el",
+     "t0": 2.0,
+     "t1": 2.089
+    },
+    {
+     "w": "año.",
+     "t0": 2.089,
+     "t1": 2.268
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S016/voz/s06.wav",
+   "dur": 2.87,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que un doceavo porque equivale a un mes mas de sueldo"
+   },
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "qué",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "un",
+     "t0": 0.304,
+     "t1": 0.411
+    },
+    {
+     "w": "doceavo?",
+     "t0": 0.411,
+     "t1": 0.804
+    },
+    {
+     "w": "Porque",
+     "t0": 1.196,
+     "t1": 1.357
+    },
+    {
+     "w": "equivale",
+     "t0": 1.357,
+     "t1": 1.732
+    },
+    {
+     "w": "a",
+     "t0": 1.732,
+     "t1": 1.786
+    },
+    {
+     "w": "un",
+     "t0": 1.786,
+     "t1": 1.857
+    },
+    {
+     "w": "mes",
+     "t0": 1.857,
+     "t1": 2.054
+    },
+    {
+     "w": "más",
+     "t0": 2.054,
+     "t1": 2.232
+    },
+    {
+     "w": "de",
+     "t0": 2.232,
+     "t1": 2.357
+    },
+    {
+     "w": "sueldo.",
+     "t0": 2.357,
+     "t1": 2.75
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S016/voz/s07.wav",
+   "dur": 3.19,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un ano despues en mil novecientos cuarenta y seis se convirtio en ley"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "año",
+     "t0": 0.089,
+     "t1": 0.214
+    },
+    {
+     "w": "después,",
+     "t0": 0.214,
+     "t1": 0.464
+    },
+    {
+     "w": "en",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "mil",
+     "t0": 0.893,
+     "t1": 1.132
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.132,
+     "t1": 1.371
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.371,
+     "t1": 1.611
+    },
+    {
+     "w": "y",
+     "t0": 1.611,
+     "t1": 1.85
+    },
+    {
+     "w": "seis,",
+     "t0": 1.85,
+     "t1": 2.089
+    },
+    {
+     "w": "se",
+     "t0": 2.089,
+     "t1": 2.5
+    },
+    {
+     "w": "convirtió",
+     "t0": 2.5,
+     "t1": 2.875
+    },
+    {
+     "w": "en",
+     "t0": 2.875,
+     "t1": 2.946
+    },
+    {
+     "w": "ley.",
+     "t0": 2.946,
+     "t1": 3.071
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S016/voz/s08.wav",
+   "dur": 2.7,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos sesenta y ocho se dividio en dos pagos"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "mil",
+     "t0": 0.179,
+     "t1": 0.382
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.382,
+     "t1": 0.586
+    },
+    {
+     "w": "sesenta",
+     "t0": 0.586,
+     "t1": 0.789
+    },
+    {
+     "w": "y",
+     "t0": 0.789,
+     "t1": 0.993
+    },
+    {
+     "w": "ocho",
+     "t0": 0.993,
+     "t1": 1.196
+    },
+    {
+     "w": "se",
+     "t0": 1.196,
+     "t1": 1.714
+    },
+    {
+     "w": "dividió",
+     "t0": 1.714,
+     "t1": 2.0
+    },
+    {
+     "w": "en",
+     "t0": 2.0,
+     "t1": 2.054
+    },
+    {
+     "w": "dos",
+     "t0": 2.054,
+     "t1": 2.161
+    },
+    {
+     "w": "pagos.",
+     "t0": 2.161,
+     "t1": 2.589
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S016/voz/s09.wav",
+   "dur": 2.74,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "hoy cada cuota en la mitad del mejor sueldo del semestre"
+   },
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "cada",
+     "t0": 0.232,
+     "t1": 0.464
+    },
+    {
+     "w": "cuota",
+     "t0": 0.464,
+     "t1": 0.821
+    },
+    {
+     "w": "es",
+     "t0": 0.821,
+     "t1": 0.911
+    },
+    {
+     "w": "la",
+     "t0": 0.911,
+     "t1": 0.982
+    },
+    {
+     "w": "mitad",
+     "t0": 0.982,
+     "t1": 1.196
+    },
+    {
+     "w": "del",
+     "t0": 1.196,
+     "t1": 1.429
+    },
+    {
+     "w": "mejor",
+     "t0": 1.429,
+     "t1": 1.679
+    },
+    {
+     "w": "sueldo",
+     "t0": 1.679,
+     "t1": 2.089
+    },
+    {
+     "w": "del",
+     "t0": 2.089,
+     "t1": 2.196
+    },
+    {
+     "w": "semestre.",
+     "t0": 2.196,
+     "t1": 2.625
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S016/voz/s10.wav",
+   "dur": 1.59,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "y la de diciembre vence el dieciocho"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "la",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "de",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.357,
+     "t1": 0.75
+    },
+    {
+     "w": "vence",
+     "t0": 0.964,
+     "t1": 1.196
+    },
+    {
+     "w": "el",
+     "t0": 1.196,
+     "t1": 1.25
+    },
+    {
+     "w": "dieciocho.",
+     "t0": 1.25,
+     "t1": 1.482
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S016/voz/s11.wav",
+   "dur": 2.62,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "y la palabra guinaldo su origen no es seguro"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "la",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "palabra",
+     "t0": 0.268,
+     "t1": 0.536
+    },
+    {
+     "w": "aguinaldo?",
+     "t0": 0.536,
+     "t1": 1.25
+    },
+    {
+     "w": "Su",
+     "t0": 1.25,
+     "t1": 1.464
+    },
+    {
+     "w": "origen",
+     "t0": 1.464,
+     "t1": 1.929
+    },
+    {
+     "w": "no",
+     "t0": 1.929,
+     "t1": 2.179
+    },
+    {
+     "w": "es",
+     "t0": 2.179,
+     "t1": 2.304
+    },
+    {
+     "w": "seguro.",
+     "t0": 2.304,
+     "t1": 2.518
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S016/voz/s12.wav",
+   "dur": 3.26,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 4,
+    "oido": "una teoria dice que viene del latin ok inano en este ano"
+   },
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "teoría",
+     "t0": 0.25,
+     "t1": 0.643
+    },
+    {
+     "w": "dice",
+     "t0": 0.643,
+     "t1": 0.839
+    },
+    {
+     "w": "que",
+     "t0": 0.839,
+     "t1": 1.0
+    },
+    {
+     "w": "viene",
+     "t0": 1.0,
+     "t1": 1.179
+    },
+    {
+     "w": "del",
+     "t0": 1.179,
+     "t1": 1.339
+    },
+    {
+     "w": "latín",
+     "t0": 1.339,
+     "t1": 1.661
+    },
+    {
+     "w": "hoc",
+     "t0": 1.661,
+     "t1": 1.935
+    },
+    {
+     "w": "in",
+     "t0": 1.935,
+     "t1": 2.208
+    },
+    {
+     "w": "anno:",
+     "t0": 2.208,
+     "t1": 2.482
+    },
+    {
+     "w": "en",
+     "t0": 2.482,
+     "t1": 2.714
+    },
+    {
+     "w": "este",
+     "t0": 2.714,
+     "t1": 2.929
+    },
+    {
+     "w": "año.",
+     "t0": 2.929,
+     "t1": 3.161
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S016/voz/s13.wav",
+   "dur": 2.75,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "llega cada diciembre desde entonces en que vas a captar el tuyo"
+   },
+   "palabras": [
+    {
+     "w": "Llega",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "cada",
+     "t0": 0.304,
+     "t1": 0.464
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.464,
+     "t1": 0.875
+    },
+    {
+     "w": "desde",
+     "t0": 0.875,
+     "t1": 1.018
+    },
+    {
+     "w": "entonces.",
+     "t0": 1.018,
+     "t1": 1.446
+    },
+    {
+     "w": "¿En",
+     "t0": 1.679,
+     "t1": 1.75
+    },
+    {
+     "w": "qué",
+     "t0": 1.75,
+     "t1": 1.875
+    },
+    {
+     "w": "vas",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "a",
+     "t0": 1.964,
+     "t1": 2.054
+    },
+    {
+     "w": "gastar",
+     "t0": 2.054,
+     "t1": 2.304
+    },
+    {
+     "w": "el",
+     "t0": 2.304,
+     "t1": 2.375
+    },
+    {
+     "w": "tuyo?",
+     "t0": 2.375,
+     "t1": 2.643
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s03",
+  "s12"
+ ],
+ "finished": "2026-12-08T11:16:23+0000",
+ "seconds": 572
+}
