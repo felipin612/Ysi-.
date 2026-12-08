@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-08T15:18:19-03:00",
+ "actualizado": "2026-12-08T20:00:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "08/12: S015 programado (09/12); L006 (14/12) y S016/S017 (10/12) escritos, verificados y en producción (P017, P018); t003 con 4 ideas nuevas",
+   "tarea": "Informe diario 08/12 enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T08:04:11-03:00",
+   "ultima_actividad": "2026-12-08T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -117,9 +117,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 07/12 y análisis; informe enviado 20:00",
+   "tarea": "Estadísticas 08/12 e informe enviado 20:00 ART (Windsor: YouTube hasta 06/12; TikTok hasta 07/12; Instagram sin seguidores)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T20:00:30-03:00",
+   "ultima_actividad": "2026-12-08T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,0 +1,525 @@
+{
+ "fecha": "2026-12-08",
+ "actualizado": "2026-12-08T19:26:02-03:00",
+ "nota_general": "Consultas a Windsor.ai hechas al cierre del día. Cifras de cada plataforma separadas; métricas no disponibles se marcan null.",
+ "youtube": {
+  "cuenta": "133864 (e2958613@gmail.com)",
+  "periodo_canal": "2026-12-02 a 2026-12-06",
+  "sin_dato": [
+   "2026-12-07",
+   "2026-12-08"
+  ],
+  "canal_diario": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 112,
+    "minutos_vistos": 9,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "duracion_media_s": 15.0,
+    "pct_visto_medio": 28.88,
+    "shorts_engaged_views": 36
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 1085,
+    "minutos_vistos": 212,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0,
+    "duracion_media_s": 31.25,
+    "pct_visto_medio": 57.99,
+    "shorts_engaged_views": 407
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 127,
+    "minutos_vistos": 57,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0,
+    "duracion_media_s": 57.97,
+    "pct_visto_medio": 31.22,
+    "shorts_engaged_views": 59
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 2621,
+    "minutos_vistos": 444,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0,
+    "duracion_media_s": 22.42,
+    "pct_visto_medio": 55.84,
+    "shorts_engaged_views": 1188
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 2531,
+    "minutos_vistos": 329,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0,
+    "duracion_media_s": 16.21,
+    "pct_visto_medio": 38.01,
+    "shorts_engaged_views": 1218
+   }
+  ],
+  "resumen_canal_02_06": {
+   "vistas": 6476,
+   "minutos_vistos": 1051,
+   "suscriptores_ganados": 7,
+   "suscriptores_perdidos": 0
+  },
+  "por_video_02_06": [
+   {
+    "video": "0A-4RIYacG4",
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "tipo": "largo",
+    "publicado": "2026-12-02",
+    "vistas": 4,
+    "minutos_vistos": 0,
+    "duracion_media_s": 0,
+    "pct_visto": 5.93,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "PrilYCGpiv0",
+    "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
+    "tipo": "largo",
+    "publicado": "2026-12-04",
+    "vistas": 40,
+    "minutos_vistos": 46,
+    "duracion_media_s": 110.4,
+    "pct_visto": 30.1,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "tipo": "shorts",
+    "publicado": "2026-12-02",
+    "vistas": 215,
+    "minutos_vistos": 12,
+    "duracion_media_s": 12.0,
+    "pct_visto": 40.21,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "tipo": "shorts",
+    "publicado": "2026-12-03",
+    "vistas": 943,
+    "minutos_vistos": 224,
+    "duracion_media_s": 31.26,
+    "pct_visto": 58.8,
+    "suscriptores_ganados": 3
+   },
+   {
+    "video": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "tipo": "shorts",
+    "publicado": "2026-12-03",
+    "vistas": 120,
+    "minutos_vistos": 4,
+    "duracion_media_s": 18.46,
+    "pct_visto": 37.5,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "tipo": "shorts",
+    "publicado": "2026-12-03",
+    "vistas": 170,
+    "minutos_vistos": 13,
+    "duracion_media_s": 17.33,
+    "pct_visto": 36.25,
+    "suscriptores_ganados": 1
+   },
+   {
+    "video": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 347,
+    "minutos_vistos": 16,
+    "duracion_media_s": 20.0,
+    "pct_visto": 40.26,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico. ¿Qué pasó?",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 1395,
+    "minutos_vistos": 198,
+    "duracion_media_s": 17.27,
+    "pct_visto": 42.27,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 1011,
+    "minutos_vistos": 248,
+    "duracion_media_s": 28.67,
+    "pct_visto": 77.61,
+    "suscriptores_ganados": 2
+   },
+   {
+    "video": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "tipo": "shorts",
+    "publicado": "2026-12-06",
+    "vistas": 1162,
+    "minutos_vistos": 150,
+    "duracion_media_s": 16.95,
+    "pct_visto": 38.03,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "tipo": "shorts",
+    "publicado": "2026-12-06",
+    "vistas": 1069,
+    "minutos_vistos": 130,
+    "duracion_media_s": 14.29,
+    "pct_visto": 33.77,
+    "suscriptores_ganados": 0
+   }
+  ],
+  "resumen_por_formato_02_06": {
+   "shorts": {
+    "n": 9,
+    "vistas": 6432,
+    "minutos_vistos": 995,
+    "suscriptores_atribuidos": 6
+   },
+   "largos": {
+    "n": 2,
+    "vistas": 44,
+    "minutos_vistos": 46,
+    "suscriptores_atribuidos": 0
+   }
+  },
+  "ctr": "no disponible en el conector Windsor"
+ },
+ "tiktok_organic": {
+  "cuenta": "¿Y SI…? (_0006O1V5rtEenyq7RJOlRAADhWECEENx8Ae)",
+  "diario": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 145,
+    "likes": 9,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores_total": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 550,
+    "likes": 17,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores_total": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 365,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores_total": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 978,
+    "likes": 40,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores_total": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 2122,
+    "likes": 87,
+    "comentarios": 3,
+    "compartidos": 1,
+    "seguidores_total": 1
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 687,
+    "likes": 31,
+    "comentarios": 0,
+    "compartidos": 4,
+    "seguidores_total": 1
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": null,
+    "likes": null,
+    "comentarios": null,
+    "compartidos": null,
+    "seguidores_total": 2,
+    "nota": "día parcial, sin vistas todavía"
+   }
+  ],
+  "resumen_02_07": {
+   "vistas": 4847,
+   "likes": 195,
+   "comentarios": 3,
+   "compartidos": 5
+  },
+  "seguidores": {
+   "crecimiento_neto_02_08": 2,
+   "nota": "el campo de seguidores ganados por día marca 0 en todos los días; se informa el total, que sube de 0 a 2"
+  },
+  "por_publicacion": [
+   {
+    "id": "7716221560511761670",
+    "fecha": "2026-12-06",
+    "texto": "267 millones de kilos de yerba",
+    "vistas": 577,
+    "likes": 32,
+    "comentarios": 3,
+    "compartidos": 4,
+    "pct_visto_completo": 2.88
+   },
+   {
+    "id": "7716279940357967110",
+    "fecha": "2026-12-06",
+    "texto": "Pidió tocar una serpiente 15 veces",
+    "vistas": 504,
+    "likes": 35,
+    "comentarios": 0,
+    "compartidos": 0,
+    "pct_visto_completo": 9.14
+   },
+   {
+    "id": "7716593562858622260",
+    "fecha": "2026-12-07",
+    "texto": "Sobrevivió a Hiroshima… (07/12)",
+    "vistas": 471,
+    "likes": 23,
+    "comentarios": 0,
+    "compartidos": 0,
+    "pct_visto_completo": 7.36
+   },
+   {
+    "id": "7715604023453158676",
+    "fecha": "2026-12-05",
+    "texto": "Hungría 1946: precios cada 15 horas",
+    "vistas": 471,
+    "likes": 14,
+    "comentarios": 0,
+    "compartidos": 0,
+    "pct_visto_completo": 3.81
+   },
+   {
+    "id": "7715851255234432277",
+    "fecha": "2026-12-05",
+    "texto": "Nada la asustaba… (miedo)",
+    "vistas": 417,
+    "likes": 26,
+    "comentarios": 0,
+    "compartidos": 0,
+    "pct_visto_completo": 3.14
+   },
+   {
+    "id": "7715974633605827847",
+    "fecha": "2026-12-06",
+    "texto": "11 días sin dormir",
+    "vistas": 462,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 1,
+    "pct_visto_completo": 5.49
+   },
+   {
+    "id": "7716965373991537940",
+    "fecha": "2026-12-08",
+    "texto": "¿Por qué tu teclado no está en orden alfabético? (08/12, parcial)",
+    "vistas": 311,
+    "likes": 3,
+    "comentarios": 0,
+    "compartidos": 0,
+    "pct_visto_completo": 11.02
+   },
+   {
+    "id": "7716716935979011348",
+    "fecha": "2026-12-08",
+    "texto": "¿Duermes 6 horas? (08/12 00:02 UTC, parcial)",
+    "vistas": 365,
+    "likes": 24,
+    "comentarios": 0,
+    "compartidos": 1,
+    "pct_visto_completo": 4.24
+   }
+  ]
+ },
+ "instagram": {
+  "cuenta": "ysi12337 (17841476029174752)",
+  "diario": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 117,
+    "alcance": 107,
+    "likes": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 42,
+    "alcance": 39,
+    "likes": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 25,
+    "alcance": 24,
+    "likes": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 255,
+    "alcance": 227,
+    "likes": 1,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 1
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 271,
+    "alcance": 244,
+    "likes": 1,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 1
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 254,
+    "alcance": 227,
+    "likes": 2,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 2
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 124,
+    "alcance": 110,
+    "likes": 1,
+    "guardados": 0,
+    "compartidos": 0,
+    "interacciones": 1,
+    "nota": "día parcial"
+   }
+  ],
+  "seguidores": "sin datos todavía (campos de seguidores devuelven null)",
+  "resumen_02_07": {
+   "vistas": 964,
+   "alcance": 868,
+   "interacciones": 5
+  },
+  "por_publicacion_12_reels": [
+   {
+    "fecha": "2026-12-02",
+    "texto": "Un billete de 100 billones",
+    "vistas": 117,
+    "alcance": 108,
+    "tiempo_medio_ms": 6758
+   },
+   {
+    "fecha": "2026-12-03",
+    "texto": "Alemania 1923",
+    "vistas": 4,
+    "alcance": 4,
+    "tiempo_medio_ms": 2182
+   },
+   {
+    "fecha": "2026-12-03",
+    "texto": "Ella no puede sentir miedo",
+    "vistas": 26,
+    "alcance": 22,
+    "tiempo_medio_ms": 5026
+   },
+   {
+    "fecha": "2026-12-04",
+    "texto": "Hungría 1946",
+    "vistas": 20,
+    "alcance": 19,
+    "tiempo_medio_ms": 6598
+   },
+   {
+    "fecha": "2026-12-04",
+    "texto": "Sobrevivió a Hiroshima (04/12)",
+    "vistas": 18,
+    "alcance": 18,
+    "tiempo_medio_ms": 4457
+   },
+   {
+    "fecha": "2026-12-05",
+    "texto": "11 días sin dormir",
+    "vistas": 122,
+    "alcance": 110,
+    "tiempo_medio_ms": 7654
+   },
+   {
+    "fecha": "2026-12-05",
+    "texto": "Nada la asustaba",
+    "vistas": 136,
+    "alcance": 118,
+    "tiempo_medio_ms": 10010
+   },
+   {
+    "fecha": "2026-12-06",
+    "texto": "Pidió tocar una serpiente",
+    "vistas": 149,
+    "alcance": 128,
+    "tiempo_medio_ms": 8017
+   },
+   {
+    "fecha": "2026-12-06",
+    "texto": "267 millones de kilos de yerba",
+    "vistas": 124,
+    "alcance": 116,
+    "tiempo_medio_ms": 8940
+   },
+   {
+    "fecha": "2026-12-07",
+    "texto": "¿Duermes 6 horas?",
+    "vistas": 115,
+    "alcance": 107,
+    "tiempo_medio_ms": 6205
+   },
+   {
+    "fecha": "2026-12-07",
+    "texto": "Sobrevivió a Hiroshima (07/12)",
+    "vistas": 136,
+    "alcance": 119,
+    "tiempo_medio_ms": 8828
+   },
+   {
+    "fecha": "2026-12-08",
+    "texto": "¿Por qué tu teclado no está en orden alfabético?",
+    "vistas": 127,
+    "alcance": 110,
+    "tiempo_medio_ms": 11610
+   }
+  ]
+ },
+ "muestra_y_limitaciones": "Muestra pequeña en todas las plataformas (menos de 15 piezas por formato). No se extraen conclusiones de estrategia; ver Análisis en el informe."
+}

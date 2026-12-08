@@ -47,3 +47,7 @@
 {"t": "2026-12-08T15:18:19-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S016 y S017 programados (10/12 12:30 y 19:30)", "100"]}
 {"t": "2026-12-08T15:18:19-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S016 y S017 programados (10/12 13:00 y 21:00)", "100"]}
 {"t": "2026-12-08T15:18:19-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control S016, S017 y L006 revisadas: sin textos cortados", "100"]}
+{"t": "2026-12-08T19:23:40-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 08/12 e informe diario", "10"]}
+{"t": "2026-12-08T19:23:40-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 08/12 (coordinación)", "20"]}
+{"t": "2026-12-08T20:00:31-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 08/12 e informe enviado 20:00 ART (Windsor: YouTube hasta 06/12; TikTok hasta 07/12; Instagram sin seguidores)", "100"]}
+{"t": "2026-12-08T20:00:31-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 08/12 enviado 20:00 ART", "100"]}
