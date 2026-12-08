@@ -42,3 +42,8 @@
 {"t": "2026-12-08T10:33:46-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L006 (primer cuadro del video)"]}
 {"t": "2026-12-08T10:33:46-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L006", "50"]}
 {"t": "2026-12-08T10:35:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L006: GATE PASS"]}
+{"t": "2026-12-08T15:18:19-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 08/12 tarde: S016 repuesto en publicar y produce.py corregido; workflows OK", "100"]}
+{"t": "2026-12-08T15:18:19-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S016, S017 y L006 programados; S011 con enlace a L003; S012 pendiente de enlace", "100"]}
+{"t": "2026-12-08T15:18:19-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S016 y S017 programados (10/12 12:30 y 19:30)", "100"]}
+{"t": "2026-12-08T15:18:19-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S016 y S017 programados (10/12 13:00 y 21:00)", "100"]}
+{"t": "2026-12-08T15:18:19-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control S016, S017 y L006 revisadas: sin textos cortados", "100"]}

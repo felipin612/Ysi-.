@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T10:35:11-03:00",
+ "actualizado": "2026-12-08T15:18:19-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S015 programado 09/12 19:30 (tráiler L004)",
+   "tarea": "S016, S017 y L006 programados; S011 con enlace a L003; S012 pendiente de enlace",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T07:49:26-03:00",
+   "ultima_actividad": "2026-12-08T15:18:19-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S015 programado 09/12 21:00",
+   "tarea": "S016 y S017 programados (10/12 13:00 y 21:00)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T07:49:26-03:00",
+   "ultima_actividad": "2026-12-08T15:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S015 programado 09/12 19:30",
+   "tarea": "S016 y S017 programados (10/12 12:30 y 19:30)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T07:49:26-03:00",
+   "ultima_actividad": "2026-12-08T15:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -125,17 +125,17 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 07/12 tarde: Actions OK; rama publicar reparada (S014 repuesto, protección de pedidos listos); P016 (S015) subido",
+   "tarea": "Vigilancia 08/12 tarde: S016 repuesto en publicar y produce.py corregido; workflows OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T15:20:24-03:00",
+   "ultima_actividad": "2026-12-08T15:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "L006: GATE PASS",
+   "tarea": "Hojas de control S016, S017 y L006 revisadas: sin textos cortados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T10:35:11-03:00",
+   "ultima_actividad": "2026-12-08T15:18:19-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

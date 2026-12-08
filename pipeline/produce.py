@@ -319,7 +319,9 @@ def publicar(paths, keep=20):
     for jp in (ROOT / "jobs/produce").glob("*.json"):
         try:
             job = json.loads(jp.read_text())
-            if job.get("estado") == "listo":
+            # 08/12: también 'en_proceso'/'pendiente'/'reintentar' — S016 se borró de la rama mientras su propio
+            # pedido P017 (S016+S017) seguía en_proceso y luego al publicar L006 en la misma ejecución.
+            if job.get("estado") in ("listo", "en_proceso", "pendiente", "reintentar"):
                 protegidas.update(pz for pz in job.get("piezas", []) if pz not in con_posts)
         except Exception:
             pass

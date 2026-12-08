@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1454bf6f7991d6c5cd0a14",
  "programado": "2026-12-07T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/iBqY9tP8_n8",
+ "estado": "publicado",
  "registrado": "2026-12-05T15:15:42-03:00",
  "sha256": "da2c49a943e6ca5540502d041fe698aa0b74f03b668e36b1b7ac6f4a932654ca",
  "formato": "9:16",
@@ -13,5 +13,30 @@
  "idea": "I005",
  "titulo": "Dormir 6 horas durante dos semanas: lo que le hace a tu cerebro",
  "duracion": 31.1,
- "largo_relacionado": "L003"
+ "largo_relacionado": "L003",
+ "cambios": [
+  {
+   "t": "2026-12-08T15:17:48-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-08T15:17:48-03:00",
+   "publicado_en": "2026-12-07T19:31:08-03:00"
+  },
+  {
+   "t": "2026-12-08T15:17:57-03:00",
+   "video_id": "iBqY9tP8_n8"
+  },
+  {
+   "t": "2026-12-08T15:17:57-03:00",
+   "url": "https://www.youtube.com/shorts/iBqY9tP8_n8"
+  },
+  {
+   "t": "2026-12-08T15:18:08-03:00",
+   "enlace_largo": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE"
+  }
+ ],
+ "publicado_en": "2026-12-07T19:31:08-03:00",
+ "video_id": "iBqY9tP8_n8",
+ "enlace_largo": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE"
 }

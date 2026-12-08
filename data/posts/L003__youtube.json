@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1303a488def3dc6eb9cb12",
  "programado": "2026-12-07T18:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE",
+ "estado": "publicado",
  "registrado": "2026-12-04T15:17:15-03:00",
  "sha256": "250a414faf52255b112cb9df576c403bff2df17ec7cdb264625ff086be5a6e59",
  "formato": "16:9",
@@ -13,5 +13,25 @@
  "idea": "I005",
  "titulo": "¿Y si dejaras de dormir? Lo que le pasa a tu cerebro día por día",
  "duracion": 714.86,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-08T15:17:48-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-08T15:17:48-03:00",
+   "publicado_en": "2026-12-07T18:03:04-03:00"
+  },
+  {
+   "t": "2026-12-08T15:17:57-03:00",
+   "video_id": "WZ3_Cw7ztqE"
+  },
+  {
+   "t": "2026-12-08T15:17:57-03:00",
+   "url": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE"
+  }
+ ],
+ "publicado_en": "2026-12-07T18:03:04-03:00",
+ "video_id": "WZ3_Cw7ztqE"
 }
