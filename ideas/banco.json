@@ -1171,6 +1171,90 @@
    "creada": "2026-12-06",
    "creada_por": "tendencias (t002)",
    "nota": "t002: se complementa con I039 (vitel toné); no producir las dos la misma semana. Datos por verificar."
+  },
+  {
+   "id": "I054",
+   "categoria": "D",
+   "titulo_provisional": "Gemínidas: la lluvia de estrellas que viene de una roca, no de un cometa",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 8,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 77.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-08",
+   "creada_por": "tendencias (t003)",
+   "nota": "t003: publicar 12 o 13/12 (pico la noche del 13 al 14/12, Luna creciente fina). Verificar con NASA/AMS antes: asteroide 3200 Faetón, tasa por hora."
+  },
+  {
+   "id": "I055",
+   "categoria": "A",
+   "titulo_provisional": "El día en que Ushuaia casi no tiene noche: el solsticio del 21 de diciembre",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 8,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 8,
+    "serie": 7
+   },
+   "puntaje_total": 77.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-08",
+   "creada_por": "tendencias (t003)",
+   "nota": "t003: publicar 19-21/12. Solsticio 21/12/2026 20:50 UTC; 17 h 20 min de luz en Ushuaia (Star Walk): verificar con fuente oficial (SHN/Observatorio) antes."
+  },
+  {
+   "id": "I056",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué en diciembre hace calor aquí y frío en el norte? (no es la distancia al Sol)",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 9,
+    "competencia": 6,
+    "serie": 7
+   },
+   "puntaje_total": 71.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-08",
+   "creada_por": "tendencias (t003)",
+   "nota": "t003: estacional; sirve para todo el público hispano. Verificar con NASA (inclinación del eje; perihelio en enero). No producir la misma semana que I053."
+  },
+  {
+   "id": "I057",
+   "categoria": "D",
+   "titulo_provisional": "¿Y si la Luna estuviera siempre en el perigeo? Mareas, eclipses y noches más brillantes",
+   "serie": "hipoteticos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 8,
+    "narrativa": 7,
+    "facilidad": 6,
+    "competencia": 8,
+    "serie": 8
+   },
+   "puntaje_total": 74.5,
+   "estado": "banco",
+   "formato": "largo",
+   "creada": "2026-12-08",
+   "creada_por": "tendencias (t003)",
+   "nota": "t003: gancho con la superluna del 23/12. Verificar con NASA las mareas de perigeo y el tamaño aparente (~14 %)."
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-08T08:03:25-03:00",
+ "actualizado": "2026-12-08T08:04:11-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 08/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-08T07:48:32-03:00",
+   "estado": "completado",
+   "tarea": "08/12: S015 programado (09/12); L006 (14/12) y S016/S017 (10/12) escritos, verificados y en producción (P017, P018); t003 con 4 ideas nuevas",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-08T08:04:11-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "trabajando",
-   "tarea": "Investigación t003 (08/12)",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-08T07:59:13-03:00",
+   "estado": "completado",
+   "tarea": "t003 (08/12): miniaturas de Shorts en Studio, IA sin etiqueta fuera de recomendaciones (IG); 4 ideas al banco (I054-I057)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-08T08:04:05-03:00",
    "errores": [],
    "pendientes": []
   },
