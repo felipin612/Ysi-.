@@ -1,0 +1,1463 @@
+{
+ "id": "L006",
+ "formato": "16:9",
+ "tema": "noche",
+ "escenario": "abstracto",
+ "categoria": "C",
+ "idea": "I008",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-08",
+  "notas": "Fuentes abiertas el 08/12: UT News y NIH (Tang et al. 2023: 3 voluntarios, 16 h de historias, capta la idea general, ininteligible con no entrenados, falla si se resiste; ejemplo de frase de la nota de UT); UCSF (62 y 78 palabras/min, charla natural ~160); UC Davis Health (hasta 97 % de precisión, ELA, 2024); Wellman, Cross y Watson 2001 (falsa creencia a los 4-5 años; Wimmer y Perner 1983); Chicago Booth Review (Ickes: 20 % desconocidos, hasta 35 % amigos y parejas); Bond y DePaulo 2006 (54 %, 47 % mentiras, 61 % verdades, 206 documentos); DePaulo 1996 (2 y 1 mentiras/día); Serota 2010 (1,65/día, 60 % ninguna, casi la mitad las dice el 5 %); Queen's Gazette (6.200 pensamientos/día); Discover (60-70 mil sin fuente conocida); Harvard Gazette (46,9 %, 2.250 personas, app, menos felices); Psychology Today (efecto foco: 50 % vs 23 %); PubMed 9731312 (ilusión de transparencia, sin cifras: se dice sin cifras); FPF/Carey (Ley 21.383, Chile primer país), Stanford Law (Corte Suprema-Emotiv 2023), MinterEllison (Colorado 2024); APA Monitor/The Scientist (neuronas espejo, Parma, Rizzolatti, debate en humanos). Capítulo 3 en adelante = especulación, dicho en la voz y en pantalla. 'Más de 600.000' = cálculo propio ilustrativo."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Leer *mentes*?",
+   "etiqueta": "¿Y si...?",
+   "pose": "sorpresa",
+   "objeto": "cerebro",
+   "iconos": [
+    "ojo",
+    "pregunta"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "cerebro",
+   "narracion": "Una máquina ya capta la idea de lo que piensas. ¿Y si tú pudieras?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Como una *radio*",
+   "iconos": [
+    "ojo",
+    "estrella"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Imagina despertarte mañana y escuchar, como una radio, lo que piensa cada persona que tienes cerca."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿*Superpoder*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "rayo"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Tu jefe, tu pareja, el vecino del ascensor. Durante veinticuatro horas, ningún secreto a salvo. ¿Suena a superpoder?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "¿Y si leyeras *mentes* un día?",
+   "sub": "ciencia real + imaginación",
+   "iconos": [
+    "cerebro",
+    "reloj"
+   ],
+   "narracion": "Hoy lo pensamos en serio: ¿y si pudieras leer las mentes durante un día?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Al final:",
+    "por qué querrías *apagarlo*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "final"
+    }
+   ],
+   "narracion": "Y al final te cuento por qué, después de ese día, quizás querrías apagarlo para siempre."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "En este video",
+   "items": [
+    "Lo que ya leemos",
+    "Las máquinas que leen",
+    "Un día, hora por hora",
+    "El precio"
+   ],
+   "iconos_items": [
+    "ojo",
+    "cerebro",
+    "reloj",
+    "balanza"
+   ],
+   "narracion": "Vamos por partes: cuánto leemos mentes hoy, qué hacen ya las máquinas, un día completo hora por hora, y el precio de saberlo todo."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "1 · Ya leemos *mentes*",
+   "sub": "un poquito",
+   "iconos": [
+    "ojo",
+    "personas"
+   ],
+   "fondo3d": "planeta",
+   "narracion": "Capítulo uno. Lo que ya hacemos sin darnos cuenta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Ya lo haces",
+    "*adivinando*"
+   ],
+   "pose": "explica",
+   "objeto": "bombilla",
+   "escenario": "interior",
+   "narracion": "Primero, una sorpresa: tú ya lees mentes. No con magia, sino adivinando lo que otro cree, quiere o siente."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Teoría de la *mente*",
+    "otros piensan distinto que tú"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "fuente": "Wellman, Cross y Watson (2001), Child Development: meta-análisis de teoría de la mente",
+   "narracion": "Los psicólogos lo llaman teoría de la mente: entender que otra persona tiene ideas distintas de las tuyas."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "El *chocolate*",
+   "iconos": [
+    "casa",
+    "llave"
+   ],
+   "escenario": "interior",
+   "narracion": "Hay una prueba clásica. Un chico guarda un chocolate en un cajón y se va. Mientras no está, alguien lo cambia de lugar."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Dónde lo *busca*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "lupa"
+   ],
+   "escenario": "interior",
+   "narracion": "Cuando vuelve, ¿dónde lo va a buscar? Tú sabes que en el cajón, porque él no vio el cambio."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Aciertan hacia los",
+    "*4–5 años*"
+   ],
+   "pose": "feliz",
+   "objeto": "estrella",
+   "escenario": "campo",
+   "fuente": "Wellman, Cross y Watson (2001), Child Development: meta-análisis de teoría de la mente",
+   "narracion": "Los chicos muy pequeños fallan: dicen el lugar nuevo. Recién a los cuatro o cinco años suelen acertar."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Prueba de falsa creencia",
+   "datos": [
+    {
+     "nombre": "~41 meses",
+     "valor": 40,
+     "etiqueta_valor": "debajo del azar"
+    },
+    {
+     "nombre": "~48 meses",
+     "valor": 60,
+     "etiqueta_valor": "arriba del azar"
+    }
+   ],
+   "fuente": "Wellman, Cross y Watson (2001), Child Development: meta-análisis de teoría de la mente (alturas de barra ilustrativas: solo indican debajo/arriba del azar)",
+   "narracion": "Un gran análisis de muchos estudios lo resume así: antes de los cuarenta y un meses, los chicos aciertan menos que el azar. Desde los cuarenta y ocho, más."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Wimmer y Perner",
+    "*1983*"
+   ],
+   "pose": "explica",
+   "objeto": "libro",
+   "escenario": "laboratorio",
+   "fuente": "Wellman, Cross y Watson (2001), Child Development: meta-análisis de teoría de la mente",
+   "narracion": "Esa prueba nació de un estudio de Wimmer y Perner, en mil novecientos ochenta y tres. Desde entonces se repitió muchísimas veces."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué tan *buenos* somos?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Pero una cosa es adivinar qué cree alguien y otra muy distinta saber qué está pensando ahora mismo. ¿Qué tan buenos somos?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Precisión empática*",
+    "William Ickes"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "laboratorio",
+   "fuente": "Chicago Booth Review: Misunderstanding what others think (estudios de William Ickes)",
+   "narracion": "El psicólogo William Ickes lo midió: grababa charlas y después pedía adivinar qué pensaba el otro en cada momento."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Aciertos al adivinar lo que piensa otro",
+   "datos": [
+    {
+     "nombre": "Desconocidos",
+     "valor": 20,
+     "etiqueta_valor": "20 %"
+    },
+    {
+     "nombre": "Amigos y parejas",
+     "valor": 35,
+     "etiqueta_valor": "hasta 35 %"
+    }
+   ],
+   "fuente": "Chicago Booth Review: Misunderstanding what others think (estudios de William Ickes)",
+   "narracion": "Entre desconocidos, el acierto promedio fue de un veinte por ciento. Entre amigos cercanos y matrimonios, llegó hasta un treinta y cinco."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¿*Dos de cada tres*?",
+   "objeto": "corazon",
+   "ropa": 3,
+   "escenario": "interior",
+   "narracion": "O sea: incluso con quien más conoces, casi dos de cada tres veces no sabes lo que está pensando."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Se notan las",
+    "*mentiras*?"
+   ],
+   "pose": "piensa",
+   "objeto": "ojo",
+   "escenario": "ciudad",
+   "narracion": "¿Y las mentiras? Muchos creen que se notan en la mirada o en los nervios. Los datos dicen otra cosa."
+  },
+  {
+   "tipo": "numero",
+   "valor": 54,
+   "sufijo": " %",
+   "etiqueta": "aciertos al detectar mentira o verdad",
+   "fuente": "Bond y DePaulo (2006), Personality and Social Psychology Review",
+   "iconos": [
+    "balanza"
+   ],
+   "narracion": "Un análisis de más de doscientos estudios encontró que acertamos si alguien miente o dice la verdad apenas el cincuenta y cuatro por ciento de las veces."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*24.483* jueces",
+    "206 documentos"
+   ],
+   "pose": "sorpresa",
+   "objeto": "personas",
+   "escenario": "laboratorio",
+   "fuente": "Bond y DePaulo (2006), Personality and Social Psychology Review",
+   "narracion": "Y no fue una muestra chica: el análisis juntó a más de veinticuatro mil personas a las que les pidieron juzgar si alguien mentía."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Lo que *detectamos*",
+   "a": {
+    "titulo": "Mentiras",
+    "puntos": [
+     "47 % bien detectadas"
+    ],
+    "icono": "cruz"
+   },
+   "b": {
+    "titulo": "Verdades",
+    "puntos": [
+     "61 % bien detectadas"
+    ],
+    "icono": "check"
+   },
+   "fuente": "Bond y DePaulo (2006), Personality and Social Psychology Review",
+   "narracion": "Y somos peores con las mentiras: detectamos el cuarenta y siete por ciento. Con las verdades, el sesenta y uno."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Casi como",
+    "tirar una *moneda*"
+   ],
+   "pose": "señala",
+   "objeto": "moneda",
+   "escenario": "interior",
+   "fuente": "Bond y DePaulo (2006), Personality and Social Psychology Review",
+   "stickers": [
+    {
+     "n": "dado",
+     "en": "azar"
+    }
+   ],
+   "narracion": "Tirar una moneda daría cincuenta. Nuestro radar de mentiras es apenas un poco mejor que el azar."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "sorpresa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "¿Nadie se da *cuenta*?",
+   "escenario": "interior",
+   "voz": "el_juanchi",
+   "narracion": "¿Entonces nadie se da cuenta cuando miento?"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "sorpresa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 4
+   },
+   "habla": "b",
+   "globo": "Menos de lo que *crees*",
+   "escenario": "interior",
+   "voz": "el_mirta",
+   "narracion": "Mucho menos de lo que crees. Pero espera a ver lo que pasa cuando sí te das cuenta."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "2 · Las *máquinas*",
+   "sub": "lo que ya existe",
+   "iconos": [
+    "cerebro",
+    "rayo"
+   ],
+   "fondo3d": "cerebro",
+   "narracion": "Capítulo dos. Las máquinas que ya leen."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Universidad de Texas",
+    "*mayo de 2023*"
+   ],
+   "pose": "explica",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "narracion": "En mayo de dos mil veintitrés, un equipo de la Universidad de Texas en Austin publicó algo que parecía ciencia ficción."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Resonador + *IA*"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "stickers": [
+    {
+     "n": "iman",
+     "en": "magnético"
+    }
+   ],
+   "narracion": "Usaron un resonador magnético, que mide el flujo de sangre en el cerebro, y una inteligencia artificial para interpretarlo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 16,
+   "sufijo": " horas",
+   "etiqueta": "de historias por voluntario para entrenar",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "iconos": [
+    "reloj",
+    "libro"
+   ],
+   "narracion": "Tres voluntarios pasaron unas dieciséis horas escuchando historias dentro del aparato, para que el programa aprendiera cómo reacciona su cerebro."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué *escribió*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "cerebro"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Después les ponían una historia nueva, o les pedían que la imaginaran. ¿Y qué escribía la máquina?"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Original vs. *decodificado*",
+   "a": {
+    "titulo": "Escuchó",
+    "puntos": [
+     "«Todavía no tengo licencia de conducir»"
+    ],
+    "icono": "libro"
+   },
+   "b": {
+    "titulo": "La máquina",
+    "puntos": [
+     "«Ni siquiera empezó a aprender a manejar»"
+    ],
+    "icono": "cerebro"
+   },
+   "fuente": "UT News (2023), ejemplo traducido del inglés",
+   "narracion": "Una persona escuchó: todavía no tengo licencia de conducir. La máquina escribió: ella ni siquiera empezó a aprender a manejar."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "No las palabras:",
+    "*la idea*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "bombilla",
+   "escenario": "laboratorio",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "narracion": "No eran las mismas palabras. Pero captaba la idea, el sentido general de lo que esa persona tenía en la cabeza."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Con otra persona:",
+    "*ininteligible*"
+   ],
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "interior",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "narracion": "Y tiene límites enormes. Con una persona con la que no se había entrenado, el resultado era ininteligible."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Si te *resistes*",
+    "falla"
+   ],
+   "pose": "feliz",
+   "objeto": "escudo",
+   "escenario": "interior",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "stickers": [
+    {
+     "n": "gato",
+     "en": "animales"
+    }
+   ],
+   "narracion": "Y si el voluntario se resistía, por ejemplo pensando en animales, la máquina fallaba. Sin tu colaboración, no funciona."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "*Implantes*",
+   "iconos": [
+    "cerebro",
+    "rayo"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Otro camino es más directo: pequeños implantes en el cerebro de personas que perdieron el habla."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Palabras por minuto (2023)",
+   "datos": [
+    {
+     "nombre": "Stanford",
+     "valor": 62,
+     "etiqueta_valor": "62"
+    },
+    {
+     "nombre": "UCSF (Chang)",
+     "valor": 78,
+     "etiqueta_valor": "78"
+    },
+    {
+     "nombre": "Charla natural",
+     "valor": 160,
+     "etiqueta_valor": "~160"
+    }
+   ],
+   "fuente": "UCSF Neurosurgery (2023): Brain implants that help paralyzed people speak just broke new records",
+   "narracion": "En dos mil veintitrés, un equipo de Stanford llegó a sesenta y dos palabras por minuto. El de Edward Chang, en San Francisco, a setenta y ocho."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "globo": "Pat *Bennett*",
+   "objeto": "telefono",
+   "ropa": 2,
+   "escenario": "laboratorio",
+   "fuente": "UCSF Neurosurgery (2023): Brain implants that help paralyzed people speak just broke new records",
+   "narracion": "En Stanford, la voluntaria fue Pat Bennett, que había perdido el habla por una enfermedad. Con el implante, el programa convertía en texto las palabras que intentaba decir."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Un *avatar* que habla",
+   "objeto": "telefono",
+   "ropa": 5,
+   "escenario": "laboratorio",
+   "fuente": "UCSF Neurosurgery (2023): Brain implants that help paralyzed people speak just broke new records",
+   "narracion": "En San Francisco, una mujer llamada Ann pudo volver a hablar a través de un avatar digital, una cara animada en una pantalla."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Charla normal:",
+    "*~160 por minuto*"
+   ],
+   "pose": "explica",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "UCSF Neurosurgery (2023): Brain implants that help paralyzed people speak just broke new records",
+   "narracion": "Una charla normal va a unas ciento sesenta palabras por minuto. Todavía falta, pero es un salto enorme."
+  },
+  {
+   "tipo": "numero",
+   "valor": 97,
+   "sufijo": " %",
+   "etiqueta": "de precisión (UC Davis, 2024)",
+   "fuente": "UC Davis Health (2024): New brain-computer interface allows man with ALS to speak again",
+   "iconos": [
+    "check",
+    "corazon"
+   ],
+   "narracion": "Y en dos mil veinticuatro, en la Universidad de California en Davis, un hombre con ELA volvió a hablar con hasta noventa y siete por ciento de precisión."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Casey Harrell",
+    "*97,5 %*"
+   ],
+   "pose": "feliz",
+   "objeto": "check",
+   "escenario": "laboratorio",
+   "fuente": "UC Davis Health (2024): New brain-computer interface allows man with ALS to speak again",
+   "narracion": "Se llamaba Casey Harrell y tenía cuarenta y cinco años. Siguiendo con el entrenamiento, la precisión subió a noventa y siete coma cinco por ciento."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "globo": "Lo que *quiere* decir",
+   "objeto": "alerta",
+   "ropa": 1,
+   "escenario": "laboratorio",
+   "narracion": "Ojo con algo importante: estas máquinas leen lo que la persona quiere decir. No sus secretos ni lo que piensa sin querer."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Desde acá:",
+    "*imaginación*"
+   ],
+   "pose": "señala",
+   "objeto": "estrella",
+   "escenario": "abstracto",
+   "narracion": "Así que el superpoder de leer cualquier mente, sin permiso y a distancia, no existe. Para seguir, hay que imaginar."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Reglas: *24 horas*",
+    "sin botón de apagado"
+   ],
+   "pose": "explica",
+   "objeto": "reloj",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "reloj_arena",
+     "en": "día"
+    }
+   ],
+   "narracion": "Las reglas del juego: un día entero, escuchas lo que piensa cualquiera que esté cerca. No puedes apagarlo."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "3 · Un día *completo*",
+   "sub": "especulación",
+   "iconos": [
+    "reloj",
+    "sol"
+   ],
+   "fondo3d": "reloj",
+   "narracion": "Capítulo tres. Un día, hora por hora. Desde acá, todo es especulación."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "*8:00* · el viaje",
+   "iconos": [
+    "auto",
+    "personas"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "Ocho de la mañana. Subes al colectivo o al subte, rodeado de gente. Y empieza el ruido."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿*60.000* por día?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "cerebro"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Cuántos pensamientos escucharías? Seguro leíste que una persona tiene sesenta mil por día."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin fuente",
+    "*conocida*"
+   ],
+   "pose": "señala",
+   "objeto": "lupa",
+   "escenario": "interior",
+   "fuente": "Discover (Neuroskeptic): The 70,000 thoughts per day myth",
+   "narracion": "Esa cifra circula hace años, pero nadie encontró de dónde sale: no tiene una fuente científica conocida."
+  },
+  {
+   "tipo": "numero",
+   "valor": 6200,
+   "sufijo": " pensamientos",
+   "etiqueta": "por día (estimación, Tseng y Poppenk 2020)",
+   "fuente": "Queen's Gazette: Discovery of 'thought worms' (Tseng y Poppenk, Nature Communications, 2020)",
+   "iconos": [
+    "cerebro"
+   ],
+   "narracion": "Un estudio de la Universidad de Queen's, en Canadá, midió cuándo el cerebro cambia de idea. Calcularon unos seis mil doscientos pensamientos por día."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "100 personas",
+    "*+600.000* pensamientos"
+   ],
+   "pose": "sorpresa",
+   "objeto": "personas",
+   "escenario": "ciudad",
+   "fuente": "Cálculo propio: 6.200 × 100 (ejemplo ilustrativo)",
+   "narracion": "Seis mil doscientos por persona. En un vagón con cien personas, eso es más de seiscientos mil pensamientos en un solo día."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¡Demasiado *ruido*!",
+   "objeto": "alerta",
+   "ropa": 0,
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "estadio"
+    }
+   ],
+   "narracion": "Sería como estar en un estadio donde todos hablan a la vez. Lo primero que necesitarías es un filtro."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nadie piensa en lo",
+    "que *está haciendo*"
+   ],
+   "pose": "piensa",
+   "objeto": "nube",
+   "escenario": "ciudad",
+   "narracion": "Y descubrirías algo raro: casi nadie piensa en lo que está haciendo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 46.9,
+   "decimales": 1,
+   "sufijo": " %",
+   "etiqueta": "del tiempo despierto, la mente divaga",
+   "fuente": "Harvard Gazette (2010): Wandering mind not a happy mind (Killingsworth y Gilbert, Science)",
+   "iconos": [
+    "nube",
+    "telefono"
+   ],
+   "narracion": "Un estudio de Harvard con unas dos mil doscientas cincuenta personas encontró que la mente divaga el cuarenta y siete por ciento del tiempo despierto."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una app que preguntaba:",
+    "¿*en qué piensas*?"
+   ],
+   "pose": "sostiene",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "Harvard Gazette (2010): Wandering mind not a happy mind (Killingsworth y Gilbert, Science)",
+   "narracion": "Lo hicieron con una aplicación de celular que preguntaba, en momentos al azar: ¿en qué estás pensando? ¿Cómo te sientes?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*~250.000*",
+    "respuestas"
+   ],
+   "pose": "sorpresa",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "Harvard Gazette (2010): Wandering mind not a happy mind (Killingsworth y Gilbert, Science)",
+   "narracion": "Juntaron unas doscientas cincuenta mil respuestas. Una de las encuestas más grandes que se hicieron sobre lo que pasa por nuestra cabeza en el día a día."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Divagar =",
+    "*menos* feliz"
+   ],
+   "pose": "triste",
+   "objeto": "nube",
+   "escenario": "interior",
+   "fuente": "Harvard Gazette (2010): Wandering mind not a happy mind (Killingsworth y Gilbert, Science)",
+   "narracion": "Y el dato que más sorprendió: la gente era menos feliz cuando su mente divagaba que cuando estaba concentrada."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Cuánto explica la felicidad del momento",
+   "datos": [
+    {
+     "nombre": "Divagar o no",
+     "valor": 10.8,
+     "etiqueta_valor": "10,8 %"
+    },
+    {
+     "nombre": "La actividad",
+     "valor": 4.6,
+     "etiqueta_valor": "4,6 %"
+    }
+   ],
+   "fuente": "Harvard Gazette (2010): Wandering mind not a happy mind (Killingsworth y Gilbert, Science)",
+   "narracion": "Y en qué pensabas importaba más que lo que hacías: divagar explicaba casi un once por ciento de la felicidad del momento. La actividad, menos del cinco."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Ideas *sueltas*",
+   "iconos": [
+    "pan",
+    "reloj"
+   ],
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "canción"
+    }
+   ],
+   "narracion": "Así que en el subte no escucharías planes geniales. Escucharías la lista del súper, una discusión de ayer y una canción pegada."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "*9:00* · ¿qué piensan de mí?",
+   "pose": "piensa",
+   "iconos": [
+    "personas",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Nueve de la mañana. Llegas al trabajo o a clase. Y te preguntas lo que todos nos preguntamos: ¿qué piensan de mí?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La remera",
+    "*vergonzosa*"
+   ],
+   "pose": "triste",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "fuente": "Gilovich, Medvec y Savitsky (2000), efecto foco · Psychology Today: Stuck in your own spotlight misery",
+   "narracion": "Hay un experimento perfecto para esto. Unos estudiantes tuvieron que entrar a una sala con una remera vergonzosa."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "¿Cuántos notaron la remera?",
+   "datos": [
+    {
+     "nombre": "Lo que creían",
+     "valor": 50,
+     "etiqueta_valor": "50 %"
+    },
+    {
+     "nombre": "La realidad",
+     "valor": 23,
+     "etiqueta_valor": "23 %"
+    }
+   ],
+   "fuente": "Gilovich, Medvec y Savitsky (2000), efecto foco · Psychology Today: Stuck in your own spotlight misery",
+   "narracion": "Creían que la mitad de la sala lo iba a notar. En realidad, lo notó el veintitrés por ciento."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Efecto *foco*",
+    "nadie te mira tanto"
+   ],
+   "pose": "feliz",
+   "objeto": "ojo",
+   "escenario": "interior",
+   "fuente": "Gilovich, Medvec y Savitsky (2000), efecto foco · Psychology Today: Stuck in your own spotlight misery",
+   "narracion": "Se llama efecto foco: creemos que todos nos miran mucho más de lo que realmente nos miran."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Nadie piensa en *mí*",
+   "objeto": "corazon",
+   "ropa": 5,
+   "escenario": "interior",
+   "narracion": "Con tu poder lo confirmarías al instante. Casi nadie está pensando en ti. Están pensando en sí mismos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Primer descubrimiento:",
+    "un *alivio*"
+   ],
+   "pose": "feliz",
+   "objeto": "sol",
+   "escenario": "campo",
+   "narracion": "Y eso, curiosamente, podría ser lo mejor del día: un alivio. Pero no te relajes. Viene el mediodía."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "*12:00* · las mentiras",
+   "iconos": [
+    "alerta",
+    "ojo"
+   ],
+   "fondo3d": "ciudad",
+   "narracion": "Doce del mediodía. La hora de las mentiras."
+  },
+  {
+   "tipo": "numero",
+   "valor": 2,
+   "sufijo": " por día",
+   "etiqueta": "mentiras de universitarios (diarios, DePaulo 1996)",
+   "fuente": "DePaulo et al. (1996), Lying in everyday life, J. Personality and Social Psychology",
+   "iconos": [
+    "libro"
+   ],
+   "narracion": "¿Cuántas veces miente la gente? En un estudio con diarios, los universitarios contaron unas dos mentiras por día. Otros adultos, una."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "«Me encanta tu *regalo*»",
+    "«Ya casi llego»"
+   ],
+   "pose": "feliz",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "regalo",
+     "en": "regalo"
+    }
+   ],
+   "narracion": "La mayoría eran mentiras chiquitas: me encanta tu regalo, estoy bien, ya casi llego."
+  },
+  {
+   "tipo": "numero",
+   "valor": 1.65,
+   "decimales": 2,
+   "sufijo": " por día",
+   "etiqueta": "mentiras en promedio (EE. UU., 2010)",
+   "fuente": "Serota, Levine y Boster (2010), The prevalence of lying in America, Human Communication Research",
+   "iconos": [
+    "personas"
+   ],
+   "narracion": "Otro estudio en Estados Unidos, con casi mil personas, encontró un promedio de uno coma sesenta y cinco mentiras por día. Pero ese promedio engaña."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*6 de cada 10*",
+    "no mintieron ese día"
+   ],
+   "pose": "sorpresa",
+   "objeto": "check",
+   "escenario": "interior",
+   "fuente": "Serota, Levine y Boster (2010), The prevalence of lying in America, Human Communication Research",
+   "narracion": "Seis de cada diez dijeron no haber mentido ni una vez en todo el día."
+  },
+  {
+   "tipo": "iconos",
+   "titulo": "Dicen casi la *mitad* de las mentiras",
+   "total": 20,
+   "marcados": 1,
+   "columnas": 10,
+   "fuente": "Serota, Levine y Boster (2010), The prevalence of lying in America, Human Communication Research (1 de cada 20)",
+   "narracion": "Y casi la mitad de todas las mentiras las decía solo un cinco por ciento de las personas. Unos pocos mentirosos muy activos."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "Mentiras *amables*",
+   "objeto": "corazon",
+   "ropa": 2,
+   "escenario": "interior",
+   "narracion": "Con tu poder, lo verías en tiempo real. Y lo raro es que te enterarías de muchas mentiras amables."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "feliz",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "neutral",
+    "ropa": 3
+   },
+   "habla": "a",
+   "globo": "¡Qué lindo *corte*!",
+   "escenario": "ciudad",
+   "voz": "el_milagros",
+   "narracion": "¡Qué lindo corte de pelo!"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "feliz",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 3
+   },
+   "habla": "b",
+   "globo": "…y lo que *pensó*",
+   "escenario": "ciudad",
+   "narracion": "Y tú escucharías al mismo tiempo lo que en realidad pensó. Ahí empieza el problema."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Podrías tratarlos",
+    "*igual*?"
+   ],
+   "pose": "triste",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "narracion": "Hay mentiras que existen para cuidar al otro. Si las ves todas, ¿podrías seguir tratando igual a la gente que quieres?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Ilusión de",
+    "*transparencia*"
+   ],
+   "pose": "explica",
+   "objeto": "ojo",
+   "escenario": "laboratorio",
+   "fuente": "Gilovich, Savitsky y Medvec (1998), J. Personality and Social Psychology (PubMed 9731312)",
+   "narracion": "Y hay otra trampa: la gente se cree mucho más transparente de lo que es. Se llama ilusión de transparencia."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Creen que se nota",
+    "*más de lo que se nota*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "escenario": "laboratorio",
+   "fuente": "Gilovich, Savitsky y Medvec (1998), J. Personality and Social Psychology (PubMed 9731312)",
+   "narracion": "En experimentos de Gilovich y su equipo, los que mentían creían que sus mentiras se notaban mucho más de lo que realmente se notaban."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Es *justo*?",
+   "pose": "piensa",
+   "iconos": [
+    "balanza",
+    "pregunta"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Así que tú serías el único que de verdad ve a través de todos. Y todos los demás, sin saberlo, transparentes. ¿Es justo?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "*15:00* · el poder",
+   "iconos": [
+    "trofeo",
+    "dinero"
+   ],
+   "fondo3d": "dinero",
+   "narracion": "Tres de la tarde. El poder."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "La *entrevista*",
+   "iconos": [
+    "trofeo",
+    "check"
+   ],
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "pulgar",
+     "en": "entrevista"
+    }
+   ],
+   "narracion": "Ahora piensa en todo lo que podrías ganar. Una entrevista de trabajo donde sabes qué quiere escuchar el jefe."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sabrías el",
+    "*precio máximo*"
+   ],
+   "pose": "señala",
+   "objeto": "dinero",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "billetes",
+     "en": "precio"
+    },
+    {
+     "n": "dado",
+     "en": "cartas"
+    }
+   ],
+   "narracion": "Una negociación donde conoces el precio máximo del otro. Una partida de cartas donde ves todas las manos."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "*Ventaja* total",
+   "objeto": "trofeo",
+   "ropa": 4,
+   "escenario": "ciudad",
+   "narracion": "Durante un día, serías la persona con más ventaja del planeta. Pero esa ventaja tiene un costo que no se ve enseguida."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La confianza es",
+    "un *pacto*"
+   ],
+   "pose": "explica",
+   "objeto": "llave",
+   "escenario": "interior",
+   "narracion": "Porque la confianza funciona como un pacto: yo no veo tu mente y tú no ves la mía. Si uno rompe el pacto, ya no hay juego limpio."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Lo *contarías*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "llave"
+   ],
+   "escenario": "abstracto",
+   "narracion": "¿Le contarías a alguien que tienes este poder? Si lo cuentas, nadie querría estar cerca de ti. Si no lo cuentas, estarías espiando a todos."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "*19:00* · los tuyos",
+   "iconos": [
+    "casa",
+    "corazon"
+   ],
+   "fondo3d": "planeta",
+   "narracion": "Siete de la tarde. Las personas que quieres."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "De vuelta en *casa*",
+   "iconos": [
+    "casa",
+    "corazon"
+   ],
+   "escenario": "interior",
+   "narracion": "Vuelves a casa. Tu familia, tu pareja o tus amigos. Las personas cuya mente creías conocer mejor."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Con los cercanos:",
+    "*hasta 35 %*"
+   ],
+   "pose": "explica",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "fuente": "Chicago Booth Review: Misunderstanding what others think (estudios de William Ickes)",
+   "narracion": "¿Recuerdas el dato de Ickes? Con la gente más cercana acertamos, como mucho, un treinta y cinco por ciento."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo que piensan",
+    "sería una *sorpresa*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "regalo",
+   "escenario": "interior",
+   "narracion": "Eso quiere decir que buena parte de lo que piensan las personas que amas sería una sorpresa total para ti."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cosas que nunca",
+    "te *dijeron*"
+   ],
+   "pose": "feliz",
+   "objeto": "corazon",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "estrella",
+     "en": "admiran"
+    }
+   ],
+   "narracion": "Algunas sorpresas serían hermosas: cuánto te admiran, cuánto se preocupan, cosas que nunca te dijeron."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pensamientos de",
+    "*un segundo*"
+   ],
+   "pose": "triste",
+   "objeto": "nube",
+   "escenario": "interior",
+   "narracion": "Otras dolerían. Un enojo que nunca dijeron, un cansancio, una duda. Pensamientos de un segundo que ni ellos tomarían en serio."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "globo": "Pensar ≠ *decidir*",
+   "objeto": "cerebro",
+   "ropa": 1,
+   "escenario": "interior",
+   "narracion": "Y ese es el punto: un pensamiento no es una decisión. Todos pensamos cosas que jamás haríamos ni diríamos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Cuál importa?",
+    "¿Cuál fue una *nube*?"
+   ],
+   "pose": "piensa",
+   "objeto": "nube",
+   "escenario": "campo",
+   "narracion": "Con tu poder, no podrías distinguir qué pensamiento importa y cuál fue una nube que pasó."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 0
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 5
+   },
+   "habla": "a",
+   "globo": "¿Mejor *no saber*?",
+   "escenario": "interior",
+   "voz": "el_santo",
+   "narracion": "¿Entonces es mejor no saber lo que piensan los demás?"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 0
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 5
+   },
+   "habla": "b",
+   "globo": "Que *elija* decírtelo",
+   "escenario": "interior",
+   "voz": "el_mirta",
+   "narracion": "No siempre. Pero hay cosas que solo cuentan si el otro elige decírtelas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Neuronas",
+    "*espejo*"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "fuente": "APA Monitor (2005): Mirror neurons · The Scientist: Mirror neuron research moves from hype to mechanisms",
+   "narracion": "Hay un detalle más sobre el cerebro. Durante años se habló de neuronas espejo como la base para entender a los otros."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Parma, *años 90*",
+    "en monos macacos"
+   ],
+   "pose": "explica",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "fuente": "APA Monitor (2005): Mirror neurons · The Scientist: Mirror neuron research moves from hype to mechanisms",
+   "narracion": "Las descubrió en monos el equipo de Giacomo Rizzolatti, en la Universidad de Parma, a principios de los noventa."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En humanos:",
+    "*se discute*"
+   ],
+   "pose": "piensa",
+   "objeto": "pregunta",
+   "escenario": "laboratorio",
+   "fuente": "APA Monitor (2005): Mirror neurons · The Scientist: Mirror neuron research moves from hype to mechanisms",
+   "narracion": "Pero ojo: cuánto explican en los humanos todavía se discute. Entender a otro sigue siendo, en gran parte, un misterio."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "*00:00* · el silencio",
+   "iconos": [
+    "luna",
+    "estrella"
+   ],
+   "fondo3d": "planeta",
+   "narracion": "Medianoche. El silencio."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Por fin, *silencio*",
+   "iconos": [
+    "luna",
+    "estrella"
+   ],
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "zzz",
+     "en": "silencio"
+    }
+   ],
+   "narracion": "Llega la noche y por fin estás solo. Después de un día así, el silencio sería lo más valioso del mundo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Tu mente también",
+    "quiere *privacidad*"
+   ],
+   "pose": "piensa",
+   "objeto": "llave",
+   "escenario": "interior",
+   "fuente": "Queen's Gazette: Discovery of 'thought worms' (Tseng y Poppenk, Nature Communications, 2020)",
+   "narracion": "Y te darías cuenta de algo: tu propia mente también tiene seis mil pensamientos al día que no quieres que nadie escuche."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "4 · El *precio*",
+   "sub": "¿y si las máquinas mejoran?",
+   "iconos": [
+    "balanza",
+    "escudo"
+   ],
+   "fondo3d": "cerebro",
+   "narracion": "Capítulo cuatro. El precio de saberlo todo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Proteger lo que",
+    "pasa en tu *cabeza*"
+   ],
+   "pose": "explica",
+   "objeto": "escudo",
+   "escenario": "ciudad",
+   "narracion": "Esto no es solo un juego. Como las máquinas avanzan, algunos países ya empezaron a proteger lo que pasa dentro de tu cabeza."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Neuroderechos",
+   "hitos": [
+    {
+     "fecha": "2021",
+     "texto": "Chile: Ley 21.383 en la Constitución"
+    },
+    {
+     "fecha": "2023",
+     "texto": "Corte Suprema de Chile: borrar datos cerebrales"
+    },
+    {
+     "fecha": "2024",
+     "texto": "Colorado (EE. UU.): datos neuronales en su ley de privacidad"
+    }
+   ],
+   "fuente": "Ley 21.383 (Chile, 2021) · Future of Privacy Forum: Privacy and the rise of neurorights in Latin America · Stanford Law School (2026): Even Chile's neurorights leave inferred mental data in a gray zone · MinterEllison (2024): Colorado amends privacy laws to protect neural data",
+   "narracion": "Chile fue el primer país en cambiar su Constitución para proteger la actividad del cerebro, en dos mil veintiuno."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Resguardar la",
+    "*actividad cerebral*"
+   ],
+   "pose": "explica",
+   "objeto": "balanza",
+   "escenario": "interior",
+   "fuente": "Ley 21.383 (Chile, 2021) · Future of Privacy Forum: Privacy and the rise of neurorights in Latin America",
+   "narracion": "La reforma dice que hay que resguardar especialmente la actividad cerebral y la información que sale de ella."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Corte Suprema:",
+    "*borrar* los datos"
+   ],
+   "pose": "señala",
+   "objeto": "balanza",
+   "escenario": "ciudad",
+   "fuente": "Stanford Law School (2026): Even Chile's neurorights leave inferred mental data in a gray zone",
+   "narracion": "En dos mil veintitrés, la Corte Suprema chilena ordenó a una empresa de cascos cerebrales, Emotiv, borrar los datos cerebrales de un usuario: el político chileno Guido Girardi."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Colorado, *2024*",
+    "datos neuronales"
+   ],
+   "pose": "explica",
+   "objeto": "escudo",
+   "escenario": "ciudad",
+   "fuente": "MinterEllison (2024): Colorado amends privacy laws to protect neural data",
+   "narracion": "Y en dos mil veinticuatro, Colorado fue el primer estado de Estados Unidos en incluir los datos neuronales en su ley de privacidad."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién tendría *permiso*?",
+   "pose": "piensa",
+   "iconos": [
+    "llave",
+    "pregunta"
+   ],
+   "escenario": "abstracto",
+   "narracion": "La pregunta ya no es solo si podríamos leer mentes. Es quién tendría el permiso de hacerlo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hoy te protege:",
+    "tu *colaboración*"
+   ],
+   "pose": "feliz",
+   "objeto": "escudo",
+   "escenario": "laboratorio",
+   "fuente": "UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters",
+   "narracion": "Por ahora, la respuesta de la ciencia te protege: las máquinas necesitan horas de tu colaboración y fallan si te resistes."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Devolver la",
+    "*voz*"
+   ],
+   "pose": "feliz",
+   "objeto": "corazon",
+   "escenario": "laboratorio",
+   "fuente": "UC Davis Health (2024): New brain-computer interface allows man with ALS to speak again",
+   "narracion": "Y la mejor noticia es para quien perdió la voz: para esas personas, leer la intención de hablar es devolverles una vida."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Lo que *sí sabemos*",
+   "iconos": [
+    "check",
+    "libro"
+   ],
+   "narracion": "Lo que sí sabemos."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Resumen",
+   "items": [
+    "Adivinamos 20–35 %",
+    "Mentiras: 54 % de aciertos",
+    "Máquinas: solo si colaboras",
+    "Chile protege el cerebro"
+   ],
+   "iconos_items": [
+    "ojo",
+    "balanza",
+    "cerebro",
+    "escudo"
+   ],
+   "fuente": "Chicago Booth Review: Misunderstanding what others think (estudios de William Ickes) · Bond y DePaulo (2006), Personality and Social Psychology Review · UT News (2023): Brain activity decoder can reveal stories in people's minds · NIH Research Matters · Ley 21.383 (Chile, 2021) · Future of Privacy Forum: Privacy and the rise of neurorights in Latin America",
+   "narracion": "Leemos mentes muy poco: entre veinte y treinta y cinco por ciento. Detectamos mentiras casi al azar. Y las máquinas captan ideas, pero solo si colaboras."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La *promesa*"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "narracion": "Te prometí al principio por qué querrías apagarlo. Aquí va."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Si lo lees,",
+    "ya no es un *regalo*"
+   ],
+   "pose": "feliz",
+   "objeto": "regalo",
+   "escenario": "interior",
+   "narracion": "Porque lo que hace valiosa una confesión, un te quiero o un perdón, es que el otro elige decírtelo. Si lo lees, ya no es un regalo."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "Lo que nos deja *confiar*",
+   "objeto": "corazon",
+   "ropa": 3,
+   "escenario": "campo",
+   "narracion": "Quizás no leer mentes no sea una falla. Quizás sea lo que nos permite confiar."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Y si leyeras *mentes*?",
+   "narracion": "Y tú, ¿usarías el poder durante un día? ¿Y si pudieras leer las mentes? Te leo en los comentarios. Esto fue ¿Y si...? Preguntas que te hacen pensar."
+  }
+ ]
+}

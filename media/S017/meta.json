@@ -1,0 +1,37 @@
+{
+ "id": "S017",
+ "idea": "I050",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué bostezamos y por qué se contagia? (no es por oxígeno)",
+ "descripcion": "Leer sobre bostezos puede hacerte bostezar: en un experimento de Robert Provine, el 30 % bostezó solo por leer sobre el tema. Un bostezo dura unos 6 segundos y empieza antes de nacer, hacia la semana 12. No es por falta de oxígeno: respirar oxígeno puro no lo frenó. Una hipótesis más nueva dice que ayudaría a enfriar el cerebro. Y se contagia: entre el 40 y el 60 % de los adultos bosteza al ver un bostezo, más con la familia que con desconocidos; los chicos recién se contagian hacia los 4 o 5 años, y hasta los perros se contagian de las personas.\n\nFuentes:\n- Provine, R. (2005), Yawning, American Scientist. https://www.americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf\n- ScienceDaily (2007), Yawning as a brain cooling mechanism. https://www.sciencedaily.com/releases/2007/06/070621161826.htm\n- Bartholomew y Cirulli (2014), PLoS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725\n- Norscia y Palagi (2011), Yawn contagion and empathy in Homo sapiens, PLoS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580\n- UConn Today (2010), When yawning isn't contagious. https://today.uconn.edu/2010/09/when-yawning-isnt-contagious\n- Joly-Mascheroni, Senju y Shepherd (2008), Dogs catch human yawns, Biology Letters. https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #bostezo #cerebro #ciencia #datoscuriosos",
+ "etiquetas": [
+  "bostezo",
+  "por qué bostezamos",
+  "bostezo contagioso",
+  "cerebro",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🥱 Leer sobre bostezos te puede hacer bostezar. ¿Aguantas hasta el final? #bostezo #ciencia #cerebro #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "¿Ya *bostezaste*?",
+  "etiqueta": "PRUEBA",
+  "pose": "sorpresa",
+  "objeto_grande": "zzz",
+  "iconos": [
+   "ojo"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final.",
+  "alternativas": [
+   "No bostezas por falta de oxígeno.",
+   "Hasta tu perro se contagia de tus bostezos."
+  ],
+  "tipo": "pregunta directa"
+ },
+ "demo": false
+}

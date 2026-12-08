@@ -2,3 +2,10 @@
 {"t": "2026-12-08T07:49:26-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S015 programado 09/12 19:30 (tráiler L004)", "100"]}
 {"t": "2026-12-08T07:49:26-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S015 programado 09/12 19:30", "100"]}
 {"t": "2026-12-08T07:49:26-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S015 programado 09/12 21:00", "100"]}
+{"t": "2026-12-08T07:59:13-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "08/12: I008 leer mentes (L006, 14/12), I040 aguinaldo (S016) e I050 bostezo (S017) para el 10/12", "100"]}
+{"t": "2026-12-08T07:59:13-03:00", "trabajador": "verificador", "accion": "set", "datos": ["trabajando", "Verificando L006, S016 y S017 (fuentes abiertas)", "60"]}
+{"t": "2026-12-08T07:59:13-03:00", "trabajador": "guionista", "accion": "set", "datos": ["trabajando", "Guion L006 ¿Y si pudieras leer las mentes durante un día?", "20"]}
+{"t": "2026-12-08T07:59:14-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["trabajando", "Investigación t003 (08/12)", "70"]}
+{"t": "2026-12-08T08:03:25-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones L006 (114 escenas), S016 aguinaldo y S017 bostezo", "100"]}
+{"t": "2026-12-08T08:03:25-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "Datos de L006, S016 y S017 verificados (fuentes abiertas; 5 cifras corregidas)", "100"]}
+{"t": "2026-12-08T08:03:25-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: L006 noche (brillo), S016 flat, S017 stickman; 3D: 10 en L006, gancho en cortos", "100"]}

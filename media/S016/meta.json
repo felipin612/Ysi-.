@@ -1,0 +1,37 @@
+{
+ "id": "S016",
+ "idea": "I040",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "¿De dónde salió el aguinaldo? Nació con un decreto de 1945",
+ "descripcion": "El aguinaldo (Sueldo Anual Complementario) nació con el Decreto-Ley 33.302 del 20 de diciembre de 1945, firmado por Edelmiro Farrell. Al principio se pagaba una vez, el 31 de diciembre, y era la doceava parte de lo cobrado en el año. Se volvió ley en 1946 (Ley 12.921), se dividió en dos pagos en 1968 y hoy cada cuota es el 50 % del mejor sueldo del semestre; la de diciembre vence el 18. ¿Y la palabra? Una teoría la hace venir del latín hoc in anno, \"en este año\".\n\nFuentes:\n- Decreto-Ley 33.302/1945, argentina.gob.ar. https://www.argentina.gob.ar/normativa/nacional/decreto_ley-33302-1945-96344/texto\n- Buenos Aires Times: Argentina's famed 'aguinaldo' bonus – an explainer. https://www.batimes.com.ar/news/amp/economy/argentinas-famed-aguinaldo-bonus-an-explainer.phtml\n- Infobae (2024): Cuál es el origen del aguinaldo. https://www.infobae.com/economia/2024/12/05/cual-es-el-origen-del-aguinaldo/\n- Ley 23.041, argentina.gob.ar. https://www.argentina.gob.ar/normativa/nacional/ley-23041-28165/texto\n- Ley 27.073, Biblioteca AFIP. https://biblioteca.afip.gob.ar/dcp/LEY_C_027073_2014_12_10\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #aguinaldo #argentina #historia #datoscuriosos",
+ "etiquetas": [
+  "aguinaldo",
+  "sueldo anual complementario",
+  "Argentina",
+  "historia",
+  "diciembre",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "💸 El sueldo extra de diciembre nació con un decreto de 1945… y al principio se cobraba una sola vez. #aguinaldo #argentina #historia #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "¿Sueldo *extra*?",
+  "etiqueta": "1945",
+  "pose": "sorpresa",
+  "objeto_grande": "billetes",
+  "iconos": [
+   "calendario"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "El aguinaldo nació por decreto, hace más de ochenta años.",
+  "alternativas": [
+   "Al principio el aguinaldo se cobraba una sola vez: el 31 de diciembre.",
+   "¿Por qué el aguinaldo es medio sueldo? Hay una cuenta detrás."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

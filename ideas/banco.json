@@ -130,11 +130,14 @@
     "serie": 8
    },
    "puntaje_total": 79.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+   "piezas": [
+    "L006"
+   ]
   },
   {
    "id": "I005",
@@ -878,11 +881,14 @@
     "serie": 8
    },
    "puntaje_total": 75.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-04",
    "creada_por": "tendencias (t001)",
-   "nota": "Oportuno en diciembre (segunda cuota del SAC). Fechas y normas por verificar en fuentes oficiales."
+   "nota": "Oportuno en diciembre (segunda cuota del SAC). Fechas y normas por verificar en fuentes oficiales.",
+   "piezas": [
+    "S016"
+   ]
   },
   {
    "id": "I041",
@@ -1094,11 +1100,14 @@
     "serie": 8
    },
    "puntaje_total": 73.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir."
+   "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir.",
+   "piezas": [
+    "S017"
+   ]
   },
   {
    "id": "I051",

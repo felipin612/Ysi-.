@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:49:26-03:00",
+ "actualizado": "2026-12-08T08:03:25-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -10,42 +10,42 @@
    "pendientes": []
   },
   "tendencias": {
-   "estado": "en_espera",
-   "tarea": "Última investigación t002 (06/12); próxima 08-11/12",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-07T07:52:10-03:00",
+   "estado": "trabajando",
+   "tarea": "Investigación t003 (08/12)",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-08T07:59:13-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "09/12: I046 pulpo (S014) e I021 tráiler L004 (S015); banco con 46 ideas disponibles",
+   "tarea": "08/12: I008 leer mentes (L006, 14/12), I040 aguinaldo (S016) e I050 bostezo (S017) para el 10/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T07:52:10-03:00",
+   "ultima_actividad": "2026-12-08T07:59:13-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guion L005 ¿Y si pudieras vivir 500 años? (110 escenas)",
+   "tarea": "Guiones L006 (114 escenas), S016 aguinaldo y S017 bostezo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T09:05:33-03:00",
+   "ultima_actividad": "2026-12-08T08:03:25-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "Datos de L005 verificados (25 fuentes abiertas)",
+   "tarea": "Datos de L006, S016 y S017 verificados (fuentes abiertas; 5 cifras corregidas)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T09:05:33-03:00",
+   "ultima_actividad": "2026-12-08T08:03:25-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Temas: S014 stickman, S015 noche (L004 flat); 3D: 2 por pieza (gancho + giro)",
+   "tarea": "Temas: L006 noche (brillo), S016 flat, S017 stickman; 3D: 10 en L006, gancho en cortos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-07T07:52:10-03:00",
+   "ultima_actividad": "2026-12-08T08:03:25-03:00",
    "errores": [],
    "pendientes": []
   },

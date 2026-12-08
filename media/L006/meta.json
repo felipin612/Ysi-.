@@ -1,0 +1,41 @@
+{
+ "id": "L006",
+ "idea": "I008",
+ "categoria": "C",
+ "titulo": "¿Y si pudieras leer las mentes durante un día?",
+ "descripcion": "¿Qué pasaría si durante 24 horas escucharas lo que piensa cualquiera que tengas cerca? Primero, la ciencia real: cuánto acertamos al adivinar lo que piensa otro (teoría de la mente y precisión empática), qué tan buenos somos para detectar mentiras y qué hacen ya las máquinas que convierten la actividad del cerebro en palabras. Después imaginamos un día completo, hora por hora: el viaje, el trabajo, las mentiras del mediodía, el poder de saberlo todo y las personas que quieres. Y al final, por qué quizás querrías apagarlo.\n\nDesde el capítulo 3 el video es especulación (nadie puede leer mentes), y se dice en el video. \"Más de 600.000 pensamientos en un vagón\" es un cálculo propio ilustrativo.\n\nFuentes:\n- UT News (2023), Brain activity decoder can reveal stories in people's minds. https://news.utexas.edu/2023/05/01/brain-activity-decoder-can-reveal-stories-in-peoples-minds\n- NIH Research Matters, Brain decoder turns a person's brain activity into words. https://www.nih.gov/news-events/nih-research-matters/brain-decoder-turns-persons-brain-activity-into-words\n- UCSF Neurosurgery, Brain implants that help paralyzed people speak just broke new records. https://neurosurgery.ucsf.edu/news/brain-implants-help-paralyzed-people-speak-just-broke-new-records\n- UC Davis Health (2024), New brain-computer interface allows man with ALS to speak again. https://health.ucdavis.edu/research/news/headlines/new-brain-computer-interface-allows-man-with-als-to-speak-again/2024/08\n- Wellman, Cross y Watson (2001), Meta-analysis of theory-of-mind development. https://home.cs.colorado.edu/~mozer/Teaching/syllabi/3702/readings/WellmanCrossWatson2001.pdf\n- Chicago Booth Review, Misunderstanding what others think, believe, feel, and want. https://www.chicagobooth.edu/review/misunderstanding-what-others-think-believe-feel-and-want\n- Bond y DePaulo (2006), Accuracy of deception judgments. https://assets.aclu.org/live/uploads/document/foia/2006-Personality-and-Social-Psychology-Review-Accuracy-of-Deception-Judgements.pdf\n- DePaulo et al. (1996), Lying in everyday life. https://smg.media.mit.edu/library/DePauloEtAl.LyingEverydayLife.pdf\n- Serota, Levine y Boster (2010), The prevalence of lying in America. https://oakland.edu/Assets/upload/docs/News/2014/Serota-et-al-Prevalence-of-Lying-2010.pdf\n- Queen's Gazette, Discovery of 'thought worms' opens window to the mind. https://www.queensu.ca/gazette/stories/discovery-thought-worms-opens-window-mind\n- Discover (Neuroskeptic), The 70,000 thoughts per day myth. https://discovermagazine.com/mind/the-70-000-thoughts-per-day-myth\n- Harvard Gazette (2010), Wandering mind not a happy mind. https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/\n- Psychology Today, Stuck in your own spotlight misery. https://www.psychologytoday.com/us/blog/decisions-that-matter/202206/stuck-in-your-own-spotlight-misery\n- Gilovich, Savitsky y Medvec (1998), The illusion of transparency (PubMed). https://pubmed.ncbi.nlm.nih.gov/9731312/\n- Future of Privacy Forum, Privacy and the rise of neurorights in Latin America. https://fpf.org/blog/privacy-and-the-rise-of-neurorights-in-latin-america/\n- Carey, Ley 21.383. https://www.carey.cl/ley-n-21-383-publican-reforma-constitucional-para-establecer-el-desarrollo-cientifico-y-tecnologico-al-servicio-de-las-personas\n- Stanford Law School (2026), Even Chile's neurorights leave inferred mental data in a gray zone. https://law.stanford.edu/2026/04/27/even-chiles-neurorights-leave-inferred-mental-data-in-a-gray-zone/\n- MinterEllison (2024), Colorado amends privacy laws to protect neural data. https://www.minterellison.com/insights/2024/05/colorado-amends-privacy-laws-to-protect-neural-data\n- APA Monitor (2005), Mirror neurons. https://www.apa.org/monitor/oct05/mirror\n- The Scientist, Mirror neuron research moves from hype to mechanisms. https://www.the-scientist.com/mirror-neuron-research-moves-from-hype-to-mechanisms-75141\n\nVoz sintética (Chatterbox). Ilustraciones y animación propias.\n\n#psicologia #cerebro #ciencia #curiosidades #ysi",
+ "etiquetas": [
+  "leer mentes",
+  "psicología",
+  "cerebro",
+  "teoría de la mente",
+  "mentiras",
+  "neurociencia",
+  "decodificador cerebral",
+  "neuroderechos",
+  "curiosidades",
+  "y si"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🧠 ¿Y si pudieras leer las mentes durante un día? #psicologia #cerebro #curiosidades",
+ "largo_relacionado": null,
+ "miniatura": {
+  "texto": "¿Leer *mentes*?",
+  "etiqueta": "24 HORAS",
+  "pose": "sorpresa",
+  "objeto_grande": "cerebro",
+  "iconos": [
+   "ojo"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "Una máquina ya capta la idea de lo que piensas. ¿Y si tú pudieras?",
+  "alternativas": [
+   "Acertamos lo que piensa nuestra pareja apenas un 35 % de las veces.",
+   "Detectamos mentiras casi como tirar una moneda: 54 %."
+  ],
+  "tipo": "promesa con giro"
+ },
+ "demo": false
+}

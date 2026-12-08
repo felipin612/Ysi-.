@@ -1,0 +1,174 @@
+{
+ "id": "S017",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "interior",
+ "categoria": "C",
+ "idea": "I050",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-08",
+  "notas": "Provine 2005 (American Scientist, PDF): leer sobre bostezos, 30 % vs 11 % control; un bostezo dura unos 6 s; bostezo espontáneo desde la semana 12 en el útero; oxígeno al 100 % no inhibió el bostezo. ScienceDaily 2007 (Gallup y Gallup): hipótesis de enfriamiento cerebral. Bartholomew y Cirulli 2014 (PLoS ONE, PMC): 40-60 % de voluntarios sanos. Norscia y Palagi 2011 (PLoS ONE): familia > amigos > conocidos > desconocidos. UConn Today 2010 (Helt): salto a los 4 años; Anderson y Meno 2003: no antes de los 5 con video. Joly-Mascheroni 2008 (Biology Letters): 21 de 29 perros. Chimpancés no se usan (2 de 6)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Ya *bostezaste*?",
+   "etiqueta": "PRUEBA",
+   "pose": "sorpresa",
+   "objeto": "zzz",
+   "iconos": [
+    "cama",
+    "ojo"
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final."
+  },
+  {
+   "tipo": "numero",
+   "valor": 30,
+   "sufijo": " %",
+   "etiqueta": "bostezó solo por leer sobre bostezos",
+   "fuente": "Provine (2005), Yawning, American Scientist",
+   "iconos": [
+    "libro"
+   ],
+   "narracion": "En un experimento, el treinta por ciento bostezó solo por leer sobre el tema."
+  },
+  {
+   "tipo": "numero",
+   "valor": 6,
+   "sufijo": " segundos",
+   "etiqueta": "dura un bostezo, en promedio",
+   "fuente": "Provine (2005), Yawning, American Scientist",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "Un bostezo dura, en promedio, unos seis segundos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Antes de *nacer*",
+    "desde la semana 12"
+   ],
+   "pose": "feliz",
+   "objeto": "corazon",
+   "escenario": "abstracto",
+   "fuente": "Provine (2005), Yawning, American Scientist",
+   "narracion": "Y empieza antes de nacer: desde la semana doce de embarazo, aproximadamente."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Falta de *oxígeno*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "nube"
+   ],
+   "escenario": "campo",
+   "narracion": "¿Bostezamos por falta de oxígeno? Eso se creyó durante mucho tiempo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Mito*",
+    "el oxígeno puro no lo frenó"
+   ],
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "laboratorio",
+   "fuente": "Provine (2005), Yawning, American Scientist",
+   "narracion": "Pero respirar oxígeno puro no frenó los bostezos. Lo demostró Robert Provine."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Enfriar el *cerebro*?",
+    "Gallup y Gallup (2007)"
+   ],
+   "pose": "explica",
+   "objeto": "termometro",
+   "escenario": "laboratorio",
+   "fuente": "ScienceDaily (2007): Yawning as a brain cooling mechanism",
+   "narracion": "Una hipótesis más nueva: el bostezo ayudaría a enfriar el cerebro."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*4 a 6* de cada 10",
+    "bostezan al ver uno"
+   ],
+   "pose": "sorpresa",
+   "objeto": "personas",
+   "escenario": "ciudad",
+   "fuente": "Bartholomew y Cirulli (2014), PLoS ONE: 40–60 % de voluntarios sanos",
+   "narracion": "Y se contagia: entre cuatro y seis de cada diez adultos bostezan."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "¿Con *cualquiera*?",
+   "escenario": "interior",
+   "voz": "el_mirta",
+   "narracion": "¿Y se contagia igual con cualquiera?"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Se contagia *más* con…",
+   "items": [
+    "Familia",
+    "Amigos",
+    "Conocidos",
+    "Desconocidos"
+   ],
+   "iconos_items": [
+    "casa",
+    "corazon",
+    "personas",
+    "pregunta"
+   ],
+   "fuente": "Norscia y Palagi (2011), PLoS ONE",
+   "narracion": "No: primero con la familia, después amigos, conocidos y, al final, desconocidos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los chicos:",
+    "hacia los *4–5 años*"
+   ],
+   "pose": "feliz",
+   "objeto": "estrella",
+   "escenario": "campo",
+   "fuente": "UConn Today (2010), Helt et al. · Anderson y Meno (2003)",
+   "narracion": "Los chicos recién empiezan a contagiarse hacia los cuatro o cinco años."
+  },
+  {
+   "tipo": "numero",
+   "valor": 21,
+   "sufijo": " de 29",
+   "etiqueta": "perros bostezaron al ver bostezar a una persona",
+   "fuente": "Joly-Mascheroni, Senju y Shepherd (2008), Biology Letters",
+   "iconos": [
+    "perro"
+   ],
+   "narracion": "Y en un estudio, veintiún perros de veintinueve se contagiaron de una persona."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Ya *bostezaste*?",
+   "narracion": "¿Llegaste hasta aquí sin bostezar? Cuéntamelo en los comentarios."
+  }
+ ]
+}
