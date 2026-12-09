@@ -7,3 +7,5 @@
 {"t": "2026-12-09T15:24:49-03:00", "nivel": "aviso", "origen": "calidad", "mensaje": "La ejecución duplicada de la mañana reemplazó S018.mp4 y S019.mp4 en 'publicar' (Buffer los descarga al publicar, 11/12)", "solucion": "Hojas de control nuevas revisadas: sin textos cortados ni superpuestos; GATE PASS 100. Se mantienen programados"}
 {"t": "2026-12-09T19:32:22-03:00", "nivel": "aviso", "origen": "voz", "mensaje": "L007: limpieza de audio no aplicada (el soplido bajó solo 1.6 dB)", "solucion": "Revisar data/qc/L007_audio.json"}
 {"t": "2026-12-09T19:35:51-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P020 listo: L007", "solucion": ""}
+{"t": "2026-12-09T19:57:02-03:00", "nivel": "aviso", "origen": "analista", "mensaje": "Windsor sin datos de YouTube del 08 y 09/12; TikTok e Instagram sin datos completos del 09/12", "solucion": "Reintentar en el próximo ciclo; el informe lo marca como sin dato"}
+{"t": "2026-12-09T19:57:02-03:00", "nivel": "info", "origen": "director", "mensaje": "Informe diario 09/12 enviado a Felipe a las 20:00 ART. Se verificó en Buffer que L004 salió (18:02) y S015 sigue programado (19:30)", "solucion": ""}

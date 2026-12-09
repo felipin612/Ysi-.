@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-09T19:34:44-03:00",
+ "actualizado": "2026-12-09T19:57:11-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 09/12: S018 y S019 (11/12) producidos y programados; L007 (IA y trabajos, 16/12) verificado y en producción (P020); calendario a 7 días",
+   "tarea": "Informe diario 09/12 enviado; L004 confirmado publicado en Buffer; huecos de Shorts 12-16/12 pasan al ciclo de 08:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:43:28-03:00",
+   "ultima_actividad": "2026-12-09T19:57:10-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -117,9 +117,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 08/12 e informe enviado 20:00 ART (Windsor: YouTube hasta 06/12; TikTok hasta 07/12; Instagram sin seguidores)",
+   "tarea": "Estadísticas 09/12 (Windsor: YouTube 02-07/12; TikTok e Instagram 02-08/12) e informe enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T20:00:31-03:00",
+   "ultima_actividad": "2026-12-09T19:57:10-03:00",
    "errores": [],
    "pendientes": []
   },

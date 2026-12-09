@@ -50,3 +50,9 @@
 {"t": "2026-12-09T19:32:27-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L007 (primer cuadro del video)"]}
 {"t": "2026-12-09T19:32:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L007", "50"]}
 {"t": "2026-12-09T19:34:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L007: GATE PASS"]}
+{"t": "2026-12-09T19:24:01-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 09/12 e informe diario (envío 20:00 ART)", "30"]}
+{"t": "2026-12-09T19:24:01-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 09/12: estadísticas, análisis y correo 20:00", "60"]}
+{"t": "2026-12-09T19:57:02-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 09/12 (Windsor: YouTube 02-07/12; TikTok e Instagram 02-08/12) e informe enviado 20:00 ART", "100"]}
+{"t": "2026-12-09T19:57:02-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 09/12 enviado; L004 confirmado publicado en Buffer; huecos de Shorts 12-16/12 pasan al ciclo de 08:00", "100"]}
+{"t": "2026-12-09T19:57:10-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 09/12 (Windsor: YouTube 02-07/12; TikTok e Instagram 02-08/12) e informe enviado 20:00 ART", "100"]}
+{"t": "2026-12-09T19:57:11-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 09/12 enviado; L004 confirmado publicado en Buffer; huecos de Shorts 12-16/12 pasan al ciclo de 08:00", "100"]}
