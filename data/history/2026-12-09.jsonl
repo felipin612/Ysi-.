@@ -1,0 +1,5 @@
+{"t": "2026-12-09T07:48:35-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 09/12", "5"]}
+{"t": "2026-12-09T07:49:58-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "09/12: I045 cielo azul (S018, 11/12 12:30), tráiler L005 tiburón de Groenlandia (S019, 11/12 19:30), I017 IA y trabajos (L007, 16/12; nicho D sin largos aún)", "100"]}
+{"t": "2026-12-09T07:49:58-03:00", "trabajador": "verificador", "accion": "set", "datos": ["trabajando", "Verificando S018, S019 y L007", "10"]}
+{"t": "2026-12-09T07:49:58-03:00", "trabajador": "guionista", "accion": "set", "datos": ["trabajando", "Guiones S018, S019 y L007", "5"]}
+{"t": "2026-12-09T07:58:15-03:00", "trabajador": "guionista", "accion": "set", "datos": ["trabajando", "S018 y S019 listos (P019); escribiendo L007 (IA y trabajos, 16/12)", "40"]}

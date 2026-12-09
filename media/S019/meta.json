@@ -1,0 +1,37 @@
+{
+ "id": "S019",
+ "idea": "I003",
+ "categoria": "A",
+ "largo_relacionado": "L005",
+ "titulo": "El tiburón que podría tener 400 años (y cómo lo saben)",
+ "descripcion": "El tiburón de Groenlandia vive en aguas heladas y profundas del Atlántico Norte. En 2016, un equipo liderado por Julius Nielsen (Universidad de Copenhague) fechó a 28 hembras con radiocarbono del centro del cristalino del ojo. La más grande, de 5,02 metros, tenía entre 272 y 512 años (95 % de certeza), probablemente unos 390. Crecen alrededor de un centímetro por año, las hembras serían adultas cerca de los 150 años y la especie superó los 211 años de la ballena de Groenlandia como el vertebrado más longevo conocido. Video completo en el canal: ¿Y si pudieras vivir 500 años?\n\nFuentes:\n- National Geographic (2016), Greenland sharks may live 400 years. https://www.nationalgeographic.com/animals/article/greenland-sharks-animals-science-age\n- Scientific American / Nature (2016), Near-blind shark is world's longest-lived vertebrate. https://www.scientificamerican.com/article/near-blind-shark-is-world-s-longest-lived-vertebrate1/\n- PBS NOVA, Greenland shark is officially the longest-living vertebrate on Earth. https://www.pbs.org/wgbh/nova/article/greenland-shark-is-officially-the-longest-living-vertebrate-on-earth\n- VIMS, Old and cold: extreme longevity in Greenland sharks (Nielsen et al., Science 2016). https://www.vims.edu/newsandevents/topstories/2016/greenland_sharks.php\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #tiburon #animales #ciencia #datoscuriosos",
+ "etiquetas": [
+  "tiburón de Groenlandia",
+  "animal más longevo",
+  "tiburón 400 años",
+  "vivir 500 años",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🦈 Este tiburón podría tener unos 400 años y sigue nadando. ¿Cómo lo saben? Video completo en YouTube: ¿Y SI...? #tiburon #animales #ciencia #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "¿*400 años*?",
+  "etiqueta": "TIBURÓN",
+  "pose": "sorpresa",
+  "objeto_grande": "tiburon",
+  "iconos": [
+   "reloj_arena"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "Este tiburón podría haber nacido hace unos cuatrocientos años. Y sigue nadando.",
+  "alternativas": [
+   "Este animal es adulto recién a los ciento cincuenta años.",
+   "Le miraron los ojos y descubrieron que tenía siglos."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

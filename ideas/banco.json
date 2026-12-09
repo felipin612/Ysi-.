@@ -989,11 +989,11 @@
     "serie": 8
    },
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Dispersión de Rayleigh; serie 'datos del mundo'. Fuente: divulgación de NASA u otra institución científica. Todo dato se verifica antes de producir."
+   "nota": "Dispersión de Rayleigh; serie 'datos del mundo'. Fuente: divulgación de NASA u otra institución científica. Todo dato se verifica antes de producir. | 09/12: S018 (11/12 12:30), pedido P019."
   },
   {
    "id": "I046",

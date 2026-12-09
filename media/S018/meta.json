@@ -1,0 +1,38 @@
+{
+ "id": "S018",
+ "idea": "I045",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
+ "descripcion": "La luz del Sol trae todos los colores. Al chocar con el aire, la luz azul (ondas cortas, unos 400 nanómetros) rebota mucho más que la roja (unos 750): es la dispersión de Rayleigh. ¿Por qué no violeta? El Sol manda menos violeta, parte se absorbe en la alta atmósfera y nuestros ojos son más sensibles al azul. Al atardecer la luz cruza mucho más aire, el azul se pierde en el camino y llegan el rojo y el naranja. En Marte pasa al revés: el 15 de abril de 2015 el robot Curiosity fotografió un atardecer azulado en el cráter Gale, porque el polvo marciano, muy fino, deja pasar mejor la luz azul cerca del Sol.\n\nFuentes:\n- NOAA SciJinks, Why Is the Sky Blue? https://scijinks.gov/about/k-12-education/atmosphere/why-the-sky-blue\n- Royal Museums Greenwich, Why is the sky blue? https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue\n- NASA/JPL (2015), NASA's Curiosity Rover Views Serene Sundown on Mars. https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/\n- NASA Science, Sunset at Mars' Gale Crater (Curiosity). https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cielo #marte #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué el cielo es azul",
+  "atardecer",
+  "marte",
+  "atardecer azul",
+  "dispersión de rayleigh",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🌅 En Marte el atardecer es azul. Y eso explica por qué tu cielo es azul. #ciencia #marte #cielo #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "Atardecer *azul*",
+  "etiqueta": "MARTE",
+  "pose": "sorpresa",
+  "objeto_grande": "sol",
+  "iconos": [
+   "planeta"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "En Marte, el atardecer es azul. Y eso explica por qué tu cielo también.",
+  "alternativas": [
+   "El cielo debería ser violeta. Te cuento por qué no lo es.",
+   "La luz del Sol no es blanca: trae todos los colores."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

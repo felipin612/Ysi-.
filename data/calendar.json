@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-08T08:20:00-03:00",
+ "actualizado": "2026-12-09T08:40:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -296,13 +296,13 @@
    "fecha": "2026-12-11",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S018",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: datos (I045 cielo azul, D, o I048 flamencos)."
+   "nota": "I045 cielo azul y atardecer azul en Marte (cat. D, serie datos, tema noche). Pedido P019 (09/12). Sin remisión al largo (R15)."
   },
   {
    "fecha": "2026-12-11",
@@ -321,13 +321,13 @@
    "fecha": "2026-12-11",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S019",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: tráiler de L005 (mismo tema, sale después del estreno de las 18:00; puede decir 'video completo en el canal'). Idea: el tiburón de Groenlandia o la rata topo desnuda."
+   "nota": "tráiler de L005 (tiburón de Groenlandia, cat. A, tema flat; largo_relacionado L005, sale después del estreno de las 18:00). Pedido P019 (09/12)."
   },
   {
    "fecha": "2026-12-12",

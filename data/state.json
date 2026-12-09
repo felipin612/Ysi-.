@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-08T20:00:31-03:00",
+ "actualizado": "2026-12-09T07:58:15-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 08/12 enviado 20:00 ART",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-08T20:00:31-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 09/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-09T07:48:35-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,25 +19,25 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "08/12: I008 leer mentes (L006, 14/12), I040 aguinaldo (S016) e I050 bostezo (S017) para el 10/12",
+   "tarea": "09/12: I045 cielo azul (S018, 11/12 12:30), tráiler L005 tiburón de Groenlandia (S019, 11/12 19:30), I017 IA y trabajos (L007, 16/12; nicho D sin largos aún)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-08T07:59:13-03:00",
+   "ultima_actividad": "2026-12-09T07:49:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
-   "estado": "completado",
-   "tarea": "Guiones L006 (114 escenas), S016 aguinaldo y S017 bostezo",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-08T08:03:25-03:00",
+   "estado": "trabajando",
+   "tarea": "S018 y S019 listos (P019); escribiendo L007 (IA y trabajos, 16/12)",
+   "progreso": 40,
+   "ultima_actividad": "2026-12-09T07:58:15-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
-   "estado": "completado",
-   "tarea": "Datos de L006, S016 y S017 verificados (fuentes abiertas; 5 cifras corregidas)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-08T08:03:25-03:00",
+   "estado": "trabajando",
+   "tarea": "Verificando S018, S019 y L007",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-09T07:49:58-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,0 +1,203 @@
+{
+ "id": "S018",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "espacio",
+ "categoria": "D",
+ "idea": "I045",
+ "verificado": true,
+ "emocion": 0.6,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-09",
+  "notas": "Fuentes abiertas el 09/12: NOAA SciJinks (la luz azul se dispersa más porque viaja en ondas más cortas; roja ~750 nm, azul/violeta ~400 nm; parte del violeta se absorbe arriba y el ojo es menos sensible al violeta; al atardecer la luz cruza más aire y el azul se dispersa antes de llegar: pasan rojos y amarillos); Royal Museums Greenwich (dispersión de Rayleigh, por Lord Rayleigh; el ojo es más sensible al azul y la luz solar trae más azul que violeta; en Marte el cielo de día es color caramelo y los atardeceres son azulados); NASA/JPL 08/05/2015 (Curiosity, cráter Gale, atardecer del sol 956 = 15/04/2015; Mark Lemmon, Texas A&M: el polvo muy fino deja pasar el azul con más eficiencia y el azul queda cerca del Sol); NASA Science PIA19401 (primer atardecer observado en color por Curiosity). Sin cifras de proporción azul/rojo (ninguna fuente abierta la da)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Atardecer *azul*",
+   "etiqueta": "MARTE",
+   "pose": "sorpresa",
+   "objeto": "sol",
+   "iconos": [
+    "planeta",
+    "camara"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "En Marte, el atardecer es azul. Y eso explica por qué tu cielo también."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *azul*?",
+   "pose": "piensa",
+   "iconos": [
+    "sol",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Primero, la Tierra: ¿por qué el cielo es azul y no blanco?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La luz del Sol",
+    "trae *todos* los colores"
+   ],
+   "pose": "explica",
+   "objeto": "sol",
+   "escenario": "campo",
+   "fuente": "Royal Museums Greenwich: Why is the sky blue?",
+   "narracion": "La luz del Sol parece blanca, pero trae todos los colores mezclados."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Ondas de *luz*",
+   "a": {
+    "titulo": "Roja",
+    "puntos": [
+     "onda larga",
+     "~750 nm"
+    ],
+    "icono": "fuego"
+   },
+   "b": {
+    "titulo": "Azul",
+    "puntos": [
+     "onda corta",
+     "~400 nm"
+    ],
+    "icono": "gota"
+   },
+   "fuente": "NOAA SciJinks: Why is the sky blue?",
+   "narracion": "Cada color viaja en ondas distintas. La roja es larga; la azul, corta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El aire *rebota*",
+    "más la luz azul"
+   ],
+   "pose": "señala",
+   "objeto": "nube",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "aire"
+    }
+   ],
+   "fuente": "NOAA SciJinks: Why is the sky blue?",
+   "narracion": "Al chocar con el aire, la luz azul rebota mucho más que las otras."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Azul por *todos lados*",
+   "iconos": [
+    "sol",
+    "ojo"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Por eso, mires adonde mires, te llega luz azul desde todo el cielo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Dispersión de",
+    "*Rayleigh*"
+   ],
+   "pose": "explica",
+   "objeto": "libro",
+   "escenario": "laboratorio",
+   "fuente": "Royal Museums Greenwich: Why is the sky blue?",
+   "narracion": "Se llama dispersión de Rayleigh, por el físico Lord Rayleigh."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y el *violeta*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "ojo"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Pero el violeta es aún más corto. ¿Por qué el cielo no es violeta?"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "No es *violeta* porque…",
+   "items": [
+    "El Sol manda menos violeta",
+    "Parte se absorbe arriba",
+    "Tu ojo ve mejor el azul"
+   ],
+   "iconos_items": [
+    "sol",
+    "nube",
+    "ojo"
+   ],
+   "fuente": "NOAA SciJinks · Royal Museums Greenwich",
+   "narracion": "El Sol manda menos violeta, parte se absorbe arriba y tu ojo prefiere azul."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Al atardecer:",
+    "*más aire* en el camino"
+   ],
+   "pose": "señala",
+   "objeto": "sol",
+   "escenario": "campo",
+   "fuente": "NOAA SciJinks: Why is the sky blue?",
+   "narracion": "Al atardecer, la luz cruza mucho más aire antes de llegar a tus ojos."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "feliz",
+   "texto": "Llegan *rojo* y naranja",
+   "iconos": [
+    "sol",
+    "estrella"
+   ],
+   "escenario": "campo",
+   "fuente": "NOAA SciJinks: Why is the sky blue?",
+   "narracion": "El azul se pierde en el camino. Lo que llega es rojo y naranja."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Marte, *2015*",
+    "cráter Gale"
+   ],
+   "pose": "sorpresa",
+   "objeto": "cohete",
+   "escenario": "espacio",
+   "stickers": [
+    {
+     "n": "camara",
+     "en": "fotografió"
+    }
+   ],
+   "fuente": "NASA/JPL (2015): Curiosity Rover Views Serene Sundown on Mars",
+   "narracion": "En Marte es al revés. En dos mil quince, Curiosity fotografió su atardecer."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Polvo *finísimo*",
+    "deja pasar el azul"
+   ],
+   "pose": "explica",
+   "objeto": "planeta",
+   "escenario": "espacio",
+   "fuente": "NASA/JPL (2015), Mark Lemmon (Texas A&M)",
+   "narracion": "Su polvo es tan fino que deja pasar mejor el azul, alrededor del Sol."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Atardecer *azul*",
+   "narracion": "Así que si algún día ves un atardecer azul, ya sabes: estás en Marte."
+  }
+ ]
+}

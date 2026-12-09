@@ -1,0 +1,159 @@
+{
+ "id": "S019",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "campo",
+ "categoria": "A",
+ "idea": "I003",
+ "verificado": true,
+ "emocion": 0.6,
+ "largo_relacionado": "L005",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-09",
+  "notas": "Tráiler de L005 (mismo tema: vivir 500 años; L005 verificado el 07/12 con VIMS/Nielsen et al. 2016). Rechequeo 09/12 (VIMS y PubMed no cargaron): National Geographic 11/08/2016 (28 hembras; radiocarbono del núcleo del cristalino; el mayor, unos 5 m, entre 272 y 512 años con 95 % de certeza, lo más probable ~390; empezarían a reproducirse a los 156 años; aguas frías y profundas del Atlántico Norte; frío = metabolismo lento); Scientific American/Nature 12/08/2016 (5,02 m; casi ciego; supera los 211 años de la ballena de Groenlandia, récord previo; madurez de hembras ~150 años; crece menos de 1 cm por año, estudio de 1963); PBS NOVA (crece ~1 cm por año; al menos 272 y quizás 500 años). Revista Science, 2016, Julius Nielsen (Universidad de Copenhague)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿*400 años*?",
+   "etiqueta": "TIBURÓN",
+   "pose": "sorpresa",
+   "objeto": "tiburon",
+   "iconos": [
+    "reloj_arena",
+    "hielo"
+   ],
+   "escenario": "campo",
+   "fondo3d": "planeta",
+   "narracion": "Este tiburón podría haber nacido hace unos cuatrocientos años. Y sigue nadando."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Atlántico *Norte*",
+   "iconos": [
+    "tiburon",
+    "hielo"
+   ],
+   "escenario": "campo",
+   "fuente": "National Geographic (2016) sobre Nielsen et al., Science",
+   "narracion": "Es el tiburón de Groenlandia. Vive en aguas heladas y profundas del Atlántico Norte."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo se *mide*?",
+   "pose": "piensa",
+   "iconos": [
+    "lupa",
+    "pregunta"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Pero ¿cómo sabes la edad de un tiburón que no tiene documento?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Por el *ojo*",
+    "carbono en el cristalino"
+   ],
+   "pose": "explica",
+   "objeto": "ojo",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "cristalino"
+    }
+   ],
+   "fuente": "National Geographic (2016) sobre Nielsen et al., Science",
+   "narracion": "Por los ojos: midieron el carbono del centro del cristalino."
+  },
+  {
+   "tipo": "numero",
+   "valor": 28,
+   "sufijo": " hembras",
+   "etiqueta": "analizadas con radiocarbono",
+   "fuente": "Nielsen et al. (2016), Science, vía National Geographic y Scientific American",
+   "iconos": [
+    "tiburon"
+   ],
+   "narracion": "Así fecharon a veintiocho hembras. Y la más grande dio un resultado increíble."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5.02,
+   "decimales": 2,
+   "sufijo": " m",
+   "etiqueta": "medía la más grande",
+   "fuente": "Scientific American / Nature (2016)",
+   "iconos": [
+    "tiburon"
+   ],
+   "narracion": "Medía cinco metros. Su edad: entre doscientos setenta y dos y quinientos doce años."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo más probable:",
+    "*unos 390 años*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "reloj",
+   "escenario": "antiguo",
+   "fuente": "National Geographic (2016): entre 272 y 512 años con 95 % de certeza",
+   "narracion": "Lo más probable, unos trescientos noventa. Nació cuando no existían ni los autos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Crece *1 cm*",
+    "por año"
+   ],
+   "pose": "explica",
+   "objeto": "reloj_arena",
+   "escenario": "campo",
+   "fuente": "PBS NOVA · Scientific American (2016)",
+   "narracion": "Crece apenas un centímetro por año. El frío le frena todo el cuerpo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 150,
+   "prefijo": "~",
+   "sufijo": " años",
+   "etiqueta": "para que una hembra sea adulta",
+   "fuente": "Scientific American / Nature (2016) · National Geographic: 156 años",
+   "iconos": [
+    "corazon"
+   ],
+   "narracion": "Y una hembra recién sería adulta cerca de los ciento cincuenta años."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Récord de *vertebrados*",
+   "a": {
+    "titulo": "Antes",
+    "puntos": [
+     "ballena de Groenlandia",
+     "211 años"
+    ],
+    "icono": "gota"
+   },
+   "b": {
+    "titulo": "Ahora",
+    "puntos": [
+     "tiburón de Groenlandia",
+     "272 años o más"
+    ],
+    "icono": "trofeo"
+   },
+   "fuente": "Scientific American / Nature (2016)",
+   "narracion": "Le quitó el récord de vertebrado más longevo a otra de Groenlandia: una ballena."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Y si *tú* vivieras 500?",
+   "narracion": "¿Y si tú vivieras quinientos años? El video completo ya está en el canal."
+  }
+ ]
+}
