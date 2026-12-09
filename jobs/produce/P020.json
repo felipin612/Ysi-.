@@ -3,10 +3,12 @@
  "piezas": [
   "L007"
  ],
- "estado": "en_proceso",
+ "estado": "pendiente",
  "intentos": 1,
  "creado": "2026-12-09T09:30:00-03:00",
  "creado_por": "director",
  "nota": "Largo del miércoles 16/12 18:00 (pedido 7 días antes; orden de Felipe 07/12: largos sin falta): L007 ¿Y si la IA hiciera todos los trabajos? (I017, cat. D, primer largo de ciencia y tecnología; tema flat, L006 fue noche y cat. C). 114 escenas, ~2.430 palabras (objetivo ~12 min), 10 escenas 3D, ilustraciones estilo sticker + stickers propios. Capítulos: 1 ya pasó antes, 2 los números de hoy, 3 lo que ya se midió, 4 ¿y si fueran todos? (especulación, dicho en voz y pantalla), final Keynes 2030. Voz Nahuel + el_mirta, el_juanchi, el_santo, el_milagros. Sin whoosh.",
- "inicio": "2026-12-09T09:31:17-03:00"
+ "inicio": "2026-12-09T09:31:17-03:00",
+ "error": "Intento 1 (09/12): Actions cortó a las 5 h (voz 3 h 23 min + 3D; el render no llegó). Además la ejecución en cola rehízo S018/S019 (45 min). Corregido: voz reanudable (release voz-<ID>), pausa por tiempo con continuación automática y repo al día al empezar.",
+ "reintento": "2026-12-09T15:40:00-03:00 (vigilancia de la tarde)"
 }

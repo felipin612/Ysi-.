@@ -11,7 +11,7 @@ on:
       id: {description: 'ID de la pieza (opcional)', required: false}
 
 concurrency: {group: produccion, cancel-in-progress: false}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 
 jobs:
   producir:
@@ -63,6 +63,8 @@ jobs:
         run: |
           git config user.name "ysi-productora[bot]"
           git config user.email "ysi-productora@users.noreply.github.com"
+          # 09/12: si Actions cortó por tiempo, sube la voz ya hecha y devuelve el pedido a la cola.
+          python pipeline/produce.py rescatar || true
           python pipeline/build_index.py || true
           git add jobs data media/*/storyboard.json media/*/meta.json || true
           git diff --cached --quiet && exit 0
@@ -72,7 +74,11 @@ jobs:
           for i in 1 2 3 4 5; do
             if git pull -q --rebase -X theirs; then
               python pipeline/build_index.py && git add data/panel.json && (git diff --cached --quiet || git commit -qm "panel")
-              git push -q && exit 0
+              if git push -q; then
+                # Pieza pausada por tiempo: la producción sigue sola en una ejecución nueva (con el repo ya actualizado).
+                [ -f out/_continuar ] && gh workflow run produce.yml -R "$GITHUB_REPOSITORY" --ref main || true
+                exit 0
+              fi
             else
               git rebase --abort || true
             fi

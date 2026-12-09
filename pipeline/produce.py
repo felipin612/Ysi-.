@@ -12,6 +12,47 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO = os.environ.get("GITHUB_REPOSITORY", "felipin612/ysi-.")
 now = lambda: datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat(timespec="seconds")
 MAX_INTENTOS = 2
+# 09/12: P020/L007 (114 escenas) superó el tope de 5 h de Actions (voz 3 h 23 min + Blender + render) y se perdió todo.
+# Ahora: la voz se guarda por frase y en el release voz-<ID> (se reanuda en la próxima ejecución), y si se acaba el
+# tiempo la pieza se PAUSA (vuelve a "pendiente" sin gastar un intento) y la ejecución siguiente se dispara sola.
+T_INICIO = time.time()
+TTS_LIMITE_MIN = 190      # minutos desde el inicio de produce.py: después de esto la voz se pausa (deja ~1 h 45 min para 3D + render)
+NUEVA_PIEZA_LIMITE_MIN = 170   # no se empieza una pieza nueva pasado este tiempo
+CONTINUAR = ROOT / "out/_continuar"
+
+
+class Pausa(Exception):
+    pass
+
+
+def restaurar_voz(pieza):
+    """Trae del release voz-<pieza> las frases ya generadas en una ejecución anterior (si existen)."""
+    tmp = ROOT / f"out/_vozcache_{pieza}"
+    tmp.mkdir(parents=True, exist_ok=True)
+    r = subprocess.run(["gh", "release", "download", f"voz-{pieza}", "-p", "voz.tgz", "-D", str(tmp), "--clobber", "-R", REPO],
+                       cwd=ROOT, capture_output=True, text=True)
+    if r.returncode == 0 and (tmp / "voz.tgz").exists():
+        subprocess.run(["tar", "xzf", str(tmp / "voz.tgz"), "-C", str(ROOT)], cwd=ROOT)
+        print(f"[voz] caché voz-{pieza} restaurada", flush=True)
+
+
+def guardar_voz(pieza):
+    """Sube las frases generadas (wav + _parcial.json) al release voz-<pieza>. Nunca frena la pieza."""
+    d = ROOT / f"media/{pieza}/voz"
+    if not (d / "_parcial.json").exists():
+        return
+    tgz = ROOT / f"out/voz_{pieza}.tgz"
+    tgz.parent.mkdir(exist_ok=True)
+    subprocess.run(["tar", "czf", str(tgz), "-C", str(ROOT), f"media/{pieza}/voz"], cwd=ROOT)
+    tag = f"voz-{pieza}"
+    if subprocess.run(["gh", "release", "view", tag, "-R", REPO], cwd=ROOT, capture_output=True).returncode != 0:
+        subprocess.run(["gh", "release", "create", tag, "-R", REPO, "--title", f"Voz {pieza} (caché de producción)",
+                        "--notes", "Frases de voz ya generadas: la producción las reutiliza si se repite o se reanuda el pedido.",
+                        "--latest=false"], cwd=ROOT, capture_output=True)
+    up = tgz.parent / f"_subir_{pieza}"; up.mkdir(exist_ok=True)
+    subprocess.run(["cp", str(tgz), str(up / "voz.tgz")])
+    r = subprocess.run(["gh", "release", "upload", tag, str(up / "voz.tgz"), "--clobber", "-R", REPO], cwd=ROOT, capture_output=True, text=True)
+    print(f"[voz] caché voz-{pieza} {'guardada' if r.returncode == 0 else 'NO guardada: ' + r.stderr[:200]}", flush=True)
 
 
 def run(*cmd, cwd=ROOT, check=True):
@@ -226,7 +267,15 @@ def producir_pieza(pieza):
     meta = json.loads(metap.read_text())
     state("set", "voz", "trabajando", f"Narración {pieza}", 10)
     run(sys.executable, "pipeline/assemble.py", "tts", str(sbp.relative_to(ROOT)))
-    run(sys.executable, "pipeline/tts.py", f"jobs/tts/{pieza}.json")
+    restaurar_voz(pieza)
+    env = dict(os.environ, TTS_DEADLINE=str(T_INICIO + TTS_LIMITE_MIN * 60))
+    print("$ tts.py", pieza, flush=True)
+    r = subprocess.run([sys.executable, "pipeline/tts.py", f"jobs/tts/{pieza}.json"], cwd=ROOT, env=env)
+    guardar_voz(pieza)
+    if r.returncode == 3:
+        raise Pausa(f"voz de {pieza} pausada por tiempo (lo hecho quedó en el release voz-{pieza})")
+    if r.returncode != 0:
+        raise subprocess.CalledProcessError(r.returncode, "tts.py")
     state("set", "voz", "completado", f"Narración {pieza}")
     run(sys.executable, "pipeline/assemble.py", "dur", str(sbp.relative_to(ROOT)))
     # Crédito obligatorio (CC BY 3.0) si se usaron las voces adicionales basadas en Piper sharvard.
@@ -353,6 +402,11 @@ def publicar(paths, keep=20):
 
 def main():
     only = os.environ.get("ONLY_ID") or None
+    # 09/12: una ejecución en cola usaba la copia del repo de cuando se disparó y volvió a producir S018/S019 (ya listos
+    # en la ejecución anterior), gastando 45 min. Se trae el estado más nuevo de los pedidos antes de empezar.
+    r = subprocess.run(["git", "pull", "-q", "--ff-only", "origin", "main"], cwd=ROOT, capture_output=True, text=True)
+    print("[produce] repo al día" if r.returncode == 0 else f"[produce] no se pudo actualizar el repo: {r.stderr[:200]}", flush=True)
+    CONTINUAR.parent.mkdir(exist_ok=True)
     for jp in sorted((ROOT / "jobs/produce").glob("*.json")):
         job = json.loads(jp.read_text())
         if only and job["id"] != only:
@@ -361,6 +415,9 @@ def main():
             continue
         if job.get("intentos", 0) >= MAX_INTENTOS:
             job["estado"] = "fallo"; jp.write_text(json.dumps(job, ensure_ascii=False, indent=1)); continue
+        if (time.time() - T_INICIO) / 60 > NUEVA_PIEZA_LIMITE_MIN:
+            print(f"[produce] {job['id']} queda para la próxima ejecución (tiempo)", flush=True)
+            CONTINUAR.write_text(job["id"]); continue
         job["intentos"] = job.get("intentos", 0) + 1
         job["estado"] = "en_proceso"; job["inicio"] = now()
         jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))
@@ -376,6 +433,17 @@ def main():
                 jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))
             job["estado"] = "listo"; job["fin"] = now()
             state("event", "info", "produccion", f"Pedido {job['id']} listo: {', '.join(job['piezas'])}")
+        except Pausa as e:
+            job["pausas"] = job.get("pausas", 0) + 1
+            if job["pausas"] > 3:   # tope: si no avanza, se trata como un fallo normal
+                job["estado"] = "reintentar" if job["intentos"] < MAX_INTENTOS else "fallo"
+                job["error"] = f"Pausa repetida: {e}"[:500]
+                state("event", "error" if job["estado"] == "fallo" else "aviso", "produccion", f"Pedido {job['id']}: más de 3 pausas por tiempo", "Revisar el log de Actions")
+                jp.write_text(json.dumps(job, ensure_ascii=False, indent=1)); continue
+            job["estado"] = "pendiente"; job["intentos"] -= 1   # una pausa por tiempo no gasta intento
+            job["nota_pausa"] = f"{now()}: {e}"
+            CONTINUAR.write_text(job["id"])
+            state("event", "info", "produccion", f"Pedido {job['id']}: {e}", "Sigue sola en la ejecución siguiente (se dispara al guardar resultados)")
         except Exception as e:
             traceback.print_exc()
             job["estado"] = "reintentar" if job["intentos"] < MAX_INTENTOS else "fallo"
@@ -386,5 +454,24 @@ def main():
         jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))
 
 
+def rescatar():
+    """Paso 'Guardar resultados' (siempre corre, también si Actions cortó por las 5 h): sube la voz hecha y
+    devuelve a la cola los pedidos que quedaron 'en_proceso' (cuenta como intento; con 2 intentos queda 'fallo')."""
+    for parcial in ROOT.glob("media/*/voz/_parcial.json"):
+        if time.time() - parcial.stat().st_mtime < 6 * 3600:
+            guardar_voz(parcial.parent.parent.name)
+    for jp in sorted((ROOT / "jobs/produce").glob("*.json")):
+        job = json.loads(jp.read_text())
+        if job.get("estado") != "en_proceso":
+            continue
+        job["estado"] = "reintentar" if job.get("intentos", 0) < MAX_INTENTOS else "fallo"
+        job["error"] = "Tiempo agotado en Actions (5 h); la voz hecha quedó en el release voz-<ID>"
+        jp.write_text(json.dumps(job, ensure_ascii=False, indent=1))
+        state("event", "aviso" if job["estado"] == "reintentar" else "error", "produccion", f"Pedido {job['id']}: tiempo agotado en Actions",
+              "Se reintenta solo reutilizando la voz" if job["estado"] == "reintentar" else "Requiere revisión del Responsable de automatizaciones")
+        if job["estado"] == "reintentar":
+            CONTINUAR.parent.mkdir(exist_ok=True); CONTINUAR.write_text(job["id"])
+
+
 if __name__ == "__main__":
-    main()
+    rescatar() if sys.argv[1:] == ["rescatar"] else main()

@@ -141,22 +141,47 @@ def main(job_path):
     job = json.loads(job_file.read_text())
     if job.get("done"):
         print("ya hecho"); return
-    import torch, torchaudio
-    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    from faster_whisper import WhisperModel
-    model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    asr = WhisperModel(VOICE.get("verificador", "small"), device="cpu", compute_type="int8")
-    lang = VOICE.get("idioma", "es")
-    model.generate("Hola, esto es una prueba de voz.", language_id=lang)   # calentamiento (la 1.ª sale lenta)
-    conds_base = copy.deepcopy(model.conds)
-    perfiles = VOICE.get("perfiles", {})
+    # 09/12 (P020/L007 superó las 5 h de Actions y se perdió la voz): reanudación por frase y tope de tiempo.
+    # Cada frase terminada queda en <out_dir>/_parcial.json (con su texto, voz y emoción); si se repite el pedido,
+    # las frases idénticas con su .wav presente no se vuelven a generar. Si se pasa TTS_DEADLINE (epoch, lo fija
+    # produce.py), se guarda lo hecho y sale con código 3 (pausa: la producción sigue en otra ejecución).
+    import os
     out = ROOT / job["out_dir"]; out.mkdir(parents=True, exist_ok=True)
+    parcial_p = out / "_parcial.json"
+    try:
+        parcial = json.loads(parcial_p.read_text()) if parcial_p.exists() else {}
+    except Exception:
+        parcial = {}
+    deadline = float(os.environ.get("TTS_DEADLINE") or 0)
+    firma = lambda it: {"text": it["text"], "voz": it.get("voz", "narrador"), "exaggeration": it.get("exaggeration")}
+    res_by_idx = {}
+    for idx, it in enumerate(job["items"]):
+        c = parcial.get(it["name"])
+        if c and c.get("firma") == firma(it) and (out / f"{it['name']}.wav").exists():
+            res_by_idx[idx] = c["res"]
+    if res_by_idx:
+        print(f"[tts] reanudación: {len(res_by_idx)}/{len(job['items'])} frases ya hechas en una ejecución anterior", flush=True)
+    lang = VOICE.get("idioma", "es")
+    if len(res_by_idx) < len(job["items"]):   # solo se carga el modelo si queda algo por generar
+        import torch, torchaudio
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        from faster_whisper import WhisperModel
+        model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        asr = WhisperModel(VOICE.get("verificador", "small"), device="cpu", compute_type="int8")
+        model.generate("Hola, esto es una prueba de voz.", language_id=lang)   # calentamiento (la 1.ª sale lenta)
+        conds_base = copy.deepcopy(model.conds)
+    perfiles = VOICE.get("perfiles", {})
     tempo_fmt = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
-    t0, perfil_actual, res_by_idx = time.time(), None, {}
+    t0, perfil_actual = time.time(), None
     # Se agrupan por perfil para no cambiar de voz de referencia a cada frase.
     orden = sorted(range(len(job["items"])), key=lambda i: job["items"][i].get("voz", "narrador"))
     for idx in orden:
         it = job["items"][idx]
+        if idx in res_by_idx:
+            continue
+        if deadline and time.time() > deadline:
+            print(f"[tts] PAUSA por tiempo: {len(res_by_idx)}/{len(job['items'])} frases hechas; sigue en la próxima ejecución", flush=True)
+            sys.exit(3)
         pname = it.get("voz", "narrador") if it.get("voz", "narrador") in perfiles or it.get("voz") is None else "narrador"
         if perfiles.get(pname, {}).get("estado") in ("prohibida", "en_prueba", "sin_uso"):   # 03/12 grave/aguda/mujer prohibidas; voces sin aprobar de Felipe tampoco se usan (05/12)
             print(f"[tts] voz '{pname}' no aprobada -> narrador ({it['name']})"); pname = "narrador"
@@ -204,6 +229,8 @@ def main(job_path):
         res_by_idx[idx] = {"name": it["name"], "file": str(wav_path.relative_to(ROOT)), "dur": round(dur, 2), "voz": pname,
                            "verificacion": {"ok": best["ok"], "score": best["score"], "tomas": len(tomas), "oido": best["hyp"]},
                            "palabras": alinear(it["text"], ws, ini, tempo)}
+        parcial[it["name"]] = {"firma": firma(it), "res": res_by_idx[idx]}
+        parcial_p.write_text(json.dumps(parcial, ensure_ascii=False))
         print(f"{it['name']}: {dur:.1f}s, {'OK' if best['ok'] else 'MEJOR TOMA (no perfecta)'} ({time.time() - t0:.0f}s)", flush=True)
     results = [res_by_idx[i] for i in range(len(job["items"]))]
     malas = [r["name"] for r in results if not r["verificacion"]["ok"]]
