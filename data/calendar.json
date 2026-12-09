@@ -302,7 +302,12 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "I045 cielo azul y atardecer azul en Marte (cat. D, serie datos, tema noche). Pedido P019 (09/12). Sin remisión al largo (R15)."
+   "nota": "I045 cielo azul y atardecer azul en Marte (cat. D, serie datos, tema noche). Pedido P019 (09/12). Sin remisión al largo (R15). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+   "buffer": {
+    "youtube": "6b193ec13f34dee2e898618f",
+    "instagram": "6b193ed36d02bc7ff131ad12",
+    "tiktok": "6b193ed46d02bc7ff131ade1"
+   }
   },
   {
    "fecha": "2026-12-11",
@@ -327,7 +332,12 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "tráiler de L005 (tiburón de Groenlandia, cat. A, tema flat; largo_relacionado L005, sale después del estreno de las 18:00). Pedido P019 (09/12)."
+   "nota": "tráiler de L005 (tiburón de Groenlandia, cat. A, tema flat; largo_relacionado L005, sale después del estreno de las 18:00). Pedido P019 (09/12). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+   "buffer": {
+    "youtube": "6b193ed53f34dee2e898702b",
+    "instagram": "6b193ed576780be08da92928",
+    "tiktok": "6b193ed66d02bc7ff131aef7"
+   }
   },
   {
    "fecha": "2026-12-12",

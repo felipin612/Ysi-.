@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-09T08:42:00-03:00",
+ "actualizado": "2026-12-09T08:43:28-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 09/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-09T07:48:35-03:00",
+   "estado": "completado",
+   "tarea": "Producción 09/12: S018 y S019 (11/12) producidos y programados; L007 (IA y trabajos, 16/12) verificado y en producción (P020); calendario a 7 días",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-09T08:43:28-03:00",
    "errores": [],
    "pendientes": []
   },
