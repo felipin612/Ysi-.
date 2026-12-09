@@ -8,15 +8,16 @@ on:
     inputs:
       piezas: {description: 'IDs separados por espacio', required: true, default: 'S009 S008 S010 S011 L003'}
       sin_whoosh: {description: 'Quitar los whoosh de transición (Felipe 06/12 13:36) -> carpeta v3/', type: boolean, default: false}
+      carpeta: {description: 'Carpeta de salida (vacío = v2/v3). v4 = limpieza reforzada del 09/12 (doble DeepFilterNet + compuerta residual) para piezas S014+ y L004+', required: false, default: ''}
 concurrency: {group: audio-limpio, cancel-in-progress: false}
 permissions: {contents: write}
 env:
-  V: ${{ inputs.sin_whoosh && 'v3' || 'v2' }}
+  V: ${{ inputs.carpeta != '' && inputs.carpeta || (inputs.sin_whoosh && 'v3' || 'v2') }}
   OPC: ${{ inputs.sin_whoosh && '--quitar-whoosh' || '' }}
 jobs:
   limpiar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -48,4 +49,5 @@ jobs:
           git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
           git worktree add -q ../al origin/audio-limpio
           mkdir -p ../al/$V && cp out/$V/* ../al/$V/
-          cd ../al && git add $V && git commit -qm "Audio limpio $V (DeepFilterNet3${{ inputs.sin_whoosh && ', sin whoosh' || '' }}): ${{ inputs.piezas }}" && git push -q origin HEAD:audio-limpio
+          cd ../al && git add $V && git commit -qm "Audio limpio $V (DeepFilterNet3${{ inputs.sin_whoosh && ', sin whoosh' || '' }}): ${{ inputs.piezas }}"
+          for i in 1 2 3; do git push -q origin HEAD:audio-limpio && break; git fetch -q origin audio-limpio && git rebase -q origin/audio-limpio; done

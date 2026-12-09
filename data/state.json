@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:57:11-03:00",
+ "actualizado": "2026-12-09T20:55:16-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Limpieza de audio L007: no aplicada",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-09T19:32:22-03:00",
+   "estado": "trabajando",
+   "tarea": "Limpieza reforzada v4: S016-S019, L005-L007",
+   "progreso": 20,
+   "ultima_actividad": "2026-12-09T20:55:16-03:00",
    "errores": [],
    "pendientes": []
   },

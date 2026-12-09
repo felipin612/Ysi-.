@@ -74,6 +74,35 @@ def df_enhance(x, lim):
     return out
 
 
+def compuerta_residual(y, fuerza=1.5, piso_db=-15.0, pct=15, f_min=1000):
+    """Segunda etapa (Felipe 09/12/2026: "no estás limpiando los audios... ese zumbido de atrás").
+    El soplido de Chatterbox va pegado DENTRO de cada frase (entre frases hay silencio digital), así que se estima
+    con estadística de mínimos: por cada banda, el percentil `pct` de la energía en los cuadros con señal
+    (los huecos entre sílabas y palabras). Resta espectral tipo Wiener con ganancia suavizada en tiempo y
+    frecuencia y piso (nunca silencia del todo, evita el sonido "metálico"), solo desde f_min hacia arriba,
+    donde está el soplido. La voz grave/media no se toca. Estéreo: cada canal con su propia estimación."""
+    from scipy.signal import stft, istft
+    from scipy.ndimage import uniform_filter1d
+    n, h = 1024, 256
+    out = np.zeros_like(y)
+    for c in range(y.shape[1]):
+        f, _, Y = stft(y[:, c], SR, nperseg=n, noverlap=n - h)
+        P = np.abs(Y) ** 2
+        act = P.sum(0) > 1e-12
+        if act.sum() < 50:
+            out[:, c] = y[:, c]
+            continue
+        N = np.percentile(P[:, act], pct, axis=1, keepdims=True)
+        Ps = uniform_filter1d(P, 3, axis=1)
+        G = np.clip(1 - fuerza * N / (Ps + 1e-20), 10 ** (piso_db / 20), 1)
+        G = uniform_filter1d(uniform_filter1d(G, 3, axis=0), 3, axis=1)
+        G[f < f_min] = 1.0
+        _, z = istft(Y * G, SR, nperseg=n, noverlap=n - h)
+        z = z[: len(y)]
+        out[: len(z), c] = z
+    return out
+
+
 # ---------- medidas ----------
 def dnsmos(mono48):
     """DNSMOS P.835 (Microsoft) en tramos de 10 s con voz. Devuelve medias de SIG/BAK/OVRL."""
@@ -190,13 +219,27 @@ def main(src, sb_path, dst, informe, *opciones):
         y = df_enhance(voz, lim)
         variantes["sin_limite" if lim is None else f"limite_{lim}dB"] = y
     ref_mono = voz.mean(1)
+    # Limpieza reforzada (Felipe, correo 09/12/2026 19:50 ART): desde S014 DeepFilterNet solo bajaba el soplido 1,5-2,9 dB,
+    # el control (>= 3 dB, sin cambios) la rechazaba y salía el audio original. Variantes extra: doble pasada de
+    # DeepFilterNet y compuerta residual (estadística de mínimos) sobre el soplido que queda dentro de las frases.
+    variantes["doble_pasada"] = df_enhance(variantes["sin_limite"], None)
+    # Parámetros medidos en S019 (09/12): p30/f2,5 -> soplido -4,2 dB con SIG y OVRL mejores que el original.
+    variantes["df_compuerta_p30_f2.5"] = compuerta_residual(variantes["sin_limite"], fuerza=2.5, pct=30)
+    for fz in (2.5, 4.0):
+        variantes[f"doble_compuerta_p30_f{fz}"] = compuerta_residual(variantes["doble_pasada"], fuerza=fz, pct=30)
     mos_antes = dnsmos(ref_mono)
+    r_antes, _ = ruido_entre_palabras(ref_mono, ref_mono)
     medidas = {}
     for k, y in variantes.items():
         medidas[k] = dnsmos(y.mean(1))
-    # Elegir: mayor OVRL sin bajar SIG más de 0,05 respecto del original
-    ok = [k for k in variantes if medidas[k]["SIG"] >= mos_antes["SIG"] - 0.05] or list(variantes)
-    elegida = max(ok, key=lambda k: medidas[k]["OVRL"])
+        medidas[k]["soplido_reduccion_db"] = round(r_antes - ruido_entre_palabras(y.mean(1), ref_mono)[0], 1)
+    # Elegir: primero las que cumplen lo que exige el control de produce.py (soplido >= 3,3 dB, margen por el AAC;
+    # SIG sin bajar más de 0,05; OVRL sin bajar) y, entre ellas, la de mayor OVRL. Si ninguna cumple, la de mayor
+    # OVRL sin bajar SIG (el control la rechazará y quedará el original, como antes).
+    cumple = [k for k in variantes if medidas[k]["soplido_reduccion_db"] >= 3.3
+              and medidas[k]["SIG"] >= mos_antes["SIG"] - 0.05 and medidas[k]["OVRL"] >= mos_antes["OVRL"]]
+    ok = cumple or [k for k in variantes if medidas[k]["SIG"] >= mos_antes["SIG"] - 0.05] or list(variantes)
+    elegida = max(ok, key=lambda k: (medidas[k]["OVRL"], medidas[k]["soplido_reduccion_db"]))
     yv = variantes[elegida]
 
     mezcla = yv + repuestos
