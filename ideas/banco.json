@@ -326,11 +326,11 @@
     "serie": 8
    },
    "puntaje_total": 75.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 09/12: L007 (16/12 18:00), pedido P020; nicho D sin largos hasta ahora."
   },
   {
    "id": "I007",

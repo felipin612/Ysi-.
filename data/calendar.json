@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-09T08:40:00-03:00",
+ "actualizado": "2026-12-09T09:30:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -379,6 +379,18 @@
   },
   {
    "fecha": "2026-12-14",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "18:00",
    "tipo": "largo",
    "pieza": "L006",
@@ -388,14 +400,74 @@
    "nota": "L006 ¿Y si pudieras leer las mentes durante un día? (I008, cat. C, tema noche). Pedido P018 subido el 08/12 (6 días antes). | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YouTube, con capítulos)"
   },
   {
+   "fecha": "2026-12-14",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) o tráiler del largo del día (después de las 18:00, mismo tema)"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
    "fecha": "2026-12-16",
    "hora": "18:00",
    "tipo": "largo",
-   "pieza": null,
+   "pieza": "L007",
    "plataformas": [
     "youtube"
    ],
-   "nota": "pendiente: pedido a más tardar el 14/12 18:00. Puede ser el explicativo de la semana (13:00–20:00), p. ej. I034 inflación o I037 dinero."
+   "nota": "L007 ¿Y si la IA hiciera todos los trabajos? (I017, cat. D, tema flat). Pedido P020 subido el 09/12 (7 días antes)."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) o tráiler del largo del día (después de las 18:00, mismo tema)"
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás."

@@ -1,0 +1,1448 @@
+{
+ "id": "L007",
+ "formato": "16:9",
+ "tema": "flat",
+ "escenario": "ciudad",
+ "categoria": "D",
+ "idea": "I017",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-09",
+  "notas": "Fuentes abiertas el 09/12 (WebFetch): NASA History 2016 ('computer' era un puesto; grupo de 5 mujeres en 09/1935; ~400 formadas hacia 1946; con las computadoras electrónicas pasaron a programar; Christine Darden: estampido sónico, doctorado, ingeniera); USDA ERS Amber Waves 06/2005 (población en granjas 39 % en 1900 y 1 % en 2000/02; granjas 5,7 y 2,1 millones); Goldman Sachs 05/04/2023 (equivalente a 300 M de empleos de tiempo completo expuestos; ~2/3 de las ocupaciones de EE. UU. con algún grado; un cuarto a la mitad de las tareas; +7 % del PIB mundial en 10 años; 60 % de los trabajadores de hoy en ocupaciones que no existían en 1940, estudio de David Autor); Bessen, F&D 03/2015 (cajeros desde los años 70; más de 400.000 en EE. UU.; empleados de caja por sucursal urbana de 20 a 13 entre 1988 y 2004; sucursales urbanas +43 %; el empleo no desapareció); Keynes 1930 (definición de desempleo tecnológico, parafraseada y dicha como paráfrasis; nivel de vida 4 a 8 veces en cien años; turnos de tres horas o semana de quince horas); FMI vía CNBC 15/01/2024 (casi 40 % mundial; ~60 % avanzadas, la mitad podría beneficiarse; 40 % emergentes; 26 % ingreso bajo); OIT 20/05/2025 (1 de cada 4 trabajadores con algún grado de exposición; 3,3 % en la categoría más alta; 4,7 % mujeres vs 2,4 % hombres; administrativos los más expuestos); OIT-Banco Mundial 31/07/2024 (América Latina: 26–38 % influidos, 8–14 % ganarían productividad, 2–5 % riesgo de automatización total; cerca de la mitad de los que podrían ganar sin acceso digital, 17 M); Frey y Osborne 2013 (47 %, 702 ocupaciones); WEF 01/2025 (más de 1.000 empresas, 55 economías; 170 M nuevos, 92 M desaparecen, +78 M; 22 %; 41 % planea reducir personal por la IA; 77 % capacitar; casi 40 % de habilidades cambian; 59 de cada 100 necesitan capacitarse; crecen agro, reparto, construcción, enfermería, docencia, especialistas en IA/robótica/renovables; caen cajeros, asistentes administrativos, diseñadores gráficos); Brynjolfsson, Li y Raymond NBER w31161 (5.179 agentes, +14 %, +34 % novatos, mínimo en expertos); Stanford Digital Economy Lab rev. 12/08/2026 (datos de nómina ADP hasta 06/2026; jóvenes 22–25 en ocupaciones expuestas 19 % por debajo de lo esperado; sin brecha comparable en experimentados; sin evidencia de reemplazo masivo; 'canarios en la mina'); Finlandia STM/Kela 06/05/2020 (2017–2018, 2.000 desempleados al azar, 560 € mensuales libres de impuestos, +6 días de empleo, más satisfacción y menos tensión). Capítulo 4 = especulación, dicho en voz y pantalla; la lista de trabajos 'que la gente quiere de un humano' se presenta como hipótesis."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿La IA en *todo*?",
+   "etiqueta": "¿Y si...?",
+   "pose": "sorpresa",
+   "objeto": "telefono",
+   "iconos": [
+    "fabrica",
+    "personas"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "La IA ya alcanza a uno de cada cuatro trabajos. ¿Y si fueran todos?"
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Lunes, *8:00*",
+   "pose": "camina",
+   "iconos": [
+    "reloj",
+    "telefono"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Imagina un lunes cualquiera. Llegas al trabajo y una inteligencia artificial ya hizo todo lo que ibas a hacer en la semana."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y *ahora* qué?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "personas"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Y no solo en tu trabajo: en el de tu jefe, el de tu médico, el del chofer del autobús. ¿Qué haces con tu lunes?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "¿Y si la IA hiciera *todos* los trabajos?",
+   "sub": "lo que dicen los datos",
+   "iconos": [
+    "cerebro",
+    "fabrica"
+   ],
+   "narracion": "Hoy lo pensamos en serio, con datos: ¿y si la inteligencia artificial hiciera todos los trabajos?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una predicción",
+    "para *2030*"
+   ],
+   "pose": "señala",
+   "escenario": "antiguo",
+   "objeto": "calendario",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "predijo"
+    }
+   ],
+   "narracion": "Y al final te cuento qué predijo un famoso economista para el año dos mil treinta, casi justo cien años antes. Spoiler: no se cumplió como esperaba."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "En este video",
+   "items": [
+    "Ya pasó antes",
+    "Los números de hoy",
+    "Lo que ya se midió",
+    "¿Y si fueran todos?"
+   ],
+   "iconos_items": [
+    "reloj",
+    "grafico",
+    "lupa",
+    "pregunta"
+   ],
+   "narracion": "Vamos por partes: qué pasó las otras veces que llegaron máquinas, qué dicen hoy los números, qué ya se midió, y qué pasaría si de verdad fueran todos."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "1 · Ya pasó *antes*",
+   "sub": "las máquinas y los empleos",
+   "iconos": [
+    "fabrica",
+    "reloj"
+   ],
+   "fondo3d": "reloj",
+   "narracion": "Capítulo uno. Esta película ya la vimos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Computadora*",
+    "era una persona"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "objeto": "calculadora",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "narracion": "Empecemos con una palabra. Antes de las máquinas electrónicas, una computadora no era un aparato. Era una persona."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un *puesto* de trabajo",
+    "hacer cuentas a mano"
+   ],
+   "pose": "sostiene",
+   "escenario": "interior",
+   "objeto": "libro",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "narracion": "Era un puesto de trabajo: alguien que pasaba el día resolviendo ecuaciones y cálculos a mano."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5,
+   "etiqueta": "mujeres en el primer grupo de 'computadoras' de Langley (1935)",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "iconos": [
+    "personas",
+    "calculadora"
+   ],
+   "narracion": "En septiembre de mil novecientos treinta y cinco, un laboratorio aeronáutico de Estados Unidos, el que después sería parte de la NASA, armó su primer grupo de computadoras: cinco mujeres."
+  },
+  {
+   "tipo": "numero",
+   "valor": 400,
+   "etiqueta": "mujeres formadas como 'computadoras' hacia 1946",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "iconos": [
+    "personas"
+   ],
+   "prefijo": "~",
+   "narracion": "Para mil novecientos cuarenta y seis ya habían formado a unas cuatrocientas mujeres para ese trabajo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y cuando llegó la *máquina*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "calculadora"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Entonces llegaron las computadoras electrónicas, que hacían esas cuentas solas. ¿Qué pasó con ellas?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pasaron a",
+    "*programar*"
+   ],
+   "pose": "feliz",
+   "escenario": "laboratorio",
+   "objeto": "telefono",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "narracion": "Muchas no se quedaron sin nada: pasaron a programar las máquinas nuevas. El trabajo cambió de forma."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Christine *Darden*",
+    "de computadora a ingeniera"
+   ],
+   "pose": "feliz",
+   "escenario": "laboratorio",
+   "objeto": "trofeo",
+   "fuente": "NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970",
+   "stickers": [
+    {
+     "n": "avion",
+     "en": "estampido"
+    }
+   ],
+   "narracion": "Una de ellas, Christine Darden, se pasó a investigar el estampido sónico, hizo un doctorado y terminó como ingeniera."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Siempre *sale bien*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "alerta"
+   ],
+   "escenario": "campo",
+   "narracion": "¿Quiere decir que siempre sale bien? No tan rápido. Mira lo que pasó en el campo."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Población que vivía en granjas, EE. UU.",
+   "datos": [
+    {
+     "nombre": "1900",
+     "valor": 39,
+     "etiqueta_valor": "39 %"
+    },
+    {
+     "nombre": "2000",
+     "valor": 1,
+     "etiqueta_valor": "1 %"
+    }
+   ],
+   "fuente": "USDA ERS, Amber Waves (06/2005), Data Feature: Milestones in U.S. Farming",
+   "narracion": "En mil novecientos, treinta y nueve de cada cien estadounidenses vivían en granjas. Cien años después, apenas uno de cada cien."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5.7,
+   "etiqueta": "millones de granjas en EE. UU. en 1900 (2,1 millones en 2000)",
+   "fuente": "USDA ERS, Amber Waves (06/2005), Data Feature: Milestones in U.S. Farming",
+   "iconos": [
+    "casa",
+    "arbol"
+   ],
+   "decimales": 1,
+   "narracion": "Y las granjas pasaron de cinco coma siete millones a unos dos coma un millones."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Tractores y *máquinas*",
+   "pose": "camina",
+   "iconos": [
+    "auto",
+    "arbol"
+   ],
+   "escenario": "campo",
+   "fondo3d": "campo",
+   "narracion": "Tractores, cosechadoras, fertilizantes. Millones de trabajos del campo desaparecieron. Y sin embargo, el país no terminó con casi todos desocupados."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los trabajos *se movieron*",
+    "a fábricas, oficinas, servicios"
+   ],
+   "pose": "camina",
+   "escenario": "ciudad",
+   "objeto": "fabrica",
+   "fuente": "USDA ERS, Amber Waves (06/2005), Data Feature: Milestones in U.S. Farming",
+   "narracion": "La gente se movió a fábricas, oficinas y servicios. Trabajos que en mil novecientos casi nadie imaginaba."
+  },
+  {
+   "tipo": "numero",
+   "valor": 60,
+   "etiqueta": "de los trabajadores de hoy están en ocupaciones que no existían en 1940",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %, citando a David Autor (MIT)",
+   "iconos": [
+    "personas",
+    "estrella"
+   ],
+   "sufijo": " %",
+   "narracion": "De hecho, una investigación del economista David Autor estima que seis de cada diez trabajadores de hoy tienen ocupaciones que no existían en mil novecientos cuarenta."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "telefono",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "globo": "¿*Influencer*?",
+   "narracion": "Seis de cada diez. Probablemente tú, o alguien de tu casa, tiene un trabajo que tu bisabuelo no habría entendido."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y los *cajeros*?",
+   "pose": "piensa",
+   "iconos": [
+    "dinero",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Otro caso famoso: los cajeros automáticos. Si una máquina entrega billetes, ¿para qué quieres a la persona del banco?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cajeros automáticos",
+    "desde los *años setenta*"
+   ],
+   "pose": "señala",
+   "escenario": "ciudad",
+   "objeto": "tarjeta",
+   "fuente": "Bessen (2015), Toil and Technology, Finance & Development (FMI)",
+   "stickers": [
+    {
+     "n": "banco",
+     "en": "cajeros"
+    }
+   ],
+   "narracion": "Los cajeros automáticos llegaron en los años setenta. Hoy hay más de cuatrocientos mil solo en Estados Unidos."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Sucursal urbana promedio, EE. UU.",
+   "a": {
+    "titulo": "1988",
+    "puntos": [
+     "20 empleados de caja",
+     "por sucursal"
+    ],
+    "icono": "personas"
+   },
+   "b": {
+    "titulo": "2004",
+    "puntos": [
+     "13 empleados de caja",
+     "por sucursal"
+    ],
+    "icono": "banco"
+   },
+   "fuente": "Bessen (2015), Toil and Technology, Finance & Development (FMI)",
+   "narracion": "El economista James Bessen miró qué pasó. Cada sucursal necesitaba menos personal: de veinte empleados de caja a trece, entre mil novecientos ochenta y ocho y dos mil cuatro."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más *sucursales*",
+    "+43 % en las ciudades"
+   ],
+   "pose": "feliz",
+   "escenario": "ciudad",
+   "objeto": "banco",
+   "fuente": "Bessen (2015), Toil and Technology, Finance & Development (FMI)",
+   "narracion": "Pero abrir una sucursal salía más barato, así que los bancos abrieron más: un cuarenta y tres por ciento más en las ciudades."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El empleo",
+    "*no desapareció*"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "check",
+   "fuente": "Bessen (2015), Toil and Technology, Finance & Development (FMI)",
+   "narracion": "Menos empleados por sucursal, pero más sucursales. El trabajo de caja no desapareció: pasó a ser más de atender y vender que de contar billetes."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si esta vez es *distinto*?",
+   "pose": "piensa",
+   "iconos": [
+    "alerta",
+    "cerebro"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "cerebro",
+   "narracion": "Ahora, la pregunta incómoda: ¿y si esta vez es distinto? Un tractor no escribe informes. Un cajero no programa. La IA, sí."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La IA hace tareas",
+    "de *oficina*"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "objeto": "telefono",
+   "narracion": "Esta vez las máquinas no vienen por la fuerza de los brazos, sino por tareas de oficina: escribir, resumir, traducir, programar."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un economista",
+    "lo vio venir en *1930*"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "objeto": "libro",
+   "fuente": "Keynes (1930), Economic Possibilities for our Grandchildren",
+   "narracion": "Y la preocupación no es nueva. En mil novecientos treinta, el economista John Maynard Keynes ya le había puesto nombre."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Desempleo tecnológico: ahorrar trabajo más rápido de lo que encontramos nuevos usos para él.",
+   "autor": "John Maynard Keynes, 1930 (traducción y paráfrasis)",
+   "narracion": "La llamó desempleo tecnológico: cuando descubrimos formas de ahorrar trabajo más rápido de lo que encontramos nuevos usos para ese trabajo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Guarda este *nombre*",
+    "volvemos al final"
+   ],
+   "pose": "señala",
+   "escenario": "antiguo",
+   "objeto": "reloj_arena",
+   "narracion": "Guarda ese nombre, Keynes, porque su predicción para casi cien años después vuelve al final del video."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "2 · Los números de *hoy*",
+   "sub": "qué dicen los que miden",
+   "iconos": [
+    "grafico",
+    "lupa"
+   ],
+   "fondo3d": "grafico",
+   "narracion": "Capítulo dos. Qué dicen hoy los que miden esto."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Expuesto*",
+    "no es lo mismo que reemplazado"
+   ],
+   "pose": "señala",
+   "escenario": "abstracto",
+   "objeto": "alerta",
+   "narracion": "Antes de las cifras, una palabra clave: expuesto. Que un trabajo esté expuesto a la IA no significa que vaya a desaparecer."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Expuesto =",
+    "la IA puede hacer *algunas tareas*"
+   ],
+   "pose": "explica",
+   "escenario": "abstracto",
+   "objeto": "balanza",
+   "narracion": "Significa que la IA puede hacer algunas de sus tareas. A veces lo reemplaza; muchas veces lo ayuda o lo cambia."
+  },
+  {
+   "tipo": "numero",
+   "valor": 40,
+   "etiqueta": "del empleo mundial, expuesto a la IA",
+   "fuente": "FMI (2024), Georgieva: la IA afectará casi el 40 % del empleo mundial (CNBC, 15/01/2024)",
+   "iconos": [
+    "globo"
+   ],
+   "sufijo": " %",
+   "prefijo": "~",
+   "narracion": "Con eso claro: en enero de dos mil veinticuatro, el Fondo Monetario Internacional calculó que casi el cuarenta por ciento del empleo del mundo está expuesto a la IA."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Empleos expuestos a la IA, según el FMI",
+   "datos": [
+    {
+     "nombre": "Avanzadas",
+     "valor": 60,
+     "etiqueta_valor": "~60 %"
+    },
+    {
+     "nombre": "Emergentes",
+     "valor": 40,
+     "etiqueta_valor": "40 %"
+    },
+    {
+     "nombre": "Ingreso bajo",
+     "valor": 26,
+     "etiqueta_valor": "26 %"
+    }
+   ],
+   "fuente": "FMI (2024), Georgieva: la IA afectará casi el 40 % del empleo mundial (CNBC, 15/01/2024)",
+   "narracion": "Y no es parejo. En los países ricos, alrededor del sesenta por ciento. En las economías emergentes, cuarenta. En los países de ingreso bajo, veintiséis."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué los *ricos*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "dinero"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Por qué más en los países ricos? Porque allí hay más trabajos de oficina y de conocimiento, justo lo que la IA hace mejor."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La *mitad*",
+    "podría salir ganando"
+   ],
+   "pose": "feliz",
+   "escenario": "interior",
+   "objeto": "sube",
+   "fuente": "FMI (2024), Georgieva: la IA afectará casi el 40 % del empleo mundial (CNBC, 15/01/2024)",
+   "narracion": "Y el propio Fondo aclara que en los países avanzados, más o menos la mitad de esos empleos expuestos podría beneficiarse con la IA."
+  },
+  {
+   "tipo": "iconos",
+   "titulo": "1 de cada 4 trabajadores, con algo de exposición",
+   "total": 20,
+   "marcados": 5,
+   "columnas": 10,
+   "fuente": "OIT (2025), Generative AI and jobs: a 2025 update",
+   "narracion": "La Organización Internacional del Trabajo hizo su propio cálculo en dos mil veinticinco: uno de cada cuatro trabajadores del mundo tiene una ocupación con algún grado de exposición."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3.3,
+   "etiqueta": "del empleo mundial en la categoría de mayor exposición",
+   "fuente": "OIT (2025), Generative AI and jobs: a 2025 update",
+   "iconos": [
+    "alerta"
+   ],
+   "sufijo": " %",
+   "decimales": 1,
+   "narracion": "Pero en la categoría de exposición más alta, la de los trabajos que la IA podría hacer casi enteros, cae a tres coma tres por ciento."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Categoría de mayor exposición (OIT, 2025)",
+   "a": {
+    "titulo": "Mujeres",
+    "puntos": [
+     "4,7 %",
+     "del empleo femenino"
+    ],
+    "icono": "personas"
+   },
+   "b": {
+    "titulo": "Hombres",
+    "puntos": [
+     "2,4 %",
+     "del empleo masculino"
+    ],
+    "icono": "personas"
+   },
+   "fuente": "OIT (2025), Generative AI and jobs: a 2025 update",
+   "narracion": "Y una diferencia que casi nadie cuenta: en esa categoría están cuatro coma siete de cada cien mujeres que trabajan, contra dos coma cuatro de cada cien hombres."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 4
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 2
+   },
+   "habla": "a",
+   "globo": "¿Y por qué *nosotras*?",
+   "escenario": "interior",
+   "voz": "el_mirta",
+   "narracion": "Una pista: la categoría más expuesta es la de los trabajos administrativos y de oficina. Piensa quién ocupa muchos de esos puestos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La más expuesta:",
+    "*tareas administrativas*"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "calculadora",
+   "fuente": "OIT (2025), Generative AI and jobs: a 2025 update",
+   "narracion": "La OIT lo dice claro: los trabajos administrativos y de oficina son los que tienen la exposición más alta."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y *Latinoamérica*?",
+   "pose": "piensa",
+   "iconos": [
+    "globo",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "planeta",
+   "narracion": "¿Y en nuestra región? La OIT y el Banco Mundial lo estudiaron para América Latina y el Caribe."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "América Latina y el Caribe (OIT-Banco Mundial)",
+   "datos": [
+    {
+     "nombre": "Influidos por la IA",
+     "valor": 38,
+     "etiqueta_valor": "26–38 %"
+    },
+    {
+     "nombre": "Podrían ganar productividad",
+     "valor": 14,
+     "etiqueta_valor": "8–14 %"
+    },
+    {
+     "nombre": "Automatización total",
+     "valor": 5,
+     "etiqueta_valor": "2–5 %"
+    }
+   ],
+   "fuente": "OIT y Banco Mundial (2024), Buffer or bottleneck? (comunicado OIT 31/07/2024)",
+   "narracion": "Entre un veintiséis y un treinta y ocho por ciento de los empleos podría verse influido por la IA. Pero solo entre un dos y un cinco corre riesgo total."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin *internet*",
+    "no hay beneficio"
+   ],
+   "pose": "triste",
+   "escenario": "ciudad",
+   "objeto": "telefono",
+   "fuente": "OIT y Banco Mundial (2024), Buffer or bottleneck? (comunicado OIT 31/07/2024): unos 17 millones de empleos",
+   "narracion": "Y un detalle: cerca de la mitad de los trabajos que podrían ganar con la IA no tienen buen acceso digital. Sin conexión, ese beneficio no llega."
+  },
+  {
+   "tipo": "numero",
+   "valor": 300,
+   "etiqueta": "millones de empleos de tiempo completo (equivalente), expuestos a automatización",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %",
+   "iconos": [
+    "fabrica",
+    "dinero"
+   ],
+   "narracion": "Los bancos también hacen cuentas. En dos mil veintitrés, Goldman Sachs estimó que la IA podría exponer el equivalente a trescientos millones de empleos de tiempo completo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*2 de cada 3*",
+    "ocupaciones de EE. UU., algo expuestas"
+   ],
+   "pose": "sorpresa",
+   "escenario": "ciudad",
+   "objeto": "personas",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %",
+   "narracion": "Según el mismo informe, unas dos de cada tres ocupaciones de Estados Unidos tienen algún grado de exposición."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "De un *cuarto*",
+    "a la *mitad* de las tareas"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "reloj",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %",
+   "narracion": "Pero en esas ocupaciones, la IA podría hacer entre un cuarto y la mitad de las tareas. No el trabajo entero."
+  },
+  {
+   "tipo": "numero",
+   "valor": 7,
+   "etiqueta": "de aumento posible del PIB mundial en 10 años",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %",
+   "iconos": [
+    "sube",
+    "globo"
+   ],
+   "sufijo": " %",
+   "narracion": "Y si todo eso pasa, el mismo informe calcula que la economía del mundo podría crecer un siete por ciento extra en diez años."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién tiene *razón*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "grafico"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Hace diez años había un número mucho más alarmante. ¿Te acuerdas del famoso cuarenta y siete por ciento?"
+  },
+  {
+   "tipo": "numero",
+   "valor": 47,
+   "etiqueta": "del empleo de EE. UU. 'en riesgo' de computarización (estudio de 2013)",
+   "fuente": "Frey y Osborne (2013), The Future of Employment (Oxford Martin School)",
+   "iconos": [
+    "alerta",
+    "fabrica"
+   ],
+   "sufijo": " %",
+   "narracion": "En dos mil trece, Frey y Osborne, de Oxford, analizaron setecientas dos ocupaciones: el cuarenta y siete por ciento del empleo de Estados Unidos estaba en riesgo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Riesgo",
+    "no es *destino*"
+   ],
+   "pose": "piensa",
+   "escenario": "abstracto",
+   "objeto": "balanza",
+   "fuente": "Frey y Osborne (2013), The Future of Employment (Oxford Martin School)",
+   "narracion": "Ese número dio la vuelta al mundo. Pero hablaba de lo técnicamente posible, no de lo que efectivamente iba a pasar."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Qué dijo cada estudio",
+   "hitos": [
+    {
+     "fecha": "2013",
+     "texto": "Oxford: 47 % de EE. UU. en riesgo"
+    },
+    {
+     "fecha": "2023",
+     "texto": "Goldman Sachs: 300 M de empleos expuestos"
+    },
+    {
+     "fecha": "2024",
+     "texto": "FMI: ~40 % del mundo expuesto"
+    },
+    {
+     "fecha": "2025",
+     "texto": "OIT: 1 de cada 4 con algo de exposición"
+    }
+   ],
+   "fuente": "Frey y Osborne (2013), The Future of Employment (Oxford Martin School) · Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 % · FMI (2024), Georgieva: la IA afectará casi el 40 % del empleo mundial (CNBC, 15/01/2024) · OIT (2025), Generative AI and jobs: a 2025 update",
+   "narracion": "Mira cómo cambia la foto según el año y la pregunta que se hace cada estudio."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La pregunta",
+    "*cambia* la respuesta"
+   ],
+   "pose": "explica",
+   "escenario": "abstracto",
+   "objeto": "lupa",
+   "narracion": "No se contradicen del todo: miden cosas distintas. Riesgo, exposición, tareas, empleos enteros. Por eso las cifras bailan tanto."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Lo que dicen *las empresas*",
+   "sub": "Foro Económico Mundial, 2025",
+   "iconos": [
+    "fabrica",
+    "personas"
+   ],
+   "fondo3d": "dinero",
+   "narracion": "Y las empresas, ¿qué planean? El Foro Económico Mundial le preguntó a más de mil empresas de cincuenta y cinco economías."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Empleos en el mundo hasta 2030 (millones)",
+   "datos": [
+    {
+     "nombre": "Nuevos",
+     "valor": 170,
+     "etiqueta_valor": "170 M"
+    },
+    {
+     "nombre": "Desaparecen",
+     "valor": 92,
+     "etiqueta_valor": "92 M"
+    },
+    {
+     "nombre": "Saldo",
+     "valor": 78,
+     "etiqueta_valor": "+78 M"
+    }
+   ],
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "narracion": "Para dos mil treinta esperan ciento setenta millones de puestos nuevos y noventa y dos millones que desaparecen. Saldo: setenta y ocho millones más."
+  },
+  {
+   "tipo": "numero",
+   "valor": 22,
+   "etiqueta": "de los empleos actuales se transforman o cambian de lugar hacia 2030",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "iconos": [
+    "rayo"
+   ],
+   "sufijo": " %",
+   "narracion": "Eso equivale a que se sacuda el veintidós por ciento de los empleos de hoy. Más de uno de cada cinco."
+  },
+  {
+   "tipo": "numero",
+   "valor": 41,
+   "etiqueta": "de las empresas planea reducir personal por la IA",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "iconos": [
+    "baja",
+    "fabrica"
+   ],
+   "sufijo": " %",
+   "narracion": "Y un dato que no hay que esconder: el cuarenta y uno por ciento de las empresas planea reducir personal porque la IA automatiza tareas."
+  },
+  {
+   "tipo": "numero",
+   "valor": 77,
+   "etiqueta": "de las empresas planea capacitar a su personal",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "iconos": [
+    "libro",
+    "sube"
+   ],
+   "sufijo": " %",
+   "narracion": "Pero el setenta y siete por ciento planea capacitar a su gente para trabajar con ella."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Casi *40 %*",
+    "de las habilidades cambian"
+   ],
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "objeto": "cerebro",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "narracion": "Y casi el cuarenta por ciento de las habilidades que piden los trabajos va a cambiar. Lo que sabes hacer hoy no alcanza para dos mil treinta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero ojo:",
+    "esto son *planes*"
+   ],
+   "pose": "señala",
+   "escenario": "abstracto",
+   "objeto": "alerta",
+   "narracion": "Pero ojo: esto son encuestas sobre planes. Lo que pasa de verdad se mide después. Y eso es lo que viene ahora."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "3 · Lo que ya se *midió*",
+   "sub": "con datos reales",
+   "iconos": [
+    "lupa",
+    "check"
+   ],
+   "fondo3d": "cerebro",
+   "narracion": "Capítulo tres. Lo que ya se midió con trabajadores de verdad."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Un centro de *atención*",
+   "pose": "camina",
+   "iconos": [
+    "telefono",
+    "personas"
+   ],
+   "escenario": "interior",
+   "narracion": "Un centro de atención al cliente: gente que responde consultas por chat todo el día. Un día les dieron un asistente de IA."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5179,
+   "etiqueta": "agentes de atención al cliente estudiados",
+   "fuente": "Brynjolfsson, Li y Raymond, Generative AI at Work (NBER w31161; QJE 2025)",
+   "iconos": [
+    "personas"
+   ],
+   "narracion": "Los economistas Erik Brynjolfsson, Danielle Li y Lindsey Raymond siguieron a cinco mil ciento setenta y nueve de esos agentes."
+  },
+  {
+   "tipo": "numero",
+   "valor": 14,
+   "etiqueta": "más consultas resueltas por hora, en promedio",
+   "fuente": "Brynjolfsson, Li y Raymond, Generative AI at Work (NBER w31161; QJE 2025)",
+   "iconos": [
+    "sube",
+    "reloj"
+   ],
+   "sufijo": " %",
+   "narracion": "Con el asistente, resolvieron en promedio un catorce por ciento más de consultas por hora."
+  },
+  {
+   "tipo": "numero",
+   "valor": 34,
+   "etiqueta": "de mejora para los novatos y menos calificados",
+   "fuente": "Brynjolfsson, Li y Raymond, Generative AI at Work (NBER w31161; QJE 2025)",
+   "iconos": [
+    "estrella"
+   ],
+   "sufijo": " %",
+   "narracion": "Pero lo sorprendente fue quiénes mejoraron más: los nuevos y los menos experimentados, un treinta y cuatro por ciento."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los más *expertos*",
+    "casi no cambiaron"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "objeto": "bombilla",
+   "fuente": "Brynjolfsson, Li y Raymond, Generative AI at Work (NBER w31161; QJE 2025)",
+   "narracion": "¿Y los más expertos? Casi no cambiaron. La IA les copió los trucos a los mejores y se los pasó a los nuevos."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "sorpresa",
+    "ropa": 0
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 5
+   },
+   "habla": "b",
+   "globo": "Te ayuda a *aprender* más rápido",
+   "escenario": "interior",
+   "voz": "el_juanchi",
+   "narracion": "En ese estudio, la IA no reemplazó a nadie: hizo que un novato trabajara como alguien con más experiencia."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y los *jóvenes*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "personas"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Pero hay otra medición que preocupa más. ¿Qué pasa con los que recién empiezan a trabajar?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Datos de *nómina*",
+    "millones de trabajadores"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "grafico",
+   "fuente": "Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab, rev. 12/08/2026)",
+   "narracion": "Un equipo de Stanford revisó los datos de nómina de millones de trabajadores de Estados Unidos, hasta junio de dos mil veintiséis."
+  },
+  {
+   "tipo": "numero",
+   "valor": 19,
+   "etiqueta": "menos empleo de jóvenes de 22 a 25 años en ocupaciones expuestas, frente a lo esperado",
+   "fuente": "Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab, rev. 12/08/2026)",
+   "iconos": [
+    "baja",
+    "personas"
+   ],
+   "sufijo": " %",
+   "narracion": "En los trabajos más expuestos a la IA, el empleo de los jóvenes de veintidós a veinticinco años quedó diecinueve por ciento por debajo de donde habría estado."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los *experimentados*",
+    "sin una brecha parecida"
+   ],
+   "pose": "triste",
+   "escenario": "ciudad",
+   "objeto": "llave",
+   "fuente": "Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab, rev. 12/08/2026)",
+   "narracion": "Los trabajadores con experiencia, en esos mismos trabajos, no muestran una brecha parecida. El golpe, por ahora, está en la puerta de entrada."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero tampoco hay",
+    "*desempleo masivo*"
+   ],
+   "pose": "explica",
+   "escenario": "abstracto",
+   "objeto": "balanza",
+   "fuente": "Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab, rev. 12/08/2026)",
+   "narracion": "Y los mismos autores dicen que no encuentran evidencia de un reemplazo masivo de empleos en toda la economía. Son señales tempranas, no una sentencia."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "pajaro",
+    "alerta"
+   ],
+   "escenario": "antiguo",
+   "globo": "Un *aviso*",
+   "narracion": "Los autores las llaman canarios en la mina: el pájaro que avisaba a los mineros que algo andaba mal antes de que fuera tarde."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hoy, la IA:",
+    "*cambia tareas*, no borra todo"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "check",
+   "narracion": "Resumen de lo medido hasta hoy: la IA cambia tareas, ayuda a algunos, complica la entrada a otros. Pero no hace todos los trabajos."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *pudiera*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "rayo"
+   ],
+   "escenario": "abstracto",
+   "narracion": "Ahora sí, el juego de este canal. ¿Y si mañana pudiera? ¿Qué pasaría si la IA hiciera literalmente todos los trabajos?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "4 · ¿Y si fueran *todos*?",
+   "sub": "desde aquí, especulación",
+   "iconos": [
+    "pregunta",
+    "estrella"
+   ],
+   "fondo3d": "ciudad",
+   "narracion": "Capítulo cuatro. Desde aquí es especulación: nadie sabe cómo sería. Lo imaginamos con lo que sí sabemos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Especulación:",
+    "*nadie* lo vivió todavía"
+   ],
+   "pose": "señala",
+   "escenario": "abstracto",
+   "objeto": "alerta",
+   "narracion": "Repito, porque importa: este capítulo es un ejercicio de imaginación. Ninguna fuente dice que esto vaya a pasar."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Día 1",
+   "pose": "camina",
+   "iconos": [
+    "fabrica",
+    "telefono"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Día uno. Las fábricas siguen funcionando, los informes se escriben solos, los programas se programan solos. Las cosas se siguen haciendo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién *cobra*?",
+   "pose": "piensa",
+   "iconos": [
+    "dinero",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Pero aparece la primera grieta. Si nadie trabaja, nadie cobra un sueldo. ¿Y con qué dinero compra la gente lo que fabrican las máquinas?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin sueldos",
+    "*no hay* compradores"
+   ],
+   "pose": "piensa",
+   "escenario": "ciudad",
+   "objeto": "bolsa_dinero",
+   "narracion": "Una economía donde todo se produce, pero nadie tiene ingresos para comprarlo, se traba. Las empresas también necesitan clientes."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "piensa",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "explica",
+    "ropa": 1
+   },
+   "habla": "a",
+   "globo": "¿Y si nos pagan *igual*?",
+   "escenario": "ciudad",
+   "voz": "el_santo",
+   "narracion": "Hay una idea que siempre aparece en esta discusión: darle a todos un ingreso básico, trabajen o no."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Finlandia",
+    "lo *probó*"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "objeto": "bandera",
+   "fuente": "Ministerio de Asuntos Sociales y Salud de Finlandia y Kela (06/05/2020), resultados del experimento de renta básica",
+   "narracion": "No es solo teoría. Finlandia lo probó durante dos años, en dos mil diecisiete y dos mil dieciocho."
+  },
+  {
+   "tipo": "numero",
+   "valor": 560,
+   "etiqueta": "euros por mes a 2.000 desempleados elegidos al azar",
+   "fuente": "Ministerio de Asuntos Sociales y Salud de Finlandia y Kela (06/05/2020), resultados del experimento de renta básica",
+   "iconos": [
+    "dinero",
+    "personas"
+   ],
+   "sufijo": " €",
+   "narracion": "Eligió al azar a dos mil personas desempleadas y les pagó quinientos sesenta euros por mes, libres de impuestos, consiguieran trabajo o no."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Trabajaron *6 días* más",
+    "y se sintieron mejor"
+   ],
+   "pose": "feliz",
+   "escenario": "ciudad",
+   "objeto": "corazon",
+   "fuente": "Ministerio de Asuntos Sociales y Salud de Finlandia y Kela (06/05/2020), resultados del experimento de renta básica",
+   "narracion": "Resultado: trabajaron en promedio seis días más en un año que el grupo de comparación. Poco. Pero se sentían más satisfechos y con menos estrés."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero eran *2.000*",
+    "no un país entero"
+   ],
+   "pose": "señala",
+   "escenario": "abstracto",
+   "objeto": "alerta",
+   "fuente": "Ministerio de Asuntos Sociales y Salud de Finlandia y Kela (06/05/2020), resultados del experimento de renta básica",
+   "narracion": "Ojo: eran dos mil personas durante dos años, con el resto del país trabajando. Nadie probó un mundo entero sin trabajo."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Mes 3",
+   "pose": "camina",
+   "iconos": [
+    "calendario",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Mes tres de nuestro mundo imaginario. Supongamos que se resuelve el dinero. Aparece otra pregunta, más difícil."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién *eres* sin trabajo?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "personas"
+   ],
+   "escenario": "interior",
+   "narracion": "Cuando alguien te conoce, ¿qué te pregunta casi primero? A qué te dedicas. ¿Quién eres si la respuesta es nada?"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "iconos": [
+    "reloj",
+    "personas"
+   ],
+   "escenario": "interior",
+   "narracion": "El trabajo no es solo dinero: también es horario, compañeros, sentirse útil. Eso no lo resuelve un depósito en la cuenta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Trabajos que la gente",
+    "*quiere* de un humano"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "objeto": "corazon",
+   "narracion": "Y quizás algunos trabajos sigan siendo humanos no porque la máquina no pueda, sino porque la gente quiere que los haga una persona."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "¿Lo harías con una máquina?",
+   "items": [
+    "Darte una mala noticia",
+    "Cuidar a tu abuela",
+    "Jugar un partido",
+    "Hacerte reír en vivo"
+   ],
+   "iconos_items": [
+    "corazon",
+    "casa",
+    "pelota",
+    "estrella"
+   ],
+   "narracion": "Piensa en quién quieres que te dé una mala noticia, que cuide a tu abuela, que juegue un partido de verdad, o que te cuente un chiste en vivo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Esto es *opinión*",
+    "no un dato"
+   ],
+   "pose": "piensa",
+   "escenario": "abstracto",
+   "objeto": "pregunta",
+   "narracion": "Eso es una hipótesis, no un dato. Pero hay una pista real de hacia dónde van los empleos que crecen."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Año 1",
+   "pose": "camina",
+   "iconos": [
+    "calendario",
+    "sube"
+   ],
+   "escenario": "campo",
+   "narracion": "Año uno. Volvamos a la realidad por un momento: ¿qué trabajos crecen más según las empresas encuestadas por el Foro Económico Mundial?"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Los que más crecen (en cantidad)",
+   "items": [
+    "Trabajo agrícola",
+    "Reparto",
+    "Construcción",
+    "Enfermería",
+    "Docencia"
+   ],
+   "iconos_items": [
+    "arbol",
+    "auto",
+    "casa",
+    "corazon",
+    "libro"
+   ],
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "narracion": "En cantidad, los que más crecen hasta dos mil treinta no son de pantalla: trabajadores del campo, repartidores, obreros de la construcción, enfermería y docentes."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Los que más caen",
+   "items": [
+    "Cajeros",
+    "Asistentes administrativos",
+    "Diseñadores gráficos"
+   ],
+   "iconos_items": [
+    "dinero",
+    "calculadora",
+    "camara"
+   ],
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "narracion": "Y los que más caen: cajeros, asistentes administrativos y, ahora también, diseñadores gráficos."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "fabrica",
+    "telefono"
+   ],
+   "escenario": "ciudad",
+   "globo": "¡Al *revés*!",
+   "narracion": "¿Viste la ironía? Durante años se dijo que los robots vendrían por el trabajo físico. Por ahora, la IA llega primero a la oficina."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Especialistas en IA",
+    "también *crecen*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "objeto": "cohete",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "narracion": "También crecen los especialistas en inteligencia artificial, robótica y energías renovables. Pero son muchos menos en número."
+  },
+  {
+   "tipo": "numero",
+   "valor": 59,
+   "etiqueta": "de cada 100 trabajadores necesitarán capacitarse hacia 2030",
+   "fuente": "Foro Económico Mundial (01/2025), Future of Jobs Report 2025",
+   "iconos": [
+    "libro",
+    "personas"
+   ],
+   "narracion": "Y el mismo informe dice que, de cada cien trabajadores, cincuenta y nueve van a necesitar capacitarse o reconvertirse antes de dos mil treinta."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y *tú*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "lupa"
+   ],
+   "escenario": "interior",
+   "narracion": "Entonces, la pregunta útil no es si la IA hará todos los trabajos. Es qué partes del tuyo puede hacer, y qué partes no."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Tu semana en 3 columnas",
+   "items": [
+    "Repetir información",
+    "Decidir",
+    "Tratar con personas"
+   ],
+   "iconos_items": [
+    "telefono",
+    "cerebro",
+    "personas"
+   ],
+   "narracion": "Un ejercicio rápido: escribe tus tareas de una semana. Marca las que son repetir información, las que son decidir, y las que son tratar con personas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La primera columna",
+    "es la más *expuesta*"
+   ],
+   "pose": "señala",
+   "escenario": "interior",
+   "objeto": "lupa",
+   "narracion": "Según todos estos estudios, la primera columna es la más expuesta. Las otras dos son, por ahora, donde la IA más ayuda y menos reemplaza."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Y los *novatos*",
+    "¿cómo aprenden?"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "objeto": "libro",
+   "fuente": "Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab, rev. 12/08/2026)",
+   "narracion": "Queda un problema real: si la IA hace las tareas fáciles, ¿dónde aprenden los que recién empiezan? Es justo donde Stanford ve la caída."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "triste",
+    "ropa": 3
+   },
+   "b": {
+    "pose": "piensa",
+    "ropa": 4
+   },
+   "habla": "b",
+   "globo": "¿Y cómo *empiezo*?",
+   "escenario": "ciudad",
+   "voz": "el_milagros",
+   "narracion": "Si nadie hace lo fácil, nadie aprende lo difícil. Esa es una de las preguntas más serias de esta década."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Final · La predicción de *1930*",
+   "sub": "Keynes y el año 2030",
+   "iconos": [
+    "calendario",
+    "libro"
+   ],
+   "narracion": "Y ahora sí, la predicción que te prometí al principio."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Keynes, *1930*",
+    "cien años hacia adelante"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "objeto": "pergamino",
+   "fuente": "Keynes (1930), Economic Possibilities for our Grandchildren",
+   "narracion": "En aquel ensayo de mil novecientos treinta, Keynes miró cien años hacia adelante, hasta más o menos dos mil treinta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nivel de vida",
+    "*4 a 8 veces* mayor"
+   ],
+   "pose": "feliz",
+   "escenario": "antiguo",
+   "objeto": "sube",
+   "fuente": "Keynes (1930), Economic Possibilities for our Grandchildren",
+   "narracion": "Predijo que en los países que progresaran, el nivel de vida sería entre cuatro y ocho veces más alto que en su época."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Y el *trabajo*?",
+    "semana de 15 horas"
+   ],
+   "pose": "sorpresa",
+   "escenario": "antiguo",
+   "objeto": "reloj",
+   "fuente": "Keynes (1930), Economic Possibilities for our Grandchildren",
+   "narracion": "Y escribió que, para entonces, turnos de tres horas o una semana de quince horas podrían alcanzar para lo que necesitáramos trabajar."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Se *cumplió*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "reloj"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Estamos a pocos años de dos mil treinta. La riqueza, en muchos países, creció mucho. ¿Trabajas quince horas por semana?"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "fabrica"
+   ],
+   "escenario": "ciudad",
+   "globo": "¿*15 horas*?",
+   "narracion": "Casi nadie. Las máquinas hicieron gran parte de lo que Keynes imaginaba, pero en lugar de trabajar mucho menos, inventamos trabajos nuevos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Seis de cada diez",
+    "en trabajos *nuevos*"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "objeto": "estrella",
+   "fuente": "Goldman Sachs Research (05/04/2023), Generative AI could raise global GDP by 7 %, citando a David Autor (MIT)",
+   "narracion": "Por eso seis de cada diez personas hoy hacen algo que en mil novecientos cuarenta no existía. Esa fue la respuesta de las otras veces."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y *esta vez*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta",
+    "cerebro"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "planeta",
+   "narracion": "La gran pregunta es si esta vez va a pasar lo mismo, o si la IA será la primera máquina que también ocupa los trabajos nuevos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nadie lo *sabe*",
+    "y quien diga que sí, exagera"
+   ],
+   "pose": "explica",
+   "escenario": "abstracto",
+   "objeto": "balanza",
+   "narracion": "La respuesta honesta es que nadie lo sabe. Los datos de hoy muestran cambios, ayuda y algunas puertas que se cierran. No un mundo sin trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Qué le darías a la *IA*?",
+   "narracion": "Así que vuelve a tu lunes a las ocho. ¿Qué parte de tu trabajo le darías a una IA, y cuál no le darías nunca? Te leo en los comentarios."
+  }
+ ]
+}

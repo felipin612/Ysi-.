@@ -1,0 +1,40 @@
+{
+ "id": "L007",
+ "idea": "I017",
+ "categoria": "D",
+ "titulo": "¿Y si la IA hiciera todos los trabajos? Lo que dicen los datos",
+ "descripcion": "¿Qué pasaría si la inteligencia artificial pudiera hacer todos los trabajos? Primero, lo que ya pasó: las \"computadoras\" que eran personas en la NASA, el campo que pasó de tener al 39 % de la población de EE. UU. al 1 %, los cajeros automáticos que no terminaron con los empleados de caja y la advertencia de Keynes en 1930. Después, los números de hoy: FMI (casi 40 % del empleo mundial expuesto), OIT (1 de cada 4 trabajadores con algún grado de exposición; 26–38 % en América Latina), Goldman Sachs, el estudio de Oxford del 47 % y la encuesta del Foro Económico Mundial a más de 1.000 empresas (170 millones de empleos nuevos y 92 millones que desaparecen hacia 2030). Lo que ya se midió: un 14 % más de productividad en atención al cliente (34 % en novatos) y un 19 % menos de empleo para jóvenes de 22 a 25 años en las ocupaciones más expuestas. Y al final, el experimento de renta básica de Finlandia y qué pasó con la semana de 15 horas que imaginó Keynes para 2030.\n\nImportante: \"expuesto\" no significa \"reemplazado\". El capítulo 4 es especulación (nadie vivió un mundo donde la IA haga todos los trabajos), y se dice en el video. La lista de trabajos \"que la gente quiere de un humano\" es una hipótesis, no un dato.\n\nFuentes:\n- NASA History (2016), When the Computer Wore a Skirt: Langley's Computers, 1935–1970. https://www.nasa.gov/history/when-the-computer-wore-a-skirt-langleys-computers-1935-1970/\n- USDA ERS, Amber Waves (2005), Data Feature. https://www.ers.usda.gov/amber-waves/2005/june/data-feature\n- Goldman Sachs Research (2023), Generative AI could raise global GDP by 7%. https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent\n- Bessen, J. (2015), Toil and Technology, Finance & Development (FMI). https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm\n- Keynes, J. M. (1930), Economic Possibilities for our Grandchildren. https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm\n- CNBC (2024), IMF warns AI to hit almost 40% of global employment. https://www.cnbc.com/2024/01/15/imf-warns-ai-to-hit-almost-40percent-of-global-employment-worsen-inequality.html\n- OIT (2025), Generative AI and jobs: A 2025 update. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update\n- OIT (2024), comunicado sobre IA generativa en América Latina y el Caribe (con el Banco Mundial). https://www.ilo.org/resource/news/press-release-ai-latin-america\n- Frey, C. B. y Osborne, M. (2013), The Future of Employment. https://www.oxfordmartin.ox.ac.uk/publications/the-future-of-employment\n- Foro Económico Mundial (2025), Future of Jobs Report 2025. https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/\n- Brynjolfsson, Li y Raymond, Generative AI at Work (NBER). https://www.nber.org/papers/w31161\n- Brynjolfsson, Chandar y Chen, Canaries in the Coal Mine? (Stanford Digital Economy Lab). https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/\n- Ministerio de Asuntos Sociales y Salud de Finlandia y Kela (2020), resultados del experimento de renta básica. https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi\n\nVoz sintética (Chatterbox). Ilustraciones y animación propias.\n\n#inteligenciaartificial #trabajo #economia #futuro #ysi",
+ "etiquetas": [
+  "inteligencia artificial",
+  "IA y trabajo",
+  "futuro del trabajo",
+  "empleo",
+  "automatización",
+  "Keynes",
+  "renta básica",
+  "economía",
+  "y si"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🤖 ¿Y si la IA hiciera todos los trabajos? Lo que dicen los datos #inteligenciaartificial #trabajo #futuro",
+ "largo_relacionado": null,
+ "miniatura": {
+  "texto": "¿La IA en *todo*?",
+  "etiqueta": "¿Y SI...?",
+  "pose": "sorpresa",
+  "objeto_grande": "telefono",
+  "iconos": [
+   "fabrica"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "La IA ya alcanza a uno de cada cuatro trabajos. ¿Y si fueran todos?",
+  "alternativas": [
+   "En 1930, un economista predijo que en 2030 trabajaríamos 15 horas por semana.",
+   "Antes, una computadora era una persona. Y esa persona no se quedó sin trabajo."
+  ],
+  "tipo": "cifra enorme"
+ },
+ "demo": false
+}
