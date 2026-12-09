@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T08:43:28-03:00",
+ "actualizado": "2026-12-09T13:41:40-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S019: 1 escenas 3D con Blender (4s)",
+   "tarea": "L007: 10 escenas 3D con Blender (53s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:38:31-03:00",
+   "ultima_actividad": "2026-12-09T13:07:22-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S019: no aplicada",
+   "tarea": "Narración L007",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:41:45-03:00",
+   "ultima_actividad": "2026-12-09T12:50:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S019",
+   "tarea": "Render L007",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:40:27-03:00",
+   "ultima_actividad": "2026-12-09T13:41:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
-   "estado": "completado",
-   "tarea": "Portada S019 (primer cuadro del video)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:41:50-03:00",
+   "estado": "trabajando",
+   "tarea": "Portada y miniatura L007",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-09T13:41:40-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -135,7 +135,7 @@
    "estado": "completado",
    "tarea": "S019: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T08:42:00-03:00",
+   "ultima_actividad": "2026-12-09T09:31:02-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

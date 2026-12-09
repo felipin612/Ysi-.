@@ -2,8 +2,8 @@
  {
   "id": "S019",
   "video": "/home/runner/work/Ysi-./Ysi-./out/S019.mp4",
-  "sha256": "c3e0c449e50701fdb65fcc9c6fb130ff1178a960b626ed14bdc3203e1bbbd619",
-  "fecha": "2026-12-09T08:42:00-03:00",
+  "sha256": "7dc1aa2e8caa76168a49ab824fefa4b3e2bb3497ef90a15e9b86c32c3ead6561",
+  "fecha": "2026-12-09T09:31:02-03:00",
   "resultado": "PASS",
   "reglas": [
    {
@@ -24,7 +24,7 @@
    {
     "regla": "R04",
     "ok": true,
-    "detalle": "-15.0 LUFS, pico -2.3 dBFS, silencios largos []"
+    "detalle": "-15.0 LUFS, pico -2.4 dBFS, silencios largos []"
    },
    {
     "regla": "R05",
@@ -64,7 +64,7 @@
    {
     "regla": "R12",
     "ok": true,
-    "detalle": "c3e0c449e50701fd"
+    "detalle": "7dc1aa2e8caa7616"
    },
    {
     "regla": "R15",

@@ -2,35 +2,35 @@
  "pieza": "S018",
  "variante_elegida": "sin_limite",
  "dnsmos_antes": {
-  "SIG": 3.236,
-  "BAK": 3.973,
-  "OVRL": 2.984,
+  "SIG": 3.231,
+  "BAK": 3.953,
+  "OVRL": 2.971,
   "tramos": 6
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.309,
-   "BAK": 4.09,
-   "OVRL": 3.093,
+   "SIG": 3.303,
+   "BAK": 4.084,
+   "OVRL": 3.083,
    "tramos": 6
   },
   "limite_30dB": {
-   "SIG": 3.311,
-   "BAK": 4.07,
-   "OVRL": 3.086,
+   "SIG": 3.305,
+   "BAK": 4.072,
+   "OVRL": 3.08,
    "tramos": 6
   }
  },
  "dnsmos_final": {
-  "SIG": 3.302,
-  "BAK": 4.084,
-  "OVRL": 3.084,
+  "SIG": 3.311,
+  "BAK": 4.091,
+  "OVRL": 3.092,
   "tramos": 6
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -4.4,
+  "antes": -4.5,
   "despues": -6.6,
-  "reduccion_db": 2.2,
+  "reduccion_db": 2.1,
   "cuadros": 142
  },
  "voz_por_banda_dbfs": {
@@ -39,49 +39,49 @@
    "300-1000Hz": 43.4,
    "1000-3000Hz": 33.96,
    "3000-6000Hz": 24.03,
-   "6000-10000Hz": 12.87,
-   "10000-16000Hz": 2.09
+   "6000-10000Hz": 12.84,
+   "10000-16000Hz": 2.07
   },
   "despues": {
    "80-300Hz": 37.71,
    "300-1000Hz": 43.15,
-   "1000-3000Hz": 33.7,
-   "3000-6000Hz": 23.73,
-   "6000-10000Hz": 12.45,
-   "10000-16000Hz": -1.22
+   "1000-3000Hz": 33.69,
+   "3000-6000Hz": 23.74,
+   "6000-10000Hz": 12.42,
+   "10000-16000Hz": -1.2
   },
   "cambio_db": {
    "80-300Hz": -0.2,
    "300-1000Hz": -0.25,
-   "1000-3000Hz": -0.26,
-   "3000-6000Hz": -0.3,
+   "1000-3000Hz": -0.27,
+   "3000-6000Hz": -0.29,
    "6000-10000Hz": -0.42,
-   "10000-16000Hz": -3.31
+   "10000-16000Hz": -3.27
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -29.8,
+  "nivel_relativo_a_voz_db": -29.7,
   "correlacion_con_espectro_de_voz": 0.987
  },
  "whisper": {
-  "palabras_antes": 186,
+  "palabras_antes": 185,
   "palabras_despues": 185,
-  "diferencia": 0.035,
-  "antes": "En Marte el atardecer es azul y eso explica por qué tu cielo también, primero la tierra por qué el cielo es azul y no blanco. La luz del sol parece blanca, pero trae todos los colores mezclados. Cada color viaja en ondas distintas, la roja es larga, la azul corta. Al chocar con el aire, la luz azul rebota mucho más que las otras. Por eso, mires a donde mires, te llega luz azul desde todo el cielo.",
-  "despues": "En Marte, el atardecer es azul y eso explica por qué tu cielo también, primero la tierra por qué el cielo es azul y no blanco. La luz del sol parece blanca, pero trae todos los colores mezclados. Cada color viaja en ondas distintas, la roja es larga, la azul corta. Al chocar con el aire, la luz azul rebota mucho más que las otras. Por eso, mires a donde mires, te llega luz azul desde todo el cielo"
+  "diferencia": 0.0054,
+  "antes": "En Marte, el atardecer es azul y eso explica por qué tu cielo también. Primero la tierra, por qué el cielo es azul y no blanco. La luz del sol parece blanca, pero trae todos los colores mezclados. Cada color viaja en ondas distintas, la roja es larga, la azul corta. Al chocar con el aire, la luz azul rebota mucho más que las otras. Por eso, mires a donde mires, te llega luz azul desde todo el ciel",
+  "despues": "En Marte, el atardecer es azul y eso explica por qué tu cielo también, primero la tierra por qué el cielo es azul y no blanco. La luz del sol parece blanca, pero trae todos los colores mezclados. Cada color viaja en ondas distintas, la roja es larga, la azul, corta. Al chocar con el aire, la luz azul rebota mucho más que las otras. Por eso, mires a donde mires, te llega luz azul desde todo el ciel"
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -2.1,
+  "original_tp": -2.2,
   "final_lufs": -15.0,
-  "final_tp": -2.1
+  "final_tp": -2.2
  },
  "efectos": {
   "whoosh": 0,
   "pop": 14,
   "whoosh_energia_explicada_min": 1,
   "pops_que_bajan_energia_al_restar": 14,
-  "deriva_max_ms": 32.5,
+  "deriva_max_ms": 0.8,
   "whoosh_quitados": false,
   "whoosh_no_encontrados": [],
   "whoosh_restantes_antes": null,
@@ -93,10 +93,10 @@
   "duracion_despues": 55.552,
   "cuadros_antes": 1666,
   "cuadros_despues": 1666,
-  "aac_kbps_antes": 110,
+  "aac_kbps_antes": 109,
   "aac_kbps_despues": 167,
   "video_md5_igual": true
  },
  "aceptada": false,
- "motivo_rechazo": "el soplido bajó solo 2.2 dB"
+ "motivo_rechazo": "el soplido bajó solo 2.1 dB"
 }

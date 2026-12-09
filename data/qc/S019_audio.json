@@ -2,79 +2,79 @@
  "pieza": "S019",
  "variante_elegida": "sin_limite",
  "dnsmos_antes": {
-  "SIG": 3.325,
-  "BAK": 4.051,
-  "OVRL": 3.096,
+  "SIG": 3.329,
+  "BAK": 4.042,
+  "OVRL": 3.1,
   "tramos": 5
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.359,
-   "BAK": 4.112,
-   "OVRL": 3.145,
+   "SIG": 3.366,
+   "BAK": 4.108,
+   "OVRL": 3.15,
    "tramos": 5
   },
   "limite_30dB": {
-   "SIG": 3.359,
-   "BAK": 4.084,
-   "OVRL": 3.132,
+   "SIG": 3.36,
+   "BAK": 4.08,
+   "OVRL": 3.133,
    "tramos": 5
   }
  },
  "dnsmos_final": {
-  "SIG": 3.368,
-  "BAK": 4.114,
-  "OVRL": 3.155,
+  "SIG": 3.369,
+  "BAK": 4.118,
+  "OVRL": 3.158,
   "tramos": 5
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -1.1,
-  "despues": -2.8,
-  "reduccion_db": 1.7,
-  "cuadros": 117
+  "antes": -0.9,
+  "despues": -2.5,
+  "reduccion_db": 1.6,
+  "cuadros": 120
  },
  "voz_por_banda_dbfs": {
   "antes": {
    "80-300Hz": 37.84,
    "300-1000Hz": 43.17,
    "1000-3000Hz": 33.99,
-   "3000-6000Hz": 23.95,
+   "3000-6000Hz": 23.96,
    "6000-10000Hz": 12.81,
-   "10000-16000Hz": 1.93
+   "10000-16000Hz": 1.97
   },
   "despues": {
    "80-300Hz": 37.61,
-   "300-1000Hz": 42.93,
-   "1000-3000Hz": 33.72,
+   "300-1000Hz": 42.92,
+   "1000-3000Hz": 33.74,
    "3000-6000Hz": 23.67,
-   "6000-10000Hz": 12.36,
-   "10000-16000Hz": -1.71
+   "6000-10000Hz": 12.35,
+   "10000-16000Hz": -1.62
   },
   "cambio_db": {
    "80-300Hz": -0.23,
-   "300-1000Hz": -0.24,
-   "1000-3000Hz": -0.27,
-   "3000-6000Hz": -0.28,
-   "6000-10000Hz": -0.45,
-   "10000-16000Hz": -3.64
+   "300-1000Hz": -0.25,
+   "1000-3000Hz": -0.25,
+   "3000-6000Hz": -0.29,
+   "6000-10000Hz": -0.46,
+   "10000-16000Hz": -3.59
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -29.3,
-  "correlacion_con_espectro_de_voz": 0.984
+  "nivel_relativo_a_voz_db": -29.5,
+  "correlacion_con_espectro_de_voz": 0.986
  },
  "whisper": {
   "palabras_antes": 134,
-  "palabras_despues": 136,
-  "diferencia": 0.0222,
-  "antes": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos midieron el carbono del centro del cristalino. Así fecharon a 28 hembras y la más grande dio un resultado increíble. Medías 5 metros, su edad entre 272 y 512 años. Lo más p",
-  "despues": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero, ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos, midieron el carbono del centro del cristalino. Así, fecharon a 28 hembras. Y la más grande dio un resultado increíble. Me diría 5 metros, su edad, entre 272 y 512 años. L"
+  "palabras_despues": 134,
+  "diferencia": 0.0149,
+  "antes": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos, midieron el carbono del centro del cristalino. Así, fecharon a 28 hembras y la más grande dio un resultado increíble. Medías 5 metros, su edad, entre 272 y 512 años. Lo má",
+  "despues": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia. Viven aguas heladas y profundas del Atlántico Norte. Pero ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos midieron el carbono del centro del cristalino. Así fecharon a 28 hembras y la más grande dio un resultado increíble. Medías 5 metros, su edad entre 272 y 512 años. Lo más p"
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -2.3,
-  "final_lufs": -15.1,
-  "final_tp": -2.4
+  "original_tp": -2.4,
+  "final_lufs": -15.0,
+  "final_tp": -2.3
  },
  "efectos": {
   "whoosh": 0,
@@ -94,9 +94,9 @@
   "cuadros_antes": 1358,
   "cuadros_despues": 1358,
   "aac_kbps_antes": 111,
-  "aac_kbps_despues": 168,
+  "aac_kbps_despues": 170,
   "video_md5_igual": true
  },
  "aceptada": false,
- "motivo_rechazo": "el soplido bajó solo 1.7 dB"
+ "motivo_rechazo": "el soplido bajó solo 1.6 dB"
 }

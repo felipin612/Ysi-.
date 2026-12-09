@@ -2,8 +2,8 @@
  {
   "id": "S018",
   "video": "/home/runner/work/Ysi-./Ysi-./out/S018.mp4",
-  "sha256": "eed9539c1affb0ec2019b90e592bd84382758623c83ec53b13532a5bb672753d",
-  "fecha": "2026-12-09T08:25:05-03:00",
+  "sha256": "9721aac231558769347d20b39c1108515398e85f61726826229942916ea295ca",
+  "fecha": "2026-12-09T09:12:19-03:00",
   "resultado": "PASS",
   "reglas": [
    {
@@ -24,7 +24,7 @@
    {
     "regla": "R04",
     "ok": true,
-    "detalle": "-15.0 LUFS, pico -2.1 dBFS, silencios largos []"
+    "detalle": "-15.0 LUFS, pico -2.2 dBFS, silencios largos []"
    },
    {
     "regla": "R05",
@@ -34,7 +34,7 @@
    {
     "regla": "R06",
     "ok": true,
-    "detalle": "gancho: gancho 4.55s, 14 palabras (máx 5.5 s y 14 palabras)"
+    "detalle": "gancho: gancho 4.57s, 14 palabras (máx 5.5 s y 14 palabras)"
    },
    {
     "regla": "R07",
@@ -59,12 +59,12 @@
    {
     "regla": "R11",
     "ok": true,
-    "detalle": "video 55.55s vs escenas 55.43s; escenas cortas []"
+    "detalle": "video 55.55s vs escenas 55.47s; escenas cortas []"
    },
    {
     "regla": "R12",
     "ok": true,
-    "detalle": "eed9539c1affb0ec"
+    "detalle": "9721aac231558769"
    },
    {
     "regla": "R15",
