@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T15:24:57-03:00",
+ "actualizado": "2026-12-09T19:34:44-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -53,7 +53,7 @@
    "estado": "completado",
    "tarea": "L007: 10 escenas 3D con Blender (53s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T13:07:22-03:00",
+   "ultima_actividad": "2026-12-09T18:33:44-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Narración L007",
+   "tarea": "Limpieza de audio L007: no aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T12:50:06-03:00",
+   "ultima_actividad": "2026-12-09T19:32:22-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -77,15 +77,15 @@
    "estado": "completado",
    "tarea": "Render L007",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T13:41:40-03:00",
+   "ultima_actividad": "2026-12-09T19:06:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
-   "estado": "trabajando",
-   "tarea": "Portada y miniatura L007",
-   "progreso": 50,
-   "ultima_actividad": "2026-12-09T13:41:40-03:00",
+   "estado": "completado",
+   "tarea": "Portada L007 (primer cuadro del video)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-09T19:32:27-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -133,9 +133,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "Hojas de control S018/S019 (versión rehecha) revisadas: OK",
+   "tarea": "L007: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T15:24:57-03:00",
+   "ultima_actividad": "2026-12-09T19:34:44-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

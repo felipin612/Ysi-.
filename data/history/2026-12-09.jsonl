@@ -39,3 +39,14 @@
 {"t": "2026-12-09T15:24:57-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S012 y S014 publicados; S015 hoy 21:00", "100"]}
 {"t": "2026-12-09T15:24:57-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S012 y S014 publicados; S015 hoy 19:30", "100"]}
 {"t": "2026-12-09T15:24:57-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control S018/S019 (versión rehecha) revisadas: OK", "100"]}
+{"t": "2026-12-09T15:25:10-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L007", "10"]}
+{"t": "2026-12-09T18:16:31-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L007"]}
+{"t": "2026-12-09T18:33:44-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L007: 10 escenas 3D con Blender (53s)"]}
+{"t": "2026-12-09T18:33:44-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L007 (742s)", "40"]}
+{"t": "2026-12-09T19:06:17-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L007"]}
+{"t": "2026-12-09T19:06:17-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L007", "50"]}
+{"t": "2026-12-09T19:22:06-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L007 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-09T19:32:22-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L007: no aplicada"]}
+{"t": "2026-12-09T19:32:27-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L007 (primer cuadro del video)"]}
+{"t": "2026-12-09T19:32:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L007", "50"]}
+{"t": "2026-12-09T19:34:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L007: GATE PASS"]}
