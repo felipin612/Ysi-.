@@ -26,7 +26,79 @@
    ],
    "escenario": "campo",
    "fondo3d": "planeta",
-   "narracion": "Este tiburón podría haber nacido hace unos cuatrocientos años. Y sigue nadando."
+   "narracion": "Este tiburón podría haber nacido hace unos cuatrocientos años. Y sigue nadando.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Este",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "tiburón",
+     "t0": 0.268,
+     "t1": 0.643
+    },
+    {
+     "w": "podría",
+     "t0": 0.643,
+     "t1": 0.893
+    },
+    {
+     "w": "haber",
+     "t0": 0.893,
+     "t1": 1.054
+    },
+    {
+     "w": "nacido",
+     "t0": 1.054,
+     "t1": 1.411
+    },
+    {
+     "w": "hace",
+     "t0": 1.411,
+     "t1": 1.518
+    },
+    {
+     "w": "unos",
+     "t0": 1.518,
+     "t1": 1.625
+    },
+    {
+     "w": "cuatrocientos",
+     "t0": 1.625,
+     "t1": 1.929
+    },
+    {
+     "w": "años.",
+     "t0": 1.929,
+     "t1": 2.429
+    },
+    {
+     "w": "Y",
+     "t0": 2.429,
+     "t1": 2.732
+    },
+    {
+     "w": "sigue",
+     "t0": 2.732,
+     "t1": 2.911
+    },
+    {
+     "w": "nadando.",
+     "t0": 2.911,
+     "t1": 3.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "este tiburon podria haber nacido hace unos cuatrocientos anos y sigue nadando"
+   },
+   "audio": "media/S019/voz/s01.wav",
+   "dur": 3.87,
+   "fondo3d_src": "3d/S019/s01.mp4"
   },
   {
    "tipo": "escenario",
@@ -38,7 +110,88 @@
    ],
    "escenario": "campo",
    "fuente": "National Geographic (2016) sobre Nielsen et al., Science",
-   "narracion": "Es el tiburón de Groenlandia. Vive en aguas heladas y profundas del Atlántico Norte."
+   "narracion": "Es el tiburón de Groenlandia. Vive en aguas heladas y profundas del Atlántico Norte.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "el",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "tiburón",
+     "t0": 0.286,
+     "t1": 0.661
+    },
+    {
+     "w": "de",
+     "t0": 0.661,
+     "t1": 0.732
+    },
+    {
+     "w": "Groenlandia.",
+     "t0": 0.732,
+     "t1": 1.268
+    },
+    {
+     "w": "Vive",
+     "t0": 1.571,
+     "t1": 1.625
+    },
+    {
+     "w": "en",
+     "t0": 1.625,
+     "t1": 1.786
+    },
+    {
+     "w": "aguas",
+     "t0": 1.786,
+     "t1": 1.964
+    },
+    {
+     "w": "heladas",
+     "t0": 1.964,
+     "t1": 2.304
+    },
+    {
+     "w": "y",
+     "t0": 2.304,
+     "t1": 2.446
+    },
+    {
+     "w": "profundas",
+     "t0": 2.446,
+     "t1": 2.946
+    },
+    {
+     "w": "del",
+     "t0": 2.946,
+     "t1": 3.054
+    },
+    {
+     "w": "Atlántico",
+     "t0": 3.054,
+     "t1": 3.464
+    },
+    {
+     "w": "Norte.",
+     "t0": 3.464,
+     "t1": 3.786
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es el tiburon de groenlandia vive en aguas heladas y profundas del atlantico norte"
+   },
+   "audio": "media/S019/voz/s02.wav",
+   "dur": 4.39
   },
   {
    "tipo": "pregunta",
@@ -49,7 +202,78 @@
     "pregunta"
    ],
    "escenario": "laboratorio",
-   "narracion": "Pero ¿cómo sabes la edad de un tiburón que no tiene documento?"
+   "narracion": "Pero ¿cómo sabes la edad de un tiburón que no tiene documento?",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "¿cómo",
+     "t0": 0.214,
+     "t1": 0.536
+    },
+    {
+     "w": "sabes",
+     "t0": 0.536,
+     "t1": 0.839
+    },
+    {
+     "w": "la",
+     "t0": 0.839,
+     "t1": 1.0
+    },
+    {
+     "w": "edad",
+     "t0": 1.0,
+     "t1": 1.196
+    },
+    {
+     "w": "de",
+     "t0": 1.196,
+     "t1": 1.321
+    },
+    {
+     "w": "un",
+     "t0": 1.321,
+     "t1": 1.393
+    },
+    {
+     "w": "tiburón",
+     "t0": 1.393,
+     "t1": 1.75
+    },
+    {
+     "w": "que",
+     "t0": 1.75,
+     "t1": 1.875
+    },
+    {
+     "w": "no",
+     "t0": 1.875,
+     "t1": 2.0
+    },
+    {
+     "w": "tiene",
+     "t0": 2.0,
+     "t1": 2.143
+    },
+    {
+     "w": "documento?",
+     "t0": 2.143,
+     "t1": 2.714
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero como sabes la edad de un tiburon que no tiene documento"
+   },
+   "audio": "media/S019/voz/s03.wav",
+   "dur": 3.32
   },
   {
    "tipo": "texto",
@@ -67,7 +291,68 @@
     }
    ],
    "fuente": "National Geographic (2016) sobre Nielsen et al., Science",
-   "narracion": "Por los ojos: midieron el carbono del centro del cristalino."
+   "narracion": "Por los ojos: midieron el carbono del centro del cristalino.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "los",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "ojos:",
+     "t0": 0.339,
+     "t1": 0.643
+    },
+    {
+     "w": "midieron",
+     "t0": 0.643,
+     "t1": 1.339
+    },
+    {
+     "w": "el",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "carbono",
+     "t0": 1.5,
+     "t1": 1.839
+    },
+    {
+     "w": "del",
+     "t0": 1.839,
+     "t1": 2.054
+    },
+    {
+     "w": "centro",
+     "t0": 2.054,
+     "t1": 2.375
+    },
+    {
+     "w": "del",
+     "t0": 2.375,
+     "t1": 2.536
+    },
+    {
+     "w": "cristalino.",
+     "t0": 2.536,
+     "t1": 3.071
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por los ojos midieron el carbono del centro del cristalino"
+   },
+   "audio": "media/S019/voz/s04.wav",
+   "dur": 3.69
   },
   {
    "tipo": "numero",
@@ -78,7 +363,90 @@
    "iconos": [
     "tiburon"
    ],
-   "narracion": "Así fecharon a veintiocho hembras. Y la más grande dio un resultado increíble."
+   "narracion": "Así fecharon a veintiocho hembras. Y la más grande dio un resultado increíble.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "fecharon",
+     "t0": 0.393,
+     "t1": 0.929
+    },
+    {
+     "w": "a",
+     "t0": 0.929,
+     "t1": 1.0
+    },
+    {
+     "w": "veintiocho",
+     "t0": 1.0,
+     "t1": 1.357
+    },
+    {
+     "w": "hembras.",
+     "t0": 1.357,
+     "t1": 1.821
+    },
+    {
+     "w": "Y",
+     "t0": 1.821,
+     "t1": 2.304
+    },
+    {
+     "w": "la",
+     "t0": 2.304,
+     "t1": 2.411
+    },
+    {
+     "w": "más",
+     "t0": 2.411,
+     "t1": 2.589
+    },
+    {
+     "w": "grande",
+     "t0": 2.589,
+     "t1": 2.857
+    },
+    {
+     "w": "dio",
+     "t0": 2.857,
+     "t1": 3.107
+    },
+    {
+     "w": "un",
+     "t0": 3.107,
+     "t1": 3.196
+    },
+    {
+     "w": "resultado",
+     "t0": 3.196,
+     "t1": 3.554
+    },
+    {
+     "w": "increíble.",
+     "t0": 3.554,
+     "t1": 4.054
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi fecharon a veintiocho hembras y la mas grande dio un resultado increible"
+   },
+   "audio": "media/S019/voz/s05.wav",
+   "dur": 4.67,
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "increíble"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -90,7 +458,95 @@
    "iconos": [
     "tiburon"
    ],
-   "narracion": "Medía cinco metros. Su edad: entre doscientos setenta y dos y quinientos doce años."
+   "narracion": "Medía cinco metros. Su edad: entre doscientos setenta y dos y quinientos doce años.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Medía",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "cinco",
+     "t0": 0.411,
+     "t1": 0.643
+    },
+    {
+     "w": "metros.",
+     "t0": 0.643,
+     "t1": 0.964
+    },
+    {
+     "w": "Su",
+     "t0": 1.321,
+     "t1": 1.429
+    },
+    {
+     "w": "edad:",
+     "t0": 1.429,
+     "t1": 1.768
+    },
+    {
+     "w": "entre",
+     "t0": 1.768,
+     "t1": 2.071
+    },
+    {
+     "w": "doscientos",
+     "t0": 2.071,
+     "t1": 2.335
+    },
+    {
+     "w": "setenta",
+     "t0": 2.335,
+     "t1": 2.598
+    },
+    {
+     "w": "y",
+     "t0": 2.598,
+     "t1": 2.862
+    },
+    {
+     "w": "dos",
+     "t0": 2.862,
+     "t1": 3.125
+    },
+    {
+     "w": "y",
+     "t0": 3.125,
+     "t1": 3.375
+    },
+    {
+     "w": "quinientos",
+     "t0": 3.375,
+     "t1": 3.67
+    },
+    {
+     "w": "doce",
+     "t0": 3.67,
+     "t1": 3.964
+    },
+    {
+     "w": "años.",
+     "t0": 3.964,
+     "t1": 4.304
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "merias cinco metros su edad entre doscientos setenta y dos y quinientos doce anos"
+   },
+   "audio": "media/S019/voz/s06.wav",
+   "dur": 4.93,
+   "stickers": [
+    {
+     "n": "reloj_arena",
+     "en": "edad"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -102,7 +558,83 @@
    "objeto": "reloj",
    "escenario": "antiguo",
    "fuente": "National Geographic (2016): entre 272 y 512 años con 95 % de certeza",
-   "narracion": "Lo más probable, unos trescientos noventa. Nació cuando no existían ni los autos."
+   "narracion": "Lo más probable, unos trescientos noventa. Nació cuando no existían ni los autos.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "más",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "probable,",
+     "t0": 0.339,
+     "t1": 0.732
+    },
+    {
+     "w": "unos",
+     "t0": 1.0,
+     "t1": 1.143
+    },
+    {
+     "w": "trescientos",
+     "t0": 1.143,
+     "t1": 1.58
+    },
+    {
+     "w": "noventa.",
+     "t0": 1.58,
+     "t1": 2.018
+    },
+    {
+     "w": "Nació",
+     "t0": 2.393,
+     "t1": 2.75
+    },
+    {
+     "w": "cuando",
+     "t0": 2.75,
+     "t1": 2.911
+    },
+    {
+     "w": "no",
+     "t0": 2.911,
+     "t1": 3.107
+    },
+    {
+     "w": "existían",
+     "t0": 3.107,
+     "t1": 3.571
+    },
+    {
+     "w": "ni",
+     "t0": 3.571,
+     "t1": 3.679
+    },
+    {
+     "w": "los",
+     "t0": 3.679,
+     "t1": 3.839
+    },
+    {
+     "w": "autos.",
+     "t0": 3.839,
+     "t1": 4.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo mas probable unos trescientos noventa nacio cuando no existian ni los autos"
+   },
+   "audio": "media/S019/voz/s07.wav",
+   "dur": 4.82
   },
   {
    "tipo": "texto",
@@ -114,7 +646,90 @@
    "objeto": "reloj_arena",
    "escenario": "campo",
    "fuente": "PBS NOVA · Scientific American (2016)",
-   "narracion": "Crece apenas un centímetro por año. El frío le frena todo el cuerpo."
+   "narracion": "Crece apenas un centímetro por año. El frío le frena todo el cuerpo.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Crece",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "apenas",
+     "t0": 0.321,
+     "t1": 0.518
+    },
+    {
+     "w": "un",
+     "t0": 0.518,
+     "t1": 0.732
+    },
+    {
+     "w": "centímetro",
+     "t0": 0.732,
+     "t1": 1.179
+    },
+    {
+     "w": "por",
+     "t0": 1.179,
+     "t1": 1.375
+    },
+    {
+     "w": "año.",
+     "t0": 1.375,
+     "t1": 1.554
+    },
+    {
+     "w": "El",
+     "t0": 1.732,
+     "t1": 1.821
+    },
+    {
+     "w": "frío",
+     "t0": 1.821,
+     "t1": 2.054
+    },
+    {
+     "w": "le",
+     "t0": 2.054,
+     "t1": 2.143
+    },
+    {
+     "w": "frena",
+     "t0": 2.143,
+     "t1": 2.393
+    },
+    {
+     "w": "todo",
+     "t0": 2.393,
+     "t1": 2.554
+    },
+    {
+     "w": "el",
+     "t0": 2.554,
+     "t1": 2.661
+    },
+    {
+     "w": "cuerpo.",
+     "t0": 2.661,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "crece apenas un centimetro por ano el frio le frena todo el cuerpo"
+   },
+   "audio": "media/S019/voz/s08.wav",
+   "dur": 3.47,
+   "stickers": [
+    {
+     "n": "hielo",
+     "en": "frío"
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -126,7 +741,78 @@
    "iconos": [
     "corazon"
    ],
-   "narracion": "Y una hembra recién sería adulta cerca de los ciento cincuenta años."
+   "narracion": "Y una hembra recién sería adulta cerca de los ciento cincuenta años.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "una",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "hembra",
+     "t0": 0.339,
+     "t1": 0.643
+    },
+    {
+     "w": "recién",
+     "t0": 0.643,
+     "t1": 0.964
+    },
+    {
+     "w": "sería",
+     "t0": 0.964,
+     "t1": 1.161
+    },
+    {
+     "w": "adulta",
+     "t0": 1.161,
+     "t1": 1.679
+    },
+    {
+     "w": "cerca",
+     "t0": 1.786,
+     "t1": 2.036
+    },
+    {
+     "w": "de",
+     "t0": 2.036,
+     "t1": 2.196
+    },
+    {
+     "w": "los",
+     "t0": 2.196,
+     "t1": 2.286
+    },
+    {
+     "w": "ciento",
+     "t0": 2.286,
+     "t1": 2.509
+    },
+    {
+     "w": "cincuenta",
+     "t0": 2.509,
+     "t1": 2.732
+    },
+    {
+     "w": "años.",
+     "t0": 2.732,
+     "t1": 3.161
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y una hembra vecin seria adulta cerca de los ciento cincuenta anos"
+   },
+   "audio": "media/S019/voz/s09.wav",
+   "dur": 3.78
   },
   {
    "tipo": "comparacion",
@@ -148,12 +834,176 @@
     "icono": "trofeo"
    },
    "fuente": "Scientific American / Nature (2016)",
-   "narracion": "Le quitó el récord de vertebrado más longevo a otra de Groenlandia: una ballena."
+   "narracion": "Le quitó el récord de vertebrado más longevo a otra de Groenlandia: una ballena.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Le",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "quitó",
+     "t0": 0.179,
+     "t1": 0.446
+    },
+    {
+     "w": "el",
+     "t0": 0.446,
+     "t1": 0.536
+    },
+    {
+     "w": "récord",
+     "t0": 0.536,
+     "t1": 0.857
+    },
+    {
+     "w": "de",
+     "t0": 0.857,
+     "t1": 0.964
+    },
+    {
+     "w": "vertebrado",
+     "t0": 0.964,
+     "t1": 1.429
+    },
+    {
+     "w": "más",
+     "t0": 1.429,
+     "t1": 1.625
+    },
+    {
+     "w": "longevo",
+     "t0": 1.625,
+     "t1": 2.054
+    },
+    {
+     "w": "a",
+     "t0": 2.054,
+     "t1": 2.143
+    },
+    {
+     "w": "otra",
+     "t0": 2.143,
+     "t1": 2.321
+    },
+    {
+     "w": "de",
+     "t0": 2.321,
+     "t1": 2.5
+    },
+    {
+     "w": "Groenlandia:",
+     "t0": 2.5,
+     "t1": 3.054
+    },
+    {
+     "w": "una",
+     "t0": 3.161,
+     "t1": 3.304
+    },
+    {
+     "w": "ballena.",
+     "t0": 3.304,
+     "t1": 3.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "le quito el record de vertebrado mas ronjero a otra de groenlandia una ballena"
+   },
+   "audio": "media/S019/voz/s10.wav",
+   "dur": 4.5
   },
   {
    "tipo": "cierre",
    "texto": "¿Y si *tú* vivieras 500?",
-   "narracion": "¿Y si tú vivieras quinientos años? El video completo ya está en el canal."
+   "narracion": "¿Y si tú vivieras quinientos años? El video completo ya está en el canal.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "si",
+     "t0": 0.161,
+     "t1": 0.304
+    },
+    {
+     "w": "tú",
+     "t0": 0.304,
+     "t1": 0.411
+    },
+    {
+     "w": "vivieras",
+     "t0": 0.411,
+     "t1": 0.714
+    },
+    {
+     "w": "quinientos",
+     "t0": 0.714,
+     "t1": 0.875
+    },
+    {
+     "w": "años?",
+     "t0": 0.875,
+     "t1": 1.321
+    },
+    {
+     "w": "El",
+     "t0": 1.732,
+     "t1": 1.804
+    },
+    {
+     "w": "video",
+     "t0": 1.804,
+     "t1": 1.964
+    },
+    {
+     "w": "completo",
+     "t0": 1.964,
+     "t1": 2.304
+    },
+    {
+     "w": "ya",
+     "t0": 2.304,
+     "t1": 2.571
+    },
+    {
+     "w": "está",
+     "t0": 2.571,
+     "t1": 2.732
+    },
+    {
+     "w": "en",
+     "t0": 2.732,
+     "t1": 2.839
+    },
+    {
+     "w": "el",
+     "t0": 2.839,
+     "t1": 2.857
+    },
+    {
+     "w": "canal.",
+     "t0": 2.857,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si tu vivieras quinientos anos el video completo ya esta en el canal"
+   },
+   "audio": "media/S019/voz/s11.wav",
+   "dur": 3.72
   }
- ]
+ ],
+ "duracion_total": 45.16,
+ "musica": "musica/pad_ambar.wav"
 }

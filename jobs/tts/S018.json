@@ -1,0 +1,1222 @@
+{
+ "id": "S018",
+ "formato": "9:16",
+ "out_dir": "media/S018/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En Marte, el atardecer es azul. Y eso explica por qué tu cielo también.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Primero, la Tierra: ¿por qué el cielo es azul y no blanco?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "La luz del Sol parece blanca, pero trae todos los colores mezclados.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Cada color viaja en ondas distintas. La roja es larga; la azul, corta.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Al chocar con el aire, la luz azul rebota mucho más que las otras.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Por eso, mires adonde mires, te llega luz azul desde todo el cielo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Se llama dispersión de Rayleigh, por el físico Lord Rayleigh.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Pero el violeta es aún más corto. ¿Por qué el cielo no es violeta?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "El Sol manda menos violeta, parte se absorbe arriba y tu ojo prefiere azul.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Al atardecer, la luz cruza mucho más aire antes de llegar a tus ojos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "El azul se pierde en el camino. Lo que llega es rojo y naranja.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "En Marte es al revés. En dos mil quince, Curiosity fotografió su atardecer.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Su polvo es tan fino que deja pasar mejor el azul, alrededor del Sol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s14",
+   "text": "Así que si algún día ves un atardecer azul, ya sabes: estás en Marte.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S018/voz/s01.wav",
+   "dur": 4.05,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "en marte el atardecer es azul y eso explica por que tu ciero tambien"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "Marte,",
+     "t0": 0.25,
+     "t1": 0.643
+    },
+    {
+     "w": "el",
+     "t0": 0.804,
+     "t1": 0.946
+    },
+    {
+     "w": "atardecer",
+     "t0": 0.946,
+     "t1": 1.464
+    },
+    {
+     "w": "es",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "azul.",
+     "t0": 1.714,
+     "t1": 2.018
+    },
+    {
+     "w": "Y",
+     "t0": 2.018,
+     "t1": 2.411
+    },
+    {
+     "w": "eso",
+     "t0": 2.411,
+     "t1": 2.571
+    },
+    {
+     "w": "explica",
+     "t0": 2.571,
+     "t1": 2.946
+    },
+    {
+     "w": "por",
+     "t0": 2.946,
+     "t1": 3.107
+    },
+    {
+     "w": "qué",
+     "t0": 3.107,
+     "t1": 3.25
+    },
+    {
+     "w": "tu",
+     "t0": 3.25,
+     "t1": 3.375
+    },
+    {
+     "w": "cielo",
+     "t0": 3.375,
+     "t1": 3.607
+    },
+    {
+     "w": "también.",
+     "t0": 3.607,
+     "t1": 3.946
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S018/voz/s02.wav",
+   "dur": 2.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "primero la tierra porque el cielo es azul y no blanco"
+   },
+   "palabras": [
+    {
+     "w": "Primero,",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "la",
+     "t0": 0.286,
+     "t1": 0.446
+    },
+    {
+     "w": "Tierra:",
+     "t0": 0.446,
+     "t1": 0.696
+    },
+    {
+     "w": "¿por",
+     "t0": 0.696,
+     "t1": 1.009
+    },
+    {
+     "w": "qué",
+     "t0": 1.009,
+     "t1": 1.321
+    },
+    {
+     "w": "el",
+     "t0": 1.321,
+     "t1": 1.464
+    },
+    {
+     "w": "cielo",
+     "t0": 1.464,
+     "t1": 1.643
+    },
+    {
+     "w": "es",
+     "t0": 1.643,
+     "t1": 1.804
+    },
+    {
+     "w": "azul",
+     "t0": 1.804,
+     "t1": 2.071
+    },
+    {
+     "w": "y",
+     "t0": 2.071,
+     "t1": 2.268
+    },
+    {
+     "w": "no",
+     "t0": 2.268,
+     "t1": 2.357
+    },
+    {
+     "w": "blanco?",
+     "t0": 2.357,
+     "t1": 2.696
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S018/voz/s03.wav",
+   "dur": 3.67,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la luz del sol parece blanca pero trae todos los colores mezclados"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "luz",
+     "t0": 0.214,
+     "t1": 0.411
+    },
+    {
+     "w": "del",
+     "t0": 0.411,
+     "t1": 0.607
+    },
+    {
+     "w": "Sol",
+     "t0": 0.607,
+     "t1": 0.875
+    },
+    {
+     "w": "parece",
+     "t0": 0.875,
+     "t1": 1.179
+    },
+    {
+     "w": "blanca,",
+     "t0": 1.179,
+     "t1": 1.661
+    },
+    {
+     "w": "pero",
+     "t0": 1.964,
+     "t1": 2.0
+    },
+    {
+     "w": "trae",
+     "t0": 2.0,
+     "t1": 2.304
+    },
+    {
+     "w": "todos",
+     "t0": 2.304,
+     "t1": 2.464
+    },
+    {
+     "w": "los",
+     "t0": 2.464,
+     "t1": 2.696
+    },
+    {
+     "w": "colores",
+     "t0": 2.696,
+     "t1": 3.036
+    },
+    {
+     "w": "mezclados.",
+     "t0": 3.036,
+     "t1": 3.571
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S018/voz/s04.wav",
+   "dur": 3.8,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "cada color viaje en ondas distintas la roja es larga la azul corta"
+   },
+   "palabras": [
+    {
+     "w": "Cada",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "color",
+     "t0": 0.214,
+     "t1": 0.482
+    },
+    {
+     "w": "viaja",
+     "t0": 0.482,
+     "t1": 0.714
+    },
+    {
+     "w": "en",
+     "t0": 0.714,
+     "t1": 0.911
+    },
+    {
+     "w": "ondas",
+     "t0": 0.911,
+     "t1": 1.089
+    },
+    {
+     "w": "distintas.",
+     "t0": 1.089,
+     "t1": 1.714
+    },
+    {
+     "w": "La",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "roja",
+     "t0": 1.964,
+     "t1": 2.214
+    },
+    {
+     "w": "es",
+     "t0": 2.214,
+     "t1": 2.304
+    },
+    {
+     "w": "larga;",
+     "t0": 2.304,
+     "t1": 2.661
+    },
+    {
+     "w": "la",
+     "t0": 2.786,
+     "t1": 2.893
+    },
+    {
+     "w": "azul,",
+     "t0": 2.893,
+     "t1": 3.107
+    },
+    {
+     "w": "corta.",
+     "t0": 3.107,
+     "t1": 3.696
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S018/voz/s05.wav",
+   "dur": 3.1,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al chocar con el aire la luz azul rebota mucho mas que las otras"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "chocar",
+     "t0": 0.196,
+     "t1": 0.464
+    },
+    {
+     "w": "con",
+     "t0": 0.464,
+     "t1": 0.625
+    },
+    {
+     "w": "el",
+     "t0": 0.625,
+     "t1": 0.75
+    },
+    {
+     "w": "aire,",
+     "t0": 0.75,
+     "t1": 0.929
+    },
+    {
+     "w": "la",
+     "t0": 1.268,
+     "t1": 1.339
+    },
+    {
+     "w": "luz",
+     "t0": 1.339,
+     "t1": 1.464
+    },
+    {
+     "w": "azul",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "rebota",
+     "t0": 1.714,
+     "t1": 2.107
+    },
+    {
+     "w": "mucho",
+     "t0": 2.107,
+     "t1": 2.321
+    },
+    {
+     "w": "más",
+     "t0": 2.321,
+     "t1": 2.536
+    },
+    {
+     "w": "que",
+     "t0": 2.536,
+     "t1": 2.643
+    },
+    {
+     "w": "las",
+     "t0": 2.643,
+     "t1": 2.768
+    },
+    {
+     "w": "otras.",
+     "t0": 2.768,
+     "t1": 2.982
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S018/voz/s06.wav",
+   "dur": 3.91,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "por eso mires a donde mires te llega luz azul desde todo el cielo"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "eso,",
+     "t0": 0.161,
+     "t1": 0.393
+    },
+    {
+     "w": "mires",
+     "t0": 0.768,
+     "t1": 1.125
+    },
+    {
+     "w": "adonde",
+     "t0": 1.125,
+     "t1": 1.375
+    },
+    {
+     "w": "mires,",
+     "t0": 1.375,
+     "t1": 1.804
+    },
+    {
+     "w": "te",
+     "t0": 1.946,
+     "t1": 2.161
+    },
+    {
+     "w": "llega",
+     "t0": 2.161,
+     "t1": 2.357
+    },
+    {
+     "w": "luz",
+     "t0": 2.357,
+     "t1": 2.554
+    },
+    {
+     "w": "azul",
+     "t0": 2.554,
+     "t1": 2.875
+    },
+    {
+     "w": "desde",
+     "t0": 2.875,
+     "t1": 3.179
+    },
+    {
+     "w": "todo",
+     "t0": 3.179,
+     "t1": 3.482
+    },
+    {
+     "w": "el",
+     "t0": 3.482,
+     "t1": 3.661
+    },
+    {
+     "w": "cielo.",
+     "t0": 3.661,
+     "t1": 3.804
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S018/voz/s07.wav",
+   "dur": 2.57,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "se llama dispersion de rayleigh por el fisico lord rayleigh"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "llama",
+     "t0": 0.107,
+     "t1": 0.25
+    },
+    {
+     "w": "dispersión",
+     "t0": 0.25,
+     "t1": 0.714
+    },
+    {
+     "w": "de",
+     "t0": 0.714,
+     "t1": 0.804
+    },
+    {
+     "w": "Rayleigh,",
+     "t0": 0.804,
+     "t1": 1.125
+    },
+    {
+     "w": "por",
+     "t0": 1.125,
+     "t1": 1.375
+    },
+    {
+     "w": "el",
+     "t0": 1.375,
+     "t1": 1.482
+    },
+    {
+     "w": "físico",
+     "t0": 1.482,
+     "t1": 1.804
+    },
+    {
+     "w": "Lord",
+     "t0": 1.804,
+     "t1": 2.036
+    },
+    {
+     "w": "Rayleigh.",
+     "t0": 2.036,
+     "t1": 2.464
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S018/voz/s08.wav",
+   "dur": 3.37,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero el violeta es aun mas corto por que el cielo no es violeta"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "el",
+     "t0": 0.214,
+     "t1": 0.321
+    },
+    {
+     "w": "violeta",
+     "t0": 0.321,
+     "t1": 0.696
+    },
+    {
+     "w": "es",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "aún",
+     "t0": 0.804,
+     "t1": 0.946
+    },
+    {
+     "w": "más",
+     "t0": 0.946,
+     "t1": 1.143
+    },
+    {
+     "w": "corto.",
+     "t0": 1.143,
+     "t1": 1.893
+    },
+    {
+     "w": "¿Por",
+     "t0": 1.929,
+     "t1": 2.161
+    },
+    {
+     "w": "qué",
+     "t0": 2.161,
+     "t1": 2.321
+    },
+    {
+     "w": "el",
+     "t0": 2.321,
+     "t1": 2.446
+    },
+    {
+     "w": "cielo",
+     "t0": 2.446,
+     "t1": 2.661
+    },
+    {
+     "w": "no",
+     "t0": 2.661,
+     "t1": 2.804
+    },
+    {
+     "w": "es",
+     "t0": 2.804,
+     "t1": 2.893
+    },
+    {
+     "w": "violeta?",
+     "t0": 2.893,
+     "t1": 3.25
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S018/voz/s09.wav",
+   "dur": 3.49,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "el sol manda menos violeta parte se absorbe arriba y tu ojo prefiera azul"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "Sol",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "manda",
+     "t0": 0.375,
+     "t1": 0.679
+    },
+    {
+     "w": "menos",
+     "t0": 0.679,
+     "t1": 0.786
+    },
+    {
+     "w": "violeta,",
+     "t0": 0.786,
+     "t1": 1.232
+    },
+    {
+     "w": "parte",
+     "t0": 1.393,
+     "t1": 1.571
+    },
+    {
+     "w": "se",
+     "t0": 1.571,
+     "t1": 1.732
+    },
+    {
+     "w": "absorbe",
+     "t0": 1.732,
+     "t1": 2.071
+    },
+    {
+     "w": "arriba",
+     "t0": 2.071,
+     "t1": 2.304
+    },
+    {
+     "w": "y",
+     "t0": 2.304,
+     "t1": 2.607
+    },
+    {
+     "w": "tu",
+     "t0": 2.607,
+     "t1": 2.714
+    },
+    {
+     "w": "ojo",
+     "t0": 2.714,
+     "t1": 2.857
+    },
+    {
+     "w": "prefiere",
+     "t0": 2.857,
+     "t1": 3.214
+    },
+    {
+     "w": "azul.",
+     "t0": 3.214,
+     "t1": 3.393
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S018/voz/s10.wav",
+   "dur": 3.43,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "al atarbecer la luz cruza mucho mas aire antes de llegar a tus ojos"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "atardecer,",
+     "t0": 0.214,
+     "t1": 1.0
+    },
+    {
+     "w": "la",
+     "t0": 1.0,
+     "t1": 1.054
+    },
+    {
+     "w": "luz",
+     "t0": 1.054,
+     "t1": 1.214
+    },
+    {
+     "w": "cruza",
+     "t0": 1.214,
+     "t1": 1.554
+    },
+    {
+     "w": "mucho",
+     "t0": 1.554,
+     "t1": 1.804
+    },
+    {
+     "w": "más",
+     "t0": 1.804,
+     "t1": 2.0
+    },
+    {
+     "w": "aire",
+     "t0": 2.0,
+     "t1": 2.25
+    },
+    {
+     "w": "antes",
+     "t0": 2.25,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.679
+    },
+    {
+     "w": "llegar",
+     "t0": 2.679,
+     "t1": 2.857
+    },
+    {
+     "w": "a",
+     "t0": 2.857,
+     "t1": 2.982
+    },
+    {
+     "w": "tus",
+     "t0": 2.982,
+     "t1": 3.107
+    },
+    {
+     "w": "ojos.",
+     "t0": 3.107,
+     "t1": 3.304
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S018/voz/s11.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el azul se pierde en el camino lo que llega es rojo y naranja"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "azul",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "se",
+     "t0": 0.375,
+     "t1": 0.518
+    },
+    {
+     "w": "pierde",
+     "t0": 0.518,
+     "t1": 0.821
+    },
+    {
+     "w": "en",
+     "t0": 0.821,
+     "t1": 0.893
+    },
+    {
+     "w": "el",
+     "t0": 0.893,
+     "t1": 0.964
+    },
+    {
+     "w": "camino.",
+     "t0": 0.964,
+     "t1": 1.286
+    },
+    {
+     "w": "Lo",
+     "t0": 1.661,
+     "t1": 1.768
+    },
+    {
+     "w": "que",
+     "t0": 1.768,
+     "t1": 1.857
+    },
+    {
+     "w": "llega",
+     "t0": 1.857,
+     "t1": 2.018
+    },
+    {
+     "w": "es",
+     "t0": 2.018,
+     "t1": 2.196
+    },
+    {
+     "w": "rojo",
+     "t0": 2.196,
+     "t1": 2.446
+    },
+    {
+     "w": "y",
+     "t0": 2.446,
+     "t1": 2.554
+    },
+    {
+     "w": "naranja.",
+     "t0": 2.554,
+     "t1": 2.875
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S018/voz/s12.wav",
+   "dur": 4.13,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "en marte es al reves en dos mil quince curiositi fotografio su atardecer"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "Marte",
+     "t0": 0.214,
+     "t1": 0.571
+    },
+    {
+     "w": "es",
+     "t0": 0.571,
+     "t1": 0.696
+    },
+    {
+     "w": "al",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "revés.",
+     "t0": 0.804,
+     "t1": 1.179
+    },
+    {
+     "w": "En",
+     "t0": 1.357,
+     "t1": 1.446
+    },
+    {
+     "w": "dos",
+     "t0": 1.446,
+     "t1": 1.619
+    },
+    {
+     "w": "mil",
+     "t0": 1.619,
+     "t1": 1.792
+    },
+    {
+     "w": "quince,",
+     "t0": 1.792,
+     "t1": 1.964
+    },
+    {
+     "w": "Curiosity",
+     "t0": 1.964,
+     "t1": 2.964
+    },
+    {
+     "w": "fotografió",
+     "t0": 2.964,
+     "t1": 3.446
+    },
+    {
+     "w": "su",
+     "t0": 3.446,
+     "t1": 3.554
+    },
+    {
+     "w": "atardecer.",
+     "t0": 3.554,
+     "t1": 4.018
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S018/voz/s13.wav",
+   "dur": 3.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.966,
+    "tomas": 1,
+    "oido": "su polvo es tan fino que le deja pasar mejor el azul alrededor del sol"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "polvo",
+     "t0": 0.196,
+     "t1": 0.518
+    },
+    {
+     "w": "es",
+     "t0": 0.518,
+     "t1": 0.679
+    },
+    {
+     "w": "tan",
+     "t0": 0.679,
+     "t1": 0.804
+    },
+    {
+     "w": "fino",
+     "t0": 0.804,
+     "t1": 1.036
+    },
+    {
+     "w": "que",
+     "t0": 1.036,
+     "t1": 1.232
+    },
+    {
+     "w": "deja",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "pasar",
+     "t0": 1.411,
+     "t1": 1.625
+    },
+    {
+     "w": "mejor",
+     "t0": 1.625,
+     "t1": 1.946
+    },
+    {
+     "w": "el",
+     "t0": 1.946,
+     "t1": 2.089
+    },
+    {
+     "w": "azul,",
+     "t0": 2.089,
+     "t1": 2.339
+    },
+    {
+     "w": "alrededor",
+     "t0": 2.339,
+     "t1": 2.768
+    },
+    {
+     "w": "del",
+     "t0": 2.768,
+     "t1": 3.161
+    },
+    {
+     "w": "Sol.",
+     "t0": 3.161,
+     "t1": 3.375
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "file": "media/S018/voz/s14.wav",
+   "dur": 3.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 4,
+    "oido": "asi que si algun dia ves una tardecer azul ya sabes estas en marte"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "que",
+     "t0": 0.268,
+     "t1": 0.411
+    },
+    {
+     "w": "si",
+     "t0": 0.411,
+     "t1": 0.5
+    },
+    {
+     "w": "algún",
+     "t0": 0.5,
+     "t1": 0.696
+    },
+    {
+     "w": "día",
+     "t0": 0.696,
+     "t1": 0.929
+    },
+    {
+     "w": "ves",
+     "t0": 0.929,
+     "t1": 1.089
+    },
+    {
+     "w": "un",
+     "t0": 1.089,
+     "t1": 1.357
+    },
+    {
+     "w": "atardecer",
+     "t0": 1.357,
+     "t1": 1.625
+    },
+    {
+     "w": "azul,",
+     "t0": 1.625,
+     "t1": 1.911
+    },
+    {
+     "w": "ya",
+     "t0": 2.196,
+     "t1": 2.25
+    },
+    {
+     "w": "sabes:",
+     "t0": 2.25,
+     "t1": 2.554
+    },
+    {
+     "w": "estás",
+     "t0": 2.75,
+     "t1": 2.893
+    },
+    {
+     "w": "en",
+     "t0": 2.893,
+     "t1": 3.054
+    },
+    {
+     "w": "Marte.",
+     "t0": 3.054,
+     "t1": 3.357
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s14"
+ ],
+ "finished": "2026-12-09T11:19:06+0000",
+ "seconds": 1035
+}

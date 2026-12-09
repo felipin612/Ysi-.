@@ -4,9 +4,33 @@
   "S018",
   "S019"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-09T08:40:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del viernes 11/12: S018 (I045 cielo azul y atardecer azul en Marte, cat. D, serie datos, tema noche, sin remisión al largo, R15; 12:30 YT+IG / 13:00 TikTok) y S019 (tráiler de L005 'vivir 500 años': tiburón de Groenlandia, cat. A, tema flat, largo_relacionado L005, sale 19:30 después del estreno de las 18:00; TikTok 21:00). Ganchos: contradicción (S018) y dato imposible (S019). Voz Nahuel. Gancho con fondo3d. Ilustraciones automáticas + stickers a mano. Sin whoosh."
+ "nota": "Cortos del viernes 11/12: S018 (I045 cielo azul y atardecer azul en Marte, cat. D, serie datos, tema noche, sin remisión al largo, R15; 12:30 YT+IG / 13:00 TikTok) y S019 (tráiler de L005 'vivir 500 años': tiburón de Groenlandia, cat. A, tema flat, largo_relacionado L005, sale 19:30 después del estreno de las 18:00; TikTok 21:00). Ganchos: contradicción (S018) y dato imposible (S019). Voz Nahuel. Gancho con fondo3d. Ilustraciones automáticas + stickers a mano. Sin whoosh.",
+ "inicio": "2026-12-09T08:00:49-03:00",
+ "resultados": {
+  "S018": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S018.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S018_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S018/S018.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S018/S018_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S018/S018_portada.jpg",
+   "duracion": 55.49,
+   "formato": "9:16",
+   "segundos": 1512
+  },
+  "S019": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S019.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S019_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S019/S019.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S019/S019_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S019/S019_portada.jpg",
+   "duracion": 45.16,
+   "formato": "9:16",
+   "segundos": 970
+  }
+ },
+ "fin": "2026-12-09T08:42:12-03:00"
 }

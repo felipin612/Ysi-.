@@ -1,0 +1,102 @@
+{
+ "pieza": "S019",
+ "variante_elegida": "sin_limite",
+ "dnsmos_antes": {
+  "SIG": 3.325,
+  "BAK": 4.051,
+  "OVRL": 3.096,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.359,
+   "BAK": 4.112,
+   "OVRL": 3.145,
+   "tramos": 5
+  },
+  "limite_30dB": {
+   "SIG": 3.359,
+   "BAK": 4.084,
+   "OVRL": 3.132,
+   "tramos": 5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.368,
+  "BAK": 4.114,
+  "OVRL": 3.155,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.1,
+  "despues": -2.8,
+  "reduccion_db": 1.7,
+  "cuadros": 117
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.84,
+   "300-1000Hz": 43.17,
+   "1000-3000Hz": 33.99,
+   "3000-6000Hz": 23.95,
+   "6000-10000Hz": 12.81,
+   "10000-16000Hz": 1.93
+  },
+  "despues": {
+   "80-300Hz": 37.61,
+   "300-1000Hz": 42.93,
+   "1000-3000Hz": 33.72,
+   "3000-6000Hz": 23.67,
+   "6000-10000Hz": 12.36,
+   "10000-16000Hz": -1.71
+  },
+  "cambio_db": {
+   "80-300Hz": -0.23,
+   "300-1000Hz": -0.24,
+   "1000-3000Hz": -0.27,
+   "3000-6000Hz": -0.28,
+   "6000-10000Hz": -0.45,
+   "10000-16000Hz": -3.64
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -29.3,
+  "correlacion_con_espectro_de_voz": 0.984
+ },
+ "whisper": {
+  "palabras_antes": 134,
+  "palabras_despues": 136,
+  "diferencia": 0.0222,
+  "antes": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos midieron el carbono del centro del cristalino. Así fecharon a 28 hembras y la más grande dio un resultado increíble. Medías 5 metros, su edad entre 272 y 512 años. Lo más p",
+  "despues": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero, ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos, midieron el carbono del centro del cristalino. Así, fecharon a 28 hembras. Y la más grande dio un resultado increíble. Me diría 5 metros, su edad, entre 272 y 512 años. L"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.1,
+  "final_tp": -2.4
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 10,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.29,
+  "duracion_despues": 45.29,
+  "cuadros_antes": 1358,
+  "cuadros_despues": 1358,
+  "aac_kbps_antes": 111,
+  "aac_kbps_despues": 168,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "el soplido bajó solo 1.7 dB"
+}

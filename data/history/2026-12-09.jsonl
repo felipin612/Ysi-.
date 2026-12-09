@@ -3,6 +3,25 @@
 {"t": "2026-12-09T07:49:58-03:00", "trabajador": "verificador", "accion": "set", "datos": ["trabajando", "Verificando S018, S019 y L007", "10"]}
 {"t": "2026-12-09T07:49:58-03:00", "trabajador": "guionista", "accion": "set", "datos": ["trabajando", "Guiones S018, S019 y L007", "5"]}
 {"t": "2026-12-09T07:58:15-03:00", "trabajador": "guionista", "accion": "set", "datos": ["trabajando", "S018 y S019 listos (P019); escribiendo L007 (IA y trabajos, 16/12)", "40"]}
-{"t": "2026-12-09T08:01:47-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S018 (cielo azul), S019 (tráiler L005) y L007 (IA y trabajos, 114 escenas)", "100"]}
-{"t": "2026-12-09T08:01:47-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S018, S019 y L007 verificados con fuentes abiertas (13 fuentes en L007; VIMS/PubMed no cargaron: S019 con NatGeo, SciAm y PBS)", "100"]}
-{"t": "2026-12-09T08:01:47-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: S018 noche, S019 flat, L007 flat (L006 fue noche); 3D: 10 en L007, gancho en cortos; stickers a mano en escenas clave", "100"]}
+{"t": "2026-12-09T08:00:49-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S018", "10"]}
+{"t": "2026-12-09T08:19:08-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S018"]}
+{"t": "2026-12-09T08:20:23-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S018: 1 escenas 3D con Blender (5s)"]}
+{"t": "2026-12-09T08:20:23-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S018 (55s)", "40"]}
+{"t": "2026-12-09T08:23:00-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S018"]}
+{"t": "2026-12-09T08:23:00-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S018", "50"]}
+{"t": "2026-12-09T08:23:39-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S018 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-09T08:24:48-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S018: no aplicada"]}
+{"t": "2026-12-09T08:24:53-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S018 (primer cuadro del video)"]}
+{"t": "2026-12-09T08:24:53-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S018", "50"]}
+{"t": "2026-12-09T08:25:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S018: GATE PASS"]}
+{"t": "2026-12-09T08:26:01-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S019", "10"]}
+{"t": "2026-12-09T08:37:25-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S019"]}
+{"t": "2026-12-09T08:38:31-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S019: 1 escenas 3D con Blender (4s)"]}
+{"t": "2026-12-09T08:38:31-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S019 (45s)", "40"]}
+{"t": "2026-12-09T08:40:27-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S019"]}
+{"t": "2026-12-09T08:40:27-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S019", "50"]}
+{"t": "2026-12-09T08:41:01-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S019 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-09T08:41:45-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S019: no aplicada"]}
+{"t": "2026-12-09T08:41:50-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S019 (primer cuadro del video)"]}
+{"t": "2026-12-09T08:41:50-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S019", "50"]}
+{"t": "2026-12-09T08:42:00-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S019: GATE PASS"]}
