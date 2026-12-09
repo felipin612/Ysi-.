@@ -34,3 +34,8 @@
 {"t": "2026-12-09T13:07:22-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L007 (742s)", "40"]}
 {"t": "2026-12-09T13:41:40-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L007"]}
 {"t": "2026-12-09T13:41:40-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L007", "50"]}
+{"t": "2026-12-09T15:24:57-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 09/12 tarde: P020/L007 cortado a las 5 h → voz reanudable + pausa con continuación automática; P020 reenviado (intento 2); Buffer sin errores", "100"]}
+{"t": "2026-12-09T15:24:57-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S012 y S014 publicados (IDs cargados); enlace a L003 en S007 y S012; L004 hoy 18:00", "100"]}
+{"t": "2026-12-09T15:24:57-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S012 y S014 publicados; S015 hoy 21:00", "100"]}
+{"t": "2026-12-09T15:24:57-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S012 y S014 publicados; S015 hoy 19:30", "100"]}
+{"t": "2026-12-09T15:24:57-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control S018/S019 (versión rehecha) revisadas: OK", "100"]}

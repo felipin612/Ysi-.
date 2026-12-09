@@ -4,7 +4,7 @@
  "post_id": "6b16f8b0fe1b18a6f1a67c5d",
  "programado": "2026-12-09T13:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-07T15:19:53-03:00",
  "sha256": "f9f6ad0c5e5ae13b50c6cfab68d2389def105383b1fc07672d730a038388b777",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I046",
  "titulo": "El pulpo tiene tres corazones (y uno se detiene al nadar)",
  "duracion": 35.85,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "publicado_en": "2026-12-09T13:05:58-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-09T13:05:58-03:00"
 }

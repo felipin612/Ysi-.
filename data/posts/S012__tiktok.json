@@ -4,7 +4,7 @@
  "post_id": "6b1546486f7991d6c53cf6e0",
  "programado": "2026-12-08T21:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-06T14:06:24-03:00",
  "sha256": "337d342c4c267e30fcba8c33a078facb35a7669ba181b17234f51e2363a58ac4",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I005",
  "titulo": "El animal que duerme con medio cerebro despierto",
  "duracion": 36.7,
- "largo_relacionado": "L003"
+ "largo_relacionado": "L003",
+ "cambios": [
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "publicado_en": "2026-12-08T21:05:03-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-08T21:05:03-03:00"
 }

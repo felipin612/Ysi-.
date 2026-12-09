@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1546461835e1e9e942ee88",
  "programado": "2026-12-08T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/9_1v1dILZ_I",
+ "estado": "publicado",
  "registrado": "2026-12-06T14:06:24-03:00",
  "sha256": "337d342c4c267e30fcba8c33a078facb35a7669ba181b17234f51e2363a58ac4",
  "formato": "9:16",
@@ -13,5 +13,30 @@
  "idea": "I005",
  "titulo": "El animal que duerme con medio cerebro despierto",
  "duracion": 36.7,
- "largo_relacionado": "L003"
+ "largo_relacionado": "L003",
+ "cambios": [
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-09T15:22:54-03:00",
+   "publicado_en": "2026-12-08T19:31:15-03:00"
+  },
+  {
+   "t": "2026-12-09T15:24:49-03:00",
+   "video_id": "9_1v1dILZ_I"
+  },
+  {
+   "t": "2026-12-09T15:24:49-03:00",
+   "url": "https://www.youtube.com/shorts/9_1v1dILZ_I"
+  },
+  {
+   "t": "2026-12-09T15:24:49-03:00",
+   "enlace_largo": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE"
+  }
+ ],
+ "publicado_en": "2026-12-08T19:31:15-03:00",
+ "video_id": "9_1v1dILZ_I",
+ "enlace_largo": "https://www.youtube.com/watch?v=WZ3_Cw7ztqE"
 }
