@@ -1,0 +1,134 @@
+{
+ "pieza": "L005",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.335,
+  "BAK": 4.008,
+  "OVRL": 3.081,
+  "tramos": 69
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.403,
+   "BAK": 4.109,
+   "OVRL": 3.186,
+   "tramos": 69,
+   "soplido_reduccion_db": 2.1
+  },
+  "limite_30dB": {
+   "SIG": 3.403,
+   "BAK": 4.098,
+   "OVRL": 3.182,
+   "tramos": 69,
+   "soplido_reduccion_db": 2.1
+  },
+  "doble_pasada": {
+   "SIG": 3.417,
+   "BAK": 4.121,
+   "OVRL": 3.204,
+   "tramos": 69,
+   "soplido_reduccion_db": 2.6
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.398,
+   "BAK": 4.121,
+   "OVRL": 3.187,
+   "tramos": 69,
+   "soplido_reduccion_db": 5.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.409,
+   "BAK": 4.132,
+   "OVRL": 3.201,
+   "tramos": 69,
+   "soplido_reduccion_db": 5.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.408,
+   "BAK": 4.134,
+   "OVRL": 3.201,
+   "tramos": 69,
+   "soplido_reduccion_db": 6.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.409,
+  "BAK": 4.135,
+  "OVRL": 3.202,
+  "tramos": 69
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.0,
+  "despues": -9.0,
+  "reduccion_db": 6.0,
+  "cuadros": 2110
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.14,
+   "300-1000Hz": 42.93,
+   "1000-3000Hz": 34.14,
+   "3000-6000Hz": 24.39,
+   "6000-10000Hz": 13.91,
+   "10000-16000Hz": 1.82
+  },
+  "despues": {
+   "80-300Hz": 37.72,
+   "300-1000Hz": 42.43,
+   "1000-3000Hz": 33.58,
+   "3000-6000Hz": 23.75,
+   "6000-10000Hz": 13.08,
+   "10000-16000Hz": -3.38
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.64,
+   "6000-10000Hz": -0.83,
+   "10000-16000Hz": -5.2
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.992
+ },
+ "whisper": {
+  "palabras_antes": 2074,
+  "palabras_despues": 2075,
+  "diferencia": 0.02,
+  "antes": "Hay un tiburón que podría tener unos 400 años y si tu vivieras 500, imagina cumplir 100 años y estar recién empezando, tener por delante otros 4 siglos de vida con el cuerpo de un joven. Suena perfecto, pero que le pasaría tu dinero, a tu cerebro, a tu familia y al mundo entero. Hoy lo pensamos en serio, y si pudieras vivir 500 años y al final te cuento que animal, según la ciencia, no envejece co",
+  "despues": "Hay un tiburón que podría tener unos 400 años, y si tú vivieras 500, imagina cumplir 100 años y estar recién empezando, tener por delante otros 4 siglos de vida con el cuerpo de un joven. Suena perfecto, pero que le pasaría tu dinero, a tu cerebro, a tu familia y al mundo entero. Hoy lo pensamos en serio, y si pudieras vivir 500 años, y al final te cuento que animal, según la ciencia, no envejece "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.2,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 110,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 106,
+  "deriva_max_ms": 200.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 688.192,
+  "duracion_despues": 688.192,
+  "cuadros_antes": 20645,
+  "cuadros_despues": 20645,
+  "aac_kbps_antes": 117,
+  "aac_kbps_despues": 108,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null,
+ "version": "v4",
+ "archivo": "publicar/L005_v4.mp4"
+}

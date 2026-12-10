@@ -23,5 +23,9 @@
    "segundos": 15041
   }
  },
- "fin": "2026-12-09T19:35:51-03:00"
+ "fin": "2026-12-09T19:35:51-03:00",
+ "audio_limpio_v4": {
+  "L007": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L007_v4.mp4",
+  "nota": "Correo de Felipe 09/12: al programar L007 en Buffer usar ESTE archivo (audio limpio, medidas OK en data/qc/L007_audio_v4.json), no L007.mp4."
+ }
 }

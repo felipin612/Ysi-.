@@ -1,0 +1,134 @@
+{
+ "pieza": "L007",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.328,
+  "BAK": 4.028,
+  "OVRL": 3.086,
+  "tramos": 74
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.403,
+   "BAK": 4.125,
+   "OVRL": 3.193,
+   "tramos": 74,
+   "soplido_reduccion_db": 1.6
+  },
+  "limite_30dB": {
+   "SIG": 3.403,
+   "BAK": 4.11,
+   "OVRL": 3.186,
+   "tramos": 74,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.419,
+   "BAK": 4.135,
+   "OVRL": 3.211,
+   "tramos": 74,
+   "soplido_reduccion_db": 2.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.401,
+   "BAK": 4.132,
+   "OVRL": 3.194,
+   "tramos": 74,
+   "soplido_reduccion_db": 4.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.417,
+   "BAK": 4.143,
+   "OVRL": 3.212,
+   "tramos": 74,
+   "soplido_reduccion_db": 4.6
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.415,
+   "BAK": 4.143,
+   "OVRL": 3.211,
+   "tramos": 74,
+   "soplido_reduccion_db": 5.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.413,
+  "BAK": 4.143,
+  "OVRL": 3.209,
+  "tramos": 74
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.8,
+  "despues": -7.3,
+  "reduccion_db": 4.5,
+  "cuadros": 2459
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.85,
+   "300-1000Hz": 43.07,
+   "1000-3000Hz": 34.17,
+   "3000-6000Hz": 23.86,
+   "6000-10000Hz": 13.41,
+   "10000-16000Hz": 1.73
+  },
+  "despues": {
+   "80-300Hz": 37.43,
+   "300-1000Hz": 42.57,
+   "1000-3000Hz": 33.62,
+   "3000-6000Hz": 23.24,
+   "6000-10000Hz": 12.57,
+   "10000-16000Hz": -2.65
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.62,
+   "6000-10000Hz": -0.84,
+   "10000-16000Hz": -4.38
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.7,
+  "correlacion_con_espectro_de_voz": 0.982
+ },
+ "whisper": {
+  "palabras_antes": 2318,
+  "palabras_despues": 2317,
+  "diferencia": 0.0222,
+  "antes": "La IA ya alcanza uno de cada cuatro trabajos, y si fueran todos, imagina un lunes cualquiera. Llegas al trabajo y una inteligencia artificial, ya hizo todo lo que ibas a hacer en la semana. Y no solo en tu trabajo, en el de tu jefe, el de tu médico, el del chofer del autobús. ¿Qué haces con tus lunes? Hoy lo pensamos en serio, con datos. ¿Y si la inteligencia artificial hiciera todos los trabajos?",
+  "despues": "La IA ya alcanza uno de cada cuatro trabajos, y si fueran todos, imagina un lunes cualquiera, llegas al trabajo y una inteligencia artificial, ya hizo todo lo que ibas a hacer en la semana. Y no solo en tu trabajo, en el de tu jefe, el de tu médico, el del chofer del autobús, ¿qué haces con tu lunes? Hoy lo pensamos en serio, con datos. ¿Y si la inteligencia artificial hiciera todos los trabajos? "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.9,
+  "final_lufs": -15.0,
+  "final_tp": -1.9
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 114,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 104,
+  "deriva_max_ms": 34.2,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 742.869,
+  "duracion_despues": 742.869,
+  "cuadros_antes": 22285,
+  "cuadros_despues": 22285,
+  "aac_kbps_antes": 117,
+  "aac_kbps_despues": 109,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null,
+ "version": "v4",
+ "archivo": "publicar/L007_v4.mp4"
+}

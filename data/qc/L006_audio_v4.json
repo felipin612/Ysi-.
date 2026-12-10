@@ -1,0 +1,134 @@
+{
+ "pieza": "L006",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.31,
+  "BAK": 3.984,
+  "OVRL": 3.045,
+  "tramos": 66
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.385,
+   "BAK": 4.106,
+   "OVRL": 3.167,
+   "tramos": 66,
+   "soplido_reduccion_db": 1.9
+  },
+  "limite_30dB": {
+   "SIG": 3.385,
+   "BAK": 4.094,
+   "OVRL": 3.162,
+   "tramos": 66,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.402,
+   "BAK": 4.121,
+   "OVRL": 3.189,
+   "tramos": 66,
+   "soplido_reduccion_db": 2.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.373,
+   "BAK": 4.118,
+   "OVRL": 3.162,
+   "tramos": 66,
+   "soplido_reduccion_db": 4.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.39,
+   "BAK": 4.131,
+   "OVRL": 3.182,
+   "tramos": 66,
+   "soplido_reduccion_db": 5.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.388,
+   "BAK": 4.132,
+   "OVRL": 3.181,
+   "tramos": 66,
+   "soplido_reduccion_db": 6.0
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.388,
+  "BAK": 4.132,
+  "OVRL": 3.181,
+  "tramos": 66
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.7,
+  "despues": -8.8,
+  "reduccion_db": 5.1,
+  "cuadros": 2031
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.91,
+   "300-1000Hz": 43.08,
+   "1000-3000Hz": 34.16,
+   "3000-6000Hz": 24.0,
+   "6000-10000Hz": 13.96,
+   "10000-16000Hz": 1.78
+  },
+  "despues": {
+   "80-300Hz": 37.48,
+   "300-1000Hz": 42.59,
+   "1000-3000Hz": 33.61,
+   "3000-6000Hz": 23.41,
+   "6000-10000Hz": 13.3,
+   "10000-16000Hz": -2.34
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -0.66,
+   "10000-16000Hz": -4.12
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.991
+ },
+ "whisper": {
+  "palabras_antes": 2081,
+  "palabras_despues": 2072,
+  "diferencia": 0.0248,
+  "antes": "Una máquina ya capta la idea de lo que piensas, y si tú pudieras, imagina despertarte mañana y escuchar, como una radio, lo que piensa cada persona que tiene cerca. Tu jefe, tu pareja, el vecino del ascensor. Durante 24 horas ningún secreto a salvo, suena superpoder, hoy lo pensamos en serio, y si pudieras leer las mentes durante un día, y al final te cuento por qué, después de ese día, quizás que",
+  "despues": "Una máquina ya capta la idea de lo que piensas, y si tú pudieras, imagina despertarte mañana y escuchar, como una radio, lo que piensa cada persona que tiene cerca. Tu jefe, tu pareja, el vecino del ascensor, durante 24 horas ningún secreto a salvo, suena superpoder. Hoy lo pensamos en serio, y si pudieras leer las mentes durante un día, y al final te cuento por qué, después de ese día, quizás que"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.1,
+  "final_lufs": -15.0,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 114,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 112,
+  "deriva_max_ms": 100.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 658.922,
+  "duracion_despues": 658.922,
+  "cuadros_antes": 19767,
+  "cuadros_despues": 19767,
+  "aac_kbps_antes": 116,
+  "aac_kbps_despues": 106,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null,
+ "version": "v4",
+ "archivo": "publicar/L006_v4.mp4"
+}
