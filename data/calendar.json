@@ -484,6 +484,28 @@
     "tiktok"
    ],
    "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) o tráiler del largo del día (después de las 18:00, mismo tema)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ]
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás."

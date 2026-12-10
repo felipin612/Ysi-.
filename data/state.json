@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-10T07:59:33-03:00",
+ "actualizado": "2026-12-10T08:00:14-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 10/12: estado, Buffer, tendencias, cortos 12-13/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-10T07:49:52-03:00",
+   "estado": "completado",
+   "tarea": "10/12: P021 (S020-S023, cortos 12-13/12) en producción; t004 + 5 ideas; L007 programado 16/12 con _v4; S015 YouTube por Windsor (16:00); S019 YT pasa a Windsor el 11/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-10T08:00:14-03:00",
    "errores": [],
    "pendientes": []
   },
