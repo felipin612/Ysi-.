@@ -1,0 +1,134 @@
+{
+ "pieza": "S017",
+ "variante_elegida": "doble_pasada",
+ "dnsmos_antes": {
+  "SIG": 3.256,
+  "BAK": 3.943,
+  "OVRL": 2.984,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.262,
+   "BAK": 4.062,
+   "OVRL": 3.041,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.9
+  },
+  "limite_30dB": {
+   "SIG": 3.267,
+   "BAK": 4.055,
+   "OVRL": 3.042,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.8
+  },
+  "doble_pasada": {
+   "SIG": 3.301,
+   "BAK": 4.106,
+   "OVRL": 3.093,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.26,
+   "BAK": 4.082,
+   "OVRL": 3.049,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.292,
+   "BAK": 4.115,
+   "OVRL": 3.088,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.292,
+   "BAK": 4.116,
+   "OVRL": 3.088,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.308,
+  "BAK": 4.109,
+  "OVRL": 3.1,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.3,
+  "despues": -5.8,
+  "reduccion_db": 3.5,
+  "cuadros": 136
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.45,
+   "300-1000Hz": 43.39,
+   "1000-3000Hz": 34.23,
+   "3000-6000Hz": 24.5,
+   "6000-10000Hz": 13.66,
+   "10000-16000Hz": 2.69
+  },
+  "despues": {
+   "80-300Hz": 38.02,
+   "300-1000Hz": 42.9,
+   "1000-3000Hz": 33.75,
+   "3000-6000Hz": 23.98,
+   "6000-10000Hz": 13.02,
+   "10000-16000Hz": -0.41
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.48,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -0.64,
+   "10000-16000Hz": -3.1
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.9,
+  "correlacion_con_espectro_de_voz": 0.985
+ },
+ "whisper": {
+  "palabras_antes": 142,
+  "palabras_despues": 142,
+  "diferencia": 0.0,
+  "antes": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final. En un experimento, el 30% bostezó solo por leer sobre el tema. Un bostezo dura en promelio, unos 6 segundos, y empieza antes de nacer. Desde la semana 12 de embarazo, aproximó. Bostezamos por falta de oxígeno. Eso se creyó durante mucho tiempo. Pero respirar oxígeno puro no fenó los bostezos. Lo demostró Robert Provine. ",
+  "despues": "Leer sobre bostezos te puede hacer bostezar. Intenta aguantar hasta el final. En un experimento, el 30% bostezó solo por leer sobre el tema. Un bostezo dura en promelio, unos 6 segundos y empieza antes de nacer. Desde la semana 12 de embarazo, aproximó. Bostezamos por falta de oxígeno. Eso se creyó durante mucho tiempo. Pero respirar oxígeno puro no fenó los bostezos. Lo demostró Robert Provine. U"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.6,
+  "final_lufs": -14.9,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 13,
+  "deriva_max_ms": 32.5,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 50.09,
+  "duracion_despues": 50.09,
+  "cuadros_antes": 1502,
+  "cuadros_despues": 1502,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": false,
+ "motivo_rechazo": "no cumple",
+ "version": "v4",
+ "archivo": "publicar/S017_v4.mp4"
+}
