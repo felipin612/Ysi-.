@@ -233,13 +233,20 @@ def cmd_contexto(tarea, n=8, path=None):
     for e in reglas:
         print(fmt(e))
     vistos = {e["id"] for e in reglas}
-    rel = [e for e in cmd_buscar(tarea, n=n * 2, path=path, salida=False) if e["id"] not in vistos and e["tipo"] != "error"][:n]
+    propios = [e for e in ult.values() if activa(e) and e["proyecto"] in projs[:2] and e["tipo"] in ("decision", "conocimiento", "metodo", "puntual")]
+    hits = [e for e in cmd_buscar(tarea, n=n * 2, path=path, salida=False) if e["tipo"] != "error"]
+    rel = []
+    for e in propios + hits:
+        if e["id"] not in vistos and e not in rel:
+            rel.append(e)
+    rel = rel[:n]
     if rel:
         print("\n## Lo más relacionado (decisiones, conocimientos, métodos)")
         for e in rel:
             print(fmt(e))
-    errs = [e for e in cmd_buscar(tarea, tipo="error", n=4, path=path, salida=False)]
-    errs += [e for e in ult.values() if activa(e) and e["tipo"] == "error" and e["proyecto"] in projs[:2] and e not in errs][:max(0, 3 - len(errs))]
+    errs = [e for e in ult.values() if activa(e) and e["tipo"] == "error" and e["proyecto"] in projs[:2]]
+    errs += [e for e in cmd_buscar(tarea, tipo="error", n=4, path=path, salida=False) if e not in errs]
+    errs = errs[:max(4, len([e for e in errs if e["proyecto"] in projs[:2]]))]
     if errs:
         print("\n## Errores anteriores parecidos (no repetir)")
         for e in errs:
