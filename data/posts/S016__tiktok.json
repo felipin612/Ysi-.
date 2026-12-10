@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b184994d5d2bab5ac5d35d9",
  "programado": "2026-12-10T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7717707220653182228",
+ "estado": "publicado",
  "registrado": "2026-12-08T15:17:38-03:00",
  "sha256": "db94c7ae91b8ad6cdb356f3ce0affdcc57cea93db52614f53b459570c8d97e40",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I040",
  "titulo": "¿De dónde salió el aguinaldo? Nació con un decreto de 1945",
  "duracion": 43.41,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-10T15:16:15-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-10T15:16:15-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7717707220653182228"
+  }
+ ]
 }

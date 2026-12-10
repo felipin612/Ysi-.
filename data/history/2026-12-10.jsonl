@@ -51,3 +51,8 @@
 {"t": "2026-12-10T09:12:45-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S023 (primer cuadro del video)"]}
 {"t": "2026-12-10T09:12:45-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S023", "50"]}
 {"t": "2026-12-10T09:12:54-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S023: GATE PASS"]}
+{"t": "2026-12-10T15:18:37-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 10/12 tarde: workflows OK, Buffer OK", "100"]}
+{"t": "2026-12-10T15:18:37-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S020-S023 programados; S016 publicado; enlace L004 en S015", "100"]}
+{"t": "2026-12-10T15:18:37-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S020-S023 programados; S015 y S016 publicados", "100"]}
+{"t": "2026-12-10T15:18:37-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S020-S023 programados; S015 y S016 publicados", "100"]}
+{"t": "2026-12-10T15:18:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control y portadas S020-S023 revisadas: sin textos cortados", "100"]}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:12:54-03:00",
+ "actualizado": "2026-12-10T15:18:37-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S015 a YouTube por Windsor (16:00); L007 programado 16/12 18:00 con L007_v4",
+   "tarea": "S020-S023 programados; S016 publicado; enlace L004 en S015",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T07:52:09-03:00",
+   "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [],
    "pendientes": [
     "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
@@ -101,17 +101,17 @@
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S012 y S014 publicados; S015 hoy 21:00",
+   "tarea": "S020-S023 programados; S015 y S016 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T15:24:57-03:00",
+   "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S012 y S014 publicados; S015 hoy 19:30",
+   "tarea": "S020-S023 programados; S015 y S016 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T15:24:57-03:00",
+   "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -125,17 +125,17 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 09/12 tarde: P020/L007 cortado a las 5 h → voz reanudable + pausa con continuación automática; P020 reenviado (intento 2); Buffer sin errores",
+   "tarea": "Vigilancia 10/12 tarde: workflows OK, Buffer OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T15:24:57-03:00",
+   "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [],
    "pendientes": []
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S023: GATE PASS",
+   "tarea": "Hojas de control y portadas S020-S023 revisadas: sin textos cortados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T09:12:54-03:00",
+   "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
