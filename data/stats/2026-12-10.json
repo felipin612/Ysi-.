@@ -1,0 +1,663 @@
+{
+ "fecha": "2026-12-10",
+ "actualizado": "2026-12-10T22:26:08+00:00",
+ "nota_general": "Consultas a Windsor.ai hechas el 10/12 (ART). Cada plataforma va separada. Lo que Windsor no devolvió se marca como sin dato; no se estima. Cuenta de prueba de Windsor: historial de 30 días.",
+ "youtube": {
+  "fuente": "Windsor.ai, cuenta 133864, consulta 10/12 ~19:30 ART (rango 02/12 a 10/12, por video)",
+  "limite_datos": "Windsor no devolvió filas de YouTube para el 09/12 y 10/12 en esta consulta; el canal diario llega hasta el 08/12 (ver canal_diario).",
+  "canal_diario_02_08": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 112,
+    "minutos_vistos": 9,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 1085,
+    "minutos_vistos": 212,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 127,
+    "minutos_vistos": 57,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 2618,
+    "minutos_vistos": 444,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 2531,
+    "minutos_vistos": 329,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 1341,
+    "minutos_vistos": 272,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 1
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 2330,
+    "minutos_vistos": 495,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   }
+  ],
+  "canal_resumen_02_08": {
+   "vistas": 10144,
+   "minutos_vistos": 1818,
+   "suscriptores_ganados": 12,
+   "suscriptores_perdidos": 1,
+   "neto": 11
+  },
+  "shorts_resumen": {
+   "n": 12,
+   "vistas": 10087,
+   "vistas_comprometidas": 4837,
+   "minutos_vistos": 1724,
+   "suscriptores_ganados": 11,
+   "suscriptores_perdidos": 0,
+   "pct_visto_medio_promedio": 46.3,
+   "pct_visto_medio_min": 33.66,
+   "pct_visto_medio_max": 77.12
+  },
+  "largos_resumen": {
+   "n": 3,
+   "vistas": 57,
+   "minutos_vistos": 77,
+   "suscriptores_ganados": 0,
+   "muestra": "n=3: no se puede concluir"
+  },
+  "videos": [
+   {
+    "id_youtube": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "publicado_utc": "2026-12-02",
+    "formato": "short",
+    "duracion": "0:00:26",
+    "vistas": 215,
+    "vistas_comprometidas": 60,
+    "minutos_vistos": 12,
+    "pct_visto_medio": 40.21,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "publicado_utc": "2026-12-04",
+    "formato": "short",
+    "duracion": "0:00:45",
+    "vistas": 170,
+    "vistas_comprometidas": 45,
+    "minutos_vistos": 13,
+    "pct_visto_medio": 36.25,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0,
+    "likes": 4,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "publicado_utc": "2026-12-03",
+    "formato": "short",
+    "duracion": "0:00:30",
+    "vistas": 120,
+    "vistas_comprometidas": 13,
+    "minutos_vistos": 4,
+    "pct_visto_medio": 37.5,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "publicado_utc": "2026-12-03",
+    "formato": "short",
+    "duracion": "0:00:45",
+    "vistas": 943,
+    "vistas_comprometidas": 430,
+    "minutos_vistos": 223,
+    "pct_visto_medio": 58.8,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0,
+    "likes": 23,
+    "comentarios": 1,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "publicado_utc": "2026-12-05",
+    "formato": "short",
+    "duracion": "0:00:32",
+    "vistas": 1018,
+    "vistas_comprometidas": 525,
+    "minutos_vistos": 249,
+    "pct_visto_medio": 77.12,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0,
+    "likes": 12,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico",
+    "publicado_utc": "2026-12-05",
+    "formato": "short",
+    "duracion": "0:00:33",
+    "vistas": 1397,
+    "vistas_comprometidas": 689,
+    "minutos_vistos": 198,
+    "pct_visto_medio": 42.36,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 10,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "publicado_utc": "2026-12-05",
+    "formato": "short",
+    "duracion": "0:00:30",
+    "vistas": 349,
+    "vistas_comprometidas": 49,
+    "minutos_vistos": 16,
+    "pct_visto_medio": 39.85,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 5,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "publicado_utc": "2026-12-06",
+    "formato": "short",
+    "duracion": "0:00:36",
+    "vistas": 1176,
+    "vistas_comprometidas": 538,
+    "minutos_vistos": 151,
+    "pct_visto_medio": 37.86,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 10,
+    "comentarios": 1,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "publicado_utc": "2026-12-06",
+    "formato": "short",
+    "duracion": "0:00:35",
+    "vistas": 1072,
+    "vistas_comprometidas": 549,
+    "minutos_vistos": 130,
+    "pct_visto_medio": 33.66,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 6,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas",
+    "publicado_utc": "2026-12-07",
+    "formato": "short",
+    "duracion": "0:00:32",
+    "vistas": 1345,
+    "vistas_comprometidas": 767,
+    "minutos_vistos": 247,
+    "pct_visto_medio": 49.26,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0,
+    "likes": 10,
+    "comentarios": 0,
+    "compartidos": 2
+   },
+   {
+    "id_youtube": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "publicado_utc": "2026-12-08",
+    "formato": "short",
+    "duracion": "0:00:37",
+    "vistas": 1214,
+    "vistas_comprometidas": 683,
+    "minutos_vistos": 245,
+    "pct_visto_medio": 46.38,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "DhpYrCVrnnY",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "publicado_utc": "2026-12-08",
+    "formato": "short",
+    "duracion": "0:00:46",
+    "vistas": 1068,
+    "vistas_comprometidas": 489,
+    "minutos_vistos": 236,
+    "pct_visto_medio": 55.78,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 32,
+    "comentarios": 1,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "0A-4RIYacG4",
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "publicado_utc": "2026-12-02",
+    "formato": "largo",
+    "duracion": "0:05:07",
+    "vistas": 9,
+    "vistas_comprometidas": 6,
+    "minutos_vistos": 21,
+    "pct_visto_medio": 75.78,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "PrilYCGpiv0",
+    "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
+    "publicado_utc": "2026-12-04",
+    "formato": "largo",
+    "duracion": "0:05:55",
+    "vistas": 45,
+    "vistas_comprometidas": 26,
+    "minutos_vistos": 48,
+    "pct_visto_medio": 30.54,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "id_youtube": "WZ3_Cw7ztqE",
+    "titulo": "¿Y si dejaras de dormir? Lo que le pasa a tu cerebro día por día",
+    "publicado_utc": "2026-12-07",
+    "formato": "largo",
+    "duracion": "0:11:56",
+    "vistas": 3,
+    "vistas_comprometidas": 3,
+    "minutos_vistos": 8,
+    "pct_visto_medio": 24.83,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0
+   }
+  ],
+  "ctr_miniatura": "no disponible en Windsor"
+ },
+ "tiktok_organic": {
+  "fuente": "Windsor.ai, tiktok_organic (cuenta y.si521), consulta 10/12",
+  "publicaciones": [
+   {
+    "fecha_creacion_utc": "2026-12-02",
+    "titulo": "Un billete de 100 billones… que valía 33 dólares",
+    "vistas": 356,
+    "me_gusta": 16,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 3.77,
+    "tasa_visto_completo": 5.25
+   },
+   {
+    "fecha_creacion_utc": "2026-12-03",
+    "titulo": "Ella no puede sentir miedo",
+    "vistas": 150,
+    "me_gusta": 8,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 7.32,
+    "tasa_visto_completo": 2.99
+   },
+   {
+    "fecha_creacion_utc": "2026-12-04",
+    "titulo": "Sobrevivió a Hiroshima… y tres días después, a Nagasaki",
+    "vistas": 118,
+    "me_gusta": 4,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 6.08,
+    "tasa_visto_completo": 2.25
+   },
+   {
+    "fecha_creacion_utc": "2026-12-04",
+    "titulo": "Alemania 1923: los precios se duplicaban cada 3,7 días",
+    "vistas": 132,
+    "me_gusta": 6,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 4.29,
+    "tasa_visto_completo": 4.32
+   },
+   {
+    "fecha_creacion_utc": "2026-12-05",
+    "titulo": "Nada la asustaba… hasta que respiró esto",
+    "vistas": 417,
+    "me_gusta": 26,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 5.81,
+    "tasa_visto_completo": 3.13
+   },
+   {
+    "fecha_creacion_utc": "2026-12-05",
+    "titulo": "Hungría 1946: los precios se duplicaban cada 15 horas",
+    "vistas": 497,
+    "me_gusta": 14,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 5.12,
+    "tasa_visto_completo": 3.54
+   },
+   {
+    "fecha_creacion_utc": "2026-12-06",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "vistas": 504,
+    "me_gusta": 35,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 9.43,
+    "tasa_visto_completo": 9.02
+   },
+   {
+    "fecha_creacion_utc": "2026-12-06",
+    "titulo": "267 millones de kilos de yerba en un año",
+    "vistas": 578,
+    "me_gusta": 32,
+    "comentarios": 3,
+    "compartidos": 4,
+    "tiempo_medio_visto_s": 8.72,
+    "tasa_visto_completo": 2.86
+   },
+   {
+    "fecha_creacion_utc": "2026-12-06",
+    "titulo": "11 días sin dormir",
+    "vistas": 462,
+    "me_gusta": 11,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 7.13,
+    "tasa_visto_completo": 5.45
+   },
+   {
+    "fecha_creacion_utc": "2026-12-07",
+    "titulo": "Sobrevivió a Hiroshima… y tres días después a Nagasaki",
+    "vistas": 474,
+    "me_gusta": 23,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 8.29,
+    "tasa_visto_completo": 7.26
+   },
+   {
+    "fecha_creacion_utc": "2026-12-08",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "vistas": 330,
+    "me_gusta": 4,
+    "comentarios": 1,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 10.48,
+    "tasa_visto_completo": 11.33
+   },
+   {
+    "fecha_creacion_utc": "2026-12-08",
+    "titulo": "¿Duermes 6 horas?",
+    "vistas": 370,
+    "me_gusta": 24,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 8.24,
+    "tasa_visto_completo": 4.14
+   },
+   {
+    "fecha_creacion_utc": "2026-12-09",
+    "titulo": "El pulpo tiene TRES corazones",
+    "vistas": 102,
+    "me_gusta": 9,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 5.73,
+    "tasa_visto_completo": 4.55
+   },
+   {
+    "fecha_creacion_utc": "2026-12-09",
+    "titulo": "Los delfines duermen con MEDIO cerebro",
+    "vistas": 101,
+    "me_gusta": 10,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 6.12,
+    "tasa_visto_completo": 3.6
+   },
+   {
+    "fecha_creacion_utc": "2026-12-10",
+    "titulo": "El sueldo extra de diciembre nació con un decreto de 1945",
+    "vistas": 307,
+    "me_gusta": 16,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 9.03,
+    "tasa_visto_completo": 8.33
+   },
+   {
+    "fecha_creacion_utc": "2026-12-10",
+    "titulo": "Te contaron que Cortés conquistó a los aztecas con unos cientos de soldados",
+    "vistas": 233,
+    "me_gusta": 12,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 4.5,
+    "tasa_visto_completo": 0.88
+   }
+  ],
+  "resumen": {
+   "n": 16,
+   "vistas": 5131,
+   "me_gusta": 250,
+   "comentarios": 4,
+   "compartidos": 7
+  },
+  "seguidores": {
+   "total_10_12": 2,
+   "nota": "Total de seguidores según Windsor: 1 el 06/12, 2 desde el 08/12. Ganancia neta diaria: sin dato fiable en esta consulta."
+  },
+  "alcance": "Windsor reporta 'video_reach' solo para algunas publicaciones (aún no calculado para las más recientes)."
+ },
+ "instagram": {
+  "fuente": "Windsor.ai, instagram (ysi12337), consulta 10/12. Solo publicaciones con datos.",
+  "publicaciones": [
+   {
+    "fecha": "2026-12-02",
+    "titulo": "Un billete de 100 billones (Reel)",
+    "vistas": 117,
+    "alcance": 108,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "titulo": "Alemania 1923 (Reel)",
+    "vistas": 4,
+    "alcance": 4,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "titulo": "Ella no puede sentir miedo (Reel)",
+    "vistas": 26,
+    "alcance": 22,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "titulo": "Hungría 1946 (Reel)",
+    "vistas": 20,
+    "alcance": 19,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "titulo": "Sobrevivió a Hiroshima (Reel)",
+    "vistas": 18,
+    "alcance": 18,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "titulo": "11 días sin dormir (Reel)",
+    "vistas": 122,
+    "alcance": 110,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "titulo": "Nada la asustaba (Reel)",
+    "vistas": 136,
+    "alcance": 118,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "titulo": "Pidió tocar una serpiente (Reel)",
+    "vistas": 149,
+    "alcance": 128,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "titulo": "267 millones de kilos de yerba (Reel)",
+    "vistas": 124,
+    "alcance": 116,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-07",
+    "titulo": "¿Duermes 6 horas? (Reel)",
+    "vistas": 115,
+    "alcance": 107,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-07",
+    "titulo": "Sobrevivió a Hiroshima y Nagasaki (Reel)",
+    "vistas": 136,
+    "alcance": 119,
+    "me_gusta": 2,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-08",
+    "titulo": "Los delfines duermen con MEDIO cerebro (Reel)",
+    "vistas": 134,
+    "alcance": 122,
+    "me_gusta": 2,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-08",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético? (Reel)",
+    "vistas": 127,
+    "alcance": 110,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "Te contaron que Cortés… (Reel)",
+    "vistas": 117,
+    "alcance": 110,
+    "me_gusta": 2,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "El pulpo tiene TRES corazones (Reel)",
+    "vistas": 120,
+    "alcance": 110,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "guardados": 0
+   },
+   {
+    "fecha": "2026-12-10",
+    "titulo": "El sueldo extra de diciembre (Reel)",
+    "vistas": 122,
+    "alcance": 101,
+    "me_gusta": 4,
+    "comentarios": 0,
+    "guardados": 0
+   }
+  ],
+  "resumen": {
+   "n": 16,
+   "vistas": 1587,
+   "alcance_suma_publicaciones": 1422,
+   "me_gusta": 13,
+   "comentarios": 0,
+   "guardados": 0
+  },
+  "nota": "Alcance por publicación: suma de alcances por publicación, no alcance único de la cuenta. Seguidores de cuenta: ver consulta complementaria."
+ }
+}

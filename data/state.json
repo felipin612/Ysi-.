@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-10T18:55:38-03:00",
+ "actualizado": "2026-12-10T19:26:58-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Memoria persistente de Jarvis (orden 10/12): memoria/ + pipeline/memoria.py",
+   "tarea": "Informe diario 10/12 (data/reports/2026-12-10.md); correo a Felipe 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T18:55:38-03:00",
+   "ultima_actividad": "2026-12-10T19:26:58-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -95,9 +95,7 @@
    "progreso": 100,
    "ultima_actividad": "2026-12-10T15:18:37-03:00",
    "errores": [],
-   "pendientes": [
-    "Programar L001 para 02/12 18:00 cuando el pedido P002 esté listo"
-   ]
+   "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
@@ -117,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 09/12 (Windsor: YouTube 02-07/12; TikTok e Instagram 02-08/12) e informe enviado 20:00 ART",
+   "tarea": "Estadísticas 10/12 (YouTube, TikTok, Instagram) y análisis; sin cambio de estrategia",
    "progreso": 100,
-   "ultima_actividad": "2026-12-09T19:57:10-03:00",
+   "ultima_actividad": "2026-12-10T19:26:58-03:00",
    "errores": [],
    "pendientes": []
   },
