@@ -1,0 +1,38 @@
+{
+ "id": "S022",
+ "idea": "I044",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "El primer crimen resuelto con huellas fue en Argentina",
+ "descripcion": "El 29 de junio de 1892, en Necochea, dos chicos aparecieron muertos y su madre, Francisca Rojas, herida, acusó a un vecino que tenía coartada. El inspector Álvarez encontró una huella con sangre en una madera de la casa, cortó ese pedazo y lo llevó a La Plata, donde Juan Vucetich (nacido en Croacia, 1858-1925) archivaba huellas de detenidos desde 1891 con un sistema de cuatro tipos básicos: arco, presilla interna, presilla externa y verticilo. La huella era de la madre, que terminó confesando. Se considera el primer crimen del mundo resuelto con huellas dactilares. En 1905 la Policía de la Capital adoptó el método.\n\nFuentes:\n- Ministerio de Seguridad de la Provincia de Buenos Aires, Francisca Rojas. https://www.mseg.gba.gov.ar/areas/Vucetich_Bio/francisca.html\n- Ministerio de Seguridad PBA, El primer crimen resuelto por huellas. https://www.mseg.gba.gov.ar/areas/Vucetich_Bio/Audiolibros/4-El_primer_crimen_resuelto_por_huellas.html\n- Ministerio de Seguridad PBA, Nacimiento de la dactiloscopía. https://www.mseg.gba.gov.ar/areas/Vucetich_Bio/Audiolibros/5-Nacimiento_de_la_dactiloscop%C3%ADa.html\n- Casa Rosada, Criminalistics Day in honor of Juan Vucetich. https://www.casarosada.gob.ar/international/latest-news/50633-criminalistics-day-in-honor-of-juan-vucetich\n- Wikipedia, Francisca Rojas. https://en.wikipedia.org/wiki/Francisca_Rojas\n- U.S. National Library of Medicine, Visible Proofs: Juan Vucetich. https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/cases/vucetich.html\n- Encyclopedia.com, Vucetich, Juan. https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/vucetich-juan\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #historia #argentina #huellasdigitales #datoscuriosos",
+ "etiquetas": [
+  "vucetich",
+  "huellas digitales",
+  "dactiloscopia",
+  "francisca rojas",
+  "necochea",
+  "historia argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🔎 1892, Necochea: una huella con sangre resolvió el primer crimen del mundo con huellas dactilares. #historia #argentina #vucetich #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "Una *huella*",
+  "etiqueta": "1892",
+  "pose": "sorpresa",
+  "objeto_grande": "huella",
+  "iconos": [
+   "lupa"
+  ],
+  "tema": "flat"
+ },
+ "gancho": {
+  "elegido": "En mil ochocientos noventa y dos, una huella con sangre resolvió un crimen.",
+  "alternativas": [
+   "El primer crimen del mundo resuelto con huellas pasó en Necochea.",
+   "Una madera cortada y llevada a La Plata cambió la policía del mundo."
+  ],
+  "tipo": "promesa con giro"
+ },
+ "demo": false
+}

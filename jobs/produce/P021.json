@@ -1,0 +1,14 @@
+{
+ "id": "P021",
+ "piezas": [
+  "S020",
+  "S021",
+  "S022",
+  "S023"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-10T08:40:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del sábado 12/12 y domingo 13/12 (serie datos curiosos, sin remisión al largo, R15): S020 flamencos (I048, cat. A, stickman, 12/12 12:30), S021 Gemínidas (I054, cat. D, noche, 12/12 19:30: la víspera del pico 13-14/12), S022 Vucetich y el caso Rojas (I044, cat. H, flat, 13/12 12:30), S023 aviones a 11 km (I049, cat. D, stickman, 13/12 19:30). Ganchos: dato imposible, contradicción, promesa con giro, cifra enorme. Voz Nahuel. Gancho con fondo3d (+1 escena 3D en S021 y S023). Stickers a mano en escenas clave. Sin whoosh. Limpieza de audio integrada: no se programa sin data/qc/<ID>_audio.json aceptada (orden 09/12)."
+}

@@ -1,0 +1,155 @@
+{
+ "id": "S021",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "espacio",
+ "categoria": "D",
+ "idea": "I054",
+ "verificado": true,
+ "emocion": 0.65,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-10",
+  "notas": "Fuentes abiertas el 10/12: NASA Science, Geminids (cuerpo progenitor 3200 Faetón, asteroide o 'cometa de roca', descubierto el 11/10/1983 en datos del satélite IRAS; ~150 meteoros/h en cielo oscuro; 35 km/s; pico 13-14/12/2026; diámetro 5,10 km); American Meteor Society, calendario 2026 (pico 13-14/12, ZHR 150; en el hemisferio sur se ven solo a mitad de la noche y en menor número); FOX/AMS (Luna creciente fina que se pone temprano; 40-75/h es lo típico); ESA (5,8 km; se acerca a 21 millones de km del Sol); DLR (superficie a más de 700 °C); Star Walk (en latitudes del sur el radiante es más bajo; mejor después de medianoche, más alto cerca de las 02:00); Moongiant (Luna nueva 09/12/2026). Diámetro dicho como 'unos 5 km' porque NASA y ESA difieren."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Lluvia de *roca*",
+   "etiqueta": "13-14 DIC",
+   "pose": "sorpresa",
+   "iconos": [
+    "estrella",
+    "telescopio"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "La lluvia de estrellas de mañana no viene de un cometa."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Asteroide",
+    "*3200 Faetón*"
+   ],
+   "pose": "señala",
+   "objeto": "planeta",
+   "escenario": "espacio",
+   "fuente": "NASA Science: Geminids",
+   "narracion": "Viene de una roca: el asteroide tres mil doscientos Faetón."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hallado en *1983*",
+    "en imágenes del satélite IRAS"
+   ],
+   "pose": "explica",
+   "objeto": "telescopio",
+   "escenario": "espacio",
+   "fuente": "NASA Science: Geminids",
+   "narracion": "Lo encontraron en mil novecientos ochenta y tres, en imágenes de un satélite."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5,
+   "prefijo": "~",
+   "sufijo": " km",
+   "etiqueta": "de ancho, aproximadamente",
+   "fuente": "NASA · ESA",
+   "iconos": [
+    "planeta"
+   ],
+   "narracion": "Mide unos cinco kilómetros de ancho."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más cerca del Sol",
+    "que *Mercurio*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "sol",
+   "escenario": "espacio",
+   "fuente": "ESA · NASA",
+   "narracion": "Y en su órbita se acerca al Sol más que Mercurio."
+  },
+  {
+   "tipo": "numero",
+   "valor": 700,
+   "prefijo": "+",
+   "sufijo": " °C",
+   "etiqueta": "en su superficie",
+   "fuente": "DLR (Centro Aeroespacial Alemán)",
+   "iconos": [
+    "fuego",
+    "termometro"
+   ],
+   "narracion": "Ahí, su superficie se calienta a más de setecientos grados."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Cruzamos su *rastro*",
+   "iconos": [
+    "planeta",
+    "estrella"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "cohete",
+   "narracion": "Cada diciembre, la Tierra cruza el rastro de restos que deja Faetón."
+  },
+  {
+   "tipo": "numero",
+   "valor": 35,
+   "sufijo": " km/s",
+   "etiqueta": "velocidad de los meteoros",
+   "fuente": "NASA Science: Geminids",
+   "iconos": [
+    "rayo"
+   ],
+   "narracion": "Esos granitos entran a treinta y cinco kilómetros por segundo y se encienden."
+  },
+  {
+   "tipo": "numero",
+   "valor": 150,
+   "prefijo": "hasta ",
+   "sufijo": "/h",
+   "etiqueta": "con cielo ideal (en la práctica, menos)",
+   "fuente": "NASA · American Meteor Society",
+   "iconos": [
+    "estrella"
+   ],
+   "narracion": "Con un cielo perfecto, hasta ciento cincuenta por hora. En la práctica, menos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Noche del",
+    "*13 al 14*"
+   ],
+   "pose": "feliz",
+   "objeto": "luna",
+   "escenario": "campo",
+   "fuente": "NASA · American Meteor Society",
+   "narracion": "El pico es la noche del trece al catorce, con muy poca Luna."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Desde Argentina:",
+    "*después de medianoche*"
+   ],
+   "pose": "señala",
+   "objeto": "reloj",
+   "escenario": "campo",
+   "fuente": "American Meteor Society · Star Walk",
+   "narracion": "Desde Argentina se ven menos. Lo mejor: después de medianoche, cerca de las dos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Lluvia de *roca*",
+   "narracion": "Así que mañana, si ves una estrella fugaz, es un pedacito de una roca."
+  }
+ ]
+}

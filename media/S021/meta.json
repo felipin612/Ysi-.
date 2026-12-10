@@ -1,0 +1,38 @@
+{
+ "id": "S021",
+ "idea": "I054",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
+ "descripcion": "La lluvia de estrellas Gemínidas no viene de un cometa sino del asteroide 3200 Faetón, encontrado en 1983 en imágenes del satélite IRAS. Mide unos 5 km de ancho (NASA da 5,1 km y ESA 5,8 km), se acerca al Sol más que Mercurio y su superficie supera los 700 °C. Cada diciembre la Tierra cruza su rastro de restos: los meteoros entran a unos 35 km por segundo. Con cielo ideal pueden verse hasta 150 por hora; en la práctica, bastantes menos. En 2026 el pico es la noche del 13 al 14 de diciembre, con una Luna creciente fina. Desde Argentina se ven menos que en el hemisferio norte: lo mejor es mirar después de medianoche, cerca de las 2.\n\nFuentes:\n- NASA Science, Geminids. https://science.nasa.gov/solar-system/meteors-meteorites/geminids\n- American Meteor Society, Meteor Shower Calendar. https://amsmeteors.org/meteor-shower-calendar/\n- ESA, SOHO chases asteroid's tail. https://www.esa.int/Science_Exploration/Space_Science/SOHO_chases_asteroid_s_tail\n- DLR, Destiny asteroid Phaethon. https://www.dlr.de/en/images/2020/4/destiny-asteroid-phaeton-en\n- Star Walk, Lluvia de meteoros Gemínidas. https://starwalk.space/es/news/geminid-meteor-shower\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #geminidas #lluviadeestrellas #astronomia #datoscuriosos",
+ "etiquetas": [
+  "gemínidas",
+  "lluvia de estrellas",
+  "lluvia de estrellas diciembre 2026",
+  "faetón",
+  "asteroide",
+  "astronomía",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🌠 La lluvia de estrellas de mañana no viene de un cometa: viene de una roca. Noche del 13 al 14 de diciembre. #geminidas #astronomia #lluviadeestrellas #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "Lluvia de *roca*",
+  "etiqueta": "13-14 DIC",
+  "pose": "sorpresa",
+  "objeto_grande": "estrella",
+  "iconos": [
+   "telescopio"
+  ],
+  "tema": "noche"
+ },
+ "gancho": {
+  "elegido": "La lluvia de estrellas de mañana no viene de un cometa.",
+  "alternativas": [
+   "Mañana a la noche vas a ver pedazos de una roca que pasa más cerca del Sol que Mercurio.",
+   "Hasta ciento cincuenta estrellas fugaces por hora: esta es la noche."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

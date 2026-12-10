@@ -968,11 +968,14 @@
     "serie": 7
    },
    "puntaje_total": 78.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Juan Vucetich, dactiloscopia, caso Rojas; verificar fechas y detalles con fuentes reconocidas. Todo dato se verifica antes de producir."
+   "nota": "Juan Vucetich, dactiloscopia, caso Rojas; verificar fechas y detalles con fuentes reconocidas. Todo dato se verifica antes de producir.",
+   "piezas": [
+    "S022"
+   ]
   },
   {
    "id": "I045",
@@ -1058,11 +1061,14 @@
     "serie": 8
    },
    "puntaje_total": 72.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Pigmentos de la dieta (carotenoides); serie 'datos del mundo'; verificar con fuentes de zoología. Todo dato se verifica antes de producir."
+   "nota": "Pigmentos de la dieta (carotenoides); serie 'datos del mundo'; verificar con fuentes de zoología. Todo dato se verifica antes de producir.",
+   "piezas": [
+    "S020"
+   ]
   },
   {
    "id": "I049",
@@ -1079,11 +1085,14 @@
     "serie": 7
    },
    "puntaje_total": 72.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Altitud de crucero, aire menos denso, consumo; verificar cifras con fuentes aeronáuticas. Todo dato se verifica antes de producir."
+   "nota": "Altitud de crucero, aire menos denso, consumo; verificar cifras con fuentes aeronáuticas. Todo dato se verifica antes de producir.",
+   "piezas": [
+    "S023"
+   ]
   },
   {
    "id": "I050",
@@ -1187,11 +1196,14 @@
     "serie": 8
    },
    "puntaje_total": 77.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-08",
    "creada_por": "tendencias (t003)",
-   "nota": "t003: publicar 12 o 13/12 (pico la noche del 13 al 14/12, Luna creciente fina). Verificar con NASA/AMS antes: asteroide 3200 Faetón, tasa por hora."
+   "nota": "t003: publicar 12 o 13/12 (pico la noche del 13 al 14/12, Luna creciente fina). Verificar con NASA/AMS antes: asteroide 3200 Faetón, tasa por hora.",
+   "piezas": [
+    "S021"
+   ]
   },
   {
    "id": "I055",
@@ -1255,6 +1267,76 @@
    "creada": "2026-12-08",
    "creada_por": "tendencias (t003)",
    "nota": "t003: gancho con la superluna del 23/12. Verificar con NASA las mareas de perigeo y el tamaño aparente (~14 %)."
+  },
+  {
+   "id": "I058",
+   "categoria": "D",
+   "titulo_provisional": "¿Qué es El Niño y por qué este verano te importa?",
+   "serie": "datos",
+   "puntajes": null,
+   "puntaje_total": 77.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-10",
+   "creada_por": "tendencias",
+   "nota": "t004: 4.º más buscado en Google Argentina 2026 (Rosario3, 09/12); SMN 27/11 y NOAA >79 % de evento fuerte hasta ene-mar 2027. Fecha ideal 14–18/12, sin chocar con I056. Verificar en fuente oficial (SMN, NOAA CPC, OMM) antes de producir.",
+   "piezas": null
+  },
+  {
+   "id": "I059",
+   "categoria": "A",
+   "titulo_provisional": "La centolla antes era un cangrejo ermitaño",
+   "serie": "datos",
+   "puntajes": null,
+   "puntaje_total": 76.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-10",
+   "creada_por": "tendencias",
+   "nota": "t004: carcinización (Cunningham et al. 1992, Nature); centolla, 3.ª receta más buscada de 2026. Fecha ideal 22–24/12. Gancho con la transformación, no con el nombre del animal. Verificar en fuente oficial (paper, Lithodidae, CADIC/CONICET) antes de producir.",
+   "piezas": null
+  },
+  {
+   "id": "I060",
+   "categoria": "E",
+   "titulo_provisional": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
+   "serie": "datos",
+   "puntajes": null,
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-10",
+   "creada_por": "tendencias",
+   "nota": "t004: medialunas de manteca, receta n.º 1 de Google Argentina 2026; Smithsonian: kipferl ya en 1227, August Zang en París en 1838. Sin fecha fija. Verificar en fuentes históricas o académicas antes de producir.",
+   "piezas": null
+  },
+  {
+   "id": "I061",
+   "categoria": "D",
+   "titulo_provisional": "La lluvia de estrellas de Navidad que desde Argentina nunca vas a ver",
+   "serie": "datos",
+   "puntajes": null,
+   "puntaje_total": 68.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-10",
+   "creada_por": "tendencias",
+   "nota": "t004: Úrsidas, pico 22/12, cometa 8P/Tuttle; al sur de ~14° S el radiante no sale. Reserva para 21–22/12, sin chocar con I055. Verificar en fuente oficial (IMO, NASA) antes de producir.",
+   "piezas": null
+  },
+  {
+   "id": "I062",
+   "categoria": "G",
+   "titulo_provisional": "¿Y si El Niño no terminara nunca?",
+   "serie": null,
+   "puntajes": null,
+   "puntaje_total": 73.0,
+   "estado": "banco",
+   "formato": "largo",
+   "creada": "2026-12-10",
+   "creada_por": "tendencias",
+   "nota": "t004: El Niño fuerte en curso (pico dic–ene según la OMM, vía Perfil 03/12). Producible dic 2026–mar 2027; controlar que no repita nicho con largos vecinos. Verificar en fuente oficial (NOAA, OMM, SMN, papers) antes de producir.",
+   "piezas": null
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

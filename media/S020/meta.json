@@ -1,0 +1,38 @@
+{
+ "id": "S020",
+ "idea": "I048",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué los flamencos son rosados? Nacen grises",
+ "descripcion": "Los flamencos nacen con plumón gris. El rosado viene de la comida: algas microscópicas ricas en pigmentos carotenoides, que comen unos crustáceos diminutos (artemia), que a su vez come el flamenco. Un pichón tarda entre 2 y 3 años en tener el color de adulto. Mientras tanto, los dos padres lo alimentan con una 'leche de buche' de color rojo, y al final de la temporada de cría pueden quedar casi blancos. En los zoológicos les agregan a la dieta un pigmento, la cantaxantina. En Argentina viven tres especies: el flamenco austral, el andino y el de James.\n\nFuentes:\n- Smithsonian's National Zoo, Why are flamingos pink? And other flamingo facts. https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts\n- Smithsonian Magazine (17/07/2026), Practical tips for anyone currently raising nine flamingo chicks at the same time. https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/07/17/practical-tips-for-anyone-currently-raising-nine-flamingo-chicks-at-the-same-time/\n- San Diego Zoo Wildlife Alliance, Flamingo. https://animals.sandiegozoo.org/animals/flamingo\n- Los Angeles Zoo, Flamingos. https://lazoo.org/explore-your-zoo/our-animals/birds/flamingos\n- San Francisco Zoo, Chilean flamingo. https://www.sfzoo.org/chilean-flamingo/\n- Mascitti y otros (2002), Waterbirds 25(3). https://cosechador.siu.edu.ar/bdu/Record/todo:paper_07386028_v25_n3_p358_Mascitti/Description\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #flamencos #animales #naturaleza #datoscuriosos",
+ "etiquetas": [
+  "flamencos",
+  "por qué los flamencos son rosados",
+  "animales",
+  "aves",
+  "carotenoides",
+  "datos curiosos",
+  "naturaleza"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🦩 Los flamencos nacen grises. El rosado se lo ganan comiendo. #animales #flamencos #naturaleza #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "Nacen *grises*",
+  "etiqueta": "FLAMENCOS",
+  "pose": "sorpresa",
+  "objeto_grande": "flamenco",
+  "iconos": [
+   "pregunta"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Los flamencos nacen grises. Y el rosado se lo ganan comiendo.",
+  "alternativas": [
+   "Si un flamenco dejara de comer lo que come, perdería el rosado.",
+   "Los padres flamenco terminan casi blancos por alimentar a sus hijos."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

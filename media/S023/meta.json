@@ -1,0 +1,38 @@
+{
+ "id": "S023",
+ "idea": "I049",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué los aviones vuelan tan alto? Afuera hace -55 °C",
+ "descripcion": "Un avión de línea suele volar entre 9 y 12 km de altura (unos 30.000 a 40.000 pies). Arriba el aire es menos denso: hay menos resistencia y se gasta menos combustible. Además, casi todo el clima ocurre más abajo, en la troposfera, así que se vuela por encima de la mayoría de las nubes y tormentas. ¿Por qué no más alto? Con aire demasiado fino, las alas sostienen menos y los motores empujan menos. Afuera, según la atmósfera estándar, hace unos -55 °C. Adentro, la cabina se presuriza: la norma de la FAA pide una altura equivalente de 8.000 pies (unos 2.400 m) o menos. Si se despresuriza de golpe a 35.000 pies, el tiempo de conciencia útil es de unos 15 a 30 segundos: por eso las máscaras.\n\nFuentes:\n- TIME, How high do planes fly? https://time.com/5309905/how-high-do-planes-fly/\n- Flight Deck Friend, How high do planes fly? https://www.flightdeckfriend.com/ask-a-pilot/how-high-do-planes-fly\n- Military Aerospace, Why commercial aircraft cruise around 35,000 feet. https://www.militaryaerospace.com/commercial-aerospace/article/55399427/why-commercial-aircraft-cruise-around-35000-feet\n- UCAR Center for Science Education, The Troposphere. https://scied.ucar.edu/shortcontent/troposphere-overview\n- NASA Glenn Research Center, Earth Atmosphere Model. https://www.grc.nasa.gov/WWW/k-12/airplane/atmos.html\n- 14 CFR §25.841, Pressurized cabins. https://www.law.cornell.edu/cfr/text/14/25.841\n- FAA, Advisory Circular 61-107B CHG 1. https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #aviones #ciencia #viajes #datoscuriosos",
+ "etiquetas": [
+  "aviones",
+  "por qué los aviones vuelan tan alto",
+  "altitud de crucero",
+  "cabina presurizada",
+  "ciencia",
+  "datos curiosos",
+  "viajes"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "✈️ Afuera de tu avión hace unos 55 grados bajo cero. ¿Por qué vuelan tan alto? #aviones #ciencia #viajes #datoscuriosos #aprendeentiktok",
+ "miniatura": {
+  "texto": "*-55 °C* afuera",
+  "etiqueta": "11 KM",
+  "pose": "sorpresa",
+  "objeto_grande": "avion",
+  "iconos": [
+   "termometro"
+  ],
+  "tema": "stickman"
+ },
+ "gancho": {
+  "elegido": "Afuera de tu avión hace unos cincuenta y cinco grados bajo cero.",
+  "alternativas": [
+   "Si la cabina pierde presión, tenés menos de treinta segundos.",
+   "Los aviones suben a once kilómetros para gastar menos."
+  ],
+  "tipo": "cifra enorme"
+ },
+ "demo": false
+}

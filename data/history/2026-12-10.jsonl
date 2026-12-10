@@ -1,0 +1,8 @@
+{"t": "2026-12-10T07:49:52-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de Producción 10/12: estado, Buffer, tendencias, cortos 12-13/12", "5"]}
+{"t": "2026-12-10T07:51:23-03:00", "trabajador": "youtube", "accion": "set", "datos": ["trabajando", "S015 a YouTube por Windsor (Buffer: límite diario); S019 pasa a Windsor el 11/12", "50"]}
+{"t": "2026-12-10T07:52:09-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S015 a YouTube por Windsor (16:00); L007 programado 16/12 18:00 con L007_v4", "100"]}
+{"t": "2026-12-10T07:59:33-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t004 (10/12): Year in Search Argentina (El Niño, centolla, medialunas), Úrsidas no visibles desde Argentina; 5 ideas al banco (I058-I062)", "100"]}
+{"t": "2026-12-10T07:59:33-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "10/12: I048 flamencos (S020), I054 Gemínidas (S021), I044 Vucetich (S022), I049 aviones (S023) para 12-13/12", "100"]}
+{"t": "2026-12-10T07:59:33-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S020-S023 (12-13 escenas, 3 ganchos cada uno)", "100"]}
+{"t": "2026-12-10T07:59:33-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S020-S023 verificados con fuentes abiertas (NASA, AMS, ESA, FAA, UCAR, Smithsonian, zoológicos, Min. Seguridad PBA, Casa Rosada, NLM)", "100"]}
+{"t": "2026-12-10T07:59:33-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: S020 stickman, S021 noche, S022 flat, S023 stickman; 3D en ganchos + 1 extra en S021/S023", "100"]}

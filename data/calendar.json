@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-09T09:30:00-03:00",
+ "actualizado": "2026-12-10T08:40:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -266,7 +266,8 @@
     "youtube": "6b17e0b02ad9763be733f6d3",
     "instagram": "6b17e0b18962363c25007859",
     "tiktok": "6b17e0b18962363c250078ae"
-   }
+   },
+   "nota_youtube": "YouTube falló en Buffer (límite diario); subido por Windsor 10/12, sale 10/12 16:00 (9MU4TUptA5c)"
   },
   {
    "fecha": "2026-12-10",
@@ -337,55 +338,60 @@
     "youtube": "6b193ed53f34dee2e898702b",
     "instagram": "6b193ed576780be08da92928",
     "tiktok": "6b193ed66d02bc7ff131aef7"
-   }
+   },
+   "nota_youtube": "YouTube por Windsor (límite diario de Buffer en días de largo): el ciclo del 11/12 sube S019_v4 con publish_at 19:30 y pasa a borrador el post de Buffer 6b193ed53f34dee2e898702b"
   },
   {
    "fecha": "2026-12-12",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S020",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: datos o H (I042 truco)."
+   "nota": "pendiente: datos o H (I042 truco).",
+   "pedido": "P021"
   },
   {
    "fecha": "2026-12-12",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S021",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: I054 Gemínidas (D, datos; pico la noche del 13 al 14/12; verificar con NASA/AMS). t003. Sin remisión al largo (R15)."
+   "nota": "pendiente: I054 Gemínidas (D, datos; pico la noche del 13 al 14/12; verificar con NASA/AMS). t003. Sin remisión al largo (R15).",
+   "pedido": "P021"
   },
   {
    "fecha": "2026-12-13",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S022",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: I051 calor récord en Buenos Aires (si el SMN confirma el dato) u otra de datos."
+   "nota": "pendiente: I051 calor récord en Buenos Aires (si el SMN confirma el dato) u otra de datos.",
+   "pedido": "P021"
   },
   {
    "fecha": "2026-12-13",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S023",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (p. ej. I048 flamencos o I049 aviones). Sin remisión al largo (R15). Solsticio (I055) va 19-21/12."
+   "nota": "pendiente: corto de DATOS CURIOSOS (p. ej. I048 flamencos o I049 aviones). Sin remisión al largo (R15). Solsticio (I055) va 19-21/12.",
+   "pedido": "P021"
   },
   {
    "fecha": "2026-12-14",

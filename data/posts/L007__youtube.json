@@ -1,0 +1,24 @@
+{
+ "id": "L007",
+ "plataforma": "youtube",
+ "post_id": "6b1a8455ae0d868b8e2e20ac",
+ "programado": "2026-12-16T18:00:00-03:00",
+ "url": null,
+ "estado": "programado",
+ "registrado": "2026-12-10T07:52:09-03:00",
+ "sha256": "9cb949ceff8d9db0cf305bf29902bf42420cbd57da629c9f02c663e3afd21389",
+ "formato": "16:9",
+ "tema": "flat",
+ "categoria": "D",
+ "idea": "I017",
+ "titulo": "¿Y si la IA hiciera todos los trabajos? Lo que dicen los datos",
+ "duracion": 742.43,
+ "largo_relacionado": null,
+ "archivo": "L007_v4.mp4",
+ "cambios": [
+  {
+   "t": "2026-12-10T07:52:09-03:00",
+   "archivo": "L007_v4.mp4"
+  }
+ ]
+}

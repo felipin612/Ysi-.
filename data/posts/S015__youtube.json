@@ -1,9 +1,9 @@
 {
  "id": "S015",
  "plataforma": "youtube",
- "post_id": "6b17e0b02ad9763be733f6d3",
- "programado": "2026-12-09T19:30:00-03:00",
- "url": null,
+ "post_id": "9MU4TUptA5c",
+ "programado": "2026-12-10T16:00:00-03:00",
+ "url": "https://www.youtube.com/watch?v=9MU4TUptA5c",
  "estado": "programado",
  "registrado": "2026-12-08T07:49:26-03:00",
  "sha256": "0bc9cbf174afdc089063196c5d7481f4236f3096430b1f3e4763d5739e1f6c31",
@@ -13,5 +13,34 @@
  "idea": "I021",
  "titulo": "Cortés no conquistó solo a los aztecas: el dato que no te enseñaron",
  "duracion": 43.34,
- "largo_relacionado": "L004"
+ "largo_relacionado": "L004",
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "post_id": "9MU4TUptA5c"
+  },
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "video_id": "9MU4TUptA5c"
+  },
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "programado": "2026-12-10T16:00:00-03:00"
+  },
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "url": "https://www.youtube.com/watch?v=9MU4TUptA5c"
+  },
+  {
+   "t": "2026-12-10T07:51:23-03:00",
+   "buffer_post_borrador": "6b17e0b02ad9763be733f6d3"
+  }
+ ],
+ "video_id": "9MU4TUptA5c",
+ "buffer_post_borrador": "6b17e0b02ad9763be733f6d3"
 }

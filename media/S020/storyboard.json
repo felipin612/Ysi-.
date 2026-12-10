@@ -1,0 +1,177 @@
+{
+ "id": "S020",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "campo",
+ "categoria": "A",
+ "idea": "I048",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-10",
+  "notas": "Fuentes abiertas el 10/12: Smithsonian National Zoo (carotenoides de las algas que come la artemia; pichones con plumón blanco-grisáceo; ambos padres dan leche de buche; 6 especies); Smithsonian Magazine 17/07/2026 (rosado a los 2 o 3 años; leche de buche roja; al final de la temporada los padres quedan casi blancos); San Francisco Zoo (pierden el gris juvenil a los 2-3 años; cantaxantina sintética); LA Zoo (dieta con cantaxantina; leche de buche de ambos padres); San Diego Zoo (algas y crustáceos pequeños ricos en carotenoides; padres pálidos durante la cría); Mascitti et al., Waterbirds 25(3) 2002 y El Litoral (3 especies en Argentina: austral, andino y de James). No se dice 'camarones' ni se compara con la zanahoria (sin fuente abierta)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Nacen *grises*",
+   "etiqueta": "FLAMENCOS",
+   "pose": "sorpresa",
+   "iconos": [
+    "flamenco",
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "fondo3d": "campo",
+   "narracion": "Los flamencos nacen grises. Y el rosado se lo ganan comiendo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿De dónde sale el *rosado*?",
+   "pose": "piensa",
+   "iconos": [
+    "flamenco",
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "Entonces, ¿de dónde sale ese color tan rosado?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Algas → *artemia*",
+    "→ flamenco"
+   ],
+   "pose": "explica",
+   "objeto": "gota",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "algas"
+    }
+   ],
+   "fuente": "Smithsonian National Zoo",
+   "narracion": "Todo empieza en algas diminutas, que comen unos crustáceos llamados artemia."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pigmentos",
+    "*carotenoides*"
+   ],
+   "pose": "señala",
+   "objeto": "ciencia",
+   "escenario": "laboratorio",
+   "fuente": "Smithsonian National Zoo · San Diego Zoo",
+   "narracion": "Esas algas tienen pigmentos naturales llamados carotenoides."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Come y se *tiñe*",
+   "iconos": [
+    "flamenco",
+    "pez"
+   ],
+   "escenario": "campo",
+   "narracion": "El flamenco come artemia y esos pigmentos terminan tiñendo sus plumas."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "prefijo": "2 a ",
+   "sufijo": " años",
+   "etiqueta": "tarda un pichón en ponerse rosado",
+   "fuente": "Smithsonian (2026) · San Francisco Zoo",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "Un pichón tarda entre dos y tres años en ponerse rosado."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Leche de *buche*",
+    "roja, de los dos padres"
+   ],
+   "pose": "sostiene",
+   "objeto": "corazon",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "flamenco",
+     "en": "buche"
+    }
+   ],
+   "fuente": "Smithsonian National Zoo · LA Zoo",
+   "narracion": "Mientras tanto, papá y mamá lo alimentan con una leche roja del buche."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y los *padres*?",
+   "pose": "piensa",
+   "iconos": [
+    "flamenco",
+    "alerta"
+   ],
+   "escenario": "campo",
+   "narracion": "Pero regalar tanto pigmento tiene un costo para los padres."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Los padres *se destiñen*",
+   "a": {
+    "titulo": "Antes",
+    "puntos": [
+     "rosados intensos"
+    ],
+    "icono": "flamenco"
+   },
+   "b": {
+    "titulo": "Fin de la cría",
+    "puntos": [
+     "casi blancos"
+    ],
+    "icono": "gota"
+   },
+   "fuente": "Smithsonian Magazine (2026) · San Diego Zoo",
+   "narracion": "Al final de la temporada de cría, los padres quedan casi blancos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En el zoológico:",
+    "*cantaxantina*"
+   ],
+   "pose": "explica",
+   "objeto": "pildora",
+   "escenario": "interior",
+   "fuente": "LA Zoo · San Francisco Zoo",
+   "narracion": "Por eso, en los zoológicos les agregan un pigmento a la comida: cantaxantina."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "En Argentina hay *3*",
+   "items": [
+    "Flamenco austral",
+    "Flamenco andino",
+    "Flamenco de James"
+   ],
+   "iconos_items": [
+    "flamenco",
+    "flamenco",
+    "flamenco"
+   ],
+   "fuente": "Mascitti y otros, Waterbirds (2002) · El Litoral",
+   "narracion": "Y en Argentina viven tres especies: austral, andino y de James."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Rosado = *comida*",
+   "narracion": "Así que un flamenco rosado es, literalmente, lo que come. Porque nace gris."
+  }
+ ]
+}

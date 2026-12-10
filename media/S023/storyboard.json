@@ -1,0 +1,163 @@
+{
+ "id": "S023",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "ciudad",
+ "categoria": "D",
+ "idea": "I049",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-10",
+  "notas": "Fuentes abiertas el 10/12: Flight Deck Friend (piloto: 30.000-42.000 pies); TIME (31.000-38.000 pies; menos resistencia del aire); Military Aerospace (cerca de 35.000 pies; aire fino = menos sustentación y empuje arriba); UCAR (casi todo el clima ocurre en la troposfera, ~10 km; los jets suelen volar justo arriba de la tropopausa); NASA Glenn, modelo de atmósfera estándar (-56,7 °C desde ~11 km; ~-54 °C a 35.000 pies: se dice 'unos -55 °C', valor de atmósfera estándar); 14 CFR 25.841 (altitud de cabina de 8.000 pies o menos, ~2.400 m); FAA AC 61-107B CHG 1, fig. 2-3 (tiempo de conciencia útil a 35.000 pies: 30 s-1 min, 15-30 s tras despresurización rápida). No se dice 'sin turbulencia' ni 'motores más eficientes arriba' (sin fuente abierta)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*-55 °C* afuera",
+   "etiqueta": "11 KM",
+   "pose": "sorpresa",
+   "iconos": [
+    "avion",
+    "termometro"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "Afuera de tu avión hace unos cincuenta y cinco grados bajo cero."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué tan *alto*?",
+   "pose": "piensa",
+   "iconos": [
+    "avion",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Por qué los aviones de pasajeros vuelan tan alto?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Entre *9 y 12 km*",
+    "de altura"
+   ],
+   "pose": "señala",
+   "objeto": "avion",
+   "escenario": "campo",
+   "fuente": "Flight Deck Friend · TIME",
+   "narracion": "Un avión de línea suele volar entre nueve y doce kilómetros de altura."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "El aire *cambia*",
+   "a": {
+    "titulo": "Abajo",
+    "puntos": [
+     "aire denso",
+     "más resistencia"
+    ],
+    "icono": "baja"
+   },
+   "b": {
+    "titulo": "Arriba",
+    "puntos": [
+     "aire fino",
+     "menos combustible"
+    ],
+    "icono": "sube"
+   },
+   "fuente": "TIME · Military Aerospace",
+   "narracion": "Arriba el aire es menos denso: hay menos resistencia y se gasta menos combustible."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El clima vive",
+    "*más abajo*"
+   ],
+   "pose": "explica",
+   "objeto": "nube",
+   "escenario": "campo",
+   "fuente": "UCAR: The Troposphere",
+   "narracion": "Además, casi todo el clima ocurre más abajo, en la troposfera."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Arriba de las *nubes*",
+   "iconos": [
+    "avion",
+    "sol"
+   ],
+   "escenario": "campo",
+   "fondo3d": "cohete",
+   "narracion": "Por eso vuelan por encima de la mayoría de las nubes y tormentas."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y por qué no *más alto*?",
+   "pose": "piensa",
+   "iconos": [
+    "cohete",
+    "pregunta"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Y por qué no suben todavía más?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Aire *demasiado* fino",
+    "menos sustentación y empuje"
+   ],
+   "pose": "señala",
+   "objeto": "alerta",
+   "escenario": "espacio",
+   "fuente": "Military Aerospace",
+   "narracion": "Con aire demasiado fino, las alas sostienen menos y los motores empujan menos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 2400,
+   "prefijo": "≤ ",
+   "sufijo": " m",
+   "etiqueta": "altura equivalente en la cabina (límite de la FAA)",
+   "fuente": "14 CFR §25.841 (FAA, EE. UU.)",
+   "iconos": [
+    "avion"
+   ],
+   "narracion": "Adentro, la cabina se presuriza como si estuvieras a dos mil cuatrocientos metros."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Si falla la presión:",
+    "*segundos* para actuar"
+   ],
+   "pose": "sorpresa",
+   "objeto": "reloj",
+   "escenario": "interior",
+   "fuente": "FAA AC 61-107B",
+   "narracion": "Si la cabina pierde presión a esa altura, hay segundos para ponerse la máscara."
+  },
+  {
+   "tipo": "numero",
+   "valor": 15,
+   "sufijo": "–30 s",
+   "etiqueta": "de conciencia útil a 35.000 pies tras una despresurización rápida",
+   "fuente": "FAA AC 61-107B CHG 1",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "A unos once kilómetros, quedan apenas quince a treinta segundos de conciencia útil."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "*-55 °C* afuera",
+   "narracion": "Y vos, tranquilo en tu asiento, con cincuenta y cinco bajo cero afuera."
+  }
+ ]
+}

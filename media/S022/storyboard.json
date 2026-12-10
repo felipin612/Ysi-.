@@ -1,0 +1,180 @@
+{
+ "id": "S022",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "antiguo",
+ "categoria": "H",
+ "idea": "I044",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-10",
+  "notas": "Fuentes abiertas el 10/12: Ministerio de Seguridad de la Provincia de Buenos Aires, biografía de Vucetich y audiolibros (29/06/1892, Necochea, doble filicidio; 'primer caso conocido' de rastros digitales aplicados a un delito; cuatro tipos: arco, presilla interna, presilla externa y verticilo; nombre 'dactiloscopía' propuesto por Latzina; en 1905 Argentina adopta la dactiloscopía); Casa Rosada, Día de la Criminalística (Vucetich nacido en Croacia, 1858-1925, en la Policía de la Provincia de Buenos Aires desde 1888; Policía de la Capital lo incorpora en 1905); NLM/NIH Visible Proofs ('first successful use of fingerprint identification in a murder investigation'); Encyclopedia.com (primer uso oficial 01/09/1891); Wikipedia, Francisca Rojas (inspector Álvarez, huella con sangre, la acusación al vecino que tenía coartada, confesión). No se usa el nombre de pila del inspector (solo fuente periodística) ni el lugar exacto de la huella (fuentes difieren: 'una madera de la casa')."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Una huella con *sangre*",
+   "etiqueta": "1892",
+   "pose": "sorpresa",
+   "iconos": [
+    "huella",
+    "lupa"
+   ],
+   "escenario": "antiguo",
+   "fondo3d": "campo",
+   "narracion": "En mil ochocientos noventa y dos, una huella con sangre resolvió un crimen."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Necochea,",
+    "*29 de junio de 1892*"
+   ],
+   "pose": "triste",
+   "objeto": "casa",
+   "escenario": "antiguo",
+   "fuente": "Ministerio de Seguridad PBA",
+   "narracion": "Necochea. Dos chicos aparecen muertos y su madre, herida, acusa a un vecino."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El vecino tenía",
+    "*coartada*"
+   ],
+   "pose": "piensa",
+   "objeto": "reloj",
+   "escenario": "antiguo",
+   "fuente": "Ministerio de Seguridad PBA",
+   "narracion": "Pero el vecino tenía coartada. El caso no cerraba."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "señala",
+   "texto": "Una marca en la *madera*",
+   "iconos": [
+    "huella",
+    "lupa"
+   ],
+   "escenario": "interior",
+   "narracion": "El inspector Álvarez vio una huella con sangre en una madera de la casa."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Rumbo a *La Plata*",
+   "objeto": "huella",
+   "escenario": "campo",
+   "narracion": "Cortó ese pedazo de madera y lo llevó a La Plata."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Juan *Vucetich*",
+    "nacido en Croacia"
+   ],
+   "pose": "explica",
+   "objeto": "libro",
+   "escenario": "interior",
+   "fuente": "Casa Rosada (Presidencia)",
+   "narracion": "Ahí trabajaba Juan Vucetich, un policía nacido en Croacia."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Desde *1891*",
+    "archivaba huellas"
+   ],
+   "pose": "sostiene",
+   "objeto": "libro",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "archivaba"
+    }
+   ],
+   "fuente": "NLM/NIH · Encyclopedia.com",
+   "narracion": "Desde mil ochocientos noventa y uno, archivaba las huellas de los detenidos."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "4 tipos *básicos*",
+   "items": [
+    "Arco",
+    "Presilla interna",
+    "Presilla externa",
+    "Verticilo"
+   ],
+   "iconos_items": [
+    "huella",
+    "huella",
+    "huella",
+    "huella"
+   ],
+   "fuente": "Ministerio de Seguridad PBA",
+   "narracion": "Su sistema ordenaba cada huella en cuatro tipos básicos."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿De *quién* era?",
+   "pose": "piensa",
+   "iconos": [
+    "huella",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Compararon la huella de la madera. ¿De quién era?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Era de la *madre*",
+    "Francisca Rojas confesó"
+   ],
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "escenario": "antiguo",
+   "fuente": "Ministerio de Seguridad PBA",
+   "narracion": "Era de la madre, Francisca Rojas. Y terminó confesando."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El primer crimen",
+    "resuelto con *huellas*"
+   ],
+   "pose": "feliz",
+   "objeto": "globo",
+   "escenario": "antiguo",
+   "stickers": [
+    {
+     "n": "bandera_arg",
+     "en": "mundo"
+    }
+   ],
+   "fuente": "NLM/NIH: Visible Proofs",
+   "narracion": "Se considera el primer crimen del mundo resuelto con huellas dactilares."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*1905*",
+    "lo adopta la Policía de la Capital"
+   ],
+   "pose": "explica",
+   "objeto": "escudo",
+   "escenario": "ciudad",
+   "fuente": "Casa Rosada · Ministerio de Seguridad PBA",
+   "narracion": "En mil novecientos cinco, la Policía de la Capital adoptó su método."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Una *huella*",
+   "narracion": "Y todo empezó con una sola huella con sangre, en Necochea."
+  }
+ ]
+}
