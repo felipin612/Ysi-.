@@ -127,8 +127,8 @@
   "aac_kbps_despues": 169,
   "video_md5_igual": true
  },
- "aceptada": false,
- "motivo_rechazo": "no cumple",
+ "aceptada": true,
+ "motivo_rechazo": null,
  "version": "v4",
  "archivo": "publicar/S017_v4.mp4"
 }
