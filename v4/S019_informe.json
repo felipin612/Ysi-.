@@ -1,0 +1,130 @@
+{
+ "pieza": "S019",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.329,
+  "BAK": 4.042,
+  "OVRL": 3.1,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.366,
+   "BAK": 4.108,
+   "OVRL": 3.15,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.6
+  },
+  "limite_30dB": {
+   "SIG": 3.36,
+   "BAK": 4.08,
+   "OVRL": 3.133,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.373,
+   "BAK": 4.124,
+   "OVRL": 3.163,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.363,
+   "BAK": 4.123,
+   "OVRL": 3.157,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.371,
+   "BAK": 4.141,
+   "OVRL": 3.171,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.366,
+   "BAK": 4.141,
+   "OVRL": 3.168,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.366,
+  "BAK": 4.135,
+  "OVRL": 3.165,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.9,
+  "despues": -5.1,
+  "reduccion_db": 4.2,
+  "cuadros": 120
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.84,
+   "300-1000Hz": 43.17,
+   "1000-3000Hz": 33.99,
+   "3000-6000Hz": 23.96,
+   "6000-10000Hz": 12.81,
+   "10000-16000Hz": 1.97
+  },
+  "despues": {
+   "80-300Hz": 37.39,
+   "300-1000Hz": 42.68,
+   "1000-3000Hz": 33.49,
+   "3000-6000Hz": 23.38,
+   "6000-10000Hz": 11.85,
+   "10000-16000Hz": -3.24
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.5,
+   "3000-6000Hz": -0.58,
+   "6000-10000Hz": -0.96,
+   "10000-16000Hz": -5.21
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.6,
+  "correlacion_con_espectro_de_voz": 0.987
+ },
+ "whisper": {
+  "palabras_antes": 134,
+  "palabras_despues": 135,
+  "diferencia": 0.0112,
+  "antes": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos midieron el carbono del centro del cristalino. Así fecharon a 28 hembras y la más grande dio un resultado increíble. Medías 5 metros, su edad entre 272 y 512 años. Lo más p",
+  "despues": "Este tiburón podría haber nacido hace unos 400 años y sigue nadando. Es el tiburón de Groenlandia, viven aguas heladas y profundas del Atlántico Norte. Pero, ¿cómo sabes la edad de un tiburón que no tiene documento? Por los ojos, midieron el carbono del centro del cristalino. Así, fecharon a 28 hembras, y la más grande dio un resultado increíble. Medías 5 metros, su edad, entre 272 y 512 años. Lo "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.4,
+  "final_lufs": -15.0,
+  "final_tp": -2.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 10,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.29,
+  "duracion_despues": 45.29,
+  "cuadros_antes": 1358,
+  "cuadros_despues": 1358,
+  "aac_kbps_antes": 111,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ }
+}
