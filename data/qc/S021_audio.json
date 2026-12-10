@@ -1,0 +1,132 @@
+{
+ "pieza": "S021",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.204,
+  "BAK": 3.988,
+  "OVRL": 2.961,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.296,
+   "BAK": 4.086,
+   "OVRL": 3.08,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.3
+  },
+  "limite_30dB": {
+   "SIG": 3.295,
+   "BAK": 4.07,
+   "OVRL": 3.072,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.2
+  },
+  "doble_pasada": {
+   "SIG": 3.305,
+   "BAK": 4.087,
+   "OVRL": 3.085,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.6
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.308,
+   "BAK": 4.096,
+   "OVRL": 3.094,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.312,
+   "BAK": 4.105,
+   "OVRL": 3.099,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.312,
+   "BAK": 4.104,
+   "OVRL": 3.099,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.324,
+  "BAK": 4.116,
+  "OVRL": 3.114,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.7,
+  "despues": -9.2,
+  "reduccion_db": 5.5,
+  "cuadros": 109
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.57,
+   "300-1000Hz": 43.01,
+   "1000-3000Hz": 33.84,
+   "3000-6000Hz": 24.04,
+   "6000-10000Hz": 13.83,
+   "10000-16000Hz": 2.34
+  },
+  "despues": {
+   "80-300Hz": 38.12,
+   "300-1000Hz": 42.52,
+   "1000-3000Hz": 33.33,
+   "3000-6000Hz": 23.45,
+   "6000-10000Hz": 12.78,
+   "10000-16000Hz": -3.47
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.51,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -1.05,
+   "10000-16000Hz": -5.81
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.987
+ },
+ "whisper": {
+  "palabras_antes": 132,
+  "palabras_despues": 131,
+  "diferencia": 0.0114,
+  "antes": "La lluvia de estrellas de mañana no viene de un cometa. Viene de una roca, el asteroide 3200 Phyton. Lo encontraron en 1983, en imágenes de un satélite. Mide unos 5 km de ancho. Y en su órbita se acerca el sol más que mercurio. Ahí, su superficie se calienta a más de 700 grados. Cada diciembre, la Tierra cruza el rasto de restos que deja Phyton. Esos granitos entran a 35 km por segundo y se encien",
+  "despues": "La lluvia de estrellas de mañana no viene de un cometa. Viene de una roca, el asteroide 3200 Phyton. Lo encontraron en 1983, en imágenes de un satélite. Mide unos 5 km de ancho. Y en su órbita se acerca el sol más que mercurio. Ahí, su superficie se calienta a más de 700 grados. Cada diciembre, la Tierra cruza el rasto de restos que deja Phyton. Esos granitos entran a 35 km por segundo y se encien"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.0,
+  "final_lufs": -15.0,
+  "final_tp": -2.0
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 44.202,
+  "duracion_despues": 44.202,
+  "cuadros_antes": 1325,
+  "cuadros_despues": 1325,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 164,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

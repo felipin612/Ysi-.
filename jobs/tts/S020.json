@@ -1,0 +1,912 @@
+{
+ "id": "S020",
+ "formato": "9:16",
+ "out_dir": "media/S020/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Los flamencos nacen grises. Y el rosado se lo ganan comiendo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Entonces, ¿de dónde sale ese color tan rosado?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Todo empieza en algas diminutas, que comen unos crustáceos llamados artemia.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Esas algas tienen pigmentos naturales llamados carotenoides.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "El flamenco come artemia y esos pigmentos terminan tiñendo sus plumas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Un pichón tarda entre dos y tres años en ponerse rosado.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Mientras tanto, papá y mamá lo alimentan con una leche roja del buche.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Pero regalar tanto pigmento tiene un costo para los padres.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Al final de la temporada de cría, los padres quedan casi blancos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Por eso, en los zoológicos les agregan un pigmento a la comida: cantaxantina.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Y en Argentina viven tres especies: austral, andino y de James.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Así que un flamenco rosado es, literalmente, lo que come. Porque nace gris.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S020/voz/s01.wav",
+   "dur": 2.96,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los flamencos nacen grises y el rosado se lo ganan comiendo"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "flamencos",
+     "t0": 0.161,
+     "t1": 0.607
+    },
+    {
+     "w": "nacen",
+     "t0": 0.607,
+     "t1": 1.0
+    },
+    {
+     "w": "grises.",
+     "t0": 1.0,
+     "t1": 1.321
+    },
+    {
+     "w": "Y",
+     "t0": 1.321,
+     "t1": 1.643
+    },
+    {
+     "w": "el",
+     "t0": 1.643,
+     "t1": 1.75
+    },
+    {
+     "w": "rosado",
+     "t0": 1.75,
+     "t1": 2.089
+    },
+    {
+     "w": "se",
+     "t0": 2.089,
+     "t1": 2.232
+    },
+    {
+     "w": "lo",
+     "t0": 2.232,
+     "t1": 2.304
+    },
+    {
+     "w": "ganan",
+     "t0": 2.304,
+     "t1": 2.518
+    },
+    {
+     "w": "comiendo.",
+     "t0": 2.518,
+     "t1": 2.839
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S020/voz/s02.wav",
+   "dur": 2.65,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces de donde sale ese color tan rosado"
+   },
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.536
+    },
+    {
+     "w": "¿de",
+     "t0": 0.929,
+     "t1": 1.125
+    },
+    {
+     "w": "dónde",
+     "t0": 1.125,
+     "t1": 1.268
+    },
+    {
+     "w": "sale",
+     "t0": 1.268,
+     "t1": 1.518
+    },
+    {
+     "w": "ese",
+     "t0": 1.518,
+     "t1": 1.696
+    },
+    {
+     "w": "color",
+     "t0": 1.696,
+     "t1": 1.929
+    },
+    {
+     "w": "tan",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "rosado?",
+     "t0": 2.107,
+     "t1": 2.536
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S020/voz/s03.wav",
+   "dur": 3.69,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 2,
+    "oido": "todo empieza en algas diminutas que comen unos crustacios llamados artemia"
+   },
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "empieza",
+     "t0": 0.214,
+     "t1": 0.589
+    },
+    {
+     "w": "en",
+     "t0": 0.589,
+     "t1": 0.821
+    },
+    {
+     "w": "algas",
+     "t0": 0.821,
+     "t1": 1.054
+    },
+    {
+     "w": "diminutas,",
+     "t0": 1.054,
+     "t1": 1.625
+    },
+    {
+     "w": "que",
+     "t0": 1.625,
+     "t1": 1.839
+    },
+    {
+     "w": "comen",
+     "t0": 1.839,
+     "t1": 2.036
+    },
+    {
+     "w": "unos",
+     "t0": 2.036,
+     "t1": 2.232
+    },
+    {
+     "w": "crustáceos",
+     "t0": 2.232,
+     "t1": 2.804
+    },
+    {
+     "w": "llamados",
+     "t0": 2.804,
+     "t1": 3.161
+    },
+    {
+     "w": "artemia.",
+     "t0": 3.161,
+     "t1": 3.571
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S020/voz/s04.wav",
+   "dur": 2.97,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esas algas tienen pigmentos naturales llamados carotenoides"
+   },
+   "palabras": [
+    {
+     "w": "Esas",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "algas",
+     "t0": 0.321,
+     "t1": 0.589
+    },
+    {
+     "w": "tienen",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "pigmentos",
+     "t0": 0.768,
+     "t1": 1.268
+    },
+    {
+     "w": "naturales",
+     "t0": 1.268,
+     "t1": 1.732
+    },
+    {
+     "w": "llamados",
+     "t0": 1.732,
+     "t1": 2.125
+    },
+    {
+     "w": "carotenoides.",
+     "t0": 2.125,
+     "t1": 2.857
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S020/voz/s05.wav",
+   "dur": 3.65,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "el flamenco come artemia y esos pigmentos terminan tiniendo sus plumas"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "flamenco",
+     "t0": 0.107,
+     "t1": 0.571
+    },
+    {
+     "w": "come",
+     "t0": 0.571,
+     "t1": 0.804
+    },
+    {
+     "w": "artemia",
+     "t0": 0.804,
+     "t1": 1.214
+    },
+    {
+     "w": "y",
+     "t0": 1.214,
+     "t1": 1.429
+    },
+    {
+     "w": "esos",
+     "t0": 1.429,
+     "t1": 1.589
+    },
+    {
+     "w": "pigmentos",
+     "t0": 1.589,
+     "t1": 2.179
+    },
+    {
+     "w": "terminan",
+     "t0": 2.179,
+     "t1": 2.661
+    },
+    {
+     "w": "tiñendo",
+     "t0": 2.661,
+     "t1": 3.0
+    },
+    {
+     "w": "sus",
+     "t0": 3.0,
+     "t1": 3.143
+    },
+    {
+     "w": "plumas.",
+     "t0": 3.143,
+     "t1": 3.536
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S020/voz/s06.wav",
+   "dur": 2.95,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "un pichon tarva entre dos y tres anos en ponerse rosado"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "pichón",
+     "t0": 0.196,
+     "t1": 0.571
+    },
+    {
+     "w": "tarda",
+     "t0": 0.571,
+     "t1": 0.911
+    },
+    {
+     "w": "entre",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "dos",
+     "t0": 1.107,
+     "t1": 1.339
+    },
+    {
+     "w": "y",
+     "t0": 1.339,
+     "t1": 1.464
+    },
+    {
+     "w": "tres",
+     "t0": 1.464,
+     "t1": 1.661
+    },
+    {
+     "w": "años",
+     "t0": 1.661,
+     "t1": 1.911
+    },
+    {
+     "w": "en",
+     "t0": 1.911,
+     "t1": 2.089
+    },
+    {
+     "w": "ponerse",
+     "t0": 2.089,
+     "t1": 2.446
+    },
+    {
+     "w": "rosado.",
+     "t0": 2.446,
+     "t1": 2.839
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S020/voz/s07.wav",
+   "dur": 3.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mientras tanto papa y mama lo alimentan con una leche roja del buche"
+   },
+   "palabras": [
+    {
+     "w": "Mientras",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "tanto,",
+     "t0": 0.214,
+     "t1": 0.554
+    },
+    {
+     "w": "papá",
+     "t0": 0.768,
+     "t1": 1.107
+    },
+    {
+     "w": "y",
+     "t0": 1.107,
+     "t1": 1.107
+    },
+    {
+     "w": "mamá",
+     "t0": 1.107,
+     "t1": 1.339
+    },
+    {
+     "w": "lo",
+     "t0": 1.339,
+     "t1": 1.411
+    },
+    {
+     "w": "alimentan",
+     "t0": 1.411,
+     "t1": 1.821
+    },
+    {
+     "w": "con",
+     "t0": 1.821,
+     "t1": 1.964
+    },
+    {
+     "w": "una",
+     "t0": 1.964,
+     "t1": 2.125
+    },
+    {
+     "w": "leche",
+     "t0": 2.125,
+     "t1": 2.286
+    },
+    {
+     "w": "roja",
+     "t0": 2.286,
+     "t1": 2.589
+    },
+    {
+     "w": "del",
+     "t0": 2.589,
+     "t1": 2.732
+    },
+    {
+     "w": "buche.",
+     "t0": 2.732,
+     "t1": 3.0
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S020/voz/s08.wav",
+   "dur": 2.44,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero regalar tanto pigmento tiene un costo para los padres"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "regalar",
+     "t0": 0.125,
+     "t1": 0.5
+    },
+    {
+     "w": "tanto",
+     "t0": 0.5,
+     "t1": 0.75
+    },
+    {
+     "w": "pigmento",
+     "t0": 0.75,
+     "t1": 1.286
+    },
+    {
+     "w": "tiene",
+     "t0": 1.286,
+     "t1": 1.446
+    },
+    {
+     "w": "un",
+     "t0": 1.446,
+     "t1": 1.554
+    },
+    {
+     "w": "costo",
+     "t0": 1.554,
+     "t1": 1.875
+    },
+    {
+     "w": "para",
+     "t0": 1.875,
+     "t1": 1.982
+    },
+    {
+     "w": "los",
+     "t0": 1.982,
+     "t1": 2.107
+    },
+    {
+     "w": "padres.",
+     "t0": 2.107,
+     "t1": 2.339
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S020/voz/s09.wav",
+   "dur": 3.26,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al final de la temporada de cria los padres quedan casi blancos"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "final",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "de",
+     "t0": 0.393,
+     "t1": 0.536
+    },
+    {
+     "w": "la",
+     "t0": 0.536,
+     "t1": 0.589
+    },
+    {
+     "w": "temporada",
+     "t0": 0.589,
+     "t1": 0.911
+    },
+    {
+     "w": "de",
+     "t0": 0.911,
+     "t1": 1.143
+    },
+    {
+     "w": "cría,",
+     "t0": 1.143,
+     "t1": 1.446
+    },
+    {
+     "w": "los",
+     "t0": 1.821,
+     "t1": 1.911
+    },
+    {
+     "w": "padres",
+     "t0": 1.911,
+     "t1": 2.196
+    },
+    {
+     "w": "quedan",
+     "t0": 2.196,
+     "t1": 2.518
+    },
+    {
+     "w": "casi",
+     "t0": 2.518,
+     "t1": 2.643
+    },
+    {
+     "w": "blancos.",
+     "t0": 2.643,
+     "t1": 3.161
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S020/voz/s10.wav",
+   "dur": 4.01,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso en los zoologicos les agregan un pigmento a la comida cantaxantina"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.071
+    },
+    {
+     "w": "eso,",
+     "t0": 0.071,
+     "t1": 0.286
+    },
+    {
+     "w": "en",
+     "t0": 0.589,
+     "t1": 0.679
+    },
+    {
+     "w": "los",
+     "t0": 0.679,
+     "t1": 0.804
+    },
+    {
+     "w": "zoológicos",
+     "t0": 0.804,
+     "t1": 1.482
+    },
+    {
+     "w": "les",
+     "t0": 1.482,
+     "t1": 1.661
+    },
+    {
+     "w": "agregan",
+     "t0": 1.661,
+     "t1": 2.054
+    },
+    {
+     "w": "un",
+     "t0": 2.054,
+     "t1": 2.125
+    },
+    {
+     "w": "pigmento",
+     "t0": 2.125,
+     "t1": 2.607
+    },
+    {
+     "w": "a",
+     "t0": 2.607,
+     "t1": 2.625
+    },
+    {
+     "w": "la",
+     "t0": 2.625,
+     "t1": 2.696
+    },
+    {
+     "w": "comida:",
+     "t0": 2.696,
+     "t1": 2.946
+    },
+    {
+     "w": "cantaxantina.",
+     "t0": 3.161,
+     "t1": 3.893
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S020/voz/s11.wav",
+   "dur": 3.7,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.818,
+    "tomas": 4,
+    "oido": "y en argentina viven tres especies austral andino y the hames"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "en",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "Argentina",
+     "t0": 0.25,
+     "t1": 0.643
+    },
+    {
+     "w": "viven",
+     "t0": 0.643,
+     "t1": 1.054
+    },
+    {
+     "w": "tres",
+     "t0": 1.054,
+     "t1": 1.268
+    },
+    {
+     "w": "especies:",
+     "t0": 1.268,
+     "t1": 1.839
+    },
+    {
+     "w": "austral,",
+     "t0": 2.0,
+     "t1": 2.357
+    },
+    {
+     "w": "andino",
+     "t0": 2.643,
+     "t1": 3.0
+    },
+    {
+     "w": "y",
+     "t0": 3.0,
+     "t1": 3.232
+    },
+    {
+     "w": "de",
+     "t0": 3.232,
+     "t1": 3.411
+    },
+    {
+     "w": "James.",
+     "t0": 3.411,
+     "t1": 3.589
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S020/voz/s12.wav",
+   "dur": 4.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que un flamenco rosado es literalmente lo que come porque nace gris"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "que",
+     "t0": 0.25,
+     "t1": 0.393
+    },
+    {
+     "w": "un",
+     "t0": 0.393,
+     "t1": 0.482
+    },
+    {
+     "w": "flamenco",
+     "t0": 0.482,
+     "t1": 0.839
+    },
+    {
+     "w": "rosado",
+     "t0": 0.839,
+     "t1": 1.214
+    },
+    {
+     "w": "es,",
+     "t0": 1.214,
+     "t1": 1.429
+    },
+    {
+     "w": "literalmente,",
+     "t0": 1.607,
+     "t1": 2.25
+    },
+    {
+     "w": "lo",
+     "t0": 2.464,
+     "t1": 2.554
+    },
+    {
+     "w": "que",
+     "t0": 2.554,
+     "t1": 2.661
+    },
+    {
+     "w": "come.",
+     "t0": 2.661,
+     "t1": 2.893
+    },
+    {
+     "w": "Porque",
+     "t0": 3.179,
+     "t1": 3.393
+    },
+    {
+     "w": "nace",
+     "t0": 3.393,
+     "t1": 3.679
+    },
+    {
+     "w": "gris.",
+     "t0": 3.679,
+     "t1": 3.982
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s11"
+ ],
+ "finished": "2026-12-10T11:17:19+0000",
+ "seconds": 822
+}

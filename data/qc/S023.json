@@ -1,0 +1,78 @@
+[
+ {
+  "id": "S023",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/S023.mp4",
+  "sha256": "47365b62109f353ec51f05092fa76f8253d67dfe3bc5ad1d60f9f09158ee2a7b",
+  "fecha": "2026-12-10T09:12:54-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "44.9s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.0 LUFS, pico -2.2 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.6s, 12 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 4.5s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/S023/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 56 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 44.86s vs escenas 44.73s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "47365b62109f353e"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "remisiones al largo sin largo_relacionado: []"
+   }
+  ],
+  "duracion": 44.86,
+  "lufs": -15.0
+ }
+]

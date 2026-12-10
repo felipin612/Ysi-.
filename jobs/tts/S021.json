@@ -1,0 +1,955 @@
+{
+ "id": "S021",
+ "formato": "9:16",
+ "out_dir": "media/S021/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La lluvia de estrellas de mañana no viene de un cometa.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Viene de una roca: el asteroide tres mil doscientos Faetón.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Lo encontraron en mil novecientos ochenta y tres, en imágenes de un satélite.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Mide unos cinco kilómetros de ancho.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Y en su órbita se acerca al Sol más que Mercurio.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Ahí, su superficie se calienta a más de setecientos grados.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Cada diciembre, la Tierra cruza el rastro de restos que deja Faetón.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "Esos granitos entran a treinta y cinco kilómetros por segundo y se encienden.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "Con un cielo perfecto, hasta ciento cincuenta por hora. En la práctica, menos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "El pico es la noche del trece al catorce, con muy poca Luna.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "Desde Argentina se ven menos. Lo mejor: después de medianoche, cerca de las dos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "Así que mañana, si ves una estrella fugaz, es un pedacito de una roca.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S021/voz/s01.wav",
+   "dur": 2.28,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la lluvia de estrellas de manana no viene de un cometa"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "lluvia",
+     "t0": 0.125,
+     "t1": 0.411
+    },
+    {
+     "w": "de",
+     "t0": 0.411,
+     "t1": 0.482
+    },
+    {
+     "w": "estrellas",
+     "t0": 0.482,
+     "t1": 0.875
+    },
+    {
+     "w": "de",
+     "t0": 0.875,
+     "t1": 0.946
+    },
+    {
+     "w": "mañana",
+     "t0": 0.946,
+     "t1": 1.196
+    },
+    {
+     "w": "no",
+     "t0": 1.196,
+     "t1": 1.446
+    },
+    {
+     "w": "viene",
+     "t0": 1.446,
+     "t1": 1.607
+    },
+    {
+     "w": "de",
+     "t0": 1.607,
+     "t1": 1.75
+    },
+    {
+     "w": "un",
+     "t0": 1.75,
+     "t1": 1.804
+    },
+    {
+     "w": "cometa.",
+     "t0": 1.804,
+     "t1": 2.179
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S021/voz/s02.wav",
+   "dur": 3.11,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "viene de una roca el asteroide tres mil doscientos phyton"
+   },
+   "palabras": [
+    {
+     "w": "Viene",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "de",
+     "t0": 0.232,
+     "t1": 0.375
+    },
+    {
+     "w": "una",
+     "t0": 0.375,
+     "t1": 0.482
+    },
+    {
+     "w": "roca:",
+     "t0": 0.482,
+     "t1": 0.857
+    },
+    {
+     "w": "el",
+     "t0": 1.071,
+     "t1": 1.143
+    },
+    {
+     "w": "asteroide",
+     "t0": 1.143,
+     "t1": 1.643
+    },
+    {
+     "w": "tres",
+     "t0": 1.643,
+     "t1": 1.911
+    },
+    {
+     "w": "mil",
+     "t0": 1.911,
+     "t1": 2.179
+    },
+    {
+     "w": "doscientos",
+     "t0": 2.179,
+     "t1": 2.446
+    },
+    {
+     "w": "Faetón.",
+     "t0": 2.446,
+     "t1": 3.0
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S021/voz/s03.wav",
+   "dur": 3.75,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo encontraron en mil novecientos ochenta y tres en imagenes de un satelite"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "encontraron",
+     "t0": 0.179,
+     "t1": 0.732
+    },
+    {
+     "w": "en",
+     "t0": 0.732,
+     "t1": 0.929
+    },
+    {
+     "w": "mil",
+     "t0": 0.929,
+     "t1": 1.132
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.132,
+     "t1": 1.336
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.336,
+     "t1": 1.539
+    },
+    {
+     "w": "y",
+     "t0": 1.539,
+     "t1": 1.743
+    },
+    {
+     "w": "tres,",
+     "t0": 1.743,
+     "t1": 1.946
+    },
+    {
+     "w": "en",
+     "t0": 1.946,
+     "t1": 2.536
+    },
+    {
+     "w": "imágenes",
+     "t0": 2.536,
+     "t1": 2.911
+    },
+    {
+     "w": "de",
+     "t0": 2.911,
+     "t1": 3.107
+    },
+    {
+     "w": "un",
+     "t0": 3.107,
+     "t1": 3.196
+    },
+    {
+     "w": "satélite.",
+     "t0": 3.196,
+     "t1": 3.643
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S021/voz/s04.wav",
+   "dur": 1.65,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mide unos cinco kilometros de ancho"
+   },
+   "palabras": [
+    {
+     "w": "Mide",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "unos",
+     "t0": 0.321,
+     "t1": 0.464
+    },
+    {
+     "w": "cinco",
+     "t0": 0.464,
+     "t1": 0.732
+    },
+    {
+     "w": "kilómetros",
+     "t0": 0.732,
+     "t1": 1.143
+    },
+    {
+     "w": "de",
+     "t0": 1.143,
+     "t1": 1.304
+    },
+    {
+     "w": "ancho.",
+     "t0": 1.304,
+     "t1": 1.536
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S021/voz/s05.wav",
+   "dur": 2.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "y en su orbita se acerca el sol mas que mercurio"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "en",
+     "t0": 0.179,
+     "t1": 0.268
+    },
+    {
+     "w": "su",
+     "t0": 0.268,
+     "t1": 0.411
+    },
+    {
+     "w": "órbita",
+     "t0": 0.411,
+     "t1": 0.804
+    },
+    {
+     "w": "se",
+     "t0": 0.804,
+     "t1": 1.0
+    },
+    {
+     "w": "acerca",
+     "t0": 1.0,
+     "t1": 1.286
+    },
+    {
+     "w": "al",
+     "t0": 1.286,
+     "t1": 1.429
+    },
+    {
+     "w": "Sol",
+     "t0": 1.429,
+     "t1": 1.589
+    },
+    {
+     "w": "más",
+     "t0": 1.589,
+     "t1": 1.893
+    },
+    {
+     "w": "que",
+     "t0": 1.893,
+     "t1": 2.036
+    },
+    {
+     "w": "Mercurio.",
+     "t0": 2.036,
+     "t1": 2.5
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S021/voz/s06.wav",
+   "dur": 3.16,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ahi su superficie se calienta a mas de setecientos grados"
+   },
+   "palabras": [
+    {
+     "w": "Ahí,",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "su",
+     "t0": 0.286,
+     "t1": 0.625
+    },
+    {
+     "w": "superficie",
+     "t0": 0.625,
+     "t1": 1.107
+    },
+    {
+     "w": "se",
+     "t0": 1.107,
+     "t1": 1.196
+    },
+    {
+     "w": "calienta",
+     "t0": 1.196,
+     "t1": 1.696
+    },
+    {
+     "w": "a",
+     "t0": 1.696,
+     "t1": 1.714
+    },
+    {
+     "w": "más",
+     "t0": 1.714,
+     "t1": 1.857
+    },
+    {
+     "w": "de",
+     "t0": 1.857,
+     "t1": 2.0
+    },
+    {
+     "w": "setecientos",
+     "t0": 2.0,
+     "t1": 2.393
+    },
+    {
+     "w": "grados.",
+     "t0": 2.393,
+     "t1": 3.054
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S021/voz/s07.wav",
+   "dur": 3.29,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "cada diciembre la tierra cruza el rastro de restos que deja fayton"
+   },
+   "palabras": [
+    {
+     "w": "Cada",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "diciembre,",
+     "t0": 0.214,
+     "t1": 0.768
+    },
+    {
+     "w": "la",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "Tierra",
+     "t0": 1.036,
+     "t1": 1.25
+    },
+    {
+     "w": "cruza",
+     "t0": 1.25,
+     "t1": 1.607
+    },
+    {
+     "w": "el",
+     "t0": 1.607,
+     "t1": 1.679
+    },
+    {
+     "w": "rastro",
+     "t0": 1.679,
+     "t1": 2.0
+    },
+    {
+     "w": "de",
+     "t0": 2.0,
+     "t1": 2.071
+    },
+    {
+     "w": "restos",
+     "t0": 2.071,
+     "t1": 2.464
+    },
+    {
+     "w": "que",
+     "t0": 2.464,
+     "t1": 2.625
+    },
+    {
+     "w": "deja",
+     "t0": 2.625,
+     "t1": 2.839
+    },
+    {
+     "w": "Faetón.",
+     "t0": 2.839,
+     "t1": 3.179
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S021/voz/s08.wav",
+   "dur": 3.62,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esos granitos entran a treinta y cinco kilometros por segundo y se encienden"
+   },
+   "palabras": [
+    {
+     "w": "Esos",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "granitos",
+     "t0": 0.232,
+     "t1": 0.679
+    },
+    {
+     "w": "entran",
+     "t0": 0.679,
+     "t1": 1.107
+    },
+    {
+     "w": "a",
+     "t0": 1.107,
+     "t1": 1.214
+    },
+    {
+     "w": "treinta",
+     "t0": 1.214,
+     "t1": 1.381
+    },
+    {
+     "w": "y",
+     "t0": 1.381,
+     "t1": 1.548
+    },
+    {
+     "w": "cinco",
+     "t0": 1.548,
+     "t1": 1.714
+    },
+    {
+     "w": "kilómetros",
+     "t0": 1.714,
+     "t1": 2.214
+    },
+    {
+     "w": "por",
+     "t0": 2.214,
+     "t1": 2.446
+    },
+    {
+     "w": "segundo",
+     "t0": 2.446,
+     "t1": 2.804
+    },
+    {
+     "w": "y",
+     "t0": 2.804,
+     "t1": 3.018
+    },
+    {
+     "w": "se",
+     "t0": 3.018,
+     "t1": 3.143
+    },
+    {
+     "w": "encienden.",
+     "t0": 3.143,
+     "t1": 3.518
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S021/voz/s09.wav",
+   "dur": 3.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con un cielo perfecto hasta ciento cincuenta por hora en la practica menos"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "un",
+     "t0": 0.196,
+     "t1": 0.286
+    },
+    {
+     "w": "cielo",
+     "t0": 0.286,
+     "t1": 0.464
+    },
+    {
+     "w": "perfecto,",
+     "t0": 0.464,
+     "t1": 1.143
+    },
+    {
+     "w": "hasta",
+     "t0": 1.143,
+     "t1": 1.375
+    },
+    {
+     "w": "ciento",
+     "t0": 1.375,
+     "t1": 1.554
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.554,
+     "t1": 1.732
+    },
+    {
+     "w": "por",
+     "t0": 1.732,
+     "t1": 2.268
+    },
+    {
+     "w": "hora.",
+     "t0": 2.268,
+     "t1": 2.446
+    },
+    {
+     "w": "En",
+     "t0": 2.446,
+     "t1": 2.679
+    },
+    {
+     "w": "la",
+     "t0": 2.679,
+     "t1": 2.75
+    },
+    {
+     "w": "práctica,",
+     "t0": 2.75,
+     "t1": 3.179
+    },
+    {
+     "w": "menos.",
+     "t0": 3.179,
+     "t1": 3.5
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S021/voz/s10.wav",
+   "dur": 2.69,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el pico es la noche del trece al catorce con muy poca luna"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "pico",
+     "t0": 0.125,
+     "t1": 0.375
+    },
+    {
+     "w": "es",
+     "t0": 0.375,
+     "t1": 0.464
+    },
+    {
+     "w": "la",
+     "t0": 0.464,
+     "t1": 0.554
+    },
+    {
+     "w": "noche",
+     "t0": 0.554,
+     "t1": 0.732
+    },
+    {
+     "w": "del",
+     "t0": 0.732,
+     "t1": 0.911
+    },
+    {
+     "w": "trece",
+     "t0": 0.911,
+     "t1": 1.143
+    },
+    {
+     "w": "al",
+     "t0": 1.143,
+     "t1": 1.268
+    },
+    {
+     "w": "catorce,",
+     "t0": 1.268,
+     "t1": 1.625
+    },
+    {
+     "w": "con",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "muy",
+     "t0": 2.018,
+     "t1": 2.143
+    },
+    {
+     "w": "poca",
+     "t0": 2.143,
+     "t1": 2.357
+    },
+    {
+     "w": "Luna.",
+     "t0": 2.357,
+     "t1": 2.589
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S021/voz/s11.wav",
+   "dur": 3.96,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "desde argentina se ven menos lo mejor despues de medianoche cerca de las dos"
+   },
+   "palabras": [
+    {
+     "w": "Desde",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "Argentina",
+     "t0": 0.232,
+     "t1": 0.696
+    },
+    {
+     "w": "se",
+     "t0": 0.696,
+     "t1": 0.982
+    },
+    {
+     "w": "ven",
+     "t0": 0.982,
+     "t1": 1.089
+    },
+    {
+     "w": "menos.",
+     "t0": 1.089,
+     "t1": 1.357
+    },
+    {
+     "w": "Lo",
+     "t0": 1.679,
+     "t1": 1.768
+    },
+    {
+     "w": "mejor:",
+     "t0": 1.768,
+     "t1": 2.0
+    },
+    {
+     "w": "después",
+     "t0": 2.0,
+     "t1": 2.393
+    },
+    {
+     "w": "de",
+     "t0": 2.393,
+     "t1": 2.625
+    },
+    {
+     "w": "medianoche,",
+     "t0": 2.625,
+     "t1": 3.071
+    },
+    {
+     "w": "cerca",
+     "t0": 3.071,
+     "t1": 3.357
+    },
+    {
+     "w": "de",
+     "t0": 3.357,
+     "t1": 3.554
+    },
+    {
+     "w": "las",
+     "t0": 3.554,
+     "t1": 3.679
+    },
+    {
+     "w": "dos.",
+     "t0": 3.679,
+     "t1": 3.839
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S021/voz/s12.wav",
+   "dur": 3.45,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que manana si ves una estrella fugaz es un pedacito de una roca"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "que",
+     "t0": 0.268,
+     "t1": 0.393
+    },
+    {
+     "w": "mañana,",
+     "t0": 0.393,
+     "t1": 0.661
+    },
+    {
+     "w": "si",
+     "t0": 0.964,
+     "t1": 1.054
+    },
+    {
+     "w": "ves",
+     "t0": 1.054,
+     "t1": 1.196
+    },
+    {
+     "w": "una",
+     "t0": 1.196,
+     "t1": 1.304
+    },
+    {
+     "w": "estrella",
+     "t0": 1.304,
+     "t1": 1.607
+    },
+    {
+     "w": "fugaz,",
+     "t0": 1.607,
+     "t1": 2.018
+    },
+    {
+     "w": "es",
+     "t0": 2.196,
+     "t1": 2.304
+    },
+    {
+     "w": "un",
+     "t0": 2.304,
+     "t1": 2.411
+    },
+    {
+     "w": "pedacito",
+     "t0": 2.411,
+     "t1": 2.893
+    },
+    {
+     "w": "de",
+     "t0": 2.893,
+     "t1": 2.946
+    },
+    {
+     "w": "una",
+     "t0": 2.946,
+     "t1": 3.054
+    },
+    {
+     "w": "roca.",
+     "t0": 3.054,
+     "t1": 3.357
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-10T11:34:06+0000",
+ "seconds": 611
+}

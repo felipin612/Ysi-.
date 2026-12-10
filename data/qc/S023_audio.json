@@ -1,0 +1,132 @@
+{
+ "pieza": "S023",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.268,
+  "BAK": 3.925,
+  "OVRL": 2.971,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.319,
+   "BAK": 4.107,
+   "OVRL": 3.107,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.1
+  },
+  "limite_30dB": {
+   "SIG": 3.324,
+   "BAK": 4.095,
+   "OVRL": 3.105,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.1
+  },
+  "doble_pasada": {
+   "SIG": 3.345,
+   "BAK": 4.117,
+   "OVRL": 3.134,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.33,
+   "BAK": 4.112,
+   "OVRL": 3.117,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.352,
+   "BAK": 4.123,
+   "OVRL": 3.142,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.352,
+   "BAK": 4.126,
+   "OVRL": 3.143,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.353,
+  "BAK": 4.128,
+  "OVRL": 3.144,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.9,
+  "despues": -8.2,
+  "reduccion_db": 4.3,
+  "cuadros": 86
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.07,
+   "300-1000Hz": 43.09,
+   "1000-3000Hz": 34.15,
+   "3000-6000Hz": 24.06,
+   "6000-10000Hz": 13.45,
+   "10000-16000Hz": 2.1
+  },
+  "despues": {
+   "80-300Hz": 37.64,
+   "300-1000Hz": 42.62,
+   "1000-3000Hz": 33.62,
+   "3000-6000Hz": 23.44,
+   "6000-10000Hz": 12.38,
+   "10000-16000Hz": -3.74
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.53,
+   "3000-6000Hz": -0.62,
+   "6000-10000Hz": -1.07,
+   "10000-16000Hz": -5.84
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.7,
+  "correlacion_con_espectro_de_voz": 0.987
+ },
+ "whisper": {
+  "palabras_antes": 140,
+  "palabras_despues": 140,
+  "diferencia": 0.0,
+  "antes": "Afuera de tu avión, hace unos 55 grados bajo cero. ¿Por qué los aviones de pasajeros vuelan tan alto? Un avión de línea suele volar entre 9 y 12 kilómetros de altura. Arriba el aire es menos denso, hay menos resistencia y se gasta menos combustible. Además, casi todo el clima ocurre más abajo, en la troposfera. Por eso vuelan por encima de la mayoría de las nubes y tormentas. ¿Y por qué no suben t",
+  "despues": "Afuera de tu avión, hace unos 55 grados bajo cero. ¿Por qué los aviones de pasajeros vuelan tan alto? Un avión de línea suele volar entre 9 y 12 kilómetros de altura. Arriba el aire es menos denso, hay menos resistencia y se gasta menos combustible. Además, casi todo el clima ocurre más abajo, en la troposfera. Por eso vuelan por encima de la mayoría de las nubes y tormentas. ¿Y por qué no suben t"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 44.864,
+  "duracion_despues": 44.864,
+  "cuadros_antes": 1345,
+  "cuadros_despues": 1345,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

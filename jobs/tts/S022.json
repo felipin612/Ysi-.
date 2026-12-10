@@ -1,0 +1,985 @@
+{
+ "id": "S022",
+ "formato": "9:16",
+ "out_dir": "media/S022/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En mil ochocientos noventa y dos, una huella con sangre resolvió un crimen.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Necochea. Dos chicos aparecen muertos y su madre, herida, acusa a un vecino.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Pero el vecino tenía coartada. El caso no cerraba.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "El inspector Álvarez vio una huella con sangre en una madera de la casa.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Cortó ese pedazo de madera y lo llevó a La Plata.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Ahí trabajaba Juan Vucetich, un policía nacido en Croacia.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Desde mil ochocientos noventa y uno, archivaba las huellas de los detenidos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "Su sistema ordenaba cada huella en cuatro tipos básicos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "Compararon la huella de la madera. ¿De quién era?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Era de la madre, Francisca Rojas. Y terminó confesando.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "Se considera el primer crimen del mundo resuelto con huellas dactilares.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "En mil novecientos cinco, la Policía de la Capital adoptó su método.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s13",
+   "text": "Y todo empezó con una sola huella con sangre, en Necochea.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S022/voz/s01.wav",
+   "dur": 3.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil ochocientos noventa y dos una huella con sangre resolvio un crimen"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "mil",
+     "t0": 0.107,
+     "t1": 0.329
+    },
+    {
+     "w": "ochocientos",
+     "t0": 0.329,
+     "t1": 0.55
+    },
+    {
+     "w": "noventa",
+     "t0": 0.55,
+     "t1": 0.771
+    },
+    {
+     "w": "y",
+     "t0": 0.771,
+     "t1": 0.993
+    },
+    {
+     "w": "dos,",
+     "t0": 0.993,
+     "t1": 1.214
+    },
+    {
+     "w": "una",
+     "t0": 1.5,
+     "t1": 1.768
+    },
+    {
+     "w": "huella",
+     "t0": 1.768,
+     "t1": 2.054
+    },
+    {
+     "w": "con",
+     "t0": 2.054,
+     "t1": 2.196
+    },
+    {
+     "w": "sangre",
+     "t0": 2.196,
+     "t1": 2.464
+    },
+    {
+     "w": "resolvió",
+     "t0": 2.464,
+     "t1": 2.964
+    },
+    {
+     "w": "un",
+     "t0": 2.964,
+     "t1": 2.964
+    },
+    {
+     "w": "crimen.",
+     "t0": 2.964,
+     "t1": 3.321
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S022/voz/s02.wav",
+   "dur": 3.86,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "nekochea dos chicos aparecen muertos y su madre herida acusa a un vecino"
+   },
+   "palabras": [
+    {
+     "w": "Necochea.",
+     "t0": 0,
+     "t1": 0.607
+    },
+    {
+     "w": "Dos",
+     "t0": 0.607,
+     "t1": 0.804
+    },
+    {
+     "w": "chicos",
+     "t0": 0.804,
+     "t1": 1.071
+    },
+    {
+     "w": "aparecen",
+     "t0": 1.071,
+     "t1": 1.5
+    },
+    {
+     "w": "muertos",
+     "t0": 1.5,
+     "t1": 1.875
+    },
+    {
+     "w": "y",
+     "t0": 1.875,
+     "t1": 2.018
+    },
+    {
+     "w": "su",
+     "t0": 2.018,
+     "t1": 2.107
+    },
+    {
+     "w": "madre,",
+     "t0": 2.107,
+     "t1": 2.321
+    },
+    {
+     "w": "herida,",
+     "t0": 2.518,
+     "t1": 2.857
+    },
+    {
+     "w": "acusa",
+     "t0": 3.0,
+     "t1": 3.286
+    },
+    {
+     "w": "a",
+     "t0": 3.286,
+     "t1": 3.393
+    },
+    {
+     "w": "un",
+     "t0": 3.393,
+     "t1": 3.393
+    },
+    {
+     "w": "vecino.",
+     "t0": 3.393,
+     "t1": 3.75
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S022/voz/s03.wav",
+   "dur": 2.55,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "pero el vecino tenia cuartada el caso no cerraba"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "el",
+     "t0": 0.196,
+     "t1": 0.304
+    },
+    {
+     "w": "vecino",
+     "t0": 0.304,
+     "t1": 0.571
+    },
+    {
+     "w": "tenía",
+     "t0": 0.571,
+     "t1": 0.804
+    },
+    {
+     "w": "coartada.",
+     "t0": 0.804,
+     "t1": 1.554
+    },
+    {
+     "w": "El",
+     "t0": 1.554,
+     "t1": 1.643
+    },
+    {
+     "w": "caso",
+     "t0": 1.643,
+     "t1": 1.821
+    },
+    {
+     "w": "no",
+     "t0": 1.821,
+     "t1": 2.0
+    },
+    {
+     "w": "cerraba.",
+     "t0": 2.0,
+     "t1": 2.429
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S022/voz/s04.wav",
+   "dur": 3.2,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el inspector alvarez vio una huella con sangre en una madera de la casa"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "inspector",
+     "t0": 0.179,
+     "t1": 0.554
+    },
+    {
+     "w": "Álvarez",
+     "t0": 0.554,
+     "t1": 1.054
+    },
+    {
+     "w": "vio",
+     "t0": 1.054,
+     "t1": 1.357
+    },
+    {
+     "w": "una",
+     "t0": 1.357,
+     "t1": 1.518
+    },
+    {
+     "w": "huella",
+     "t0": 1.518,
+     "t1": 1.804
+    },
+    {
+     "w": "con",
+     "t0": 1.804,
+     "t1": 1.946
+    },
+    {
+     "w": "sangre",
+     "t0": 1.946,
+     "t1": 2.232
+    },
+    {
+     "w": "en",
+     "t0": 2.232,
+     "t1": 2.357
+    },
+    {
+     "w": "una",
+     "t0": 2.357,
+     "t1": 2.464
+    },
+    {
+     "w": "madera",
+     "t0": 2.464,
+     "t1": 2.732
+    },
+    {
+     "w": "de",
+     "t0": 2.732,
+     "t1": 2.821
+    },
+    {
+     "w": "la",
+     "t0": 2.821,
+     "t1": 2.893
+    },
+    {
+     "w": "casa.",
+     "t0": 2.893,
+     "t1": 3.089
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S022/voz/s05.wav",
+   "dur": 2.46,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "corto ese pedazo de madera y lo llevo a la plata"
+   },
+   "palabras": [
+    {
+     "w": "Cortó",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "ese",
+     "t0": 0.429,
+     "t1": 0.589
+    },
+    {
+     "w": "pedazo",
+     "t0": 0.589,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.089
+    },
+    {
+     "w": "madera",
+     "t0": 1.089,
+     "t1": 1.464
+    },
+    {
+     "w": "y",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "lo",
+     "t0": 1.696,
+     "t1": 1.786
+    },
+    {
+     "w": "llevó",
+     "t0": 1.786,
+     "t1": 2.036
+    },
+    {
+     "w": "a",
+     "t0": 2.036,
+     "t1": 2.071
+    },
+    {
+     "w": "La",
+     "t0": 2.071,
+     "t1": 2.143
+    },
+    {
+     "w": "Plata.",
+     "t0": 2.143,
+     "t1": 2.339
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S022/voz/s06.wav",
+   "dur": 2.88,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "ahi trabajaba juan buzetich un policia nacido en croacia"
+   },
+   "palabras": [
+    {
+     "w": "Ahí",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "trabajaba",
+     "t0": 0.196,
+     "t1": 0.607
+    },
+    {
+     "w": "Juan",
+     "t0": 0.607,
+     "t1": 0.768
+    },
+    {
+     "w": "Vucetich,",
+     "t0": 0.768,
+     "t1": 1.446
+    },
+    {
+     "w": "un",
+     "t0": 1.446,
+     "t1": 1.518
+    },
+    {
+     "w": "policía",
+     "t0": 1.518,
+     "t1": 1.929
+    },
+    {
+     "w": "nacido",
+     "t0": 1.929,
+     "t1": 2.286
+    },
+    {
+     "w": "en",
+     "t0": 2.286,
+     "t1": 2.393
+    },
+    {
+     "w": "Croacia.",
+     "t0": 2.393,
+     "t1": 2.768
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S022/voz/s07.wav",
+   "dur": 3.57,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "desde mil ochocientos noventa y uno archivaba las huellas de los detenidos"
+   },
+   "palabras": [
+    {
+     "w": "Desde",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "mil",
+     "t0": 0.25,
+     "t1": 0.543
+    },
+    {
+     "w": "ochocientos",
+     "t0": 0.543,
+     "t1": 0.836
+    },
+    {
+     "w": "noventa",
+     "t0": 0.836,
+     "t1": 1.129
+    },
+    {
+     "w": "y",
+     "t0": 1.129,
+     "t1": 1.421
+    },
+    {
+     "w": "uno,",
+     "t0": 1.421,
+     "t1": 1.714
+    },
+    {
+     "w": "archivaba",
+     "t0": 1.714,
+     "t1": 2.393
+    },
+    {
+     "w": "las",
+     "t0": 2.393,
+     "t1": 2.554
+    },
+    {
+     "w": "huellas",
+     "t0": 2.554,
+     "t1": 2.875
+    },
+    {
+     "w": "de",
+     "t0": 2.875,
+     "t1": 2.946
+    },
+    {
+     "w": "los",
+     "t0": 2.946,
+     "t1": 3.018
+    },
+    {
+     "w": "detenidos.",
+     "t0": 3.018,
+     "t1": 3.446
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S022/voz/s08.wav",
+   "dur": 2.85,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "su sistema ordenaba cada huella en cuatro tipos basicos"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "sistema",
+     "t0": 0.214,
+     "t1": 0.571
+    },
+    {
+     "w": "ordenaba",
+     "t0": 0.571,
+     "t1": 1.143
+    },
+    {
+     "w": "cada",
+     "t0": 1.143,
+     "t1": 1.339
+    },
+    {
+     "w": "huella",
+     "t0": 1.339,
+     "t1": 1.696
+    },
+    {
+     "w": "en",
+     "t0": 1.696,
+     "t1": 1.768
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.768,
+     "t1": 1.946
+    },
+    {
+     "w": "tipos",
+     "t0": 1.946,
+     "t1": 2.321
+    },
+    {
+     "w": "básicos.",
+     "t0": 2.321,
+     "t1": 2.732
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S022/voz/s09.wav",
+   "dur": 2.13,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "compararon la huella de la madera de quien era"
+   },
+   "palabras": [
+    {
+     "w": "Compararon",
+     "t0": 0,
+     "t1": 0.482
+    },
+    {
+     "w": "la",
+     "t0": 0.482,
+     "t1": 0.625
+    },
+    {
+     "w": "huella",
+     "t0": 0.625,
+     "t1": 0.875
+    },
+    {
+     "w": "de",
+     "t0": 0.875,
+     "t1": 0.964
+    },
+    {
+     "w": "la",
+     "t0": 0.964,
+     "t1": 1.071
+    },
+    {
+     "w": "madera.",
+     "t0": 1.071,
+     "t1": 1.375
+    },
+    {
+     "w": "¿De",
+     "t0": 1.554,
+     "t1": 1.696
+    },
+    {
+     "w": "quién",
+     "t0": 1.696,
+     "t1": 1.857
+    },
+    {
+     "w": "era?",
+     "t0": 1.857,
+     "t1": 2.036
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S022/voz/s10.wav",
+   "dur": 2.78,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "era de la madre francisca rojas y termino confesando"
+   },
+   "palabras": [
+    {
+     "w": "Era",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "de",
+     "t0": 0.232,
+     "t1": 0.339
+    },
+    {
+     "w": "la",
+     "t0": 0.339,
+     "t1": 0.446
+    },
+    {
+     "w": "madre,",
+     "t0": 0.446,
+     "t1": 0.696
+    },
+    {
+     "w": "Francisca",
+     "t0": 0.893,
+     "t1": 1.304
+    },
+    {
+     "w": "Rojas.",
+     "t0": 1.304,
+     "t1": 1.625
+    },
+    {
+     "w": "Y",
+     "t0": 1.857,
+     "t1": 1.893
+    },
+    {
+     "w": "terminó",
+     "t0": 1.893,
+     "t1": 2.214
+    },
+    {
+     "w": "confesando.",
+     "t0": 2.214,
+     "t1": 2.661
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S022/voz/s11.wav",
+   "dur": 3.06,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se considera el primer crimen del mundo resuelto con huellas dactilares"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "considera",
+     "t0": 0.179,
+     "t1": 0.607
+    },
+    {
+     "w": "el",
+     "t0": 0.607,
+     "t1": 0.661
+    },
+    {
+     "w": "primer",
+     "t0": 0.661,
+     "t1": 0.875
+    },
+    {
+     "w": "crimen",
+     "t0": 0.875,
+     "t1": 1.25
+    },
+    {
+     "w": "del",
+     "t0": 1.25,
+     "t1": 1.357
+    },
+    {
+     "w": "mundo",
+     "t0": 1.357,
+     "t1": 1.536
+    },
+    {
+     "w": "resuelto",
+     "t0": 1.536,
+     "t1": 2.018
+    },
+    {
+     "w": "con",
+     "t0": 2.018,
+     "t1": 2.143
+    },
+    {
+     "w": "huellas",
+     "t0": 2.143,
+     "t1": 2.429
+    },
+    {
+     "w": "dactilares.",
+     "t0": 2.429,
+     "t1": 2.946
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S022/voz/s12.wav",
+   "dur": 3.41,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos cinco la policia de la capital adopto su metodo"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "mil",
+     "t0": 0.196,
+     "t1": 0.482
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.482,
+     "t1": 0.768
+    },
+    {
+     "w": "cinco,",
+     "t0": 0.768,
+     "t1": 1.054
+    },
+    {
+     "w": "la",
+     "t0": 1.357,
+     "t1": 1.589
+    },
+    {
+     "w": "Policía",
+     "t0": 1.589,
+     "t1": 1.946
+    },
+    {
+     "w": "de",
+     "t0": 1.946,
+     "t1": 2.018
+    },
+    {
+     "w": "la",
+     "t0": 2.018,
+     "t1": 2.089
+    },
+    {
+     "w": "Capital",
+     "t0": 2.089,
+     "t1": 2.375
+    },
+    {
+     "w": "adoptó",
+     "t0": 2.375,
+     "t1": 2.911
+    },
+    {
+     "w": "su",
+     "t0": 2.911,
+     "t1": 3.0
+    },
+    {
+     "w": "método.",
+     "t0": 3.0,
+     "t1": 3.304
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S022/voz/s13.wav",
+   "dur": 3.25,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y todo empezo con una sola huella con sangre en necochea"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "todo",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "empezó",
+     "t0": 0.375,
+     "t1": 0.821
+    },
+    {
+     "w": "con",
+     "t0": 0.821,
+     "t1": 0.946
+    },
+    {
+     "w": "una",
+     "t0": 0.946,
+     "t1": 1.071
+    },
+    {
+     "w": "sola",
+     "t0": 1.071,
+     "t1": 1.357
+    },
+    {
+     "w": "huella",
+     "t0": 1.357,
+     "t1": 1.696
+    },
+    {
+     "w": "con",
+     "t0": 1.696,
+     "t1": 1.839
+    },
+    {
+     "w": "sangre,",
+     "t0": 1.839,
+     "t1": 2.25
+    },
+    {
+     "w": "en",
+     "t0": 2.25,
+     "t1": 2.661
+    },
+    {
+     "w": "Necochea.",
+     "t0": 2.661,
+     "t1": 3.143
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-10T11:51:00+0000",
+ "seconds": 665
+}

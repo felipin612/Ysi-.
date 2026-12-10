@@ -1,0 +1,132 @@
+{
+ "pieza": "S022",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.378,
+  "BAK": 4.015,
+  "OVRL": 3.121,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.45,
+   "BAK": 4.149,
+   "OVRL": 3.242,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.462,
+   "BAK": 4.142,
+   "OVRL": 3.249,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.468,
+   "BAK": 4.164,
+   "OVRL": 3.266,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.452,
+   "BAK": 4.152,
+   "OVRL": 3.246,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.6
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.466,
+   "BAK": 4.157,
+   "OVRL": 3.261,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.9
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.463,
+   "BAK": 4.157,
+   "OVRL": 3.258,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.456,
+  "BAK": 4.16,
+  "OVRL": 3.254,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.9,
+  "despues": -8.8,
+  "reduccion_db": 4.9,
+  "cuadros": 103
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.35,
+   "300-1000Hz": 43.37,
+   "1000-3000Hz": 34.15,
+   "3000-6000Hz": 23.4,
+   "6000-10000Hz": 12.43,
+   "10000-16000Hz": 2.04
+  },
+  "despues": {
+   "80-300Hz": 36.93,
+   "300-1000Hz": 42.9,
+   "1000-3000Hz": 33.63,
+   "3000-6000Hz": 22.78,
+   "6000-10000Hz": 11.41,
+   "10000-16000Hz": -3.27
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.62,
+   "6000-10000Hz": -1.02,
+   "10000-16000Hz": -5.31
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.983
+ },
+ "whisper": {
+  "palabras_antes": 132,
+  "palabras_despues": 132,
+  "diferencia": 0.0,
+  "antes": "En 1892, una huella con sangre resolvió un crimen. Nekochea, dos chicos aparecen muertos y su madre, herida, acusa a un vecino. Pero el vecino tenía cuartada, el caso no cerraba. El inspector Álvarez vio una huella con sangre en una madera de la casa. Cortó ese pedazo de madera y lo llevó a la plata. Ahí trabajaba Juan Buzetich, un policía nacido en Croacia. Desde 1891 archivaba las huellas de los",
+  "despues": "En 1892, una huella con sangre resolvió un crimen. Nekochea, dos chicos aparecen muertos y su madre, herida, acusa a un vecino. Pero el vecino tenía cuartada, el caso no cerraba. El inspector Álvarez vio una huella con sangre en una madera de la casa. Cortó ese pedazo de madera y lo llevó a la plata. Ahí trabajaba Juan Buzetich, un policía nacido en Croacia. Desde 1891 archivaba las huellas de los"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.0,
+  "final_lufs": -15.0,
+  "final_tp": -1.9
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 13,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.698,
+  "duracion_despues": 46.698,
+  "cuadros_antes": 1400,
+  "cuadros_despues": 1400,
+  "aac_kbps_antes": 107,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

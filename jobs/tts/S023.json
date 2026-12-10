@@ -1,0 +1,980 @@
+{
+ "id": "S023",
+ "formato": "9:16",
+ "out_dir": "media/S023/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Afuera de tu avión hace unos cincuenta y cinco grados bajo cero.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Por qué los aviones de pasajeros vuelan tan alto?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Un avión de línea suele volar entre nueve y doce kilómetros de altura.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Arriba el aire es menos denso: hay menos resistencia y se gasta menos combustible.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Además, casi todo el clima ocurre más abajo, en la troposfera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Por eso vuelan por encima de la mayoría de las nubes y tormentas.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿Y por qué no suben todavía más?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Con aire demasiado fino, las alas sostienen menos y los motores empujan menos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Adentro, la cabina se presuriza como si estuvieras a dos mil cuatrocientos metros.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Si la cabina pierde presión a esa altura, hay segundos para ponerse la máscara.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "A unos once kilómetros, quedan apenas quince a treinta segundos de conciencia útil.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Y vos, tranquilo en tu asiento, con cincuenta y cinco bajo cero afuera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S023/voz/s01.wav",
+   "dur": 3.1,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "a fuera de tu avion hace unos cincuenta y cinco grados bajo cero"
+   },
+   "palabras": [
+    {
+     "w": "Afuera",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "de",
+     "t0": 0.304,
+     "t1": 0.464
+    },
+    {
+     "w": "tu",
+     "t0": 0.464,
+     "t1": 0.554
+    },
+    {
+     "w": "avión",
+     "t0": 0.554,
+     "t1": 0.839
+    },
+    {
+     "w": "hace",
+     "t0": 0.839,
+     "t1": 1.089
+    },
+    {
+     "w": "unos",
+     "t0": 1.089,
+     "t1": 1.214
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.214,
+     "t1": 1.357
+    },
+    {
+     "w": "y",
+     "t0": 1.357,
+     "t1": 1.5
+    },
+    {
+     "w": "cinco",
+     "t0": 1.5,
+     "t1": 1.643
+    },
+    {
+     "w": "grados",
+     "t0": 1.643,
+     "t1": 2.482
+    },
+    {
+     "w": "bajo",
+     "t0": 2.482,
+     "t1": 2.625
+    },
+    {
+     "w": "cero.",
+     "t0": 2.625,
+     "t1": 3.0
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S023/voz/s02.wav",
+   "dur": 2.25,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "por que los aviones de pasajeros huelan tan alto"
+   },
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "qué",
+     "t0": 0.179,
+     "t1": 0.357
+    },
+    {
+     "w": "los",
+     "t0": 0.357,
+     "t1": 0.482
+    },
+    {
+     "w": "aviones",
+     "t0": 0.482,
+     "t1": 0.786
+    },
+    {
+     "w": "de",
+     "t0": 0.786,
+     "t1": 0.929
+    },
+    {
+     "w": "pasajeros",
+     "t0": 0.929,
+     "t1": 1.429
+    },
+    {
+     "w": "vuelan",
+     "t0": 1.429,
+     "t1": 1.75
+    },
+    {
+     "w": "tan",
+     "t0": 1.75,
+     "t1": 1.893
+    },
+    {
+     "w": "alto?",
+     "t0": 1.893,
+     "t1": 2.143
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S023/voz/s03.wav",
+   "dur": 3.01,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un avion de linea suele volar entre nueve y doce kilometros de altura"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "avión",
+     "t0": 0.214,
+     "t1": 0.411
+    },
+    {
+     "w": "de",
+     "t0": 0.411,
+     "t1": 0.536
+    },
+    {
+     "w": "línea",
+     "t0": 0.536,
+     "t1": 0.732
+    },
+    {
+     "w": "suele",
+     "t0": 0.732,
+     "t1": 1.018
+    },
+    {
+     "w": "volar",
+     "t0": 1.018,
+     "t1": 1.286
+    },
+    {
+     "w": "entre",
+     "t0": 1.286,
+     "t1": 1.446
+    },
+    {
+     "w": "nueve",
+     "t0": 1.446,
+     "t1": 1.696
+    },
+    {
+     "w": "y",
+     "t0": 1.696,
+     "t1": 1.857
+    },
+    {
+     "w": "doce",
+     "t0": 1.857,
+     "t1": 2.054
+    },
+    {
+     "w": "kilómetros",
+     "t0": 2.054,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.643
+    },
+    {
+     "w": "altura.",
+     "t0": 2.643,
+     "t1": 2.893
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S023/voz/s04.wav",
+   "dur": 3.63,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "arriba el aire es menos denso hay menor resistencia y se gasta menos combustible"
+   },
+   "palabras": [
+    {
+     "w": "Arriba",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "el",
+     "t0": 0.375,
+     "t1": 0.429
+    },
+    {
+     "w": "aire",
+     "t0": 0.429,
+     "t1": 0.607
+    },
+    {
+     "w": "es",
+     "t0": 0.786,
+     "t1": 0.893
+    },
+    {
+     "w": "menos",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "denso:",
+     "t0": 1.036,
+     "t1": 1.482
+    },
+    {
+     "w": "hay",
+     "t0": 1.625,
+     "t1": 1.714
+    },
+    {
+     "w": "menos",
+     "t0": 1.714,
+     "t1": 1.857
+    },
+    {
+     "w": "resistencia",
+     "t0": 1.857,
+     "t1": 2.375
+    },
+    {
+     "w": "y",
+     "t0": 2.375,
+     "t1": 2.5
+    },
+    {
+     "w": "se",
+     "t0": 2.5,
+     "t1": 2.571
+    },
+    {
+     "w": "gasta",
+     "t0": 2.571,
+     "t1": 2.786
+    },
+    {
+     "w": "menos",
+     "t0": 2.786,
+     "t1": 2.929
+    },
+    {
+     "w": "combustible.",
+     "t0": 2.929,
+     "t1": 3.518
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S023/voz/s05.wav",
+   "dur": 3.2,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ademas casi todo el clima ocurre mas abajo en la troposfera"
+   },
+   "palabras": [
+    {
+     "w": "Además,",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "casi",
+     "t0": 0.75,
+     "t1": 0.839
+    },
+    {
+     "w": "todo",
+     "t0": 0.839,
+     "t1": 1.125
+    },
+    {
+     "w": "el",
+     "t0": 1.125,
+     "t1": 1.286
+    },
+    {
+     "w": "clima",
+     "t0": 1.286,
+     "t1": 1.482
+    },
+    {
+     "w": "ocurre",
+     "t0": 1.482,
+     "t1": 1.75
+    },
+    {
+     "w": "más",
+     "t0": 1.75,
+     "t1": 1.911
+    },
+    {
+     "w": "abajo,",
+     "t0": 1.911,
+     "t1": 2.268
+    },
+    {
+     "w": "en",
+     "t0": 2.5,
+     "t1": 2.554
+    },
+    {
+     "w": "la",
+     "t0": 2.554,
+     "t1": 2.643
+    },
+    {
+     "w": "troposfera.",
+     "t0": 2.643,
+     "t1": 3.089
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S023/voz/s06.wav",
+   "dur": 3.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso vuelan por encima de la mayoria de las nubes y tormentas"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "eso",
+     "t0": 0.161,
+     "t1": 0.357
+    },
+    {
+     "w": "vuelan",
+     "t0": 0.357,
+     "t1": 0.679
+    },
+    {
+     "w": "por",
+     "t0": 0.679,
+     "t1": 0.786
+    },
+    {
+     "w": "encima",
+     "t0": 0.786,
+     "t1": 1.125
+    },
+    {
+     "w": "de",
+     "t0": 1.125,
+     "t1": 1.268
+    },
+    {
+     "w": "la",
+     "t0": 1.268,
+     "t1": 1.339
+    },
+    {
+     "w": "mayoría",
+     "t0": 1.339,
+     "t1": 1.625
+    },
+    {
+     "w": "de",
+     "t0": 1.625,
+     "t1": 1.786
+    },
+    {
+     "w": "las",
+     "t0": 1.786,
+     "t1": 1.875
+    },
+    {
+     "w": "nubes",
+     "t0": 1.875,
+     "t1": 2.286
+    },
+    {
+     "w": "y",
+     "t0": 2.286,
+     "t1": 2.446
+    },
+    {
+     "w": "tormentas.",
+     "t0": 2.446,
+     "t1": 2.982
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S023/voz/s07.wav",
+   "dur": 1.46,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y por que no suben todavia mas"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "por",
+     "t0": 0.161,
+     "t1": 0.304
+    },
+    {
+     "w": "qué",
+     "t0": 0.304,
+     "t1": 0.482
+    },
+    {
+     "w": "no",
+     "t0": 0.482,
+     "t1": 0.607
+    },
+    {
+     "w": "suben",
+     "t0": 0.607,
+     "t1": 0.893
+    },
+    {
+     "w": "todavía",
+     "t0": 0.893,
+     "t1": 1.089
+    },
+    {
+     "w": "más?",
+     "t0": 1.089,
+     "t1": 1.339
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S023/voz/s08.wav",
+   "dur": 3.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con aire demasiado fino las alas sostienen menos y los motores empujan menos"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "aire",
+     "t0": 0.196,
+     "t1": 0.357
+    },
+    {
+     "w": "demasiado",
+     "t0": 0.357,
+     "t1": 0.607
+    },
+    {
+     "w": "fino,",
+     "t0": 0.607,
+     "t1": 1.018
+    },
+    {
+     "w": "las",
+     "t0": 1.286,
+     "t1": 1.375
+    },
+    {
+     "w": "alas",
+     "t0": 1.375,
+     "t1": 1.625
+    },
+    {
+     "w": "sostienen",
+     "t0": 1.625,
+     "t1": 1.982
+    },
+    {
+     "w": "menos",
+     "t0": 1.982,
+     "t1": 2.214
+    },
+    {
+     "w": "y",
+     "t0": 2.214,
+     "t1": 2.5
+    },
+    {
+     "w": "los",
+     "t0": 2.5,
+     "t1": 2.607
+    },
+    {
+     "w": "motores",
+     "t0": 2.607,
+     "t1": 2.911
+    },
+    {
+     "w": "empujan",
+     "t0": 2.911,
+     "t1": 3.321
+    },
+    {
+     "w": "menos.",
+     "t0": 3.321,
+     "t1": 3.5
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S023/voz/s09.wav",
+   "dur": 3.87,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.96,
+    "tomas": 1,
+    "oido": "adentro la cabina se presuriza como si estuvieras a dos cuatrocientos metros"
+   },
+   "palabras": [
+    {
+     "w": "Adentro,",
+     "t0": 0,
+     "t1": 0.554
+    },
+    {
+     "w": "la",
+     "t0": 0.786,
+     "t1": 0.857
+    },
+    {
+     "w": "cabina",
+     "t0": 0.857,
+     "t1": 1.179
+    },
+    {
+     "w": "se",
+     "t0": 1.179,
+     "t1": 1.304
+    },
+    {
+     "w": "presuriza",
+     "t0": 1.304,
+     "t1": 1.804
+    },
+    {
+     "w": "como",
+     "t0": 1.804,
+     "t1": 1.982
+    },
+    {
+     "w": "si",
+     "t0": 1.982,
+     "t1": 2.089
+    },
+    {
+     "w": "estuvieras",
+     "t0": 2.089,
+     "t1": 2.5
+    },
+    {
+     "w": "a",
+     "t0": 2.5,
+     "t1": 2.607
+    },
+    {
+     "w": "dos",
+     "t0": 2.607,
+     "t1": 2.768
+    },
+    {
+     "w": "mil",
+     "t0": 2.768,
+     "t1": 2.768
+    },
+    {
+     "w": "cuatrocientos",
+     "t0": 2.768,
+     "t1": 3.268
+    },
+    {
+     "w": "metros.",
+     "t0": 3.268,
+     "t1": 3.75
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S023/voz/s10.wav",
+   "dur": 3.29,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si la cabina pierde presion a esa altura hay segundos para ponerse la mascara"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "la",
+     "t0": 0.089,
+     "t1": 0.179
+    },
+    {
+     "w": "cabina",
+     "t0": 0.179,
+     "t1": 0.411
+    },
+    {
+     "w": "pierde",
+     "t0": 0.411,
+     "t1": 0.679
+    },
+    {
+     "w": "presión",
+     "t0": 0.679,
+     "t1": 1.036
+    },
+    {
+     "w": "a",
+     "t0": 1.036,
+     "t1": 1.125
+    },
+    {
+     "w": "esa",
+     "t0": 1.125,
+     "t1": 1.196
+    },
+    {
+     "w": "altura,",
+     "t0": 1.196,
+     "t1": 1.482
+    },
+    {
+     "w": "hay",
+     "t0": 1.804,
+     "t1": 1.857
+    },
+    {
+     "w": "segundos",
+     "t0": 1.857,
+     "t1": 2.143
+    },
+    {
+     "w": "para",
+     "t0": 2.143,
+     "t1": 2.411
+    },
+    {
+     "w": "ponerse",
+     "t0": 2.411,
+     "t1": 2.768
+    },
+    {
+     "w": "la",
+     "t0": 2.768,
+     "t1": 2.857
+    },
+    {
+     "w": "máscara.",
+     "t0": 2.857,
+     "t1": 3.179
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S023/voz/s11.wav",
+   "dur": 3.75,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a unos once kilometros quedan apenas quince a treinta segundos de conciencia util"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "unos",
+     "t0": 0.179,
+     "t1": 0.321
+    },
+    {
+     "w": "once",
+     "t0": 0.321,
+     "t1": 0.679
+    },
+    {
+     "w": "kilómetros,",
+     "t0": 0.679,
+     "t1": 1.232
+    },
+    {
+     "w": "quedan",
+     "t0": 1.446,
+     "t1": 1.643
+    },
+    {
+     "w": "apenas",
+     "t0": 1.643,
+     "t1": 1.786
+    },
+    {
+     "w": "quince",
+     "t0": 1.786,
+     "t1": 2.161
+    },
+    {
+     "w": "a",
+     "t0": 2.161,
+     "t1": 2.321
+    },
+    {
+     "w": "treinta",
+     "t0": 2.321,
+     "t1": 2.554
+    },
+    {
+     "w": "segundos",
+     "t0": 2.554,
+     "t1": 2.839
+    },
+    {
+     "w": "de",
+     "t0": 2.839,
+     "t1": 3.0
+    },
+    {
+     "w": "conciencia",
+     "t0": 3.0,
+     "t1": 3.429
+    },
+    {
+     "w": "útil.",
+     "t0": 3.429,
+     "t1": 3.643
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S023/voz/s12.wav",
+   "dur": 3.58,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y vos tranquilo en tu asiento con cincuenta y cinco bajo cero afuera"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "vos,",
+     "t0": 0.179,
+     "t1": 0.357
+    },
+    {
+     "w": "tranquilo",
+     "t0": 0.696,
+     "t1": 1.054
+    },
+    {
+     "w": "en",
+     "t0": 1.054,
+     "t1": 1.125
+    },
+    {
+     "w": "tu",
+     "t0": 1.125,
+     "t1": 1.196
+    },
+    {
+     "w": "asiento,",
+     "t0": 1.196,
+     "t1": 1.554
+    },
+    {
+     "w": "con",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "cincuenta",
+     "t0": 2.018,
+     "t1": 2.173
+    },
+    {
+     "w": "y",
+     "t0": 2.173,
+     "t1": 2.327
+    },
+    {
+     "w": "cinco",
+     "t0": 2.327,
+     "t1": 2.482
+    },
+    {
+     "w": "bajo",
+     "t0": 2.482,
+     "t1": 2.893
+    },
+    {
+     "w": "cero",
+     "t0": 2.893,
+     "t1": 3.179
+    },
+    {
+     "w": "afuera.",
+     "t0": 3.179,
+     "t1": 3.464
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-10T12:07:45+0000",
+ "seconds": 689
+}

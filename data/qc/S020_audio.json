@@ -1,0 +1,132 @@
+{
+ "pieza": "S020",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.254,
+  "BAK": 4.074,
+  "OVRL": 3.046,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.349,
+   "BAK": 4.181,
+   "OVRL": 3.174,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.7
+  },
+  "limite_30dB": {
+   "SIG": 3.342,
+   "BAK": 4.169,
+   "OVRL": 3.161,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.6
+  },
+  "doble_pasada": {
+   "SIG": 3.357,
+   "BAK": 4.18,
+   "OVRL": 3.18,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.1
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.351,
+   "BAK": 4.189,
+   "OVRL": 3.179,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.356,
+   "BAK": 4.191,
+   "OVRL": 3.182,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.356,
+   "BAK": 4.192,
+   "OVRL": 3.184,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.6
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.352,
+  "BAK": 4.189,
+  "OVRL": 3.178,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.1,
+  "despues": -7.8,
+  "reduccion_db": 4.7,
+  "cuadros": 105
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.38,
+   "300-1000Hz": 43.12,
+   "1000-3000Hz": 34.35,
+   "3000-6000Hz": 24.4,
+   "6000-10000Hz": 13.98,
+   "10000-16000Hz": 2.56
+  },
+  "despues": {
+   "80-300Hz": 37.96,
+   "300-1000Hz": 42.62,
+   "1000-3000Hz": 33.83,
+   "3000-6000Hz": 23.81,
+   "6000-10000Hz": 12.98,
+   "10000-16000Hz": -2.49
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -1.0,
+   "10000-16000Hz": -5.05
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.6,
+  "correlacion_con_espectro_de_voz": 0.988
+ },
+ "whisper": {
+  "palabras_antes": 131,
+  "palabras_despues": 131,
+  "diferencia": 0.0,
+  "antes": "Los flamencos nacen grises y el rosado se lo ganan comiendo. Entonces, ¿de dónde sale ese color tan rosado? Todo empieza en algas diminutas que comen unos crustacios llamados artemia. Esas algas tienen pigmentos naturales llamados carotenoides. El flamenco come artemia y esos pigmentos terminan tiniendo sus plumas. Un pichón tarva entre 2 y 3 años en ponerse rosado. Mientras tanto, papa y mamá lo ",
+  "despues": "Los flamencos nacen grises y el rosado se lo ganan comiendo. Entonces, ¿de dónde sale ese color tan rosado? Todo empieza en algas diminutas que comen unos crustacios llamados artemia. Esas algas tienen pigmentos naturales llamados carotenoides. El flamenco come artemia y esos pigmentos terminan tiniendo sus plumas. Un pichón tarva entre 2 y 3 años en ponerse rosado. Mientras tanto, papa y mamá lo "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.6,
+  "final_lufs": -15.0,
+  "final_tp": -1.6
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 11,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.357,
+  "duracion_despues": 46.357,
+  "cuadros_antes": 1390,
+  "cuadros_despues": 1390,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
