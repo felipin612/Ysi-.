@@ -3,6 +3,7 @@ import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig, Easi
 import {FONT, FONT_BODY} from './themes.js';
 import {Stickman} from './Stickman.jsx';
 import {Icono, IconosFlotantes} from './Iconos.jsx';
+import {Miniatura} from './Miniatura.jsx';
 
 // ---------- utilidades ----------
 const useIn = (delay = 0, damping = 13) => {
@@ -433,8 +434,7 @@ const Cierre = ({s, t}) => {
   );
 };
 
-// Miniatura 16:9 (imagen fija): reutiliza el diseño del gancho, sin movimiento.
-const Miniatura = ({s, t}) => <Gancho s={s} t={t} />;
+// Miniatura/portada (imagen fija): diseño propio en render/src/Miniatura.jsx (estándar de miniaturas, orden de Felipe 10/12).
 
 // Escena 3D (Blender): el clip de fondo es el protagonista; encima solo un cartel opcional.
 const Escena3D = ({s, t}) => {

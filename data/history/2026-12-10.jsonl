@@ -56,3 +56,5 @@
 {"t": "2026-12-10T15:18:37-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S020-S023 programados; S015 y S016 publicados", "100"]}
 {"t": "2026-12-10T15:18:37-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S020-S023 programados; S015 y S016 publicados", "100"]}
 {"t": "2026-12-10T15:18:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "Hojas de control y portadas S020-S023 revisadas: sin textos cortados", "100"]}
+{"t": "2026-12-10T18:55:38-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Estándar de miniaturas (orden 10/12): Miniatura.jsx + miniatura_check.py + R13 automático", "100"]}
+{"t": "2026-12-10T18:55:38-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Memoria persistente de Jarvis (orden 10/12): memoria/ + pipeline/memoria.py", "100"]}

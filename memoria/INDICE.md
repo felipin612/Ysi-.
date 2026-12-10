@@ -1,0 +1,57 @@
+<!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
+
+# Índice de memoria de Jarvis · 2026-12-10T18:55
+40 entradas vigentes de 40 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+
+## automatizaciones
+- M0008 [regla] Reintentos con límite (2026-12-10)
+- M0032 [preferencia] Herramientas libres sin pedir permiso (2026-12-10)
+
+## correo
+- M0006 [regla] Correos solo a Felipe y dirigidos a 'Señor' (2026-12-10)
+
+## edicion
+- M0022 [regla] Sin whoosh de transición (2026-12-10)
+- M0023 [preferencia] Estilo visual flat/stickman/noche (2026-12-10)
+- M0024 [preferencia] Ilustraciones y stickers temáticos (2026-12-10)
+- M0025 [preferencia] Blender como herramienta principal (2026-12-10)
+
+## estadisticas
+- M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
+
+## guiones
+- M0015 [regla] Un Short sin largo relacionado no remite al canal (2026-12-10)
+- M0014 [preferencia] Shorts = serie de datos curiosos (2026-12-10)
+- M0016 [preferencia] Gancho al máximo (2026-12-10)
+
+## jarvis
+- M0009 [regla] Honestidad en el informe (2026-12-10)
+- M0010 [regla] Felipe no interviene (2026-12-10)
+- M0011 [regla] Corregir errores en el mismo ciclo (2026-12-10)
+- M0033 [preferencia] Memoria persistente antes y después de cada tarea (2026-12-10)
+
+## miniaturas
+- M0026 [regla] Estándar obligatorio de miniaturas (3 reglas) (2026-12-10)
+- M0027 [preferencia] Portada = primer cuadro (2026-12-10)
+
+## productora
+- M0001 [regla] No inventar datos (2026-12-10)
+- M0002 [regla] Nada se publica sin GATE PASS (2026-12-10)
+- M0003 [regla] Costo cero (2026-12-10)
+- M0004 [regla] No borrar historial ni publicados (2026-12-10)
+- M0005 [regla] Sin credenciales en el repo (2026-12-10)
+- M0007 [regla] No copiar a otros creadores (2026-12-10)
+- M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
+
+## publicacion
+- M0028 [preferencia] Ritmo de cortos (2026-12-10)
+
+## voces
+- M0018 [regla] Voces prohibidas (2026-12-10)
+- M0019 [regla] Voz fluida (2026-12-10)
+- M0020 [regla] Limpiar el audio de cada video antes de subirlo (2026-12-10)
+- M0017 [preferencia] Narrador principal: Nahuel (2026-12-10)
+
+## youtube
+- M0012 [regla] 3 largos por semana con 48 h de anticipación (2026-12-10)
+- M0013 [regla] Duración de los largos (2026-12-10)

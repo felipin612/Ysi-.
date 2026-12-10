@@ -4,3 +4,4 @@ torchaudio==2.6.0
 chatterbox-tts
 faster-whisper
 num2words
+pillow

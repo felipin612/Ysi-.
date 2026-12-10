@@ -1,0 +1,20 @@
+<!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
+
+# Memoria · jarvis
+
+## regla
+M0009 · regla · jarvis · Honestidad en el informe
+   Nada se declara hecho si no se verificó.
+   fuente: CLAUDE.md (reglas que nunca se rompen, 02/12) · registrada 2026-12-10T18:54
+M0010 · regla · jarvis · Felipe no interviene
+   Felipe no hace tareas manuales (miniaturas incluidas) salvo que sea imposible de otra forma; en ese caso explicar por qué.
+   fuente: correo 03/12 · registrada 2026-12-10T18:54
+M0011 · regla · jarvis · Corregir errores en el mismo ciclo
+   Todo ciclo que detecta un problema (gancho flojo, dato dudoso, retención baja, pedido fallido, hueco en calendario, texto cortado) lo corrige ese mismo ciclo dentro de las reglas y lo cuenta en el informe; solo se pregunta lo irreversible o lo que choca con las reglas.
+   fuente: correo 07/12 03:12 · registrada 2026-12-10T18:54
+
+## preferencia
+M0033 · preferencia · jarvis · Memoria persistente antes y después de cada tarea
+   Antes: python pipeline/memoria.py contexto '<tarea>'. Después: registrar instrucciones nuevas, decisiones, errores y métodos (agregar/error) e indice. Arquitectura en memoria/README.md.
+   fuente: correo 10/12 18:00 · registrada 2026-12-10T18:54
+

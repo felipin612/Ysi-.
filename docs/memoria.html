@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memoria de Jarvis</title>
+<style>
+:root{--bg:#0f1226;--card:#181c38;--ink:#eef0ff;--muted:#9aa0c8;--amb:#FFB020;--cyan:#3DD6F5;--red:#FF6B6B;--ok:#5AD1A0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:18px 16px;max-width:1100px;margin:0 auto}h1{margin:0;font-size:22px}h1 b{color:var(--amb)}
+.sub{color:var(--muted);font-size:13px}.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+input,select{background:var(--card);color:var(--ink);border:1px solid #2c3160;border-radius:8px;padding:9px 10px;font-size:15px}
+input{flex:1;min-width:200px}main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
+.e{background:var(--card);border-radius:10px;padding:12px 14px;margin:10px 0;border-left:4px solid var(--cyan)}
+.e.regla{border-color:var(--amb)}.e.correccion,.e.error{border-color:var(--red)}.e.vieja{opacity:.55}
+.t{font-weight:700}.m{color:var(--muted);font-size:12.5px;margin-top:4px}.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:20px;background:#2c3160;margin-right:5px}
+.c{margin-top:6px;white-space:pre-wrap}a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header>
+<h1><b>¿</b>Y SI...<b>?</b> · Memoria de Jarvis</h1>
+<div class="sub">Lo que Jarvis recuerda: reglas, preferencias, decisiones, errores y métodos, con su fuente y fecha. Fuente: <code>memoria/registro.jsonl</code>. <a href="index.html">← Panel</a></div>
+<div class="bar">
+<input id="q" placeholder="Buscar (ej.: voces, miniatura, Buffer)…">
+<select id="p"><option value="">Todos los proyectos</option></select>
+<select id="t"><option value="">Todos los tipos</option></select>
+<select id="s"><option value="v">Vigentes</option><option value="">Todo (con archivo)</option></select>
+</div>
+<div class="sub" id="info">cargando…</div>
+</header>
+<main id="lista"></main>
+<script>
+const URL_DATA = 'https://raw.githubusercontent.com/felipin612/Ysi-./main/data/memoria.json';
+let E = [];
+const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const esc = (s) => String(s ?? '').replace(/[&<>]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
+const hoy = new Date().toISOString().slice(0, 10);
+const activa = (e) => (e.estado || 'vigente') === 'vigente' && !(e.vence && e.vence < hoy);
+function pintar() {
+  const q = norm(document.getElementById('q').value).split(/\s+/).filter(Boolean);
+  const p = document.getElementById('p').value, t = document.getElementById('t').value, s = document.getElementById('s').value;
+  const sel = E.filter((e) => (!p || e.proyecto === p) && (!t || e.tipo === t) && (!s || activa(e)) &&
+    q.every((w) => norm(JSON.stringify(e)).includes(w)));
+  document.getElementById('lista').innerHTML = sel.map((e) => {
+    const cuerpo = e.tipo === 'error'
+      ? `Qué: ${esc(e.que)}\nFalló: ${esc(e.fallo)}\nCausa: ${esc(e.causa)}\nSolución: ${esc(e.solucion)}\nLa próxima: ${esc(e.leccion)}` : esc(e.contenido);
+    return `<div class="e ${e.tipo} ${activa(e) ? '' : 'vieja'}"><div class="t">${esc(e.id)} · ${esc(e.titulo)}</div>
+      <div><span class="tag">${esc(e.tipo)}</span><span class="tag">${esc(e.proyecto)}</span>${e.confirmada === false ? '<span class="tag">hipótesis</span>' : ''}${activa(e) ? '' : `<span class="tag">${esc(e.estado)}${e.reemplazada_por ? ' → ' + esc(e.reemplazada_por) : ''}</span>`}</div>
+      <div class="c">${cuerpo}</div><div class="m">Fuente: ${esc(e.fuente)} · registrada ${esc(String(e.registrado || '').slice(0, 16).replace('T', ' '))}${e.veces > 1 ? ' · pedida ' + e.veces + ' veces' : ''}${e.usos ? ' · usada ' + e.usos + ' veces' : ''}</div></div>`;
+  }).join('') || '<p class="sub">Sin resultados.</p>';
+  document.getElementById('info').textContent = `${sel.length} de ${E.length} recuerdos`;
+}
+fetch(URL_DATA + '?t=' + Date.now(), {cache: 'no-store'}).then((r) => r.json()).then((d) => {
+  E = d.entradas || [];
+  const opts = (id, vals) => document.getElementById(id).insertAdjacentHTML('beforeend', [...new Set(vals)].sort().map((v) => `<option>${esc(v)}</option>`).join(''));
+  opts('p', E.map((e) => e.proyecto)); opts('t', E.map((e) => e.tipo));
+  document.getElementById('info').textContent = `actualizada ${String(d.generado).slice(0, 16).replace('T', ' ')}`;
+  pintar();
+}).catch(() => { document.getElementById('info').textContent = 'No se pudo leer data/memoria.json'; });
+['q', 'p', 't', 's'].forEach((id) => document.getElementById(id).addEventListener('input', pintar));
+</script>
+</body>
+</html>

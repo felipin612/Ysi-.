@@ -1,0 +1,209 @@
+import React from 'react';
+import {AbsoluteFill, useVideoConfig} from 'remotion';
+import {FONT} from './themes.js';
+import {Stickman} from './Stickman.jsx';
+import {Icono} from './Iconos.jsx';
+
+// ---------------------------------------------------------------------------------------------
+// MINIATURAS / PORTADAS · estándar obligatorio (orden de Felipe, correo 10/12 18:00 ART).
+// 3 reglas: (1) UNA SOLA IDEA: un protagonista visual claro, nada de relleno; flecha solo si dirige la mirada.
+//           (2) POCAS PALABRAS: 2–3 palabras enormes, gruesas, que complementan el título (no lo repiten).
+//           (3) ELEMENTO QUE DESTACA: protagonista grande, contraste fuerte con un fondo simple, color estratégico.
+// Sin plantilla única: 6 composiciones × 10 paletas × tema del video. El diseño sale de meta.miniatura:
+//   composicion: heroe | personaje | numero | versus | flecha | zoom
+//   protagonista (o objeto_grande): ícono principal · objeto_b: 2.º ícono (solo versus) · numero: cifra (composición numero)
+//   paleta: espacio | historia | dinero | naturaleza | cuerpo | tecnologia | argentina | misterio | alerta | sol
+//   fondo: "liso" (por defecto, degradé simple con halo detrás del protagonista) | "escenario" (deja ver el escenario del tema, atenuado)
+//   pose: emoción del personaje (personaje: protagonista; heroe/zoom: personaje chico que reacciona, opcional)
+//   lado: "derecha" (protagonista a la derecha, por defecto) | "izquierda"; separador (versus): "vs" | "flecha"
+// Control automático: pipeline/miniatura_check.py (reglas + vista en celular). Detalle: research/r010_miniaturas.md
+// ---------------------------------------------------------------------------------------------
+
+export const PALETAS = {
+  espacio: {bg: '#141A5C', bg2: '#3B2D96', halo: '#FFB020', acento: '#FFD23F'},
+  historia: {bg: '#6E2410', bg2: '#C2571A', halo: '#FFD58A', acento: '#FFD23F'},
+  dinero: {bg: '#0C5234', bg2: '#1F9E5A', halo: '#FFF06A', acento: '#FFE45C'},
+  naturaleza: {bg: '#0B5F66', bg2: '#16A3A8', halo: '#FFF4B0', acento: '#FFB020'},
+  cuerpo: {bg: '#9E0F3A', bg2: '#E83F6F', halo: '#FFE0EA', acento: '#FFE45C'},
+  tecnologia: {bg: '#08264A', bg2: '#1565C0', halo: '#3DD6F5', acento: '#3DD6F5'},
+  argentina: {bg: '#1F6FB8', bg2: '#74ACDF', halo: '#FFFFFF', acento: '#FFD23F'},
+  misterio: {bg: '#240C47', bg2: '#5B2A9E', halo: '#FF5A5F', acento: '#FF6B6B'},
+  alerta: {bg: '#A8231A', bg2: '#FF6B3D', halo: '#FFE45C', acento: '#FFE45C'},
+  sol: {bg: '#F2A100', bg2: '#FFD23F', halo: '#FFFFFF', acento: '#E0444A'},
+};
+// Paleta automática según el protagonista (si el guion no la fija): identidad propia por temática.
+const PAL_DE = {
+  espacio: ['planeta', 'estrella', 'luna', 'cohete', 'telescopio', 'sol'],
+  historia: ['escudo', 'espada', 'casco', 'corona', 'castillo', 'piramide', 'pergamino', 'mapa_antiguo', 'columna', 'canon', 'barco', 'bandera'],
+  dinero: ['dinero', 'moneda', 'billetes', 'bolsa_dinero', 'banco', 'calculadora', 'alcancia', 'tarjeta', 'precio', 'grafico', 'sube', 'baja'],
+  naturaleza: ['arbol', 'gota', 'pulpo', 'pez', 'tiburon', 'medusa', 'langosta', 'almeja', 'flamenco', 'pajaro', 'gato', 'perro', 'dinosaurio', 'volcan', 'nube', 'hielo'],
+  cuerpo: ['corazon', 'cerebro', 'ojo', 'adn', 'bacteria', 'pildora', 'zzz', 'cama'],
+  tecnologia: ['telefono', 'bombilla', 'rayo', 'atomo', 'molecula', 'microscopio', 'iman', 'ciencia', 'avion', 'fabrica', 'termometro'],
+  argentina: ['mate', 'termo', 'yerba', 'parrilla', 'bife', 'chorizo', 'empanada', 'alfajor', 'bandera_arg', 'mapa_arg', 'sol_mayo', 'pelota'],
+  misterio: ['pregunta', 'lupa', 'huella', 'llave', 'reloj_arena', 'vela', 'rata_topo'],
+  alerta: ['fuego', 'alerta', 'exclamacion', 'cruz'],
+};
+export const paletaDe = (s) => {
+  if (s.paleta && PALETAS[s.paleta]) return s.paleta;
+  const p = s.protagonista || s.objeto_grande;
+  for (const [k, l] of Object.entries(PAL_DE)) if (l.includes(p)) return k;
+  const h = [...String(s.texto || '')].reduce((a, c) => a + c.charCodeAt(0), 0);
+  return Object.keys(PALETAS)[h % 10];
+};
+
+// *palabra* = color de acento.
+const Rich = ({text, accent}) => String(text ?? '').split(/(\*[^*]+\*)/g).map((p, i) =>
+  p.startsWith('*') && p.endsWith('*') ? <span key={i} style={{color: accent}}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>);
+
+// Tamaño de letra que llena la caja sin cortar palabras (máx. 3 líneas). Mismo cálculo que usa miniatura_check.py.
+export const tamTexto = (texto, boxW, max) => {
+  const plain = String(texto || '').replace(/\*/g, '').toUpperCase();
+  const words = plain.split(/\s+/).filter(Boolean);
+  const longest = Math.max(...words.map((w) => w.length), 1);
+  const perLine = Math.max(longest, Math.ceil(plain.length / Math.min(3, Math.max(1, words.length))));
+  return Math.min(max, boxW / (perLine * 0.68));
+};
+
+const Titular = ({s, p, ink, w, max, align}) => {
+  const fs = tamTexto(s.texto, w, max);
+  return (
+    <div style={{width: w, textAlign: align}}>
+      {s.etiqueta && <div style={{display: 'inline-block', marginBottom: fs * 0.18, background: p.acento, color: ink, fontFamily: FONT, fontWeight: 900,
+        fontSize: Math.max(44, fs * 0.3), padding: `${fs * 0.05}px ${fs * 0.2}px`, borderRadius: 14, border: `6px solid ${ink}`, transform: 'rotate(-2deg)'}}>{s.etiqueta}</div>}
+      <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: '#fff', textTransform: 'uppercase', letterSpacing: -1,
+        WebkitTextStroke: `${Math.max(12, fs * 0.09)}px ${ink}`, paintOrder: 'stroke fill', textShadow: `0 ${fs * 0.07}px 0 ${ink}`}}>
+        <Rich text={s.texto} accent={p.acento} />
+      </div>
+    </div>
+  );
+};
+
+// Protagonista: ícono enorme con contorno blanco y sombra dura (se despega del fondo).
+const Prota = ({nombre, size, rot = 0, ink}) => (
+  <div style={{filter: `drop-shadow(0 0 ${size * 0.025}px #fff) drop-shadow(0 0 ${size * 0.02}px #fff) drop-shadow(${size * 0.03}px ${size * 0.04}px 0 ${ink}99)`,
+    transform: `rotate(${rot}deg)`}}>
+    <Icono nombre={nombre} size={size} />
+  </div>
+);
+
+const Fondo = ({p, cx, cy, escenario, split}) => (
+  <AbsoluteFill>
+    {split
+      ? <AbsoluteFill style={{background: `linear-gradient(105deg, ${p.bg} 0 50%, ${PALETAS[split].bg} 50% 100%)`}} />
+      : <AbsoluteFill style={{background: escenario
+          ? `radial-gradient(circle at ${cx}% ${cy}%, ${p.halo}cc 0%, ${p.bg2}88 30%, ${p.bg}dd 75%)`
+          : `radial-gradient(circle at ${cx}% ${cy}%, ${p.halo} 0%, ${p.bg2} 26%, ${p.bg} 72%)`}} />}
+    {/* rayos suaves detrás del protagonista: dirigen la mirada sin agregar elementos */}
+    {!split && <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.13}} viewBox="0 0 100 100" preserveAspectRatio="none">
+      {Array.from({length: 12}).map((_, i) => {
+        const a1 = (i * 30) * Math.PI / 180, a2 = (i * 30 + 12) * Math.PI / 180;
+        return <path key={i} d={`M${cx} ${cy} L${cx + Math.cos(a1) * 160} ${cy + Math.sin(a1) * 160} L${cx + Math.cos(a2) * 160} ${cy + Math.sin(a2) * 160} Z`} fill="#fff" />;
+      })}
+    </svg>}
+    {/* viñeta: oscurece bordes para que el centro de interés destaque */}
+    <AbsoluteFill style={{boxShadow: 'inset 0 0 220px 40px rgba(0,0,0,0.35)'}} />
+  </AbsoluteFill>
+);
+
+const Flecha = ({x1, y1, x2, y2, color, ink, w}) => {
+  const mx = (x1 + x2) / 2 + (y2 - y1) * 0.25, my = (y1 + y2) / 2 + Math.abs(x2 - x1) * 0.3;
+  const ang = Math.atan2(y2 - my, x2 - mx);
+  const h = w * 2.6;
+  const p1 = [x2 - Math.cos(ang - 0.5) * h, y2 - Math.sin(ang - 0.5) * h], p2 = [x2 - Math.cos(ang + 0.5) * h, y2 - Math.sin(ang + 0.5) * h];
+  const d = `M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}`;
+  return (
+    <svg style={{position: 'absolute', inset: 0, overflow: 'visible'}} width="100%" height="100%">
+      <path d={d} stroke={ink} strokeWidth={w + 14} fill="none" strokeLinecap="round" />
+      <path d={d} stroke={color} strokeWidth={w} fill="none" strokeLinecap="round" />
+      <path d={`M${x2} ${y2} L${p1[0]} ${p1[1]} L${p2[0]} ${p2[1]} Z`} fill={color} stroke={ink} strokeWidth={10} strokeLinejoin="round" />
+    </svg>
+  );
+};
+
+export const Miniatura = ({s, t}) => {
+  const {width: W, height: H} = useVideoConfig();
+  const V = H > W;
+  const comp = s.composicion || (s.numero ? 'numero' : s.objeto_b ? 'versus' : s.pose && !(s.protagonista || s.objeto_grande) ? 'personaje' : 'heroe');
+  const izq = s.lado === 'izquierda';
+  const pal = paletaDe(s);
+  const p = PALETAS[pal];
+  const ink = t.ink || '#14112B';
+  const prota = s.protagonista || s.objeto_grande || 'pregunta';
+  const pj = {pose: s.pose || 'sorpresa', color: s.color || p.acento, piel: t.piel?.[s.tono ?? 0] || '#F2C7A5', pelo: t.pelo?.[s.peinado ?? 0] || '#2B1E16', ink, accent: p.acento, quieto: true};
+  // Posición del protagonista (en % del cuadro) para el halo y la composición.
+  const cx = V ? 50 : (izq ? 30 : 70), cy = V ? 64 : 52;
+  const textW = V ? W * 0.9 : W * (comp === 'versus' ? 0.9 : 0.48);
+  const textMax = V ? 210 : 230;
+  const textPos = V
+    ? {left: W * 0.05, top: H * 0.07}
+    : comp === 'versus' ? {left: W * 0.05, top: H * 0.05} : {left: izq ? W * 0.49 : W * 0.04, top: H * 0.5, transform: 'translateY(-50%)'};
+  const base = V ? W : H; // lado corto: escala de los elementos
+  const capa = (style, children) => <div style={{position: 'absolute', ...style}}>{children}</div>;
+  let cuerpo = null;
+
+  if (comp === 'versus') {
+    const b = s.objeto_b || 'pregunta';
+    const sz = V ? W * 0.62 : H * 0.62;
+    const y = V ? null : H * 0.33;
+    cuerpo = V ? <>
+      {capa({left: W * 0.02, top: H * 0.36}, <Prota nombre={prota} size={sz} rot={-6} ink={ink} />)}
+      {capa({right: W * 0.02, top: H * 0.62}, <Prota nombre={b} size={sz} rot={6} ink={ink} />)}
+    </> : <>
+      {capa({left: W * 0.08, top: y}, <Prota nombre={prota} size={sz} rot={-6} ink={ink} />)}
+      {capa({right: W * 0.08, top: y}, <Prota nombre={b} size={sz} rot={6} ink={ink} />)}
+    </>;
+    const sep = s.separador === 'flecha' ? '→' : 'VS';
+    cuerpo = <>{cuerpo}{capa({left: '50%', top: V ? '60%' : '64%', transform: 'translate(-50%,-50%) rotate(-6deg)'},
+      <div style={{fontFamily: FONT, fontWeight: 900, fontSize: base * 0.2, color: p.acento, WebkitTextStroke: `16px ${ink}`, paintOrder: 'stroke fill'}}>{sep}</div>)}</>;
+  } else if (comp === 'numero') {
+    const num = String(s.numero || '?');
+    const fs = Math.min(base * 0.62, (V ? W * 0.92 : W * 0.5) / (num.length * 0.62));
+    cuerpo = <>
+      {capa(V ? {left: 0, right: 0, top: H * 0.42, textAlign: 'center'} : {[izq ? 'left' : 'right']: W * 0.03, top: H * 0.5, transform: 'translateY(-50%)'},
+        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.9, color: p.acento, WebkitTextStroke: `${fs * 0.06}px ${ink}`, paintOrder: 'stroke fill',
+          textShadow: `0 ${fs * 0.05}px 0 ${ink}`, letterSpacing: -fs * 0.03}}>{num}</div>)}
+      {(s.protagonista || s.objeto_grande) && capa(V ? {right: W * 0.04, top: H * 0.74} : {[izq ? 'left' : 'right']: W * 0.36, bottom: H * 0.04},
+        <Prota nombre={prota} size={base * (V ? 0.36 : 0.32)} rot={10} ink={ink} />)}
+    </>;
+  } else if (comp === 'personaje') {
+    const sz = V ? W * 0.95 : H * 0.98;
+    cuerpo = <>
+      {capa(V ? {left: W * 0.02, top: H * 0.38} : {[izq ? 'left' : 'right']: W * 0.08, top: H * 0.04},
+        <div style={{filter: `drop-shadow(0 0 10px #fff) drop-shadow(14px 18px 0 ${ink}88)`}}><Stickman {...pj} size={sz} flip={izq} /></div>)}
+      {(s.protagonista || s.objeto_grande) && capa(V ? {right: W * 0.02, top: H * 0.5} : {[izq ? 'left' : 'right']: W * 0.005, top: H * 0.06},
+        <Prota nombre={prota} size={base * 0.42} rot={-8} ink={ink} />)}
+    </>;
+  } else if (comp === 'zoom') {
+    const sz = V ? W * 1.25 : H * 1.35;
+    cuerpo = <>
+      {capa(V ? {left: W * -0.12, top: H * 0.38} : {[izq ? 'left' : 'right']: -H * 0.32, top: -H * 0.1}, <Prota nombre={prota} size={sz} rot={izq ? 10 : -10} ink={ink} />)}
+      {s.pose && capa(V ? {left: W * 0.02, bottom: H * 0.02} : {[izq ? 'right' : 'left']: W * 0.02, bottom: -H * 0.02},
+        <Stickman {...pj} size={base * 0.4} flip={izq} />)}
+    </>;
+  } else {
+    // heroe (por defecto) y flecha: protagonista grande con halo; en "flecha" una flecha lleva la mirada del texto al protagonista.
+    const sz = comp === 'flecha' ? (V ? W * 0.7 : H * 0.66) : (V ? W * 0.86 : H * 0.8);
+    const left = V ? (W - sz) / 2 : (izq ? W * 0.3 - sz / 2 : W * 0.7 - sz / 2);
+    const top = V ? H * 0.64 - sz / 2 : H * 0.52 - sz / 2;
+    cuerpo = <>
+      {capa({left, top}, <Prota nombre={prota} size={sz} rot={izq ? 6 : -6} ink={ink} />)}
+      {comp === 'flecha' && <>
+        {capa({left: left + sz * 0.02, top: top + sz * 0.02, width: sz * 0.96, height: sz * 0.96, borderRadius: '50%', border: `${base * 0.018}px solid ${p.acento}`,
+          boxShadow: `0 0 0 10px ${ink}`}, null)}
+        <Flecha ink={ink} color={p.acento} w={base * 0.03}
+          x1={V ? W * 0.5 : (izq ? W * 0.62 : W * 0.36)} y1={V ? H * 0.34 : H * 0.86}
+          x2={V ? left + sz * 0.5 : (izq ? left + sz * 0.9 : left + sz * 0.1)} y2={V ? top - sz * 0.02 : top + sz * 0.86} />
+      </>}
+      {s.pose && comp !== 'flecha' && capa(V ? {left: W * 0.0, bottom: H * 0.0} : {[izq ? 'left' : 'right']: W * 0.0, bottom: -H * 0.03},
+        <Stickman {...pj} size={base * 0.42} flip={!izq} />)}
+    </>;
+  }
+
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      <Fondo p={p} cx={cx} cy={cy} escenario={s.fondo === 'escenario'} split={comp === 'versus' ? (s.paleta_b && PALETAS[s.paleta_b] ? s.paleta_b : (pal === 'misterio' ? 'alerta' : 'misterio')) : null} />
+      {cuerpo}
+      {capa(textPos, <Titular s={s} p={p} ink={ink} w={textW} max={textMax} align={V || comp === 'versus' ? 'center' : 'left'} />)}
+    </AbsoluteFill>
+  );
+};

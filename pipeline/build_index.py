@@ -19,6 +19,15 @@ def jl(p, n=60):
 
 def main():
     d = ROOT / "data"
+    # Memoria de Jarvis (orden de Felipe 10/12): índice y data/memoria.json al día en cada ciclo.
+    import subprocess, sys
+    subprocess.run([sys.executable, str(ROOT / "pipeline/memoria.py"), "indice"], cwd=ROOT)
+    try:
+        mem = json.loads((d / "memoria.json").read_text())["entradas"]
+        memoria = {"total": len(mem), "vigentes": sum(1 for e in mem if e.get("estado", "vigente") == "vigente"),
+                   "errores": sum(1 for e in mem if e.get("tipo") == "error"), "pagina": "docs/memoria.html"}
+    except Exception:
+        memoria = None
     workers = json.loads((ROOT / "workers/workers.json").read_text())["trabajadores"]
     state = json.loads((d / "state.json").read_text()) if (d / "state.json").exists() else {}
     jobs = [json.loads(f.read_text()) for f in sorted((ROOT / "jobs/produce").glob("*.json"))]
@@ -32,6 +41,8 @@ def main():
         if not isinstance(data, list) or not data:
             continue  # informes de audio (p. ej. L004_audio.json) no son historial de control
         last = data[-1]
+        if "resultado" not in last:
+            continue  # informes de miniatura (<ID>_miniatura.json) tampoco son historial del GATE
         qc[f.stem] = {"resultado": last["resultado"], "fecha": last["fecha"], "fallas": [r["regla"] for r in last.get("reglas", []) if not r["ok"]]}
     titles = {}
     for m in (ROOT / "media").glob("*/meta.json"):
@@ -58,7 +69,7 @@ def main():
     panel = {"calendario": cal, "stats_historial": stats_hist, "research": research, "ultimo_informe": last_report, "reglas": rules,
              "generado": now, "trabajadores": workers, "estado": state, "pedidos": jobs, "posts": posts, "qc": qc, "titulos": titles,
              "eventos": jl(d / "events"), "historial": jl(d / "history", 120), "stats": stats, "informes": reports,
-             "banco": json.loads((ROOT / "ideas/banco.json").read_text())["ideas"][:40]}
+             "banco": json.loads((ROOT / "ideas/banco.json").read_text())["ideas"][:40], "memoria": memoria}
     (d / "panel.json").write_text(json.dumps(panel, ensure_ascii=False))
     print("panel.json", len(json.dumps(panel)) // 1024, "KB")
 

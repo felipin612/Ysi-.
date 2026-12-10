@@ -1,0 +1,51 @@
+<!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
+
+# Errores y correcciones (lo que salió mal y cómo no repetirlo)
+
+M0039 · error · miniaturas · Miniaturas con plantilla única y texto copiado del título
+   qué: Portadas/miniaturas hasta S023/L007
+   falló: Todas iguales (Miniatura = Gancho), 22 de 30 con pose sorpresa, S020 copiaba el título
+   causa: No había reglas ni control automático de miniatura
+   solución: Miniatura.jsx con 6 composiciones y 10 paletas + miniatura_check.py + R13 automático
+   la próxima: Escribir miniatura.idea tras leer el guion y pasar 'miniatura_check.py meta' antes de subir el pedido
+   fuente: correo 10/12 18:00 · registrada 2026-12-10T18:54
+
+M0038 · error · edicion · El whoosh de transición sonaba mal
+   qué: Transiciones de escena
+   falló: A Felipe no le gustó el whoosh
+   causa: Efecto de sonido entre escenas
+   solución: Apagado por defecto en Video.jsx; v3 sin whoosh para piezas viejas
+   la próxima: No sumar efectos de sonido nuevos sin muestra previa
+   fuente: correo 06/12 13:36 · registrada 2026-12-10T18:54
+
+M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)
+   qué: Programar S015 en un día con largo
+   falló: daily posting limit de YouTube en Buffer
+   causa: Buffer limita los posts diarios por canal de YouTube
+   solución: El corto de las 19:30 en días de largo va por Windsor upload_video
+   la próxima: Contar los posts de YouTube del día antes de programar
+   fuente: CLAUDE.md 09/12 · registrada 2026-12-10T18:54
+
+M0036 · error · automatizaciones · Video de más de 100 MB no se pudo subir (P008/L003)
+   qué: Producir y publicar L003
+   falló: El push a la rama publicar falló 2 veces
+   causa: GitHub rechaza archivos > 100 MB (pesaba 153 MB)
+   solución: ajustar_peso() recodifica a ≤ 95 MB en produce.py
+   la próxima: Controlar el peso antes de subir; Windsor también exige ≤ 100 MB
+   fuente: produce.py (P008) · registrada 2026-12-10T18:54
+
+M0035 · error · voces · La limpieza integrada no se aplicaba (S014–S019)
+   qué: Limpiar la voz dentro de produce.py
+   falló: Salía el audio original sin limpiar y Felipe lo notó
+   causa: El control rechazaba la limpieza: soplido −1,5 a −2,9 dB < 3 dB exigido
+   solución: Variantes doble pasada + compuerta_residual que cumplen el control sin cambiarlo; v4 para piezas viejas
+   la próxima: Revisar data/qc/<ID>_audio.json (aceptada: true) antes de programar; un aviso repetido es un error a arreglar, no a ignorar
+   fuente: correo 09/12 19:50 · registrada 2026-12-10T18:54
+
+M0034 · error · voces · Zumbido de 12 kHz en las voces argentinas
+   qué: Limpiar el ruido de las voces Charon argentina (V005)
+   falló: Pitido fuerte de 12 kHz que Felipe escuchó
+   causa: El propio filtro: lowpass en la frecuencia de Nyquist
+   solución: Corregido el filtro; muestras _sin_zumbido
+   la próxima: Nunca un lowpass >= 0,45 × frecuencia de muestreo; controlar toda muestra a banda completa (ruido_ok en voice_test.py) antes de mandarla
+   fuente: correo 05/12 14:32 · registrada 2026-12-10T18:54

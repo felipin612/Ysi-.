@@ -3,7 +3,7 @@
 ## Estilo obligatorio (orden de Felipe, 03/12/2026)
 - **Flat motion / vector plano / stickman a color.** Temas: `flat` (día), `stickman` (pastel cálido), `noche` (azul profundo). Rotar (R03).
 - **Nada vacío ni plano:** cada escena tiene un escenario ilustrado (`escenario`), y al menos 1 de cada 2 escenas tiene personaje (`pose`, `objeto`) o íconos (`iconos`). Sin relleno innecesario: máximo 3 íconos por escena.
-- **Gancho de 5 segundos:** la escena 1 es `gancho` (≤ 5,5 s, ≤ 14 palabras): pregunta o dato imposible de ignorar + personaje reaccionando + 1–3 íconos. Además, `meta.miniatura` es OBLIGATORIO: `produce.py` dibuja con él la PORTADA en el formato del video y la pone como primeros 2 cuadros (orden de Felipe 03/12, `research/r004_portadas.md`). Portada = 2–4 palabras enormes con *acento*, etiqueta (año/lugar/cifra), personaje con emoción clara e ícono grande; que se entienda en un vistazo en el feed.
+- **Gancho de 5 segundos:** la escena 1 es `gancho` (≤ 5,5 s, ≤ 14 palabras): pregunta o dato imposible de ignorar + personaje reaccionando + 1–3 íconos. Además, `meta.miniatura` es OBLIGATORIO y sigue el estándar de miniaturas del 10/12 (sección "Miniaturas y portadas"): `produce.py` dibuja con él la PORTADA en el formato del video y la pone como primeros 2 cuadros (orden de Felipe 03/12, `research/r004_portadas.md`). Portada = 2–3 palabras enormes con *acento* y UN protagonista grande que destaca; que se entienda en un vistazo en el feed.
 - **Duración de los largos (orden de Felipe, 03/12/2026):** entre 10:00 y 14:59 (600–899 s; R02 lo controla). Con escenas de ≤ 14 s hacen falta unas 60–90 escenas y ~1.500–2.200 palabras de narración. Llegar con contenido real (más casos, ejemplos, preguntas y escenarios), nunca con relleno ni escenas estiradas. Si un tema no da para 10 minutos con datos verificados, se elige otro o se combinan dos ángulos del mismo tema.
 - **Videos explicativos (orden de Felipe, 04/12/2026):** además de los largos de 10:00–14:59, hay videos explicativos de un tema a elección (economía, estudio, Argentina, etc.) de **13:00 en adelante**, tope **20:00** (R02, `"tipo_largo": "explicativo"` en el storyboard). Más interesantes, atractivos y detallados cuanto mejor: capítulos con subtítulo en pantalla, ejemplos concretos, una pregunta abierta por capítulo, varias fuentes por capítulo. Entran en lugar de uno de los 3 largos de la semana (máximo 1 por semana). Si el video pasa de 15:00, YouTube permite subirlo (Felipe ya tiene la elegibilidad). Producción: ~12 s de máquina por segundo de video, por eso el tope de 20:00 (300 min de Actions).
 - **Voces (orden de Felipe, 05/12/2026 15:12):** el narrador es NAHUEL (argentino, `el_nahuel`). Voces secundarias aprobadas: `el_juanchi`, `el_santo`, `el_carlos`, `el_juanma` (hombres) y `el_mirta`, `el_milagros` (mujeres; con ellas SÍ se pueden escribir personajes femeninos con voz propia). También `charon`, `clon_a`, `hombre` y perfiles `gemini_*`. `grave`, `aguda` y `mujer` siguen prohibidas; perfiles `en_prueba`/`sin_uso` (arg_*, el_claudio, el_reynaldo) no se usan: `tts.py` los cambia por el narrador.
@@ -34,6 +34,17 @@ Felipe: "que los videos no sean solamente imágenes de fondo con narración": di
 ## Shorts de datos curiosos y remisión al largo (orden de Felipe, 07/12/2026)
 - Los Shorts son sobre todo de la serie **datos curiosos** (cualquier tema; H sigue en ~1 de cada 5). Los largos, del tema que elija el Director.
 - Un Short con tema distinto de los largos **no** dice "la historia completa está en YouTube", "video completo en el canal" ni nada parecido (ni en la voz, ni en pantalla, ni en descripción/leyenda). Solo un tráiler con `largo_relacionado` (mismo tema, sale después del estreno) puede remitir al largo. R15 del GATE lo controla.
+
+## Miniaturas y portadas: estándar obligatorio (orden de Felipe, 10/12/2026)
+Vale para la miniatura de YouTube (`<ID>_mini.jpg`) y la portada (primer cuadro de cada video). Dibujo: `render/src/Miniatura.jsx`. Control: `pipeline/miniatura_check.py` y regla R13 del GATE (si falla, no hay GATE PASS). Razones y ejemplos: `research/r010_miniaturas.md`.
+- **Antes de escribir `meta.miniatura`** (Guionista + Director): 1) leer el guion completo; 2) elegir la idea más llamativa; 3) un solo concepto visual que la represente; 4) un texto corto que despierte curiosidad; 5) componer con las 3 reglas; 6) mirar la vista en celular (`vista_movil` del pedido) antes de programar.
+- **1. Una sola idea:** `idea` = esa idea en una frase (obligatoria). Un protagonista (`protagonista`, ícono de la biblioteca), como mucho un personaje chico que reacciona (`pose`). Nada de `iconos` de relleno (la miniatura nueva no los dibuja). Flecha solo con `composicion: "flecha"`, cuando lleva la mirada al detalle.
+- **2. Pocas palabras:** `texto` de 2–3 palabras (máximo 4; R13 falla con 5+), con una `*palabra*` de acento. Complementa el título, NO lo copia (R13 falla si el texto está dentro del título). `etiqueta` opcional ≤ 2 palabras (año, lugar, cifra).
+- **3. Elemento que destaca:** el protagonista ocupa 60–130 % del alto, con halo y contorno blanco sobre fondo liso de color fuerte (`fondo: "liso"` por defecto; `"escenario"` solo si suma). Control a 168 px de ancho: contraste ≥ 0,12 y letra ≥ 6 px (ideal ≥ 8).
+- **Sin plantilla:** cada pieza combina `composicion` × `paleta` × `pose` según su tema; R13 falla si la combinación repite la de alguna de las 3 piezas anteriores del mismo tipo (L o S), y avisa si la composición se repite 3 veces seguidas.
+  - `composicion`: `heroe` (protagonista enorme + texto al costado), `personaje` (stickman grande con emoción + objeto), `numero` (cifra gigante), `versus` (dos objetos, fondo partido, `objeto_b`, `separador`: `vs`|`flecha`, `paleta_b` opcional), `flecha` (anillo + flecha al protagonista), `zoom` (protagonista enorme que se sale del cuadro).
+  - `paleta`: espacio, historia, dinero, naturaleza, cuerpo, tecnologia, argentina, misterio, alerta, sol (si falta, se elige por el protagonista). `lado`: `derecha` (por defecto) | `izquierda`.
+- Probar antes de producir: `python pipeline/miniatura_check.py meta media/<ID>/meta.json` (debe decir MINIATURA OK).
 
 ## media/<ID>/storyboard.json
 ```json
@@ -99,7 +110,9 @@ Cualquier escena acepta además `stickers` (ver "Ilustraciones y stickers temát
 {"id": "L002", "idea": "I0xx", "categoria": "A-G", "titulo": "≤ 70 caracteres, sin mayúsculas gritadas",
  "descripcion": "... \n\nFuentes:\n- ...", "etiquetas": ["..."], "categoria_youtube": "27",
  "leyenda": "texto para TikTok/Reels con hashtags", "largo_relacionado": "L00x (solo Shorts que salen de un largo)",
- "miniatura": {"texto": "≤ 4 palabras *acento*", "etiqueta": "opcional", "numero": "o", "pose": "o", "objeto_grande": "ícono", "iconos": [], "tema": "flat"},
+ "miniatura": {"idea": "la idea más llamativa del video, en una frase", "texto": "2–3 palabras *acento* (no copia el título)", "etiqueta": "opcional, ≤ 2 palabras",
+               "composicion": "heroe|personaje|numero|versus|flecha|zoom", "protagonista": "ícono", "objeto_b": "solo versus", "numero": "solo numero",
+               "pose": "opcional", "paleta": "opcional", "lado": "derecha|izquierda", "fondo": "liso|escenario"},
  "demo": false}
 ```
 `demo: true` = pieza de muestra: se produce pero NUNCA se publica.

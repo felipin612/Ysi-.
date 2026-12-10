@@ -316,6 +316,13 @@ def producir_pieza(pieza):
         state("event", "aviso", "voz", f"{pieza}: error en la limpieza de audio ({str(e)[:120]})", "Queda el audio original; revisar el log de produce.yml")
     state("set", "voz", "completado", f"Limpieza de audio {pieza}: {'aplicada' if limpia else 'no aplicada'}")
     jpg = thumbnail(pieza, meta)
+    # Estándar de miniaturas (orden de Felipe 10/12): 3 reglas + vista simulada en celular. El resultado lo exige R13 del GATE.
+    movil = ROOT / f"out/{pieza}_mini_movil.jpg"
+    img_chk = png if sb.get("formato") == "9:16" or not jpg else jpg
+    r_mini = run(sys.executable, "pipeline/miniatura_check.py", "imagen", pieza, str(img_chk), str(metap), check=False)
+    if r_mini.returncode != 0:
+        state("event", "aviso", "miniaturas", f"{pieza}: la miniatura no cumple el estándar (ver data/qc/{pieza}_miniatura.json)",
+              "Rediseñar meta.miniatura (idea, 2–3 palabras, protagonista, variedad) y volver a producir")
     state("set", "miniaturas", "completado", f"Portada {pieza} (primer cuadro del video)")
     state("set", "calidad", "trabajando", f"Control de calidad {pieza}", 50)
     r = run(sys.executable, "pipeline/gate.py", "check", str(mp4), str(sbp), str(metap), check=False)
@@ -331,7 +338,7 @@ def producir_pieza(pieza):
     run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-vf",
         f"fps=1/{step:.2f},scale={'270' if cols == 6 else '480'}:-1,tile={cols}x{-(-n // cols)}", "-frames:v", "1", "-q:v", "4", str(qc_jpg))
     tag = f"p-{pieza}"
-    files = [str(mp4), str(qc_jpg), str(portada_jpg)] + ([str(jpg)] if jpg else [])
+    files = [str(mp4), str(qc_jpg), str(portada_jpg)] + ([str(jpg)] if jpg else []) + ([str(movil)] if movil.exists() else [])
     files += [str(f) for f in (mp4.with_name(f"{pieza}_espectro_antes_despues.jpg"), mp4.with_name(f"{pieza}_antes.mp3"), mp4.with_name(f"{pieza}_despues.mp3")) if f.exists()]
     subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag", "-R", REPO], cwd=ROOT, capture_output=True)
     run("gh", "release", "create", tag, *files, "-R", REPO, "--title", f"{pieza} · {meta.get('titulo', '')}"[:120],
@@ -340,6 +347,7 @@ def producir_pieza(pieza):
     pub = publicar([mp4] + ([jpg] if jpg else []))
     return {"video_url": pub[mp4.name], "miniatura_url": pub.get(jpg.name) if jpg else None,
             "archivo": base + mp4.name, "hoja_control": base + qc_jpg.name, "portada": base + portada_jpg.name,
+            "vista_movil": (base + movil.name) if movil.exists() else None,
             "duracion": sb["duracion_total"], "formato": sb.get("formato")}
 
 

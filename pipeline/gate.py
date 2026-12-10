@@ -142,6 +142,22 @@ def check(video, sb_path, meta_path):
     else:
         ok("R15", True, "no aplica (largo o corto con largo_relacionado)")
 
+    # R13 (orden de Felipe 10/12): estándar de miniaturas. Reglas del meta + informe de imagen (vista en celular) de miniatura_check.py.
+    if meta.get("demo"):
+        ok("R13", True, "demo: no se publica")
+    else:
+        sys.path.insert(0, str(ROOT / "pipeline"))
+        import miniatura_check as mc
+        mres = mc.revisar_meta(meta, sb.get("id"))
+        fallas = [f"{rg}: {dt}" for n, rg, dt in mres if n == "FAIL"]
+        qm = ROOT / f"data/qc/{sb.get('id')}_miniatura.json"
+        if qm.exists():
+            ult = json.loads(qm.read_text())[-1]
+            fallas += [f"{x['regla']}: {x['detalle']}" for x in ult["reglas"] if x["nivel"] == "FAIL" and x["regla"] in ("contraste", "legible_celular")]
+        else:
+            fallas.append("falta la vista en celular (pipeline/miniatura_check.py imagen)")
+        ok("R13", not fallas, "; ".join(fallas)[:400] or "idea única, 2–3 palabras, protagonista, variedad y vista en celular OK")
+
     passed = all(r["ok"] for r in res)
     out = ROOT / "data/qc"; out.mkdir(parents=True, exist_ok=True)
     rec = {"id": sb.get("id"), "video": str(video), "sha256": h, "fecha": NOW(), "resultado": "PASS" if passed else "FAIL", "reglas": res,

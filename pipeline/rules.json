@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
  "reglas": [
   {
@@ -64,8 +64,8 @@
   },
   {
    "id": "R13",
-   "auto": false,
-   "texto": "Miniatura: máximo 4 palabras, legible a 160 px de ancho, representa el contenido real (sin promesas falsas). Confirma: Diseñador de miniaturas."
+   "auto": true,
+   "texto": "Miniatura/portada (orden de Felipe 10/12, estándar obligatorio; reemplaza la versión 'confirmar'): UNA SOLA IDEA (meta.miniatura.idea elegida tras leer el guion completo, un protagonista dibujado de la biblioteca, sin íconos de relleno), POCAS PALABRAS (máximo 4, ideal 2–3, sin copiar el título), ELEMENTO QUE DESTACA (contraste a 168 px >= 0,12, letra >= 6 px a 168 px de ancho) y SIN PLANTILLA (la combinación composición+paleta+pose no repite ninguna de las 3 piezas anteriores del mismo tipo). Lo comprueba pipeline/miniatura_check.py. Cambio hecho por orden del dueño, no para que pase un video."
   },
   {
    "id": "R14",

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-10T15:18:37-03:00",
+ "actualizado": "2026-12-10T18:55:38-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "10/12: P021 (S020-S023, cortos 12-13/12) en producción; t004 + 5 ideas; L007 programado 16/12 con _v4; S015 YouTube por Windsor (16:00); S019 YT pasa a Windsor el 11/12",
+   "tarea": "Memoria persistente de Jarvis (orden 10/12): memoria/ + pipeline/memoria.py",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T08:00:14-03:00",
+   "ultima_actividad": "2026-12-10T18:55:38-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -83,9 +83,9 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S023 (primer cuadro del video)",
+   "tarea": "Estándar de miniaturas (orden 10/12): Miniatura.jsx + miniatura_check.py + R13 automático",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T09:12:45-03:00",
+   "ultima_actividad": "2026-12-10T18:55:38-03:00",
    "errores": [],
    "pendientes": []
   },
