@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b1849979f3cb7e0fdee5388",
  "programado": "2026-12-10T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7717830094630227208",
+ "estado": "publicado",
  "registrado": "2026-12-08T15:17:38-03:00",
  "sha256": "72379543d4e7a63bf6b1bf8199089031bdcded9807254dfdfd0d22355b75038d",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I050",
  "titulo": "¿Por qué bostezamos y por qué se contagia? (no es por oxígeno)",
  "duracion": 49.94,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7717830094630227208"
+  }
+ ]
 }

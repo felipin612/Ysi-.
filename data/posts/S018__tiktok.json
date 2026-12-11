@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b193ed46d02bc7ff131ade1",
  "programado": "2026-12-11T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7718078220624563463",
+ "estado": "publicado",
  "registrado": "2026-12-09T08:43:28-03:00",
  "sha256": "eed9539c1affb0ec2019b90e592bd84382758623c83ec53b13532a5bb672753d",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I045",
  "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
  "duracion": 55.49,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7718078220624563463"
+  }
+ ]
 }

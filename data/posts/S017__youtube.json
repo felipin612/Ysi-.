@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1849959f3cb7e0fdee52ef",
  "programado": "2026-12-10T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/np4HH6G_alo",
+ "estado": "publicado",
  "registrado": "2026-12-08T15:17:38-03:00",
  "sha256": "72379543d4e7a63bf6b1bf8199089031bdcded9807254dfdfd0d22355b75038d",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I050",
  "titulo": "¿Por qué bostezamos y por qué se contagia? (no es por oxígeno)",
  "duracion": 49.94,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "url": "https://www.youtube.com/shorts/np4HH6G_alo"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "video_id": "np4HH6G_alo"
+  }
+ ],
+ "video_id": "np4HH6G_alo"
 }

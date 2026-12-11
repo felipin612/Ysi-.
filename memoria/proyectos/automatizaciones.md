@@ -20,4 +20,11 @@ M0036 · error · automatizaciones · Video de más de 100 MB no se pudo subir (
    solución: ajustar_peso() recodifica a ≤ 95 MB en produce.py
    la próxima: Controlar el peso antes de subir; Windsor también exige ≤ 100 MB
    fuente: produce.py (P008) · registrada 2026-12-10T18:54
+M0044 · error · automatizaciones · Guardado de produce.yml trabado por cambios sin preparar
+   qué: Paso 'Guardar resultados' de produce.yml (run 48770410769)
+   falló: git pull --rebase falló 5 veces: 'You have unstaged changes'; resultados solo en el release resultados-<run> y la continuación de L008 no se disparó
+   causa: build_index.py modifica archivos fuera del git add (docs/, memoria/) antes del commit
+   solución: git checkout -- . tras el commit preparado y pull --rebase --autostash; resultados restaurados desde el release
+   la próxima: Si una run de Producción falla en 'Guardar resultados', bajar el tgz del release resultados-<run> (gh api releases/assets con Accept octet-stream) y restaurar jobs/data antes de reintentar
+   fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
 

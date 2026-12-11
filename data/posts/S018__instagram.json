@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b193ed36d02bc7ff131ad12",
  "programado": "2026-12-11T12:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/Dg0DucsNzLj/",
+ "estado": "publicado",
  "registrado": "2026-12-09T08:43:27-03:00",
  "sha256": "eed9539c1affb0ec2019b90e592bd84382758623c83ec53b13532a5bb672753d",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I045",
  "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
  "duracion": 55.49,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "url": "https://www.instagram.com/reel/Dg0DucsNzLj/"
+  }
+ ]
 }

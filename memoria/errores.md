@@ -2,6 +2,22 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta subidas de Windsor
+   qué: Short S018 en YouTube 11/12 12:30
+   falló: Buffer: daily posting limit, aunque era el primer post del día
+   causa: 3+ subidas en las 24 h previas: S016 15:32, S015 Windsor 19:00, S017 22:31 del 10/12 y la subida privada de S019 por Windsor 07:53 del 11/12
+   solución: Post a borrador; S018 por Windsor el 12/12; S022 a 13:00; regla en CLAUDE.md
+   la próxima: Contar subidas de YouTube (incluida la hora de SUBIDA por Windsor) en las 24 h previas a cada horario: máx. 2 previas. Subida Windsor de días de largo después de 19:45 ART; Short del día siguiente a un largo a las 13:00. Buffer además limita a 2 posts de YouTube programados por día
+   fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+
+M0044 · error · automatizaciones · Guardado de produce.yml trabado por cambios sin preparar
+   qué: Paso 'Guardar resultados' de produce.yml (run 48770410769)
+   falló: git pull --rebase falló 5 veces: 'You have unstaged changes'; resultados solo en el release resultados-<run> y la continuación de L008 no se disparó
+   causa: build_index.py modifica archivos fuera del git add (docs/, memoria/) antes del commit
+   solución: git checkout -- . tras el commit preparado y pull --rebase --autostash; resultados restaurados desde el release
+   la próxima: Si una run de Producción falla en 'Guardar resultados', bajar el tgz del release resultados-<run> (gh api releases/assets con Accept octet-stream) y restaurar jobs/data antes de reintentar
+   fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+
 M0039 · error · miniaturas · Miniaturas con plantilla única y texto copiado del título
    qué: Portadas/miniaturas hasta S023/L007
    falló: Todas iguales (Miniatura = Gancho), 22 de 30 con pose sorpresa, S020 copiaba el título

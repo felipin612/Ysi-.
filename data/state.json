@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:15:58-03:00",
+ "actualizado": "2026-12-11T15:19:43-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,26 +90,26 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "completado",
-   "tarea": "S020-S023 programados; S016 publicado; enlace L004 en S015",
+   "estado": "en_espera",
+   "tarea": "S018 YouTube falló por límite de 24 h: va por Windsor el 12/12; L005 hoy 18:00; S019 por Windsor 19:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T15:18:37-03:00",
+   "ultima_actividad": "2026-12-11T15:19:43-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S020-S023 programados; S015 y S016 publicados",
+   "tarea": "S017 y S018 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T15:18:37-03:00",
+   "ultima_actividad": "2026-12-11T15:19:43-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S020-S023 programados; S015 y S016 publicados",
+   "tarea": "S017 y S018 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T15:18:37-03:00",
+   "ultima_actividad": "2026-12-11T15:19:43-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -122,10 +122,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "trabajando",
-   "tarea": "Vigilancia 11/12 tarde: arreglo de produce.yml y reintento P022/P023",
-   "progreso": 40,
-   "ultima_actividad": "2026-12-11T15:15:58-03:00",
+   "estado": "completado",
+   "tarea": "Vigilancia 11/12: produce.yml arreglado (guardado con autostash), resultados restaurados, P022 reintento 2 y P023 continúa L008",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-11T15:19:42-03:00",
    "errores": [],
    "pendientes": []
   },

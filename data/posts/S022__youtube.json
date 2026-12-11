@@ -2,7 +2,7 @@
  "id": "S022",
  "plataforma": "youtube",
  "post_id": "6b1aecc27ff66efb3694426e",
- "programado": "2026-12-13T12:30:00-03:00",
+ "programado": "2026-12-13T13:00:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-10T15:18:00-03:00",
@@ -13,5 +13,16 @@
  "idea": "I044",
  "titulo": "El primer crimen resuelto con huellas fue en Argentina",
  "duracion": 46.57,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "programado": "2026-12-13T13:00:00-03:00"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "nota": "11/12: movido de 12:30 a 13:00 ART para dejar margen en la ventana de 24 h de YouTube"
+  }
+ ],
+ "nota": "11/12: movido de 12:30 a 13:00 ART para dejar margen en la ventana de 24 h de YouTube"
 }

@@ -10,6 +10,20 @@ M0013 · regla · youtube · Duración de los largos
    Largos 10:00–14:59 (600–899 s). Explicativos (tipo_largo explicativo) 13:00–20:00, máximo 1 por semana en lugar de uno de los 3 largos.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
 
+## conocimiento
+M0046 · conocimiento · youtube · Buffer: máximo 2 posts de YouTube programados por día
+   edit_post rechaza un 3.er post de YouTube en el mismo día: 'maximum number of posts YouTube allows in a day (2)'
+   fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+
+## error
+M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta subidas de Windsor
+   qué: Short S018 en YouTube 11/12 12:30
+   falló: Buffer: daily posting limit, aunque era el primer post del día
+   causa: 3+ subidas en las 24 h previas: S016 15:32, S015 Windsor 19:00, S017 22:31 del 10/12 y la subida privada de S019 por Windsor 07:53 del 11/12
+   solución: Post a borrador; S018 por Windsor el 12/12; S022 a 13:00; regla en CLAUDE.md
+   la próxima: Contar subidas de YouTube (incluida la hora de SUBIDA por Windsor) en las 24 h previas a cada horario: máx. 2 previas. Subida Windsor de días de largo después de 19:45 ART; Short del día siguiente a un largo a las 13:00. Buffer además limita a 2 posts de YouTube programados por día
+   fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+
 ## metodo
 M0042 · metodo · youtube · Descripción de YouTube ≤ 5000 bytes
    Las descripciones de largos con 25+ fuentes pasan los 5000 bytes (límite de YouTube/Windsor). Fuentes con nombre corto + URL; sin lista de capítulos sin tiempos. Medir len(desc.encode()).

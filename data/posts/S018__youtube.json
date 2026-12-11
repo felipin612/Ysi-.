@@ -4,7 +4,7 @@
  "post_id": "6b193ec13f34dee2e898618f",
  "programado": "2026-12-11T12:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "error",
  "registrado": "2026-12-09T08:43:27-03:00",
  "sha256": "eed9539c1affb0ec2019b90e592bd84382758623c83ec53b13532a5bb672753d",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I045",
  "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
  "duracion": 55.49,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "estado": "error"
+  },
+  {
+   "t": "2026-12-11T15:19:23-03:00",
+   "nota": "11/12 15:30Z Buffer: 'daily posting limit' (4 subidas a YouTube en 24 h: S016, S015, S017 y la subida privada de S019 por Windsor 07:53 ART). No se pudo reprogramar en Buffer (tope de 2 por día ya lleno 12 y 13/12): post pasado a borrador; reprogramación única = Windsor upload_video el 12/12 en el ciclo de Producción (publish_at 12/12 16:00 ART)"
+  }
+ ],
+ "nota": "11/12 15:30Z Buffer: 'daily posting limit' (4 subidas a YouTube en 24 h: S016, S015, S017 y la subida privada de S019 por Windsor 07:53 ART). No se pudo reprogramar en Buffer (tope de 2 por día ya lleno 12 y 13/12): post pasado a borrador; reprogramación única = Windsor upload_video el 12/12 en el ciclo de Producción (publish_at 12/12 16:00 ART)"
 }
