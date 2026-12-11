@@ -200,11 +200,12 @@
     "serie": 9
    },
    "puntaje_total": 76.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+   "pieza": "L008"
   },
   {
    "id": "I001",
@@ -1220,11 +1221,12 @@
     "serie": 7
    },
    "puntaje_total": 77.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-08",
    "creada_por": "tendencias (t003)",
-   "nota": "t003: publicar 19-21/12. Solsticio 21/12/2026 20:50 UTC; 17 h 20 min de luz en Ushuaia (Star Walk): verificar con fuente oficial (SHN/Observatorio) antes."
+   "nota": "t003: publicar 19-21/12. Solsticio 21/12/2026 20:50 UTC; 17 h 20 min de luz en Ushuaia (Star Walk): verificar con fuente oficial (SHN/Observatorio) antes.",
+   "pieza": "S024"
   },
   {
    "id": "I056",
@@ -1289,12 +1291,13 @@
    "serie": "datos",
    "puntajes": null,
    "puntaje_total": 76.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-10",
    "creada_por": "tendencias",
    "nota": "t004: carcinización (Cunningham et al. 1992, Nature); centolla, 3.ª receta más buscada de 2026. Fecha ideal 22–24/12. Gancho con la transformación, no con el nombre del animal. Verificar en fuente oficial (paper, Lithodidae, CADIC/CONICET) antes de producir.",
-   "piezas": null
+   "piezas": null,
+   "pieza": "S025"
   },
   {
    "id": "I060",

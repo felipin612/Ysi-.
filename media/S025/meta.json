@@ -1,0 +1,38 @@
+{
+ "id": "S025",
+ "idea": "I059",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "La centolla desciende de un cangrejo ermitaño (y no es la única)",
+ "descripcion": "La centolla (Lithodes santolla), el cangrejo rey del canal Beagle, desciende de cangrejos ermitaños. Lo mostró en 1992 un estudio de ADN publicado en Nature (Cunningham, Blackstone y Buss): los cangrejos rey quedan dentro del grupo de los ermitaños, y el paso del caracol a la vida libre habría ocurrido hace entre 13 y 25 millones de años. La pista: las hembras conservan un abdomen asimétrico, como el de los ermitaños. Además parecen tener 6 patas para caminar, pero el quinto par es muy chico y va escondido bajo el caparazón. A esto se lo llama carcinización: en 1916, el zoólogo L. A. Borradaile la describió como uno de los tantos intentos de la naturaleza de hacer un cangrejo. Según una revisión de 2021, la forma de cangrejo apareció por separado al menos cinco veces; el cangrejo porcelana, por ejemplo, tampoco es un cangrejo de verdad. En aguas del canal Beagle, la ley de Tierra del Fuego solo permite pescar machos con caparazón de 12 cm o más.\n\nFuentes:\n- Cunningham, Blackstone y Buss (1992), Evolution of king crabs from hermit crab ancestors, Nature. https://scholars.duke.edu/publication/654396\n- NPR (2024), Crab evolution. https://www.npr.org/2024/09/18/1200121022/crab-evolution-science-history\n- EurekAlert (2021), Wolfe et al., BioEssays: carcinization. https://www.eurekalert.org/news-releases/509499\n- E-Fauna BC (UBC), Anomura. https://linnet.geog.ubc.ca/biodiversity/efauna/AnomuraMoleCrabsHermitCrabsKingCrabsPorcelainCrabsandSquatLobstersofBC.html\n- SeaLifeBase, Lithodes santolla. https://www.sealifebase.ca/summary/Lithodes-santolla.html\n- Ley provincial 931 de Tierra del Fuego. https://legistdf.gob.ar/lp/leyes/Provinciales/LEYP931.pdf\n- CONICET, centolla del canal Beagle. https://www.conicet.gov.ar/?p=47406\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #centolla #evolucion #animales #datoscuriosos",
+ "etiquetas": [
+  "centolla",
+  "cangrejo rey",
+  "carcinización",
+  "cangrejo ermitaño",
+  "evolución",
+  "Ushuaia",
+  "canal Beagle",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🦀 La centolla de Ushuaia desciende de un cangrejo ermitaño. Y la naturaleza inventó la forma de cangrejo al menos 5 veces. #centolla #evolucion #animales #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "La centolla, el cangrejo gigante de Ushuaia, desciende de un cangrejo ermitaño que vivía en un caracol",
+  "texto": "Antes era *ermitaño*",
+  "composicion": "heroe",
+  "protagonista": "cangrejo",
+  "paleta": "naturaleza",
+  "lado": "izquierda",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "La centolla de Ushuaia desciende de un cangrejo ermitaño.",
+  "alternativas": [
+   "La naturaleza inventó el cangrejo al menos cinco veces.",
+   "Este cangrejo parece tener seis patas, pero esconde dos."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-10T19:26:58-03:00",
+ "actualizado": "2026-12-11T08:09:18-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Informe diario 10/12 (data/reports/2026-12-10.md); correo a Felipe 20:00 ART",
+   "tarea": "11/12: S019 a YouTube por Windsor (19:30); P022 (S024-S025, 14/12) y P023 (L008 Nokia, 18/12) pendientes; sin tendencias (última 10/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T19:26:58-03:00",
+   "ultima_actividad": "2026-12-11T08:09:18-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,41 +19,41 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "10/12: I048 flamencos (S020), I054 Gemínidas (S021), I044 Vucetich (S022), I049 aviones (S023) para 12-13/12",
+   "tarea": "11/12: I026 Nokia (L008, 18/12), I055 Ushuaia solsticio (S024) e I059 centolla (S025) para 14/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T07:59:33-03:00",
+   "ultima_actividad": "2026-12-11T08:08:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guiones S020-S023 (12-13 escenas, 3 ganchos cada uno)",
+   "tarea": "Guiones L008 (110 escenas, 10 capítulos) y S024-S025 (12 escenas), 3 ganchos cada uno",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T07:59:33-03:00",
+   "ultima_actividad": "2026-12-11T08:08:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S020-S023 verificados con fuentes abiertas (NASA, AMS, ESA, FAA, UCAR, Smithsonian, zoológicos, Min. Seguridad PBA, Casa Rosada, NLM)",
+   "tarea": "L008 (26 fuentes: Gartner, Microsoft, Apple, NYT, ASQ 2016...), S024 (timeanddate, USNO, NASA) y S025 (Nature 1992, BioEssays 2021, Ley TDF 931)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T07:59:33-03:00",
+   "ultima_actividad": "2026-12-11T08:08:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Temas: S020 stickman, S021 noche, S022 flat, S023 stickman; 3D en ganchos + 1 extra en S021/S023",
+   "tarea": "Temas: L008 stickman (doodle), S024 noche, S025 flat; miniaturas zoom/numero/heroe con estándar 10/12; 9 escenas 3D en L008",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T07:59:33-03:00",
+   "ultima_actividad": "2026-12-11T08:08:49-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S023: 2 escenas 3D con Blender (7s)",
+   "tarea": "Dibujos nuevos: cangrejo y caracol (Ilustraciones.jsx + DICC)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T09:09:41-03:00",
+   "ultima_actividad": "2026-12-11T08:08:49-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,0 +1,1374 @@
+{
+ "id": "L008",
+ "formato": "16:9",
+ "tema": "stickman",
+ "escenario": "interior",
+ "categoria": "G",
+ "idea": "I026",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-11",
+  "notas": "Fuentes abiertas el 11/12 (cada cifra en pantalla con su fuente): finland.fi (1865, Idestam, pasta de madera cerca de Tampere; 1898 Polon y la goma; fusión formal en 1967; Nokian Tyres); NYT 27/09/2010 vía VentureBeat y Alphr (prototipo táctil con internet de 2004 frenado por caro y riesgoso; tienda de apps rechazada en 2004; cita 'nadie sabía el potencial de la pantalla táctil'); WSJ 07/2012 vía CJR (táctil a color más de 7 años antes del iPhone; 98 % del valor perdido); Apple Newsroom (09/01/2007 y 29/06/2007); IEEE Spectrum (diapositiva interna del día siguiente; mil millones de celulares en 2005, ~1 de cada 3; top 3 en 5G, +125 países); Gartner vía ITPro (49,4 % smartphones 2007, 43,7 % 2008, Symbian 62,3 %) y Computerworld (435 M, 37,8 % en 2007); BusinessTech 09/07/2012 (65 € y +300.000 M € en junio 2000; 5.700 M € en 2012); Engadget (5800 XpressMusic 02/10/2008, 279 €, no es el primer táctil: 7710; memo de Elop 08/02/2011, citas); GlobeNewswire (Elop desde 21/09/2010); Microsoft News (alianza 11/02/2011; compra 03/09/2013 por 5.440 M €, ~32.000 empleados); The Next Web (cierre 25/04/2014); Canalys 2014 (Windows Phone 3 % en 2013); Gartner 13/02/2014 (Nokia 2.º en celulares 2013, 250,8 M, 13,9 %); TechCrunch 08/07/2015 (7.600 M US$, 7.800 despidos); Guinness (Nokia 1100 +250 M); GSMArena (3310, 126 M; 9000 Communicator 1996) y TechRadar (cita de Ollila 'unos cinco años adelantados', ~1.000 libras, ~400 g); T-Mobile 23/09/2008 (G1, 179 US$); Vuori y Huy 2016, ASQ 61(1): 9-51 (76 entrevistas; miedo de directivos a lo externo y de gerentes medios a superiores y pares; optimismo excesivo arriba); HMD 18/05/2016 (marca por 10 años); Nokia Q4 2024 (19.220 M €). El capítulo 9 es especulación y se avisa en la voz y en pantalla. No se dice 'la empresa más valiosa de Europa' (sin fuente)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Lo tuvo en la *mano*",
+   "etiqueta": "2004",
+   "pose": "sorpresa",
+   "objeto": "telefono",
+   "iconos": [
+    "telefono",
+    "cruz"
+   ],
+   "escenario": "interior",
+   "fondo3d": "ciudad",
+   "narracion": "En dos mil cuatro, Nokia ya tenía un celular táctil con internet. Y lo cajoneó."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*3 años* antes",
+    "del primer iPhone"
+   ],
+   "pose": "señala",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "The New York Times (27/09/2010), vía VentureBeat: Nokia had iPhone-like prototype in 2004",
+   "stickers": [
+    {
+     "n": "camara",
+     "en": "prototipo"
+    }
+   ],
+   "narracion": "Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prototipo con pantalla táctil grande y acceso a internet."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Respuesta: *no*",
+    "caro y riesgoso"
+   ],
+   "pose": "triste",
+   "objeto": "cruz",
+   "escenario": "interior",
+   "fuente": "The New York Times (27/09/2010), vía VentureBeat: Nokia had iPhone-like prototype in 2004",
+   "narracion": "La respuesta fue no. Era demasiado caro y demasiado riesgoso. Y en esos mismos años, otra idea quedó en el cajón: una tienda de aplicaciones."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo cayó *tan* rápido?",
+   "pose": "piensa",
+   "iconos": [
+    "baja",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Esa empresa vendía casi cuatro de cada diez celulares del planeta. ¿Cómo hizo para caer tan bajo, tan rápido?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "¿Y si Nokia hubiera dicho *que sí*?",
+   "sub": "la decisión que hundió a un gigante",
+   "iconos": [
+    "telefono",
+    "baja"
+   ],
+   "narracion": "Hoy lo contamos completo: ¿y si Nokia hubiera dicho que sí? La decisión que hundió a un gigante."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*76* entrevistas",
+    "adentro de Nokia"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016), Administrative Science Quarterly",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "causa"
+    }
+   ],
+   "narracion": "Y al final te cuento qué descubrieron dos investigadores que entrevistaron a setenta y seis personas de adentro de Nokia. La causa no es la que imaginás."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "En este video",
+   "items": [
+    "Botas y papel",
+    "El rey del celular",
+    "2007",
+    "La caída",
+    "El porqué"
+   ],
+   "iconos_items": [
+    "fabrica",
+    "trofeo",
+    "telefono",
+    "baja",
+    "cerebro"
+   ],
+   "narracion": "Vamos por partes: de dónde salió Nokia, cómo llegó a la cima, el año en que todo cambió, la caída, y el porqué."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "1 · *Botas* y papel",
+   "sub": "de dónde salió Nokia",
+   "iconos": [
+    "fabrica",
+    "arbol"
+   ],
+   "narracion": "Capítulo uno. Antes de los celulares, Nokia hacía cosas que nadie se imagina."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "Finlandia, *1865*",
+   "pose": "camina",
+   "iconos": [
+    "arbol",
+    "fabrica"
+   ],
+   "escenario": "campo",
+   "fuente": "finland.fi, Nokia's tradition of adaptability",
+   "fondo3d": "campo",
+   "narracion": "Finlandia, mil ochocientos sesenta y cinco. Un ingeniero llamado Fredrik Idestam abre una fábrica de pasta de madera cerca de la ciudad de Tampere."
+  },
+  {
+   "tipo": "numero",
+   "valor": 1865,
+   "etiqueta": "año de fundación de Nokia: una fábrica de pasta de madera",
+   "fuente": "finland.fi, Nokia's tradition of adaptability",
+   "iconos": [
+    "arbol",
+    "fabrica"
+   ],
+   "narracion": "Esa fábrica, a orillas de un río, es el comienzo de Nokia. Ciento sesenta años de historia, y casi ninguno con teléfonos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*1898*:",
+    "llega la goma"
+   ],
+   "pose": "explica",
+   "objeto": "fabrica",
+   "escenario": "antiguo",
+   "fuente": "finland.fi, Nokia's tradition of adaptability",
+   "stickers": [
+    {
+     "n": "zapatilla",
+     "en": "Goma"
+    }
+   ],
+   "narracion": "En mil ochocientos noventa y ocho, Eduard Polon compra Nokia. Él también era dueño de la Fábrica Finlandesa de Goma."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Papel + goma + cables",
+    "fusión en *1967*"
+   ],
+   "pose": "señala",
+   "objeto": "rayo",
+   "escenario": "antiguo",
+   "fuente": "finland.fi, Nokia's tradition of adaptability",
+   "narracion": "Y después se suma una fábrica de cables. Papel, goma y cables: tres empresas con los mismos dueños, que se unen formalmente recién en mil novecientos sesenta y siete."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "globo": "¿*Botas* de goma?",
+   "objeto": "auto",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "zapatilla",
+     "en": "botas"
+    }
+   ],
+   "narracion": "Durante décadas, Nokia fabricó botas de goma, neumáticos y cables. El negocio de la goma todavía existe: hoy se llama Nokian Tyres."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Sabía *reinventarse*",
+   "pose": "piensa",
+   "iconos": [
+    "bombilla",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Guardá este dato, porque es la primera pista: Nokia ya había cambiado de negocio varias veces. Sabía reinventarse. ¿Qué le pasó después?"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "2 · El *rey* del celular",
+   "sub": "los años de oro",
+   "iconos": [
+    "trofeo",
+    "telefono"
+   ],
+   "narracion": "Capítulo dos. El rey del celular."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Todo a los *móviles*",
+   "fondo3d": "cohete",
+   "narracion": "En los años noventa, Nokia apuesta todo a los teléfonos móviles. Y le sale bien. Muy bien."
+  },
+  {
+   "tipo": "numero",
+   "valor": 1996,
+   "etiqueta": "Nokia 9000 Communicator: correo, fax y navegador web",
+   "fuente": "TechRadar · GSMArena (Nokia 9000 Communicator)",
+   "iconos": [
+    "telefono",
+    "globo"
+   ],
+   "narracion": "En mil novecientos noventa y seis lanza el Nokia nueve mil Communicator: correo electrónico, fax y navegador web. Pesaba casi cuatrocientos gramos."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Estábamos unos cinco años adelantados.",
+   "autor": "Jorma Ollila, ex director general de Nokia, al Wall Street Journal (traducción)",
+   "narracion": "Su director general de entonces, Jorma Ollila, lo resumió años después así: estábamos unos cinco años adelantados."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿*Adelantados*?",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Cinco años adelantados. Retené esa frase, porque la historia la va a dar vuelta por completo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 126,
+   "sufijo": " M",
+   "etiqueta": "Nokia 3310 vendidos (lanzado en 2000)",
+   "fuente": "GSMArena, Counterclockwise: Nokia 3310 and its family tree",
+   "iconos": [
+    "telefono",
+    "escudo"
+   ],
+   "narracion": "En el año dos mil sale el famoso Nokia treinta y tres diez. Vendió unos ciento veintiséis millones de unidades."
+  },
+  {
+   "tipo": "numero",
+   "valor": 250,
+   "prefijo": "+",
+   "sufijo": " M",
+   "etiqueta": "Nokia 1100: el celular más vendido de la historia",
+   "fuente": "Guinness World Records, Biggest-selling mobile phone",
+   "iconos": [
+    "trofeo",
+    "telefono"
+   ],
+   "narracion": "Y el Nokia once cien, de dos mil tres, superó los doscientos cincuenta millones. Según el Guinness, es el celular más vendido de la historia."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*1.000 millones*",
+    "de celulares vendidos"
+   ],
+   "pose": "feliz",
+   "objeto": "trofeo",
+   "escenario": "ciudad",
+   "fuente": "IEEE Spectrum, Nokia phones history",
+   "narracion": "En dos mil cinco, Nokia vendió su celular número mil millones. En ese momento hacía más o menos uno de cada tres celulares del mundo."
+  },
+  {
+   "tipo": "iconos",
+   "titulo": "1 de cada 3 celulares del mundo era Nokia (2005)",
+   "total": 12,
+   "marcados": 4,
+   "columnas": 6,
+   "fuente": "IEEE Spectrum, Nokia phones history",
+   "narracion": "Uno de cada tres. Si mirabas los bolsillos de tres personas en la calle, en uno había un Nokia."
+  },
+  {
+   "tipo": "numero",
+   "valor": 300,
+   "prefijo": "+",
+   "sufijo": " mil M €",
+   "etiqueta": "valor de mercado de Nokia en junio de 2000",
+   "fuente": "BusinessTech (09/07/2012), Nokia shares in free fall",
+   "iconos": [
+    "dinero",
+    "sube"
+   ],
+   "narracion": "En la bolsa, ni hablar: en junio del año dos mil, la acción llegó a sesenta y cinco euros y Nokia valía más de trescientos mil millones."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una de las más",
+    "*valiosas* de Europa"
+   ],
+   "pose": "explica",
+   "objeto": "bandera",
+   "escenario": "ciudad",
+   "fuente": "BusinessTech (2012) · CJR (2012)",
+   "narracion": "Una empresa finlandesa que había empezado con pasta de madera estaba entre las más valiosas de Europa."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué podía salir *mal*?",
+   "pose": "piensa",
+   "iconos": [
+    "alerta",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Con semejante ventaja, la pregunta es obvia: ¿qué podía salir mal? Spoiler: casi todo, y en muy poco tiempo."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "3 · El *cajón*",
+   "sub": "lo que Nokia ya tenía",
+   "iconos": [
+    "llave",
+    "telefono"
+   ],
+   "narracion": "Capítulo tres. Lo que quedó en el cajón."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo contó un",
+    "*ex gerente*"
+   ],
+   "pose": "explica",
+   "objeto": "libro",
+   "escenario": "interior",
+   "fuente": "The New York Times (27/09/2010), vía VentureBeat: Nokia had iPhone-like prototype in 2004",
+   "narracion": "Volvamos al prototipo del principio. Lo contó en dos mil diez un ex gerente de marketing, Ari Hakkarainen, al diario The New York Times."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "explica",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "triste",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "Es muy *caro*",
+   "escenario": "interior",
+   "narracion": "Según su relato, el equipo había armado un teléfono con pantalla táctil grande y acceso a internet. Y la dirección lo frenó por caro y riesgoso."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una tienda de *apps*",
+    "también rechazada"
+   ],
+   "pose": "señala",
+   "objeto": "cruz",
+   "escenario": "interior",
+   "fuente": "The New York Times (27/09/2010), vía VentureBeat: Nokia had iPhone-like prototype in 2004",
+   "stickers": [
+    {
+     "n": "tarjeta",
+     "en": "tienda"
+    }
+   ],
+   "narracion": "Otro ex empleado contó que, también en dos mil cuatro, se rechazó el diseño de una tienda de aplicaciones en línea."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Táctil a color,",
+    "*7 años* antes"
+   ],
+   "pose": "sorpresa",
+   "objeto": "telefono",
+   "escenario": "ciudad",
+   "fuente": "The Wall Street Journal (07/2012), vía Columbia Journalism Review",
+   "narracion": "Y el Wall Street Journal agregó en dos mil doce que Nokia llegó a mostrar un teléfono táctil a color más de siete años antes del iPhone."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Eran los primeros días, y nadie sabía realmente el potencial de la pantalla táctil.",
+   "autor": "ex empleado de Nokia, en The New York Times, 2010 (traducción)",
+   "narracion": "Un ex ingeniero lo explicó así al Times: eran los primeros días, y nadie sabía realmente qué potencial tenía la pantalla táctil."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "¿Vos qué *hacías*?",
+   "iconos": [
+    "balanza",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Ahora pensalo desde adentro. Sos el jefe, vendés más que nadie, y te traen algo caro que no sabés si alguien va a querer. ¿Vos qué hacías?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Decir que no",
+    "*no es raro*"
+   ],
+   "pose": "explica",
+   "objeto": "check",
+   "escenario": "interior",
+   "narracion": "Ojo: decir que no a un proyecto no es raro ni tonto. Las empresas descartan ideas todo el tiempo. El problema es lo que vino después."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "4 · *2007*",
+   "sub": "el año en que todo cambió",
+   "iconos": [
+    "calendario",
+    "telefono"
+   ],
+   "narracion": "Capítulo cuatro. Dos mil siete, el año en que todo cambió."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "9 de enero de *2007*",
+   "fondo3d": "ciudad",
+   "narracion": "San Francisco, nueve de enero de dos mil siete. Steve Jobs sube al escenario de la feria Macworld."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Llega el *iPhone*",
+    "a la venta: 29/06/2007"
+   ],
+   "pose": "sorpresa",
+   "objeto": "telefono",
+   "escenario": "ciudad",
+   "fuente": "Apple Newsroom (09/01/2007 y 28/06/2007)",
+   "narracion": "Y presenta el iPhone: un teléfono casi sin botones, con una pantalla táctil grande e internet de verdad. Sale a la venta en Estados Unidos el veintinueve de junio."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y *Nokia*?",
+   "pose": "piensa",
+   "iconos": [
+    "telefono",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Y Nokia? ¿Entró en pánico?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "\"Un contendiente",
+    "*serio* de gama alta\""
+   ],
+   "pose": "explica",
+   "objeto": "grafico",
+   "escenario": "interior",
+   "fuente": "IEEE Spectrum, Nokia phones history",
+   "narracion": "Según IEEE Spectrum, un día después del anuncio una presentación interna de Nokia decía: resumen ejecutivo, el iPhone de Apple es un contendiente serio de gama alta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo *vieron*.",
+    "Pero como un nicho"
+   ],
+   "pose": "señala",
+   "objeto": "ojo",
+   "escenario": "interior",
+   "narracion": "O sea, lo vieron. No los tomó por sorpresa. Pero lo veían como un competidor de nicho, de celulares caros."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Ventas mundiales de smartphones, 2007",
+   "datos": [
+    {
+     "nombre": "Nokia",
+     "valor": 49.4,
+     "etiqueta_valor": "49,4 %"
+    },
+    {
+     "nombre": "Resto",
+     "valor": 50.6,
+     "etiqueta_valor": "50,6 %"
+    }
+   ],
+   "fuente": "Gartner, vía ITPro (2008), Nokia's smartphone lead starts to slip",
+   "narracion": "Y los números les daban la razón. En dos mil siete, casi la mitad de los teléfonos inteligentes del mundo eran Nokia: cuarenta y nueve coma cuatro por ciento."
+  },
+  {
+   "tipo": "numero",
+   "valor": 435,
+   "sufijo": " M",
+   "etiqueta": "celulares vendidos por Nokia en 2007 (37,8 % del mercado)",
+   "fuente": "Gartner, vía Computerworld (2008), 2007 was a blockbuster year for mobile phones",
+   "iconos": [
+    "telefono",
+    "personas"
+   ],
+   "narracion": "Contando todos los celulares, Nokia vendió cuatrocientos treinta y cinco millones en ese año. Casi cuatro de cada diez del planeta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Symbian:",
+    "*62 %* de los smartphones"
+   ],
+   "pose": "feliz",
+   "objeto": "trofeo",
+   "escenario": "ciudad",
+   "fuente": "Gartner, vía ITPro (2008)",
+   "narracion": "Y su sistema operativo, Symbian, estaba en sesenta y dos de cada cien teléfonos inteligentes. Era el dueño de la cancha."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "¿*Miedo* nosotros?",
+   "iconos": [
+    "trofeo",
+    "escudo"
+   ],
+   "escenario": "interior",
+   "narracion": "Con esos números, ¿quién se iba a asustar por un teléfono que en su primer año casi nadie tenía?"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "El peligro venía de *otro lado*",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "peligro"
+    }
+   ],
+   "narracion": "Pero el iPhone no era el verdadero peligro. El peligro venía de otro lado, y Nokia no lo vio venir a tiempo."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "5 · El *otro* rival",
+   "sub": "Android entra en escena",
+   "iconos": [
+    "telefono",
+    "cohete"
+   ],
+   "narracion": "Capítulo cinco. El otro rival."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Llega *Android*",
+    "T-Mobile G1, 2008"
+   ],
+   "pose": "señala",
+   "objeto": "telefono",
+   "escenario": "ciudad",
+   "fuente": "T-Mobile, comunicado (23/09/2008)",
+   "stickers": [
+    {
+     "n": "precio",
+     "en": "dólares"
+    }
+   ],
+   "narracion": "Septiembre de dos mil ocho. Se presenta el T-Mobile G1, fabricado por HTC: el primer teléfono con Android. Sale en Estados Unidos en octubre, a ciento setenta y nueve dólares."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un sistema",
+    "para *todos*"
+   ],
+   "pose": "explica",
+   "objeto": "personas",
+   "escenario": "interior",
+   "narracion": "Android hacía algo distinto: cualquier fabricante podía usarlo. No competía un teléfono contra otro. Competía un sistema contra todos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5800,
+   "etiqueta": "Nokia 5800 XpressMusic, anunciado el 2 de octubre de 2008",
+   "fuente": "Engadget (02/10/2008), The Nokia 5800 XpressMusic",
+   "iconos": [
+    "telefono",
+    "nota_musical"
+   ],
+   "narracion": "Ese mismo octubre, Nokia anuncia su respuesta: el cinco mil ochocientos XpressMusic, a doscientos setenta y nueve euros, con pantalla táctil."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Táctil, sí.",
+    "Pero *tarde*"
+   ],
+   "pose": "piensa",
+   "objeto": "reloj",
+   "escenario": "interior",
+   "fuente": "Engadget (02/10/2008)",
+   "narracion": "No era su primer táctil, ya había existido el siete mil setecientos diez. Pero sí el primero con la nueva versión de su sistema pensada para los dedos."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Participación de Nokia en smartphones",
+   "datos": [
+    {
+     "nombre": "2007",
+     "valor": 49.4,
+     "etiqueta_valor": "49,4 %"
+    },
+    {
+     "nombre": "2008",
+     "valor": 43.7,
+     "etiqueta_valor": "43,7 %"
+    }
+   ],
+   "fuente": "Gartner, vía ITPro (2008), Nokia's smartphone lead starts to slip",
+   "narracion": "Y la cuota empezó a bajar. De cuarenta y nueve coma cuatro por ciento en dos mil siete a cuarenta y tres coma siete en dos mil ocho."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Solo *6 puntos*?",
+   "pose": "piensa",
+   "iconos": [
+    "baja",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Seis puntos en un año. Parece poco para un gigante. Pero era el comienzo de una pendiente."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Ya no se elige",
+    "un teléfono: un *ecosistema*"
+   ],
+   "pose": "explica",
+   "objeto": "globo",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "tarjeta",
+     "en": "tienda"
+    }
+   ],
+   "narracion": "Mientras tanto, la idea que Nokia había descartado, la tienda de aplicaciones, se volvía el centro de todo. Ya no se elegía un teléfono: se elegía un ecosistema."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Adelantado no *alcanza*",
+   "fondo3d": "reloj",
+   "narracion": "Y ahí está la trampa: estar adelantado cinco años no sirve de nada si no cruzás la puerta cuando se abre."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "6 · Plataforma en *llamas*",
+   "sub": "el memo más famoso de Nokia",
+   "iconos": [
+    "fuego",
+    "alerta"
+   ],
+   "narracion": "Capítulo seis. La plataforma en llamas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Llega *Stephen Elop*",
+    "21/09/2010"
+   ],
+   "pose": "camina",
+   "objeto": "libro",
+   "escenario": "ciudad",
+   "fuente": "Nokia, comunicado (10/09/2010), vía GlobeNewswire",
+   "narracion": "Septiembre de dos mil diez. Nokia trae a un nuevo director general desde Microsoft: Stephen Elop. Asume el veintiuno de septiembre."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Febrero de 2011:",
+    "un *memo* filtrado"
+   ],
+   "pose": "sorpresa",
+   "objeto": "libro",
+   "escenario": "interior",
+   "fuente": "Engadget (08/02/2011)",
+   "narracion": "Unos meses después, en febrero de dos mil once, se filtra un correo interno que escribió para todos los empleados."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Estamos parados sobre una plataforma en llamas.",
+   "autor": "Stephen Elop, memo interno de Nokia, febrero de 2011 (traducción)",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "t": 1.0
+    }
+   ],
+   "narracion": "Empieza con una imagen que dio la vuelta al mundo: estamos parados sobre una plataforma en llamas."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "¿Saltar o *quedarse*?",
+   "pose": "corre",
+   "iconos": [
+    "fuego",
+    "gota"
+   ],
+   "escenario": "campo",
+   "narracion": "La imagen es la de un trabajador en una plataforma petrolera que se incendia: quedarse es seguro que termina mal, y saltar al agua helada es la única chance."
+  },
+  {
+   "tipo": "cita",
+   "texto": "El primer iPhone salió en 2007, y todavía no tenemos un producto que se acerque a su experiencia.",
+   "autor": "Stephen Elop, memo interno, 2011 (traducción)",
+   "narracion": "Y el memo no se guardaba nada: el primer iPhone salió en dos mil siete, y todavía no tenemos un producto que se acerque a esa experiencia."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Android llegó hace poco más de dos años, y esta semana nos quitó el liderazgo en volumen de smartphones.",
+   "autor": "Stephen Elop, memo interno, 2011 (traducción)",
+   "narracion": "Y sobre Android: llegó hace poco más de dos años, y esta semana nos quitó el liderazgo en volumen de teléfonos inteligentes."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuatro años *después*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Escuchaste bien? Cuatro años después del iPhone, el propio jefe admitía que no tenían nada a la altura."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "11/02/2011:",
+    "alianza con *Microsoft*"
+   ],
+   "pose": "señala",
+   "objeto": "telefono",
+   "escenario": "ciudad",
+   "fuente": "Microsoft News (11/02/2011)",
+   "stickers": [
+    {
+     "n": "pulgar",
+     "en": "alianza"
+    }
+   ],
+   "narracion": "Tres días después de la filtración, el once de febrero, llega el salto: Nokia anuncia una alianza con Microsoft. Windows Phone pasa a ser su sistema principal."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "La apuesta de 2011",
+   "a": {
+    "titulo": "Antes",
+    "puntos": [
+     "Symbian, propio",
+     "líder hasta 2010"
+    ],
+    "icono": "telefono"
+   },
+   "b": {
+    "titulo": "Después",
+    "puntos": [
+     "Windows Phone",
+     "de Microsoft"
+    ],
+    "icono": "cohete"
+   },
+   "fuente": "Microsoft News (11/02/2011) · Engadget (08/02/2011)",
+   "narracion": "Fijate la apuesta. Nokia dejaba de lado su propio sistema, Symbian, para subirse a uno que tenía que crecer desde casi cero."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Fue la *correcta*?",
+   "pose": "piensa",
+   "iconos": [
+    "balanza",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Fue la decisión correcta? Nadie lo sabe con certeza. Lo que sí sabemos es lo que pasó con los números."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "7 · La *caída*",
+   "sub": "de 300.000 millones a casi nada",
+   "iconos": [
+    "baja",
+    "dinero"
+   ],
+   "narracion": "Capítulo siete. La caída."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Valor de mercado de Nokia",
+   "a": {
+    "titulo": "Junio de 2000",
+    "puntos": [
+     "más de",
+     "300.000 millones €"
+    ],
+    "icono": "sube"
+   },
+   "b": {
+    "titulo": "Julio de 2012",
+    "puntos": [
+     "unos",
+     "5.700 millones €"
+    ],
+    "icono": "baja"
+   },
+   "fuente": "BusinessTech (09/07/2012), Nokia shares in free fall",
+   "narracion": "Julio de dos mil doce. La empresa que había valido más de trescientos mil millones de euros ahora valía unos cinco mil setecientos millones."
+  },
+  {
+   "tipo": "numero",
+   "valor": 98,
+   "sufijo": " %",
+   "etiqueta": "del valor de mercado que perdió Nokia (2000–2012)",
+   "fuente": "Columbia Journalism Review (2012), sobre The Wall Street Journal",
+   "iconos": [
+    "baja",
+    "dinero"
+   ],
+   "narracion": "Según el resumen que hizo la Columbia Journalism Review del Wall Street Journal, Nokia perdió el noventa y ocho por ciento de su valor."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "De cada *100 €*,",
+    "quedaban 2"
+   ],
+   "pose": "triste",
+   "objeto": "moneda",
+   "escenario": "ciudad",
+   "fuente": "BusinessTech (2012) · CJR (2012)",
+   "stickers": [
+    {
+     "n": "alcancia",
+     "en": "euros"
+    }
+   ],
+   "narracion": "Para que te des una idea: de cada cien euros que valía la empresa en su mejor momento, quedaban apenas dos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "sufijo": " %",
+   "etiqueta": "Windows Phone en smartphones, 2013 (impulsado por los Lumia de Nokia)",
+   "fuente": "Canalys (2014), Android 80 % of smart phones shipped in 2013",
+   "iconos": [
+    "telefono",
+    "baja"
+   ],
+   "narracion": "En dos mil trece, Windows Phone, impulsado casi solo por los Lumia de Nokia, llegaba apenas al tres por ciento de los teléfonos inteligentes."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero en 2013 seguía",
+    "*segunda* del mundo"
+   ],
+   "pose": "sorpresa",
+   "objeto": "trofeo",
+   "escenario": "ciudad",
+   "fuente": "Gartner (13/02/2014), comunicado",
+   "narracion": "Y acá va un dato que casi nadie recuerda: ese mismo año, contando todos los celulares, Nokia seguía siendo el segundo del mundo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 250.8,
+   "decimales": 1,
+   "sufijo": " M",
+   "etiqueta": "celulares vendidos por Nokia en 2013 (13,9 %, 2.º detrás de Samsung; fuera del top 5 de smartphones)",
+   "fuente": "Gartner (13/02/2014), comunicado",
+   "iconos": [
+    "telefono",
+    "personas"
+   ],
+   "narracion": "Vendió doscientos cincuenta coma ocho millones de teléfonos, detrás de Samsung. Pero entre los cinco primeros en teléfonos inteligentes, ya no aparecía."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo *termina*?",
+   "pose": "piensa",
+   "iconos": [
+    "dinero",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Cómo se termina una historia así? Con una venta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "03/09/2013:",
+    "Microsoft *compra*"
+   ],
+   "pose": "señala",
+   "objeto": "dinero",
+   "escenario": "ciudad",
+   "fuente": "Microsoft News (03/09/2013)",
+   "narracion": "Tres de septiembre de dos mil trece. Microsoft anuncia que compra el negocio de teléfonos de Nokia y licencia sus patentes."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5.44,
+   "decimales": 2,
+   "sufijo": " mil M €",
+   "etiqueta": "precio de la compra (teléfonos + licencia de patentes)",
+   "fuente": "Microsoft News (03/09/2013)",
+   "iconos": [
+    "dinero",
+    "personas"
+   ],
+   "fondo3d": "dinero",
+   "narracion": "Precio: cinco mil cuatrocientos cuarenta millones de euros. Y unos treinta y dos mil empleados pasan a Microsoft."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "25/04/2014:",
+    "se cierra la *venta*"
+   ],
+   "pose": "triste",
+   "objeto": "calendario",
+   "escenario": "ciudad",
+   "fuente": "The Next Web (25/04/2014)",
+   "narracion": "La operación se cierra el veinticinco de abril de dos mil catorce. El negocio que había dominado el mundo pasa a ser de Microsoft."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Microsoft pierde",
+    "*7.600 M* de dólares"
+   ],
+   "pose": "sorpresa",
+   "objeto": "baja",
+   "escenario": "ciudad",
+   "fuente": "TechCrunch (08/07/2015)",
+   "narracion": "Y la historia tampoco salió bien para el comprador. En julio de dos mil quince, Microsoft dio por perdidos siete mil seiscientos millones de dólares de esa compra."
+  },
+  {
+   "tipo": "numero",
+   "valor": 7800,
+   "etiqueta": "despidos anunciados por Microsoft, sobre todo en teléfonos (julio de 2015)",
+   "fuente": "TechCrunch (08/07/2015)",
+   "iconos": [
+    "personas",
+    "baja"
+   ],
+   "narracion": "Y anunció siete mil ochocientos despidos, sobre todo en el negocio de teléfonos."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "De la cima a la venta",
+   "hitos": [
+    {
+     "fecha": "2004",
+     "texto": "prototipo táctil, descartado"
+    },
+    {
+     "fecha": "2007",
+     "texto": "iPhone; Nokia, 49,4 % de smartphones"
+    },
+    {
+     "fecha": "2011",
+     "texto": "memo y alianza con Microsoft"
+    },
+    {
+     "fecha": "2013",
+     "texto": "Microsoft compra los teléfonos"
+    },
+    {
+     "fecha": "2015",
+     "texto": "Microsoft pierde 7.600 M US$"
+    }
+   ],
+   "fuente": "NYT (2010) · Apple · Gartner · Engadget · Microsoft · TechCrunch",
+   "narracion": "Mirá todo junto. En once años, del prototipo en el cajón a la venta."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "8 · El *porqué*",
+   "sub": "lo que contaron 76 personas de adentro",
+   "iconos": [
+    "cerebro",
+    "lupa"
+   ],
+   "narracion": "Capítulo ocho. Por qué pasó de verdad."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Vuori y Huy",
+    "*INSEAD* y Aalto"
+   ],
+   "pose": "explica",
+   "objeto": "lupa",
+   "escenario": "laboratorio",
+   "fuente": "Vuori y Huy (2016), Administrative Science Quarterly, 61(1)",
+   "narracion": "Ahora sí, la promesa del principio. Dos investigadores, Timo Vuori y Quy Huy, de las escuelas de negocios Aalto e INSEAD, se metieron adentro de Nokia."
+  },
+  {
+   "tipo": "numero",
+   "valor": 76,
+   "etiqueta": "entrevistas a directivos, gerentes medios, ingenieros y expertos",
+   "fuente": "Vuori y Huy (2016), Administrative Science Quarterly, 61(1): 9–51",
+   "iconos": [
+    "personas",
+    "libro"
+   ],
+   "narracion": "Hicieron setenta y seis entrevistas: altos directivos, gerentes medios, ingenieros y expertos de afuera. Lo publicaron en dos mil dieciséis."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Jefes *torpes*?",
+   "pose": "piensa",
+   "iconos": [
+    "cerebro",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "La explicación fácil sería: los jefes eran torpes, no entendían la tecnología. ¿Eso encontraron?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo que encontraron:",
+    "*miedo*"
+   ],
+   "pose": "sorpresa",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016)",
+   "fondo3d": "cerebro",
+   "narracion": "No. Lo que encontraron fue otra cosa, mucho más humana: miedo. Miedo repartido por toda la empresa."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Arriba:",
+    "miedo a los *de afuera*"
+   ],
+   "pose": "piensa",
+   "objeto": "grafico",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016)",
+   "narracion": "Los altos directivos le tenían miedo a lo de afuera: a los competidores y a los accionistas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En el medio:",
+    "miedo a los *de adentro*"
+   ],
+   "pose": "triste",
+   "objeto": "personas",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016)",
+   "narracion": "Y los gerentes del medio le tenían miedo a lo de adentro: a sus jefes y a sus propios compañeros."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "triste",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "feliz",
+    "ropa": 3
+   },
+   "habla": "a",
+   "globo": "Mejor no *decir* nada",
+   "escenario": "interior",
+   "voz": "el_juanchi",
+   "narracion": "Entonces, cuando algo andaba mal, los gerentes se animaban menos a contarlo hacia arriba. La mala noticia no subía."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Arriba:",
+    "*demasiado* optimistas"
+   ],
+   "pose": "feliz",
+   "objeto": "sol",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016)",
+   "narracion": "Y arriba, sin las malas noticias, los directivos se volvían demasiado optimistas sobre su propia tecnología."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "globo": "Todo *bien*...",
+   "iconos": [
+    "telefono",
+    "cruz"
+   ],
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "descompuesto"
+    }
+   ],
+   "narracion": "Pensalo como un teléfono descompuesto: cada uno pasa el mensaje un poquito más lindo, y cuando llega arriba, ya no dice nada de lo que pasaba abajo."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Tenía las *ideas*",
+   "pose": "sorpresa",
+   "iconos": [
+    "bombilla",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Fijate qué potente es esto. Nokia no perdió por falta de ideas: las tenía en el cajón desde dos mil cuatro. ¿Entonces?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Las ideas *existían*",
+    "las malas noticias no subían"
+   ],
+   "pose": "señala",
+   "objeto": "cerebro",
+   "escenario": "interior",
+   "fuente": "Vuori y Huy (2016)",
+   "narracion": "Según este estudio, perdió porque la información no circulaba. Las ideas existían, pero las malas noticias no llegaban a quien tenía que decidir."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Si nadie la dice,",
+    "*nadie* la arregla"
+   ],
+   "pose": "explica",
+   "objeto": "personas",
+   "escenario": "ciudad",
+   "narracion": "Y es una lección que sirve para cualquier grupo: una empresa, un club, una familia. Si nadie se anima a dar una mala noticia, nadie la arregla."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "9 · ¿Y si decía *que sí*?",
+   "sub": "especulación, avisada",
+   "iconos": [
+    "pregunta",
+    "telefono"
+   ],
+   "narracion": "Capítulo nueve. ¿Y si hubiera dicho que sí?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*Especulación*",
+    "avisada"
+   ],
+   "pose": "explica",
+   "objeto": "alerta",
+   "escenario": "abstracto",
+   "narracion": "Aviso: lo que sigue es especulación. Nadie puede saber qué habría pasado. Pero podemos pensar con lo que sí sabemos."
+  },
+  {
+   "tipo": "escenario",
+   "texto": "2004: *sí*",
+   "pose": "camina",
+   "iconos": [
+    "telefono",
+    "check"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "Imaginá que en dos mil cuatro la dirección dice que sí al táctil y a la tienda de aplicaciones, con la empresa que más celulares vendía en el mundo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Escenario 1:",
+    "*3 años* de ventaja"
+   ],
+   "pose": "feliz",
+   "objeto": "trofeo",
+   "escenario": "ciudad",
+   "narracion": "Escenario uno: llega antes que todos, y el iPhone de dos mil siete encuentra un rival con tres años de ventaja. Puede ser."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Escenario 2:",
+    "el miedo *sigue*"
+   ],
+   "pose": "triste",
+   "objeto": "alerta",
+   "escenario": "interior",
+   "narracion": "Escenario dos: lanza el teléfono, pero el miedo interno sigue igual, y las malas noticias siguen sin subir. Un buen producto no arregla una mala conversación."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Uno o *muchos* silencios?",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Cuál te parece más probable? Si el estudio tiene razón, el problema no era un solo no en dos mil cuatro, sino muchos silencios durante años."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Escenario 3:",
+    "Android cambia *todo*"
+   ],
+   "pose": "piensa",
+   "objeto": "telefono",
+   "escenario": "ciudad",
+   "narracion": "Y hay otra posibilidad: que ni siquiera eso alcanzara, porque Android cambió las reglas para todos los fabricantes a la vez."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "10 · ¿Y *hoy*?",
+   "sub": "Nokia no desapareció",
+   "iconos": [
+    "globo",
+    "rayo"
+   ],
+   "narracion": "Capítulo diez. ¿Y hoy?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nokia *no*",
+    "desapareció"
+   ],
+   "pose": "sorpresa",
+   "objeto": "exclamacion",
+   "escenario": "ciudad",
+   "narracion": "Acá viene la sorpresa final: Nokia no desapareció. Hizo lo mismo que en mil ochocientos noventa y ocho. Se reinventó."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hoy: *redes*",
+    "antenas y 5G"
+   ],
+   "pose": "señala",
+   "objeto": "rayo",
+   "escenario": "ciudad",
+   "fuente": "Nokia, informe anual 2024 · IEEE Spectrum",
+   "narracion": "Hoy vende sobre todo equipos para redes: las antenas y sistemas que usan las compañías de telefonía, incluido el cinco G."
+  },
+  {
+   "tipo": "numero",
+   "valor": 125,
+   "prefijo": "+",
+   "etiqueta": "países con operadores clientes de Nokia",
+   "fuente": "IEEE Spectrum, Nokia phones history",
+   "iconos": [
+    "globo",
+    "rayo"
+   ],
+   "fondo3d": "planeta",
+   "narracion": "Según IEEE Spectrum, está entre los tres mayores proveedores de equipos de cinco G, con clientes en más de ciento veinticinco países."
+  },
+  {
+   "tipo": "numero",
+   "valor": 19.22,
+   "decimales": 2,
+   "sufijo": " mil M €",
+   "etiqueta": "ventas netas de Nokia en 2024",
+   "fuente": "Nokia, informe Q4 y año completo 2024",
+   "iconos": [
+    "dinero",
+    "grafico"
+   ],
+   "narracion": "En dos mil veinticuatro facturó diecinueve mil doscientos millones de euros."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Celulares Nokia:",
+    "los hace *HMD*"
+   ],
+   "pose": "explica",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "fuente": "HMD Global, comunicado (18/05/2016)",
+   "narracion": "¿Y los celulares Nokia que todavía se ven? Desde dos mil dieciséis los hace otra empresa, HMD, que compró el derecho de usar la marca en teléfonos por diez años."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Dos caras",
+   "a": {
+    "titulo": "Perdió",
+    "puntos": [
+     "los teléfonos",
+     "98 % del valor (2012)"
+    ],
+    "icono": "baja"
+   },
+   "b": {
+    "titulo": "Sobrevivió",
+    "puntos": [
+     "redes y 5G",
+     "19.220 M € (2024)"
+    ],
+    "icono": "escudo"
+   },
+   "fuente": "CJR (2012) · Nokia (2024)",
+   "narracion": "Así que la historia tiene dos caras. Perdió la guerra de los teléfonos, pero sobrevivió como empresa, cosa que muchos gigantes no lograron."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "El futuro, en un *cajón*",
+   "pose": "piensa",
+   "iconos": [
+    "llave",
+    "telefono"
+   ],
+   "escenario": "interior",
+   "narracion": "Entonces, ¿qué hundió al gigante? No fue no ver el futuro. El futuro lo tenía en un cajón desde dos mil cuatro."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Faltó escuchar",
+    "a *tiempo*"
+   ],
+   "pose": "explica",
+   "objeto": "reloj",
+   "escenario": "interior",
+   "narracion": "Lo que faltó fue animarse a escuchar las malas noticias a tiempo. Y eso le puede pasar a cualquiera."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "globo": "¿Y *vos*?",
+   "iconos": [
+    "bombilla",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Ahora te pregunto a vos: ¿alguna vez viste una idea buena quedar en un cajón por miedo? Contámelo en los comentarios."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Y si decía *que sí*?",
+   "narracion": "Porque a veces el error no es decir que no. Es no volver a preguntar. Como aquel celular táctil de dos mil cuatro, que nunca salió del cajón."
+  }
+ ]
+}

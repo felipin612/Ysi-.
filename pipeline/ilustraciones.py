@@ -76,6 +76,8 @@ DICC = {
     "tiburon": ["tiburon*"],
     "medusa": ["medusa*"],
     "langosta": ["langosta*"],
+    "cangrejo": ["cangrejo*", "centolla*"],
+    "caracol": ["caracol*", "concha*"],
     "almeja": ["almeja*", "molusco*"],
     "rata_topo": ["rata*", "roedor*"],
     "reloj_arena": ["envejec*", "vejez", "longevidad", "edad"],

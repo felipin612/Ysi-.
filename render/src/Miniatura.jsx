@@ -36,7 +36,7 @@ const PAL_DE = {
   espacio: ['planeta', 'estrella', 'luna', 'cohete', 'telescopio', 'sol'],
   historia: ['escudo', 'espada', 'casco', 'corona', 'castillo', 'piramide', 'pergamino', 'mapa_antiguo', 'columna', 'canon', 'barco', 'bandera'],
   dinero: ['dinero', 'moneda', 'billetes', 'bolsa_dinero', 'banco', 'calculadora', 'alcancia', 'tarjeta', 'precio', 'grafico', 'sube', 'baja'],
-  naturaleza: ['arbol', 'gota', 'pulpo', 'pez', 'tiburon', 'medusa', 'langosta', 'almeja', 'flamenco', 'pajaro', 'gato', 'perro', 'dinosaurio', 'volcan', 'nube', 'hielo'],
+  naturaleza: ['arbol', 'gota', 'pulpo', 'pez', 'tiburon', 'medusa', 'langosta', 'cangrejo', 'caracol', 'almeja', 'flamenco', 'pajaro', 'gato', 'perro', 'dinosaurio', 'volcan', 'nube', 'hielo'],
   cuerpo: ['corazon', 'cerebro', 'ojo', 'adn', 'bacteria', 'pildora', 'zzz', 'cama'],
   tecnologia: ['telefono', 'bombilla', 'rayo', 'atomo', 'molecula', 'microscopio', 'iman', 'ciencia', 'avion', 'fabrica', 'termometro'],
   argentina: ['mate', 'termo', 'yerba', 'parrilla', 'bife', 'chorizo', 'empanada', 'alfajor', 'bandera_arg', 'mapa_arg', 'sol_mayo', 'pelota'],

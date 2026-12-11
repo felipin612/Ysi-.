@@ -1,0 +1,39 @@
+{
+ "id": "S024",
+ "idea": "I055",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "Ushuaia, 21 de diciembre: el día en que el cielo no se oscurece",
+ "descripcion": "El 21 de diciembre, en Ushuaia (54,8° S), el sol sale a las 4:51 y se pone a las 22:11: unas 17 horas y 20 minutos de sol. Y después no llega la noche cerrada: el cielo queda en crepúsculo hasta que vuelve a amanecer. En Buenos Aires, ese mismo día, hay unas 14 horas y 29 minutos de sol. ¿Es porque estamos más cerca del Sol? No: la Tierra está más cerca a principios de enero, y eso no causa las estaciones. La causa es el eje inclinado 23,4°: en diciembre el hemisferio sur queda inclinado hacia el Sol, y cuanto más al sur, más largo es el día. Al sur del círculo polar antártico (66° 34′ S), el sol no se pone. En junio, en cambio, Ushuaia tiene unas 7 horas de sol. En 2026, el solsticio es el 21/12 a las 17:50 (hora argentina). Horarios de timeanddate (pueden variar un minuto según el año).\n\nFuentes:\n- timeanddate, Ushuaia, Argentina: sol, amanecer y atardecer. https://www.timeanddate.com/astronomy/argentina/ushuaia\n- timeanddate, Buenos Aires: diciembre. https://www.timeanddate.com/sun/argentina/buenos-aires?month=12\n- Gaisma, Ushuaia. https://www.gaisma.com/en/location/ushuaia.html\n- EarthSky, December solstice 2026. https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/\n- US Naval Observatory, The Seasons and the Earth's Orbit. https://aa.usno.navy.mil/faq/seasons_orbit\n- NASA Space Place, What causes the seasons? https://spaceplace.nasa.gov/seasons/en\n- Australian Antarctic Division, Sunlight hours. https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/sunlight-hours/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #ushuaia #solsticio #ciencia #datoscuriosos",
+ "etiquetas": [
+  "Ushuaia",
+  "solsticio de verano",
+  "día más largo del año",
+  "21 de diciembre",
+  "Tierra del Fuego",
+  "estaciones del año",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🌗 El 21 de diciembre, en Ushuaia, el cielo no llega a ponerse negro. 17 horas de sol y crepúsculo hasta el amanecer. ¿Por qué? #ushuaia #solsticio #argentina #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "En Ushuaia, el 21 de diciembre, el sol dura más de 17 horas y el cielo nunca se pone negro",
+  "texto": "Casi sin *noche*",
+  "etiqueta": "USHUAIA",
+  "composicion": "numero",
+  "numero": "17 h",
+  "protagonista": "sol",
+  "paleta": "espacio",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "El veintiuno de diciembre, en Ushuaia, el cielo no llega a ponerse negro.",
+  "alternativas": [
+   "En Ushuaia, el sol se pone pasadas las diez de la noche.",
+   "Diecisiete horas de sol en un solo día, y no hace falta ir al polo."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

@@ -1,0 +1,12 @@
+{
+ "id": "P022",
+ "piezas": [
+  "S024",
+  "S025"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-11T09:20:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del lunes 14/12 (serie datos curiosos, sin remisión al largo, R15): S024 Ushuaia sin noche en el solsticio (I055, cat. A, noche, 14/12 12:30) y S025 la centolla desciende de un ermitaño (I059, cat. A, flat, 14/12 19:30; YouTube por Windsor por ser día de largo). Ganchos: dato imposible y contradicción. Voz Nahuel. Gancho con fondo3d (+1 escena3d en S024). Primeras piezas con el estándar de miniaturas del 10/12 (numero/espacio y heroe/naturaleza, MINIATURA OK). Dibujos nuevos: cangrejo y caracol. Sin whoosh. No se programa sin data/qc/<ID>_audio.json aceptada."
+}

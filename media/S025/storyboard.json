@@ -1,0 +1,149 @@
+{
+ "id": "S025",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "abstracto",
+ "categoria": "A",
+ "idea": "I059",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-11",
+  "notas": "Fuentes abiertas el 11/12: Cunningham, Blackstone y Buss (1992), Nature 355: 539-542, resumen en Duke Scholars (los cangrejos rey descienden de ermitaños, dentro de Pagurus; transición hace 13-25 millones de años; abdomen asimétrico del ermitaño); King crab (abdomen asimétrico en hembras; quinto par de patas muy chico dentro de la cámara branquial); E-Fauna BC, UBC (anomuros con el quinto par reducido; cangrejos porcelana con las langostillas, fuera de Brachyura); NPR 2024 y EurekAlert (Borradaile, 1916, 'one of the many attempts of Nature to evolve a crab'); Wolfe, Luque y Bracken-Grissom 2021, BioEssays (forma de cangrejo al menos 5 veces por separado); Ley provincial 931 de Tierra del Fuego (canal Beagle: solo machos, caparazón mínimo 12 cm, hembras prohibidas) y CONICET; SeaLifeBase (Lithodes santolla). No se usa envergadura de patas (sin fuente)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*Era* ermitaño",
+   "etiqueta": "CENTOLLA",
+   "pose": "sorpresa",
+   "objeto": "cangrejo",
+   "iconos": [
+    "cangrejo",
+    "caracol"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "reloj",
+   "narracion": "La centolla de Ushuaia desciende de un cangrejo ermitaño."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Un *ermitaño*?",
+   "pose": "piensa",
+   "iconos": [
+    "caracol",
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "Sí, de esos que viven escondidos dentro de un caracol."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lo mostró el *ADN*",
+    "Nature, 1992"
+   ],
+   "pose": "explica",
+   "objeto": "adn",
+   "escenario": "laboratorio",
+   "fuente": "Cunningham, Blackstone y Buss (1992), Nature",
+   "narracion": "En mil novecientos noventa y dos, un estudio de ADN lo mostró en la revista Nature."
+  },
+  {
+   "tipo": "numero",
+   "valor": 13,
+   "sufijo": "–25 M de años",
+   "etiqueta": "desde que sus antepasados dejaron el caracol (estimación)",
+   "fuente": "Cunningham et al. (1992), Nature",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "El cambio habría pasado hace entre trece y veinticinco millones de años."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La pista:",
+    "abdomen *torcido*"
+   ],
+   "pose": "señala",
+   "objeto": "lupa",
+   "escenario": "laboratorio",
+   "fuente": "Cunningham et al. (1992)",
+   "narracion": "La pista: las hembras tienen el abdomen asimétrico, como el de un ermitaño."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Solo *6 patas*?",
+    "el quinto par se esconde"
+   ],
+   "pose": "sorpresa",
+   "objeto": "cangrejo",
+   "escenario": "abstracto",
+   "fuente": "E-Fauna BC (UBC)",
+   "narracion": "Y parece tener seis patas, pero el quinto par va escondido bajo el caparazón."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué tantos *cangrejos*?",
+   "pose": "piensa",
+   "iconos": [
+    "cangrejo",
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "Y no es un caso raro: la naturaleza insiste con los cangrejos."
+  },
+  {
+   "tipo": "cita",
+   "texto": "Uno de los tantos intentos de la naturaleza de hacer un cangrejo",
+   "autor": "L. A. Borradaile, 1916 (traducción)",
+   "narracion": "En mil novecientos dieciséis lo bautizaron carcinización: la naturaleza intentando hacer cangrejos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 5,
+   "prefijo": "≥ ",
+   "sufijo": " veces",
+   "etiqueta": "apareció por separado la forma de cangrejo",
+   "fuente": "Wolfe, Luque y Bracken-Grissom (2021), BioEssays",
+   "iconos": [
+    "cangrejo"
+   ],
+   "stickers": [],
+   "narracion": "La forma de cangrejo apareció por separado al menos cinco veces."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cangrejo *porcelana*:",
+    "tampoco es cangrejo"
+   ],
+   "pose": "feliz",
+   "objeto": "cruz",
+   "escenario": "abstracto",
+   "fuente": "E-Fauna BC (UBC) · Wolfe et al. (2021)",
+   "narracion": "El cangrejo porcelana, por ejemplo, tampoco es un cangrejo de verdad."
+  },
+  {
+   "tipo": "numero",
+   "valor": 12,
+   "sufijo": " cm",
+   "etiqueta": "de caparazón como mínimo: solo machos (canal Beagle)",
+   "fuente": "Ley provincial 931, Tierra del Fuego",
+   "iconos": [
+    "cangrejo"
+   ],
+   "stickers": [],
+   "narracion": "En aguas del canal Beagle solo se pescan machos con caparazón de doce centímetros o más."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "*Era* ermitaño",
+   "narracion": "Así que la próxima centolla que veas, acordate: sus antepasados vivían en un caracol."
+  }
+ ]
+}

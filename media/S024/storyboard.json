@@ -1,0 +1,162 @@
+{
+ "id": "S024",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "espacio",
+ "categoria": "A",
+ "idea": "I055",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-11",
+  "notas": "Fuentes abiertas el 11/12: timeanddate (Ushuaia, 21/12: sale 04:51, se pone 22:11, 17 h 20 min de sol; fin del crepúsculo civil ~23:06 y crepúsculo náutico toda la noche, sin noche astronómica; ~10 h 08 min más que en junio); Gaisma (Ushuaia 54,79° S; junio: sale 09:59, se pone 17:11, unas 7 h); timeanddate Buenos Aires 21/12: 14 h 28 min 51 s (datos 2025; cambian segundos por año); EarthSky (solsticio 21/12/2026 20:50 UTC = 17:50 ART; perihelio a principios de enero); US Naval Observatory (inclinación 23,4°; la excentricidad es demasiado débil para causar las estaciones); NASA Space Place (la distancia al Sol no causa las estaciones); Australian Antarctic Division (círculo polar antártico 66° 34′ S; al sur, el sol no se pone en pleno verano). No se dice '24 h de luz' para Ushuaia."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*Sin* noche",
+   "etiqueta": "USHUAIA",
+   "pose": "sorpresa",
+   "iconos": [
+    "luna",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "El veintiuno de diciembre, en Ushuaia, el cielo no llega a ponerse negro."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo que *no* oscurece?",
+   "pose": "piensa",
+   "iconos": [
+    "luna",
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "¿Cómo puede ser que casi no haya noche?"
+  },
+  {
+   "tipo": "numero",
+   "valor": 17,
+   "sufijo": " h 20 min",
+   "etiqueta": "de sol en Ushuaia el 21 de diciembre",
+   "fuente": "timeanddate.com · Ushuaia",
+   "iconos": [
+    "sol"
+   ],
+   "narracion": "Ese día, el sol queda diecisiete horas y veinte minutos en el cielo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sale a las *4:51*",
+    "se pone a las *22:11*"
+   ],
+   "pose": "señala",
+   "objeto": "sol",
+   "escenario": "campo",
+   "fuente": "timeanddate.com · Ushuaia",
+   "narracion": "Sale antes de las cinco de la mañana y se pone pasadas las diez de la noche."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Y después:",
+    "*crepúsculo* hasta el amanecer"
+   ],
+   "pose": "sorpresa",
+   "objeto": "luna",
+   "escenario": "espacio",
+   "fuente": "timeanddate.com · crepúsculo náutico",
+   "stickers": [
+    {
+     "n": "telescopio",
+     "en": "crepúsculo"
+    }
+   ],
+   "narracion": "Y después no hay noche cerrada: el crepúsculo dura hasta que vuelve a amanecer."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "El mismo *día*",
+   "a": {
+    "titulo": "Buenos Aires",
+    "puntos": [
+     "14 h 29 min",
+     "de sol"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "Ushuaia",
+    "puntos": [
+     "17 h 20 min",
+     "de sol"
+    ],
+    "icono": "sol"
+   },
+   "fuente": "timeanddate.com",
+   "narracion": "En Buenos Aires, ese mismo día, hay casi tres horas menos de sol."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Estamos más *cerca*?",
+   "pose": "piensa",
+   "iconos": [
+    "sol",
+    "planeta"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Será que en diciembre estamos más cerca del Sol?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*No*: es la inclinación",
+    "eje torcido 23,4°"
+   ],
+   "pose": "explica",
+   "objeto": "planeta",
+   "escenario": "espacio",
+   "fuente": "US Naval Observatory · NASA Space Place",
+   "narracion": "No. La culpa es del eje de la Tierra, inclinado veintitrés coma cuatro grados."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "El sur *mira* al Sol",
+   "fondo3d": "planeta",
+   "narracion": "En diciembre, el hemisferio sur queda inclinado hacia el Sol."
+  },
+  {
+   "tipo": "numero",
+   "valor": 24,
+   "sufijo": " h",
+   "etiqueta": "de sol al sur del círculo polar antártico (66° 34′ S)",
+   "fuente": "Australian Antarctic Division",
+   "iconos": [
+    "hielo"
+   ],
+   "narracion": "Y más al sur, pasando el círculo polar antártico, el sol directamente no se pone."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En junio:",
+    "*7 horas* de sol"
+   ],
+   "pose": "triste",
+   "objeto": "hielo",
+   "escenario": "campo",
+   "fuente": "Gaisma · timeanddate.com",
+   "narracion": "La contracara: en junio, Ushuaia tiene apenas unas siete horas de sol."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "*Sin* noche",
+   "narracion": "Por eso, el veintiuno de diciembre, en Ushuaia el cielo no se pone negro."
+  }
+ ]
+}

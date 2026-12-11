@@ -15,3 +15,13 @@ M0016 · preferencia · guiones · Gancho al máximo
    Gancho de 5 s, 3 ganchos por pieza en meta.gancho, cero introducción, bucle abierto, interrupción de patrón cada 3–4 s en Shorts, re-gancho cada 60–90 s en largos, cierre en bucle.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
 
+## decision
+M0043 · decision · guiones · Verificación de datos en paralelo con subagentes
+   Para largos, un verificador por pieza con la lista de afirmaciones numeradas; devuelve CONFIRMADO/CORREGIDO/NO VERIFICABLE con cita y URL abierta. Lo no verificable se saca del guion (ej. 'la más valiosa de Europa', envergadura de la centolla).
+   fuente: ciclo Producción 11/12 · registrada 2026-12-11T08:09
+
+## metodo
+M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar
+   La regex de R15 marca 'en el canal' (p. ej. 'en el canal Beagle'). En Shorts sin largo_relacionado escribir 'del canal Beagle'/'aguas del canal'. Revisar con la misma regex antes de subir el pedido.
+   fuente: ciclo Producción 11/12 · registrada 2026-12-11T08:09
+

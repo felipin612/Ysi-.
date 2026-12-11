@@ -1,9 +1,9 @@
 {
  "id": "S019",
  "plataforma": "youtube",
- "post_id": "6b193ed53f34dee2e898702b",
+ "post_id": "bxC1kr19LKo",
  "programado": "2026-12-11T19:30:00-03:00",
- "url": null,
+ "url": "https://www.youtube.com/watch?v=bxC1kr19LKo",
  "estado": "programado",
  "registrado": "2026-12-09T08:43:28-03:00",
  "sha256": "c3e0c449e50701fdb65fcc9c6fb130ff1178a960b626ed14bdc3203e1bbbd619",
@@ -13,5 +13,30 @@
  "idea": "I003",
  "titulo": "El tiburón que podría tener 400 años (y cómo lo saben)",
  "duracion": 45.16,
- "largo_relacionado": "L005"
+ "largo_relacionado": "L005",
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-11T07:53:59-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-11T07:53:59-03:00",
+   "video_id": "bxC1kr19LKo"
+  },
+  {
+   "t": "2026-12-11T07:54:00-03:00",
+   "post_id": "bxC1kr19LKo"
+  },
+  {
+   "t": "2026-12-11T07:54:00-03:00",
+   "url": "https://www.youtube.com/watch?v=bxC1kr19LKo"
+  },
+  {
+   "t": "2026-12-11T07:54:00-03:00",
+   "buffer_post_borrador": "6b193ed53f34dee2e898702b"
+  }
+ ],
+ "video_id": "bxC1kr19LKo",
+ "buffer_post_borrador": "6b193ed53f34dee2e898702b"
 }
