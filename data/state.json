@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-11T16:50:49-03:00",
+ "actualizado": "2026-12-11T19:56:39-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "11/12: S019 a YouTube por Windsor (19:30); P022 (S024-S025, 14/12) y P023 (L008 Nokia, 18/12) pendientes; sin tendencias (última 10/12)",
+   "tarea": "Informe diario 11/12 enviado 20:00 ART; L008 GATE FAIL pendiente para Producción 12/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T08:09:18-03:00",
+   "ultima_actividad": "2026-12-11T19:56:39-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 10/12 (YouTube, TikTok, Instagram) y análisis; sin cambio de estrategia",
+   "tarea": "Estadísticas 11/12 (data/stats/2026-12-11.json) e informe enviado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T19:26:58-03:00",
+   "ultima_actividad": "2026-12-11T19:56:39-03:00",
    "errores": [],
    "pendientes": []
   },

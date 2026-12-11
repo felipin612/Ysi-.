@@ -1,0 +1,245 @@
+{
+ "fecha": "2026-12-11",
+ "actualizado": "2026-12-11T19:25:58-03:00",
+ "nota_general": "Consultas a Windsor.ai hechas el 11/12 (ART) por la tarde. Cada plataforma va separada y con su métrica propia; no se suman entre sí. Lo que Windsor no devolvió se marca como sin dato. No se estima nada.",
+ "youtube": {
+  "fuente": "Windsor.ai, cuenta 133864 (e2958613@gmail.com), consultas 11/12 ~19:30 ART. Canal diario 02/12 a 09/12; por video: videos publicados 02/12 a 09/12.",
+  "limite_datos": "Windsor no devolvió filas de canal para 10/12 ni 11/12, ni videos publicados 10/12 o 11/12 (ni el S016 que el registro marca como publicado el 10/12). CTR no disponible en el conector (Windsor no lo ofrece). Retención: solo % visto medio por video.",
+  "canal_diario": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 112,
+    "minutos_vistos": 9,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 1085,
+    "minutos_vistos": 212,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 127,
+    "minutos_vistos": 57,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 2618,
+    "minutos_vistos": 444,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 2526,
+    "minutos_vistos": 329,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 1341,
+    "minutos_vistos": 272,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 1
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 2330,
+    "minutos_vistos": 495,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-09",
+    "vistas": 448,
+    "minutos_vistos": 82,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   }
+  ],
+  "canal_resumen_02_09": {
+   "vistas": 10587,
+   "minutos_vistos": 1900,
+   "suscriptores_ganados": 12,
+   "suscriptores_perdidos": 1,
+   "neto": 11
+  },
+  "shorts_resumen": {
+   "n": 13,
+   "vistas": 10531,
+   "minutos_vistos": null,
+   "suscriptores_netos": 11,
+   "pct_visto_medio_promedio": 46.1,
+   "pct_visto_medio_min": 33.66,
+   "pct_visto_medio_max": 77.12,
+   "vistas_promedio": 810
+  },
+  "largos_resumen": {
+   "n": 4,
+   "vistas": 61,
+   "vistas_promedio": 15.2,
+   "pct_visto_medio_promedio": 36.3,
+   "muestra": "n=4: no se puede concluir"
+  },
+  "shorts": [
+   {
+    "id": "JaNip9b93g4",
+    "vistas": 217,
+    "pct_visto_medio": 40.64,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "7fFd96pcXfk",
+    "vistas": 170,
+    "pct_visto_medio": 36.25,
+    "suscriptores_ganados": 1
+   },
+   {
+    "id": "5K74HIgItPI",
+    "vistas": 120,
+    "pct_visto_medio": 37.5,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "tIeYCUdX4Vs",
+    "vistas": 943,
+    "pct_visto_medio": 58.8,
+    "suscriptores_ganados": 3
+   },
+   {
+    "id": "hMbqWBUfG4g",
+    "vistas": 1018,
+    "pct_visto_medio": 77.12,
+    "suscriptores_ganados": 2
+   },
+   {
+    "id": "GRqMSTVGt9Q",
+    "vistas": 1397,
+    "pct_visto_medio": 42.36,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "9I5YJ2A2dvs",
+    "vistas": 349,
+    "pct_visto_medio": 39.85,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "0Vhj12No-50",
+    "vistas": 1176,
+    "pct_visto_medio": 37.86,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "uj9XcuB1IXo",
+    "vistas": 1072,
+    "pct_visto_medio": 33.66,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "iBqY9tP8_n8",
+    "vistas": 1369,
+    "pct_visto_medio": 49.2,
+    "suscriptores_ganados": 2
+   },
+   {
+    "id": "9_1v1dILZ_I",
+    "vistas": 1383,
+    "pct_visto_medio": 45.4,
+    "suscriptores_ganados": 3
+   },
+   {
+    "id": "DhpYrCVrnnY",
+    "vistas": 1100,
+    "pct_visto_medio": 56.08,
+    "suscriptores_ganados": 0
+   },
+   {
+    "id": "vk9ruvMFPb4",
+    "vistas": 217,
+    "pct_visto_medio": 44.17,
+    "suscriptores_ganados": 0
+   }
+  ],
+  "largos": [
+   {
+    "id": "0A-4RIYacG4",
+    "vistas": 9,
+    "pct_visto_medio": 75.78
+   },
+   {
+    "id": "PrilYCGpiv0",
+    "vistas": 45,
+    "pct_visto_medio": 30.54
+   },
+   {
+    "id": "WZ3_Cw7ztqE",
+    "vistas": 3,
+    "pct_visto_medio": 24.83
+   },
+   {
+    "id": "Hb84iCpmfjI",
+    "vistas": 4,
+    "pct_visto_medio": 14.07
+   }
+  ]
+ },
+ "tiktok_organic": {
+  "fuente": "Windsor.ai, cuenta '¿Y SI…?' (tiktok_organic), consulta 11/12 ~19:30 ART. Videos publicados 02/12 a 11/12.",
+  "videos_n": 18,
+  "vistas_total": 5977,
+  "vistas_promedio": 332,
+  "mejor": {
+   "vistas": 579,
+   "tema": "mate: 267 millones de kilos de yerba",
+   "fecha": "2026-12-06"
+  },
+  "peor": {
+   "vistas": 101,
+   "tema": "delfines duermen con medio cerebro",
+   "fecha": "2026-12-09"
+  },
+  "seguidores": {
+   "total_ultimo_registro": 2,
+   "fecha": "2026-12-11",
+   "nota": "Windsor marca daily_total_followers_count (0 el 02/12, 2 el 11/12). Se toma como total del día. Crecimiento neto 02–11/12: +2."
+  },
+  "nota": "Windsor no trae alcance por video confiable para todas las filas; se usa vistas (video_views_count)."
+ },
+ "instagram": {
+  "fuente": "Windsor.ai, cuenta ysi12337 (instagram), consulta 11/12 ~19:30 ART. Insights de cuenta por día y de reels por publicación.",
+  "reels_n": 18,
+  "vistas_total_reels": 1852,
+  "vistas_promedio_reel": 103,
+  "mejor": {
+   "vistas": 149,
+   "fecha": "2026-12-06",
+   "tema": "serpiente 15 veces"
+  },
+  "peor": {
+   "vistas": 4,
+   "fecha": "2026-12-03",
+   "tema": "Alemania 1923"
+  },
+  "cuenta_diaria_02_11": {
+   "vistas_cuenta": "02/12 a 10/12: 117,42,25,255,271,254,258,238,254 (10/12). 11/12 sin dato completo.",
+   "alcance_cuenta_10_12": 218,
+   "interacciones_cuenta_10_12": 8,
+   "cuentas_que_interactuaron_10_12": 7
+  },
+  "seguidores": {
+   "fuente": "sin dato",
+   "nota": "followers_count y follower_count_1d sin valores en Windsor para el periodo; no se informa crecimiento."
+  }
+ },
+ "limites_generales": [
+  "Métricas distintas por plataforma: YouTube 'views' (plays desde 03/2025), TikTok 'video_views_count', Instagram 'media_views'. No comparables entre sí.",
+  "Muestra chica: 4 largos de YouTube, 13 Shorts, 18 TikToks, 18 reels."
+ ]
+}

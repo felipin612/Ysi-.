@@ -42,3 +42,7 @@
 {"t": "2026-12-11T16:48:44-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L008 (primer cuadro del video)"]}
 {"t": "2026-12-11T16:48:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L008", "50"]}
 {"t": "2026-12-11T16:50:49-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L008: GATE FAIL", "100", "L008 no pasó el control (ver data/qc/L008.json)"]}
+{"t": "2026-12-11T19:24:07-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas y informe diario 11/12", "10"]}
+{"t": "2026-12-11T19:24:07-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 11/12", "10"]}
+{"t": "2026-12-11T19:56:39-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 11/12 (data/stats/2026-12-11.json) e informe enviado", "100"]}
+{"t": "2026-12-11T19:56:39-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 11/12 enviado 20:00 ART; L008 GATE FAIL pendiente para Producción 12/12", "100"]}
