@@ -1,0 +1,83 @@
+[
+ {
+  "id": "L008",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/L008.mp4",
+  "sha256": "cc9227167e77d3f989c72a385165f66f454ead791f87ea5fecd0528620fd6348",
+  "fecha": "2026-12-11T16:50:49-03:00",
+  "resultado": "FAIL",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1920x1080 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "683.6s (permitido 600-899)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "tema stickman / anterior flat"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.0 LUFS, pico -1.5 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": false,
+    "detalle": "gancho: gancho 5.06s, 15 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 8.9s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/L008/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 69 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 683.63s vs escenas 683.33s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "cc9227167e77d3f9"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "no aplica (largo o corto con largo_relacionado)"
+   },
+   {
+    "regla": "R13",
+    "ok": true,
+    "detalle": "idea única, 2–3 palabras, protagonista, variedad y vista en celular OK"
+   }
+  ],
+  "duracion": 683.63,
+  "lufs": -15.0
+ }
+]

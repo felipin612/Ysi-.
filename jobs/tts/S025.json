@@ -47,7 +47,7 @@
   },
   {
    "name": "s08",
-   "text": "En mil novecientos dieciséis lo bautizaron carcinización: la naturaleza intentando hacer cangrejos.",
+   "text": "Tiene nombre desde mil novecientos dieciséis: carcinización.",
    "voz": "narrador",
    "exaggeration": 0.6
   },
@@ -611,74 +611,49 @@
   {
    "name": "s08",
    "file": "media/S025/voz/s08.wav",
-   "dur": 5.63,
+   "dur": 3.05,
    "voz": "narrador",
    "verificacion": {
-    "ok": false,
-    "score": 0.8,
-    "tomas": 4,
-    "oido": "en mil novecientos dieciseis lo bautizaron carcinizacion la naturaleza intentando acercar a grejos"
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tiene nombre desde mil novecientos dieciseis carcinizacion"
    },
    "palabras": [
     {
-     "w": "En",
+     "w": "Tiene",
      "t0": 0,
-     "t1": 0.214
+     "t1": 0.232
+    },
+    {
+     "w": "nombre",
+     "t0": 0.232,
+     "t1": 0.518
+    },
+    {
+     "w": "desde",
+     "t0": 0.518,
+     "t1": 0.732
     },
     {
      "w": "mil",
-     "t0": 0.214,
-     "t1": 0.667
+     "t0": 0.732,
+     "t1": 1.131
     },
     {
      "w": "novecientos",
-     "t0": 0.667,
-     "t1": 1.119
+     "t0": 1.131,
+     "t1": 1.53
     },
     {
-     "w": "dieciséis",
-     "t0": 1.119,
-     "t1": 1.571
+     "w": "dieciséis:",
+     "t0": 1.53,
+     "t1": 1.929
     },
     {
-     "w": "lo",
-     "t0": 1.571,
-     "t1": 1.946
-    },
-    {
-     "w": "bautizaron",
-     "t0": 1.946,
-     "t1": 2.429
-    },
-    {
-     "w": "carcinización:",
-     "t0": 2.429,
-     "t1": 3.054
-    },
-    {
-     "w": "la",
-     "t0": 3.5,
-     "t1": 3.625
-    },
-    {
-     "w": "naturaleza",
-     "t0": 3.625,
-     "t1": 4.214
-    },
-    {
-     "w": "intentando",
-     "t0": 4.214,
-     "t1": 4.839
-    },
-    {
-     "w": "hacer",
-     "t0": 4.839,
-     "t1": 5.179
-    },
-    {
-     "w": "cangrejos.",
-     "t0": 5.179,
-     "t1": 5.518
+     "w": "carcinización.",
+     "t0": 2.214,
+     "t1": 2.929
     }
    ]
   },
@@ -999,9 +974,7 @@
    ]
   }
  ],
- "frases_dudosas": [
-  "s08"
- ],
- "finished": "2026-12-11T11:46:45+0000",
- "seconds": 855
+ "frases_dudosas": [],
+ "finished": "2026-12-11T18:21:16+0000",
+ "seconds": 53
 }

@@ -20,7 +20,25 @@
 {"t": "2026-12-11T08:46:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S025"]}
 {"t": "2026-12-11T08:46:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L008", "10"]}
 {"t": "2026-12-11T15:15:58-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["trabajando", "Vigilancia 11/12 tarde: arreglo de produce.yml y reintento P022/P023", "40"]}
-{"t": "2026-12-11T15:19:43-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 11/12: produce.yml arreglado (guardado con autostash), resultados restaurados, P022 reintento 2 y P023 continúa L008"]}
-{"t": "2026-12-11T15:19:43-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "S018 YouTube falló por límite de 24 h: va por Windsor el 12/12; L005 hoy 18:00; S019 por Windsor 19:30"]}
-{"t": "2026-12-11T15:19:43-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S017 y S018 publicados"]}
-{"t": "2026-12-11T15:19:43-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S017 y S018 publicados"]}
+{"t": "2026-12-11T15:19:18-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S025", "10"]}
+{"t": "2026-12-11T15:21:20-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S025"]}
+{"t": "2026-12-11T15:22:17-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S025: 1 escenas 3D con Blender (3s)"]}
+{"t": "2026-12-11T15:22:18-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S025 (47s)", "40"]}
+{"t": "2026-12-11T15:24:38-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S025"]}
+{"t": "2026-12-11T15:24:39-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S025", "50"]}
+{"t": "2026-12-11T15:25:13-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S025 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-11T15:26:34-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S025: aplicada"]}
+{"t": "2026-12-11T15:26:40-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S025 (primer cuadro del video)"]}
+{"t": "2026-12-11T15:26:40-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S025", "50"]}
+{"t": "2026-12-11T15:26:51-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S025: GATE PASS"]}
+{"t": "2026-12-11T15:27:51-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L008", "10"]}
+{"t": "2026-12-11T15:32:39-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L008"]}
+{"t": "2026-12-11T15:51:06-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L008: 9 escenas 3D con Blender (56s)"]}
+{"t": "2026-12-11T15:51:07-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L008 (683s)", "40"]}
+{"t": "2026-12-11T16:21:40-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L008"]}
+{"t": "2026-12-11T16:21:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L008", "50"]}
+{"t": "2026-12-11T16:36:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L008 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-11T16:48:38-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L008: aplicada"]}
+{"t": "2026-12-11T16:48:44-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L008 (primer cuadro del video)"]}
+{"t": "2026-12-11T16:48:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L008", "50"]}
+{"t": "2026-12-11T16:50:49-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "L008: GATE FAIL", "100", "L008 no pasó el control (ver data/qc/L008.json)"]}

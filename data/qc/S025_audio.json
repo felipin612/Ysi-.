@@ -1,0 +1,132 @@
+{
+ "pieza": "S025",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.287,
+  "BAK": 3.923,
+  "OVRL": 3.001,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.357,
+   "BAK": 4.026,
+   "OVRL": 3.103,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.2
+  },
+  "limite_30dB": {
+   "SIG": 3.359,
+   "BAK": 4.019,
+   "OVRL": 3.102,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.2
+  },
+  "doble_pasada": {
+   "SIG": 3.365,
+   "BAK": 4.034,
+   "OVRL": 3.112,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.6
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.339,
+   "BAK": 4.028,
+   "OVRL": 3.09,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.351,
+   "BAK": 4.04,
+   "OVRL": 3.104,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.347,
+   "BAK": 4.04,
+   "OVRL": 3.101,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.352,
+  "BAK": 4.046,
+  "OVRL": 3.109,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.3,
+  "despues": -6.1,
+  "reduccion_db": 3.8,
+  "cuadros": 104
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.93,
+   "300-1000Hz": 43.21,
+   "1000-3000Hz": 34.27,
+   "3000-6000Hz": 23.7,
+   "6000-10000Hz": 12.79,
+   "10000-16000Hz": 2.03
+  },
+  "despues": {
+   "80-300Hz": 37.51,
+   "300-1000Hz": 42.73,
+   "1000-3000Hz": 33.76,
+   "3000-6000Hz": 23.08,
+   "6000-10000Hz": 11.77,
+   "10000-16000Hz": -3.14
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.51,
+   "3000-6000Hz": -0.62,
+   "6000-10000Hz": -1.02,
+   "10000-16000Hz": -5.17
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.985
+ },
+ "whisper": {
+  "palabras_antes": 139,
+  "palabras_despues": 139,
+  "diferencia": 0.0,
+  "antes": "La acentoya de Ushuaia desciende de un cangrejo ermitaño. Sí, de esos que viven escondidos dentro de un caracol. En 1992, un estudio de Anne lo mostró en la revista Nature. El cambio habría pasado entre 13 y 25 millones de años. La pista, las hembras, tienen el abdomen asimétrico, como el de un ermitaño. Y parece tener seis patas, pero el quinto par va escondido bajo el caparazón. Y no es un caso ",
+  "despues": "La acentoya de Ushuaia desciende de un cangrejo ermitaño. Sí, de esos que viven escondidos dentro de un caracol. En 1992, un estudio de Anne lo mostró en la revista Nature. El cambio habría pasado entre 13 y 25 millones de años. La pista, las hembras, tienen el abdomen asimétrico, como el de un ermitaño. Y parece tener seis patas, pero el quinto par va escondido bajo el caparazón. Y no es un caso "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.0,
+  "final_tp": -2.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 47.253,
+  "duracion_despues": 47.253,
+  "cuadros_antes": 1417,
+  "cuadros_despues": 1417,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

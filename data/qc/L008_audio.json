@@ -1,0 +1,132 @@
+{
+ "pieza": "L008",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.31,
+  "BAK": 4.007,
+  "OVRL": 3.058,
+  "tramos": 68
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.379,
+   "BAK": 4.112,
+   "OVRL": 3.165,
+   "tramos": 68,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.38,
+   "BAK": 4.097,
+   "OVRL": 3.159,
+   "tramos": 68,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.394,
+   "BAK": 4.123,
+   "OVRL": 3.183,
+   "tramos": 68,
+   "soplido_reduccion_db": 2.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.371,
+   "BAK": 4.121,
+   "OVRL": 3.162,
+   "tramos": 68,
+   "soplido_reduccion_db": 4.8
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.386,
+   "BAK": 4.132,
+   "OVRL": 3.18,
+   "tramos": 68,
+   "soplido_reduccion_db": 5.1
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.383,
+   "BAK": 4.132,
+   "OVRL": 3.177,
+   "tramos": 68,
+   "soplido_reduccion_db": 5.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.383,
+  "BAK": 4.135,
+  "OVRL": 3.179,
+  "tramos": 68
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.8,
+  "despues": -7.9,
+  "reduccion_db": 5.1,
+  "cuadros": 2261
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.9,
+   "300-1000Hz": 43.07,
+   "1000-3000Hz": 33.95,
+   "3000-6000Hz": 23.81,
+   "6000-10000Hz": 12.88,
+   "10000-16000Hz": 1.67
+  },
+  "despues": {
+   "80-300Hz": 37.48,
+   "300-1000Hz": 42.58,
+   "1000-3000Hz": 33.4,
+   "3000-6000Hz": 23.2,
+   "6000-10000Hz": 12.11,
+   "10000-16000Hz": -2.66
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.61,
+   "6000-10000Hz": -0.77,
+   "10000-16000Hz": -4.33
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.7,
+  "correlacion_con_espectro_de_voz": 0.992
+ },
+ "whisper": {
+  "palabras_antes": 2120,
+  "palabras_despues": 2115,
+  "diferencia": 0.0172,
+  "antes": "En 2004, Nokia ya tenía un celular táctil con internet, y lo cajonió. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado riesgoso, y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celu",
+  "despues": "En 2004, Nokia ya tenía un celular táctil con internet, y lo cajonió. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado riesgoso, y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celu"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.0,
+  "final_lufs": -15.0,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 110,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 109,
+  "deriva_max_ms": 200.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 683.626,
+  "duracion_despues": 683.626,
+  "cuadros_antes": 20508,
+  "cuadros_despues": 20508,
+  "aac_kbps_antes": 117,
+  "aac_kbps_despues": 108,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

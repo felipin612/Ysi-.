@@ -4,12 +4,12 @@
   "S024",
   "S025"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-11T09:20:00-03:00",
  "creado_por": "director",
  "nota": "Cortos del lunes 14/12 (serie datos curiosos, sin remisión al largo, R15): S024 Ushuaia sin noche en el solsticio (I055, cat. A, noche, 14/12 12:30) y S025 la centolla desciende de un ermitaño (I059, cat. A, flat, 14/12 19:30; YouTube por Windsor por ser día de largo). Ganchos: dato imposible y contradicción. Voz Nahuel. Gancho con fondo3d (+1 escena3d en S024). Primeras piezas con el estándar de miniaturas del 10/12 (numero/espacio y heroe/naturaleza, MINIATURA OK). Dibujos nuevos: cangrejo y caracol. Sin whoosh. No se programa sin data/qc/<ID>_audio.json aceptada.",
- "inicio": "2026-12-11T08:12:27-03:00",
+ "inicio": "2026-12-11T15:19:18-03:00",
  "resultados": {
   "S024": {
    "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S024.mp4",
@@ -21,7 +21,19 @@
    "duracion": 45.89,
    "formato": "9:16",
    "segundos": 1155
+  },
+  "S025": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S025.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S025_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S025/S025.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S025/S025_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S025/S025_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S025/S025_mini_movil.jpg",
+   "duracion": 47.1,
+   "formato": "9:16",
+   "segundos": 513
   }
  },
- "error": "RuntimeError: Ritmo S025: primera escena 3.05s (máx 5.5), escenas demasiado largas ['s08']. El Guionista debe acortar o dividir esas narraciones. | 11/12 vigilancia: S025 s08 acortada (narración más corta, mismo dato verificado); reintento 2 de 2. S024 ya está lista (GATE PASS, audio aceptado) y no se rehace."
+ "error": "RuntimeError: Ritmo S025: primera escena 3.05s (máx 5.5), escenas demasiado largas ['s08']. El Guionista debe acortar o dividir esas narraciones. | 11/12 vigilancia: S025 s08 acortada (narración más corta, mismo dato verificado); reintento 2 de 2. S024 ya está lista (GATE PASS, audio aceptado) y no se rehace.",
+ "fin": "2026-12-11T15:27:51-03:00"
 }

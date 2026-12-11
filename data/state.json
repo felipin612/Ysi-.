@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:19:43-03:00",
+ "actualizado": "2026-12-11T16:50:49-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Dibujos nuevos: cangrejo y caracol (Ilustraciones.jsx + DICC)",
+   "tarea": "L008: 9 escenas 3D con Blender (56s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T08:08:49-03:00",
+   "ultima_actividad": "2026-12-11T15:51:06-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S023: aplicada",
+   "tarea": "Limpieza de audio L008: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T09:12:41-03:00",
+   "ultima_actividad": "2026-12-11T16:48:37-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S023",
+   "tarea": "Render L008",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T09:11:30-03:00",
+   "ultima_actividad": "2026-12-11T16:21:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Estándar de miniaturas (orden 10/12): Miniatura.jsx + miniatura_check.py + R13 automático",
+   "tarea": "Portada L008 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T18:55:38-03:00",
+   "ultima_actividad": "2026-12-11T16:48:44-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,10 +130,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "Hojas de control y portadas S020-S023 revisadas: sin textos cortados",
+   "estado": "con_errores",
+   "tarea": "L008: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2026-12-10T15:18:37-03:00",
+   "ultima_actividad": "2026-12-11T16:50:49-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
@@ -158,6 +158,10 @@
     {
      "t": "2026-12-06T12:23:39-03:00",
      "error": "L004 no pasó el control (ver data/qc/L004.json)"
+    },
+    {
+     "t": "2026-12-11T16:50:49-03:00",
+     "error": "L008 no pasó el control (ver data/qc/L008.json)"
     }
    ],
    "pendientes": []

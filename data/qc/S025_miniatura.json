@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S025",
+  "fecha": "2026-12-11T15:26:40-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S025_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S025_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.19,
+   "bordes": 0.095,
+   "alto_letra_168px": 20.0
+  },
+  "diseno": {
+   "composicion": "heroe",
+   "paleta": "naturaleza",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La centolla, el cangrejo gigante de Ushuaia, desciende de un cangrejo ermitaño que vivía e'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Antes era *ermitaño*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['ermitano']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "heroe (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'cangrejo'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('heroe', 'naturaleza', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.190 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.095 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 20.0 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]
