@@ -1,0 +1,1007 @@
+{
+ "id": "S025",
+ "formato": "9:16",
+ "out_dir": "media/S025/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La centolla de Ushuaia desciende de un cangrejo ermitaño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Sí, de esos que viven escondidos dentro de un caracol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "En mil novecientos noventa y dos, un estudio de ADN lo mostró en la revista Nature.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "El cambio habría pasado hace entre trece y veinticinco millones de años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "La pista: las hembras tienen el abdomen asimétrico, como el de un ermitaño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Y parece tener seis patas, pero el quinto par va escondido bajo el caparazón.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Y no es un caso raro: la naturaleza insiste con los cangrejos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "En mil novecientos dieciséis lo bautizaron carcinización: la naturaleza intentando hacer cangrejos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "La forma de cangrejo apareció por separado al menos cinco veces.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "El cangrejo porcelana, por ejemplo, tampoco es un cangrejo de verdad.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "En aguas del canal Beagle solo se pescan machos con caparazón de doce centímetros o más.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Así que la próxima centolla que veas, acordate: sus antepasados vivían en un caracol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S025/voz/s01.wav",
+   "dur": 2.55,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la centolla de ushuaia desciende de un cangrejo ermitano"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "centolla",
+     "t0": 0.179,
+     "t1": 0.5
+    },
+    {
+     "w": "de",
+     "t0": 0.5,
+     "t1": 0.625
+    },
+    {
+     "w": "Ushuaia",
+     "t0": 0.625,
+     "t1": 1.018
+    },
+    {
+     "w": "desciende",
+     "t0": 1.018,
+     "t1": 1.411
+    },
+    {
+     "w": "de",
+     "t0": 1.411,
+     "t1": 1.518
+    },
+    {
+     "w": "un",
+     "t0": 1.518,
+     "t1": 1.589
+    },
+    {
+     "w": "cangrejo",
+     "t0": 1.589,
+     "t1": 1.982
+    },
+    {
+     "w": "ermitaño.",
+     "t0": 1.982,
+     "t1": 2.446
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S025/voz/s02.wav",
+   "dur": 2.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si de esos que viven escondidos dentro de un caracol"
+   },
+   "palabras": [
+    {
+     "w": "Sí,",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "de",
+     "t0": 0.429,
+     "t1": 0.518
+    },
+    {
+     "w": "esos",
+     "t0": 0.518,
+     "t1": 0.643
+    },
+    {
+     "w": "que",
+     "t0": 0.643,
+     "t1": 0.786
+    },
+    {
+     "w": "viven",
+     "t0": 0.786,
+     "t1": 0.982
+    },
+    {
+     "w": "escondidos",
+     "t0": 0.982,
+     "t1": 1.482
+    },
+    {
+     "w": "dentro",
+     "t0": 1.482,
+     "t1": 1.714
+    },
+    {
+     "w": "de",
+     "t0": 1.714,
+     "t1": 1.911
+    },
+    {
+     "w": "un",
+     "t0": 1.911,
+     "t1": 1.946
+    },
+    {
+     "w": "caracol.",
+     "t0": 1.946,
+     "t1": 2.304
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S025/voz/s03.wav",
+   "dur": 3.93,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.938,
+    "tomas": 1,
+    "oido": "en mil novecientos noventa y dos un estudio de anne lo mostro en la revista nature"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "mil",
+     "t0": 0.196,
+     "t1": 0.443
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.443,
+     "t1": 0.689
+    },
+    {
+     "w": "noventa",
+     "t0": 0.689,
+     "t1": 0.936
+    },
+    {
+     "w": "y",
+     "t0": 0.936,
+     "t1": 1.182
+    },
+    {
+     "w": "dos,",
+     "t0": 1.182,
+     "t1": 1.429
+    },
+    {
+     "w": "un",
+     "t0": 1.732,
+     "t1": 1.964
+    },
+    {
+     "w": "estudio",
+     "t0": 1.964,
+     "t1": 2.232
+    },
+    {
+     "w": "de",
+     "t0": 2.232,
+     "t1": 2.411
+    },
+    {
+     "w": "ADN",
+     "t0": 2.411,
+     "t1": 2.589
+    },
+    {
+     "w": "lo",
+     "t0": 2.589,
+     "t1": 2.786
+    },
+    {
+     "w": "mostró",
+     "t0": 2.786,
+     "t1": 3.125
+    },
+    {
+     "w": "en",
+     "t0": 3.125,
+     "t1": 3.196
+    },
+    {
+     "w": "la",
+     "t0": 3.196,
+     "t1": 3.268
+    },
+    {
+     "w": "revista",
+     "t0": 3.268,
+     "t1": 3.589
+    },
+    {
+     "w": "Nature.",
+     "t0": 3.589,
+     "t1": 3.821
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S025/voz/s04.wav",
+   "dur": 2.92,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "el cambio habria pasado entre trece y veinticinco millones de anos"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "cambio",
+     "t0": 0.179,
+     "t1": 0.411
+    },
+    {
+     "w": "habría",
+     "t0": 0.411,
+     "t1": 0.661
+    },
+    {
+     "w": "pasado",
+     "t0": 0.661,
+     "t1": 0.893
+    },
+    {
+     "w": "hace",
+     "t0": 0.893,
+     "t1": 0.893
+    },
+    {
+     "w": "entre",
+     "t0": 0.893,
+     "t1": 1.107
+    },
+    {
+     "w": "trece",
+     "t0": 1.107,
+     "t1": 1.554
+    },
+    {
+     "w": "y",
+     "t0": 1.554,
+     "t1": 1.661
+    },
+    {
+     "w": "veinticinco",
+     "t0": 1.661,
+     "t1": 2.125
+    },
+    {
+     "w": "millones",
+     "t0": 2.125,
+     "t1": 2.375
+    },
+    {
+     "w": "de",
+     "t0": 2.375,
+     "t1": 2.625
+    },
+    {
+     "w": "años.",
+     "t0": 2.625,
+     "t1": 2.804
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S025/voz/s05.wav",
+   "dur": 3.98,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la pista las hembras tienen el abdomen asimetrico como el de un ermitano"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "pista:",
+     "t0": 0.214,
+     "t1": 0.571
+    },
+    {
+     "w": "las",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "hembras",
+     "t0": 0.982,
+     "t1": 1.339
+    },
+    {
+     "w": "tienen",
+     "t0": 1.339,
+     "t1": 1.607
+    },
+    {
+     "w": "el",
+     "t0": 1.607,
+     "t1": 1.786
+    },
+    {
+     "w": "abdomen",
+     "t0": 1.786,
+     "t1": 1.982
+    },
+    {
+     "w": "asimétrico,",
+     "t0": 1.982,
+     "t1": 2.643
+    },
+    {
+     "w": "como",
+     "t0": 2.839,
+     "t1": 3.071
+    },
+    {
+     "w": "el",
+     "t0": 3.071,
+     "t1": 3.179
+    },
+    {
+     "w": "de",
+     "t0": 3.179,
+     "t1": 3.268
+    },
+    {
+     "w": "un",
+     "t0": 3.268,
+     "t1": 3.375
+    },
+    {
+     "w": "ermitaño.",
+     "t0": 3.375,
+     "t1": 3.875
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S025/voz/s06.wav",
+   "dur": 3.88,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y parece tener seis patas pero el quinto par va escondido bajo el caparazon"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "parece",
+     "t0": 0.161,
+     "t1": 0.429
+    },
+    {
+     "w": "tener",
+     "t0": 0.429,
+     "t1": 0.679
+    },
+    {
+     "w": "seis",
+     "t0": 0.679,
+     "t1": 0.946
+    },
+    {
+     "w": "patas,",
+     "t0": 0.946,
+     "t1": 1.482
+    },
+    {
+     "w": "pero",
+     "t0": 1.643,
+     "t1": 1.893
+    },
+    {
+     "w": "el",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "quinto",
+     "t0": 2.018,
+     "t1": 2.25
+    },
+    {
+     "w": "par",
+     "t0": 2.25,
+     "t1": 2.446
+    },
+    {
+     "w": "va",
+     "t0": 2.446,
+     "t1": 2.589
+    },
+    {
+     "w": "escondido",
+     "t0": 2.589,
+     "t1": 3.054
+    },
+    {
+     "w": "bajo",
+     "t0": 3.054,
+     "t1": 3.196
+    },
+    {
+     "w": "el",
+     "t0": 3.196,
+     "t1": 3.321
+    },
+    {
+     "w": "caparazón.",
+     "t0": 3.321,
+     "t1": 3.768
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S025/voz/s07.wav",
+   "dur": 3.25,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y no es un caso raro la naturaleza insiste con los cangrejos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "no",
+     "t0": 0.179,
+     "t1": 0.268
+    },
+    {
+     "w": "es",
+     "t0": 0.268,
+     "t1": 0.357
+    },
+    {
+     "w": "un",
+     "t0": 0.357,
+     "t1": 0.446
+    },
+    {
+     "w": "caso",
+     "t0": 0.446,
+     "t1": 0.643
+    },
+    {
+     "w": "raro:",
+     "t0": 0.643,
+     "t1": 1.071
+    },
+    {
+     "w": "la",
+     "t0": 1.429,
+     "t1": 1.536
+    },
+    {
+     "w": "naturaleza",
+     "t0": 1.536,
+     "t1": 2.054
+    },
+    {
+     "w": "insiste",
+     "t0": 2.054,
+     "t1": 2.429
+    },
+    {
+     "w": "con",
+     "t0": 2.429,
+     "t1": 2.571
+    },
+    {
+     "w": "los",
+     "t0": 2.571,
+     "t1": 2.661
+    },
+    {
+     "w": "cangrejos.",
+     "t0": 2.661,
+     "t1": 3.125
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S025/voz/s08.wav",
+   "dur": 5.63,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 4,
+    "oido": "en mil novecientos dieciseis lo bautizaron carcinizacion la naturaleza intentando acercar a grejos"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "mil",
+     "t0": 0.214,
+     "t1": 0.667
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.667,
+     "t1": 1.119
+    },
+    {
+     "w": "dieciséis",
+     "t0": 1.119,
+     "t1": 1.571
+    },
+    {
+     "w": "lo",
+     "t0": 1.571,
+     "t1": 1.946
+    },
+    {
+     "w": "bautizaron",
+     "t0": 1.946,
+     "t1": 2.429
+    },
+    {
+     "w": "carcinización:",
+     "t0": 2.429,
+     "t1": 3.054
+    },
+    {
+     "w": "la",
+     "t0": 3.5,
+     "t1": 3.625
+    },
+    {
+     "w": "naturaleza",
+     "t0": 3.625,
+     "t1": 4.214
+    },
+    {
+     "w": "intentando",
+     "t0": 4.214,
+     "t1": 4.839
+    },
+    {
+     "w": "hacer",
+     "t0": 4.839,
+     "t1": 5.179
+    },
+    {
+     "w": "cangrejos.",
+     "t0": 5.179,
+     "t1": 5.518
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S025/voz/s09.wav",
+   "dur": 3.05,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "la forma del cangrejo aparecio por separado al menos cinco veces"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "forma",
+     "t0": 0.179,
+     "t1": 0.411
+    },
+    {
+     "w": "de",
+     "t0": 0.411,
+     "t1": 0.571
+    },
+    {
+     "w": "cangrejo",
+     "t0": 0.571,
+     "t1": 1.0
+    },
+    {
+     "w": "apareció",
+     "t0": 1.0,
+     "t1": 1.446
+    },
+    {
+     "w": "por",
+     "t0": 1.446,
+     "t1": 1.625
+    },
+    {
+     "w": "separado",
+     "t0": 1.625,
+     "t1": 2.107
+    },
+    {
+     "w": "al",
+     "t0": 2.107,
+     "t1": 2.196
+    },
+    {
+     "w": "menos",
+     "t0": 2.196,
+     "t1": 2.357
+    },
+    {
+     "w": "cinco",
+     "t0": 2.357,
+     "t1": 2.643
+    },
+    {
+     "w": "veces.",
+     "t0": 2.643,
+     "t1": 2.929
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S025/voz/s10.wav",
+   "dur": 3.12,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "el cangrejo por selana por ejemplo tampoco es un cangrejo de verdad"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "cangrejo",
+     "t0": 0.089,
+     "t1": 0.5
+    },
+    {
+     "w": "porcelana,",
+     "t0": 0.5,
+     "t1": 1.125
+    },
+    {
+     "w": "por",
+     "t0": 1.125,
+     "t1": 1.196
+    },
+    {
+     "w": "ejemplo,",
+     "t0": 1.196,
+     "t1": 1.5
+    },
+    {
+     "w": "tampoco",
+     "t0": 1.964,
+     "t1": 2.179
+    },
+    {
+     "w": "es",
+     "t0": 2.179,
+     "t1": 2.375
+    },
+    {
+     "w": "un",
+     "t0": 2.375,
+     "t1": 2.446
+    },
+    {
+     "w": "cangrejo",
+     "t0": 2.446,
+     "t1": 2.768
+    },
+    {
+     "w": "de",
+     "t0": 2.768,
+     "t1": 2.857
+    },
+    {
+     "w": "verdad.",
+     "t0": 2.857,
+     "t1": 3.018
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S025/voz/s11.wav",
+   "dur": 4.26,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en aguas del canal beagle solo se pescan machos con caparazon de doce centimetros o mas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "aguas",
+     "t0": 0.214,
+     "t1": 0.446
+    },
+    {
+     "w": "del",
+     "t0": 0.446,
+     "t1": 0.536
+    },
+    {
+     "w": "canal",
+     "t0": 0.536,
+     "t1": 0.75
+    },
+    {
+     "w": "Beagle",
+     "t0": 0.75,
+     "t1": 1.125
+    },
+    {
+     "w": "solo",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "se",
+     "t0": 1.5,
+     "t1": 1.661
+    },
+    {
+     "w": "pescan",
+     "t0": 1.661,
+     "t1": 1.982
+    },
+    {
+     "w": "machos",
+     "t0": 1.982,
+     "t1": 2.339
+    },
+    {
+     "w": "con",
+     "t0": 2.339,
+     "t1": 2.446
+    },
+    {
+     "w": "caparazón",
+     "t0": 2.446,
+     "t1": 2.964
+    },
+    {
+     "w": "de",
+     "t0": 2.964,
+     "t1": 3.071
+    },
+    {
+     "w": "doce",
+     "t0": 3.071,
+     "t1": 3.286
+    },
+    {
+     "w": "centímetros",
+     "t0": 3.286,
+     "t1": 3.857
+    },
+    {
+     "w": "o",
+     "t0": 3.857,
+     "t1": 4.018
+    },
+    {
+     "w": "más.",
+     "t0": 4.018,
+     "t1": 4.143
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S025/voz/s12.wav",
+   "dur": 4.24,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "asi que la proxima sentoya que veas acordate sus antepasados vivian en un caracol"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "que",
+     "t0": 0.25,
+     "t1": 0.375
+    },
+    {
+     "w": "la",
+     "t0": 0.375,
+     "t1": 0.482
+    },
+    {
+     "w": "próxima",
+     "t0": 0.482,
+     "t1": 0.732
+    },
+    {
+     "w": "centolla",
+     "t0": 0.732,
+     "t1": 1.214
+    },
+    {
+     "w": "que",
+     "t0": 1.214,
+     "t1": 1.375
+    },
+    {
+     "w": "veas,",
+     "t0": 1.375,
+     "t1": 1.714
+    },
+    {
+     "w": "acordate:",
+     "t0": 1.857,
+     "t1": 2.286
+    },
+    {
+     "w": "sus",
+     "t0": 2.554,
+     "t1": 2.625
+    },
+    {
+     "w": "antepasados",
+     "t0": 2.625,
+     "t1": 3.179
+    },
+    {
+     "w": "vivían",
+     "t0": 3.179,
+     "t1": 3.518
+    },
+    {
+     "w": "en",
+     "t0": 3.518,
+     "t1": 3.607
+    },
+    {
+     "w": "un",
+     "t0": 3.607,
+     "t1": 3.714
+    },
+    {
+     "w": "caracol.",
+     "t0": 3.714,
+     "t1": 4.125
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s08"
+ ],
+ "finished": "2026-12-11T11:46:45+0000",
+ "seconds": 855
+}

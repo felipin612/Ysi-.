@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T08:09:18-03:00",
+ "actualizado": "2026-12-11T15:15:58-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -122,10 +122,10 @@
    "pendientes": []
   },
   "automatizaciones": {
-   "estado": "completado",
-   "tarea": "Vigilancia 10/12 tarde: workflows OK, Buffer OK",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-10T15:18:37-03:00",
+   "estado": "trabajando",
+   "tarea": "Vigilancia 11/12 tarde: arreglo de produce.yml y reintento P022/P023",
+   "progreso": 40,
+   "ultima_actividad": "2026-12-11T15:15:58-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -1,0 +1,1015 @@
+{
+ "id": "S024",
+ "formato": "9:16",
+ "out_dir": "media/S024/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El veintiuno de diciembre, en Ushuaia, el cielo no llega a ponerse negro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Cómo puede ser que casi no haya noche?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Ese día, el sol queda diecisiete horas y veinte minutos en el cielo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Sale antes de las cinco de la mañana y se pone pasadas las diez de la noche.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Y después no hay noche cerrada: el crepúsculo dura hasta que vuelve a amanecer.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "En Buenos Aires, ese mismo día, hay casi tres horas menos de sol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿Será que en diciembre estamos más cerca del Sol?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "No. La culpa es del eje de la Tierra, inclinado veintitrés coma cuatro grados.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "En diciembre, el hemisferio sur queda inclinado hacia el Sol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Y más al sur, pasando el círculo polar antártico, el sol directamente no se pone.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "La contracara: en junio, Ushuaia tiene apenas unas siete horas de sol.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Por eso, el veintiuno de diciembre, en Ushuaia el cielo no se pone negro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S024/voz/s01.wav",
+   "dur": 3.51,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el veintiuno de diciembre en ushuaia el cielo no llega a ponerse negro"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "veintiuno",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "de",
+     "t0": 0.554,
+     "t1": 0.821
+    },
+    {
+     "w": "diciembre,",
+     "t0": 0.821,
+     "t1": 1.268
+    },
+    {
+     "w": "en",
+     "t0": 1.482,
+     "t1": 1.554
+    },
+    {
+     "w": "Ushuaia,",
+     "t0": 1.554,
+     "t1": 2.036
+    },
+    {
+     "w": "el",
+     "t0": 2.161,
+     "t1": 2.25
+    },
+    {
+     "w": "cielo",
+     "t0": 2.25,
+     "t1": 2.464
+    },
+    {
+     "w": "no",
+     "t0": 2.464,
+     "t1": 2.625
+    },
+    {
+     "w": "llega",
+     "t0": 2.625,
+     "t1": 2.768
+    },
+    {
+     "w": "a",
+     "t0": 2.768,
+     "t1": 2.875
+    },
+    {
+     "w": "ponerse",
+     "t0": 2.875,
+     "t1": 3.179
+    },
+    {
+     "w": "negro.",
+     "t0": 3.179,
+     "t1": 3.393
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S024/voz/s02.wav",
+   "dur": 1.66,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como puede ser que casi no haya noche"
+   },
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "puede",
+     "t0": 0.214,
+     "t1": 0.446
+    },
+    {
+     "w": "ser",
+     "t0": 0.446,
+     "t1": 0.625
+    },
+    {
+     "w": "que",
+     "t0": 0.625,
+     "t1": 0.786
+    },
+    {
+     "w": "casi",
+     "t0": 0.786,
+     "t1": 1.018
+    },
+    {
+     "w": "no",
+     "t0": 1.018,
+     "t1": 1.214
+    },
+    {
+     "w": "haya",
+     "t0": 1.214,
+     "t1": 1.304
+    },
+    {
+     "w": "noche?",
+     "t0": 1.304,
+     "t1": 1.554
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S024/voz/s03.wav",
+   "dur": 3.43,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese dia el sol queda diecisiete horas y veinte minutos en el cielo"
+   },
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "día,",
+     "t0": 0.268,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.786,
+     "t1": 0.929
+    },
+    {
+     "w": "sol",
+     "t0": 0.929,
+     "t1": 1.071
+    },
+    {
+     "w": "queda",
+     "t0": 1.071,
+     "t1": 1.286
+    },
+    {
+     "w": "diecisiete",
+     "t0": 1.286,
+     "t1": 1.75
+    },
+    {
+     "w": "horas",
+     "t0": 1.75,
+     "t1": 2.107
+    },
+    {
+     "w": "y",
+     "t0": 2.107,
+     "t1": 2.411
+    },
+    {
+     "w": "veinte",
+     "t0": 2.411,
+     "t1": 2.571
+    },
+    {
+     "w": "minutos",
+     "t0": 2.571,
+     "t1": 2.893
+    },
+    {
+     "w": "en",
+     "t0": 2.893,
+     "t1": 3.054
+    },
+    {
+     "w": "el",
+     "t0": 3.054,
+     "t1": 3.143
+    },
+    {
+     "w": "cielo.",
+     "t0": 3.143,
+     "t1": 3.321
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S024/voz/s04.wav",
+   "dur": 3.5,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "sale antes de las cinco de la manana y se pone pasada las diez de la noche"
+   },
+   "palabras": [
+    {
+     "w": "Sale",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "antes",
+     "t0": 0.304,
+     "t1": 0.554
+    },
+    {
+     "w": "de",
+     "t0": 0.554,
+     "t1": 0.732
+    },
+    {
+     "w": "las",
+     "t0": 0.732,
+     "t1": 0.821
+    },
+    {
+     "w": "cinco",
+     "t0": 0.821,
+     "t1": 1.071
+    },
+    {
+     "w": "de",
+     "t0": 1.071,
+     "t1": 1.214
+    },
+    {
+     "w": "la",
+     "t0": 1.214,
+     "t1": 1.268
+    },
+    {
+     "w": "mañana",
+     "t0": 1.268,
+     "t1": 1.589
+    },
+    {
+     "w": "y",
+     "t0": 1.589,
+     "t1": 1.911
+    },
+    {
+     "w": "se",
+     "t0": 1.911,
+     "t1": 2.036
+    },
+    {
+     "w": "pone",
+     "t0": 2.036,
+     "t1": 2.196
+    },
+    {
+     "w": "pasadas",
+     "t0": 2.196,
+     "t1": 2.554
+    },
+    {
+     "w": "las",
+     "t0": 2.554,
+     "t1": 2.75
+    },
+    {
+     "w": "diez",
+     "t0": 2.75,
+     "t1": 2.946
+    },
+    {
+     "w": "de",
+     "t0": 2.946,
+     "t1": 3.107
+    },
+    {
+     "w": "la",
+     "t0": 3.107,
+     "t1": 3.161
+    },
+    {
+     "w": "noche.",
+     "t0": 3.161,
+     "t1": 3.393
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S024/voz/s05.wav",
+   "dur": 3.4,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y despues no hay noche cerrada el crepusculo dura hasta que vuelve a amanecer"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "después",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "no",
+     "t0": 0.536,
+     "t1": 0.625
+    },
+    {
+     "w": "hay",
+     "t0": 0.625,
+     "t1": 0.679
+    },
+    {
+     "w": "noche",
+     "t0": 0.679,
+     "t1": 0.839
+    },
+    {
+     "w": "cerrada:",
+     "t0": 0.839,
+     "t1": 1.286
+    },
+    {
+     "w": "el",
+     "t0": 1.589,
+     "t1": 1.643
+    },
+    {
+     "w": "crepúsculo",
+     "t0": 1.643,
+     "t1": 2.179
+    },
+    {
+     "w": "dura",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "hasta",
+     "t0": 2.393,
+     "t1": 2.536
+    },
+    {
+     "w": "que",
+     "t0": 2.536,
+     "t1": 2.661
+    },
+    {
+     "w": "vuelve",
+     "t0": 2.661,
+     "t1": 2.875
+    },
+    {
+     "w": "a",
+     "t0": 2.875,
+     "t1": 2.946
+    },
+    {
+     "w": "amanecer.",
+     "t0": 2.946,
+     "t1": 3.286
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S024/voz/s06.wav",
+   "dur": 3.64,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en buenos aires ese mismo dia hay casi tres horas menos de sol"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "Buenos",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "Aires,",
+     "t0": 0.375,
+     "t1": 0.75
+    },
+    {
+     "w": "ese",
+     "t0": 1.0,
+     "t1": 1.196
+    },
+    {
+     "w": "mismo",
+     "t0": 1.196,
+     "t1": 1.446
+    },
+    {
+     "w": "día,",
+     "t0": 1.446,
+     "t1": 1.732
+    },
+    {
+     "w": "hay",
+     "t0": 1.732,
+     "t1": 2.232
+    },
+    {
+     "w": "casi",
+     "t0": 2.232,
+     "t1": 2.429
+    },
+    {
+     "w": "tres",
+     "t0": 2.429,
+     "t1": 2.75
+    },
+    {
+     "w": "horas",
+     "t0": 2.75,
+     "t1": 2.946
+    },
+    {
+     "w": "menos",
+     "t0": 2.946,
+     "t1": 3.196
+    },
+    {
+     "w": "de",
+     "t0": 3.196,
+     "t1": 3.375
+    },
+    {
+     "w": "sol.",
+     "t0": 3.375,
+     "t1": 3.536
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S024/voz/s07.wav",
+   "dur": 2.21,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sera que en diciembre estamos mas cerca del sol"
+   },
+   "palabras": [
+    {
+     "w": "¿Será",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "que",
+     "t0": 0.429,
+     "t1": 0.536
+    },
+    {
+     "w": "en",
+     "t0": 0.536,
+     "t1": 0.625
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.625,
+     "t1": 1.0
+    },
+    {
+     "w": "estamos",
+     "t0": 1.0,
+     "t1": 1.268
+    },
+    {
+     "w": "más",
+     "t0": 1.268,
+     "t1": 1.518
+    },
+    {
+     "w": "cerca",
+     "t0": 1.518,
+     "t1": 1.732
+    },
+    {
+     "w": "del",
+     "t0": 1.732,
+     "t1": 1.893
+    },
+    {
+     "w": "Sol?",
+     "t0": 1.893,
+     "t1": 2.107
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S024/voz/s08.wav",
+   "dur": 3.59,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 2,
+    "oido": "no la culpa es del eje de la tierra inclinado veintitres cuatro grados"
+   },
+   "palabras": [
+    {
+     "w": "No.",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "La",
+     "t0": 0.429,
+     "t1": 0.518
+    },
+    {
+     "w": "culpa",
+     "t0": 0.518,
+     "t1": 0.679
+    },
+    {
+     "w": "es",
+     "t0": 0.679,
+     "t1": 0.857
+    },
+    {
+     "w": "del",
+     "t0": 0.857,
+     "t1": 0.946
+    },
+    {
+     "w": "eje",
+     "t0": 0.946,
+     "t1": 1.089
+    },
+    {
+     "w": "de",
+     "t0": 1.089,
+     "t1": 1.196
+    },
+    {
+     "w": "la",
+     "t0": 1.196,
+     "t1": 1.286
+    },
+    {
+     "w": "Tierra,",
+     "t0": 1.286,
+     "t1": 1.607
+    },
+    {
+     "w": "inclinado",
+     "t0": 1.75,
+     "t1": 2.107
+    },
+    {
+     "w": "veintitrés",
+     "t0": 2.107,
+     "t1": 2.482
+    },
+    {
+     "w": "coma",
+     "t0": 2.482,
+     "t1": 2.482
+    },
+    {
+     "w": "cuatro",
+     "t0": 2.482,
+     "t1": 3.036
+    },
+    {
+     "w": "grados.",
+     "t0": 3.036,
+     "t1": 3.482
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S024/voz/s09.wav",
+   "dur": 2.8,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en diciembre el hemisferio sur queda inclinado hacia el sol"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "diciembre,",
+     "t0": 0.214,
+     "t1": 0.714
+    },
+    {
+     "w": "el",
+     "t0": 1.0,
+     "t1": 1.089
+    },
+    {
+     "w": "hemisferio",
+     "t0": 1.089,
+     "t1": 1.464
+    },
+    {
+     "w": "sur",
+     "t0": 1.464,
+     "t1": 1.625
+    },
+    {
+     "w": "queda",
+     "t0": 1.625,
+     "t1": 1.839
+    },
+    {
+     "w": "inclinado",
+     "t0": 1.839,
+     "t1": 2.304
+    },
+    {
+     "w": "hacia",
+     "t0": 2.304,
+     "t1": 2.446
+    },
+    {
+     "w": "el",
+     "t0": 2.446,
+     "t1": 2.571
+    },
+    {
+     "w": "Sol.",
+     "t0": 2.571,
+     "t1": 2.696
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S024/voz/s10.wav",
+   "dur": 4.22,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y mas al sur pasando el circulo polar antartico el sol directamente no se pone"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "más",
+     "t0": 0.179,
+     "t1": 0.321
+    },
+    {
+     "w": "al",
+     "t0": 0.321,
+     "t1": 0.5
+    },
+    {
+     "w": "sur,",
+     "t0": 0.5,
+     "t1": 0.75
+    },
+    {
+     "w": "pasando",
+     "t0": 0.946,
+     "t1": 1.179
+    },
+    {
+     "w": "el",
+     "t0": 1.179,
+     "t1": 1.339
+    },
+    {
+     "w": "círculo",
+     "t0": 1.339,
+     "t1": 1.643
+    },
+    {
+     "w": "polar",
+     "t0": 1.643,
+     "t1": 1.893
+    },
+    {
+     "w": "antártico,",
+     "t0": 1.893,
+     "t1": 2.482
+    },
+    {
+     "w": "el",
+     "t0": 2.714,
+     "t1": 2.804
+    },
+    {
+     "w": "sol",
+     "t0": 2.804,
+     "t1": 2.946
+    },
+    {
+     "w": "directamente",
+     "t0": 2.946,
+     "t1": 3.375
+    },
+    {
+     "w": "no",
+     "t0": 3.375,
+     "t1": 3.768
+    },
+    {
+     "w": "se",
+     "t0": 3.768,
+     "t1": 3.893
+    },
+    {
+     "w": "pone.",
+     "t0": 3.893,
+     "t1": 4.125
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S024/voz/s11.wav",
+   "dur": 3.76,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la contracara en junio ushuaia tiene apenas unas siete horas de sol"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "contracara:",
+     "t0": 0.179,
+     "t1": 0.679
+    },
+    {
+     "w": "en",
+     "t0": 0.911,
+     "t1": 1.071
+    },
+    {
+     "w": "junio,",
+     "t0": 1.071,
+     "t1": 1.464
+    },
+    {
+     "w": "Ushuaia",
+     "t0": 1.643,
+     "t1": 2.0
+    },
+    {
+     "w": "tiene",
+     "t0": 2.0,
+     "t1": 2.464
+    },
+    {
+     "w": "apenas",
+     "t0": 2.464,
+     "t1": 2.714
+    },
+    {
+     "w": "unas",
+     "t0": 2.714,
+     "t1": 2.893
+    },
+    {
+     "w": "siete",
+     "t0": 2.893,
+     "t1": 3.161
+    },
+    {
+     "w": "horas",
+     "t0": 3.161,
+     "t1": 3.357
+    },
+    {
+     "w": "de",
+     "t0": 3.357,
+     "t1": 3.5
+    },
+    {
+     "w": "sol.",
+     "t0": 3.5,
+     "t1": 3.661
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S024/voz/s12.wav",
+   "dur": 3.47,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso el veintiuno de diciembre en ushuaia el cielo no se pone negro"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "eso,",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "el",
+     "t0": 0.518,
+     "t1": 0.679
+    },
+    {
+     "w": "veintiuno",
+     "t0": 0.679,
+     "t1": 0.964
+    },
+    {
+     "w": "de",
+     "t0": 0.964,
+     "t1": 1.179
+    },
+    {
+     "w": "diciembre,",
+     "t0": 1.179,
+     "t1": 1.571
+    },
+    {
+     "w": "en",
+     "t0": 1.804,
+     "t1": 1.875
+    },
+    {
+     "w": "Ushuaia",
+     "t0": 1.875,
+     "t1": 2.321
+    },
+    {
+     "w": "el",
+     "t0": 2.589,
+     "t1": 2.643
+    },
+    {
+     "w": "cielo",
+     "t0": 2.643,
+     "t1": 2.804
+    },
+    {
+     "w": "no",
+     "t0": 2.804,
+     "t1": 2.964
+    },
+    {
+     "w": "se",
+     "t0": 2.964,
+     "t1": 3.054
+    },
+    {
+     "w": "pone",
+     "t0": 3.054,
+     "t1": 3.196
+    },
+    {
+     "w": "negro.",
+     "t0": 3.196,
+     "t1": 3.357
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-11T11:25:30+0000",
+ "seconds": 730
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S024",
+  "fecha": "2026-12-11T08:30:56-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S024_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S024_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.255,
+   "bordes": 0.085,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "numero",
+   "paleta": "espacio",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'En Ushuaia, el 21 de diciembre, el sol dura más de 17 horas y el cielo nunca se pone negro'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Casi sin *noche*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'USHUAIA' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "numero (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "número '17 h'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('numero', 'espacio', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.255 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.085 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

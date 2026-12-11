@@ -1,0 +1,132 @@
+{
+ "pieza": "S024",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.212,
+  "BAK": 3.913,
+  "OVRL": 2.937,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.307,
+   "BAK": 4.092,
+   "OVRL": 3.1,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.8
+  },
+  "limite_30dB": {
+   "SIG": 3.31,
+   "BAK": 4.067,
+   "OVRL": 3.086,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.8
+  },
+  "doble_pasada": {
+   "SIG": 3.346,
+   "BAK": 4.103,
+   "OVRL": 3.136,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.293,
+   "BAK": 4.115,
+   "OVRL": 3.098,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.2
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.327,
+   "BAK": 4.119,
+   "OVRL": 3.126,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.5
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.324,
+   "BAK": 4.119,
+   "OVRL": 3.124,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.324,
+  "BAK": 4.108,
+  "OVRL": 3.118,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.4,
+  "despues": -10.0,
+  "reduccion_db": 5.6,
+  "cuadros": 108
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.88,
+   "300-1000Hz": 43.13,
+   "1000-3000Hz": 34.32,
+   "3000-6000Hz": 24.86,
+   "6000-10000Hz": 14.01,
+   "10000-16000Hz": 2.39
+  },
+  "despues": {
+   "80-300Hz": 37.46,
+   "300-1000Hz": 42.66,
+   "1000-3000Hz": 33.8,
+   "3000-6000Hz": 24.27,
+   "6000-10000Hz": 13.15,
+   "10000-16000Hz": -2.28
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -0.86,
+   "10000-16000Hz": -4.67
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.99
+ },
+ "whisper": {
+  "palabras_antes": 151,
+  "palabras_despues": 151,
+  "diferencia": 0.0132,
+  "antes": "El 21 de diciembre, en Ushuaia, el cielo no llega a ponerse negro. ¿Cómo puede ser que casi no haya noche? Ese día, el sol queda 17 horas y 20 minutos en el cielo. Sale antes de las 5 de la mañana y se pone pasadas las 10 de la noche. Y después, no hay noche cerrada, el crepúsculo dura hasta que vuelve a amanecer. En Buenos Aires, ese mismo día, hay casi tres horas menos de sol. ¿Será que en dicie",
+  "despues": "El 21 de diciembre, en Ushuaia, el cielo no llega a ponerse negro. ¿Cómo puede ser que casi no haya noche? Ese día, el sol queda 17 horas y 20 minutos en el cielo. Sale antes de las 5 de la mañana y se pone pasadas las 10 de la noche. Y después, no hay noche cerrada, el crepúsculo dura hasta que vuelve a amanecer. En Buenos Aires, ese mismo día, hay casi tres horas menos de sol. ¿Será que en dicie"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.994,
+  "duracion_despues": 45.994,
+  "cuadros_antes": 1379,
+  "cuadros_despues": 1379,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 166,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

@@ -5,3 +5,18 @@
 {"t": "2026-12-11T08:08:49-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: L008 stickman (doodle), S024 noche, S025 flat; miniaturas zoom/numero/heroe con estándar 10/12; 9 escenas 3D en L008", "100"]}
 {"t": "2026-12-11T08:08:49-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Dibujos nuevos: cangrejo y caracol (Ilustraciones.jsx + DICC)", "100"]}
 {"t": "2026-12-11T08:09:18-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "11/12: S019 a YouTube por Windsor (19:30); P022 (S024-S025, 14/12) y P023 (L008 Nokia, 18/12) pendientes; sin tendencias (última 10/12)", "100"]}
+{"t": "2026-12-11T08:12:27-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S024", "10"]}
+{"t": "2026-12-11T08:25:36-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S024"]}
+{"t": "2026-12-11T08:27:16-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S024: 2 escenas 3D con Blender (7s)"]}
+{"t": "2026-12-11T08:27:16-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S024 (46s)", "40"]}
+{"t": "2026-12-11T08:29:26-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S024"]}
+{"t": "2026-12-11T08:29:26-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S024", "50"]}
+{"t": "2026-12-11T08:29:53-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S024 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-11T08:30:52-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S024: aplicada"]}
+{"t": "2026-12-11T08:30:57-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S024 (primer cuadro del video)"]}
+{"t": "2026-12-11T08:30:57-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S024", "50"]}
+{"t": "2026-12-11T08:31:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S024: GATE PASS"]}
+{"t": "2026-12-11T08:31:42-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S025", "10"]}
+{"t": "2026-12-11T08:46:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S025"]}
+{"t": "2026-12-11T08:46:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L008", "10"]}
+{"t": "2026-12-11T15:15:58-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["trabajando", "Vigilancia 11/12 tarde: arreglo de produce.yml y reintento P022/P023", "40"]}

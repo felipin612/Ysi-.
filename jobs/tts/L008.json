@@ -1,0 +1,668 @@
+{
+ "id": "L008",
+ "formato": "16:9",
+ "out_dir": "media/L008/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En dos mil cuatro, Nokia ya tenía un celular táctil con internet. Y lo cajoneó.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s02",
+   "text": "Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prototipo con pantalla táctil grande y acceso a internet.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s03",
+   "text": "La respuesta fue no. Era demasiado caro y demasiado riesgoso. Y en esos mismos años, otra idea quedó en el cajón: una tienda de aplicaciones.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s04",
+   "text": "Esa empresa vendía casi cuatro de cada diez celulares del planeta. ¿Cómo hizo para caer tan bajo, tan rápido?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s05",
+   "text": "Hoy lo contamos completo: ¿y si Nokia hubiera dicho que sí? La decisión que hundió a un gigante.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s06",
+   "text": "Y al final te cuento qué descubrieron dos investigadores que entrevistaron a setenta y seis personas de adentro de Nokia. La causa no es la que imaginás.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s07",
+   "text": "Vamos por partes: de dónde salió Nokia, cómo llegó a la cima, el año en que todo cambió, la caída, y el porqué.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s08",
+   "text": "Capítulo uno. Antes de los celulares, Nokia hacía cosas que nadie se imagina.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s09",
+   "text": "Finlandia, mil ochocientos sesenta y cinco. Un ingeniero llamado Fredrik Idestam abre una fábrica de pasta de madera cerca de la ciudad de Tampere.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s10",
+   "text": "Esa fábrica, a orillas de un río, es el comienzo de Nokia. Ciento sesenta años de historia, y casi ninguno con teléfonos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s11",
+   "text": "En mil ochocientos noventa y ocho, Eduard Polon compra Nokia. Él también era dueño de la Fábrica Finlandesa de Goma.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s12",
+   "text": "Y después se suma una fábrica de cables. Papel, goma y cables: tres empresas con los mismos dueños, que se unen formalmente recién en mil novecientos sesenta y siete.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s13",
+   "text": "Durante décadas, Nokia fabricó botas de goma, neumáticos y cables. El negocio de la goma todavía existe: hoy se llama Nokian Tyres.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s14",
+   "text": "Guardá este dato, porque es la primera pista: Nokia ya había cambiado de negocio varias veces. Sabía reinventarse. ¿Qué le pasó después?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s15",
+   "text": "Capítulo dos. El rey del celular.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s16",
+   "text": "En los años noventa, Nokia apuesta todo a los teléfonos móviles. Y le sale bien. Muy bien.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s17",
+   "text": "En mil novecientos noventa y seis lanza el Nokia nueve mil Communicator: correo electrónico, fax y navegador web. Pesaba casi cuatrocientos gramos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s18",
+   "text": "Su director general de entonces, Jorma Ollila, lo resumió años después así: estábamos unos cinco años adelantados.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s19",
+   "text": "Cinco años adelantados. Retené esa frase, porque la historia la va a dar vuelta por completo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s20",
+   "text": "En el año dos mil sale el famoso Nokia treinta y tres diez. Vendió unos ciento veintiséis millones de unidades.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s21",
+   "text": "Y el Nokia once cien, de dos mil tres, superó los doscientos cincuenta millones. Según el Guinness, es el celular más vendido de la historia.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s22",
+   "text": "En dos mil cinco, Nokia vendió su celular número mil millones. En ese momento hacía más o menos uno de cada tres celulares del mundo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s23",
+   "text": "Uno de cada tres. Si mirabas los bolsillos de tres personas en la calle, en uno había un Nokia.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s24",
+   "text": "En la bolsa, ni hablar: en junio del año dos mil, la acción llegó a sesenta y cinco euros y Nokia valía más de trescientos mil millones.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s25",
+   "text": "Una empresa finlandesa que había empezado con pasta de madera estaba entre las más valiosas de Europa.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s26",
+   "text": "Con semejante ventaja, la pregunta es obvia: ¿qué podía salir mal? Spoiler: casi todo, y en muy poco tiempo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s27",
+   "text": "Capítulo tres. Lo que quedó en el cajón.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s28",
+   "text": "Volvamos al prototipo del principio. Lo contó en dos mil diez un ex gerente de marketing, Ari Hakkarainen, al diario The New York Times.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s29",
+   "text": "Según su relato, el equipo había armado un teléfono con pantalla táctil grande y acceso a internet. Y la dirección lo frenó por caro y riesgoso.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s30",
+   "text": "Otro ex empleado contó que, también en dos mil cuatro, se rechazó el diseño de una tienda de aplicaciones en línea.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s31",
+   "text": "Y el Wall Street Journal agregó en dos mil doce que Nokia llegó a mostrar un teléfono táctil a color más de siete años antes del iPhone.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s32",
+   "text": "Un ex ingeniero lo explicó así al Times: eran los primeros días, y nadie sabía realmente qué potencial tenía la pantalla táctil.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s33",
+   "text": "Ahora pensalo desde adentro. Sos el jefe, vendés más que nadie, y te traen algo caro que no sabés si alguien va a querer. ¿Vos qué hacías?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s34",
+   "text": "Ojo: decir que no a un proyecto no es raro ni tonto. Las empresas descartan ideas todo el tiempo. El problema es lo que vino después.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s35",
+   "text": "Capítulo cuatro. Dos mil siete, el año en que todo cambió.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s36",
+   "text": "San Francisco, nueve de enero de dos mil siete. Steve Jobs sube al escenario de la feria Macworld.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s37",
+   "text": "Y presenta el iPhone: un teléfono casi sin botones, con una pantalla táctil grande e internet de verdad. Sale a la venta en Estados Unidos el veintinueve de junio.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s38",
+   "text": "¿Y Nokia? ¿Entró en pánico?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s39",
+   "text": "Según IEEE Spectrum, un día después del anuncio una presentación interna de Nokia decía: resumen ejecutivo, el iPhone de Apple es un contendiente serio de gama alta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s40",
+   "text": "O sea, lo vieron. No los tomó por sorpresa. Pero lo veían como un competidor de nicho, de celulares caros.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s41",
+   "text": "Y los números les daban la razón. En dos mil siete, casi la mitad de los teléfonos inteligentes del mundo eran Nokia: cuarenta y nueve coma cuatro por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s42",
+   "text": "Contando todos los celulares, Nokia vendió cuatrocientos treinta y cinco millones en ese año. Casi cuatro de cada diez del planeta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s43",
+   "text": "Y su sistema operativo, Symbian, estaba en sesenta y dos de cada cien teléfonos inteligentes. Era el dueño de la cancha.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s44",
+   "text": "Con esos números, ¿quién se iba a asustar por un teléfono que en su primer año casi nadie tenía?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s45",
+   "text": "Pero el iPhone no era el verdadero peligro. El peligro venía de otro lado, y Nokia no lo vio venir a tiempo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s46",
+   "text": "Capítulo cinco. El otro rival.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s47",
+   "text": "Septiembre de dos mil ocho. Se presenta el T-Mobile G1, fabricado por HTC: el primer teléfono con Android. Sale en Estados Unidos en octubre, a ciento setenta y nueve dólares.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s48",
+   "text": "Android hacía algo distinto: cualquier fabricante podía usarlo. No competía un teléfono contra otro. Competía un sistema contra todos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s49",
+   "text": "Ese mismo octubre, Nokia anuncia su respuesta: el cinco mil ochocientos XpressMusic, a doscientos setenta y nueve euros, con pantalla táctil.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s50",
+   "text": "No era su primer táctil, ya había existido el siete mil setecientos diez. Pero sí el primero con la nueva versión de su sistema pensada para los dedos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s51",
+   "text": "Y la cuota empezó a bajar. De cuarenta y nueve coma cuatro por ciento en dos mil siete a cuarenta y tres coma siete en dos mil ocho.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s52",
+   "text": "Seis puntos en un año. Parece poco para un gigante. Pero era el comienzo de una pendiente.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s53",
+   "text": "Mientras tanto, la idea que Nokia había descartado, la tienda de aplicaciones, se volvía el centro de todo. Ya no se elegía un teléfono: se elegía un ecosistema.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s54",
+   "text": "Y ahí está la trampa: estar adelantado cinco años no sirve de nada si no cruzás la puerta cuando se abre.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s55",
+   "text": "Capítulo seis. La plataforma en llamas.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s56",
+   "text": "Septiembre de dos mil diez. Nokia trae a un nuevo director general desde Microsoft: Stephen Elop. Asume el veintiuno de septiembre.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s57",
+   "text": "Unos meses después, en febrero de dos mil once, se filtra un correo interno que escribió para todos los empleados.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s58",
+   "text": "Empieza con una imagen que dio la vuelta al mundo: estamos parados sobre una plataforma en llamas.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s59",
+   "text": "La imagen es la de un trabajador en una plataforma petrolera que se incendia: quedarse es seguro que termina mal, y saltar al agua helada es la única chance.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s60",
+   "text": "Y el memo no se guardaba nada: el primer iPhone salió en dos mil siete, y todavía no tenemos un producto que se acerque a esa experiencia.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s61",
+   "text": "Y sobre Android: llegó hace poco más de dos años, y esta semana nos quitó el liderazgo en volumen de teléfonos inteligentes.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s62",
+   "text": "¿Escuchaste bien? Cuatro años después del iPhone, el propio jefe admitía que no tenían nada a la altura.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s63",
+   "text": "Tres días después de la filtración, el once de febrero, llega el salto: Nokia anuncia una alianza con Microsoft. Windows Phone pasa a ser su sistema principal.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s64",
+   "text": "Fijate la apuesta. Nokia dejaba de lado su propio sistema, Symbian, para subirse a uno que tenía que crecer desde casi cero.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s65",
+   "text": "¿Fue la decisión correcta? Nadie lo sabe con certeza. Lo que sí sabemos es lo que pasó con los números.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s66",
+   "text": "Capítulo siete. La caída.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s67",
+   "text": "Julio de dos mil doce. La empresa que había valido más de trescientos mil millones de euros ahora valía unos cinco mil setecientos millones.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s68",
+   "text": "Según el resumen que hizo la Columbia Journalism Review del Wall Street Journal, Nokia perdió el noventa y ocho por ciento de su valor.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s69",
+   "text": "Para que te des una idea: de cada cien euros que valía la empresa en su mejor momento, quedaban apenas dos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s70",
+   "text": "En dos mil trece, Windows Phone, impulsado casi solo por los Lumia de Nokia, llegaba apenas al tres por ciento de los teléfonos inteligentes.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s71",
+   "text": "Y acá va un dato que casi nadie recuerda: ese mismo año, contando todos los celulares, Nokia seguía siendo el segundo del mundo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s72",
+   "text": "Vendió doscientos cincuenta coma ocho millones de teléfonos, detrás de Samsung. Pero entre los cinco primeros en teléfonos inteligentes, ya no aparecía.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s73",
+   "text": "¿Cómo se termina una historia así? Con una venta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s74",
+   "text": "Tres de septiembre de dos mil trece. Microsoft anuncia que compra el negocio de teléfonos de Nokia y licencia sus patentes.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s75",
+   "text": "Precio: cinco mil cuatrocientos cuarenta millones de euros. Y unos treinta y dos mil empleados pasan a Microsoft.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s76",
+   "text": "La operación se cierra el veinticinco de abril de dos mil catorce. El negocio que había dominado el mundo pasa a ser de Microsoft.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s77",
+   "text": "Y la historia tampoco salió bien para el comprador. En julio de dos mil quince, Microsoft dio por perdidos siete mil seiscientos millones de dólares de esa compra.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s78",
+   "text": "Y anunció siete mil ochocientos despidos, sobre todo en el negocio de teléfonos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s79",
+   "text": "Mirá todo junto. En once años, del prototipo en el cajón a la venta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s80",
+   "text": "Capítulo ocho. Por qué pasó de verdad.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s81",
+   "text": "Ahora sí, la promesa del principio. Dos investigadores, Timo Vuori y Quy Huy, de las escuelas de negocios Aalto e INSEAD, se metieron adentro de Nokia.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s82",
+   "text": "Hicieron setenta y seis entrevistas: altos directivos, gerentes medios, ingenieros y expertos de afuera. Lo publicaron en dos mil dieciséis.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s83",
+   "text": "La explicación fácil sería: los jefes eran torpes, no entendían la tecnología. ¿Eso encontraron?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s84",
+   "text": "No. Lo que encontraron fue otra cosa, mucho más humana: miedo. Miedo repartido por toda la empresa.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s85",
+   "text": "Los altos directivos le tenían miedo a lo de afuera: a los competidores y a los accionistas.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s86",
+   "text": "Y los gerentes del medio le tenían miedo a lo de adentro: a sus jefes y a sus propios compañeros.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s87",
+   "text": "Entonces, cuando algo andaba mal, los gerentes se animaban menos a contarlo hacia arriba. La mala noticia no subía.",
+   "voz": "el_juanchi",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s88",
+   "text": "Y arriba, sin las malas noticias, los directivos se volvían demasiado optimistas sobre su propia tecnología.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s89",
+   "text": "Pensalo como un teléfono descompuesto: cada uno pasa el mensaje un poquito más lindo, y cuando llega arriba, ya no dice nada de lo que pasaba abajo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s90",
+   "text": "Fijate qué potente es esto. Nokia no perdió por falta de ideas: las tenía en el cajón desde dos mil cuatro. ¿Entonces?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s91",
+   "text": "Según este estudio, perdió porque la información no circulaba. Las ideas existían, pero las malas noticias no llegaban a quien tenía que decidir.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s92",
+   "text": "Y es una lección que sirve para cualquier grupo: una empresa, un club, una familia. Si nadie se anima a dar una mala noticia, nadie la arregla.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s93",
+   "text": "Capítulo nueve. ¿Y si hubiera dicho que sí?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s94",
+   "text": "Aviso: lo que sigue es especulación. Nadie puede saber qué habría pasado. Pero podemos pensar con lo que sí sabemos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s95",
+   "text": "Imaginá que en dos mil cuatro la dirección dice que sí al táctil y a la tienda de aplicaciones, con la empresa que más celulares vendía en el mundo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s96",
+   "text": "Escenario uno: llega antes que todos, y el iPhone de dos mil siete encuentra un rival con tres años de ventaja. Puede ser.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s97",
+   "text": "Escenario dos: lanza el teléfono, pero el miedo interno sigue igual, y las malas noticias siguen sin subir. Un buen producto no arregla una mala conversación.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s98",
+   "text": "¿Cuál te parece más probable? Si el estudio tiene razón, el problema no era un solo no en dos mil cuatro, sino muchos silencios durante años.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s99",
+   "text": "Y hay otra posibilidad: que ni siquiera eso alcanzara, porque Android cambió las reglas para todos los fabricantes a la vez.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s100",
+   "text": "Capítulo diez. ¿Y hoy?",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s101",
+   "text": "Acá viene la sorpresa final: Nokia no desapareció. Hizo lo mismo que en mil ochocientos noventa y ocho. Se reinventó.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s102",
+   "text": "Hoy vende sobre todo equipos para redes: las antenas y sistemas que usan las compañías de telefonía, incluido el cinco G.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s103",
+   "text": "Según IEEE Spectrum, está entre los tres mayores proveedores de equipos de cinco G, con clientes en más de ciento veinticinco países.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s104",
+   "text": "En dos mil veinticuatro facturó diecinueve mil doscientos millones de euros.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s105",
+   "text": "¿Y los celulares Nokia que todavía se ven? Desde dos mil dieciséis los hace otra empresa, HMD, que compró el derecho de usar la marca en teléfonos por diez años.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s106",
+   "text": "Así que la historia tiene dos caras. Perdió la guerra de los teléfonos, pero sobrevivió como empresa, cosa que muchos gigantes no lograron.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s107",
+   "text": "Entonces, ¿qué hundió al gigante? No fue no ver el futuro. El futuro lo tenía en un cajón desde dos mil cuatro.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s108",
+   "text": "Lo que faltó fue animarse a escuchar las malas noticias a tiempo. Y eso le puede pasar a cualquiera.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s109",
+   "text": "Ahora te pregunto a vos: ¿alguna vez viste una idea buena quedar en un cajón por miedo? Contámelo en los comentarios.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s110",
+   "text": "Porque a veces el error no es decir que no. Es no volver a preguntar. Como aquel celular táctil de dos mil cuatro, que nunca salió del cajón.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  }
+ ],
+ "done": false
+}

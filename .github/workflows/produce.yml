@@ -68,11 +68,13 @@ jobs:
           python pipeline/build_index.py || true
           git add jobs data media/*/storyboard.json media/*/meta.json || true
           git diff --cached --quiet && exit 0
+          # 11/12: build_index/rescatar dejan cambios fuera de "git add" (docs/, memoria/): se descartan antes del pull para que el rebase no se trabe.
+          git checkout -- . 2>/dev/null || true
           git commit -qm "producción: resultados $(date -u +%FT%TZ)"
           # Otros ciclos (tareas programadas) empujan en paralelo: en conflicto ganan los resultados de esta ejecución
           # y el panel se regenera. Si aun así no se puede, se guarda una copia en el release 'resultados'.
           for i in 1 2 3 4 5; do
-            if git pull -q --rebase -X theirs; then
+            if git pull -q --rebase --autostash -X theirs; then
               python pipeline/build_index.py && git add data/panel.json && (git diff --cached --quiet || git commit -qm "panel")
               if git push -q; then
                 # Pieza pausada por tiempo: la producción sigue sola en una ejecución nueva (con el repo ya actualizado).
