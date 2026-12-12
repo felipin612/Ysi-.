@@ -11,6 +11,9 @@ M0028 · preferencia · publicacion · Ritmo de cortos
 M0029 · conocimiento · publicacion · Límite diario de YouTube en Buffer
    Buffer rechaza el 3.er post de YouTube del día. En días de largo, el corto de las 19:30 va por Windsor upload_video (private + publish_at) y su post de Buffer pasa a borrador.
    fuente: CLAUDE.md 09/12 (S015) · registrada 2026-12-10T18:54
+M0052 · conocimiento · publicacion [HIPÓTESIS] · Buffer create_post acepta video por URL
+   assets: [{video: {url: <raw publicar>, metadata: {thumbnailOffset: 0}}}] funciona sin upload_asset (7 posts creados 12/12).
+   fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)

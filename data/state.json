@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T09:43:48-03:00",
+ "actualizado": "2026-12-12T15:17:40-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,26 +90,26 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "en_espera",
-   "tarea": "S018 YouTube falló por límite de 24 h: va por Windsor el 12/12; L005 hoy 18:00; S019 por Windsor 19:30",
+   "estado": "completado",
+   "tarea": "12/12: L008 (18/12 18:00), S026 (15/12 13:00) y S027 (15/12 19:30) programados; L005, S019, S020 publicados registrados. Pendiente: S025 YouTube por Windsor el 14/12 después de 19:45",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T15:19:43-03:00",
+   "ultima_actividad": "2026-12-12T15:17:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S017 y S018 publicados",
+   "tarea": "12/12: S026 y S027 programados (15/12 13:00 y 21:00); S019 y S020 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T15:19:43-03:00",
+   "ultima_actividad": "2026-12-12T15:17:40-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S017 y S018 publicados",
+   "tarea": "12/12: S026 y S027 programados (15/12 12:30 y 19:30); S019 y S020 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T15:19:43-03:00",
+   "ultima_actividad": "2026-12-12T15:17:40-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,17 +123,17 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 11/12: produce.yml arreglado (guardado con autostash), resultados restaurados, P022 reintento 2 y P023 continúa L008",
+   "tarea": "Vigilancia 12/12 tarde: Actions sin fallas nuevas (últimas runs OK); canales Buffer conectados; sin posts con error",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T15:19:42-03:00",
+   "ultima_actividad": "2026-12-12T15:17:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S027: GATE PASS",
+   "tarea": "12/12: hojas de control y vista móvil de L008, S026, S027 revisadas sin textos cortados; audio aceptado y GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T09:43:48-03:00",
+   "ultima_actividad": "2026-12-12T15:17:40-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

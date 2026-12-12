@@ -31,4 +31,7 @@ M0042 · metodo · youtube · Descripción de YouTube ≤ 5000 bytes
 M0050 · metodo · youtube · Subida por Windsor después de 24 h de la anterior
    S018 se subió por Windsor el 12/12 07:55 ART, apenas pasadas 24 h de la subida de S019 (11/12 07:53), para no sumar una 4.ª subida en la ventana móvil. Video Qp1pZVqwY7c, publish_at 12/12 16:00 ART.
    fuente: ciclo Producción 12/12 · registrada 2026-12-12T08:00
+M0051 · metodo · youtube · ID de video de YouTube desde Buffer
+   get_post de un post enviado trae externalLink (https://www.youtube.com/watch?v=ID o /shorts/ID): sirve para registrar video_id sin esperar a Windsor (su caché de get_data tarda en mostrar videos nuevos; el campo es 'video', no 'video_id').
+   fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
 

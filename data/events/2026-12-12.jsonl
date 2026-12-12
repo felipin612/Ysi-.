@@ -1,2 +1,5 @@
 {"t": "2026-12-12T08:58:08-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P023 listo: L008", "solucion": ""}
 {"t": "2026-12-12T09:43:59-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P024 listo: S026, S027", "solucion": ""}
+{"t": "2026-12-12T15:17:40-03:00", "nivel": "info", "origen": "publicacion", "mensaje": "L008, S026 y S027 programados en Buffer (7 publicaciones) tras revisar hoja_control, vista_movil, GATE PASS y audio aceptado", "solucion": "registrados con posts.py add"}
+{"t": "2026-12-12T15:18:07-03:00", "nivel": "info", "origen": "youtube", "mensaje": "S019 (tráiler de L005): descripción actualizada con el enlace al largo kNeqe7ctR50 vía Windsor; no hay herramienta para comentarios propios", "solucion": "comentario fijado queda como tarea manual opcional"}
+{"t": "2026-12-12T15:18:07-03:00", "nivel": "aviso", "origen": "youtube", "mensaje": "Buffer muestra isAiGenerated=false en los posts de YouTube ya enviados (L005, S020) aunque se programan con true", "solucion": "Revisar en el informe si es solo cómo Buffer guarda el post enviado; los nuevos (S026, S027, L008) quedaron con true"}
