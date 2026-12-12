@@ -2,109 +2,109 @@
  "pieza": "L008",
  "variante_elegida": "doble_compuerta_p30_f2.5",
  "dnsmos_antes": {
-  "SIG": 3.31,
-  "BAK": 4.007,
-  "OVRL": 3.058,
+  "SIG": 3.328,
+  "BAK": 4.013,
+  "OVRL": 3.074,
   "tramos": 68
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.379,
-   "BAK": 4.112,
-   "OVRL": 3.165,
+   "SIG": 3.383,
+   "BAK": 4.117,
+   "OVRL": 3.171,
    "tramos": 68,
-   "soplido_reduccion_db": 2.0
+   "soplido_reduccion_db": 1.9
   },
   "limite_30dB": {
-   "SIG": 3.38,
-   "BAK": 4.097,
-   "OVRL": 3.159,
+   "SIG": 3.384,
+   "BAK": 4.107,
+   "OVRL": 3.168,
    "tramos": 68,
    "soplido_reduccion_db": 1.9
   },
   "doble_pasada": {
    "SIG": 3.394,
-   "BAK": 4.123,
-   "OVRL": 3.183,
+   "BAK": 4.126,
+   "OVRL": 3.185,
    "tramos": 68,
    "soplido_reduccion_db": 2.4
   },
   "df_compuerta_p30_f2.5": {
    "SIG": 3.371,
-   "BAK": 4.121,
-   "OVRL": 3.162,
+   "BAK": 4.124,
+   "OVRL": 3.164,
    "tramos": 68,
-   "soplido_reduccion_db": 4.8
+   "soplido_reduccion_db": 4.7
   },
   "doble_compuerta_p30_f2.5": {
-   "SIG": 3.386,
-   "BAK": 4.132,
+   "SIG": 3.385,
+   "BAK": 4.133,
    "OVRL": 3.18,
    "tramos": 68,
-   "soplido_reduccion_db": 5.1
+   "soplido_reduccion_db": 5.0
   },
   "doble_compuerta_p30_f4.0": {
    "SIG": 3.383,
-   "BAK": 4.132,
-   "OVRL": 3.177,
+   "BAK": 4.134,
+   "OVRL": 3.179,
    "tramos": 68,
-   "soplido_reduccion_db": 5.8
+   "soplido_reduccion_db": 5.7
   }
  },
  "dnsmos_final": {
-  "SIG": 3.383,
+  "SIG": 3.389,
   "BAK": 4.135,
-  "OVRL": 3.179,
+  "OVRL": 3.185,
   "tramos": 68
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -2.8,
-  "despues": -7.9,
-  "reduccion_db": 5.1,
-  "cuadros": 2261
+  "antes": -2.9,
+  "despues": -7.8,
+  "reduccion_db": 4.9,
+  "cuadros": 2281
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 37.9,
-   "300-1000Hz": 43.07,
-   "1000-3000Hz": 33.95,
-   "3000-6000Hz": 23.81,
-   "6000-10000Hz": 12.88,
-   "10000-16000Hz": 1.67
+   "80-300Hz": 37.91,
+   "300-1000Hz": 43.06,
+   "1000-3000Hz": 33.96,
+   "3000-6000Hz": 23.83,
+   "6000-10000Hz": 12.91,
+   "10000-16000Hz": 1.73
   },
   "despues": {
    "80-300Hz": 37.48,
-   "300-1000Hz": 42.58,
-   "1000-3000Hz": 33.4,
-   "3000-6000Hz": 23.2,
-   "6000-10000Hz": 12.11,
-   "10000-16000Hz": -2.66
+   "300-1000Hz": 42.57,
+   "1000-3000Hz": 33.41,
+   "3000-6000Hz": 23.21,
+   "6000-10000Hz": 12.14,
+   "10000-16000Hz": -2.54
   },
   "cambio_db": {
-   "80-300Hz": -0.42,
+   "80-300Hz": -0.43,
    "300-1000Hz": -0.49,
    "1000-3000Hz": -0.55,
-   "3000-6000Hz": -0.61,
+   "3000-6000Hz": -0.62,
    "6000-10000Hz": -0.77,
-   "10000-16000Hz": -4.33
+   "10000-16000Hz": -4.27
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.7,
+  "nivel_relativo_a_voz_db": -23.6,
   "correlacion_con_espectro_de_voz": 0.992
  },
  "whisper": {
-  "palabras_antes": 2120,
-  "palabras_despues": 2115,
-  "diferencia": 0.0172,
-  "antes": "En 2004, Nokia ya tenía un celular táctil con internet, y lo cajonió. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado riesgoso, y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celu",
-  "despues": "En 2004, Nokia ya tenía un celular táctil con internet, y lo cajonió. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado riesgoso, y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celu"
+  "palabras_antes": 2119,
+  "palabras_despues": 2109,
+  "diferencia": 0.0175,
+  "antes": "En 2004, Nokia tenía un celular táctil con internet y lo cajoneó. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado riesgoso. Y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celulare",
+  "despues": "En 2004, Nokia tenía un celular táctil con internet y lo cajoneó. Tres años antes del primer iPhone, unos ingenieros de Nokia le mostraron a sus jefes un prostotipo con pantalla táctil grande y acceso a internet. La respuesta fue no. Era demasiado caro y demasiado ricoso. Y en esos mismos años, otra idea quedó en el cajón, una tienda de aplicaciones. Esa empresa vendía casi 4 de cada 10 celulares "
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -2.0,
+  "original_tp": -2.3,
   "final_lufs": -15.0,
-  "final_tp": -2.1
+  "final_tp": -2.3
  },
  "efectos": {
   "whoosh": 0,
@@ -119,10 +119,10 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 683.626,
-  "duracion_despues": 683.626,
-  "cuadros_antes": 20508,
-  "cuadros_despues": 20508,
+  "duracion_antes": 683.52,
+  "duracion_despues": 683.52,
+  "cuadros_antes": 20505,
+  "cuadros_despues": 20505,
   "aac_kbps_antes": 117,
   "aac_kbps_despues": 108,
   "video_md5_igual": true

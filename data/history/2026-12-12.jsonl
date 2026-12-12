@@ -1,7 +1,12 @@
 {"t": "2026-12-12T07:53:19-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de Producción 12/12: tendencias, L008 gancho, cortos 15/12, Buffer", "5"]}
-{"t": "2026-12-12T07:59:51-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t005 (12/12): El Niño NOAA 10/12 (+2,3 °C, >81 %), mito de la medialuna, sin novedades de plataforma; I063 al banco", "100"]}
-{"t": "2026-12-12T07:59:51-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "12/12: I058 El Niño (S026) e I060 medialunas (S027) para 15/12", "100"]}
-{"t": "2026-12-12T07:59:51-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S026-S027 (12 escenas cada uno, 3 ganchos) y gancho de L008 a 14 palabras (R06)", "100"]}
-{"t": "2026-12-12T07:59:51-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S026 (NOAA CPC 10/12, OMM, PMEL, NWS, Meteored/SMN) y S027 (Smithsonian, Europeana, Wikipedia, Rosario3)", "100"]}
-{"t": "2026-12-12T07:59:52-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas: S026 stickman, S027 noche; miniaturas zoom/alerta y personaje/historia (MINIATURA OK)", "100"]}
-{"t": "2026-12-12T08:00:18-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 12/12: L008 gancho corregido (P023 intento 2), P024 S026-S027 para 15/12, S024-S025 programados, S018 por Windsor, t005", "100"]}
+{"t": "2026-12-12T07:56:44-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L008", "10"]}
+{"t": "2026-12-12T07:58:09-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L008"]}
+{"t": "2026-12-12T08:09:57-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "L008: 9 escenas 3D con Blender (56s)"]}
+{"t": "2026-12-12T08:09:57-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L008 (683s)", "40"]}
+{"t": "2026-12-12T08:35:04-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L008"]}
+{"t": "2026-12-12T08:35:04-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L008", "50"]}
+{"t": "2026-12-12T08:46:01-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L008 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-12T08:55:33-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L008: aplicada"]}
+{"t": "2026-12-12T08:55:38-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L008 (primer cuadro del video)"]}
+{"t": "2026-12-12T08:55:38-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L008", "50"]}
+{"t": "2026-12-12T08:56:59-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L008: GATE PASS"]}

@@ -5,7 +5,7 @@
  "items": [
   {
    "name": "s01",
-   "text": "En dos mil cuatro, Nokia ya tenía un celular táctil con internet. Y lo cajoneó.",
+   "text": "En dos mil cuatro, Nokia tenía un celular táctil con internet. Y lo cajoneó.",
    "voz": "narrador",
    "exaggeration": 0.55
   },
@@ -671,13 +671,13 @@
   {
    "name": "s01",
    "file": "media/L008/voz/s01.wav",
-   "dur": 4.56,
+   "dur": 4.48,
    "voz": "narrador",
    "verificacion": {
     "ok": true,
-    "score": 0.897,
+    "score": 1.0,
     "tomas": 1,
-    "oido": "en dos mil cuatro nokia tenia un celular tactil con internet y lo cajonio"
+    "oido": "en dos mil cuatro nokia tenia un celular tactil con internet y lo cajoneo"
    },
    "palabras": [
     {
@@ -688,72 +688,67 @@
     {
      "w": "dos",
      "t0": 0.226,
-     "t1": 0.465
+     "t1": 0.453
     },
     {
      "w": "mil",
-     "t0": 0.465,
-     "t1": 0.704
+     "t0": 0.453,
+     "t1": 0.679
     },
     {
      "w": "cuatro,",
-     "t0": 0.704,
-     "t1": 0.943
+     "t0": 0.679,
+     "t1": 0.906
     },
     {
      "w": "Nokia",
-     "t0": 0.943,
-     "t1": 1.453
-    },
-    {
-     "w": "ya",
-     "t0": 1.453,
-     "t1": 1.453
+     "t0": 0.906,
+     "t1": 1.434
     },
     {
      "w": "tenía",
-     "t0": 1.453,
-     "t1": 1.962
+     "t0": 1.434,
+     "t1": 1.774
     },
     {
      "w": "un",
-     "t0": 1.962,
-     "t1": 2.075
+     "t0": 1.774,
+     "t1": 1.906
     },
     {
      "w": "celular",
-     "t0": 2.075,
-     "t1": 2.396
+     "t0": 1.906,
+     "t1": 2.208
     },
     {
      "w": "táctil",
-     "t0": 2.396,
-     "t1": 2.83
+     "t0": 2.208,
+     "t1": 2.66
     },
     {
      "w": "con",
-     "t0": 2.83,
-     "t1": 2.981
+     "t0": 2.66,
+     "t1": 2.811
     },
     {
      "w": "internet.",
-     "t0": 2.981,
-     "t1": 3.358
+     "t0": 2.811,
+     "t1": 3.208
     },
     {
      "w": "Y",
-     "t0": 3.358,
-     "t1": 3.925
+     "t0": 3.208,
+     "t1": 3.774
     },
     {
      "w": "lo",
-     "t0": 3.925,
-     "t1": 4.038
+     "t0": 3.774,
+     "t1": 3.887
     },
     {
      "w": "cajoneó.",
-     "t0": 4.038,
-     "t1": 4.453
+     "t0": 3.887,
+     "t1": 4.377
     }
    ]
   },
@@ -13519,6 +13514,6 @@
   "s51",
   "s81"
  ],
- "finished": "2026-12-11T18:32:31+0000",
- "seconds": 225
+ "finished": "2026-12-12T10:58:02+0000",
+ "seconds": 33
 }

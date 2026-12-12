@@ -67,5 +67,74 @@
     "detalle": "alto de letra a 168 px ≈ 12.2 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "L008",
+  "fecha": "2026-12-12T08:55:38-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/L008_mini.jpg",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/L008_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.245,
+   "bordes": 0.098,
+   "alto_letra_168px": 12.2
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "tecnologia",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Nokia tuvo un celular táctil con internet en 2004, tres años antes del iPhone, y lo dejó e'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Lo *cajoneó*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta '2004' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'telefono'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'tecnologia', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.245 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.098 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 12.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]
