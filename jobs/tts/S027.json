@@ -1,0 +1,1025 @@
+{
+ "id": "S027",
+ "formato": "9:16",
+ "out_dir": "media/S027/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La historia más famosa de la medialuna es, casi seguro, un cuento.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Dicen que nació en Viena, en mil seiscientos ochenta y tres.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Un panadero oyó a los otomanos cavar un túnel de noche y dio la alarma.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Y, para festejar, habría horneado un pan con forma de media luna.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "El problema: un poema de mil doscientos veintisiete ya menciona el kipferl en Viena.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Cuatrocientos cincuenta y seis años antes del famoso asedio.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Era uno de los dulces navideños que los panaderos le regalaron al duque Leopoldo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "A París lo llevó August Zang, un austríaco que abrió una panadería vienesa.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "¿Y María Antonieta? Otra leyenda: no hay pruebas de que ella lo trajera.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Y el croissant hojaldrado, con capas de manteca, es del siglo veinte.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "En Argentina, medialunas de manteca fue la receta más buscada del año en Google.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Así que la medialuna que mojás en el café no nació de una guerra.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S027/voz/s01.wav",
+   "dur": 3.59,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "la historia mas famosa de la media luna es casi seguro un cuento"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "historia",
+     "t0": 0.161,
+     "t1": 0.464
+    },
+    {
+     "w": "más",
+     "t0": 0.464,
+     "t1": 0.732
+    },
+    {
+     "w": "famosa",
+     "t0": 0.732,
+     "t1": 1.161
+    },
+    {
+     "w": "de",
+     "t0": 1.161,
+     "t1": 1.25
+    },
+    {
+     "w": "la",
+     "t0": 1.25,
+     "t1": 1.321
+    },
+    {
+     "w": "medialuna",
+     "t0": 1.321,
+     "t1": 1.75
+    },
+    {
+     "w": "es,",
+     "t0": 1.75,
+     "t1": 2.0
+    },
+    {
+     "w": "casi",
+     "t0": 2.214,
+     "t1": 2.321
+    },
+    {
+     "w": "seguro,",
+     "t0": 2.321,
+     "t1": 2.732
+    },
+    {
+     "w": "un",
+     "t0": 3.0,
+     "t1": 3.107
+    },
+    {
+     "w": "cuento.",
+     "t0": 3.107,
+     "t1": 3.482
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S027/voz/s02.wav",
+   "dur": 2.3,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "dicen que nacio en viena en mil seiscientos ochenta y tres"
+   },
+   "palabras": [
+    {
+     "w": "Dicen",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "que",
+     "t0": 0.357,
+     "t1": 0.429
+    },
+    {
+     "w": "nació",
+     "t0": 0.429,
+     "t1": 0.661
+    },
+    {
+     "w": "en",
+     "t0": 0.661,
+     "t1": 0.75
+    },
+    {
+     "w": "Viena,",
+     "t0": 0.75,
+     "t1": 1.179
+    },
+    {
+     "w": "en",
+     "t0": 1.179,
+     "t1": 1.304
+    },
+    {
+     "w": "mil",
+     "t0": 1.304,
+     "t1": 1.482
+    },
+    {
+     "w": "seiscientos",
+     "t0": 1.482,
+     "t1": 1.661
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.661,
+     "t1": 1.839
+    },
+    {
+     "w": "y",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "tres.",
+     "t0": 2.018,
+     "t1": 2.196
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S027/voz/s03.wav",
+   "dur": 3.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un panadero oyo a los otomanos cavar un tunel de noche y dio la alarma"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "panadero",
+     "t0": 0.179,
+     "t1": 0.679
+    },
+    {
+     "w": "oyó",
+     "t0": 0.679,
+     "t1": 1.018
+    },
+    {
+     "w": "a",
+     "t0": 1.018,
+     "t1": 1.107
+    },
+    {
+     "w": "los",
+     "t0": 1.107,
+     "t1": 1.179
+    },
+    {
+     "w": "otomanos",
+     "t0": 1.179,
+     "t1": 1.643
+    },
+    {
+     "w": "cavar",
+     "t0": 1.643,
+     "t1": 1.875
+    },
+    {
+     "w": "un",
+     "t0": 1.875,
+     "t1": 1.982
+    },
+    {
+     "w": "túnel",
+     "t0": 1.982,
+     "t1": 2.25
+    },
+    {
+     "w": "de",
+     "t0": 2.25,
+     "t1": 2.393
+    },
+    {
+     "w": "noche",
+     "t0": 2.393,
+     "t1": 2.625
+    },
+    {
+     "w": "y",
+     "t0": 2.625,
+     "t1": 2.929
+    },
+    {
+     "w": "dio",
+     "t0": 2.929,
+     "t1": 3.071
+    },
+    {
+     "w": "la",
+     "t0": 3.071,
+     "t1": 3.179
+    },
+    {
+     "w": "alarma.",
+     "t0": 3.179,
+     "t1": 3.5
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S027/voz/s04.wav",
+   "dur": 3.64,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y para festejar habria horneado un pan con forma de media luna"
+   },
+   "palabras": [
+    {
+     "w": "Y,",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "para",
+     "t0": 0.161,
+     "t1": 0.482
+    },
+    {
+     "w": "festejar,",
+     "t0": 0.482,
+     "t1": 1.054
+    },
+    {
+     "w": "habría",
+     "t0": 1.054,
+     "t1": 1.696
+    },
+    {
+     "w": "horneado",
+     "t0": 1.696,
+     "t1": 2.125
+    },
+    {
+     "w": "un",
+     "t0": 2.125,
+     "t1": 2.214
+    },
+    {
+     "w": "pan",
+     "t0": 2.214,
+     "t1": 2.464
+    },
+    {
+     "w": "con",
+     "t0": 2.464,
+     "t1": 2.643
+    },
+    {
+     "w": "forma",
+     "t0": 2.643,
+     "t1": 2.911
+    },
+    {
+     "w": "de",
+     "t0": 2.911,
+     "t1": 3.071
+    },
+    {
+     "w": "media",
+     "t0": 3.071,
+     "t1": 3.196
+    },
+    {
+     "w": "luna.",
+     "t0": 3.196,
+     "t1": 3.518
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S027/voz/s05.wav",
+   "dur": 3.87,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.846,
+    "tomas": 4,
+    "oido": "el problema un poema de mil doscientos veintisiete ya menciona el kipferlenbiana"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "problema:",
+     "t0": 0.161,
+     "t1": 0.464
+    },
+    {
+     "w": "un",
+     "t0": 0.839,
+     "t1": 1.054
+    },
+    {
+     "w": "poema",
+     "t0": 1.054,
+     "t1": 1.321
+    },
+    {
+     "w": "de",
+     "t0": 1.321,
+     "t1": 1.429
+    },
+    {
+     "w": "mil",
+     "t0": 1.429,
+     "t1": 1.786
+    },
+    {
+     "w": "doscientos",
+     "t0": 1.786,
+     "t1": 2.143
+    },
+    {
+     "w": "veintisiete",
+     "t0": 2.143,
+     "t1": 2.5
+    },
+    {
+     "w": "ya",
+     "t0": 2.5,
+     "t1": 2.696
+    },
+    {
+     "w": "menciona",
+     "t0": 2.696,
+     "t1": 3.089
+    },
+    {
+     "w": "el",
+     "t0": 3.089,
+     "t1": 3.161
+    },
+    {
+     "w": "kipferl",
+     "t0": 3.161,
+     "t1": 3.363
+    },
+    {
+     "w": "en",
+     "t0": 3.363,
+     "t1": 3.565
+    },
+    {
+     "w": "Viena.",
+     "t0": 3.565,
+     "t1": 3.768
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S027/voz/s06.wav",
+   "dur": 2.21,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "cuatrocientos cincuenta y seis anos antes del famoso acelio"
+   },
+   "palabras": [
+    {
+     "w": "Cuatrocientos",
+     "t0": 0.054,
+     "t1": 0.187
+    },
+    {
+     "w": "cincuenta",
+     "t0": 0.187,
+     "t1": 0.321
+    },
+    {
+     "w": "y",
+     "t0": 0.321,
+     "t1": 0.455
+    },
+    {
+     "w": "seis",
+     "t0": 0.455,
+     "t1": 0.589
+    },
+    {
+     "w": "años",
+     "t0": 0.589,
+     "t1": 0.839
+    },
+    {
+     "w": "antes",
+     "t0": 0.839,
+     "t1": 1.107
+    },
+    {
+     "w": "del",
+     "t0": 1.107,
+     "t1": 1.321
+    },
+    {
+     "w": "famoso",
+     "t0": 1.321,
+     "t1": 1.589
+    },
+    {
+     "w": "asedio.",
+     "t0": 1.589,
+     "t1": 2.089
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S027/voz/s07.wav",
+   "dur": 3.46,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "era uno de los dulces navidenos que los panaderos le regalaron a duque leopoldo"
+   },
+   "palabras": [
+    {
+     "w": "Era",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "uno",
+     "t0": 0.214,
+     "t1": 0.357
+    },
+    {
+     "w": "de",
+     "t0": 0.357,
+     "t1": 0.464
+    },
+    {
+     "w": "los",
+     "t0": 0.464,
+     "t1": 0.554
+    },
+    {
+     "w": "dulces",
+     "t0": 0.554,
+     "t1": 0.875
+    },
+    {
+     "w": "navideños",
+     "t0": 0.875,
+     "t1": 1.321
+    },
+    {
+     "w": "que",
+     "t0": 1.321,
+     "t1": 1.429
+    },
+    {
+     "w": "los",
+     "t0": 1.429,
+     "t1": 1.536
+    },
+    {
+     "w": "panaderos",
+     "t0": 1.536,
+     "t1": 1.982
+    },
+    {
+     "w": "le",
+     "t0": 1.982,
+     "t1": 2.071
+    },
+    {
+     "w": "regalaron",
+     "t0": 2.071,
+     "t1": 2.5
+    },
+    {
+     "w": "al",
+     "t0": 2.5,
+     "t1": 2.554
+    },
+    {
+     "w": "duque",
+     "t0": 2.554,
+     "t1": 2.857
+    },
+    {
+     "w": "Leopoldo.",
+     "t0": 2.857,
+     "t1": 3.357
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S027/voz/s08.wav",
+   "dur": 3.69,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.846,
+    "tomas": 4,
+    "oido": "a paris lo llevo august sank un austriaco que abrio una panaderia bienesa"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "París",
+     "t0": 0.161,
+     "t1": 0.5
+    },
+    {
+     "w": "lo",
+     "t0": 0.5,
+     "t1": 0.696
+    },
+    {
+     "w": "llevó",
+     "t0": 0.696,
+     "t1": 1.0
+    },
+    {
+     "w": "August",
+     "t0": 1.0,
+     "t1": 1.232
+    },
+    {
+     "w": "Zang,",
+     "t0": 1.232,
+     "t1": 1.804
+    },
+    {
+     "w": "un",
+     "t0": 1.804,
+     "t1": 1.929
+    },
+    {
+     "w": "austríaco",
+     "t0": 1.929,
+     "t1": 2.429
+    },
+    {
+     "w": "que",
+     "t0": 2.429,
+     "t1": 2.571
+    },
+    {
+     "w": "abrió",
+     "t0": 2.571,
+     "t1": 2.714
+    },
+    {
+     "w": "una",
+     "t0": 2.714,
+     "t1": 2.804
+    },
+    {
+     "w": "panadería",
+     "t0": 2.804,
+     "t1": 3.232
+    },
+    {
+     "w": "vienesa.",
+     "t0": 3.232,
+     "t1": 3.589
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S027/voz/s09.wav",
+   "dur": 4.0,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "y maria antonieta otra leyenda no hay pruebas de que ella lo trajera y"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "María",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "Antonieta?",
+     "t0": 0.393,
+     "t1": 0.982
+    },
+    {
+     "w": "Otra",
+     "t0": 1.25,
+     "t1": 1.482
+    },
+    {
+     "w": "leyenda:",
+     "t0": 1.482,
+     "t1": 1.893
+    },
+    {
+     "w": "no",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "hay",
+     "t0": 2.018,
+     "t1": 2.089
+    },
+    {
+     "w": "pruebas",
+     "t0": 2.089,
+     "t1": 2.411
+    },
+    {
+     "w": "de",
+     "t0": 2.411,
+     "t1": 2.518
+    },
+    {
+     "w": "que",
+     "t0": 2.518,
+     "t1": 2.607
+    },
+    {
+     "w": "ella",
+     "t0": 2.607,
+     "t1": 2.732
+    },
+    {
+     "w": "lo",
+     "t0": 2.732,
+     "t1": 2.839
+    },
+    {
+     "w": "trajera.",
+     "t0": 2.839,
+     "t1": 3.232
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S027/voz/s10.wav",
+   "dur": 3.22,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.75,
+    "tomas": 4,
+    "oido": "y el cruazanto sardrado con capas de manteca es del siglo xx"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "croissant",
+     "t0": 0.214,
+     "t1": 0.732
+    },
+    {
+     "w": "hojaldrado,",
+     "t0": 0.732,
+     "t1": 1.25
+    },
+    {
+     "w": "con",
+     "t0": 1.25,
+     "t1": 1.5
+    },
+    {
+     "w": "capas",
+     "t0": 1.5,
+     "t1": 1.821
+    },
+    {
+     "w": "de",
+     "t0": 1.821,
+     "t1": 1.893
+    },
+    {
+     "w": "manteca,",
+     "t0": 1.893,
+     "t1": 2.286
+    },
+    {
+     "w": "es",
+     "t0": 2.286,
+     "t1": 2.518
+    },
+    {
+     "w": "del",
+     "t0": 2.518,
+     "t1": 2.625
+    },
+    {
+     "w": "siglo",
+     "t0": 2.625,
+     "t1": 2.804
+    },
+    {
+     "w": "veinte.",
+     "t0": 2.804,
+     "t1": 3.107
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S027/voz/s11.wav",
+   "dur": 3.61,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en argentina medialunas de manteca fue la receta mas buscada del ano en google"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "Argentina,",
+     "t0": 0.161,
+     "t1": 0.589
+    },
+    {
+     "w": "medialunas",
+     "t0": 1.0,
+     "t1": 1.5
+    },
+    {
+     "w": "de",
+     "t0": 1.5,
+     "t1": 1.554
+    },
+    {
+     "w": "manteca",
+     "t0": 1.554,
+     "t1": 1.911
+    },
+    {
+     "w": "fue",
+     "t0": 1.911,
+     "t1": 2.054
+    },
+    {
+     "w": "la",
+     "t0": 2.054,
+     "t1": 2.143
+    },
+    {
+     "w": "receta",
+     "t0": 2.143,
+     "t1": 2.446
+    },
+    {
+     "w": "más",
+     "t0": 2.446,
+     "t1": 2.607
+    },
+    {
+     "w": "buscada",
+     "t0": 2.607,
+     "t1": 2.946
+    },
+    {
+     "w": "del",
+     "t0": 2.946,
+     "t1": 3.089
+    },
+    {
+     "w": "año",
+     "t0": 3.089,
+     "t1": 3.232
+    },
+    {
+     "w": "en",
+     "t0": 3.232,
+     "t1": 3.339
+    },
+    {
+     "w": "Google.",
+     "t0": 3.339,
+     "t1": 3.5
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S027/voz/s12.wav",
+   "dur": 2.9,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.828,
+    "tomas": 4,
+    "oido": "asi que la media luna que mojase en el cafe no nacio de una guerra"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "que",
+     "t0": 0.25,
+     "t1": 0.393
+    },
+    {
+     "w": "la",
+     "t0": 0.393,
+     "t1": 0.464
+    },
+    {
+     "w": "medialuna",
+     "t0": 0.464,
+     "t1": 0.857
+    },
+    {
+     "w": "que",
+     "t0": 0.857,
+     "t1": 1.0
+    },
+    {
+     "w": "mojás",
+     "t0": 1.0,
+     "t1": 1.321
+    },
+    {
+     "w": "en",
+     "t0": 1.321,
+     "t1": 1.393
+    },
+    {
+     "w": "el",
+     "t0": 1.393,
+     "t1": 1.482
+    },
+    {
+     "w": "café",
+     "t0": 1.482,
+     "t1": 1.75
+    },
+    {
+     "w": "no",
+     "t0": 1.75,
+     "t1": 2.089
+    },
+    {
+     "w": "nació",
+     "t0": 2.089,
+     "t1": 2.357
+    },
+    {
+     "w": "de",
+     "t0": 2.357,
+     "t1": 2.464
+    },
+    {
+     "w": "una",
+     "t0": 2.464,
+     "t1": 2.571
+    },
+    {
+     "w": "guerra.",
+     "t0": 2.571,
+     "t1": 2.786
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s05",
+  "s08",
+  "s10",
+  "s12"
+ ],
+ "finished": "2026-12-12T12:39:59+0000",
+ "seconds": 1203
+}

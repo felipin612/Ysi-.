@@ -10,3 +10,25 @@
 {"t": "2026-12-12T08:55:38-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L008 (primer cuadro del video)"]}
 {"t": "2026-12-12T08:55:38-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L008", "50"]}
 {"t": "2026-12-12T08:56:59-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L008: GATE PASS"]}
+{"t": "2026-12-12T09:01:32-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S026", "10"]}
+{"t": "2026-12-12T09:13:33-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S026"]}
+{"t": "2026-12-12T09:14:53-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S026: 2 escenas 3D con Blender (8s)"]}
+{"t": "2026-12-12T09:14:54-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S026 (47s)", "40"]}
+{"t": "2026-12-12T09:17:07-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S026"]}
+{"t": "2026-12-12T09:17:08-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S026", "50"]}
+{"t": "2026-12-12T09:17:30-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S026 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-12T09:18:10-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S026: aplicada"]}
+{"t": "2026-12-12T09:18:14-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S026 (primer cuadro del video)"]}
+{"t": "2026-12-12T09:18:14-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S026", "50"]}
+{"t": "2026-12-12T09:18:22-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S026: GATE PASS"]}
+{"t": "2026-12-12T09:19:16-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S027", "10"]}
+{"t": "2026-12-12T09:40:04-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S027"]}
+{"t": "2026-12-12T09:40:51-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "S027: 1 escenas 3D con Blender (4s)"]}
+{"t": "2026-12-12T09:40:51-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S027 (46s)", "40"]}
+{"t": "2026-12-12T09:42:37-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S027"]}
+{"t": "2026-12-12T09:42:37-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S027", "50"]}
+{"t": "2026-12-12T09:43:00-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S027 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-12T09:43:37-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S027: aplicada"]}
+{"t": "2026-12-12T09:43:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S027 (primer cuadro del video)"]}
+{"t": "2026-12-12T09:43:41-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S027", "50"]}
+{"t": "2026-12-12T09:43:48-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S027: GATE PASS"]}

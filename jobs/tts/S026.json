@@ -1,0 +1,1062 @@
+{
+ "id": "S026",
+ "formato": "9:16",
+ "out_dir": "media/S026/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Este verano manda un fenómeno que lleva el nombre del Niño Jesús.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Fue lo cuarto más buscado del año en Google en Argentina. ¿Qué es?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Es cuando el océano Pacífico, cerca del ecuador, se calienta mucho más de lo normal.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "El nombre se lo dieron pescadores de Perú: el agua tibia llegaba cerca de Navidad.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Y con esa agua tibia, las anchoas y otros peces se volvían escasos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Con medio grado de más ya cuenta como El Niño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "En noviembre, la NOAA midió dos coma tres grados de más.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Y da más de ochenta por ciento de chances de que siga fuerte hasta marzo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "¿Y en Argentina? Más lluvia de lo normal en el noreste, el Litoral y Córdoba.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "En cambio, el noroeste y la cordillera tendrían un verano más caluroso.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Y el Paraná y el Paraguay crecen semanas después, con riesgo hasta el otoño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Por eso esta Navidad, el Niño que más se va a notar es el del Pacífico.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S026/voz/s01.wav",
+   "dur": 2.59,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "este verano manda un fenomeno que lleva el nombre del nino jesus"
+   },
+   "palabras": [
+    {
+     "w": "Este",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "verano",
+     "t0": 0.214,
+     "t1": 0.571
+    },
+    {
+     "w": "manda",
+     "t0": 0.571,
+     "t1": 0.875
+    },
+    {
+     "w": "un",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "fenómeno",
+     "t0": 0.982,
+     "t1": 1.393
+    },
+    {
+     "w": "que",
+     "t0": 1.393,
+     "t1": 1.518
+    },
+    {
+     "w": "lleva",
+     "t0": 1.518,
+     "t1": 1.679
+    },
+    {
+     "w": "el",
+     "t0": 1.679,
+     "t1": 1.768
+    },
+    {
+     "w": "nombre",
+     "t0": 1.768,
+     "t1": 1.946
+    },
+    {
+     "w": "del",
+     "t0": 1.946,
+     "t1": 2.089
+    },
+    {
+     "w": "Niño",
+     "t0": 2.089,
+     "t1": 2.321
+    },
+    {
+     "w": "Jesús.",
+     "t0": 2.321,
+     "t1": 2.482
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S026/voz/s02.wav",
+   "dur": 3.05,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "fue el cuarto mas buscado del ano en google en argentina que es"
+   },
+   "palabras": [
+    {
+     "w": "Fue",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "lo",
+     "t0": 0.214,
+     "t1": 0.25
+    },
+    {
+     "w": "cuarto",
+     "t0": 0.25,
+     "t1": 0.411
+    },
+    {
+     "w": "más",
+     "t0": 0.411,
+     "t1": 0.75
+    },
+    {
+     "w": "buscado",
+     "t0": 0.75,
+     "t1": 1.179
+    },
+    {
+     "w": "del",
+     "t0": 1.179,
+     "t1": 1.357
+    },
+    {
+     "w": "año",
+     "t0": 1.357,
+     "t1": 1.518
+    },
+    {
+     "w": "en",
+     "t0": 1.518,
+     "t1": 1.643
+    },
+    {
+     "w": "Google",
+     "t0": 1.643,
+     "t1": 1.804
+    },
+    {
+     "w": "en",
+     "t0": 1.804,
+     "t1": 2.0
+    },
+    {
+     "w": "Argentina.",
+     "t0": 2.0,
+     "t1": 2.393
+    },
+    {
+     "w": "¿Qué",
+     "t0": 2.696,
+     "t1": 2.768
+    },
+    {
+     "w": "es?",
+     "t0": 2.768,
+     "t1": 2.946
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S026/voz/s03.wav",
+   "dur": 4.18,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es cuando el oceano pacifico cerca del ecuador se calienta mucho mas de lo normal"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "cuando",
+     "t0": 0.196,
+     "t1": 0.375
+    },
+    {
+     "w": "el",
+     "t0": 0.375,
+     "t1": 0.554
+    },
+    {
+     "w": "océano",
+     "t0": 0.554,
+     "t1": 0.839
+    },
+    {
+     "w": "Pacífico,",
+     "t0": 0.839,
+     "t1": 1.464
+    },
+    {
+     "w": "cerca",
+     "t0": 1.464,
+     "t1": 1.786
+    },
+    {
+     "w": "del",
+     "t0": 1.786,
+     "t1": 2.036
+    },
+    {
+     "w": "ecuador,",
+     "t0": 2.036,
+     "t1": 2.411
+    },
+    {
+     "w": "se",
+     "t0": 2.411,
+     "t1": 2.679
+    },
+    {
+     "w": "calienta",
+     "t0": 2.679,
+     "t1": 3.089
+    },
+    {
+     "w": "mucho",
+     "t0": 3.089,
+     "t1": 3.286
+    },
+    {
+     "w": "más",
+     "t0": 3.286,
+     "t1": 3.536
+    },
+    {
+     "w": "de",
+     "t0": 3.536,
+     "t1": 3.714
+    },
+    {
+     "w": "lo",
+     "t0": 3.714,
+     "t1": 3.786
+    },
+    {
+     "w": "normal.",
+     "t0": 3.786,
+     "t1": 4.071
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S026/voz/s04.wav",
+   "dur": 4.08,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el nombre se lo dieron pescadores de peru el agua tibia llegaba cerca de navidad"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "nombre",
+     "t0": 0.196,
+     "t1": 0.446
+    },
+    {
+     "w": "se",
+     "t0": 0.446,
+     "t1": 0.607
+    },
+    {
+     "w": "lo",
+     "t0": 0.607,
+     "t1": 0.714
+    },
+    {
+     "w": "dieron",
+     "t0": 0.714,
+     "t1": 0.929
+    },
+    {
+     "w": "pescadores",
+     "t0": 0.929,
+     "t1": 1.393
+    },
+    {
+     "w": "de",
+     "t0": 1.393,
+     "t1": 1.554
+    },
+    {
+     "w": "Perú:",
+     "t0": 1.554,
+     "t1": 1.839
+    },
+    {
+     "w": "el",
+     "t0": 2.036,
+     "t1": 2.268
+    },
+    {
+     "w": "agua",
+     "t0": 2.268,
+     "t1": 2.429
+    },
+    {
+     "w": "tibia",
+     "t0": 2.429,
+     "t1": 2.839
+    },
+    {
+     "w": "llegaba",
+     "t0": 2.839,
+     "t1": 3.179
+    },
+    {
+     "w": "cerca",
+     "t0": 3.179,
+     "t1": 3.429
+    },
+    {
+     "w": "de",
+     "t0": 3.429,
+     "t1": 3.643
+    },
+    {
+     "w": "Navidad.",
+     "t0": 3.643,
+     "t1": 3.964
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S026/voz/s05.wav",
+   "dur": 3.22,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y con esa agua tibia las anchoas y otros peces se volvian escasos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "con",
+     "t0": 0.143,
+     "t1": 0.286
+    },
+    {
+     "w": "esa",
+     "t0": 0.286,
+     "t1": 0.429
+    },
+    {
+     "w": "agua",
+     "t0": 0.429,
+     "t1": 0.571
+    },
+    {
+     "w": "tibia,",
+     "t0": 0.571,
+     "t1": 0.946
+    },
+    {
+     "w": "las",
+     "t0": 1.125,
+     "t1": 1.214
+    },
+    {
+     "w": "anchoas",
+     "t0": 1.214,
+     "t1": 1.607
+    },
+    {
+     "w": "y",
+     "t0": 1.607,
+     "t1": 1.661
+    },
+    {
+     "w": "otros",
+     "t0": 1.661,
+     "t1": 1.786
+    },
+    {
+     "w": "peces",
+     "t0": 1.786,
+     "t1": 2.179
+    },
+    {
+     "w": "se",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "volvían",
+     "t0": 2.393,
+     "t1": 2.661
+    },
+    {
+     "w": "escasos.",
+     "t0": 2.661,
+     "t1": 3.107
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S026/voz/s06.wav",
+   "dur": 2.2,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con medio grado de mas ya cuenta como el nino"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "medio",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "grado",
+     "t0": 0.393,
+     "t1": 0.714
+    },
+    {
+     "w": "de",
+     "t0": 0.714,
+     "t1": 0.821
+    },
+    {
+     "w": "más",
+     "t0": 0.821,
+     "t1": 1.071
+    },
+    {
+     "w": "ya",
+     "t0": 1.268,
+     "t1": 1.393
+    },
+    {
+     "w": "cuenta",
+     "t0": 1.393,
+     "t1": 1.589
+    },
+    {
+     "w": "como",
+     "t0": 1.589,
+     "t1": 1.804
+    },
+    {
+     "w": "El",
+     "t0": 1.804,
+     "t1": 1.893
+    },
+    {
+     "w": "Niño.",
+     "t0": 1.893,
+     "t1": 2.089
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S026/voz/s07.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 4,
+    "oido": "en noviembre la noa midio dos tres grados de mas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "noviembre,",
+     "t0": 0.107,
+     "t1": 0.643
+    },
+    {
+     "w": "la",
+     "t0": 0.643,
+     "t1": 0.875
+    },
+    {
+     "w": "NOAA",
+     "t0": 0.875,
+     "t1": 1.161
+    },
+    {
+     "w": "midió",
+     "t0": 1.161,
+     "t1": 1.5
+    },
+    {
+     "w": "dos",
+     "t0": 1.5,
+     "t1": 1.839
+    },
+    {
+     "w": "coma",
+     "t0": 1.839,
+     "t1": 1.839
+    },
+    {
+     "w": "tres",
+     "t0": 1.839,
+     "t1": 2.321
+    },
+    {
+     "w": "grados",
+     "t0": 2.321,
+     "t1": 2.661
+    },
+    {
+     "w": "de",
+     "t0": 2.661,
+     "t1": 2.732
+    },
+    {
+     "w": "más.",
+     "t0": 2.732,
+     "t1": 2.875
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S026/voz/s08.wav",
+   "dur": 3.34,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y da mas de ochenta por ciento de chances de que siga fuerte hasta marzo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "da",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "más",
+     "t0": 0.286,
+     "t1": 0.446
+    },
+    {
+     "w": "de",
+     "t0": 0.446,
+     "t1": 0.607
+    },
+    {
+     "w": "ochenta",
+     "t0": 0.607,
+     "t1": 0.929
+    },
+    {
+     "w": "por",
+     "t0": 0.929,
+     "t1": 1.107
+    },
+    {
+     "w": "ciento",
+     "t0": 1.107,
+     "t1": 1.286
+    },
+    {
+     "w": "de",
+     "t0": 1.286,
+     "t1": 1.589
+    },
+    {
+     "w": "chances",
+     "t0": 1.589,
+     "t1": 1.839
+    },
+    {
+     "w": "de",
+     "t0": 1.839,
+     "t1": 2.054
+    },
+    {
+     "w": "que",
+     "t0": 2.054,
+     "t1": 2.143
+    },
+    {
+     "w": "siga",
+     "t0": 2.143,
+     "t1": 2.429
+    },
+    {
+     "w": "fuerte",
+     "t0": 2.429,
+     "t1": 2.661
+    },
+    {
+     "w": "hasta",
+     "t0": 2.661,
+     "t1": 2.839
+    },
+    {
+     "w": "marzo.",
+     "t0": 2.839,
+     "t1": 3.214
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S026/voz/s09.wav",
+   "dur": 3.96,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "y en argentina mas lluvia de lo normal en el noreste en litoral y cordoba"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "en",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "Argentina?",
+     "t0": 0.214,
+     "t1": 0.643
+    },
+    {
+     "w": "Más",
+     "t0": 0.643,
+     "t1": 1.268
+    },
+    {
+     "w": "lluvia",
+     "t0": 1.268,
+     "t1": 1.661
+    },
+    {
+     "w": "de",
+     "t0": 1.661,
+     "t1": 1.732
+    },
+    {
+     "w": "lo",
+     "t0": 1.732,
+     "t1": 1.839
+    },
+    {
+     "w": "normal",
+     "t0": 1.839,
+     "t1": 2.143
+    },
+    {
+     "w": "en",
+     "t0": 2.143,
+     "t1": 2.286
+    },
+    {
+     "w": "el",
+     "t0": 2.286,
+     "t1": 2.375
+    },
+    {
+     "w": "noreste,",
+     "t0": 2.375,
+     "t1": 2.768
+    },
+    {
+     "w": "el",
+     "t0": 2.768,
+     "t1": 3.018
+    },
+    {
+     "w": "Litoral",
+     "t0": 3.018,
+     "t1": 3.411
+    },
+    {
+     "w": "y",
+     "t0": 3.411,
+     "t1": 3.482
+    },
+    {
+     "w": "Córdoba.",
+     "t0": 3.482,
+     "t1": 3.839
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S026/voz/s10.wav",
+   "dur": 3.85,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en cambio el noroeste y la cordillera tendrian un verano mas caluroso"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "cambio,",
+     "t0": 0.125,
+     "t1": 0.446
+    },
+    {
+     "w": "el",
+     "t0": 0.786,
+     "t1": 0.857
+    },
+    {
+     "w": "noroeste",
+     "t0": 0.857,
+     "t1": 1.339
+    },
+    {
+     "w": "y",
+     "t0": 1.339,
+     "t1": 1.446
+    },
+    {
+     "w": "la",
+     "t0": 1.446,
+     "t1": 1.536
+    },
+    {
+     "w": "cordillera",
+     "t0": 1.536,
+     "t1": 2.018
+    },
+    {
+     "w": "tendrían",
+     "t0": 2.018,
+     "t1": 2.5
+    },
+    {
+     "w": "un",
+     "t0": 2.5,
+     "t1": 2.607
+    },
+    {
+     "w": "verano",
+     "t0": 2.607,
+     "t1": 2.893
+    },
+    {
+     "w": "más",
+     "t0": 2.893,
+     "t1": 3.179
+    },
+    {
+     "w": "caluroso.",
+     "t0": 3.179,
+     "t1": 3.732
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S026/voz/s11.wav",
+   "dur": 4.09,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el parana y el paraguay crecen semanas despues con riesgo hasta el otono"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "el",
+     "t0": 0.179,
+     "t1": 0.268
+    },
+    {
+     "w": "Paraná",
+     "t0": 0.268,
+     "t1": 0.696
+    },
+    {
+     "w": "y",
+     "t0": 0.696,
+     "t1": 0.911
+    },
+    {
+     "w": "el",
+     "t0": 0.911,
+     "t1": 1.018
+    },
+    {
+     "w": "Paraguay",
+     "t0": 1.018,
+     "t1": 1.429
+    },
+    {
+     "w": "crecen",
+     "t0": 1.429,
+     "t1": 1.821
+    },
+    {
+     "w": "semanas",
+     "t0": 1.821,
+     "t1": 2.125
+    },
+    {
+     "w": "después,",
+     "t0": 2.125,
+     "t1": 2.482
+    },
+    {
+     "w": "con",
+     "t0": 2.857,
+     "t1": 3.107
+    },
+    {
+     "w": "riesgo",
+     "t0": 3.107,
+     "t1": 3.446
+    },
+    {
+     "w": "hasta",
+     "t0": 3.446,
+     "t1": 3.607
+    },
+    {
+     "w": "el",
+     "t0": 3.607,
+     "t1": 3.714
+    },
+    {
+     "w": "otoño.",
+     "t0": 3.714,
+     "t1": 3.982
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S026/voz/s12.wav",
+   "dur": 3.34,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso esta navidad el nino que mas se va a notar es el del pacifico"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "eso",
+     "t0": 0.107,
+     "t1": 0.232
+    },
+    {
+     "w": "esta",
+     "t0": 0.232,
+     "t1": 0.375
+    },
+    {
+     "w": "Navidad,",
+     "t0": 0.375,
+     "t1": 0.786
+    },
+    {
+     "w": "el",
+     "t0": 1.071,
+     "t1": 1.161
+    },
+    {
+     "w": "Niño",
+     "t0": 1.161,
+     "t1": 1.339
+    },
+    {
+     "w": "que",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "más",
+     "t0": 1.5,
+     "t1": 1.661
+    },
+    {
+     "w": "se",
+     "t0": 1.661,
+     "t1": 1.75
+    },
+    {
+     "w": "va",
+     "t0": 1.75,
+     "t1": 1.839
+    },
+    {
+     "w": "a",
+     "t0": 1.839,
+     "t1": 1.875
+    },
+    {
+     "w": "notar",
+     "t0": 1.875,
+     "t1": 2.196
+    },
+    {
+     "w": "es",
+     "t0": 2.196,
+     "t1": 2.375
+    },
+    {
+     "w": "el",
+     "t0": 2.375,
+     "t1": 2.482
+    },
+    {
+     "w": "del",
+     "t0": 2.482,
+     "t1": 2.589
+    },
+    {
+     "w": "Pacífico.",
+     "t0": 2.589,
+     "t1": 3.232
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s07"
+ ],
+ "finished": "2026-12-12T12:13:28+0000",
+ "seconds": 660
+}

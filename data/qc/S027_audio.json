@@ -1,0 +1,132 @@
+{
+ "pieza": "S027",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.293,
+  "BAK": 3.956,
+  "OVRL": 3.019,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.394,
+   "BAK": 4.094,
+   "OVRL": 3.171,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.395,
+   "BAK": 4.092,
+   "OVRL": 3.172,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.417,
+   "BAK": 4.122,
+   "OVRL": 3.202,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.406,
+   "BAK": 4.117,
+   "OVRL": 3.193,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.428,
+   "BAK": 4.139,
+   "OVRL": 3.221,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.424,
+   "BAK": 4.142,
+   "OVRL": 3.219,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.427,
+  "BAK": 4.141,
+  "OVRL": 3.222,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.5,
+  "despues": -7.9,
+  "reduccion_db": 4.4,
+  "cuadros": 103
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.72,
+   "300-1000Hz": 43.13,
+   "1000-3000Hz": 34.63,
+   "3000-6000Hz": 24.35,
+   "6000-10000Hz": 13.83,
+   "10000-16000Hz": 2.17
+  },
+  "despues": {
+   "80-300Hz": 37.3,
+   "300-1000Hz": 42.64,
+   "1000-3000Hz": 34.13,
+   "3000-6000Hz": 23.8,
+   "6000-10000Hz": 12.99,
+   "10000-16000Hz": -2.5
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.5,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -0.84,
+   "10000-16000Hz": -4.67
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.9,
+  "correlacion_con_espectro_de_voz": 0.989
+ },
+ "whisper": {
+  "palabras_antes": 149,
+  "palabras_despues": 149,
+  "diferencia": 0.0,
+  "antes": "La historia más famosa de la media luna es, casi seguro, un cuento. Dicen que nació en Viena en 1683. Un panadero oyó a los otomanos cavar un túnel de noche y dio la alarma. Y, para festejar, habría horneado un pan con forma de media luna. El problema. Un poema de 1227 ya menciona el Kipferl en Viena. Un cuente y seis años antes del famoso acelio. Era uno de los dulces navideños que los panaderos ",
+  "despues": "La historia más famosa de la media luna es, casi seguro, un cuento. Dicen que nació en Viena en 1683. Un panadero oyó a los otomanos cavar un túnel de noche y dio la alarma. Y, para festejar, habría horneado un pan con forma de media luna. El problema. Un poema de 1227 ya menciona el Kipferl en Viena. Un cuente y seis años antes del famoso acelio. Era uno de los dulces navideños que los panaderos "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.1,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.293,
+  "duracion_despues": 46.293,
+  "cuadros_antes": 1388,
+  "cuadros_despues": 1388,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 166,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

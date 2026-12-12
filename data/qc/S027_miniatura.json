@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S027",
+  "fecha": "2026-12-12T09:43:40-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S027_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S027_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.212,
+   "bordes": 0.064,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "personaje",
+   "paleta": "historia",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La historia de que la medialuna nació en Viena en 1683 es un mito: ya existía en 1227'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Es un *mito*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['mito']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "personaje (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "personaje con pose 'sorpresa'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('personaje', 'historia', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.212 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.064 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

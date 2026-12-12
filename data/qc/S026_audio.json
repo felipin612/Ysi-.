@@ -1,0 +1,132 @@
+{
+ "pieza": "S026",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.241,
+  "BAK": 4.039,
+  "OVRL": 3.016,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.339,
+   "BAK": 4.133,
+   "OVRL": 3.135,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.344,
+   "BAK": 4.125,
+   "OVRL": 3.135,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.357,
+   "BAK": 4.145,
+   "OVRL": 3.155,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.326,
+   "BAK": 4.141,
+   "OVRL": 3.129,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.347,
+   "BAK": 4.152,
+   "OVRL": 3.15,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.344,
+   "BAK": 4.153,
+   "OVRL": 3.149,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.7
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.351,
+  "BAK": 4.154,
+  "OVRL": 3.155,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.1,
+  "despues": -7.3,
+  "reduccion_db": 4.2,
+  "cuadros": 122
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.47,
+   "300-1000Hz": 43.22,
+   "1000-3000Hz": 34.34,
+   "3000-6000Hz": 24.22,
+   "6000-10000Hz": 13.17,
+   "10000-16000Hz": 2.03
+  },
+  "despues": {
+   "80-300Hz": 37.02,
+   "300-1000Hz": 42.73,
+   "1000-3000Hz": 33.84,
+   "3000-6000Hz": 23.63,
+   "6000-10000Hz": 12.24,
+   "10000-16000Hz": -2.48
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.5,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -0.93,
+   "10000-16000Hz": -4.51
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.988
+ },
+ "whisper": {
+  "palabras_antes": 158,
+  "palabras_despues": 159,
+  "diferencia": 0.0095,
+  "antes": "Este verano manda un fenómeno que lleva el nombre del niño Jesús. Fue lo cuarto más buscado del año en Google, en Argentina. ¿Qué es? Es cuando el océano pacífico, cerca del ecuador, se calienta mucho más de lo normal. El nombre se lo dieron pescadores de Perú. El agua tibia llegaba cerca de Navidad. Y con esa agua tibia, la sancho hacia otros peces, se volvían escasos. Con medio grado de más, ya ",
+  "despues": "Este verano manda a un fenómeno que lleva el nombre del niño Jesús. Fue el cuarto más buscado del año en Google, en Argentina. ¿Qué es? Es cuando el Océano Pacífico, cerca del Ecuador, se calienta mucho más de lo normal. El nombre se lo dieron pescadores de Perú. El agua tibia llegaba cerca de Navidad. Y con esa agua tibia, la sancho hacia otros peces, se volvían escasos. Con medio grado de más, y"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.0,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 47.253,
+  "duracion_despues": 47.253,
+  "cuadros_antes": 1417,
+  "cuadros_despues": 1417,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 167,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

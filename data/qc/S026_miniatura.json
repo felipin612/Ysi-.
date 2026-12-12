@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S026",
+  "fecha": "2026-12-12T09:18:14-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S026_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S026_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.229,
+   "bordes": 0.085,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "alerta",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El Niño llegó: el Pacífico está 2,3 °C más caliente y este verano se nota en Argentina'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Llegó *El Niño*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['nino']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'termometro'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'alerta', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.229 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.085 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]
