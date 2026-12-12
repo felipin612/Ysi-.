@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-11T09:20:00-03:00",
+ "actualizado": "2026-12-12T08:20:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -424,7 +424,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "Ushuaia sin noche en el solsticio (I055, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P022 (11/12).",
+   "nota": "Ushuaia sin noche en el solsticio (I055, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). | 12/12 07:55: hoja de control revisada; Buffer YT 12:30 (6b1d27ef…), IG 12:30, TT 13:00.",
    "pedido": "P022"
   },
   {
@@ -447,32 +447,34 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "la centolla desciende de un cangrejo ermitaño (I059, cat. A, flat), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). Día de largo: YouTube por Windsor (upload_video, publish_at 19:30), IG y TikTok por Buffer.",
+   "nota": "la centolla desciende de un cangrejo ermitaño (I059, cat. A, flat), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). Día de largo: YouTube por Windsor (upload_video, publish_at 19:30), IG y TikTok por Buffer. | 12/12 07:55: hoja de control revisada; Buffer IG 19:30, TT 21:00. Día de largo: YouTube por Windsor (upload_video privado + publish_at ~20:00) en el ciclo de las 19:30 del 14/12, DESPUÉS de las 19:45.",
    "pedido": "P022"
   },
   {
    "fecha": "2026-12-15",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S026",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+   "nota": "¿Qué es El Niño? (I058, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P024 (12/12). Día siguiente a largo (L006): YouTube a las 13:00 si el conteo de 24 h lo pide.",
+   "pedido": "P024"
   },
   {
    "fecha": "2026-12-15",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S027",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+   "nota": "la medialuna no nació en Viena en 1683 (I060, cat. E, noche), serie datos, sin remisión al largo (R15). Pedido P024 (12/12).",
+   "pedido": "P024"
   },
   {
    "fecha": "2026-12-16",

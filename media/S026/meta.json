@@ -1,0 +1,38 @@
+{
+ "id": "S026",
+ "idea": "I058",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Qué es El Niño y por qué este verano te importa?",
+ "descripcion": "El Niño es un calentamiento inusual del océano Pacífico ecuatorial. El nombre se lo pusieron pescadores de la costa de Sudamérica (Perú): el agua tibia llegaba cerca de Navidad, como el Niño Jesús, y con ella escaseaban las anchoas y otros peces. Con unos +0,5 °C de más en la zona clave del Pacífico ya cuenta como El Niño. En noviembre de 2026, la NOAA midió +2,3 °C en la región Niño 3.4 y, en su informe del 10 de diciembre, da más de 81 % de chances de un Niño fuerte o muy fuerte hasta marzo de 2027; la OMM da casi 100 % de que siga en diciembre-febrero. En Argentina, según los pronósticos del SMN que resume Meteored, diciembre viene con más lluvia de lo normal en el NEA, el Litoral, Santiago del Estero y Córdoba, y más calor en el noroeste y la cordillera; los ríos Paraná y Paraguay responden semanas después. Fue el 4.º término más buscado en Google Argentina en 2026.\n\nFuentes:\n- NOAA CPC, ENSO Diagnostic Discussion (10/12/2026). https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml\n- OMM, ENSO Update noviembre 2026. https://wmo.int/sites/default/files/2026-12/Factsheet-ENSO-Update-November-2026_en.pdf\n- NOAA PMEL, What is El Niño? https://pmel.noaa.gov/elnino/node/2\n- NWS Fort Worth, El Niño basics. https://www.weather.gov/fwd/basics\n- Fox Weather (03/12/2026), Why El Niño is connected to Christmas. https://www.foxweather.com/weather-news/why-how-el-nino-connected-christmas\n- Meteored Argentina (10/12/2026), El Niño alcanza su pico. https://www.meteored.com.ar/noticias/prediccion/el-nino-alcanza-su-pico-esto-pasara-con-las-lluvias-y-el-calor-en-el-verano-argentino.html\n- Rosario3 (09/12/2026), Lo más buscado en Google en 2026. https://www.rosario3.com/tecnologia/que-fue-lo-mas-buscado-por-los-argentinos-en-google-durante-el-2026-20261209-0021.html\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #elniño #clima #argentina #datoscuriosos",
+ "etiquetas": [
+  "El Niño",
+  "qué es El Niño",
+  "El Niño 2026",
+  "clima",
+  "verano",
+  "Argentina",
+  "lluvias",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🌊 El Niño lleva el nombre del Niño Jesús y este verano llega con +2,3 °C en el Pacífico. ¿Qué es y qué le hace a Argentina? #elniño #clima #argentina #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "El Niño llegó: el Pacífico está 2,3 °C más caliente y este verano se nota en Argentina",
+  "texto": "Llegó *El Niño*",
+  "composicion": "zoom",
+  "protagonista": "termometro",
+  "paleta": "alerta",
+  "lado": "izquierda",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Este verano manda un fenómeno que lleva el nombre del Niño Jesús.",
+  "alternativas": [
+   "El Pacífico está dos grados más caliente, y lo vas a sentir acá.",
+   "Lo cuarto más buscado del año en Argentina no es una persona."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

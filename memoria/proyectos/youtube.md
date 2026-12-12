@@ -28,4 +28,7 @@ M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta s
 M0042 · metodo · youtube · Descripción de YouTube ≤ 5000 bytes
    Las descripciones de largos con 25+ fuentes pasan los 5000 bytes (límite de YouTube/Windsor). Fuentes con nombre corto + URL; sin lista de capítulos sin tiempos. Medir len(desc.encode()).
    fuente: ciclo Producción 11/12 · registrada 2026-12-11T08:09
+M0050 · metodo · youtube · Subida por Windsor después de 24 h de la anterior
+   S018 se subió por Windsor el 12/12 07:55 ART, apenas pasadas 24 h de la subida de S019 (11/12 07:53), para no sumar una 4.ª subida en la ventana móvil. Video Qp1pZVqwY7c, publish_at 12/12 16:00 ART.
+   fuente: ciclo Producción 12/12 · registrada 2026-12-12T08:00
 

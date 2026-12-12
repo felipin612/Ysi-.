@@ -1,0 +1,169 @@
+{
+ "id": "S027",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "antiguo",
+ "categoria": "E",
+ "idea": "I060",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-12",
+  "notas": "Fuentes abiertas el 12/12: Smithsonian Magazine (Amanda Fiegl, 30/04/2015): kipfel mencionado en un poema como dulce navideño que los panaderos de Viena regalaron al duque Leopoldo en 1227; la historia del panadero de 1683 que oyó el túnel es 'popular lore'; August Zang abrió la primera panadería vienesa de París en 1838 (92 rue Richelieu); sin pruebas de María Antonieta; no hay menciones del croissant en Francia antes de ~1850. Europeana (A. Murphy, 30/11/2024): kipferl desde el siglo XIII; la de 1683 'simply a good story'; Zang a fines de los 1830; sin evidencia para María Antonieta. Wikipedia (Croissant): Zang 1838 o 1839; el croissant moderno de masa laminada con levadura es de principios del siglo XX. Rosario3 (09/12/2026): medialunas de manteca, receta n.º 1 de Google Argentina 2026. 456 años = 1683 - 1227 (cálculo propio). No se afirma que el pan festejara la media luna otomana como hecho."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Es un *mito*",
+   "etiqueta": "MEDIALUNA",
+   "pose": "sorpresa",
+   "objeto": "pan",
+   "iconos": [
+    "pan",
+    "luna"
+   ],
+   "escenario": "antiguo",
+   "fondo3d": "reloj",
+   "narracion": "La historia más famosa de la medialuna es, casi seguro, un cuento."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué *cuento*?",
+   "pose": "piensa",
+   "iconos": [
+    "pan",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Dicen que nació en Viena, en mil seiscientos ochenta y tres."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Viena, *1683*",
+   "iconos": [
+    "castillo"
+   ],
+   "escenario": "antiguo",
+   "stickers": [
+    {
+     "n": "castillo",
+     "en": "túnel"
+    }
+   ],
+   "narracion": "Un panadero oyó a los otomanos cavar un túnel de noche y dio la alarma."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pan con forma",
+    "de *media luna*"
+   ],
+   "pose": "feliz",
+   "objeto": "pan",
+   "escenario": "antiguo",
+   "narracion": "Y, para festejar, habría horneado un pan con forma de media luna."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pero en *1227*…",
+    "ya existía"
+   ],
+   "pose": "señala",
+   "objeto": "pergamino",
+   "escenario": "antiguo",
+   "fuente": "Smithsonian (2015)",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "poema"
+    }
+   ],
+   "narracion": "El problema: un poema de mil doscientos veintisiete ya menciona el kipferl en Viena."
+  },
+  {
+   "tipo": "numero",
+   "valor": 456,
+   "sufijo": " años",
+   "etiqueta": "antes del asedio de Viena (1227 → 1683, cálculo propio)",
+   "fuente": "Smithsonian (2015)",
+   "iconos": [
+    "reloj_arena"
+   ],
+   "narracion": "Cuatrocientos cincuenta y seis años antes del famoso asedio."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un dulce de *Navidad*",
+    "para el duque Leopoldo"
+   ],
+   "pose": "sostiene",
+   "objeto": "regalo",
+   "escenario": "interior",
+   "fuente": "Smithsonian (2015)",
+   "narracion": "Era uno de los dulces navideños que los panaderos le regalaron al duque Leopoldo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*París*, 1838",
+    "panadería vienesa"
+   ],
+   "pose": "camina",
+   "objeto": "pan",
+   "escenario": "ciudad",
+   "fuente": "Smithsonian · Wikipedia",
+   "stickers": [
+    {
+     "n": "cafe",
+     "en": "panadería"
+    }
+   ],
+   "narracion": "A París lo llevó August Zang, un austríaco que abrió una panadería vienesa."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿María *Antonieta*?",
+    "sin pruebas"
+   ],
+   "pose": "piensa",
+   "objeto": "corona",
+   "escenario": "interior",
+   "fuente": "Smithsonian · Europeana",
+   "narracion": "¿Y María Antonieta? Otra leyenda: no hay pruebas de que ella lo trajera."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El hojaldre:",
+    "siglo *XX*"
+   ],
+   "pose": "explica",
+   "objeto": "pan",
+   "escenario": "interior",
+   "fuente": "Wikipedia · Europeana",
+   "narracion": "Y el croissant hojaldrado, con capas de manteca, es del siglo veinte."
+  },
+  {
+   "tipo": "numero",
+   "valor": 1,
+   "prefijo": "n.º ",
+   "etiqueta": "receta más buscada en Google Argentina 2026: medialunas de manteca",
+   "fuente": "Rosario3 (09/12/2026)",
+   "iconos": [
+    "lupa"
+   ],
+   "narracion": "En Argentina, medialunas de manteca fue la receta más buscada del año en Google."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Es un *mito*",
+   "narracion": "Así que la medialuna que mojás en el café no nació de una guerra."
+  }
+ ]
+}

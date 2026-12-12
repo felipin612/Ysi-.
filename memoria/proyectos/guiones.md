@@ -24,4 +24,7 @@ M0043 · decision · guiones · Verificación de datos en paralelo con subagente
 M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar
    La regex de R15 marca 'en el canal' (p. ej. 'en el canal Beagle'). En Shorts sin largo_relacionado escribir 'del canal Beagle'/'aguas del canal'. Revisar con la misma regex antes de subir el pedido.
    fuente: ciclo Producción 11/12 · registrada 2026-12-11T08:09
+M0049 · metodo · guiones · Fuentes cortas en escenas numero de Shorts
+   En 9:16 el stickman de la derecha puede tapar el final de la línea 'Fuente:' del recuadro de número (S025 s05). Usar fuentes de 24 caracteres o menos en escenas numero; la cita completa va en la descripción.
+   fuente: ciclo Producción 12/12 · registrada 2026-12-12T08:00
 

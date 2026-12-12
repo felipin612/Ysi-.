@@ -1277,12 +1277,14 @@
    "serie": "datos",
    "puntajes": null,
    "puntaje_total": 77.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-10",
    "creada_por": "tendencias",
    "nota": "t004: 4.º más buscado en Google Argentina 2026 (Rosario3, 09/12); SMN 27/11 y NOAA >79 % de evento fuerte hasta ene-mar 2027. Fecha ideal 14–18/12, sin chocar con I056. Verificar en fuente oficial (SMN, NOAA CPC, OMM) antes de producir.",
-   "piezas": null
+   "piezas": [
+    "S026"
+   ]
   },
   {
    "id": "I059",
@@ -1306,12 +1308,14 @@
    "serie": "datos",
    "puntajes": null,
    "puntaje_total": 75.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-10",
    "creada_por": "tendencias",
    "nota": "t004: medialunas de manteca, receta n.º 1 de Google Argentina 2026; Smithsonian: kipferl ya en 1227, August Zang en París en 1838. Sin fecha fija. Verificar en fuentes históricas o académicas antes de producir.",
-   "piezas": null
+   "piezas": [
+    "S027"
+   ]
   },
   {
    "id": "I061",
@@ -1339,6 +1343,20 @@
    "creada": "2026-12-10",
    "creada_por": "tendencias",
    "nota": "t004: El Niño fuerte en curso (pico dic–ene según la OMM, vía Perfil 03/12). Producible dic 2026–mar 2027; controlar que no repita nicho con largos vecinos. Verificar en fuente oficial (NOAA, OMM, SMN, papers) antes de producir.",
+   "piezas": null
+  },
+  {
+   "id": "I063",
+   "categoria": "H",
+   "titulo_provisional": "El pan dulce argentino viene del panettone de Milán: cómo llegó a la mesa de Navidad",
+   "serie": "datos",
+   "puntajes": null,
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-12",
+   "creada_por": "tendencias",
+   "nota": "t005: estacional (18–23/12), complementa I039 (vitel toné) sin repetir la misma semana. Tema sugerido: ningún dato verificado todavía (origen del panettone, llegada con la inmigración italiana); verificar con fuentes históricas antes de producir.",
    "piezas": null
   }
  ],

@@ -1,0 +1,38 @@
+{
+ "id": "S027",
+ "idea": "I060",
+ "categoria": "E",
+ "largo_relacionado": null,
+ "titulo": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
+ "descripcion": "Se cuenta que la medialuna (el croissant, su pariente francés) nació en Viena en 1683: un panadero habría oído a los otomanos cavar un túnel, dado la alarma y festejado con un pan con forma de media luna. Es una leyenda popular. El kipferl, el pan vienés con forma de medialuna, ya aparece en un poema de 1227 como uno de los dulces navideños que los panaderos de Viena le regalaron al duque Leopoldo: 456 años antes del asedio. A París lo llevó August Zang, un oficial austríaco que abrió una panadería vienesa en la rue de Richelieu hacia 1838 (las fuentes dicen 1838 o 1839). Tampoco hay pruebas de que lo trajera María Antonieta, y en Francia no hay menciones del croissant antes de 1850, aproximadamente. El croissant hojaldrado, con masa laminada con manteca, es de principios del siglo XX. En 2026, medialunas de manteca fue la receta más buscada en Google en Argentina.\n\nFuentes:\n- Smithsonian Magazine (2015), Is the croissant really French? https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/\n- Europeana (2024), The history of the croissant. https://europeana.eu/mt/stories/the-history-of-the-croissant\n- Wikipedia, Croissant. https://en.wikipedia.org/wiki/Croissant\n- Rosario3 (09/12/2026), Lo más buscado en Google en 2026. https://www.rosario3.com/tecnologia/que-fue-lo-mas-buscado-por-los-argentinos-en-google-durante-el-2026-20261209-0021.html\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #medialunas #historia #croissant #datoscuriosos",
+ "etiquetas": [
+  "medialuna",
+  "croissant",
+  "origen de la medialuna",
+  "kipferl",
+  "Viena 1683",
+  "historia de la comida",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🥐 La medialuna no nació para festejar una batalla en Viena en 1683. Ya existía 456 años antes. #medialunas #historia #croissant #comida #datoscuriosos",
+ "miniatura": {
+  "idea": "La historia de que la medialuna nació en Viena en 1683 es un mito: ya existía en 1227",
+  "texto": "Es un *mito*",
+  "composicion": "personaje",
+  "protagonista": "pan",
+  "pose": "sorpresa",
+  "paleta": "historia",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "La historia más famosa de la medialuna es, casi seguro, un cuento.",
+  "alternativas": [
+   "La medialuna ya existía cuatrocientos cincuenta y seis años antes de su leyenda.",
+   "No, la medialuna no se inventó para festejar una batalla."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

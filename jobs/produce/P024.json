@@ -1,0 +1,12 @@
+{
+ "id": "P024",
+ "piezas": [
+  "S026",
+  "S027"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-12T08:20:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del martes 15/12 (serie datos curiosos, sin remisión al largo, R15): S026 ¿Qué es El Niño? (I058, cat. D, stickman, 15/12 12:30; NOAA CPC 10/12, OMM, Meteored/SMN) y S027 la medialuna no nació en Viena en 1683 (I060, cat. E, noche, 15/12 19:30; Smithsonian, Europeana). Ganchos de contradicción. Voz Nahuel. Gancho con fondo3d + 1 escena3d en S026. Miniaturas zoom/alerta y personaje/historia (MINIATURA OK). Escenas estimadas ≤ 4,7 s. Sin whoosh. No se programa sin data/qc/<ID>_audio.json aceptada."
+}

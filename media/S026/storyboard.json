@@ -1,0 +1,180 @@
+{
+ "id": "S026",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "abstracto",
+ "categoria": "D",
+ "idea": "I058",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-12",
+  "notas": "Fuentes abiertas el 12/12: NOAA CPC, discusión ENSO del 10/12/2026 (El Niño Advisory; Niño-3.4 de noviembre +2,3 °C; 'a strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance)', se debilita en la primavera boreal); OMM, ENSO Update noviembre 2026 (probabilidad cercana a 100 % de que siga en dic-feb); NOAA PMEL (calentamiento inusual del Pacífico ecuatorial; nombre por el Niño Jesús, llega cerca de Navidad; pescadores de la costa de Sudamérica); NWS Fort Worth (pescadores de Perú, menos anchoas y otros peces con el agua cálida); Fox Weather 03/12/2026 (umbral +0,5 °C); Meteored Argentina 10/12/2026 con datos del SMN (diciembre: más lluvia en NEA, Litoral, Santiago del Estero y Córdoba; calor en NOA y cordillera; Paraná y Paraguay con riesgo hasta el otoño); Rosario3 09/12/2026 (El Niño, 4.º más buscado en Google Argentina 2026). No se usa frecuencia (2-7 años) ni duración: ninguna fuente abierta la confirmó."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "El *Niño* llegó",
+   "etiqueta": "PACÍFICO +2,3 °C",
+   "pose": "sorpresa",
+   "objeto": "termometro",
+   "iconos": [
+    "sol",
+    "gota"
+   ],
+   "escenario": "abstracto",
+   "fondo3d": "planeta",
+   "narracion": "Este verano manda un fenómeno que lleva el nombre del Niño Jesús."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué es *El Niño*?",
+   "pose": "piensa",
+   "iconos": [
+    "lupa",
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Fue lo cuarto más buscado del año en Google en Argentina. ¿Qué es?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El Pacífico",
+    "se *calienta*"
+   ],
+   "pose": "explica",
+   "objeto": "termometro",
+   "escenario": "abstracto",
+   "fuente": "NOAA PMEL",
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "calienta"
+    }
+   ],
+   "narracion": "Es cuando el océano Pacífico, cerca del ecuador, se calienta mucho más de lo normal."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pescadores de *Perú*",
+    "agua tibia en Navidad"
+   ],
+   "pose": "señala",
+   "objeto": "barco",
+   "escenario": "campo",
+   "fuente": "NOAA PMEL · NWS",
+   "stickers": [
+    {
+     "n": "pez",
+     "en": "pescadores"
+    }
+   ],
+   "narracion": "El nombre se lo dieron pescadores de Perú: el agua tibia llegaba cerca de Navidad."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Menos *anchoas*",
+    "menos pesca"
+   ],
+   "pose": "triste",
+   "objeto": "pez",
+   "escenario": "campo",
+   "fuente": "NWS (NOAA)",
+   "narracion": "Y con esa agua tibia, las anchoas y otros peces se volvían escasos."
+  },
+  {
+   "tipo": "numero",
+   "valor": 0.5,
+   "decimales": 1,
+   "prefijo": "+",
+   "sufijo": " °C",
+   "etiqueta": "de más en el Pacífico central ya cuenta como El Niño",
+   "fuente": "Fox Weather · NOAA",
+   "iconos": [
+    "termometro"
+   ],
+   "narracion": "Con medio grado de más ya cuenta como El Niño."
+  },
+  {
+   "tipo": "numero",
+   "valor": 2.3,
+   "decimales": 1,
+   "prefijo": "+",
+   "sufijo": " °C",
+   "etiqueta": "midió la NOAA en noviembre de 2026",
+   "fuente": "NOAA CPC (10/12/2026)",
+   "iconos": [
+    "fuego"
+   ],
+   "narracion": "En noviembre, la NOAA midió dos coma tres grados de más."
+  },
+  {
+   "tipo": "numero",
+   "valor": 81,
+   "prefijo": "> ",
+   "sufijo": " %",
+   "etiqueta": "de chances de que siga fuerte o muy fuerte hasta marzo de 2027",
+   "fuente": "NOAA CPC (10/12/2026)",
+   "iconos": [
+    "calendario"
+   ],
+   "narracion": "Y da más de ochenta por ciento de chances de que siga fuerte hasta marzo."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "¿Y en *Argentina*?",
+   "fondo3d": "planeta",
+   "narracion": "¿Y en Argentina? Más lluvia de lo normal en el noreste, el Litoral y Córdoba."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Este *verano*",
+   "a": {
+    "titulo": "Más lluvia",
+    "puntos": [
+     "NEA y Litoral",
+     "Santiago y Córdoba"
+    ],
+    "icono": "gota"
+   },
+   "b": {
+    "titulo": "Más calor",
+    "puntos": [
+     "Noroeste",
+     "cordillera"
+    ],
+    "icono": "sol"
+   },
+   "fuente": "Meteored (10/12/2026) con datos del SMN",
+   "narracion": "En cambio, el noroeste y la cordillera tendrían un verano más caluroso."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Ojo con los *ríos*",
+    "Paraná y Paraguay"
+   ],
+   "pose": "señala",
+   "objeto": "gota",
+   "escenario": "campo",
+   "fuente": "Meteored (10/12/2026)",
+   "stickers": [
+    {
+     "n": "nube",
+     "en": "ríos"
+    }
+   ],
+   "narracion": "Y el Paraná y el Paraguay crecen semanas después, con riesgo hasta el otoño."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "El *Niño* llegó",
+   "narracion": "Por eso esta Navidad, el Niño que más se va a notar es el del Pacífico."
+  }
+ ]
+}
