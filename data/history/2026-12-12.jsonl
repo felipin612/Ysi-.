@@ -37,3 +37,6 @@
 {"t": "2026-12-12T15:17:40-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "12/12: S026 y S027 programados (15/12 12:30 y 19:30); S019 y S020 publicados", "100"]}
 {"t": "2026-12-12T15:17:40-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "12/12: S026 y S027 programados (15/12 13:00 y 21:00); S019 y S020 publicados", "100"]}
 {"t": "2026-12-12T15:17:40-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "12/12: hojas de control y vista móvil de L008, S026, S027 revisadas sin textos cortados; audio aceptado y GATE PASS", "100"]}
+{"t": "2026-12-12T19:24:19-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 12/12 e informe diario 20:00", "10"]}
+{"t": "2026-12-12T19:56:44-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 12/12 (data/stats/2026-12-12.json), informe data/reports/2026-12-12.md enviado 20:04 ART", "100"]}
+{"t": "2026-12-12T19:56:44-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Ciclo estadísticas e informe 12/12: correo enviado; huecos de cortos 16-18/12 y R15 pasados a Producción 13/12 08:00", "100"]}

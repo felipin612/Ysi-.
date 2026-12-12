@@ -10,6 +10,11 @@ M0013 · regla · youtube · Duración de los largos
    Largos 10:00–14:59 (600–899 s). Explicativos (tipo_largo explicativo) 13:00–20:00, máximo 1 por semana en lugar de uno de los 3 largos.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
 
+## correccion
+M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema
+   Instagram y TikTok tienen cortos de datos (delfines 08-09/12, tiburón 11-12/12) con 'Video completo en YouTube' sin largo publicado del mismo tema. Se detectó en la revisión de estadísticas del 12/12. Corrección: revisar la leyenda antes de programar cada corto (R15).
+   fuente: estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+
 ## conocimiento
 M0046 · conocimiento · youtube · Buffer: máximo 2 posts de YouTube programados por día
    edit_post rechaza un 3.er post de YouTube en el mismo día: 'maximum number of posts YouTube allows in a day (2)'

@@ -11,4 +11,21 @@ M0030 · preferencia · estadisticas · Conclusiones con datos suficientes
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
    En tiktok_organic, daily_total_followers_count devuelve el total de seguidores del día (0 el 02/12, 2 el 11/12); followers_count es el crecimiento neto. Windsor no devolvió filas de YouTube del canal para 10 y 11/12 en la consulta del 11/12.
    fuente: Consulta Windsor 11/12 19:25 ART · registrada 2026-12-11T19:26
+M0054 · conocimiento · estadisticas · Windsor YouTube sin filas de canal 11 y 12/12
+   En la consulta del 12/12 el canal diario de YouTube llegó hasta el 10/12 (1.765 vistas). 11 y 12/12 siguen sin filas, igual que en la del 11/12 para 10 y 11/12. Los videos de YouTube llegan hasta el 10/12.
+   fuente: consulta Windsor 12/12 ~19:20 ART · registrada 2026-12-12T19:27
+
+## error
+M0053 · error · estadisticas · La herramienta mcp__claude-code-remote__add_repo no existe en esta sesión (ToolS
+   qué: Agregar el repo felipin612/Ysi-. con add_repo en el ciclo de estadísticas 12/12
+   falló: La herramienta mcp__claude-code-remote__add_repo no existe en esta sesión (ToolSearch no la encuentra)
+   causa: La sesión de tarea programada no expone esa herramienta
+   solución: El repo ya estaba clonado en /home/claude/ysi-. (HEAD desacoplado, último commit a03a53a); se trabajó sobre esa copia
+   la próxima: Antes de pedir add_repo, verificar si el repo ya está en el disco y en qué estado está
+   fuente: ciclo estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+
+## metodo
+M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
+   get_data puede volver como tarea en segundo plano (task-notification). Esperar con sleep corto y ReadNotifications. Un segundo get_data con los mismos parámetros devuelve el mismo resultado; no hace falta repetirlo.
+   fuente: ciclo estadísticas 12/12 · registrada 2026-12-12T19:27
 

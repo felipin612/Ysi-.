@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-12T15:17:40-03:00",
+ "actualizado": "2026-12-12T19:56:44-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 12/12: L008 gancho corregido (P023 intento 2), P024 S026-S027 para 15/12, S024-S025 programados, S018 por Windsor, t005",
+   "tarea": "Ciclo estadísticas e informe 12/12: correo enviado; huecos de cortos 16-18/12 y R15 pasados a Producción 13/12 08:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T08:00:18-03:00",
+   "ultima_actividad": "2026-12-12T19:56:44-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 11/12 (data/stats/2026-12-11.json) e informe enviado",
+   "tarea": "Estadísticas 12/12 (data/stats/2026-12-12.json), informe data/reports/2026-12-12.md enviado 20:04 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-11T19:56:39-03:00",
+   "ultima_actividad": "2026-12-12T19:56:44-03:00",
    "errores": [],
    "pendientes": []
   },

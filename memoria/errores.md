@@ -2,6 +2,18 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema
+   Instagram y TikTok tienen cortos de datos (delfines 08-09/12, tiburón 11-12/12) con 'Video completo en YouTube' sin largo publicado del mismo tema. Se detectó en la revisión de estadísticas del 12/12. Corrección: revisar la leyenda antes de programar cada corto (R15).
+   fuente: estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+
+M0053 · error · estadisticas · La herramienta mcp__claude-code-remote__add_repo no existe en esta sesión (ToolS
+   qué: Agregar el repo felipin612/Ysi-. con add_repo en el ciclo de estadísticas 12/12
+   falló: La herramienta mcp__claude-code-remote__add_repo no existe en esta sesión (ToolSearch no la encuentra)
+   causa: La sesión de tarea programada no expone esa herramienta
+   solución: El repo ya estaba clonado en /home/claude/ysi-. (HEAD desacoplado, último commit a03a53a); se trabajó sobre esa copia
+   la próxima: Antes de pedir add_repo, verificar si el repo ya está en el disco y en qué estado está
+   fuente: ciclo estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+
 M0047 · error · produccion · gancho 5,06 s y 15 palabras (máx. 5,5 s y 14)
    qué: Pedido P023 (L008, largo 18/12) con GATE FAIL R06
    falló: gancho 5,06 s y 15 palabras (máx. 5,5 s y 14)
