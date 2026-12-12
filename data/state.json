@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-11T19:56:39-03:00",
+ "actualizado": "2026-12-12T07:53:18-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 11/12 enviado 20:00 ART; L008 GATE FAIL pendiente para Producción 12/12",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-11T19:56:39-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 12/12: tendencias, L008 gancho, cortos 15/12, Buffer",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-12T07:53:18-03:00",
    "errores": [],
    "pendientes": []
   },

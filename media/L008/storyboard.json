@@ -26,93 +26,9 @@
    ],
    "escenario": "interior",
    "fondo3d": "ciudad",
-   "narracion": "En dos mil cuatro, Nokia ya tenía un celular táctil con internet. Y lo cajoneó.",
+   "narracion": "En dos mil cuatro, Nokia tenía un celular táctil con internet. Y lo cajoneó.",
    "id": "s01",
-   "palabras": [
-    {
-     "w": "En",
-     "t0": 0,
-     "t1": 0.226
-    },
-    {
-     "w": "dos",
-     "t0": 0.226,
-     "t1": 0.465
-    },
-    {
-     "w": "mil",
-     "t0": 0.465,
-     "t1": 0.704
-    },
-    {
-     "w": "cuatro,",
-     "t0": 0.704,
-     "t1": 0.943
-    },
-    {
-     "w": "Nokia",
-     "t0": 0.943,
-     "t1": 1.453
-    },
-    {
-     "w": "ya",
-     "t0": 1.453,
-     "t1": 1.453
-    },
-    {
-     "w": "tenía",
-     "t0": 1.453,
-     "t1": 1.962
-    },
-    {
-     "w": "un",
-     "t0": 1.962,
-     "t1": 2.075
-    },
-    {
-     "w": "celular",
-     "t0": 2.075,
-     "t1": 2.396
-    },
-    {
-     "w": "táctil",
-     "t0": 2.396,
-     "t1": 2.83
-    },
-    {
-     "w": "con",
-     "t0": 2.83,
-     "t1": 2.981
-    },
-    {
-     "w": "internet.",
-     "t0": 2.981,
-     "t1": 3.358
-    },
-    {
-     "w": "Y",
-     "t0": 3.358,
-     "t1": 3.925
-    },
-    {
-     "w": "lo",
-     "t0": 3.925,
-     "t1": 4.038
-    },
-    {
-     "w": "cajoneó.",
-     "t0": 4.038,
-     "t1": 4.453
-    }
-   ],
-   "verificacion_voz": {
-    "ok": true,
-    "score": 0.897,
-    "tomas": 1,
-    "oido": "en dos mil cuatro nokia tenia un celular tactil con internet y lo cajonio"
-   },
    "audio": "media/L008/voz/s01.wav",
-   "dur": 5.06,
    "fondo3d_src": "3d/L008/s01.mp4"
   },
   {
