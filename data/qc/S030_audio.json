@@ -1,0 +1,132 @@
+{
+ "pieza": "S030",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.099,
+  "BAK": 3.87,
+  "OVRL": 2.811,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.145,
+   "BAK": 4.019,
+   "OVRL": 2.92,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "limite_30dB": {
+   "SIG": 3.146,
+   "BAK": 4.017,
+   "OVRL": 2.92,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "doble_pasada": {
+   "SIG": 3.172,
+   "BAK": 4.022,
+   "OVRL": 2.942,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.8
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.123,
+   "BAK": 4.031,
+   "OVRL": 2.906,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.147,
+   "BAK": 4.027,
+   "OVRL": 2.923,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.144,
+   "BAK": 4.029,
+   "OVRL": 2.922,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.146,
+  "BAK": 4.036,
+  "OVRL": 2.926,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.6,
+  "despues": -7.3,
+  "reduccion_db": 4.7,
+  "cuadros": 102
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.63,
+   "300-1000Hz": 43.14,
+   "1000-3000Hz": 34.32,
+   "3000-6000Hz": 24.31,
+   "6000-10000Hz": 12.98,
+   "10000-16000Hz": 2.39
+  },
+  "despues": {
+   "80-300Hz": 37.2,
+   "300-1000Hz": 42.66,
+   "1000-3000Hz": 33.81,
+   "3000-6000Hz": 23.74,
+   "6000-10000Hz": 11.97,
+   "10000-16000Hz": -2.46
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.51,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -1.01,
+   "10000-16000Hz": -4.85
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.9,
+  "correlacion_con_espectro_de_voz": 0.987
+ },
+ "whisper": {
+  "palabras_antes": 129,
+  "palabras_despues": 129,
+  "diferencia": 0.0,
+  "antes": "En enero estamos más cerca del sol, y en el norte, pleno invierno. O sea que el calor de diciembre no viene de la distancia. El 3 de enero estaremos a 147 millones de kilómetros. Y en julio, apenas un 3% más lejos. La verdadera causa es otra. La Pierra gira inclinada. Su eje está inclinado a 23,4 grados. En diciembre, el hemisferio sur queda mirando hacia el sol. El sol sube más alto y su rayo lle",
+  "despues": "En enero estamos más cerca del sol, y en el norte, pleno invierno. O sea que el calor de diciembre no viene de la distancia. El 3 de enero estaremos a 147 millones de kilómetros. Y en julio, apenas un 3% más lejos. La verdadera causa es otra. La Pierra gira inclinada. Su eje está inclinado a 23,4 grados. En diciembre, el hemisferio sur queda mirando hacia el sol. El sol sube más alto y su rayo lle"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.8,
+  "final_lufs": -15.1,
+  "final_tp": -1.8
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0.8,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.029,
+  "duracion_despues": 43.029,
+  "cuadros_antes": 1290,
+  "cuadros_despues": 1290,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 158,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

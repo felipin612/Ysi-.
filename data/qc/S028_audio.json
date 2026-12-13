@@ -1,0 +1,132 @@
+{
+ "pieza": "S028",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.307,
+  "BAK": 3.983,
+  "OVRL": 3.036,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.374,
+   "BAK": 4.103,
+   "OVRL": 3.149,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.371,
+   "BAK": 4.083,
+   "OVRL": 3.136,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.398,
+   "BAK": 4.112,
+   "OVRL": 3.173,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.373,
+   "BAK": 4.12,
+   "OVRL": 3.157,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.393,
+   "BAK": 4.131,
+   "OVRL": 3.179,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.394,
+   "BAK": 4.13,
+   "OVRL": 3.178,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.418,
+  "BAK": 4.147,
+  "OVRL": 3.206,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.9,
+  "despues": -8.6,
+  "reduccion_db": 4.7,
+  "cuadros": 104
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.64,
+   "300-1000Hz": 43.52,
+   "1000-3000Hz": 34.54,
+   "3000-6000Hz": 23.72,
+   "6000-10000Hz": 13.01,
+   "10000-16000Hz": 2.18
+  },
+  "despues": {
+   "80-300Hz": 37.2,
+   "300-1000Hz": 43.03,
+   "1000-3000Hz": 34.03,
+   "3000-6000Hz": 23.15,
+   "6000-10000Hz": 12.06,
+   "10000-16000Hz": -3.11
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.51,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.95,
+   "10000-16000Hz": -5.29
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.7,
+  "correlacion_con_espectro_de_voz": 0.985
+ },
+ "whisper": {
+  "palabras_antes": 140,
+  "palabras_despues": 140,
+  "diferencia": 0.0,
+  "antes": "Intentá hacerte cosquillas ahora mismo. No funciona y la culpa es del cerebro. Si te toca a otra persona, te reis. ¿Por qué con vos no? Porque tu cerebro predice lo que vas a sentir antes de moverte. Lo mostró un estudio de Londres en 1990. Apunta al cerebelo. Anticipa tu propio roce y el cerebro lo siente más suave. Después, probaron con un robot que hacía cosquillas siguiendo tu mano. Con dos dé",
+  "despues": "Intentá hacerte cosquillas ahora mismo. No funciona y la culpa es del cerebro. Si te toca a otra persona te reis. ¿Por qué con vos no? Porque tu cerebro predice lo que vas a sentir antes de moverte. Lo mostró un estudio de Londres en 1990. Apunta al cerebelo. Anticipa tu propio roce y el cerebro lo siente más suave. Después, probaron con un robot que hacía cosquillas siguiendo tu mano. Con dos déc"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -2.2,
+  "final_lufs": -14.9,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.12,
+  "duracion_despues": 45.12,
+  "cuadros_antes": 1353,
+  "cuadros_despues": 1353,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

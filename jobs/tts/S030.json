@@ -1,0 +1,925 @@
+{
+ "id": "S030",
+ "formato": "9:16",
+ "out_dir": "media/S030/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En enero estamos más cerca del Sol. Y en el norte, pleno invierno.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s02",
+   "text": "O sea que el calor de diciembre no viene de la distancia.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s03",
+   "text": "El tres de enero estaremos a ciento cuarenta y siete millones de kilómetros.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s04",
+   "text": "Y en julio, apenas un tres por ciento más lejos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s05",
+   "text": "La verdadera causa es otra: la Tierra gira inclinada.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s06",
+   "text": "Su eje está inclinado veintitrés coma cuatro grados.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s07",
+   "text": "En diciembre, el hemisferio sur queda mirando hacia el Sol.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s08",
+   "text": "El Sol sube más alto y sus rayos llegan más directos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s09",
+   "text": "En Buenos Aires, casi catorce horas y media de luz.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s10",
+   "text": "Mientras, en el norte el Sol queda bajo y el día es corto.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s11",
+   "text": "El solsticio llega el veintiuno de diciembre, a las diecisiete y cincuenta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s12",
+   "text": "Así que en enero, más cerca del Sol, el norte sigue en invierno.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S030/voz/s01.wav",
+   "dur": 3.15,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en enero estamos mas cerca del sol y en el norte pleno invierno"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "enero",
+     "t0": 0.107,
+     "t1": 0.393
+    },
+    {
+     "w": "estamos",
+     "t0": 0.393,
+     "t1": 0.696
+    },
+    {
+     "w": "más",
+     "t0": 0.696,
+     "t1": 1.0
+    },
+    {
+     "w": "cerca",
+     "t0": 1.0,
+     "t1": 1.196
+    },
+    {
+     "w": "del",
+     "t0": 1.196,
+     "t1": 1.393
+    },
+    {
+     "w": "Sol.",
+     "t0": 1.393,
+     "t1": 1.554
+    },
+    {
+     "w": "Y",
+     "t0": 1.554,
+     "t1": 1.839
+    },
+    {
+     "w": "en",
+     "t0": 1.839,
+     "t1": 1.929
+    },
+    {
+     "w": "el",
+     "t0": 1.929,
+     "t1": 2.018
+    },
+    {
+     "w": "norte,",
+     "t0": 2.018,
+     "t1": 2.268
+    },
+    {
+     "w": "pleno",
+     "t0": 2.5,
+     "t1": 2.732
+    },
+    {
+     "w": "invierno.",
+     "t0": 2.732,
+     "t1": 3.036
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S030/voz/s02.wav",
+   "dur": 2.8,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea que el calor de diciembre no viene de la distancia"
+   },
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "sea",
+     "t0": 0.196,
+     "t1": 0.357
+    },
+    {
+     "w": "que",
+     "t0": 0.357,
+     "t1": 0.518
+    },
+    {
+     "w": "el",
+     "t0": 0.518,
+     "t1": 0.625
+    },
+    {
+     "w": "calor",
+     "t0": 0.625,
+     "t1": 0.857
+    },
+    {
+     "w": "de",
+     "t0": 0.857,
+     "t1": 0.982
+    },
+    {
+     "w": "diciembre",
+     "t0": 0.982,
+     "t1": 1.429
+    },
+    {
+     "w": "no",
+     "t0": 1.429,
+     "t1": 1.732
+    },
+    {
+     "w": "viene",
+     "t0": 1.732,
+     "t1": 1.982
+    },
+    {
+     "w": "de",
+     "t0": 1.982,
+     "t1": 2.107
+    },
+    {
+     "w": "la",
+     "t0": 2.107,
+     "t1": 2.196
+    },
+    {
+     "w": "distancia.",
+     "t0": 2.196,
+     "t1": 2.696
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S030/voz/s03.wav",
+   "dur": 3.16,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el tres de enero estaremos a ciento cuarenta y siete millones de kilometros"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "tres",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "de",
+     "t0": 0.411,
+     "t1": 0.554
+    },
+    {
+     "w": "enero",
+     "t0": 0.554,
+     "t1": 0.75
+    },
+    {
+     "w": "estaremos",
+     "t0": 0.75,
+     "t1": 1.054
+    },
+    {
+     "w": "a",
+     "t0": 1.054,
+     "t1": 1.214
+    },
+    {
+     "w": "ciento",
+     "t0": 1.214,
+     "t1": 1.446
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.446,
+     "t1": 1.679
+    },
+    {
+     "w": "y",
+     "t0": 1.679,
+     "t1": 1.911
+    },
+    {
+     "w": "siete",
+     "t0": 1.911,
+     "t1": 2.143
+    },
+    {
+     "w": "millones",
+     "t0": 2.143,
+     "t1": 2.429
+    },
+    {
+     "w": "de",
+     "t0": 2.429,
+     "t1": 2.643
+    },
+    {
+     "w": "kilómetros.",
+     "t0": 2.643,
+     "t1": 3.036
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S030/voz/s04.wav",
+   "dur": 2.33,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en julio apenas un tres por ciento mas lejos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "en",
+     "t0": 0.179,
+     "t1": 0.268
+    },
+    {
+     "w": "julio,",
+     "t0": 0.268,
+     "t1": 0.679
+    },
+    {
+     "w": "apenas",
+     "t0": 0.732,
+     "t1": 0.982
+    },
+    {
+     "w": "un",
+     "t0": 0.982,
+     "t1": 1.179
+    },
+    {
+     "w": "tres",
+     "t0": 1.179,
+     "t1": 1.375
+    },
+    {
+     "w": "por",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "ciento",
+     "t0": 1.464,
+     "t1": 1.554
+    },
+    {
+     "w": "más",
+     "t0": 1.554,
+     "t1": 1.929
+    },
+    {
+     "w": "lejos.",
+     "t0": 1.929,
+     "t1": 2.214
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S030/voz/s05.wav",
+   "dur": 3.24,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 3,
+    "oido": "la verdadera causa es otra la pierna gira inclinada"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "verdadera",
+     "t0": 0.196,
+     "t1": 0.607
+    },
+    {
+     "w": "causa",
+     "t0": 0.607,
+     "t1": 0.911
+    },
+    {
+     "w": "es",
+     "t0": 0.911,
+     "t1": 1.286
+    },
+    {
+     "w": "otra:",
+     "t0": 1.286,
+     "t1": 1.518
+    },
+    {
+     "w": "la",
+     "t0": 1.893,
+     "t1": 1.964
+    },
+    {
+     "w": "Tierra",
+     "t0": 1.964,
+     "t1": 2.321
+    },
+    {
+     "w": "gira",
+     "t0": 2.321,
+     "t1": 2.643
+    },
+    {
+     "w": "inclinada.",
+     "t0": 2.643,
+     "t1": 3.125
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S030/voz/s06.wav",
+   "dur": 2.77,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "su eje esta inclinado veintitres cuatro grados"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "eje",
+     "t0": 0.25,
+     "t1": 0.464
+    },
+    {
+     "w": "está",
+     "t0": 0.464,
+     "t1": 0.696
+    },
+    {
+     "w": "inclinado",
+     "t0": 0.696,
+     "t1": 1.196
+    },
+    {
+     "w": "veintitrés",
+     "t0": 1.196,
+     "t1": 1.446
+    },
+    {
+     "w": "coma",
+     "t0": 1.446,
+     "t1": 1.446
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.446,
+     "t1": 2.214
+    },
+    {
+     "w": "grados.",
+     "t0": 2.214,
+     "t1": 2.661
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S030/voz/s07.wav",
+   "dur": 2.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en diciembre el hemisferio sur queda mirando hacia el sol"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "diciembre,",
+     "t0": 0.161,
+     "t1": 0.589
+    },
+    {
+     "w": "el",
+     "t0": 0.929,
+     "t1": 1.125
+    },
+    {
+     "w": "hemisferio",
+     "t0": 1.125,
+     "t1": 1.536
+    },
+    {
+     "w": "sur",
+     "t0": 1.536,
+     "t1": 1.696
+    },
+    {
+     "w": "queda",
+     "t0": 1.696,
+     "t1": 1.982
+    },
+    {
+     "w": "mirando",
+     "t0": 1.982,
+     "t1": 2.321
+    },
+    {
+     "w": "hacia",
+     "t0": 2.321,
+     "t1": 2.429
+    },
+    {
+     "w": "el",
+     "t0": 2.429,
+     "t1": 2.589
+    },
+    {
+     "w": "Sol.",
+     "t0": 2.589,
+     "t1": 2.696
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S030/voz/s08.wav",
+   "dur": 2.58,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el sol sube mas alto y sus rayos llegan mas directos"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "Sol",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "sube",
+     "t0": 0.339,
+     "t1": 0.571
+    },
+    {
+     "w": "más",
+     "t0": 0.571,
+     "t1": 0.714
+    },
+    {
+     "w": "alto",
+     "t0": 0.714,
+     "t1": 1.0
+    },
+    {
+     "w": "y",
+     "t0": 1.0,
+     "t1": 1.286
+    },
+    {
+     "w": "sus",
+     "t0": 1.286,
+     "t1": 1.393
+    },
+    {
+     "w": "rayos",
+     "t0": 1.393,
+     "t1": 1.661
+    },
+    {
+     "w": "llegan",
+     "t0": 1.661,
+     "t1": 1.893
+    },
+    {
+     "w": "más",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "directos.",
+     "t0": 2.018,
+     "t1": 2.464
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S030/voz/s09.wav",
+   "dur": 2.76,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en buenos aires casi catorce horas y media de luz"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "Buenos",
+     "t0": 0.232,
+     "t1": 0.411
+    },
+    {
+     "w": "Aires,",
+     "t0": 0.411,
+     "t1": 0.786
+    },
+    {
+     "w": "casi",
+     "t0": 1.107,
+     "t1": 1.268
+    },
+    {
+     "w": "catorce",
+     "t0": 1.268,
+     "t1": 1.714
+    },
+    {
+     "w": "horas",
+     "t0": 1.714,
+     "t1": 1.982
+    },
+    {
+     "w": "y",
+     "t0": 1.982,
+     "t1": 2.161
+    },
+    {
+     "w": "media",
+     "t0": 2.161,
+     "t1": 2.357
+    },
+    {
+     "w": "de",
+     "t0": 2.357,
+     "t1": 2.5
+    },
+    {
+     "w": "luz.",
+     "t0": 2.5,
+     "t1": 2.643
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S030/voz/s10.wav",
+   "dur": 3.26,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "mientras en el norte el sol queda abajo y el dia es corto"
+   },
+   "palabras": [
+    {
+     "w": "Mientras,",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "en",
+     "t0": 0.429,
+     "t1": 0.714
+    },
+    {
+     "w": "el",
+     "t0": 0.714,
+     "t1": 0.821
+    },
+    {
+     "w": "norte",
+     "t0": 0.821,
+     "t1": 1.107
+    },
+    {
+     "w": "el",
+     "t0": 1.107,
+     "t1": 1.321
+    },
+    {
+     "w": "Sol",
+     "t0": 1.321,
+     "t1": 1.5
+    },
+    {
+     "w": "queda",
+     "t0": 1.5,
+     "t1": 1.661
+    },
+    {
+     "w": "bajo",
+     "t0": 1.661,
+     "t1": 1.982
+    },
+    {
+     "w": "y",
+     "t0": 1.982,
+     "t1": 2.321
+    },
+    {
+     "w": "el",
+     "t0": 2.321,
+     "t1": 2.446
+    },
+    {
+     "w": "día",
+     "t0": 2.446,
+     "t1": 2.607
+    },
+    {
+     "w": "es",
+     "t0": 2.607,
+     "t1": 2.768
+    },
+    {
+     "w": "corto.",
+     "t0": 2.768,
+     "t1": 3.143
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S030/voz/s11.wav",
+   "dur": 3.33,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el solsticio llega el veintiuno de diciembre a las diecisiete y cincuenta"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "solsticio",
+     "t0": 0.196,
+     "t1": 0.679
+    },
+    {
+     "w": "llega",
+     "t0": 0.679,
+     "t1": 0.875
+    },
+    {
+     "w": "el",
+     "t0": 0.875,
+     "t1": 1.0
+    },
+    {
+     "w": "veintiuno",
+     "t0": 1.0,
+     "t1": 1.268
+    },
+    {
+     "w": "de",
+     "t0": 1.268,
+     "t1": 1.5
+    },
+    {
+     "w": "diciembre,",
+     "t0": 1.5,
+     "t1": 1.875
+    },
+    {
+     "w": "a",
+     "t0": 1.875,
+     "t1": 2.179
+    },
+    {
+     "w": "las",
+     "t0": 2.179,
+     "t1": 2.286
+    },
+    {
+     "w": "diecisiete",
+     "t0": 2.286,
+     "t1": 2.679
+    },
+    {
+     "w": "y",
+     "t0": 2.679,
+     "t1": 2.982
+    },
+    {
+     "w": "cincuenta.",
+     "t0": 2.982,
+     "t1": 3.232
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S030/voz/s12.wav",
+   "dur": 3.08,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que en enero mas cerca del sol el norte sigue en invierno"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "que",
+     "t0": 0.286,
+     "t1": 0.411
+    },
+    {
+     "w": "en",
+     "t0": 0.411,
+     "t1": 0.518
+    },
+    {
+     "w": "enero,",
+     "t0": 0.518,
+     "t1": 0.732
+    },
+    {
+     "w": "más",
+     "t0": 0.875,
+     "t1": 1.036
+    },
+    {
+     "w": "cerca",
+     "t0": 1.036,
+     "t1": 1.286
+    },
+    {
+     "w": "del",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "Sol,",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "el",
+     "t0": 1.946,
+     "t1": 2.036
+    },
+    {
+     "w": "norte",
+     "t0": 2.036,
+     "t1": 2.232
+    },
+    {
+     "w": "sigue",
+     "t0": 2.232,
+     "t1": 2.554
+    },
+    {
+     "w": "en",
+     "t0": 2.554,
+     "t1": 2.661
+    },
+    {
+     "w": "invierno.",
+     "t0": 2.661,
+     "t1": 2.964
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-13T12:06:02+0000",
+ "seconds": 714
+}

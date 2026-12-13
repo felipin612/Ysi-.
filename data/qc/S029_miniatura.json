@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S029",
+  "fecha": "2026-12-13T08:53:03-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S029_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S029_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.212,
+   "bordes": 0.109,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "heroe",
+   "paleta": "argentina",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La palabra birome sale de dos apellidos y nació en Buenos Aires'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'Nació en *Buenos Aires*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "heroe (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'bandera_arg'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('heroe', 'argentina', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.212 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.109 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

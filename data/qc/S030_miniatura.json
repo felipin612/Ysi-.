@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S030",
+  "fecha": "2026-12-13T09:10:39-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S030_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S030_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.276,
+   "bordes": 0.07,
+   "alto_letra_168px": 17.8
+  },
+  "diseno": {
+   "composicion": "versus",
+   "paleta": "sol",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Estar más cerca del Sol no da calor: el norte tiene invierno en enero'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'No es la *distancia*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "versus (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'sol'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('versus', 'sol', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.276 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.070 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 17.8 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

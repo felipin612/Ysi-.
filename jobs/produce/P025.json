@@ -6,9 +6,57 @@
   "S030",
   "S031"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-13T08:30:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del 16/12 y 17/12 (serie datos curiosos, sin remisión al largo, R15): S028 cosquillas (I064, cat. C, flat, 16/12 12:30; Nature Neuroscience 1998, J. Cogn. Neurosci. 1999, Science 2016), S029 birome (I043, cat. H, stickman, 16/12 19:30; Casa Rosada, DPMA, ASME, RAE), S030 calor de diciembre y perihelio (I056, cat. D, noche, 17/12 12:30; USNO, NOAA, timeanddate, EarthSky), S031 Tsutomu Yamaguchi (I065, cat. E, flat, 17/12 19:30; Guinness, History.com, Japan Times). Primeros guiones con *palabras clave* en la narración (edición dinámica 12/12). Voz Nahuel. Gancho con fondo3d en los 4 + escena3d en S030. Miniaturas personaje/cuerpo, heroe/argentina, versus/sol, numero/historia (MINIATURA OK). Narraciones ≤ 14 palabras. No se programa sin data/qc/<ID>_audio.json aceptada."
+ "nota": "Cortos del 16/12 y 17/12 (serie datos curiosos, sin remisión al largo, R15): S028 cosquillas (I064, cat. C, flat, 16/12 12:30; Nature Neuroscience 1998, J. Cogn. Neurosci. 1999, Science 2016), S029 birome (I043, cat. H, stickman, 16/12 19:30; Casa Rosada, DPMA, ASME, RAE), S030 calor de diciembre y perihelio (I056, cat. D, noche, 17/12 12:30; USNO, NOAA, timeanddate, EarthSky), S031 Tsutomu Yamaguchi (I065, cat. E, flat, 17/12 19:30; Guinness, History.com, Japan Times). Primeros guiones con *palabras clave* en la narración (edición dinámica 12/12). Voz Nahuel. Gancho con fondo3d en los 4 + escena3d en S030. Miniaturas personaje/cuerpo, heroe/argentina, versus/sol, numero/historia (MINIATURA OK). Narraciones ≤ 14 palabras. No se programa sin data/qc/<ID>_audio.json aceptada.",
+ "inicio": "2026-12-13T08:07:47-03:00",
+ "resultados": {
+  "S028": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S028.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S028_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S028/S028.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S028/S028_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S028/S028_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S028/S028_mini_movil.jpg",
+   "duracion": 45.04,
+   "formato": "9:16",
+   "segundos": 1211
+  },
+  "S029": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S029.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S029_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S029/S029.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S029/S029_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S029/S029_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S029/S029_mini_movil.jpg",
+   "duracion": 43.53,
+   "formato": "9:16",
+   "segundos": 1524
+  },
+  "S030": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S030.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S030_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S030/S030.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S030/S030_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S030/S030_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S030/S030_mini_movil.jpg",
+   "duracion": 42.94,
+   "formato": "9:16",
+   "segundos": 1055
+  },
+  "S031": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S031.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S031_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S031/S031.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S031/S031_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S031/S031_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S031/S031_mini_movil.jpg",
+   "duracion": 43.33,
+   "formato": "9:16",
+   "segundos": 938
+  }
+ },
+ "fin": "2026-12-13T09:26:35-03:00"
 }

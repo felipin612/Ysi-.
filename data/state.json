@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T08:05:02-03:00",
+ "actualizado": "2026-12-13T09:26:23-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S027: 1 escenas 3D con Blender (4s)",
+   "tarea": "S031: 1 escenas 3D con Blender (3s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T09:40:51-03:00",
+   "ultima_actividad": "2026-12-13T09:23:17-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S027: aplicada",
+   "tarea": "Limpieza de audio S031: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T09:43:37-03:00",
+   "ultima_actividad": "2026-12-13T09:26:08-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Edición dinámica lista (ritmo.py + capa_sfx.py), probada en 9:16 y 16:9",
+   "tarea": "Render S031",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T21:13:14-03:00",
+   "ultima_actividad": "2026-12-13T09:24:59-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S027 (primer cuadro del video)",
+   "tarea": "Portada S031 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T09:43:41-03:00",
+   "ultima_actividad": "2026-12-13T09:26:14-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "12/12: hojas de control y vista móvil de L008, S026, S027 revisadas sin textos cortados; audio aceptado y GATE PASS",
+   "tarea": "S031: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T15:17:40-03:00",
+   "ultima_actividad": "2026-12-13T09:26:23-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

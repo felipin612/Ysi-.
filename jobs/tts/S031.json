@@ -1,0 +1,900 @@
+{
+ "id": "S031",
+ "formato": "9:16",
+ "out_dir": "media/S031/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Sobrevivió a dos bombas atómicas, con tres días de diferencia.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s02",
+   "text": "Se llamaba Tsutomu Yamaguchi, y su historia parece inventada. Pero no.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s03",
+   "text": "Era ingeniero naval de Mitsubishi y estaba en Hiroshima por trabajo.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s04",
+   "text": "El seis de agosto, la bomba explotó a unos tres kilómetros.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s05",
+   "text": "Sufrió quemaduras graves y se le rompieron los dos tímpanos.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s06",
+   "text": "Herido, volvió a su ciudad para recuperarse: Nagasaki.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s07",
+   "text": "En Nagasaki le contó a su jefe lo de Hiroshima. No le creyó.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s08",
+   "text": "En ese momento explotó la segunda bomba, también a unos tres kilómetros.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s09",
+   "text": "Y Yamaguchi volvió a sobrevivir.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s10",
+   "text": "Se estima que unas ciento sesenta y cinco personas pasaron por ambas.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s11",
+   "text": "Pero solo él fue reconocido oficialmente por Japón, en dos mil nueve.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  },
+  {
+   "name": "s12",
+   "text": "Murió en dos mil diez, a los noventa y tres años. Sobrevivió dos veces.",
+   "voz": "narrador",
+   "exaggeration": 0.5
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S031/voz/s01.wav",
+   "dur": 2.81,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sobrevivio a dos bombas atomicas con tres dias de diferencia"
+   },
+   "palabras": [
+    {
+     "w": "Sobrevivió",
+     "t0": 0,
+     "t1": 0.554
+    },
+    {
+     "w": "a",
+     "t0": 0.554,
+     "t1": 0.607
+    },
+    {
+     "w": "dos",
+     "t0": 0.607,
+     "t1": 0.768
+    },
+    {
+     "w": "bombas",
+     "t0": 0.768,
+     "t1": 1.107
+    },
+    {
+     "w": "atómicas,",
+     "t0": 1.107,
+     "t1": 1.607
+    },
+    {
+     "w": "con",
+     "t0": 1.786,
+     "t1": 1.946
+    },
+    {
+     "w": "tres",
+     "t0": 1.946,
+     "t1": 2.143
+    },
+    {
+     "w": "días",
+     "t0": 2.143,
+     "t1": 2.339
+    },
+    {
+     "w": "de",
+     "t0": 2.339,
+     "t1": 2.464
+    },
+    {
+     "w": "diferencia.",
+     "t0": 2.464,
+     "t1": 2.696
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S031/voz/s02.wav",
+   "dur": 3.48,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se llamaba tsutomu yamaguchi y su historia parece inventada pero no"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "llamaba",
+     "t0": 0.125,
+     "t1": 0.393
+    },
+    {
+     "w": "Tsutomu",
+     "t0": 0.393,
+     "t1": 0.857
+    },
+    {
+     "w": "Yamaguchi,",
+     "t0": 0.857,
+     "t1": 1.357
+    },
+    {
+     "w": "y",
+     "t0": 1.357,
+     "t1": 1.661
+    },
+    {
+     "w": "su",
+     "t0": 1.661,
+     "t1": 1.768
+    },
+    {
+     "w": "historia",
+     "t0": 1.768,
+     "t1": 2.054
+    },
+    {
+     "w": "parece",
+     "t0": 2.054,
+     "t1": 2.268
+    },
+    {
+     "w": "inventada.",
+     "t0": 2.268,
+     "t1": 2.893
+    },
+    {
+     "w": "Pero",
+     "t0": 3.071,
+     "t1": 3.214
+    },
+    {
+     "w": "no.",
+     "t0": 3.214,
+     "t1": 3.357
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S031/voz/s03.wav",
+   "dur": 3.32,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "era ingeniero naval de mitsubishi y estaba en hiroshima por trabajo"
+   },
+   "palabras": [
+    {
+     "w": "Era",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "ingeniero",
+     "t0": 0.25,
+     "t1": 0.643
+    },
+    {
+     "w": "naval",
+     "t0": 0.643,
+     "t1": 0.875
+    },
+    {
+     "w": "de",
+     "t0": 0.875,
+     "t1": 1.054
+    },
+    {
+     "w": "Mitsubishi",
+     "t0": 1.054,
+     "t1": 1.607
+    },
+    {
+     "w": "y",
+     "t0": 1.607,
+     "t1": 1.946
+    },
+    {
+     "w": "estaba",
+     "t0": 1.946,
+     "t1": 2.214
+    },
+    {
+     "w": "en",
+     "t0": 2.214,
+     "t1": 2.357
+    },
+    {
+     "w": "Hiroshima",
+     "t0": 2.357,
+     "t1": 2.732
+    },
+    {
+     "w": "por",
+     "t0": 2.732,
+     "t1": 2.929
+    },
+    {
+     "w": "trabajo.",
+     "t0": 2.929,
+     "t1": 3.214
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S031/voz/s04.wav",
+   "dur": 3.6,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el seis de agosto la bomba exploto a unos tres kilometros"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "seis",
+     "t0": 0.196,
+     "t1": 0.464
+    },
+    {
+     "w": "de",
+     "t0": 0.464,
+     "t1": 0.661
+    },
+    {
+     "w": "agosto,",
+     "t0": 0.661,
+     "t1": 1.089
+    },
+    {
+     "w": "la",
+     "t0": 1.375,
+     "t1": 1.607
+    },
+    {
+     "w": "bomba",
+     "t0": 1.607,
+     "t1": 1.911
+    },
+    {
+     "w": "explotó",
+     "t0": 1.911,
+     "t1": 2.411
+    },
+    {
+     "w": "a",
+     "t0": 2.411,
+     "t1": 2.518
+    },
+    {
+     "w": "unos",
+     "t0": 2.518,
+     "t1": 2.643
+    },
+    {
+     "w": "tres",
+     "t0": 2.643,
+     "t1": 2.929
+    },
+    {
+     "w": "kilómetros.",
+     "t0": 2.929,
+     "t1": 3.482
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S031/voz/s05.wav",
+   "dur": 2.91,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sufrio quemaduras graves y se le rompieron los dos timpanos"
+   },
+   "palabras": [
+    {
+     "w": "Sufrió",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "quemaduras",
+     "t0": 0.411,
+     "t1": 0.893
+    },
+    {
+     "w": "graves",
+     "t0": 0.893,
+     "t1": 1.161
+    },
+    {
+     "w": "y",
+     "t0": 1.161,
+     "t1": 1.536
+    },
+    {
+     "w": "se",
+     "t0": 1.536,
+     "t1": 1.643
+    },
+    {
+     "w": "le",
+     "t0": 1.643,
+     "t1": 1.714
+    },
+    {
+     "w": "rompieron",
+     "t0": 1.714,
+     "t1": 2.089
+    },
+    {
+     "w": "los",
+     "t0": 2.089,
+     "t1": 2.232
+    },
+    {
+     "w": "dos",
+     "t0": 2.232,
+     "t1": 2.375
+    },
+    {
+     "w": "tímpanos.",
+     "t0": 2.375,
+     "t1": 2.804
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S031/voz/s06.wav",
+   "dur": 2.94,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "herido volvio a su ciudad para recuperarse nagasaki"
+   },
+   "palabras": [
+    {
+     "w": "Herido,",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "volvió",
+     "t0": 0.429,
+     "t1": 0.911
+    },
+    {
+     "w": "a",
+     "t0": 0.911,
+     "t1": 0.946
+    },
+    {
+     "w": "su",
+     "t0": 0.946,
+     "t1": 1.071
+    },
+    {
+     "w": "ciudad",
+     "t0": 1.071,
+     "t1": 1.286
+    },
+    {
+     "w": "para",
+     "t0": 1.286,
+     "t1": 1.5
+    },
+    {
+     "w": "recuperarse:",
+     "t0": 1.5,
+     "t1": 2.107
+    },
+    {
+     "w": "Nagasaki.",
+     "t0": 2.357,
+     "t1": 2.821
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S031/voz/s07.wav",
+   "dur": 3.16,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en nagasaki le conto a su jefe lo de hiroshima no le creyo"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "Nagasaki",
+     "t0": 0.214,
+     "t1": 0.661
+    },
+    {
+     "w": "le",
+     "t0": 0.661,
+     "t1": 0.857
+    },
+    {
+     "w": "contó",
+     "t0": 0.857,
+     "t1": 1.125
+    },
+    {
+     "w": "a",
+     "t0": 1.125,
+     "t1": 1.179
+    },
+    {
+     "w": "su",
+     "t0": 1.179,
+     "t1": 1.286
+    },
+    {
+     "w": "jefe",
+     "t0": 1.286,
+     "t1": 1.536
+    },
+    {
+     "w": "lo",
+     "t0": 1.536,
+     "t1": 1.661
+    },
+    {
+     "w": "de",
+     "t0": 1.661,
+     "t1": 1.768
+    },
+    {
+     "w": "Hiroshima.",
+     "t0": 1.768,
+     "t1": 2.161
+    },
+    {
+     "w": "No",
+     "t0": 2.482,
+     "t1": 2.643
+    },
+    {
+     "w": "le",
+     "t0": 2.643,
+     "t1": 2.75
+    },
+    {
+     "w": "creyó.",
+     "t0": 2.75,
+     "t1": 3.054
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S031/voz/s08.wav",
+   "dur": 3.51,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en ese momento exploto la segunda bomba tambien a unos tres kilometros"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "ese",
+     "t0": 0.214,
+     "t1": 0.375
+    },
+    {
+     "w": "momento",
+     "t0": 0.375,
+     "t1": 0.75
+    },
+    {
+     "w": "explotó",
+     "t0": 0.893,
+     "t1": 1.304
+    },
+    {
+     "w": "la",
+     "t0": 1.304,
+     "t1": 1.393
+    },
+    {
+     "w": "segunda",
+     "t0": 1.393,
+     "t1": 1.607
+    },
+    {
+     "w": "bomba,",
+     "t0": 1.607,
+     "t1": 2.054
+    },
+    {
+     "w": "también",
+     "t0": 2.214,
+     "t1": 2.446
+    },
+    {
+     "w": "a",
+     "t0": 2.446,
+     "t1": 2.607
+    },
+    {
+     "w": "unos",
+     "t0": 2.607,
+     "t1": 2.714
+    },
+    {
+     "w": "tres",
+     "t0": 2.714,
+     "t1": 2.929
+    },
+    {
+     "w": "kilómetros.",
+     "t0": 2.929,
+     "t1": 3.393
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S031/voz/s09.wav",
+   "dur": 1.8,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y yamaguchi volvio a sobrevivir"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "Yamaguchi",
+     "t0": 0.089,
+     "t1": 0.589
+    },
+    {
+     "w": "volvió",
+     "t0": 0.589,
+     "t1": 1.143
+    },
+    {
+     "w": "a",
+     "t0": 1.143,
+     "t1": 1.214
+    },
+    {
+     "w": "sobrevivir.",
+     "t0": 1.214,
+     "t1": 1.696
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S031/voz/s10.wav",
+   "dur": 3.2,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se estima que unas ciento sesenta y cinco personas pasaron por ambas"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "estima",
+     "t0": 0.179,
+     "t1": 0.5
+    },
+    {
+     "w": "que",
+     "t0": 0.5,
+     "t1": 0.643
+    },
+    {
+     "w": "unas",
+     "t0": 0.643,
+     "t1": 0.768
+    },
+    {
+     "w": "ciento",
+     "t0": 0.768,
+     "t1": 1.022
+    },
+    {
+     "w": "sesenta",
+     "t0": 1.022,
+     "t1": 1.277
+    },
+    {
+     "w": "y",
+     "t0": 1.277,
+     "t1": 1.531
+    },
+    {
+     "w": "cinco",
+     "t0": 1.531,
+     "t1": 1.786
+    },
+    {
+     "w": "personas",
+     "t0": 1.786,
+     "t1": 2.179
+    },
+    {
+     "w": "pasaron",
+     "t0": 2.179,
+     "t1": 2.607
+    },
+    {
+     "w": "por",
+     "t0": 2.607,
+     "t1": 2.768
+    },
+    {
+     "w": "ambas.",
+     "t0": 2.768,
+     "t1": 3.089
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S031/voz/s11.wav",
+   "dur": 2.85,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero solo el fue reconocido oficialmente por japon en dos mil nueve"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "solo",
+     "t0": 0.125,
+     "t1": 0.339
+    },
+    {
+     "w": "él",
+     "t0": 0.339,
+     "t1": 0.5
+    },
+    {
+     "w": "fue",
+     "t0": 0.5,
+     "t1": 0.625
+    },
+    {
+     "w": "reconocido",
+     "t0": 0.625,
+     "t1": 1.125
+    },
+    {
+     "w": "oficialmente",
+     "t0": 1.125,
+     "t1": 1.625
+    },
+    {
+     "w": "por",
+     "t0": 1.625,
+     "t1": 1.768
+    },
+    {
+     "w": "Japón,",
+     "t0": 1.768,
+     "t1": 2.179
+    },
+    {
+     "w": "en",
+     "t0": 2.179,
+     "t1": 2.321
+    },
+    {
+     "w": "dos",
+     "t0": 2.321,
+     "t1": 2.458
+    },
+    {
+     "w": "mil",
+     "t0": 2.458,
+     "t1": 2.595
+    },
+    {
+     "w": "nueve.",
+     "t0": 2.595,
+     "t1": 2.732
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S031/voz/s12.wav",
+   "dur": 3.55,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "murio en dos mil diez a los noventa y tres anos sobrevivio dos veces"
+   },
+   "palabras": [
+    {
+     "w": "Murió",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "en",
+     "t0": 0.393,
+     "t1": 0.5
+    },
+    {
+     "w": "dos",
+     "t0": 0.5,
+     "t1": 0.702
+    },
+    {
+     "w": "mil",
+     "t0": 0.702,
+     "t1": 0.905
+    },
+    {
+     "w": "diez,",
+     "t0": 0.905,
+     "t1": 1.107
+    },
+    {
+     "w": "a",
+     "t0": 1.107,
+     "t1": 1.446
+    },
+    {
+     "w": "los",
+     "t0": 1.446,
+     "t1": 1.554
+    },
+    {
+     "w": "noventa",
+     "t0": 1.554,
+     "t1": 1.673
+    },
+    {
+     "w": "y",
+     "t0": 1.673,
+     "t1": 1.792
+    },
+    {
+     "w": "tres",
+     "t0": 1.792,
+     "t1": 1.911
+    },
+    {
+     "w": "años.",
+     "t0": 1.911,
+     "t1": 2.339
+    },
+    {
+     "w": "Sobrevivió",
+     "t0": 2.571,
+     "t1": 3.071
+    },
+    {
+     "w": "dos",
+     "t0": 3.071,
+     "t1": 3.196
+    },
+    {
+     "w": "veces.",
+     "t0": 3.196,
+     "t1": 3.429
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-13T12:22:17+0000",
+ "seconds": 634
+}

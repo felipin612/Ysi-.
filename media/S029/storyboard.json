@@ -27,10 +27,98 @@
    "stickers": [
     {
      "n": "bandera_arg",
-     "en": "Buenos"
+     "en": "Buenos",
+     "a": 49
     }
    ],
-   "narracion": "*Birome* es una marca que nació en Buenos Aires y se volvió palabra."
+   "narracion": "*Birome* es una marca que nació en Buenos Aires y se volvió palabra.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Birome",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "es",
+     "t0": 0.375,
+     "t1": 0.661
+    },
+    {
+     "w": "una",
+     "t0": 0.661,
+     "t1": 0.786
+    },
+    {
+     "w": "marca",
+     "t0": 0.786,
+     "t1": 1.036
+    },
+    {
+     "w": "que",
+     "t0": 1.036,
+     "t1": 1.214
+    },
+    {
+     "w": "nació",
+     "t0": 1.214,
+     "t1": 1.5
+    },
+    {
+     "w": "en",
+     "t0": 1.5,
+     "t1": 1.607
+    },
+    {
+     "w": "Buenos",
+     "t0": 1.607,
+     "t1": 1.768
+    },
+    {
+     "w": "Aires",
+     "t0": 1.768,
+     "t1": 2.089
+    },
+    {
+     "w": "y",
+     "t0": 2.089,
+     "t1": 2.375
+    },
+    {
+     "w": "se",
+     "t0": 2.375,
+     "t1": 2.482
+    },
+    {
+     "w": "volvió",
+     "t0": 2.482,
+     "t1": 2.75
+    },
+    {
+     "w": "palabra.",
+     "t0": 2.75,
+     "t1": 3.018
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "virome es una marca que nacio en buenos aires y se volvio palabra"
+   },
+   "audio": "media/S029/voz/s01.wav",
+   "dur": 3.63,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S029/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -40,7 +128,65 @@
     "pregunta"
    ],
    "escenario": "ciudad",
-   "narracion": "Todo empieza con un húngaro llamado László *Bíró*."
+   "narracion": "Todo empieza con un húngaro llamado László *Bíró*.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "empieza",
+     "t0": 0.196,
+     "t1": 0.446
+    },
+    {
+     "w": "con",
+     "t0": 0.446,
+     "t1": 0.714
+    },
+    {
+     "w": "un",
+     "t0": 0.714,
+     "t1": 0.839
+    },
+    {
+     "w": "húngaro",
+     "t0": 0.839,
+     "t1": 1.071
+    },
+    {
+     "w": "llamado",
+     "t0": 1.071,
+     "t1": 1.321
+    },
+    {
+     "w": "László",
+     "t0": 1.321,
+     "t1": 1.652
+    },
+    {
+     "w": "Bíró.",
+     "t0": 1.652,
+     "t1": 1.982
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 4,
+    "oido": "todo empieza con un hungaro llamado lasloviro"
+   },
+   "audio": "media/S029/voz/s02.wav",
+   "dur": 2.6,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "golpe",
+     "w": "Bíró"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -52,7 +198,80 @@
    "objeto": "pergamino",
    "escenario": "antiguo",
    "fuente": "ASME · DPMA",
-   "narracion": "Patentó una lapicera a *bolita* en mil novecientos treinta y ocho."
+   "narracion": "Patentó una lapicera a *bolita* en mil novecientos treinta y ocho.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Patentó",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "una",
+     "t0": 0.411,
+     "t1": 0.536
+    },
+    {
+     "w": "lapicera",
+     "t0": 0.536,
+     "t1": 0.982
+    },
+    {
+     "w": "a",
+     "t0": 0.982,
+     "t1": 0.982
+    },
+    {
+     "w": "bolita",
+     "t0": 0.982,
+     "t1": 1.411
+    },
+    {
+     "w": "en",
+     "t0": 1.411,
+     "t1": 1.643
+    },
+    {
+     "w": "mil",
+     "t0": 1.643,
+     "t1": 1.846
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.846,
+     "t1": 2.05
+    },
+    {
+     "w": "treinta",
+     "t0": 2.05,
+     "t1": 2.254
+    },
+    {
+     "w": "y",
+     "t0": 2.254,
+     "t1": 2.457
+    },
+    {
+     "w": "ocho.",
+     "t0": 2.457,
+     "t1": 2.661
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.952,
+    "tomas": 2,
+    "oido": "patento una lapicera bolita en mil novecientos treinta y ocho"
+   },
+   "audio": "media/S029/voz/s03.wav",
+   "dur": 3.27,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "mil"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -60,7 +279,75 @@
    "objeto": "molecula",
    "globo": "La tinta, mi parte",
    "escenario": "laboratorio",
-   "narracion": "La tinta la trabajó su hermano *György*, que era químico."
+   "narracion": "La tinta la trabajó su hermano *György*, que era químico.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "tinta",
+     "t0": 0.179,
+     "t1": 0.464
+    },
+    {
+     "w": "la",
+     "t0": 0.464,
+     "t1": 0.571
+    },
+    {
+     "w": "trabajó",
+     "t0": 0.571,
+     "t1": 0.982
+    },
+    {
+     "w": "su",
+     "t0": 0.982,
+     "t1": 1.071
+    },
+    {
+     "w": "hermano",
+     "t0": 1.071,
+     "t1": 1.375
+    },
+    {
+     "w": "György,",
+     "t0": 1.375,
+     "t1": 1.929
+    },
+    {
+     "w": "que",
+     "t0": 1.929,
+     "t1": 1.964
+    },
+    {
+     "w": "era",
+     "t0": 1.964,
+     "t1": 2.054
+    },
+    {
+     "w": "químico.",
+     "t0": 2.054,
+     "t1": 2.464
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "la tinta la trabajo su hermano georgi que era quimico"
+   },
+   "audio": "media/S029/voz/s04.wav",
+   "dur": 3.07,
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "György"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -70,10 +357,94 @@
    "stickers": [
     {
      "n": "barco",
-     "en": "guerra"
+     "en": "guerra",
+     "a": 63
     }
    ],
-   "narracion": "A comienzos de los cuarenta, huyendo de la *guerra*, llegaron a Buenos Aires."
+   "narracion": "A comienzos de los cuarenta, huyendo de la *guerra*, llegaron a Buenos Aires.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "comienzos",
+     "t0": 0.179,
+     "t1": 0.643
+    },
+    {
+     "w": "de",
+     "t0": 0.643,
+     "t1": 0.768
+    },
+    {
+     "w": "los",
+     "t0": 0.768,
+     "t1": 0.857
+    },
+    {
+     "w": "cuarenta,",
+     "t0": 0.857,
+     "t1": 1.232
+    },
+    {
+     "w": "huyendo",
+     "t0": 1.571,
+     "t1": 1.875
+    },
+    {
+     "w": "de",
+     "t0": 1.875,
+     "t1": 2.0
+    },
+    {
+     "w": "la",
+     "t0": 2.0,
+     "t1": 2.071
+    },
+    {
+     "w": "guerra,",
+     "t0": 2.071,
+     "t1": 2.339
+    },
+    {
+     "w": "llegaron",
+     "t0": 2.607,
+     "t1": 2.893
+    },
+    {
+     "w": "a",
+     "t0": 2.893,
+     "t1": 2.964
+    },
+    {
+     "w": "Buenos",
+     "t0": 2.964,
+     "t1": 3.071
+    },
+    {
+     "w": "Aires.",
+     "t0": 3.071,
+     "t1": 3.393
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a comienzos de los cuarenta huyendo de la guerra llegaron a buenos aires"
+   },
+   "audio": "media/S029/voz/s05.wav",
+   "dur": 4.01,
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "guerra"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -85,7 +456,89 @@
    "objeto": "pergamino",
    "escenario": "interior",
    "fuente": "Casa Rosada",
-   "narracion": "En mil novecientos cuarenta y tres presentaron la patente del bolígrafo *moderno*."
+   "narracion": "En mil novecientos cuarenta y tres presentaron la patente del bolígrafo *moderno*.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "mil",
+     "t0": 0.196,
+     "t1": 0.464
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.464,
+     "t1": 0.732
+    },
+    {
+     "w": "cuarenta",
+     "t0": 0.732,
+     "t1": 1.0
+    },
+    {
+     "w": "y",
+     "t0": 1.0,
+     "t1": 1.268
+    },
+    {
+     "w": "tres",
+     "t0": 1.268,
+     "t1": 1.536
+    },
+    {
+     "w": "presentaron",
+     "t0": 1.804,
+     "t1": 2.393
+    },
+    {
+     "w": "la",
+     "t0": 2.393,
+     "t1": 2.5
+    },
+    {
+     "w": "patente",
+     "t0": 2.5,
+     "t1": 2.875
+    },
+    {
+     "w": "del",
+     "t0": 2.875,
+     "t1": 3.0
+    },
+    {
+     "w": "bolígrafo",
+     "t0": 3.0,
+     "t1": 3.464
+    },
+    {
+     "w": "moderno.",
+     "t0": 3.464,
+     "t1": 3.911
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos cuarenta y tres presentaron la patente del boligrafo moderno"
+   },
+   "audio": "media/S029/voz/s06.wav",
+   "dur": 4.52,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 108,
+     "tipo": "golpe",
+     "w": "moderno"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -95,7 +548,70 @@
     "personas"
    ],
    "escenario": "oficina",
-   "narracion": "Con su socio, Juan Jorge *Meyne*, armaron la marca."
+   "narracion": "Con su socio, Juan Jorge *Meyne*, armaron la marca.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "su",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "socio,",
+     "t0": 0.339,
+     "t1": 0.607
+    },
+    {
+     "w": "Juan",
+     "t0": 0.607,
+     "t1": 0.929
+    },
+    {
+     "w": "Jorge",
+     "t0": 0.929,
+     "t1": 1.196
+    },
+    {
+     "w": "Meyne,",
+     "t0": 1.196,
+     "t1": 1.464
+    },
+    {
+     "w": "armaron",
+     "t0": 1.464,
+     "t1": 1.982
+    },
+    {
+     "w": "la",
+     "t0": 1.982,
+     "t1": 2.107
+    },
+    {
+     "w": "marca.",
+     "t0": 2.107,
+     "t1": 2.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 2,
+    "oido": "con su socio juan jorge main armaron la marca"
+   },
+   "audio": "media/S029/voz/s07.wav",
+   "dur": 2.93,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "Meyne"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -106,7 +622,70 @@
    "personaje": false,
    "escenario": "abstracto",
    "fuente": "RAE · Casa Rosada",
-   "narracion": "Bíró más Meyne: *Birome*. De ahí sale la palabra."
+   "narracion": "Bíró más Meyne: *Birome*. De ahí sale la palabra.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Bíró",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "más",
+     "t0": 0.286,
+     "t1": 0.464
+    },
+    {
+     "w": "Meyne:",
+     "t0": 0.464,
+     "t1": 1.089
+    },
+    {
+     "w": "Birome.",
+     "t0": 1.089,
+     "t1": 1.714
+    },
+    {
+     "w": "De",
+     "t0": 1.714,
+     "t1": 1.911
+    },
+    {
+     "w": "ahí",
+     "t0": 1.911,
+     "t1": 2.071
+    },
+    {
+     "w": "sale",
+     "t0": 2.071,
+     "t1": 2.304
+    },
+    {
+     "w": "la",
+     "t0": 2.304,
+     "t1": 2.446
+    },
+    {
+     "w": "palabra.",
+     "t0": 2.446,
+     "t1": 2.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.667,
+    "tomas": 4,
+    "oido": "viro mas main virome de ahi sale la palabra"
+   },
+   "audio": "media/S029/voz/s08.wav",
+   "dur": 3.35,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "Birome"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -117,10 +696,97 @@
    "stickers": [
     {
      "n": "avion",
-     "en": "altura"
+     "en": "altura",
+     "a": 88
     }
    ],
-   "narracion": "La fuerza aérea *británica* la adoptó: escribía en la altura sin perder tinta."
+   "narracion": "La fuerza aérea *británica* la adoptó: escribía en la altura sin perder tinta.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "fuerza",
+     "t0": 0.179,
+     "t1": 0.589
+    },
+    {
+     "w": "aérea",
+     "t0": 0.589,
+     "t1": 0.911
+    },
+    {
+     "w": "británica",
+     "t0": 0.911,
+     "t1": 1.393
+    },
+    {
+     "w": "la",
+     "t0": 1.393,
+     "t1": 1.536
+    },
+    {
+     "w": "adoptó:",
+     "t0": 1.536,
+     "t1": 1.964
+    },
+    {
+     "w": "escribía",
+     "t0": 2.25,
+     "t1": 2.768
+    },
+    {
+     "w": "en",
+     "t0": 2.768,
+     "t1": 2.839
+    },
+    {
+     "w": "la",
+     "t0": 2.839,
+     "t1": 2.911
+    },
+    {
+     "w": "altura",
+     "t0": 2.911,
+     "t1": 3.107
+    },
+    {
+     "w": "sin",
+     "t0": 3.107,
+     "t1": 3.375
+    },
+    {
+     "w": "perder",
+     "t0": 3.375,
+     "t1": 3.679
+    },
+    {
+     "w": "tinta.",
+     "t0": 3.679,
+     "t1": 4.089
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la fuerza aerea britanica la adopto escribia en la altura sin perder tinta"
+   },
+   "audio": "media/S029/voz/s09.wav",
+   "dur": 4.71,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 105,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -131,7 +797,85 @@
    "pose": "explica",
    "escenario": "ciudad",
    "fuente": "DPMA",
-   "narracion": "Después, el francés Marcel *Bich* consiguió los derechos y lanzó la BIC."
+   "narracion": "Después, el francés Marcel *Bich* consiguió los derechos y lanzó la BIC.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Después,",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "el",
+     "t0": 0.786,
+     "t1": 0.857
+    },
+    {
+     "w": "francés",
+     "t0": 0.857,
+     "t1": 1.25
+    },
+    {
+     "w": "Marcel",
+     "t0": 1.25,
+     "t1": 1.518
+    },
+    {
+     "w": "Bich",
+     "t0": 1.518,
+     "t1": 1.75
+    },
+    {
+     "w": "consiguió",
+     "t0": 1.75,
+     "t1": 2.179
+    },
+    {
+     "w": "los",
+     "t0": 2.179,
+     "t1": 2.286
+    },
+    {
+     "w": "derechos",
+     "t0": 2.286,
+     "t1": 2.589
+    },
+    {
+     "w": "y",
+     "t0": 2.589,
+     "t1": 2.821
+    },
+    {
+     "w": "lanzó",
+     "t0": 2.821,
+     "t1": 3.125
+    },
+    {
+     "w": "la",
+     "t0": 3.125,
+     "t1": 3.196
+    },
+    {
+     "w": "BIC.",
+     "t0": 3.196,
+     "t1": 3.464
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.833,
+    "tomas": 4,
+    "oido": "despues el frances marcel beach consiguio los derechos y lanzo la bique"
+   },
+   "audio": "media/S029/voz/s10.wav",
+   "dur": 4.07,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "golpe",
+     "w": "Bich"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -143,12 +887,164 @@
    ],
    "escenario": "abstracto",
    "fuente": "Casa Rosada",
-   "narracion": "Y cada veintinueve de septiembre, su cumpleaños, es el Día del *Inventor*."
+   "narracion": "Y cada veintinueve de septiembre, su cumpleaños, es el Día del *Inventor*.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "cada",
+     "t0": 0.161,
+     "t1": 0.357
+    },
+    {
+     "w": "veintinueve",
+     "t0": 0.357,
+     "t1": 0.786
+    },
+    {
+     "w": "de",
+     "t0": 0.786,
+     "t1": 0.982
+    },
+    {
+     "w": "septiembre,",
+     "t0": 0.982,
+     "t1": 1.464
+    },
+    {
+     "w": "su",
+     "t0": 1.464,
+     "t1": 1.75
+    },
+    {
+     "w": "cumpleaños,",
+     "t0": 1.75,
+     "t1": 2.321
+    },
+    {
+     "w": "es",
+     "t0": 2.321,
+     "t1": 2.518
+    },
+    {
+     "w": "el",
+     "t0": 2.518,
+     "t1": 2.607
+    },
+    {
+     "w": "Día",
+     "t0": 2.607,
+     "t1": 2.75
+    },
+    {
+     "w": "del",
+     "t0": 2.75,
+     "t1": 2.875
+    },
+    {
+     "w": "Inventor.",
+     "t0": 2.875,
+     "t1": 3.143
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y cada veintinueve de septiembre su cumpleanos es el dia del inventor"
+   },
+   "audio": "media/S029/voz/s11.wav",
+   "dur": 3.75,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 90,
+     "tipo": "golpe",
+     "w": "Inventor"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Decile *birome*",
-   "narracion": "Así que cada vez que decís *birome*, decís su apellido."
+   "narracion": "Así que cada vez que decís *birome*, decís su apellido.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "que",
+     "t0": 0.268,
+     "t1": 0.393
+    },
+    {
+     "w": "cada",
+     "t0": 0.393,
+     "t1": 0.554
+    },
+    {
+     "w": "vez",
+     "t0": 0.554,
+     "t1": 0.732
+    },
+    {
+     "w": "que",
+     "t0": 0.732,
+     "t1": 0.857
+    },
+    {
+     "w": "decís",
+     "t0": 0.857,
+     "t1": 1.25
+    },
+    {
+     "w": "birome,",
+     "t0": 1.25,
+     "t1": 2.143
+    },
+    {
+     "w": "decís",
+     "t0": 2.143,
+     "t1": 2.464
+    },
+    {
+     "w": "su",
+     "t0": 2.464,
+     "t1": 2.554
+    },
+    {
+     "w": "apellido.",
+     "t0": 2.554,
+     "t1": 3.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "asi que cada vez que decis virome decis su apellido"
+   },
+   "audio": "media/S029/voz/s12.wav",
+   "dur": 3.62,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "birome"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 43.53,
+ "musica": "musica/pad_ambar.wav"
 }

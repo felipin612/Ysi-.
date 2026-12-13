@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S031",
+  "fecha": "2026-12-13T09:26:14-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S031_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S031_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.203,
+   "bordes": 0.076,
+   "alto_letra_168px": 16.0
+  },
+  "diseno": {
+   "composicion": "numero",
+   "paleta": "historia",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Un hombre sobrevivió a las dos bombas atómicas'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Sobrevivió *dos veces*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta '1945' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['sobrevivio']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "numero (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "número '2'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('numero', 'historia', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.203 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.076 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 16.0 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

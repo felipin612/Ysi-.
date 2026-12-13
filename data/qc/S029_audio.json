@@ -1,0 +1,132 @@
+{
+ "pieza": "S029",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.329,
+  "BAK": 3.909,
+  "OVRL": 3.018,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.378,
+   "BAK": 4.124,
+   "OVRL": 3.166,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
+  },
+  "limite_30dB": {
+   "SIG": 3.366,
+   "BAK": 4.09,
+   "OVRL": 3.14,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
+  },
+  "doble_pasada": {
+   "SIG": 3.387,
+   "BAK": 4.138,
+   "OVRL": 3.181,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.1
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.388,
+   "BAK": 4.127,
+   "OVRL": 3.175,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.8
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.389,
+   "BAK": 4.133,
+   "OVRL": 3.179,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.0
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.386,
+   "BAK": 4.136,
+   "OVRL": 3.179,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.7
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.382,
+  "BAK": 4.143,
+  "OVRL": 3.177,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.3,
+  "despues": -9.0,
+  "reduccion_db": 5.7,
+  "cuadros": 108
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 37.48,
+   "300-1000Hz": 43.34,
+   "1000-3000Hz": 34.32,
+   "3000-6000Hz": 23.98,
+   "6000-10000Hz": 13.66,
+   "10000-16000Hz": 2.5
+  },
+  "despues": {
+   "80-300Hz": 37.05,
+   "300-1000Hz": 42.85,
+   "1000-3000Hz": 33.79,
+   "3000-6000Hz": 23.37,
+   "6000-10000Hz": 12.68,
+   "10000-16000Hz": -2.41
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.53,
+   "3000-6000Hz": -0.61,
+   "6000-10000Hz": -0.98,
+   "10000-16000Hz": -4.91
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.5,
+  "correlacion_con_espectro_de_voz": 0.986
+ },
+ "whisper": {
+  "palabras_antes": 121,
+  "palabras_despues": 121,
+  "diferencia": 0.0496,
+  "antes": "Virome es una marca que nació en Buenos Aires y se volvió palabra. Todo empieza con un húngaro llamado Lazlo Viró. Patentó una lapicera bolita en 1930. La tinta la trabajó su hermano Giorgi, que era químico. A comienzos de los 40, huyendo de la guerra, llegaron a Buenos Aires. En 1943, presentaron la patente del bolígrafo moderno. Con su socio Juan Jorge Main armaron la marca. Víromas Mayne, vírom",
+  "despues": "Virome es una marca que nació en Buenos Aires y se volvió palabra. Todo empieza con un húngaro llamado LasloViro. Patentó una lapicera bolita en 1930. La tinta la trabajó su hermano Georgi, que era químico. A comienzos de los 40, huyendo de la guerra, llegaron a Buenos Aires. En 1943, presentaron la patente del bolígrafo moderno. Con su socio, Juan Jorge Mayn, armaron la marca. Viromas Mayne, Viro"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.0,
+  "final_lufs": -15.0,
+  "final_tp": -2.0
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.669,
+  "duracion_despues": 43.669,
+  "cuadros_antes": 1309,
+  "cuadros_despues": 1309,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

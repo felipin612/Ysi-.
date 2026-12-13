@@ -1,0 +1,970 @@
+{
+ "id": "S028",
+ "formato": "9:16",
+ "out_dir": "media/S028/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Intentá hacerte cosquillas ahora mismo. No funciona, y la culpa es del cerebro.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Si te toca otra persona, te reís. ¿Por qué con vos no?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Porque tu cerebro predice lo que vas a sentir antes de moverte.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Lo mostró un estudio de Londres en mil novecientos noventa y ocho.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Apunta al cerebelo: anticipa tu propio roce y el cerebro lo siente más suave.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Después probaron con un robot que hacía cosquillas siguiendo tu mano.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Con dos décimas de segundo de retraso, ya daba más cosquillas.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "La clave es la sorpresa: lo que tu cerebro no anticipa, no lo apaga.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "Pero lo más raro no nos pasa a nosotros.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Las ratas responden a las cosquillas con algo parecido a la risa.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "Son chillidos de cincuenta kilohercios, demasiado agudos para nuestro oído.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "Así que intentalo otra vez: tu cerebro te va a ganar de nuevo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S028/voz/s01.wav",
+   "dur": 4.01,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "intenta hacerte cosquillas ahora mismo no funciona y la culpa es del cerebro"
+   },
+   "palabras": [
+    {
+     "w": "Intentá",
+     "t0": 0,
+     "t1": 0.482
+    },
+    {
+     "w": "hacerte",
+     "t0": 0.482,
+     "t1": 0.786
+    },
+    {
+     "w": "cosquillas",
+     "t0": 0.786,
+     "t1": 1.214
+    },
+    {
+     "w": "ahora",
+     "t0": 1.214,
+     "t1": 1.429
+    },
+    {
+     "w": "mismo.",
+     "t0": 1.429,
+     "t1": 1.714
+    },
+    {
+     "w": "No",
+     "t0": 2.054,
+     "t1": 2.214
+    },
+    {
+     "w": "funciona,",
+     "t0": 2.214,
+     "t1": 2.589
+    },
+    {
+     "w": "y",
+     "t0": 2.589,
+     "t1": 2.982
+    },
+    {
+     "w": "la",
+     "t0": 2.982,
+     "t1": 3.071
+    },
+    {
+     "w": "culpa",
+     "t0": 3.071,
+     "t1": 3.232
+    },
+    {
+     "w": "es",
+     "t0": 3.232,
+     "t1": 3.411
+    },
+    {
+     "w": "del",
+     "t0": 3.411,
+     "t1": 3.518
+    },
+    {
+     "w": "cerebro.",
+     "t0": 3.518,
+     "t1": 3.893
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S028/voz/s02.wav",
+   "dur": 2.49,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "si te toca otra persona te reis por que con vos no"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "te",
+     "t0": 0.107,
+     "t1": 0.214
+    },
+    {
+     "w": "toca",
+     "t0": 0.214,
+     "t1": 0.411
+    },
+    {
+     "w": "otra",
+     "t0": 0.411,
+     "t1": 0.571
+    },
+    {
+     "w": "persona,",
+     "t0": 0.571,
+     "t1": 0.964
+    },
+    {
+     "w": "te",
+     "t0": 1.196,
+     "t1": 1.268
+    },
+    {
+     "w": "reís.",
+     "t0": 1.268,
+     "t1": 1.589
+    },
+    {
+     "w": "¿Por",
+     "t0": 1.75,
+     "t1": 1.839
+    },
+    {
+     "w": "qué",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "con",
+     "t0": 1.964,
+     "t1": 2.125
+    },
+    {
+     "w": "vos",
+     "t0": 2.125,
+     "t1": 2.25
+    },
+    {
+     "w": "no?",
+     "t0": 2.25,
+     "t1": 2.375
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S028/voz/s03.wav",
+   "dur": 3.78,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "porque tu cerebro predice lo que vas a sentir antes de moverte"
+   },
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "tu",
+     "t0": 0.286,
+     "t1": 0.464
+    },
+    {
+     "w": "cerebro",
+     "t0": 0.464,
+     "t1": 1.036
+    },
+    {
+     "w": "predice",
+     "t0": 1.036,
+     "t1": 1.768
+    },
+    {
+     "w": "lo",
+     "t0": 1.768,
+     "t1": 1.893
+    },
+    {
+     "w": "que",
+     "t0": 1.893,
+     "t1": 2.018
+    },
+    {
+     "w": "vas",
+     "t0": 2.018,
+     "t1": 2.161
+    },
+    {
+     "w": "a",
+     "t0": 2.161,
+     "t1": 2.268
+    },
+    {
+     "w": "sentir",
+     "t0": 2.268,
+     "t1": 2.571
+    },
+    {
+     "w": "antes",
+     "t0": 2.571,
+     "t1": 3.036
+    },
+    {
+     "w": "de",
+     "t0": 3.036,
+     "t1": 3.196
+    },
+    {
+     "w": "moverte.",
+     "t0": 3.196,
+     "t1": 3.661
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S028/voz/s04.wav",
+   "dur": 2.83,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo mostro un estudio de londres en mil novecientos noventa y ocho"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "mostró",
+     "t0": 0.196,
+     "t1": 0.571
+    },
+    {
+     "w": "un",
+     "t0": 0.571,
+     "t1": 0.679
+    },
+    {
+     "w": "estudio",
+     "t0": 0.679,
+     "t1": 0.929
+    },
+    {
+     "w": "de",
+     "t0": 0.929,
+     "t1": 1.125
+    },
+    {
+     "w": "Londres",
+     "t0": 1.125,
+     "t1": 1.5
+    },
+    {
+     "w": "en",
+     "t0": 1.5,
+     "t1": 1.75
+    },
+    {
+     "w": "mil",
+     "t0": 1.75,
+     "t1": 1.943
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.943,
+     "t1": 2.136
+    },
+    {
+     "w": "noventa",
+     "t0": 2.136,
+     "t1": 2.329
+    },
+    {
+     "w": "y",
+     "t0": 2.329,
+     "t1": 2.521
+    },
+    {
+     "w": "ocho.",
+     "t0": 2.521,
+     "t1": 2.714
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S028/voz/s05.wav",
+   "dur": 4.08,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "apunta al cerebelo anticipa tu propio roce y el cerebro lo siente mas suave"
+   },
+   "palabras": [
+    {
+     "w": "Apunta",
+     "t0": 0,
+     "t1": 0.482
+    },
+    {
+     "w": "al",
+     "t0": 0.482,
+     "t1": 0.589
+    },
+    {
+     "w": "cerebelo:",
+     "t0": 0.589,
+     "t1": 1.089
+    },
+    {
+     "w": "anticipa",
+     "t0": 1.536,
+     "t1": 1.893
+    },
+    {
+     "w": "tu",
+     "t0": 1.893,
+     "t1": 1.982
+    },
+    {
+     "w": "propio",
+     "t0": 1.982,
+     "t1": 2.143
+    },
+    {
+     "w": "roce",
+     "t0": 2.143,
+     "t1": 2.571
+    },
+    {
+     "w": "y",
+     "t0": 2.571,
+     "t1": 2.804
+    },
+    {
+     "w": "el",
+     "t0": 2.804,
+     "t1": 2.911
+    },
+    {
+     "w": "cerebro",
+     "t0": 2.911,
+     "t1": 3.214
+    },
+    {
+     "w": "lo",
+     "t0": 3.214,
+     "t1": 3.321
+    },
+    {
+     "w": "siente",
+     "t0": 3.321,
+     "t1": 3.554
+    },
+    {
+     "w": "más",
+     "t0": 3.554,
+     "t1": 3.714
+    },
+    {
+     "w": "suave.",
+     "t0": 3.714,
+     "t1": 3.982
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S028/voz/s06.wav",
+   "dur": 3.16,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "despues probaron con un robot que hacia cosquillas siguiendo tu mano"
+   },
+   "palabras": [
+    {
+     "w": "Después",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "probaron",
+     "t0": 0.643,
+     "t1": 0.946
+    },
+    {
+     "w": "con",
+     "t0": 0.946,
+     "t1": 1.089
+    },
+    {
+     "w": "un",
+     "t0": 1.089,
+     "t1": 1.196
+    },
+    {
+     "w": "robot",
+     "t0": 1.196,
+     "t1": 1.411
+    },
+    {
+     "w": "que",
+     "t0": 1.411,
+     "t1": 1.607
+    },
+    {
+     "w": "hacía",
+     "t0": 1.607,
+     "t1": 1.768
+    },
+    {
+     "w": "cosquillas",
+     "t0": 1.768,
+     "t1": 2.286
+    },
+    {
+     "w": "siguiendo",
+     "t0": 2.286,
+     "t1": 2.768
+    },
+    {
+     "w": "tu",
+     "t0": 2.768,
+     "t1": 2.875
+    },
+    {
+     "w": "mano.",
+     "t0": 2.875,
+     "t1": 3.054
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S028/voz/s07.wav",
+   "dur": 3.13,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "con dos decimas de segundo de retraso ya daba mas cosquillas"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "dos",
+     "t0": 0.214,
+     "t1": 0.429
+    },
+    {
+     "w": "décimas",
+     "t0": 0.429,
+     "t1": 0.857
+    },
+    {
+     "w": "de",
+     "t0": 0.857,
+     "t1": 0.982
+    },
+    {
+     "w": "segundo",
+     "t0": 0.982,
+     "t1": 1.268
+    },
+    {
+     "w": "de",
+     "t0": 1.268,
+     "t1": 1.429
+    },
+    {
+     "w": "retraso,",
+     "t0": 1.429,
+     "t1": 1.893
+    },
+    {
+     "w": "ya",
+     "t0": 1.982,
+     "t1": 2.179
+    },
+    {
+     "w": "daba",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "más",
+     "t0": 2.393,
+     "t1": 2.589
+    },
+    {
+     "w": "cosquillas.",
+     "t0": 2.589,
+     "t1": 3.018
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S028/voz/s08.wav",
+   "dur": 3.53,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la clave es la sorpresa lo que tu cerebro no anticipa no lo apaga"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "clave",
+     "t0": 0.196,
+     "t1": 0.571
+    },
+    {
+     "w": "es",
+     "t0": 0.571,
+     "t1": 0.786
+    },
+    {
+     "w": "la",
+     "t0": 0.786,
+     "t1": 0.875
+    },
+    {
+     "w": "sorpresa:",
+     "t0": 0.875,
+     "t1": 1.321
+    },
+    {
+     "w": "lo",
+     "t0": 1.536,
+     "t1": 1.643
+    },
+    {
+     "w": "que",
+     "t0": 1.643,
+     "t1": 1.732
+    },
+    {
+     "w": "tu",
+     "t0": 1.732,
+     "t1": 1.857
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.857,
+     "t1": 2.196
+    },
+    {
+     "w": "no",
+     "t0": 2.196,
+     "t1": 2.304
+    },
+    {
+     "w": "anticipa,",
+     "t0": 2.304,
+     "t1": 2.839
+    },
+    {
+     "w": "no",
+     "t0": 2.964,
+     "t1": 3.054
+    },
+    {
+     "w": "lo",
+     "t0": 3.054,
+     "t1": 3.143
+    },
+    {
+     "w": "apaga.",
+     "t0": 3.143,
+     "t1": 3.411
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S028/voz/s09.wav",
+   "dur": 1.88,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "pero lo mas raro no nos pasa a nosotros"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "lo",
+     "t0": 0.196,
+     "t1": 0.321
+    },
+    {
+     "w": "más",
+     "t0": 0.321,
+     "t1": 0.518
+    },
+    {
+     "w": "raro",
+     "t0": 0.518,
+     "t1": 0.839
+    },
+    {
+     "w": "no",
+     "t0": 0.839,
+     "t1": 1.107
+    },
+    {
+     "w": "nos",
+     "t0": 1.107,
+     "t1": 1.214
+    },
+    {
+     "w": "pasa",
+     "t0": 1.214,
+     "t1": 1.464
+    },
+    {
+     "w": "a",
+     "t0": 1.464,
+     "t1": 1.589
+    },
+    {
+     "w": "nosotros.",
+     "t0": 1.589,
+     "t1": 1.768
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S028/voz/s10.wav",
+   "dur": 3.01,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las ratas responden a las cosquillas con algo parecido a la risa"
+   },
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "ratas",
+     "t0": 0.232,
+     "t1": 0.571
+    },
+    {
+     "w": "responden",
+     "t0": 0.571,
+     "t1": 1.071
+    },
+    {
+     "w": "a",
+     "t0": 1.071,
+     "t1": 1.125
+    },
+    {
+     "w": "las",
+     "t0": 1.125,
+     "t1": 1.232
+    },
+    {
+     "w": "cosquillas",
+     "t0": 1.232,
+     "t1": 1.661
+    },
+    {
+     "w": "con",
+     "t0": 1.661,
+     "t1": 1.821
+    },
+    {
+     "w": "algo",
+     "t0": 1.821,
+     "t1": 1.982
+    },
+    {
+     "w": "parecido",
+     "t0": 1.982,
+     "t1": 2.393
+    },
+    {
+     "w": "a",
+     "t0": 2.393,
+     "t1": 2.482
+    },
+    {
+     "w": "la",
+     "t0": 2.482,
+     "t1": 2.536
+    },
+    {
+     "w": "risa.",
+     "t0": 2.536,
+     "t1": 2.911
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S028/voz/s11.wav",
+   "dur": 4.03,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "son chillidos de cincuenta kilohercios demasiado agudos para nuestro oido"
+   },
+   "palabras": [
+    {
+     "w": "Son",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "chillidos",
+     "t0": 0.268,
+     "t1": 0.768
+    },
+    {
+     "w": "de",
+     "t0": 0.768,
+     "t1": 1.0
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.0,
+     "t1": 1.393
+    },
+    {
+     "w": "kilohercios,",
+     "t0": 1.393,
+     "t1": 1.982
+    },
+    {
+     "w": "demasiado",
+     "t0": 1.982,
+     "t1": 2.536
+    },
+    {
+     "w": "agudos",
+     "t0": 2.536,
+     "t1": 3.125
+    },
+    {
+     "w": "para",
+     "t0": 3.125,
+     "t1": 3.375
+    },
+    {
+     "w": "nuestro",
+     "t0": 3.375,
+     "t1": 3.589
+    },
+    {
+     "w": "oído.",
+     "t0": 3.589,
+     "t1": 3.911
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S028/voz/s12.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que intentalo otra vez tu cerebro te va a ganar de nuevo"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "que",
+     "t0": 0.286,
+     "t1": 0.446
+    },
+    {
+     "w": "intentalo",
+     "t0": 0.446,
+     "t1": 0.964
+    },
+    {
+     "w": "otra",
+     "t0": 0.964,
+     "t1": 1.107
+    },
+    {
+     "w": "vez:",
+     "t0": 1.107,
+     "t1": 1.411
+    },
+    {
+     "w": "tu",
+     "t0": 1.625,
+     "t1": 1.732
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.732,
+     "t1": 2.107
+    },
+    {
+     "w": "te",
+     "t0": 2.107,
+     "t1": 2.196
+    },
+    {
+     "w": "va",
+     "t0": 2.196,
+     "t1": 2.321
+    },
+    {
+     "w": "a",
+     "t0": 2.321,
+     "t1": 2.375
+    },
+    {
+     "w": "ganar",
+     "t0": 2.375,
+     "t1": 2.625
+    },
+    {
+     "w": "de",
+     "t0": 2.625,
+     "t1": 2.696
+    },
+    {
+     "w": "nuevo.",
+     "t0": 2.696,
+     "t1": 2.893
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-13T11:22:13+0000",
+ "seconds": 799
+}

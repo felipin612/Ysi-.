@@ -1,0 +1,66 @@
+[
+ {
+  "id": "S028",
+  "fecha": "2026-12-13T08:26:42-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S028_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S028_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.204,
+   "bordes": 0.064,
+   "alto_letra_168px": 17.8
+  },
+  "diseno": {
+   "composicion": "personaje",
+   "paleta": "cuerpo",
+   "pose": "feliz"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Es imposible hacerte cosquillas a vos mismo: tu cerebro te gana'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Intentalo *solo*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "personaje (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "personaje con pose 'feliz'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('personaje', 'cuerpo', 'feliz') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.204 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.064 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 17.8 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

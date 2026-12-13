@@ -1,0 +1,132 @@
+{
+ "pieza": "S031",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.179,
+  "BAK": 3.81,
+  "OVRL": 2.848,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.328,
+   "BAK": 4.11,
+   "OVRL": 3.113,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.323,
+   "BAK": 4.099,
+   "OVRL": 3.104,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "doble_pasada": {
+   "SIG": 3.355,
+   "BAK": 4.129,
+   "OVRL": 3.145,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.8
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.315,
+   "BAK": 4.131,
+   "OVRL": 3.111,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.341,
+   "BAK": 4.138,
+   "OVRL": 3.136,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.6
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.338,
+   "BAK": 4.136,
+   "OVRL": 3.132,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.331,
+  "BAK": 4.143,
+  "OVRL": 3.132,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.2,
+  "despues": -5.8,
+  "reduccion_db": 3.6,
+  "cuadros": 107
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.32,
+   "300-1000Hz": 43.07,
+   "1000-3000Hz": 34.4,
+   "3000-6000Hz": 24.2,
+   "6000-10000Hz": 14.54,
+   "10000-16000Hz": 2.37
+  },
+  "despues": {
+   "80-300Hz": 37.91,
+   "300-1000Hz": 42.59,
+   "1000-3000Hz": 33.88,
+   "3000-6000Hz": 23.64,
+   "6000-10000Hz": 13.79,
+   "10000-16000Hz": -2.35
+  },
+  "cambio_db": {
+   "80-300Hz": -0.41,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.56,
+   "6000-10000Hz": -0.75,
+   "10000-16000Hz": -4.72
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.9,
+  "correlacion_con_espectro_de_voz": 0.989
+ },
+ "whisper": {
+  "palabras_antes": 121,
+  "palabras_despues": 120,
+  "diferencia": 0.0207,
+  "antes": "sobrevivió a dos bombas atómicas, con tres días de diferente. Se llamaba Tsutomu Yamaguchi y su historia parece inventada, pero no. Era ingeniero naval de Mitsubishi y estaba en Hiroshima por trabajo. El 6 de agosto, la bomba explotó a unos tres kilómetros. Sufrió que mauras graves y se le rompieron los dos tímpanos. Erido volvió a su ciudad para recuperarse, Nagasaki. En Nagasaki le contó a su je",
+  "despues": "sobrevivió a dos bombas atómicas, con tres días de diferente. Se llamaba Tsutomuyamaguchi, y su historia parece inventada, pero no. Era ingeniero naval de Mitsubishi y estaba en Hiroshima por trabajo. El 6 de agosto, la bomba explotó a unos tres kilómetros. Sufrió que maduras graves y se le rompieron los dos tímpanos. Erido volvió a su ciudad para recuperarse, Nagasaki. En Nagasaki le contó a su j"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.4,
+  "final_lufs": -15.0,
+  "final_tp": -1.4
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.434,
+  "duracion_despues": 43.434,
+  "cuadros_antes": 1302,
+  "cuadros_despues": 1302,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

@@ -1,1 +1,2 @@
 {"t": "2026-12-13T08:04:27-03:00", "nivel": "info", "origen": "director", "mensaje": "Ciclo de Producción 13/12: pedido P025 (S028 cosquillas, S029 birome, S030 perihelio, S031 Yamaguchi) subido como pendiente; cubre los cortos del 16 y 17/12", "solucion": ""}
+{"t": "2026-12-13T09:26:35-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P025 listo: S028, S029, S030, S031", "solucion": ""}
