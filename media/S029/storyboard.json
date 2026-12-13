@@ -1,0 +1,154 @@
+{
+ "id": "S029",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "idea": "I043",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-13",
+  "notas": "Fuentes abiertas el 13/12: Casa Rosada (Día del Inventor, 29/09, por el nacimiento de Biro; 'patented in 1943'; Birome = acrónimo de Biro y Meyne; adoptada por la fuerza aérea británica porque escribía en altura sin perder tinta; murió el 24/10/1985 en Buenos Aires). DPMA (nació el 29/09/1899 en Budapest; patentes de 1938 en varios países; su hermano György, químico, trabajó la tinta; Marcel Bich licenció el diseño y lanzó la BIC Cristal en 1950). ASME (primera patente en Hungría, 1938). RAE, Diccionario histórico: birome, de la marca registrada Birome, apellidos de Biró y Johann Meyne; usado en Argentina, Uruguay y Paraguay. Llegada a la Argentina: las fuentes dicen 1940 o 1943 → se dice 'a comienzos de los cuarenta'. Fecha exacta de la patente argentina en disputa (10 o 17/06/1943) → solo '1943', como presentación. Año de la compra de Bich en disputa → no se dice. Cifra de bolígrafos de la RAF en disputa → no se dice."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Nació *acá*",
+   "etiqueta": "BIROME",
+   "pose": "sorpresa",
+   "iconos": [
+    "libro"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "stickers": [
+    {
+     "n": "bandera_arg",
+     "en": "Buenos"
+    }
+   ],
+   "narracion": "*Birome* es una marca que nació en Buenos Aires y se volvió palabra."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién era *Bíró*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Todo empieza con un húngaro llamado László *Bíró*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Patente en *1938*",
+    "Hungría"
+   ],
+   "pose": "señala",
+   "objeto": "pergamino",
+   "escenario": "antiguo",
+   "fuente": "ASME · DPMA",
+   "narracion": "Patentó una lapicera a *bolita* en mil novecientos treinta y ocho."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "objeto": "molecula",
+   "globo": "La tinta, mi parte",
+   "escenario": "laboratorio",
+   "narracion": "La tinta la trabajó su hermano *György*, que era químico."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Buenos *Aires*",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "barco",
+     "en": "guerra"
+    }
+   ],
+   "narracion": "A comienzos de los cuarenta, huyendo de la *guerra*, llegaron a Buenos Aires."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*1943*",
+    "patente en Argentina"
+   ],
+   "pose": "feliz",
+   "objeto": "pergamino",
+   "escenario": "interior",
+   "fuente": "Casa Rosada",
+   "narracion": "En mil novecientos cuarenta y tres presentaron la patente del bolígrafo *moderno*."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "globo": "¡Socios!",
+   "iconos": [
+    "personas"
+   ],
+   "escenario": "oficina",
+   "narracion": "Con su socio, Juan Jorge *Meyne*, armaron la marca."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Bíró + Meyne",
+    "= *BIROME*"
+   ],
+   "personaje": false,
+   "escenario": "abstracto",
+   "fuente": "RAE · Casa Rosada",
+   "narracion": "Bíró más Meyne: *Birome*. De ahí sale la palabra."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "señala",
+   "objeto": "avion",
+   "texto": "Fuerza aérea *británica*",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "avion",
+     "en": "altura"
+    }
+   ],
+   "narracion": "La fuerza aérea *británica* la adoptó: escribía en la altura sin perder tinta."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Marcel *Bich*",
+    "BIC Cristal, 1950"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "fuente": "DPMA",
+   "narracion": "Después, el francés Marcel *Bich* consiguió los derechos y lanzó la BIC."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Día del *Inventor*",
+   "sub": "29 de septiembre",
+   "iconos": [
+    "calendario",
+    "bombilla"
+   ],
+   "escenario": "abstracto",
+   "fuente": "Casa Rosada",
+   "narracion": "Y cada veintinueve de septiembre, su cumpleaños, es el Día del *Inventor*."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Decile *birome*",
+   "narracion": "Así que cada vez que decís *birome*, decís su apellido."
+  }
+ ]
+}

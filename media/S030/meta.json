@@ -1,0 +1,39 @@
+{
+ "id": "S030",
+ "idea": "I056",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "En enero estamos más cerca del Sol: ¿por qué el norte tiene invierno?",
+ "descripcion": "El calor de diciembre en el hemisferio sur no viene de la distancia al Sol. La Tierra pasa por su punto más cercano (perihelio) el 3 de enero de 2027, a unos 147,1 millones de km, y por el más lejano (afelio) el 5 de julio, a unos 152,1 millones: apenas un 3 % de diferencia, demasiado poco para causar las estaciones. La causa es la inclinación del eje terrestre, de unos 23,4°: en diciembre el hemisferio sur queda de cara al Sol, que sube más alto, sus rayos llegan más directos y los días son más largos (en Buenos Aires, unas 14 h 29 min de luz en el solsticio, dato de 2025). El solsticio de diciembre de 2026 es el 21/12 a las 20:50 UTC (17:50 hora argentina).\n\nFuentes:\n- U.S. Naval Observatory, The Seasons and the Earth's Orbit. https://aa.usno.navy.mil/faq/seasons_orbit\n- NOAA NESDIS, Why does Earth have seasons? https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons\n- timeanddate, Perihelion, aphelion and solstices. https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html\n- timeanddate, Buenos Aires: salida y puesta del sol (diciembre). https://timeanddate.com/sun/argentina/buenos-aires?month=12\n- EarthSky, December solstice 2026. https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #verano #solsticio #ciencia #datoscuriosos",
+ "etiquetas": [
+  "estaciones",
+  "por qué hace calor en diciembre",
+  "perihelio",
+  "solsticio",
+  "eje de la Tierra",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "☀️ En enero la Tierra está más cerca del Sol... y en el norte es invierno. Entonces, ¿de dónde sale el calor de diciembre? #verano #solsticio #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "Estar más cerca del Sol no da calor: el norte tiene invierno en enero",
+  "texto": "No es la *distancia*",
+  "composicion": "versus",
+  "protagonista": "sol",
+  "objeto_b": "hielo",
+  "separador": "vs",
+  "paleta": "sol",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "En enero estamos más cerca del Sol. Y en el norte, pleno invierno.",
+  "alternativas": [
+   "Todos creen que en verano estamos más cerca del Sol. Es al revés.",
+   "El 3 de enero la Tierra está lo más cerca del Sol, y allá nieva."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

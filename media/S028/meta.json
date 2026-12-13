@@ -1,0 +1,38 @@
+{
+ "id": "S028",
+ "idea": "I064",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué no podés hacerte cosquillas a vos mismo?",
+ "descripcion": "No podés hacerte cosquillas porque tu cerebro predice lo que vas a sentir cuando te movés y le baja el volumen a esa sensación. En 1998, Sarah-Jayne Blakemore, Daniel Wolpert y Chris Frith (Londres) midieron con resonancia que el cerebelo se desactiva con el roce propio y propusieron que es la señal que cancela la sensación. En 1999 probaron con un robot: cuanto más retraso había entre tu movimiento y el roce (0,1, 0,2 o 0,3 s), más cosquillas daba. Y las ratas también tienen cosquillas: en 2016, Ishiyama y Brecht (Universidad Humboldt de Berlín) registraron en la revista Science neuronas que responden a las cosquillas; las ratas contestan con chillidos ultrasónicos de unos 50 kHz, algo parecido a la risa.\n\nFuentes:\n- Blakemore, Wolpert y Frith (1998), Central cancellation of self-produced tickle sensation, Nature Neuroscience 1:635-640. https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf\n- Blakemore, Frith y Wolpert (1999), Spatio-temporal prediction modulates the perception of self-produced stimuli, J. Cognitive Neuroscience 11:551-559. https://Gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf\n- Nature News (2016), Rats laugh when you tickle them. https://www.nature.com/articles/nature.2016.20973\n- ScienceDaily / Humboldt-Universität (10/11/2016), Tickling rats. https://www.sciencedaily.com/releases/2016/11/161110152342.htm\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cosquillas #cerebro #ciencia #datoscuriosos",
+ "etiquetas": [
+  "cosquillas",
+  "por qué no me puedo hacer cosquillas",
+  "cerebro",
+  "cerebelo",
+  "ciencia",
+  "datos curiosos",
+  "ratas"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "🤭 Intentá hacerte cosquillas... no funciona. La culpa es de tu cerebro (y las ratas sí se 'ríen'). #cosquillas #cerebro #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "Es imposible hacerte cosquillas a vos mismo: tu cerebro te gana",
+  "texto": "Intentalo *solo*",
+  "composicion": "personaje",
+  "pose": "feliz",
+  "objeto": "cerebro",
+  "paleta": "cuerpo",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Intentá hacerte cosquillas ahora mismo. No funciona, y la culpa es del cerebro.",
+  "alternativas": [
+   "Hay algo que otra persona puede hacerte y vos nunca.",
+   "Las ratas se ríen. Vos no podés hacerte cosquillas."
+  ],
+  "tipo": "pregunta directa"
+ },
+ "demo": false
+}

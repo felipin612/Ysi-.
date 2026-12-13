@@ -1,0 +1,39 @@
+{
+ "id": "S031",
+ "idea": "I065",
+ "categoria": "E",
+ "largo_relacionado": null,
+ "titulo": "Tsutomu Yamaguchi: el hombre que sobrevivió a Hiroshima y Nagasaki",
+ "descripcion": "Tsutomu Yamaguchi, ingeniero naval de Mitsubishi Heavy Industries, estaba en Hiroshima por trabajo el 6 de agosto de 1945, a unos 3 km de la explosión: sufrió quemaduras graves y se le rompieron los tímpanos. Volvió a su ciudad, Nagasaki, y el 9 de agosto le estaba contando a su jefe lo que había visto cuando explotó la segunda bomba, también a unos 3 km. Sobrevivió otra vez. Se estima que al menos 165 personas vivieron las dos bombas, pero en 2009 Japón lo reconoció oficialmente a él como el primero y único sobreviviente de ambas. Murió el 4 de enero de 2010, a los 93 años.\n\nFuentes:\n- Guinness World Records, First confirmed person to survive two nuclear attacks. https://www.guinnessworldrecords.com/world-records/first-confirmed-person-to-survive-two-nuclear-attacks\n- History.com, The man who survived two atomic bombs. https://history.com/news/the-man-who-survived-two-atomic-bombs\n- The Japan Times (26/03/2009), Man, 93, officially declared survivor of both bombs. https://japantimes.co.jp/news/2009/03/26/national/man-93-officially-declared-survivor-of-both-bombs\n- RTÉ (06/01/2010). https://www.rte.ie/news/2010/0106/126036-japan\n- Hiroshima Peace Media. https://www.hiroshimapeacemedia.jp/?p=14868\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #historia #hiroshima #nagasaki #datoscuriosos",
+ "etiquetas": [
+  "Tsutomu Yamaguchi",
+  "Hiroshima",
+  "Nagasaki",
+  "sobreviviente de dos bombas",
+  "historia",
+  "1945",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Sobrevivió a Hiroshima y, tres días después, a Nagasaki. La historia real de Tsutomu Yamaguchi. #historia #hiroshima #nagasaki #datoscuriosos",
+ "miniatura": {
+  "idea": "Un hombre sobrevivió a las dos bombas atómicas",
+  "texto": "Sobrevivió *dos veces*",
+  "etiqueta": "1945",
+  "composicion": "numero",
+  "numero": "2",
+  "protagonista": "alerta",
+  "paleta": "historia",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Sobrevivió a dos bombas atómicas, con tres días de diferencia.",
+  "alternativas": [
+   "Estaba en Hiroshima. Tres días después, en Nagasaki.",
+   "Solo una persona fue reconocida por sobrevivir a las dos bombas."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

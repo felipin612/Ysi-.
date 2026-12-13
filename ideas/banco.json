@@ -948,11 +948,14 @@
     "serie": 7
    },
    "puntaje_total": 76.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "László Bíró y la patente argentina; verificar fechas y patente con fuentes primarias. Todo dato se verifica antes de producir."
+   "nota": "László Bíró y la patente argentina; verificar fechas y patente con fuentes primarias. Todo dato se verifica antes de producir.",
+   "piezas": [
+    "S029"
+   ]
   },
   {
    "id": "I044",
@@ -1243,11 +1246,14 @@
     "serie": 7
    },
    "puntaje_total": 71.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-08",
    "creada_por": "tendencias (t003)",
-   "nota": "t003: estacional; sirve para todo el público hispano. Verificar con NASA (inclinación del eje; perihelio en enero). No producir la misma semana que I053."
+   "nota": "t003: estacional; sirve para todo el público hispano. Verificar con NASA (inclinación del eje; perihelio en enero). No producir la misma semana que I053.",
+   "piezas": [
+    "S030"
+   ]
   },
   {
    "id": "I057",
@@ -1358,6 +1364,54 @@
    "creada_por": "tendencias",
    "nota": "t005: estacional (18–23/12), complementa I039 (vitel toné) sin repetir la misma semana. Tema sugerido: ningún dato verificado todavía (origen del panettone, llegada con la inmigración italiana); verificar con fuentes históricas antes de producir.",
    "piezas": null
+  },
+  {
+   "id": "I064",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué no podés hacerte cosquillas a vos mismo? (y las ratas sí se 'ríen')",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 76.0,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2026-12-13",
+   "creada_por": "director (datos propios t005: ganchos de cuerpo rinden más)",
+   "nota": "Verificado 13/12: Blakemore et al. 1998/1999, Ishiyama y Brecht 2016.",
+   "piezas": [
+    "S028"
+   ]
+  },
+  {
+   "id": "I065",
+   "categoria": "E",
+   "titulo_provisional": "Tsutomu Yamaguchi: sobrevivió a Hiroshima y a Nagasaki",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 9,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 9,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 7
+   },
+   "puntaje_total": 75.5,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2026-12-13",
+   "creada_por": "director (datos propios t005: ganchos de persona rinden más)",
+   "nota": "Verificado 13/12: Guinness, History.com, Japan Times, RTÉ, Hiroshima Peace Media. Tono respetuoso.",
+   "piezas": [
+    "S031"
+   ]
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

@@ -1,0 +1,146 @@
+{
+ "id": "S028",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "laboratorio",
+ "categoria": "C",
+ "idea": "I064",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-13",
+  "notas": "Fuentes abiertas el 13/12: Blakemore, Wolpert y Frith, 'Central cancellation of self-produced tickle sensation', Nature Neuroscience 1(7):635-640, 1998 (autoprovocado se califica menos 'tickly'; el cerebelo anterior derecho se desactiva con el movimiento propio; proponen que el cerebelo da la señal que cancela la respuesta: se dice 'apunta al cerebelo', no 'demostró'); grupo en Londres (Wellcome Dept. of Cognitive Neurology / Institute of Neurology, hoy UCL). Blakemore, Frith y Wolpert, J. Cognitive Neuroscience 11(5):551-559, 1999: robot, retrasos 0/100/200/300 ms; 'the tickliness rating increased significantly with increasing delay' (con 200 ms ya se siente casi como el de otro). Ishiyama y Brecht, Science 354:756-759, 2016 (neuronas de la corteza somatosensorial de rata responden a las cosquillas); ScienceDaily/Humboldt 10/11/2016: 'laughter-calls' a 50 kHz (ultrasonido). Se dice 'algo parecido a la risa', no risa literal."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Probá *ahora*",
+   "etiqueta": "COSQUILLAS",
+   "pose": "sorpresa",
+   "iconos": [
+    "cerebro",
+    "pregunta"
+   ],
+   "escenario": "laboratorio",
+   "fondo3d": "cerebro",
+   "narracion": "*Intentá* hacerte cosquillas ahora mismo. No funciona, y la culpa es del *cerebro*."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *no*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Si te toca otra persona, te reís. ¿Por qué con *vos* no?"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Tu cerebro",
+    "*predice*"
+   ],
+   "pose": "explica",
+   "objeto": "cerebro",
+   "escenario": "laboratorio",
+   "narracion": "Porque tu cerebro *predice* lo que vas a sentir antes de moverte."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Londres, *1998*",
+   "sub": "Nature Neuroscience",
+   "iconos": [
+    "libro",
+    "lupa"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Lo mostró un estudio de *Londres* en mil novecientos noventa y ocho."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "objeto": "cerebro",
+   "globo": "¡Ya sé lo que viene!",
+   "escenario": "laboratorio",
+   "narracion": "Apunta al *cerebelo*: anticipa tu propio roce y el cerebro lo siente más suave."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "sostiene",
+   "texto": "Un *robot*",
+   "iconos": [
+    "rayo"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Después probaron con un *robot* que hacía cosquillas siguiendo tu mano."
+  },
+  {
+   "tipo": "numero",
+   "valor": 0.2,
+   "decimales": 1,
+   "sufijo": " s",
+   "etiqueta": "de retraso y tu propio roce ya da más cosquillas",
+   "fuente": "J. Cogn. Neurosci. 1999",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "Con dos *décimas* de segundo de retraso, ya daba más cosquillas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin *sorpresa*",
+    "no hay cosquillas"
+   ],
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "narracion": "La clave es la *sorpresa*: lo que tu cerebro no anticipa, no lo apaga."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y los *animales*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "Pero lo más *raro* no nos pasa a nosotros."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Las *ratas*",
+    "también se 'ríen'"
+   ],
+   "pose": "feliz",
+   "escenario": "laboratorio",
+   "fuente": "Science (2016)",
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "risa"
+    }
+   ],
+   "narracion": "Las *ratas* responden a las cosquillas con algo parecido a la risa."
+  },
+  {
+   "tipo": "numero",
+   "valor": 50,
+   "sufijo": " kHz",
+   "etiqueta": "chillidos ultrasónicos: no los podemos oír",
+   "fuente": "Humboldt U. (2016)",
+   "iconos": [
+    "nota_musical"
+   ],
+   "narracion": "Son chillidos de cincuenta *kilohercios*, demasiado agudos para nuestro oído."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Probá *otra vez*",
+   "narracion": "Así que intentalo otra vez: tu cerebro te va a *ganar* de nuevo."
+  }
+ ]
+}

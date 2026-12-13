@@ -1,0 +1,38 @@
+{
+ "id": "S029",
+ "idea": "I043",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "Por qué en Argentina le decimos birome a la lapicera",
+ "descripcion": "Birome es una marca que nació en Buenos Aires y se volvió palabra. El húngaro László Bíró (Budapest, 29/09/1899) patentó una lapicera a bolita en 1938, en Hungría y otros países; su hermano György, químico, trabajó la tinta. A comienzos de los años 40, huyendo de la guerra, llegaron a Buenos Aires, y en 1943 presentaron la patente del bolígrafo moderno. Con su socio Juan Jorge Meyne crearon la marca Birome: Bíró + Meyne. La fuerza aérea británica la adoptó porque escribía en la altura sin perder tinta, y el francés Marcel Bich consiguió los derechos de la patente y lanzó la BIC Cristal en 1950. Bíró murió en Buenos Aires el 24/10/1985; por su nacimiento, cada 29 de septiembre es el Día del Inventor en Argentina.\n\nFuentes:\n- Casa Rosada, Día del Inventor: homenaje a Ladislao José Biro. https://casarosada.gob.ar/international/latest-news/50685-inventor-s-day-tribute-to-ladislao-jose-biro-the-genius-behind-the-ballpoint-pen\n- DPMA, Inventions that made history: the ballpoint pen. https://www.dpma.de/en/explore/milestones/inventions-that-made-history/ballpoint-pen\n- ASME, Birome Ballpoint Pen Collection. https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who We Are/Engineering History/Landmarks/236-Birome-Ballpoint-Pen-Collection.pdf\n- RAE, Diccionario histórico de la lengua española: birome. https://www.rae.es/dhle/birome\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #birome #argentina #inventos #datoscuriosos",
+ "etiquetas": [
+  "birome",
+  "Bíró",
+  "bolígrafo",
+  "lapicera",
+  "inventos argentinos",
+  "Día del Inventor",
+  "Argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "🖊️ ¿Por qué le decimos birome? Es una marca nacida en Buenos Aires: Bíró + Meyne. #birome #argentina #inventos #datoscuriosos",
+ "miniatura": {
+  "idea": "La palabra birome sale de dos apellidos y nació en Buenos Aires",
+  "texto": "Nació en *Buenos Aires*",
+  "composicion": "heroe",
+  "protagonista": "bandera_arg",
+  "paleta": "argentina",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Birome es una marca que nació en Buenos Aires y se volvió palabra.",
+  "alternativas": [
+   "Le decís birome y estás diciendo el apellido de un húngaro.",
+   "La lapicera que usás todos los días tiene nombre porteño."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

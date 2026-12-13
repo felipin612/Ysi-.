@@ -1,0 +1,165 @@
+{
+ "id": "S030",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "espacio",
+ "categoria": "D",
+ "idea": "I056",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-13",
+  "notas": "Fuentes abiertas el 13/12: USNO (las estaciones se deben a la inclinación de 23,4° del eje; la distancia al Sol en el perihelio es solo ~3 % menor que en el afelio, 'too weak to cause the seasons'); NOAA NESDIS (la distancia no es la causa; eje inclinado); timeanddate (perihelio 2027: 03/01 02:38 UTC, 91.406.556 mi ≈ 147,1 millones de km; afelio 2027: 05/07, 94.510.857 mi ≈ 152,1 millones de km; Buenos Aires el 21/12/2025: 14:28:51 de luz); EarthSky (solsticio de diciembre de 2026: 21/12 20:50 UTC = 17:50 hora argentina). No se usa el 7 % de radiación (solo fuente educativa)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Más *cerca*, más frío",
+   "etiqueta": "ENERO",
+   "pose": "sorpresa",
+   "iconos": [
+    "sol",
+    "planeta"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "En enero estamos más *cerca* del Sol. Y en el norte, pleno *invierno*."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Entonces *qué*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "O sea que el calor de diciembre no viene de la *distancia*."
+  },
+  {
+   "tipo": "numero",
+   "valor": 147.1,
+   "decimales": 1,
+   "sufijo": " M km",
+   "etiqueta": "millones de km: lo más cerca del Sol (3 de enero de 2027)",
+   "fuente": "timeanddate",
+   "iconos": [
+    "sol"
+   ],
+   "narracion": "El tres de enero estaremos a ciento cuarenta y siete *millones* de kilómetros."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Casi *igual*",
+   "a": {
+    "titulo": "Enero",
+    "puntos": [
+     "147 M km",
+     "más cerca"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "Julio",
+    "puntos": [
+     "152 M km",
+     "más lejos"
+    ],
+    "icono": "luna"
+   },
+   "fuente": "timeanddate · USNO",
+   "narracion": "Y en julio, apenas un tres por ciento más *lejos*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La clave:",
+    "el *eje*"
+   ],
+   "pose": "explica",
+   "objeto": "planeta",
+   "escenario": "espacio",
+   "narracion": "La verdadera causa es otra: la Tierra gira *inclinada*."
+  },
+  {
+   "tipo": "numero",
+   "valor": 23.4,
+   "decimales": 1,
+   "sufijo": "°",
+   "etiqueta": "de inclinación del eje de la Tierra",
+   "fuente": "USNO",
+   "iconos": [
+    "planeta"
+   ],
+   "narracion": "Su eje está inclinado veintitrés coma cuatro *grados*."
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Diciembre: el *sur* mira al Sol",
+   "fondo3d": "planeta",
+   "narracion": "En diciembre, el hemisferio *sur* queda mirando hacia el Sol."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sol más *alto*",
+    "rayos directos"
+   ],
+   "pose": "señala",
+   "objeto": "sol",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "directos"
+    }
+   ],
+   "narracion": "El Sol sube más alto y sus rayos llegan más *directos*."
+  },
+  {
+   "tipo": "numero",
+   "valor": 14.5,
+   "decimales": 1,
+   "prefijo": "≈ ",
+   "sufijo": " h",
+   "etiqueta": "de luz en Buenos Aires en el solsticio (14 h 29 min, dato de 2025)",
+   "fuente": "timeanddate",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "En Buenos Aires, casi catorce horas y media de *luz*."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "objeto": "hielo",
+   "globo": "Acá, invierno",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "hielo",
+     "en": "norte"
+    }
+   ],
+   "narracion": "Mientras, en el norte el Sol queda bajo y el día es *corto*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Solsticio: 21/12",
+    "*17:50* hora argentina"
+   ],
+   "pose": "señala",
+   "objeto": "calendario",
+   "escenario": "espacio",
+   "fuente": "EarthSky",
+   "narracion": "El *solsticio* llega el veintiuno de diciembre, a las diecisiete y cincuenta."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "No es la *distancia*",
+   "narracion": "Así que en enero, más cerca del Sol, el norte sigue en *invierno*."
+  }
+ ]
+}

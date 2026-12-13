@@ -1,0 +1,149 @@
+{
+ "id": "S031",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "ciudad",
+ "categoria": "E",
+ "idea": "I065",
+ "verificado": true,
+ "emocion": 0.5,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-13",
+  "notas": "Fuentes abiertas el 13/12: Guinness World Records (en ambas ciudades a menos de 3 km del punto cero; quemaduras en la parte superior del cuerpo; murió el 04/01/2010 de cáncer de estómago; nacido el 16/03/1916 → 93 años); History.com (ingeniero naval de Mitsubishi Heavy Industries en viaje de trabajo; tímpanos rotos; en Nagasaki un directivo le pidió el informe de Hiroshima y lo trató de loco; 'for the second time in three days'; unas 165 personas pudieron vivir ambos ataques); RTÉ (único reconocido oficialmente; contaba lo de Hiroshima en su trabajo, a unos 3 km del epicentro); Japan Times 26/03/2009 (primero reconocido oficialmente como sobreviviente de ambas bombas; 6 y 9 de agosto); Hiroshima Peace Media ('at least 165 people are known to have survived both'). Distancias con 'unos'; 165 como estimación; reconocimiento 'en 2009'."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*Dos* bombas",
+   "etiqueta": "1945",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "Sobrevivió a *dos* bombas atómicas, con tres días de diferencia."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo es *posible*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Se llamaba Tsutomu *Yamaguchi*, y su historia parece inventada. Pero no."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "objeto": "barco",
+   "texto": "Hiroshima",
+   "escenario": "ciudad",
+   "narracion": "Era ingeniero naval de *Mitsubishi* y estaba en Hiroshima por trabajo."
+  },
+  {
+   "tipo": "numero",
+   "valor": 3,
+   "prefijo": "≈ ",
+   "sufijo": " km",
+   "etiqueta": "de la explosión en Hiroshima (6 de agosto de 1945)",
+   "fuente": "Guinness World Records",
+   "iconos": [
+    "alerta"
+   ],
+   "narracion": "El seis de agosto, la bomba explotó a unos tres *kilómetros*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Quemaduras",
+    "y *tímpanos* rotos"
+   ],
+   "pose": "triste",
+   "escenario": "ciudad",
+   "fuente": "History.com · Guinness",
+   "narracion": "Sufrió quemaduras graves y se le rompieron los dos *tímpanos*."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "*Nagasaki*",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "barco",
+     "en": "ciudad"
+    }
+   ],
+   "narracion": "Herido, volvió a su ciudad para recuperarse: *Nagasaki*."
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "explica",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "piensa",
+    "ropa": 3
+   },
+   "habla": "b",
+   "globo": "¿Estás loco?",
+   "escenario": "oficina",
+   "narracion": "En Nagasaki le contó a su jefe lo de Hiroshima. No le *creyó*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "9 de agosto",
+    "*otra vez*"
+   ],
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "ciudad",
+   "fuente": "RTÉ · Guinness",
+   "narracion": "En ese momento explotó la *segunda* bomba, también a unos tres kilómetros."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "iconos": [
+    "corazon"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Y Yamaguchi volvió a *sobrevivir*."
+  },
+  {
+   "tipo": "numero",
+   "valor": 165,
+   "prefijo": "≈ ",
+   "etiqueta": "personas habrían vivido las dos bombas (estimación)",
+   "fuente": "Hiroshima Peace Media",
+   "iconos": [
+    "personas"
+   ],
+   "narracion": "Se estima que unas ciento sesenta y cinco personas pasaron por *ambas*."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Único *reconocido*",
+   "sub": "Japón, 2009",
+   "iconos": [
+    "check"
+   ],
+   "escenario": "abstracto",
+   "fuente": "Japan Times (2009)",
+   "narracion": "Pero solo él fue reconocido *oficialmente* por Japón, en dos mil nueve."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "*Dos* veces",
+   "narracion": "Murió en dos mil diez, a los noventa y tres años. Sobrevivió *dos* veces."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-12T08:20:00-03:00",
+ "actualizado": "2026-12-13T08:30:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -480,13 +480,14 @@
    "fecha": "2026-12-16",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S028",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+   "nota": "¿Por qué no podés hacerte cosquillas? (I064, cat. C, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12).",
+   "pedido": "P025"
   },
   {
    "fecha": "2026-12-16",
@@ -502,35 +503,40 @@
    "fecha": "2026-12-16",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S029",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) o tráiler del largo del día (después de las 18:00, mismo tema)"
+   "nota": "birome = Bíró + Meyne (I043, cat. H, stickman). Día de largo (L007): YouTube por Windsor después de las 19:45, IG y TikTok por Buffer, serie datos, sin remisión al largo (R15). Pedido P025 (13/12).",
+   "pedido": "P025"
   },
   {
    "fecha": "2026-12-17",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S030",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "pedido": "P025",
+   "nota": "más cerca del Sol en enero y el norte en invierno (I056, cat. D, noche). Día siguiente a largo: YouTube 13:00 si el conteo de 24 h lo pide, serie datos, sin remisión al largo (R15). Pedido P025 (13/12)."
   },
   {
    "fecha": "2026-12-17",
    "hora": "19:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S031",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
-   ]
+   ],
+   "pedido": "P025",
+   "nota": "Tsutomu Yamaguchi, dos bombas (I065, cat. E, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12)."
   },
   {
    "fecha": "2026-12-18",

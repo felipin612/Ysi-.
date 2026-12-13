@@ -1,0 +1,7 @@
+{"t": "2026-12-13T07:53:21-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de Producción 13/12", "5"]}
+{"t": "2026-12-13T07:54:31-03:00", "trabajador": "temas", "accion": "set", "datos": ["trabajando", "13/12: elegir 4 cortos para 16-17/12", "30"]}
+{"t": "2026-12-13T07:54:31-03:00", "trabajador": "verificador", "accion": "set", "datos": ["trabajando", "13/12: verificar S028-S031", "10"]}
+{"t": "2026-12-13T08:04:22-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "13/12: I064 cosquillas (S028), I043 birome (S029), I056 perihelio (S030), I065 Yamaguchi (S031) para 16-17/12", "100"]}
+{"t": "2026-12-13T08:04:22-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "Guiones S028-S031 (12 escenas, 3 ganchos, palabras clave marcadas en la narración)", "100"]}
+{"t": "2026-12-13T08:04:22-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S028-S031 verificados (Nature Neurosci., JCN, Science; Casa Rosada, DPMA, ASME, RAE; USNO, NOAA, timeanddate, EarthSky; Guinness, Japan Times). Datos en disputa omitidos", "100"]}
+{"t": "2026-12-13T08:04:22-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Temas S028 flat, S029 stickman, S030 noche, S031 flat; miniaturas personaje/heroe/versus/numero (MINIATURA OK)", "100"]}
