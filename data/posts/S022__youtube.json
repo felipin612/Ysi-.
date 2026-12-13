@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1aecc27ff66efb3694426e",
  "programado": "2026-12-13T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/Xr8xw6bdAbU",
+ "estado": "publicado",
  "registrado": "2026-12-10T15:18:00-03:00",
  "sha256": "934d0ce25e409768ae01d58af7f6e3177ce00df348b9d1b241de461b3d614cd6",
  "formato": "9:16",
@@ -22,7 +22,25 @@
   {
    "t": "2026-12-11T15:19:23-03:00",
    "nota": "11/12: movido de 12:30 a 13:00 ART para dejar margen en la ventana de 24 h de YouTube"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "publicado_en": "2026-12-13T13:03:36-03:00"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "video_id": "Xr8xw6bdAbU"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "url": "https://www.youtube.com/shorts/Xr8xw6bdAbU"
   }
  ],
- "nota": "11/12: movido de 12:30 a 13:00 ART para dejar margen en la ventana de 24 h de YouTube"
+ "nota": "11/12: movido de 12:30 a 13:00 ART para dejar margen en la ventana de 24 h de YouTube",
+ "publicado_en": "2026-12-13T13:03:36-03:00",
+ "video_id": "Xr8xw6bdAbU"
 }

@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b1aecb34fb2852ce16162e8",
  "programado": "2026-12-12T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7718572192010636596",
+ "estado": "publicado",
  "registrado": "2026-12-10T15:18:00-03:00",
  "sha256": "e1f4db4f57e489e5ce450974791889cff36486e4c1e18126c47f29fe51347040",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I054",
  "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
  "duracion": 44.05,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-13T15:16:18-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "publicado_en": "2026-12-12T21:03:27-03:00"
+  },
+  {
+   "t": "2026-12-13T15:16:19-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7718572192010636596"
+  }
+ ],
+ "publicado_en": "2026-12-12T21:03:27-03:00"
 }

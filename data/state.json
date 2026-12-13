@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T09:26:23-03:00",
+ "actualizado": "2026-12-13T15:18:11-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "12/12: L008 (18/12 18:00), S026 (15/12 13:00) y S027 (15/12 19:30) programados; L005, S019, S020 publicados registrados. Pendiente: S025 YouTube por Windsor el 14/12 después de 19:45",
+   "tarea": "S021, S022 y S018 (Windsor) publicados y registrados; S028, S030 y S031 programados (S029 por Windsor el 16/12 después de 19:45)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T15:17:39-03:00",
+   "ultima_actividad": "2026-12-13T15:18:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "12/12: S026 y S027 programados (15/12 13:00 y 21:00); S019 y S020 publicados",
+   "tarea": "S021 y S022 publicados; S028-S031 programados (16-17/12 13:00 y 21:00)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T15:17:40-03:00",
+   "ultima_actividad": "2026-12-13T15:18:11-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "12/12: S026 y S027 programados (15/12 12:30 y 19:30); S019 y S020 publicados",
+   "tarea": "S021 y S022 publicados; S028-S031 programados (16-17/12 12:30 y 19:30)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T15:17:40-03:00",
+   "ultima_actividad": "2026-12-13T15:18:11-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,17 +123,17 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 12/12 tarde: Actions sin fallas nuevas (últimas runs OK); canales Buffer conectados; sin posts con error",
+   "tarea": "Vigilancia 13/12 tarde: Actions sin fallas (última Producción OK 11:04Z), 3 canales de Buffer conectados, 0 posts con error",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T15:17:39-03:00",
+   "ultima_actividad": "2026-12-13T15:18:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S031: GATE PASS",
+   "tarea": "P025: hojas de control y vista móvil de S028-S031 revisadas (sin textos cortados), GATE PASS y audio aceptado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T09:26:23-03:00",
+   "ultima_actividad": "2026-12-13T15:18:11-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

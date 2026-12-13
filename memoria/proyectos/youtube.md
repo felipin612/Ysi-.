@@ -19,6 +19,12 @@ M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video co
 M0046 · conocimiento · youtube · Buffer: máximo 2 posts de YouTube programados por día
    edit_post rechaza un 3.er post de YouTube en el mismo día: 'maximum number of posts YouTube allows in a day (2)'
    fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+M0067 · conocimiento · youtube [HIPÓTESIS] · Buffer muestra las subidas de Windsor como posts enviados
+   list_posts del canal de YouTube trae como 'sent' (assets.source = ID del video) los videos subidos por Windsor (S018 Qp1pZVqwY7c apareció a su hora de publish_at): sirve para confirmar que salieron.
+   fuente: ciclo Vigilancia 13/12 tarde · registrada 2026-12-13T15:18
+M0069 · conocimiento · youtube [HIPÓTESIS] · isAiGenerated de YouTube en Buffer tras el envío
+   Los posts de YouTube programados muestran isAiGenerated:true, pero una vez enviados get_post devuelve isAiGenerated:false y notifySubscribers:false (S021, S022). No se sabe si YouTube recibió la marca: comprobar en YouTube Studio o con Windsor antes de sacar conclusiones.
+   fuente: ciclo Vigilancia 13/12 tarde · registrada 2026-12-13T15:18
 
 ## error
 M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta subidas de Windsor
@@ -40,3 +46,5 @@ M0051 · metodo · youtube · ID de video de YouTube desde Buffer
    get_post de un post enviado trae externalLink (https://www.youtube.com/watch?v=ID o /shorts/ID): sirve para registrar video_id sin esperar a Windsor (su caché de get_data tarda en mostrar videos nuevos; el campo es 'video', no 'video_id').
    fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
 
+## Archivo (reemplazadas, archivadas, vencidas)
+- M0068 [reemplazada → M0069] isAiGenerated de YouTube en Buffer: revisar al crear

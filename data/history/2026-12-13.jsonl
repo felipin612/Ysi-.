@@ -50,3 +50,8 @@
 {"t": "2026-12-13T09:26:14-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S031 (primer cuadro del video)"]}
 {"t": "2026-12-13T09:26:15-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S031", "50"]}
 {"t": "2026-12-13T09:26:23-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S031: GATE PASS"]}
+{"t": "2026-12-13T15:18:10-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 13/12 tarde: Actions sin fallas (última Producción OK 11:04Z), 3 canales de Buffer conectados, 0 posts con error", "100"]}
+{"t": "2026-12-13T15:18:11-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S021, S022 y S018 (Windsor) publicados y registrados; S028, S030 y S031 programados (S029 por Windsor el 16/12 después de 19:45)", "100"]}
+{"t": "2026-12-13T15:18:11-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S021 y S022 publicados; S028-S031 programados (16-17/12 12:30 y 19:30)", "100"]}
+{"t": "2026-12-13T15:18:11-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S021 y S022 publicados; S028-S031 programados (16-17/12 13:00 y 21:00)", "100"]}
+{"t": "2026-12-13T15:18:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "P025: hojas de control y vista móvil de S028-S031 revisadas (sin textos cortados), GATE PASS y audio aceptado", "100"]}
