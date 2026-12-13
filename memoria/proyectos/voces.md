@@ -25,6 +25,9 @@ M0017 · preferencia · voces · Narrador principal: Nahuel
 M0076 · puntual · voces · Voz de ATOM: pedir nombre de la voz de biblioteca
    Felipe pidió usar la voz de ATOM. No se puede identificar ni se clona de sus reels. Si Felipe da el nombre de la voz de la biblioteca de ElevenLabs, se usa esa (preview gratis + Chatterbox o plan pago si lo autoriza).
    fuente: correo 13/12 15:50 · registrada 2026-12-13T15:50
+M0078 · puntual · voces · 8 voces de ElevenLabs elegidas por Felipe (13/12)
+   Lista con voice_id en brand/voces/elevenlabs_elegidas.json: Marcos (peninsular), Mauricio, Juan, Juanchi (argentinos), Antonio, Fernando Martínez, Mark, Antony (latinos). Falta: cuál es narrador y roles; reparto Shorts/largos con el cupo Creator.
+   fuente: chat 13/12 16:17 · registrada 2026-12-13T16:17
 
 ## conocimiento
 M0075 · conocimiento · voces · Consumo de voz y planes ElevenLabs (13/12)
