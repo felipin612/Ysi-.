@@ -296,6 +296,10 @@ def producir_pieza(pieza):
     r_ilu = run(sys.executable, "pipeline/ilustraciones.py", str(sbp.relative_to(ROOT)), check=False)
     if r_ilu.returncode != 0:
         state("event", "aviso", "animacion", f"{pieza}: no se pudieron asignar ilustraciones automáticas", "Sale sin stickers automáticos; revisar pipeline/ilustraciones.py")
+    # Edición dinámica (orden de Felipe 12/12 20:56 ART): acentos de cámara/subtítulos/SFX desde los tiempos de cada palabra.
+    r_rit = run(sys.executable, "pipeline/ritmo.py", str(sbp.relative_to(ROOT)), check=False)
+    if r_rit.returncode != 0:
+        state("event", "aviso", "editor", f"{pieza}: no se pudo calcular el ritmo de edición", "Sale con la cámara anterior; revisar pipeline/ritmo.py")
     fondos_3d(pieza, sbp)
     sb = json.loads(sbp.read_text())
     state("set", "editor", "trabajando", f"Render {pieza} ({sb['duracion_total']:.0f}s)", 40)
@@ -315,6 +319,15 @@ def producir_pieza(pieza):
         limpia = False
         state("event", "aviso", "voz", f"{pieza}: error en la limpieza de audio ({str(e)[:120]})", "Queda el audio original; revisar el log de produce.yml")
     state("set", "voz", "completado", f"Limpieza de audio {pieza}: {'aplicada' if limpia else 'no aplicada'}")
+    # SFX sincronizados (pop de stickers, ding en palabras clave, impacto del gancho, swish suave en los barridos).
+    # Van DESPUÉS de la limpieza para no pasar por DeepFilterNet; la imagen no se toca. Nunca frena la pieza.
+    try:
+        sys.path.insert(0, str(ROOT / "pipeline"))
+        import capa_sfx
+        (ROOT / "data/qc").mkdir(parents=True, exist_ok=True)
+        capa_sfx.aplicar(mp4, json.loads(sbp.read_text()), ROOT / f"data/qc/{pieza}_sfx.json")
+    except Exception as e:
+        state("event", "aviso", "editor", f"{pieza}: no se pudo mezclar la capa de SFX ({str(e)[:120]})", "Sale sin los SFX nuevos; revisar pipeline/capa_sfx.py")
     jpg = thumbnail(pieza, meta)
     # Estándar de miniaturas (orden de Felipe 10/12): 3 reglas + vista simulada en celular. El resultado lo exige R13 del GATE.
     movil = ROOT / f"out/{pieza}_mini_movil.jpg"

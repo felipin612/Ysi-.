@@ -6,6 +6,9 @@
 M0015 · regla · guiones · Un Short sin largo relacionado no remite al canal
    Nunca decir 'historia completa en YouTube' / 'video completo en el canal' si el Short no tiene largo_relacionado (R15).
    fuente: correo 07/12 03:12 · registrada 2026-12-10T18:54
+M0058 · regla · guiones · Marcar 1-2 *palabras clave* por escena en la narración
+   El Guionista pone *asteriscos* en 1-2 palabras clave de cada narracion (dato, cifra, sorpresa). tts.py los quita; ritmo.py hace golpe de zoom + ding + resaltador ahí.
+   fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
 
 ## preferencia
 M0014 · preferencia · guiones · Shorts = serie de datos curiosos

@@ -124,8 +124,9 @@ export const CapaStickers = ({s, i, lead, d, estilo = 'sticker', resolver}) => {
     <>
       {lista.map((st, k) => {
         // Momento de aparición: palabra dicha > segundo indicado > reparto.
-        let a = null;
-        if (st.en && ws.length) {
+        // "a" = cuadro fijado por pipeline/ritmo.py (mismo cálculo de abajo): así el pop de capa_sfx.py cae en el mismo cuadro.
+        let a = st.a != null ? st.a : null;
+        if (a == null && st.en && ws.length) {
           const key = norm(st.en);
           const hit = ws.find((w) => w.w === key) || ws.find((w) => key.length >= 4 && w.w.startsWith(key.slice(0, Math.max(4, key.length - 2))));
           if (hit) a = hit.a - 3;

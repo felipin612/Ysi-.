@@ -40,3 +40,5 @@
 {"t": "2026-12-12T19:24:19-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 12/12 e informe diario 20:00", "10"]}
 {"t": "2026-12-12T19:56:44-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 12/12 (data/stats/2026-12-12.json), informe data/reports/2026-12-12.md enviado 20:04 ART", "100"]}
 {"t": "2026-12-12T19:56:44-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Ciclo estadísticas e informe 12/12: correo enviado; huecos de cortos 16-18/12 y R15 pasados a Producción 13/12 08:00", "100"]}
+{"t": "2026-12-12T21:13:14-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Edición dinámica lista (ritmo.py + capa_sfx.py), probada en 9:16 y 16:9", "100"]}
+{"t": "2026-12-12T21:13:14-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "r012: tendencias de edición 2025-2026 (ritmo, subtítulos, SFX, gancho)", "100"]}

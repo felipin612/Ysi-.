@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0062 · error · edicion · El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
+   qué: Gancho de largos 16:9
+   falló: El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
+   causa: Gancho en Scenes.jsx tenía zoom propio 1,14 + golpes de 0,06 con origen central y texto alineado a la izquierda
+   solución: Con acentos (edición dinámica) el gancho solo empuja a 1,03; la cámara de Video.jsx hace impacto y golpes con paralaje
+   la próxima: Probar fotogramas 16:9 a los 2-4 s del gancho cuando se toque la cámara
+   fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
+
 M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema
    Instagram y TikTok tienen cortos de datos (delfines 08-09/12, tiburón 11-12/12) con 'Video completo en YouTube' sin largo publicado del mismo tema. Se detectó en la revisión de estadísticas del 12/12. Corrección: revisar la leyenda antes de programar cada corto (R15).
    fuente: estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27

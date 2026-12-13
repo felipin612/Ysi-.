@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-12T19:56
-56 entradas vigentes de 56 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-12T21:13
+62 entradas vigentes de 63 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -11,16 +11,18 @@
 - M0006 [regla] Correos solo a Felipe y dirigidos a 'Señor' (2026-12-10)
 
 ## edicion
-- M0022 [regla] Sin whoosh de transición (2026-12-10)
+- M0057 [regla] Edición dinámica: retención al máximo (2026-12-12)
 - M0023 [preferencia] Estilo visual flat/stickman/noche (2026-12-10)
 - M0024 [preferencia] Ilustraciones y stickers temáticos (2026-12-10)
 - M0025 [preferencia] Blender como herramienta principal (2026-12-10)
+- M0059 [preferencia, hipótesis] Swish suave solo en barridos (a confirmar) (2026-12-12)
 
 ## estadisticas
 - M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
 
 ## guiones
 - M0015 [regla] Un Short sin largo relacionado no remite al canal (2026-12-10)
+- M0058 [regla] Marcar 1-2 *palabras clave* por escena en la narración (2026-12-12)
 - M0014 [preferencia] Shorts = serie de datos curiosos (2026-12-10)
 - M0016 [preferencia] Gancho al máximo (2026-12-10)
 

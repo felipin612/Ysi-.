@@ -14,7 +14,7 @@ export const sceneFrames = (s) => Math.max(15, Math.round((s.dur || 4) * FPS));
 
 // Subtítulos tipo karaoke: grupos de hasta 4 palabras y la palabra que suena resaltada.
 // Con 'palabras' (tiempos reales medidos por Whisper) la sincronía es exacta; sin ellos se reparte por letras.
-const grupos = (s, frames) => {
+const grupos = (s, frames, maxw = 4) => {
   let ws = (s.palabras || []).map((p) => ({w: p.w, a: Math.round(p.t0 * FPS), b: Math.round(p.t1 * FPS)}));
   if (!ws.length) {
     const words = String(s.narracion || '').replace(/\*/g, '').split(/\s+/).filter(Boolean);
@@ -26,32 +26,108 @@ const grupos = (s, frames) => {
   let cur = [];
   ws.forEach((w, i) => {
     cur.push(w);
-    if (cur.length >= 4 || /[.,;:?!]$/.test(w.w) || i === ws.length - 1) { out.push(cur); cur = []; }
+    if (cur.length >= maxw || /[.,;:?!]$/.test(w.w) || i === ws.length - 1) { out.push(cur); cur = []; }
   });
   return out.map((g, i) => ({words: g, from: g[0].a, to: i < out.length - 1 ? out[i + 1][0].a : g[g.length - 1].b + 12}));
 };
 
+// ---- Edición dinámica (orden de Felipe 12/12 20:56 ART) ----
+// Los tiempos de cámara y SFX salen de s.acentos (pipeline/ritmo.py). Sin acentos (piezas viejas o "ritmo": false)
+// todo vuelve al comportamiento anterior.
+const norm = (w) => String(w || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const clavesDe = (s) => {
+  const k = new Set();
+  (String([s.narracion, s.texto, ...(s.lineas || [])].filter(Boolean).join(' ')).match(/\*([^*]+)\*/g) || []).forEach((g) => g.replace(/\*/g, '').split(/\s+/).forEach((w) => norm(w) && k.add(norm(w))));
+  (s.acentos || []).forEach((a) => a.tipo === 'golpe' && a.w && k.add(norm(a.w)));
+  return k;
+};
+
+// Subtítulos dinámicos: las palabras APARECEN cuando se dicen (pop de escala), la que suena se ilumina, y las
+// palabras clave salen en un "resaltador" de color que se pinta de izquierda a derecha, más grandes e inclinadas,
+// con 3 rayitas de énfasis dibujadas a mano. Shorts: 3 palabras por pantalla; largos: 4.
 const Captions = ({s, t, frames, lead}) => {
   const f = useCurrentFrame() - lead;
   const {width, height} = useVideoConfig();
   const u = Math.min(width, height) / 1080;
   const vertical = height > width;
+  const dinamico = !!s.acentos;
   const speech = Math.max(1, frames - lead - Math.round((s.pausa ?? 0.35) * FPS));
-  const g = grupos(s, speech).find((c) => f >= c.from && f < c.to);
-  if (!g) return null;
+  const gs = grupos(s, speech, dinamico && vertical ? 3 : 4);
+  const gi = gs.findIndex((c) => f >= c.from && f < c.to);
+  if (gi < 0) return null;
+  const g = gs[gi];
+  const keys = dinamico ? clavesDe(s) : new Set();
   const pop = interpolate(f - g.from, [0, 4], [0.85, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+  const tilt = dinamico ? (gi % 2 ? 1.5 : -1.5) : 0;
+  const fs = (vertical ? (dinamico ? 76 : 70) : 54) * u;
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 300 : 60) * u}}>
-      <div style={{transform: `scale(${pop})`, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', maxWidth: '88%',
-        fontFamily: FONT, fontWeight: 900, fontSize: (vertical ? 70 : 54) * u, lineHeight: 1.15, textTransform: 'uppercase'}}>
+      <div style={{transform: `scale(${pop}) rotate(${tilt}deg)`, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', maxWidth: '88%',
+        fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 1.2, textTransform: 'uppercase'}}>
         {g.words.map((w, i) => {
           const on = f >= w.a && f < Math.max(w.b, w.a + 3);
-          return <span key={i} style={{color: on ? t.accent : '#FFFFFF', WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill',
-            transform: on ? `scale(1.08) translateY(${-4 * u}px)` : undefined, display: 'inline-block', margin: `0 ${13 * u}px`}}>{w.w.replace(/[*]/g, '')}</span>;
+          const txt = w.w.replace(/[*]/g, '');
+          if (!dinamico) {
+            return <span key={i} style={{color: on ? t.accent : '#FFFFFF', WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill',
+              transform: on ? `scale(1.08) translateY(${-4 * u}px)` : undefined, display: 'inline-block', margin: `0 ${13 * u}px`}}>{txt}</span>;
+          }
+          const lf = f - w.a + 2;                     // aparece 2 cuadros antes de que suene
+          const vis = lf >= 0;
+          const ent = vis ? interpolate(lf, [0, 4], [0.55, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2.2))}) : 0.55;
+          const clave = keys.has(norm(w.w));
+          if (clave) {
+            const pinta = interpolate(lf, [0, 6], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+            const raya = interpolate(lf, [3, 9], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+            return (
+              <span key={i} style={{position: 'relative', display: 'inline-block', margin: `${4 * u}px ${26 * u}px`, opacity: vis ? 1 : 0,
+                fontSize: '1.18em', transform: `scale(${ent}) rotate(-3deg)`, color: t.ink}}>
+                <span style={{position: 'absolute', left: -12 * u, right: -12 * u, top: 2 * u, bottom: 0, background: t.accent,
+                  borderRadius: 10 * u, transform: 'skewX(-8deg)', clipPath: `inset(0 ${100 - pinta}% 0 0)`, boxShadow: `0 ${7 * u}px 0 ${t.ink}`}} />
+                <span style={{position: 'relative'}}>{txt}</span>
+                <svg width={46 * u} height={46 * u} viewBox="0 0 40 40" style={{position: 'absolute', right: -40 * u, top: -34 * u, overflow: 'visible'}}>
+                  {['M8 30 L2 16', 'M18 26 L18 8', 'M28 30 L36 18'].map((dd, k) => (
+                    <path key={k} d={dd} stroke={t.accent} strokeWidth={5} strokeLinecap="round" fill="none" pathLength={1}
+                      strokeDasharray={1} strokeDashoffset={raya} />
+                  ))}
+                </svg>
+              </span>
+            );
+          }
+          return <span key={i} style={{color: on ? t.accent : '#FFFFFF', WebkitTextStroke: `${8 * u}px ${t.ink}`, paintOrder: 'stroke fill', opacity: vis ? 1 : 0,
+            transform: `scale(${ent * (on ? 1.06 : 1)}) translateY(${(on ? -5 : 0) * u}px)`, display: 'inline-block', margin: `0 ${18 * u}px`}}>{txt}</span>;
         })}
       </div>
     </AbsoluteFill>
   );
+};
+
+// Cámara viva: encuadres que cambian (zoom/desplazamiento) en los acentos "encuadre", golpe de zoom con sacudida
+// corta en cada palabra clave ("golpe") e impacto de entrada en el gancho. Tope de zoom 1,14 (más se ve amateur y corta lo de arriba).
+// Encuadres con desplazamiento hacia abajo (y > 0) y origen alto: lo de arriba (etiquetas, títulos) no se corta.
+const ENCUADRES = [{z: 1, x: 0, y: 0}, {z: 1.07, x: -1.2, y: 0.6}, {z: 1.03, x: 1.2, y: 0.4}, {z: 1.08, x: 1.0, y: 0.8}, {z: 1.04, x: -1.0, y: 0.3}];
+const camara = (f, s, i, d) => {
+  const ac = s.acentos || [];
+  let z = interpolate(f, [0, d], [1, 1.04]);
+  let x = 0, y = 0, rot = 0, flash = 0;
+  // encuadres: transición rápida (5 cuadros) entre presets
+  const encs = ac.filter((a) => a.tipo === 'encuadre');
+  let prev = ENCUADRES[i % ENCUADRES.length], cur = prev, lf = 99;
+  encs.forEach((a, k) => { if (f >= a.f) { prev = cur; cur = ENCUADRES[(i + k + 1) % ENCUADRES.length]; lf = f - a.f; } });
+  const m = interpolate(lf, [0, 5], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  z *= prev.z + (cur.z - prev.z) * m; x += prev.x + (cur.x - prev.x) * m; y += prev.y + (cur.y - prev.y) * m;
+  // golpes: punch-in + sacudida de 4 cuadros
+  ac.filter((a) => a.tipo === 'golpe' && f >= a.f).forEach((a) => {
+    const g = f - a.f;
+    z += g < 3 ? 0.08 * (g / 3) : 0.025 + 0.055 * Math.exp(-(g - 3) / 5);
+    if (g < 4) { x += (g % 2 ? -0.45 : 0.45) * (4 - g) / 4; rot += (g % 2 ? 0.5 : -0.5) * (4 - g) / 4; }
+  });
+  // impacto del gancho: entra desde 1,2 con rebote, sacudida de 8 cuadros y destello blanco
+  if (ac.some((a) => a.tipo === 'impacto')) {
+    z *= interpolate(f, [0, 8], [1.2, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.6))});
+    if (f < 8) { x += Math.sin(f * 2.7) * 0.9 * (8 - f) / 8; y += Math.cos(f * 3.1) * 0.7 * (8 - f) / 8; }
+    flash = interpolate(f, [0, 4], [0.55, 0], {extrapolateRight: 'clamp'});
+  }
+  return {z: Math.min(z, i === 0 && f < 8 ? 1.2 : 1.14), x, y, rot, flash};
 };
 
 // Transición: barrido de color con el ¿? de marca (cada 3 escenas) o zoom rápido (el resto).
@@ -67,19 +143,37 @@ const Wipe = ({t}) => {
 
 const SceneFrame = ({s, sb, t, d, i}) => {
   const f = useCurrentFrame();
+  const {width, height} = useVideoConfig();
+  const vertical = height > width;
   const Comp = SCENES[s.tipo] || SCENES.texto;
   const esc = s.escenario || (s.tipo === 'gancho' ? sb.escenario : null) || ESCENARIO_DEF[s.tipo] || sb.escenario || t.escenario;
   // Cámara: entrada con zoom y empuje lento durante la escena (nada queda quieto).
   const enter = i === 0 ? 1 : interpolate(f, [0, 8], [1.08, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const push = interpolate(f, [0, d], [1, 1.05]);
   const pan = interpolate(f, [0, d], [0, i % 2 ? -18 : 18]);
+  const c = s.acentos ? camara(f, s, i, d) : null;
+  const fondo = s.fondo3d_src
+    // Fondo 3D renderizado con Blender (pipeline/blender3d.py): reemplaza al fondo plano; el contenido va encima.
+    ? <AbsoluteFill><OffthreadVideo src={staticFile(s.fondo3d_src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
+    : <Fondo t={t} escenario={esc} />;
+  if (!c) {
+    return (
+      <AbsoluteFill style={{transform: `scale(${enter * push}) translateX(${pan}px)`}}>
+        {fondo}
+        <Comp s={s} t={t} />
+      </AbsoluteFill>
+    );
+  }
+  // Cámara con PARALAJE: el fondo recibe el movimiento completo y el contenido (textos, personaje, tarjetas) una
+  // fracción (60 % en 9:16, 35 % en 16:9), así nada de lo importante se corta en los bordes y se siente profundidad.
+  const k = vertical ? 0.6 : 0.35;
+  const tfF = `scale(${c.z}) translate(${c.x}%, ${c.y}%) rotate(${c.rot}deg)`;
+  const tfC = `scale(${1 + (c.z - 1) * k}) translate(${c.x * k}%, ${c.y * k}%) rotate(${c.rot * k}deg)`;
   return (
-    <AbsoluteFill style={{transform: `scale(${enter * push}) translateX(${pan}px)`}}>
-      {s.fondo3d_src
-        // Fondo 3D renderizado con Blender (pipeline/blender3d.py): reemplaza al fondo plano; el contenido va encima.
-        ? <AbsoluteFill><OffthreadVideo src={staticFile(s.fondo3d_src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
-        : <Fondo t={t} escenario={esc} />}
-      <Comp s={s} t={t} />
+    <AbsoluteFill style={{transform: `scale(${enter}) translateX(${pan}px)`}}>
+      <AbsoluteFill style={{transform: tfF, transformOrigin: '50% 40%'}}>{fondo}</AbsoluteFill>
+      <AbsoluteFill style={{transform: tfC, transformOrigin: '50% 40%'}}><Comp s={s} t={t} /></AbsoluteFill>
+      {c.flash > 0 && <AbsoluteFill style={{background: '#FFFFFF', opacity: c.flash}} />}
     </AbsoluteFill>
   );
 };

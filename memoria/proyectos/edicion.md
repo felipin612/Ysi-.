@@ -3,9 +3,9 @@
 # Memoria · edicion
 
 ## regla
-M0022 · regla · edicion · Sin whoosh de transición
-   No usar whoosh entre escenas; quedan barrido visual, pop suave y música.
-   fuente: correo 06/12 13:36 · registrada 2026-12-10T18:54
+M0057 · regla · edicion · Edición dinámica: retención al máximo
+   Cambio visual cada 2-3 s (ritmo.py: encuadre si pasan >2,4 s Shorts / 3 s largos), zooms/golpes en palabras clave, subtítulos que aparecen con la voz y palabra clave con resaltador, SFX sincronizados sutiles (capa_sfx.py), gancho visual fuerte en 0-3 s, recursos visuales con propósito (no decorativos). Investigar tendencias y usarlas como guía, nunca copiar. Detalle: SCHEMA 'Edición dinámica' y research/r012.
+   fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
 
 ## preferencia
 M0023 · preferencia · edicion · Estilo visual flat/stickman/noche
@@ -17,6 +17,19 @@ M0024 · preferencia · edicion · Ilustraciones y stickers temáticos
 M0025 · preferencia · edicion · Blender como herramienta principal
    Escenas 3D con Blender (bpy en Actions): mínimo el gancho de cada Short y 6 escenas por largo.
    fuente: correo 05/12 01:20 · registrada 2026-12-10T18:54
+M0059 · preferencia · edicion [HIPÓTESIS] · Swish suave solo en barridos (a confirmar)
+   Felipe pidió whooshes para transiciones y movimientos (12/12), contradiciendo el 06/12. Se usa swish nuevo de 0,22 s a -24 dBFS solo en barridos (1 de cada 3 cortes); se le preguntó si lo quiere. Si dice que no: swish:false por defecto en capa_sfx.py.
+   fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
+
+## puntual
+M0063 · puntual · edicion · Pedir a Felipe el canal de referencia de edición
+   El correo del 12/12 dejó vacío '[PEGAR AQUÍ NOMBRE O CANAL]'. Pedido en la respuesta; cuando lo mande, analizar ritmo/transiciones/subtítulos/SFX y adaptar sin copiar (r012).
+   fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
+
+## decision
+M0060 · decision · edicion · SFX nuevos se mezclan después de la limpieza de voz
+   capa_sfx.py corre después de limpiar_voz en produce.py: si los SFX estuvieran en el render, DeepFilterNet los trataría como ruido y efectos_fit no los conoce. Tiempos únicos en storyboard (acentos, sticker.a) para que imagen y sonido coincidan.
+   fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
 
 ## error
 M0038 · error · edicion · El whoosh de transición sonaba mal
@@ -26,4 +39,18 @@ M0038 · error · edicion · El whoosh de transición sonaba mal
    solución: Apagado por defecto en Video.jsx; v3 sin whoosh para piezas viejas
    la próxima: No sumar efectos de sonido nuevos sin muestra previa
    fuente: correo 06/12 13:36 · registrada 2026-12-10T18:54
+M0062 · error · edicion · El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
+   qué: Gancho de largos 16:9
+   falló: El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
+   causa: Gancho en Scenes.jsx tenía zoom propio 1,14 + golpes de 0,06 con origen central y texto alineado a la izquierda
+   solución: Con acentos (edición dinámica) el gancho solo empuja a 1,03; la cámara de Video.jsx hace impacto y golpes con paralaje
+   la próxima: Probar fotogramas 16:9 a los 2-4 s del gancho cuando se toque la cámara
+   fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
 
+## metodo
+M0061 · metodo · edicion · Cámara con paralaje para no cortar textos
+   Zoom/desplazamiento completo al fondo y fracción al contenido (0,6 en 9:16, 0,35 en 16:9), origen 50% 40%, tope 1,14. Con zoom uniforme 1,08 se cortaban textos alineados a la izquierda en 16:9.
+   fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
+
+## Archivo (reemplazadas, archivadas, vencidas)
+- M0022 [reemplazada → M0059] Sin whoosh de transición

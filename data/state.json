@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T19:56:44-03:00",
+ "actualizado": "2026-12-12T21:13:14-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -11,9 +11,9 @@
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t005 (12/12): El Niño NOAA 10/12 (+2,3 °C, >81 %), mito de la medialuna, sin novedades de plataforma; I063 al banco",
+   "tarea": "r012: tendencias de edición 2025-2026 (ritmo, subtítulos, SFX, gancho)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T07:59:51-03:00",
+   "ultima_actividad": "2026-12-12T21:13:14-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -75,9 +75,9 @@
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S027",
+   "tarea": "Edición dinámica lista (ritmo.py + capa_sfx.py), probada en 9:16 y 16:9",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T09:42:37-03:00",
+   "ultima_actividad": "2026-12-12T21:13:14-03:00",
    "errores": [],
    "pendientes": []
   },
