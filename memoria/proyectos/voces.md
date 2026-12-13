@@ -18,6 +18,16 @@ M0017 · preferencia · voces · Narrador principal: Nahuel
    Narrador = Nahuel (el_nahuel, clon Chatterbox). Secundarias: el_juanchi, el_santo, el_carlos, el_mirta, el_milagros, el_juanma. Diálogos con 2–3 voces cuando sume. Los guiones no se generan en ElevenLabs.
    fuente: correo 05/12 15:12 (reemplaza Charon 04/12 y clon A 03/12) · registrada 2026-12-10T18:54
 
+## puntual
+M0076 · puntual · voces · Voz de ATOM: pedir nombre de la voz de biblioteca
+   Felipe pidió usar la voz de ATOM. No se puede identificar ni se clona de sus reels. Si Felipe da el nombre de la voz de la biblioteca de ElevenLabs, se usa esa (preview gratis + Chatterbox o plan pago si lo autoriza).
+   fuente: correo 13/12 15:50 · registrada 2026-12-13T15:50
+
+## conocimiento
+M0075 · conocimiento · voces · Consumo de voz y planes ElevenLabs (13/12)
+   Short ~790 caracteres, largo ~12.800; mes ~214 mil (~250 mil con regrabaciones). Planes: Starter 6 USD/30k, Creator 22 USD/121k, Pro 99 USD/600k; 1 crédito/carácter (v2/v3/v4), 0,5 Flash/Turbo por API. Todo con calidad = Pro; solo Shorts = Creator. Sin autorización de gasto: Chatterbox.
+   fuente: correo 13/12 15:50 · registrada 2026-12-13T15:50
+
 ## decision
 M0021 · decision · voces · Búsqueda de voces de GitHub cancelada
    Se siguen usando las voces argentinas actuales; no cambiar Chatterbox.
