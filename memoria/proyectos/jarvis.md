@@ -23,6 +23,15 @@ M0073 · puntual · jarvis · Enviar respuesta pendiente del hilo ATOM
    Gmail rechazó reply/label el 13/12 (falta permiso). Texto listo en data/correo/pendiente_2026-12-13_atom.md: enviarlo en el hilo 1a27052e3b399e3b, etiquetar YSI/Procesado, luego archivar esta nota.
    fuente: ciclo Correo 13/12 · registrada 2026-12-13T15:38
 
+## error
+M0074 · error · jarvis · mcp Gmail reply y label_thread: 'missing a permission' por 2.º ciclo seguido
+   qué: Enviar respuesta pendiente del hilo IMPORTANTE (ATOM, estilo/voces)
+   falló: mcp Gmail reply y label_thread: 'missing a permission' por 2.º ciclo seguido
+   causa: El conector de Gmail de claude.ai perdió el permiso de envío/etiquetas; Composio no tiene Gmail conectado
+   solución: Aviso a Felipe por notificación para que reconecte Gmail; el texto sigue en data/correo/pendiente_2026-12-13_atom.md
+   la próxima: Si Gmail rechaza enviar, no rehacer el trabajo: enviar el pendiente guardado apenas vuelva el permiso y avisar por notificación
+   fuente: ciclo correo 13/12 15:43 · registrada 2026-12-13T15:43
+
 ## metodo
 M0072 · metodo · jarvis · Gmail: si pide re-login, reintentar por nombre de herramienta
    13/12 el conector Gmail falló con 'needs you to sign in again'; en el ciclo siguiente volvió a andar sin intervención. Composio también tiene Gmail como alternativa.

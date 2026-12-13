@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0074 · error · jarvis · mcp Gmail reply y label_thread: 'missing a permission' por 2.º ciclo seguido
+   qué: Enviar respuesta pendiente del hilo IMPORTANTE (ATOM, estilo/voces)
+   falló: mcp Gmail reply y label_thread: 'missing a permission' por 2.º ciclo seguido
+   causa: El conector de Gmail de claude.ai perdió el permiso de envío/etiquetas; Composio no tiene Gmail conectado
+   solución: Aviso a Felipe por notificación para que reconecte Gmail; el texto sigue en data/correo/pendiente_2026-12-13_atom.md
+   la próxima: Si Gmail rechaza enviar, no rehacer el trabajo: enviar el pendiente guardado apenas vuelva el permiso y avisar por notificación
+   fuente: ciclo correo 13/12 15:43 · registrada 2026-12-13T15:43
+
 M0062 · error · edicion · El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
    qué: Gancho de largos 16:9
    falló: El texto del gancho quedaba cortado a la izquierda a los ~3 s (L008)
