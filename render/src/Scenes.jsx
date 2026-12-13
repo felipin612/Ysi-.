@@ -137,7 +137,9 @@ const Numero = ({s, t}) => {
   return (
     <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', textAlign: 'center', padding: 70 * u}}>
       <Pop><div style={{fontFamily: FONT, fontWeight: 900, color: t.accent, fontSize: size, lineHeight: 1, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap',
-        WebkitTextStroke: `${9 * u}px ${t.ink}`, paintOrder: 'stroke fill', textShadow: `0 ${10 * u}px 0 ${t.ink}`}}>
+        WebkitTextStroke: `${9 * u}px ${t.ink}`, paintOrder: 'stroke fill',
+        // Tema neon (13/12): la cifra brilla (halo cian + magenta) en vez de la sombra dura.
+        textShadow: t.nombre === 'neon' ? `0 0 ${18 * u}px ${t.accent}, 0 0 ${46 * u}px ${t.a2}` : `0 ${10 * u}px 0 ${t.ink}`}}>
         {s.prefijo || ''}{fmt(target * p)}{sufAparte ? '' : suf}
       </div></Pop>
       {sufAparte && <div style={{fontFamily: FONT, fontWeight: 900, color: '#fff', fontSize: Math.min(100 * u, size * 0.55), lineHeight: 1.05, marginTop: 6 * u,

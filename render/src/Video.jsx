@@ -7,7 +7,7 @@ import {CapaStickers} from './Ilustraciones.jsx';
 import {iconoBase} from './Iconos.jsx';
 
 // Estilo de las ilustraciones según el tema del video (coherencia visual, orden de Felipe 07/12): se puede fijar con sb.estilo_ilustraciones.
-const ESTILO_ILU = {flat: 'sticker', stickman: 'doodle', noche: 'brillo'};
+const ESTILO_ILU = {flat: 'sticker', stickman: 'doodle', noche: 'brillo', neon: 'brillo'};
 
 const FPS = 30;
 export const sceneFrames = (s) => Math.max(15, Math.round((s.dur || 4) * FPS));

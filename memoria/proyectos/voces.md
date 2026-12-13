@@ -22,6 +22,9 @@ M0017 · preferencia · voces · Narrador principal: Nahuel
 M0021 · decision · voces · Búsqueda de voces de GitHub cancelada
    Se siguen usando las voces argentinas actuales; no cambiar Chatterbox.
    fuente: correo 06/12 13:36 · registrada 2026-12-10T18:54
+M0071 · decision · voces · No clonar la voz de @proyecto_atom
+   Felipe pidió usar sus voces de referencia; su web no nombra la voz y clonar audio de sus reels es copiar a otro creador (regla 7). Ofrecido: seguir con Nahuel o voz latina neutra de la biblioteca pública de ElevenLabs (preview gratis + Chatterbox) con muestras. Narrador sigue Nahuel hasta respuesta.
+   fuente: correo 13/12 14:45 · registrada 2026-12-13T15:37
 
 ## error
 M0034 · error · voces · Zumbido de 12 kHz en las voces argentinas

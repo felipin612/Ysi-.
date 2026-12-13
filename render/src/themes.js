@@ -33,6 +33,15 @@ export const THEMES = {
     bg: '#22306E', bg2: '#3A4FA8', text: '#FFFFFF', muted: '#C6CDF2', card: '#FFFFFF',
     accent: '#FFB020', a2: '#3DD6F5', a3: '#FF6B6B', ok: '#5AD1A0', ink: '#14112B', sol: '#FFE08A',
   },
+  // Neón de datos (13/12: Felipe pidió tomar como referencia el estilo de @proyecto_atom; versión PROPIA inspirada
+  // en su idea de "datos en neón", sin copiar dibujos, textos ni paleta): ciudad de noche violeta profundo (nunca
+  // negro), acentos cian y magenta. Para dinero, comparaciones y cifras (numero/barras/linea).
+  neon: {
+    ...base, nombre: 'neon', escenario: 'ciudad',
+    cielo: ['#160E3A', '#2B1A66'], suelo: '#1F1650', suelo2: '#180F40', lejos: '#3A2A85', cerca: '#2A1C68',
+    bg: '#1A1145', bg2: '#2B1A66', text: '#FFFFFF', muted: '#CFC6FF', card: '#FFFFFF',
+    accent: '#2EF2FF', a2: '#FF3DCB', a3: '#FFE14D', ok: '#4DFF9A', ink: '#120A33', sol: '#FF3DCB',
+  },
 };
 // Compatibilidad con guiones anteriores.
 THEMES.infografia = THEMES.flat;

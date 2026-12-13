@@ -17,3 +17,18 @@ Pedido de Felipe: correo "IMPORTANTE", 13/12 13:53 ART: buscar en Instagram la c
 - No se compra (regla 3: costo cero) ni se instala.
 - La productora ya hace lo mismo gratis: guion + verificación, voz clonada con Chatterbox, Remotion + Blender, stickers/ilustraciones, subtítulos dinámicos, estilos flat/stickman/noche.
 - Uso permitido: estudiar sus reels públicos como referencia de tendencia (formato, ritmo, gancho, duración), sin copiar guiones ni dibujos. Lo hace el Investigador de tendencias en la próxima t###.
+
+## Adaptación de su estilo (correo de Felipe 13/12 14:45 ART: "utilice su estilo y voces de referencia para los próximos videos")
+Fuente: https://proyectoatom.lat/ (leída 13/12; /estilos, /voces, /ejemplos y /preguntas-frecuentes devuelven la misma home). Sus reels no se pudieron ver (Instagram pide sesión).
+Lo que su web dice de su estilo:
+- 5 estilos: ATOM ("dibujado, con luz y color"; ciencia, cuerpo, naturaleza, curiosidades), Cine Nocturno (documental de noche en 3D), Datos Neón ("gráficos que se dibujan solos y cifras en neón"; dinero y comparaciones), Stickman ("muñecos de palitos en un mundo 3D de caricatura"; «¿por qué…?» y «¿qué pasaría si…?»), PS1 (bloques 3D retro).
+- Formato: reels verticales de 30–60 s, "gancho en el primer segundo", subtítulos palabra por palabra, "escenas en 3D, cámara que se mueve", datos de fuentes reales.
+- Temas de sus reels más vistos (según su web): preguntas cotidianas del cuerpo y la vida diaria ("¿Por qué el brazo se levanta solo?", "¿Hay que calentar el auto antes de manejar?", "¿Afeitarte hace que te salga más barba?").
+
+Qué adoptamos (versión propia, sin copiar guiones, dibujos, paletas ni textos):
+1. Ya lo teníamos: stickman a color + escenas 3D de Blender con cámara que se mueve, tema noche (≈ documental nocturno), subtítulos palabra por palabra (edición dinámica del 12/12), gancho en el primer segundo, datos con fuente.
+2. Nuevo tema `neon` (render/src/themes.js): ciudad nocturna violeta profundo con acentos cian/magenta; las cifras de las escenas `numero` brillan con halo. Uso: Shorts de dinero, comparaciones y cifras. Blender usa la paleta `noche` para este tema.
+3. Banco de ideas de Shorts: más preguntas cotidianas "¿Por qué…?" / "¿Es cierto que…?" / "¿Qué pasaría si…?" sobre cuerpo, salud cotidiana, autos, hogar y objetos de uso diario, con respuesta verificada y sorprendente. Duración 30–60 s (la nuestra ya ronda 43–47 s).
+4. Rotación de temas en Shorts: flat, stickman, noche y neon (neon cuando el dato principal es una cifra o comparación).
+
+Voces: su web no dice qué voz usan (solo "una clave de ElevenLabs"). NO se clona la voz de sus reels: sería copiar a otro creador (regla 7) y usar una voz ajena sin permiso. Alternativa ofrecida a Felipe: (a) seguir con Nahuel o (b) elegir una voz latina neutra de la biblioteca pública de ElevenLabs (preview gratis, 0 créditos, clon Chatterbox, como V008) con muestras para su aprobación.

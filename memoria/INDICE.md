@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-13T15:18
-67 entradas vigentes de 69 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-13T15:37
+70 entradas vigentes de 72 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -9,6 +9,9 @@
 
 ## correo
 - M0006 [regla] Correos solo a Felipe y dirigidos a 'Señor' (2026-12-10)
+
+## diseno
+- M0070 [preferencia] Estilo de referencia @proyecto_atom (adaptado, sin copiar) (2026-12-13)
 
 ## edicion
 - M0057 [regla] Edición dinámica: retención al máximo (2026-12-12)
