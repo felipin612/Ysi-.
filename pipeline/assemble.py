@@ -17,10 +17,12 @@ def tts(sb_path):
     sb = json.loads(sbp.read_text())
     sid = sb["id"]
     items = []
+    # 13/12 (Felipe): temas argentinos (categoría H o "acento": "argentino") los narra JUANCHI; el resto, MARCOS.
+    argentino = sb.get("categoria") == "H" or sb.get("acento") == "argentino"
     for i, s in enumerate(sb["escenas"], 1):
         s.setdefault("id", f"s{i:02d}")
         if s.get("narracion"):
-            items.append({"name": s["id"], "text": s["narracion"].replace("*", ""), "voz": s.get("voz", "narrador"),
+            items.append({"name": s["id"], "text": s["narracion"].replace("*", ""), "voz": ("narrador_ar" if argentino and s.get("voz", "narrador") == "narrador" else s.get("voz", "narrador")),
                           "exaggeration": s.get("emocion", sb.get("emocion", 0.55))})
     sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=1))
     job = {"id": sid, "formato": sb.get("formato", "16:9"), "out_dir": f"media/{sid}/voz", "items": items, "done": False}

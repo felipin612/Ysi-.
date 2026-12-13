@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-13T16:17
-75 entradas vigentes de 78 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-13T16:22
+76 entradas vigentes de 80 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -56,7 +56,7 @@
 - M0019 [regla] Voz fluida (2026-12-10)
 - M0020 [regla] Limpiar el audio de cada video antes de subirlo (2026-12-10)
 - M0077 [regla] Plan Creator de ElevenLabs autorizado (2026-12-13)
-- M0017 [preferencia] Narrador principal: Nahuel (2026-12-10)
+- M0079 [regla] Narrador Marcos; temas argentinos Juanchi (2026-12-13)
 
 ## youtube
 - M0012 [regla] 3 largos por semana con 48 h de anticipación (2026-12-10)

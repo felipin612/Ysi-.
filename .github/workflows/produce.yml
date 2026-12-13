@@ -56,7 +56,7 @@ jobs:
           sed -i 's/^from torchaudio.backend.common import AudioMetaData/try:\n    from torchaudio.backend.common import AudioMetaData\nexcept Exception:\n    AudioMetaData = object/' $F
           ~/dfenv/bin/python -c "from df.enhance import init_df; init_df(log_level='ERROR'); print('DeepFilterNet3 listo')"
       - name: Producir pedidos pendientes
-        env: {GH_TOKEN: '${{ github.token }}', ONLY_ID: '${{ inputs.id }}', BLENDER_PY: '/home/runner/bpy/bin/python', DF_PY: '/home/runner/dfenv/bin/python'}
+        env: {GH_TOKEN: '${{ github.token }}', ONLY_ID: '${{ inputs.id }}', BLENDER_PY: '/home/runner/bpy/bin/python', DF_PY: '/home/runner/dfenv/bin/python', ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}'}
         run: python pipeline/produce.py
       - name: Guardar resultados
         if: always()

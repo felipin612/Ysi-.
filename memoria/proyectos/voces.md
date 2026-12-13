@@ -15,11 +15,9 @@ M0020 · regla · voces · Limpiar el audio de cada video antes de subirlo
 M0077 · regla · voces · Plan Creator de ElevenLabs autorizado
    Felipe autorizó Creator (22 USD/mes, 121k créditos). Él se suscribe; clave como secreto ELEVENLABS_API_KEY. Nunca pasar del cupo ni comprar extra sin orden escrita. Pendiente: Felipe define voces y cuánto se hace de cada cosa.
    fuente: chat 13/12 16:10 · registrada 2026-12-13T15:59
-
-## preferencia
-M0017 · preferencia · voces · Narrador principal: Nahuel
-   Narrador = Nahuel (el_nahuel, clon Chatterbox). Secundarias: el_juanchi, el_santo, el_carlos, el_mirta, el_milagros, el_juanma. Diálogos con 2–3 voces cuando sume. Los guiones no se generan en ElevenLabs.
-   fuente: correo 05/12 15:12 (reemplaza Charon 04/12 y clon A 03/12) · registrada 2026-12-10T18:54
+M0079 · regla · voces · Narrador Marcos; temas argentinos Juanchi
+   Narrador principal = el_marcos (ElevenLabs). Temas argentinos (categoría H o acento argentino) = el_juanchi (automático en assemble.py). Otras voces elegidas solo si hay más personas: el_mauricio, el_juan, el_antonio, el_fernando, el_mark, el_antony.
+   fuente: chat 13/12 16:25 · registrada 2026-12-13T16:22
 
 ## puntual
 M0076 · puntual · voces · Voz de ATOM: pedir nombre de la voz de biblioteca
@@ -58,3 +56,10 @@ M0035 · error · voces · La limpieza integrada no se aplicaba (S014–S019)
    la próxima: Revisar data/qc/<ID>_audio.json (aceptada: true) antes de programar; un aviso repetido es un error a arreglar, no a ignorar
    fuente: correo 09/12 19:50 · registrada 2026-12-10T18:54
 
+## metodo
+M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
+   Con ELEVENLABS_API_KEY y cupo (tope 112k/mes en data/elevenlabs_uso.json) genera en ElevenLabs (máx. 2 tomas); si no, Chatterbox clonando la muestra pública de la misma voz (se descarga en Actions).
+   fuente: ciclo 13/12 · registrada 2026-12-13T16:22
+
+## Archivo (reemplazadas, archivadas, vencidas)
+- M0017 [reemplazada → M0079] Narrador principal: Nahuel

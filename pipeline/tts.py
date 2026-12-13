@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Narración con Chatterbox Multilingual (gratis, CPU) para ¿Y SI...?, con verificación automática.
+"""Narración para ¿Y SI...? con verificación automática: ElevenLabs (plan Creator, desde 13/12, si hay clave y cupo) o Chatterbox Multilingual (gratis, CPU).
 
 Uso: python pipeline/tts.py jobs/tts/<archivo>.json
 Job: {"out_dir": "media/<ID>/voz", "formato": "16:9", "items": [{"name": "s01", "text": "...", "voz": "narrador", "exaggeration": 0.5}], "done": false}
@@ -18,6 +18,78 @@ VOICE = json.loads((ROOT / "pipeline/voice.json").read_text())
 FILLERS = {"eh", "ehh", "ehhh", "em", "emm", "mm", "mmm", "hm", "hmm", "ah", "ahh", "uh", "um", "mhm"}
 UMBRAL = 0.86
 PAUSA_MAX = 0.7   # segundos de silencio entre palabras a partir de los cuales la toma se regenera
+
+# 13/12 (Felipe): voces de la biblioteca de ElevenLabs con el plan Creator. Si hay ELEVENLABS_API_KEY y queda cupo del mes,
+# la frase se genera en ElevenLabs; si no, con el clon Chatterbox de la muestra pública de la MISMA voz (gratis).
+EL = VOICE.get("elevenlabs", {})
+USO_P = ROOT / "data/elevenlabs_uso.json"
+
+
+def perfil(perfiles, pname):
+    """Perfil con herencia ("hereda": otro perfil), sobre los valores generales de voice.json."""
+    cadena, n = [], pname
+    while n in perfiles and n not in cadena:
+        cadena.append(n); n = perfiles[n].get("hereda")
+    p = dict(VOICE)
+    for n in reversed(cadena):
+        p.update({k: v for k, v in perfiles[n].items() if k != "hereda"})
+    return p
+
+
+def asegurar_referencia(p):
+    ref = p.get("referencia")
+    if not ref or (ROOT / ref).exists():
+        return
+    url = (p.get("elevenlabs") or {}).get("preview_url")
+    if url:
+        import urllib.request
+        (ROOT / ref).parent.mkdir(parents=True, exist_ok=True)
+        try:
+            urllib.request.urlretrieve(url, ROOT / ref)
+            print(f"[tts] referencia descargada (muestra pública): {ref}", flush=True)
+        except Exception as e:
+            print(f"[tts] no se pudo bajar la muestra de {ref}: {e}", flush=True)
+
+
+def uso_mes():
+    import datetime
+    mes = datetime.datetime.utcnow().strftime("%Y-%m")
+    try:
+        u = json.loads(USO_P.read_text())
+    except Exception:
+        u = {}
+    return u, mes
+
+
+def elevenlabs_tts(p, texto, destino):
+    """Genera la frase en ElevenLabs (mp3) si hay clave y cupo. Devuelve True si lo hizo."""
+    import os, urllib.request
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    vid = (p.get("elevenlabs") or {}).get("voice_id")
+    if not key or not vid:
+        return False
+    u, mes = uso_mes()
+    if u.get(mes, 0) + len(texto) > EL.get("tope_uso", 112000):
+        print(f"[tts] cupo de ElevenLabs del mes casi lleno ({u.get(mes, 0)} caracteres): sigue con Chatterbox", flush=True)
+        return False
+    body = json.dumps({"text": texto, "model_id": EL.get("modelo", "eleven_multilingual_v2"),
+                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128", data=body,
+                                 headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            mp3 = r.read()
+    except Exception as e:
+        print(f"[tts] ElevenLabs falló ({str(e)[:120]}): sigue con Chatterbox", flush=True)
+        return False
+    u[mes] = u.get(mes, 0) + len(texto)
+    USO_P.parent.mkdir(parents=True, exist_ok=True)
+    USO_P.write_text(json.dumps(u, indent=1))
+    tmp = destino.with_suffix(".mp3")
+    tmp.write_bytes(mp3)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp), "-ar", "48000", "-ac", "1", str(destino)], check=True)
+    tmp.unlink()
+    return True
 
 
 def post_chain(v, tempo):
@@ -162,14 +234,23 @@ def main(job_path):
     if res_by_idx:
         print(f"[tts] reanudación: {len(res_by_idx)}/{len(job['items'])} frases ya hechas en una ejecución anterior", flush=True)
     lang = VOICE.get("idioma", "es")
-    if len(res_by_idx) < len(job["items"]):   # solo se carga el modelo si queda algo por generar
-        import torch, torchaudio
-        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    model = None
+    if len(res_by_idx) < len(job["items"]):   # solo se carga el verificador si queda algo por generar
         from faster_whisper import WhisperModel
-        model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
         asr = WhisperModel(VOICE.get("verificador", "small"), device="cpu", compute_type="int8")
-        model.generate("Hola, esto es una prueba de voz.", language_id=lang)   # calentamiento (la 1.ª sale lenta)
-        conds_base = copy.deepcopy(model.conds)
+
+    def chatterbox():
+        """Chatterbox se carga solo si alguna frase no sale por ElevenLabs."""
+        nonlocal model, conds_base
+        if model is None:
+            import torch, torchaudio
+            from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+            model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+            model.generate("Hola, esto es una prueba de voz.", language_id=lang)   # calentamiento (la 1.ª sale lenta)
+            conds_base = copy.deepcopy(model.conds)
+        return model
+    conds_base = None
+    motores = set()
     perfiles = VOICE.get("perfiles", {})
     tempo_fmt = VOICE.get("tempo", {}).get(job.get("formato", "16:9"), 1.0)
     t0, perfil_actual = time.time(), None
@@ -185,18 +266,34 @@ def main(job_path):
         pname = it.get("voz", "narrador") if it.get("voz", "narrador") in perfiles or it.get("voz") is None else "narrador"
         if perfiles.get(pname, {}).get("estado") in ("prohibida", "en_prueba", "sin_uso"):   # 03/12 grave/aguda/mujer prohibidas; voces sin aprobar de Felipe tampoco se usan (05/12)
             print(f"[tts] voz '{pname}' no aprobada -> narrador ({it['name']})"); pname = "narrador"
-        p = dict(VOICE, **perfiles.get(pname, {}))
-        if pname != perfil_actual:
-            ref = p.get("referencia")
-            if ref and (ROOT / ref).exists():
-                model.prepare_conditionals(str(ROOT / ref), exaggeration=p["exaggeration"])
-            else:
-                model.conds = copy.deepcopy(conds_base)
-            perfil_actual = pname
+        p = perfil(perfiles, pname)
+        asegurar_referencia(p)
         wav_path = out / f"{it['name']}.wav"
         raw = out / f"{it['name']}.raw.wav"
         tomas = []
-        for intento in range(4):
+        # ElevenLabs (si hay clave y cupo): hasta 2 tomas, porque cada una gasta créditos.
+        for intento in range(2):
+            cand = out / f"{it['name']}.e{intento}.wav"
+            if not elevenlabs_tts(p, it["text"], cand):
+                break
+            ev = evaluar(asr, cand, it["text"]); ev["archivo"] = cand; tomas.append(ev)
+            print(f"{it['name']} toma ElevenLabs {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)
+            if ev["ok"]:
+                break
+        if tomas:
+            motores.add("elevenlabs")
+        if not tomas:
+            chatterbox()
+            import torch, torchaudio
+            motores.add("chatterbox-multilingual")
+            if pname != perfil_actual:
+                ref = p.get("referencia")
+                if ref and (ROOT / ref).exists():
+                    model.prepare_conditionals(str(ROOT / ref), exaggeration=p["exaggeration"])
+                else:
+                    model.conds = copy.deepcopy(conds_base)
+                perfil_actual = pname
+        for intento in (range(4) if not tomas else []):
             kw = dict(language_id=lang, exaggeration=it.get("exaggeration", p["exaggeration"]),
                       cfg_weight=p["cfg_weight"], temperature=p.get("temperature", 0.8))
             if intento:
@@ -234,11 +331,11 @@ def main(job_path):
         print(f"{it['name']}: {dur:.1f}s, {'OK' if best['ok'] else 'MEJOR TOMA (no perfecta)'} ({time.time() - t0:.0f}s)", flush=True)
     results = [res_by_idx[i] for i in range(len(job["items"]))]
     malas = [r["name"] for r in results if not r["verificacion"]["ok"]]
-    job.update(done=True, motor="chatterbox-multilingual", voz=VOICE["nombre"], results=results, frases_dudosas=malas,
+    job.update(done=True, motor="chatterbox-multilingual", motores=sorted(motores), voz=VOICE["nombre"], results=results, frases_dudosas=malas,
                finished=time.strftime("%Y-%m-%dT%H:%M:%S%z"), seconds=round(time.time() - t0))
     job_file.write_text(json.dumps(job, ensure_ascii=False, indent=1))
     (out / "_motor.json").write_text(json.dumps({"motor": "chatterbox-multilingual", "voz": VOICE["nombre"], "verificado_con": "faster-whisper",
-                                                 "frases_dudosas": malas}))
+                                                 "motores": sorted(motores), "frases_dudosas": malas}))
 
 
 if __name__ == "__main__":

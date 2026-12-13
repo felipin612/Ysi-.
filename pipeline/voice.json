@@ -6,7 +6,7 @@
  "exaggeration": 0.5,
  "cfg_weight": 0.5,
  "temperature": 0.8,
- "notas": "ORDEN DE FELIPE 05/12 (correo 15:12): voces argentinas. NARRADOR PRINCIPAL = NAHUEL (referencia brand/voces/el_nahuel.wav: grabación de ~21 s hecha con créditos GRATIS de ElevenLabs y clonada con Chatterbox, costo cero; muestras V009). Voces secundarias aprobadas para diálogos y secciones: el_juanchi (Juanchiofamerica), el_santo, el_carlos (Carlos Rearte), el_mirta y el_milagros (mujeres), el_juanma (elegida por Jarvis a pedido de Felipe). Charon (gemini_charon.wav) deja de ser el narrador: queda como perfil 'charon'. Siguen PROHIBIDAS grave, aguda y mujer. Los guiones NO se generan en ElevenLabs (solo las referencias). Toda voz: post.suave (sin zumbidos) y control ruido_ok antes de mandar muestras. Historial: ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (r",
+ "notas": "ORDEN DE FELIPE 13/12 (chat): NARRADOR PRINCIPAL = MARCOS (el_marcos); temas argentinos = JUANCHI (narrador_ar); el resto de las voces elegidas (el_mauricio, el_juan, el_antonio, el_fernando, el_mark, el_antony) solo cuando haya más personas en el video. Antes: ORDEN DE FELIPE 05/12 (correo 15:12): voces argentinas. NARRADOR PRINCIPAL = NAHUEL (referencia brand/voces/el_nahuel.wav: grabación de ~21 s hecha con créditos GRATIS de ElevenLabs y clonada con Chatterbox, costo cero; muestras V009). Voces secundarias aprobadas para diálogos y secciones: el_juanchi (Juanchiofamerica), el_santo, el_carlos (Carlos Rearte), el_mirta y el_milagros (mujeres), el_juanma (elegida por Jarvis a pedido de Felipe). Charon (gemini_charon.wav) deja de ser el narrador: queda como perfil 'charon'. Siguen PROHIBIDAS grave, aguda y mujer. Los guiones NO se generan en ElevenLabs (solo las referencias). Toda voz: post.suave (sin zumbidos) y control ruido_ok antes de mandar muestras. Historial: ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (r",
  "tempo": {
   "9:16": 1.12,
   "16:9": 1.06
@@ -14,7 +14,8 @@
  "verificador": "small",
  "perfiles": {
   "narrador": {
-   "descripcion": "Voz principal explicativa: NAHUEL argentino (orden de Felipe 05/12 15:12). Hereda la referencia brand/voces/el_nahuel.wav.",
+   "descripcion": "Voz principal: MARCOS (orden de Felipe 13/12). Con ELEVENLABS_API_KEY y cupo: ElevenLabs; si no, clon Chatterbox de su muestra pública.",
+   "hereda": "el_marcos",
    "post": {
     "suave": true
    }
@@ -183,7 +184,7 @@
    "estado": "sin_uso"
   },
   "el_nahuel": {
-   "descripcion": "Nahuel - Upbeat and Charismatic: joven, carismático, rioplatense. NARRADOR PRINCIPAL. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "descripcion": "Nahuel - Upbeat and Charismatic: joven, carismático, rioplatense. NARRADOR PRINCIPAL. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12. Desde 13/12 ya no es narrador principal (reemplazado por Marcos / Juanchi en temas argentinos); queda como secundaria.",
    "referencia": "brand/voces/el_nahuel.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.5,
@@ -194,7 +195,7 @@
    "estado": "aprobada"
   },
   "el_juanchi": {
-   "descripcion": "Juanchiofamerica: cálida y expresiva, rioplatense. Segunda voz masculina para diálogos. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
+   "descripcion": "Juanchi - Expressive, Warm (biblioteca ElevenLabs). NARRADOR de temas argentinos (categoría H / acento argentino). Elegida por Felipe 13/12.",
    "referencia": "brand/voces/el_juanchi.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.5,
@@ -202,7 +203,11 @@
    "post": {
     "suave": true
    },
-   "estado": "aprobada"
+   "estado": "aprobada",
+   "elevenlabs": {
+    "voice_id": "CzkPDbeaChfMe9viILX7",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2254efef0aab414098a52a02adcfbe41/voices/CzkPDbeaChfMe9viILX7/f86e28ff-04ef-44cf-8a86-7d52c1ad7f8f.mp3"
+   }
   },
   "el_santo": {
    "descripcion": "Santo: directa y cercana, rioplatense (la más pareja de entonación). Voz secundaria. Referencia de ~20 s con créditos gratis de ElevenLabs (05/12), clon Chatterbox, muestras V009. Aprobada por Felipe 05/12 15:12.",
@@ -258,10 +263,128 @@
     "suave": true
    },
    "estado": "aprobada"
+  },
+  "el_marcos": {
+   "descripcion": "Marcos The Agent (biblioteca ElevenLabs). NARRADOR PRINCIPAL (temas generales). Español peninsular, cálido. Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_marcos_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "eEyWolF7iBpMA65GbtAm",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b5c4f969e1da4fb486d397da3b739fe4/voices/eEyWolF7iBpMA65GbtAm/2dKv5MFAR8XMQf2azBDN.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_mauricio": {
+   "descripcion": "Mauricio - Heartwarming advertising (biblioteca ElevenLabs). Secundaria argentina (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_mauricio_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "jIgvw3W75cbd6IP0JYwL",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d20879c53a494c56825b6074c0eb8a87/voices/jIgvw3W75cbd6IP0JYwL/Iu97uZ7GhtvPR0dAWcGF.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_juan": {
+   "descripcion": "Juan - Warm Argentine Smooth (biblioteca ElevenLabs). Secundaria argentina (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_juan_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "o001ZPc9xjZq4LDUDfYx",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cd16ff44c0be426d8c7868047514e4be/voices/o001ZPc9xjZq4LDUDfYx/ziIuNBmIBeeuYRqEw8im.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_antonio": {
+   "descripcion": "Antonio - Confident, Gentle and Clear (biblioteca ElevenLabs). Secundaria latina joven (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_antonio_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "htFfPSZGJwjBv1CL0aMD",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/06c63e017f47462b814df82e5e4bd95e/voices/htFfPSZGJwjBv1CL0aMD/XejtLxBuA9F2DLhkzdWq.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_fernando": {
+   "descripcion": "Fernando Martínez - Rapid, Persuasive (biblioteca ElevenLabs). Secundaria latina (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_fernando_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "dlGxemPxFMTY7iXagmOj",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/custom/voices/dlGxemPxFMTY7iXagmOj/lQty6bCYbkLtTgnwqvDs.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_mark": {
+   "descripcion": "Mark - Warm, Calm Narrator (biblioteca ElevenLabs). Secundaria latina (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_mark_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "5IVIDaJ9euE4sYMwKwGA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1fccad066fa1418095fbd53fff92656b/voices/5IVIDaJ9euE4sYMwKwGA/4mwBL99Aj8Yx6L93CU5d.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "el_antony": {
+   "descripcion": "Antony - Eloquent (biblioteca ElevenLabs). Secundaria latina joven (personajes, diálogos). Elegida por Felipe 13/12.",
+   "referencia": "brand/voces/el_antony_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "Z24scOsbSdEz1Gy9DVZB",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b78ac2fc93394dbfbead6ce68aef3073/voices/Z24scOsbSdEz1Gy9DVZB/a2fe7153-00fb-4b51-8e78-f83610389dbb.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
+  },
+  "narrador_ar": {
+   "descripcion": "Narrador de temas argentinos (categoría H o storyboard \"acento\": \"argentino\"): JUANCHI (orden de Felipe 13/12).",
+   "hereda": "el_juanchi",
+   "post": {
+    "suave": true
+   }
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
  "post": {
   "suave": true
+ },
+ "elevenlabs": {
+  "modelo": "eleven_multilingual_v2",
+  "cupo_mensual_creditos": 121000,
+  "tope_uso": 112000,
+  "nota": "Plan Creator autorizado por Felipe 13/12. Clave en el secreto ELEVENLABS_API_KEY (nunca en el repo). tts.py lleva la cuenta en data/elevenlabs_uso.json y, al llegar al tope, sigue con el clon Chatterbox de la misma voz. Máximo 1 regrabación por frase en ElevenLabs (cada toma cuesta créditos)."
  }
 }
