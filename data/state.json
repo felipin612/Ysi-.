@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-13T08:04:22-03:00",
+ "actualizado": "2026-12-13T08:05:02-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 13/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-13T07:53:21-03:00",
+   "estado": "completado",
+   "tarea": "Producción 13/12: P025 (S028-S031, cortos 16-17/12) verificado y en producción; tendencias al día (t005 12/12); nada listo sin programar",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-13T08:05:02-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -22,6 +22,12 @@ M0016 · preferencia · guiones · Gancho al máximo
 M0043 · decision · guiones · Verificación de datos en paralelo con subagentes
    Para largos, un verificador por pieza con la lista de afirmaciones numeradas; devuelve CONFIRMADO/CORREGIDO/NO VERIFICABLE con cita y URL abierta. Lo no verificable se saca del guion (ej. 'la más valiosa de Europa', envergadura de la centolla).
    fuente: ciclo Producción 11/12 · registrada 2026-12-11T08:09
+M0064 · decision · guiones · Datos en disputa entre fuentes: se omiten o se dicen en forma general
+   S029 birome: llegada a Argentina (1940 vs 1943), fecha de la patente argentina (10 vs 17/06/1943), año de compra de Bich y cifra de la RAF difieren entre fuentes → 'a comienzos de los cuarenta', 'en 1943 presentaron la patente', sin año ni cifra. Mismo criterio para distancias aproximadas (Yamaguchi 'unos 3 km') y estimaciones ('se estima que unas 165').
+   fuente: ciclo Producción 13/12 · registrada 2026-12-13T08:05
+M0065 · decision · guiones [HIPÓTESIS] · Elegir cortos con gancho de persona o cuerpo
+   Según t005 (Shorts 02-09/12) rinden más los ganchos de persona o cuerpo y menos los de economía y números: P025 suma S028 cosquillas (cuerpo) y S031 Yamaguchi (persona). Conclusión firme cuando haya >= 5 piezas comparables.
+   fuente: ciclo Producción 13/12 · registrada 2026-12-13T08:05
 
 ## metodo
 M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar
