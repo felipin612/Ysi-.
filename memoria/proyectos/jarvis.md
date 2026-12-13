@@ -18,6 +18,11 @@ M0033 · preferencia · jarvis · Memoria persistente antes y después de cada t
    Antes: python pipeline/memoria.py contexto '<tarea>'. Después: registrar instrucciones nuevas, decisiones, errores y métodos (agregar/error) e indice. Arquitectura en memoria/README.md.
    fuente: correo 10/12 18:00 · registrada 2026-12-10T18:54
 
+## puntual
+M0073 · puntual · jarvis · Enviar respuesta pendiente del hilo ATOM
+   Gmail rechazó reply/label el 13/12 (falta permiso). Texto listo en data/correo/pendiente_2026-12-13_atom.md: enviarlo en el hilo 1a27052e3b399e3b, etiquetar YSI/Procesado, luego archivar esta nota.
+   fuente: ciclo Correo 13/12 · registrada 2026-12-13T15:38
+
 ## metodo
 M0072 · metodo · jarvis · Gmail: si pide re-login, reintentar por nombre de herramienta
    13/12 el conector Gmail falló con 'needs you to sign in again'; en el ciclo siguiente volvió a andar sin intervención. Composio también tiene Gmail como alternativa.
