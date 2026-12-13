@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-13T16:22
-76 entradas vigentes de 80 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-13T16:26
+77 entradas vigentes de 82 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -46,6 +46,7 @@
 - M0004 [regla] No borrar historial ni publicados (2026-12-10)
 - M0005 [regla] Sin credenciales en el repo (2026-12-10)
 - M0007 [regla] No copiar a otros creadores (2026-12-10)
+- M0081 [regla] Prioridad Shorts; largos 1-2 por semana (2026-12-13)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 
 ## publicacion
@@ -59,6 +60,5 @@
 - M0079 [regla] Narrador Marcos; temas argentinos Juanchi (2026-12-13)
 
 ## youtube
-- M0012 [regla] 3 largos por semana con 48 h de anticipación (2026-12-10)
 - M0013 [regla] Duración de los largos (2026-12-10)
 - M0055 [correccion] R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema (2026-12-12)

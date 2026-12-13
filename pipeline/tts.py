@@ -61,16 +61,28 @@ def uso_mes():
     return u, mes
 
 
-def elevenlabs_tts(p, texto, destino):
-    """Genera la frase en ElevenLabs (mp3) si hay clave y cupo. Devuelve True si lo hizo."""
+def reserva_shorts():
+    """Créditos que se guardan para los Shorts que faltan en el mes (orden de Felipe 13/12: prioridad a los Shorts).
+    Shorts por día × días que quedan (incluido hoy) × créditos por Short (voice.json elevenlabs)."""
+    import calendar, datetime
+    hoy = datetime.datetime.utcnow() - datetime.timedelta(hours=3)
+    quedan = calendar.monthrange(hoy.year, hoy.month)[1] - hoy.day + 1
+    return quedan * EL.get("shorts_por_dia", 2) * EL.get("creditos_por_short", 950)
+
+
+def elevenlabs_tts(p, texto, destino, formato="16:9"):
+    """Genera la frase en ElevenLabs (mp3) si hay clave y cupo. Devuelve True si lo hizo.
+    Los largos (16:9) solo usan ElevenLabs si después queda la reserva para los Shorts del resto del mes."""
     import os, urllib.request
     key = os.environ.get("ELEVENLABS_API_KEY")
     vid = (p.get("elevenlabs") or {}).get("voice_id")
     if not key or not vid:
         return False
     u, mes = uso_mes()
-    if u.get(mes, 0) + len(texto) > EL.get("tope_uso", 112000):
-        print(f"[tts] cupo de ElevenLabs del mes casi lleno ({u.get(mes, 0)} caracteres): sigue con Chatterbox", flush=True)
+    tope = EL.get("tope_uso", 112000) - (reserva_shorts() if formato != "9:16" else 0)
+    if u.get(mes, 0) + len(texto) > tope:
+        print(f"[tts] cupo de ElevenLabs para {'Shorts' if formato == '9:16' else 'largos (reserva de Shorts)'} agotado "
+              f"({u.get(mes, 0)} caracteres usados en el mes): sigue con Chatterbox", flush=True)
         return False
     body = json.dumps({"text": texto, "model_id": EL.get("modelo", "eleven_multilingual_v2"),
                        "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}}).encode()
@@ -274,7 +286,7 @@ def main(job_path):
         # ElevenLabs (si hay clave y cupo): hasta 2 tomas, porque cada una gasta créditos.
         for intento in range(2):
             cand = out / f"{it['name']}.e{intento}.wav"
-            if not elevenlabs_tts(p, it["text"], cand):
+            if not elevenlabs_tts(p, it["text"], cand, job.get("formato", "16:9")):
                 break
             ev = evaluar(asr, cand, it["text"]); ev["archivo"] = cand; tomas.append(ev)
             print(f"{it['name']} toma ElevenLabs {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)

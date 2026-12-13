@@ -385,6 +385,9 @@
   "modelo": "eleven_multilingual_v2",
   "cupo_mensual_creditos": 121000,
   "tope_uso": 112000,
-  "nota": "Plan Creator autorizado por Felipe 13/12. Clave en el secreto ELEVENLABS_API_KEY (nunca en el repo). tts.py lleva la cuenta en data/elevenlabs_uso.json y, al llegar al tope, sigue con el clon Chatterbox de la misma voz. Máximo 1 regrabación por frase en ElevenLabs (cada toma cuesta créditos)."
+  "nota": "Plan Creator autorizado por Felipe 13/12. Clave en el secreto ELEVENLABS_API_KEY (nunca en el repo). tts.py lleva la cuenta en data/elevenlabs_uso.json y, al llegar al tope, sigue con el clon Chatterbox de la misma voz. Máximo 1 regrabación por frase en ElevenLabs (cada toma cuesta créditos).",
+  "shorts_por_dia": 2,
+  "creditos_por_short": 950,
+  "prioridad": "Shorts primero (orden de Felipe 13/12): los largos usan ElevenLabs solo con lo que sobra después de reservar los Shorts del resto del mes; si no, Chatterbox con la misma voz."
  }
 }

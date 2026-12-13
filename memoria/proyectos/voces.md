@@ -31,6 +31,9 @@ M0078 · puntual · voces · 8 voces de ElevenLabs elegidas por Felipe (13/12)
 M0075 · conocimiento · voces · Consumo de voz y planes ElevenLabs (13/12)
    Short ~790 caracteres, largo ~12.800; mes ~214 mil (~250 mil con regrabaciones). Planes: Starter 6 USD/30k, Creator 22 USD/121k, Pro 99 USD/600k; 1 crédito/carácter (v2/v3/v4), 0,5 Flash/Turbo por API. Todo con calidad = Pro; solo Shorts = Creator. Sin autorización de gasto: Chatterbox.
    fuente: correo 13/12 15:50 · registrada 2026-12-13T15:50
+M0082 · conocimiento · voces · Felipe suscripto al Creator y clave cargada (13/12)
+   Felipe dice que ELEVENLABS_API_KEY está en GitHub y que está suscripto. No se puede verificar desde la nube (la API de secretos está bloqueada): se confirma en el primer log de producción ('toma ElevenLabs').
+   fuente: chat 13/12 16:40 · registrada 2026-12-13T16:26
 
 ## decision
 M0021 · decision · voces · Búsqueda de voces de GitHub cancelada

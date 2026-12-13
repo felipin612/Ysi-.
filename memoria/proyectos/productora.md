@@ -21,6 +21,9 @@ M0005 · regla · productora · Sin credenciales en el repo
 M0007 · regla · productora · No copiar a otros creadores
    Investigar para encontrar oportunidades, no para clonar.
    fuente: CLAUDE.md (reglas que nunca se rompen, 02/12) · registrada 2026-12-10T18:54
+M0081 · regla · productora · Prioridad Shorts; largos 1-2 por semana
+   Shorts/Reels/TikTok 2 por día, prioridad del cupo ElevenLabs (reserva automática en tts.py). Largos 1-2 por semana desde 21/12: lunes 18:00 fijo, jueves 18:00 opcional. Reemplaza 3 largos semanales.
+   fuente: chat 13/12 16:40 · registrada 2026-12-13T16:26
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días
