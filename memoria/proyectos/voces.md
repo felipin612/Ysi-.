@@ -12,6 +12,9 @@ M0019 · regla · voces · Voz fluida
 M0020 · regla · voces · Limpiar el audio de cada video antes de subirlo
    Ninguna pieza se programa en Buffer si data/qc/<ID>_audio.json no dice aceptada: true. Si la limpieza integrada falla, correr audio_limpio.yml (v4). Nunca regenerar voces para limpiar ni tocar video/música/efectos.
    fuente: correos 05/12 19:16, 06/12 00:28, 09/12 19:50 · registrada 2026-12-10T18:54
+M0077 · regla · voces · Plan Creator de ElevenLabs autorizado
+   Felipe autorizó Creator (22 USD/mes, 121k créditos). Él se suscribe; clave como secreto ELEVENLABS_API_KEY. Nunca pasar del cupo ni comprar extra sin orden escrita. Pendiente: Felipe define voces y cuánto se hace de cada cosa.
+   fuente: chat 13/12 16:10 · registrada 2026-12-13T15:59
 
 ## preferencia
 M0017 · preferencia · voces · Narrador principal: Nahuel
