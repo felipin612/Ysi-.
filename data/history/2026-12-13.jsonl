@@ -56,3 +56,7 @@
 {"t": "2026-12-13T15:18:11-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S021 y S022 publicados; S028-S031 programados (16-17/12 13:00 y 21:00)", "100"]}
 {"t": "2026-12-13T15:18:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "P025: hojas de control y vista móvil de S028-S031 revisadas (sin textos cortados), GATE PASS y audio aceptado", "100"]}
 {"t": "2026-12-13T15:37:54-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "Tema neon + formato de Shorts inspirado en @proyecto_atom (r013)", "100"]}
+{"t": "2026-12-13T19:25:16-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas del día y análisis", "10"]}
+{"t": "2026-12-13T19:25:16-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario", "10"]}
+{"t": "2026-12-13T20:00:13-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 13/12 (YouTube, TikTok, Instagram) y análisis; informe enviado", "100"]}
+{"t": "2026-12-13T20:00:13-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 13/12 enviado a Felipe", "100"]}

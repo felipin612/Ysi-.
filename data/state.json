@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-13T15:37:54-03:00",
+ "actualizado": "2026-12-13T20:00:13-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 13/12: P025 (S028-S031, cortos 16-17/12) verificado y en producción; tendencias al día (t005 12/12); nada listo sin programar",
+   "tarea": "Informe diario 13/12 enviado a Felipe",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T08:05:02-03:00",
+   "ultima_actividad": "2026-12-13T20:00:13-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 12/12 (data/stats/2026-12-12.json), informe data/reports/2026-12-12.md enviado 20:04 ART",
+   "tarea": "Estadísticas 13/12 (YouTube, TikTok, Instagram) y análisis; informe enviado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T19:56:44-03:00",
+   "ultima_actividad": "2026-12-13T20:00:12-03:00",
    "errores": [],
    "pendientes": []
   },

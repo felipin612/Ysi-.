@@ -14,6 +14,9 @@ M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_c
 M0054 · conocimiento · estadisticas · Windsor YouTube sin filas de canal 11 y 12/12
    En la consulta del 12/12 el canal diario de YouTube llegó hasta el 10/12 (1.765 vistas). 11 y 12/12 siguen sin filas, igual que en la del 11/12 para 10 y 11/12. Los videos de YouTube llegan hasta el 10/12.
    fuente: consulta Windsor 12/12 ~19:20 ART · registrada 2026-12-12T19:27
+M0084 · conocimiento · estadisticas · Windsor YouTube llega con 2 días de retraso
+   En la consulta del 13/12 el canal diario de YouTube trajo el 11/12 (1.511 vistas) y no el 12/12. Por video llega hasta el 11/12.
+   fuente: consulta Windsor 13/12 19:24 ART · registrada 2026-12-13T19:31
 
 ## error
 M0053 · error · estadisticas · La herramienta mcp__claude-code-remote__add_repo no existe en esta sesión (ToolS
@@ -23,6 +26,13 @@ M0053 · error · estadisticas · La herramienta mcp__claude-code-remote__add_re
    solución: El repo ya estaba clonado en /home/claude/ysi-. (HEAD desacoplado, último commit a03a53a); se trabajó sobre esa copia
    la próxima: Antes de pedir add_repo, verificar si el repo ya está en el disco y en qué estado está
    fuente: ciclo estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+M0083 · error · estadisticas · La herramienta mcp__claude-code-remote__add_repo no aparece en la sesión; git pu
+   qué: add_repo no disponible en la sesión del informe de estadísticas (13/12)
+   falló: La herramienta mcp__claude-code-remote__add_repo no aparece en la sesión; git pull --ff-only falló porque el repo está con HEAD separado
+   causa: La sesión no expone add_repo y la copia local del repo quedó en HEAD separado
+   solución: Trabajar sobre la copia local /home/claude/ysi-. (último commit 7c4a17d) y avisar en el informe
+   la próxima: Antes de confiar en la copia local, comprobar la rama; si hay HEAD separado, no hacer pull sin revisar
+   fuente: ciclo estadísticas 13/12 19:20 ART · registrada 2026-12-13T19:31
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones

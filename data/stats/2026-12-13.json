@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-13",
+  "actualizado": "2026-12-13T19:25:00-03:00",
+  "nota_general": "Consultas a Windsor.ai lanzadas 13/12 entre 19:24 y 19:28 ART (la hora indica el inicio de la consulta; cada respuesta llegó en los minutos siguientes). Cada plataforma va separada con su propia métrica y no se suman entre sí. 13/12 es un día parcial en TikTok e Instagram. Lo que Windsor no devolvió se marca como sin dato; no se estima nada.",
+  "youtube": {
+    "fuente": "Windsor.ai, cuenta 133864. Canal diario (youtube, consulta 13/12 19:24 ART) y por video (youtube, 13/12 19:25 ART).",
+    "limite_datos": "Canal diario disponible hasta el 11/12 (llegó el 11/12 que el informe del 12/12 no tenía). 12/12 y 13/12 sin filas en Windsor. CTR no disponible en el conector. Retención: solo % visto medio por video.",
+    "canal_diario": [
+      {"fecha":"2026-12-02","vistas":112,"minutos_vistos":9,"suscriptores_ganados":0,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-03","vistas":1085,"minutos_vistos":212,"suscriptores_ganados":3,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-04","vistas":127,"minutos_vistos":57,"suscriptores_ganados":1,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-05","vistas":2618,"minutos_vistos":444,"suscriptores_ganados":2,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-06","vistas":2526,"minutos_vistos":329,"suscriptores_ganados":1,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-07","vistas":1341,"minutos_vistos":272,"suscriptores_ganados":2,"suscriptores_perdidos":1},
+      {"fecha":"2026-12-08","vistas":2326,"minutos_vistos":495,"suscriptores_ganados":3,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-09","vistas":446,"minutos_vistos":82,"suscriptores_ganados":0,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-10","vistas":1765,"minutos_vistos":376,"suscriptores_ganados":2,"suscriptores_perdidos":0},
+      {"fecha":"2026-12-11","vistas":1511,"minutos_vistos":643,"suscriptores_ganados":3,"suscriptores_perdidos":1}
+    ],
+    "resumen_canal": {
+      "02_11": {"vistas":13857,"minutos_vistos":2919,"suscriptores_ganados":17,"suscriptores_perdidos":2,"neto":15},
+      "ultimos_7_dias_05_11": {"vistas":12533,"minutos_vistos":2641,"suscriptores_ganados":13,"suscriptores_perdidos":2,"neto":11},
+      "ayer_12": "sin datos todavía (Windsor no trae la fila del 12/12)"
+    },
+    "nota_comparacion": "Los mismos videos suman 12.617 vistas en Shorts 02-10/12 en esta consulta; el informe del 12/12 decía 12.287. Windsor recalcula cifras recientes; se usan las de hoy. El 09/12 pasó de 448 a 446 vistas.",
+    "shorts_02_11": {"n":17,"vistas_total":13797,"vistas_promedio":811.6,"minutos_vistos":2809,"pct_visto_medio_promedio":48.3,"suscriptores_netos":16,"nota":"Las vistas de Shorts cuentan reproducciones y repeticiones (criterio de YouTube desde 2025)."},
+    "largos_02_11": {"n":5,"vistas_total":62,"vistas_promedio":12.4,"minutos_vistos":83,"pct_visto_medio_promedio":29.7,"suscriptores_netos":0,"muestra":"n=5: muestra insuficiente, no se concluye"},
+    "videos": [
+      {"video":"0A-4RIYacG4","titulo":"¿Y si todos fuéramos millonarios mañana?","tipo":"largo","publicado":"2026-12-02","vistas":9,"minutos_vistos":21,"pct_visto_medio":75.78,"duracion_media_s":210,"suscriptores_netos":0},
+      {"video":"JaNip9b93g4","titulo":"Este billete de 100 billones valía 33 dólares","tipo":"short","publicado":"2026-12-02","vistas":218,"minutos_vistos":12,"pct_visto_medio":40.41,"duracion_media_s":11.61,"suscriptores_netos":0},
+      {"video":"tIeYCUdX4Vs","titulo":"La mujer que no puede sentir miedo","tipo":"short","publicado":"2026-12-03","vistas":946,"minutos_vistos":224,"pct_visto_medio":58.74,"duracion_media_s":31.04,"suscriptores_netos":3},
+      {"video":"5K74HIgItPI","titulo":"Cuando los precios se duplicaban cada 3,7 días","tipo":"short","publicado":"2026-12-03","vistas":120,"minutos_vistos":4,"pct_visto_medio":37.50,"duracion_media_s":18.46,"suscriptores_netos":0},
+      {"video":"PrilYCGpiv0","titulo":"¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar","tipo":"largo","publicado":"2026-12-04","vistas":45,"minutos_vistos":48,"pct_visto_medio":30.54,"duracion_media_s":110.77,"suscriptores_netos":0},
+      {"video":"7fFd96pcXfk","titulo":"El hombre que sobrevivió a Hiroshima y a Nagasaki","tipo":"short","publicado":"2026-12-04","vistas":170,"minutos_vistos":13,"pct_visto_medio":36.25,"duracion_media_s":17.33,"suscriptores_netos":1},
+      {"video":"9I5YJ2A2dvs","titulo":"El país donde los precios se duplicaban cada 15 horas","tipo":"short","publicado":"2026-12-05","vistas":350,"minutos_vistos":16,"pct_visto_medio":39.85,"duracion_media_s":19.59,"suscriptores_netos":0},
+      {"video":"GRqMSTVGt9Q","titulo":"La mujer que no siente miedo entró en pánico. ¿Qué pasó?","tipo":"short","publicado":"2026-12-05","vistas":1396,"minutos_vistos":198,"pct_visto_medio":42.31,"duracion_media_s":17.22,"suscriptores_netos":0},
+      {"video":"hMbqWBUfG4g","titulo":"El chico que pasó 11 días sin dormir (y lo que le pasó después)","tipo":"short","publicado":"2026-12-05","vistas":1018,"minutos_vistos":249,"pct_visto_medio":77.12,"duracion_media_s":28.46,"suscriptores_netos":2},
+      {"video":"0Vhj12No-50","titulo":"Pidió tocar una serpiente 15 veces: la mujer que no siente miedo","tipo":"short","publicado":"2026-12-06","vistas":1181,"minutos_vistos":151,"pct_visto_medio":37.81,"duracion_media_s":16.87,"suscriptores_netos":0},
+      {"video":"uj9XcuB1IXo","titulo":"267 millones de kilos de yerba: el mate en números","tipo":"short","publicado":"2026-12-06","vistas":1070,"minutos_vistos":129,"pct_visto_medio":33.67,"duracion_media_s":14.12,"suscriptores_netos":0},
+      {"video":"WZ3_Cw7ztqE","titulo":"¿Y si dejaras de dormir? Lo que le pasa a tu cerebro día por día","tipo":"largo","publicado":"2026-12-07","vistas":3,"minutos_vistos":8,"pct_visto_medio":24.83,"duracion_media_s":160,"suscriptores_netos":0},
+      {"video":"iBqY9tP8_n8","titulo":"Dormir 6 horas durante dos semanas: lo que le hace a tu cerebro","tipo":"short","publicado":"2026-12-07","vistas":1368,"minutos_vistos":252,"pct_visto_medio":49.27,"duracion_media_s":19.31,"suscriptores_netos":2},
+      {"video":"9_1v1dILZ_I","titulo":"El animal que duerme con medio cerebro despierto","tipo":"short","publicado":"2026-12-08","vistas":1522,"minutos_vistos":291,"pct_visto_medio":44.21,"duracion_media_s":20.69,"suscriptores_netos":3},
+      {"video":"DhpYrCVrnnY","titulo":"¿Por qué tu teclado no está en orden alfabético?","tipo":"short","publicado":"2026-12-08","vistas":1109,"minutos_vistos":245,"pct_visto_medio":55.99,"duracion_media_s":28.88,"suscriptores_netos":0},
+      {"video":"Hb84iCpmfjI","titulo":"¿Y si los aztecas hubieran derrotado a Cortés? Lo que casi pasó","tipo":"largo","publicado":"2026-12-09","vistas":4,"minutos_vistos":6,"pct_visto_medio":14.07,"duracion_media_s":90,"suscriptores_netos":0},
+      {"video":"vk9ruvMFPb4","titulo":"El pulpo tiene tres corazones (y uno se detiene al nadar)","tipo":"short","publicado":"2026-12-09","vistas":276,"minutos_vistos":47,"pct_visto_medio":44.95,"duracion_media_s":20.14,"suscriptores_netos":0},
+      {"video":"v566DruehhU","titulo":"¿De dónde salió el aguinaldo? Nació con un decreto de 1945","tipo":"short","publicado":"2026-12-10","vistas":834,"minutos_vistos":141,"pct_visto_medio":48.53,"duracion_media_s":25.10,"suscriptores_netos":1},
+      {"video":"np4HH6G_alo","titulo":"¿Por qué bostezamos y por qué se contagia? (no es por oxígeno)","tipo":"short","publicado":"2026-12-10","vistas":1030,"minutos_vistos":270,"pct_visto_medio":52.65,"duracion_media_s":32.66,"suscriptores_netos":2},
+      {"video":"9MU4TUptA5c","titulo":"Cortés no conquistó solo a los aztecas: el dato que no te enseñaron","tipo":"short","publicado":"2026-12-10","vistas":9,"minutos_vistos":0,"pct_visto_medio":44.37,"duracion_media_s":0,"suscriptores_netos":0},
+      {"video":"bxC1kr19LKo","titulo":"El tiburón que podría tener 400 años (y cómo lo saben)","tipo":"short","publicado":"2026-12-11","vistas":1180,"minutos_vistos":567,"pct_visto_medio":77.99,"duracion_media_s":53.83,"suscriptores_netos":2},
+      {"video":"kNeqe7ctR50","titulo":"¿Y si pudieras vivir 500 años? Tu cuerpo, tu dinero y el mundo","tipo":"largo","publicado":"2026-12-11","vistas":1,"minutos_vistos":0,"pct_visto_medio":3.08,"duracion_media_s":0,"suscriptores_netos":0}
+    ]
+  },
+  "tiktok": {
+    "fuente": "Windsor.ai, tiktok_organic (¿Y SI…?). Diario y por publicación, consulta 13/12 19:26 ART. 13/12 parcial.",
+    "limite_datos": "daily_total_followers_count = total del día; followers_count = crecimiento neto. Reach (unique_video_views) sin dato en el diario. 13/12 parcial.",
+    "diario_02_12": {"vistas":9479,"likes":411,"comentarios":6,"compartidos":8,"seguidores_total_al_12":2,"seguidores_netos_02_12":2},
+    "publicaciones_n22": {"n":22,"vistas_total":7983,"vistas_promedio":362.9,"vistas_mediana":366,"nota":"incluye 13/12 parcial (Vucetich 714, Geminidas 549)"},
+    "mejores_completas": [
+      {"titulo":"267 millones de kilos de yerba","fecha":"2026-12-06","vistas":580,"likes":32},
+      {"titulo":"Pidió tocar una serpiente 15 veces","fecha":"2026-12-06","vistas":506,"likes":35},
+      {"titulo":"Hungría 1946: los precios se duplicaban cada 15 horas","fecha":"2026-12-05","vistas":497,"likes":14}
+    ],
+    "peores_completas": [
+      {"titulo":"Los delfines duermen con medio cerebro","fecha":"2026-12-09","vistas":102,"likes":10},
+      {"titulo":"El pulpo tiene tres corazones","fecha":"2026-12-09","vistas":102,"likes":10},
+      {"titulo":"Sobrevivió a Hiroshima (Yamaguchi, 1.ª)","fecha":"2026-12-04","vistas":118,"likes":4}
+    ],
+    "parcial_13": [
+      {"titulo":"Vucetich: la huella con sangre (1892, Necochea)","fecha":"2026-12-13","vistas":714,"likes":36,"nota":"parcial"},
+      {"titulo":"Geminidas: lluvia de estrellas de una roca","fecha":"2026-12-13","vistas":549,"likes":20,"nota":"parcial"}
+    ]
+  },
+  "instagram": {
+    "fuente": "Windsor.ai, instagram (ysi12337). Diario y por reel, consulta 13/12 19:27 ART. 13/12 parcial.",
+    "limite_datos": "Seguidores: Windsor no entrega serie diaria (followers_count vacío salvo 13/12 con valor 1, sin definir si es total o neto): sin dato confiable. Likes por reel: sin dato (null) en media_total_like_count.",
+    "diario_05_12": {"alcance_promedio":226.9,"alcance_rango":"217 a 244","alcance_12":217,"vistas_12":245,"interacciones_12":9},
+    "dia_13_parcial": {"alcance":737,"vistas":893,"me_gusta":34,"guardados":1,"interacciones":36},
+    "reels_n22": {"n":22,"vistas_total":3209,"vistas_promedio":145.9,"vistas_mediana":123.5,"nota":"incluye Vucetich 972 del 13/12 (parcial)"},
+    "mejores": [
+      {"titulo":"1892, Necochea: huella con sangre (Vucetich)","fecha":"2026-12-13","vistas":972,"nota":"parcial"},
+      {"titulo":"Pidió tocar una serpiente 15 veces","fecha":"2026-12-06","vistas":149},
+      {"titulo":"Nada la asustaba… hasta que respiró esto","fecha":"2026-12-05","vistas":136},
+      {"titulo":"Sobrevivió a Hiroshima… (Yamaguchi, 2.ª)","fecha":"2026-12-07","vistas":136}
+    ],
+    "peores": [
+      {"titulo":"Alemania 1923: los precios se duplicaban cada 3,7 días","fecha":"2026-12-03","vistas":4},
+      {"titulo":"Hungría 1946","fecha":"2026-12-04","vistas":20},
+      {"titulo":"La mujer sin miedo (ella no puede sentir miedo)","fecha":"2026-12-03","vistas":26}
+    ]
+  },
+  "analisis_muestra": {
+    "regla": "Conclusiones solo con 5 o más publicaciones comparables o 14 días (Mejora continua)",
+    "cambio_de_estrategia": "ninguno hoy",
+    "series": {
+      "mujer_sin_miedo_shorts_youtube": {"n":3,"vistas_promedio":1174,"nota":"tendencia, no conclusión"},
+      "sueno_y_cerebro_shorts_youtube": {"n":3,"vistas_promedio":1303,"nota":"tendencia, no conclusión"},
+      "economia_inflacion_shorts_youtube": {"n":4,"vistas_promedio":215,"nota":"vigilar; muestra insuficiente"}
+    }
+  }
+}
