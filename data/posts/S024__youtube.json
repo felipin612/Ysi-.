@@ -2,7 +2,7 @@
  "id": "S024",
  "plataforma": "youtube",
  "post_id": "6b1d27ef6424bceeb21005a9",
- "programado": "2026-12-14T12:30:00-03:00",
+ "programado": "2026-12-20T12:30:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-12T07:54:55-03:00",
@@ -13,5 +13,16 @@
  "idea": "I055",
  "titulo": "Ushuaia, 21 de diciembre: el día en que el cielo no se oscurece",
  "duracion": null,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-14T15:16:59-03:00",
+   "programado": "2026-12-20T12:30:00-03:00"
+  },
+  {
+   "t": "2026-12-14T15:16:59-03:00",
+   "nota": "14/12: Buffer lo rechazó a las 12:30 ('daily posting limit' de YouTube; 2 subidas en las 24 h previas: S022 13/12 13:03 y S023 13/12 19:30). Reprogramado (1.er y único reintento) al 20/12 12:30 ART, antes del solsticio, para no arriesgar L006 de hoy 18:00."
+  }
+ ],
+ "nota": "14/12: Buffer lo rechazó a las 12:30 ('daily posting limit' de YouTube; 2 subidas en las 24 h previas: S022 13/12 13:03 y S023 13/12 19:30). Reprogramado (1.er y único reintento) al 20/12 12:30 ART, antes del solsticio, para no arriesgar L006 de hoy 18:00."
 }

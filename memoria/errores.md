@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0091 · error · youtube · daily posting limit
+   qué: Short S024 a YouTube por Buffer 14/12 12:30
+   falló: daily posting limit
+   causa: Límite de subidas de YouTube en ventana de 24 h (2 previas: S022 y S023)
+   solución: Reprogramado una vez al 20/12 12:30 ART (hueco libre antes del solsticio); IG y TikTok salieron bien
+   la próxima: En el calendario de YouTube no encadenar 3 subidas en 24 h; el día después de un largo con corto por Windsor, el Short de la mañana corre riesgo
+   fuente: ciclo Vigilancia 14/12 tarde · registrada 2026-12-14T15:17
+
 M0087 · error · voces · ELEVENLABS_API_KEY vacía en Actions (P026)
    qué: None
    falló: None

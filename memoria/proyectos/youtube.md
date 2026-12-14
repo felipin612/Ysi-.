@@ -22,6 +22,9 @@ M0067 · conocimiento · youtube [HIPÓTESIS] · Buffer muestra las subidas de W
 M0069 · conocimiento · youtube [HIPÓTESIS] · isAiGenerated de YouTube en Buffer tras el envío
    Los posts de YouTube programados muestran isAiGenerated:true, pero una vez enviados get_post devuelve isAiGenerated:false y notifySubscribers:false (S021, S022). No se sabe si YouTube recibió la marca: comprobar en YouTube Studio o con Windsor antes de sacar conclusiones.
    fuente: ciclo Vigilancia 13/12 tarde · registrada 2026-12-13T15:18
+M0090 · conocimiento · youtube [HIPÓTESIS] · YouTube rechazó un Short con solo 2 subidas en las 24 h previas
+   14/12 12:30 ART S024 rechazado ('daily posting limit') con S022 (13/12 13:03) y S023 (13/12 19:30) en las 24 h previas. El 12/12 S021 salió con 2 previas. El límite real puede ser 2 subidas por 24 h en algunos casos: evitar 3 subidas en 24 h (largo + 2 Shorts) y dejar margen.
+   fuente: ciclo Vigilancia 14/12 tarde · registrada 2026-12-14T15:17
 
 ## error
 M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta subidas de Windsor
@@ -31,6 +34,13 @@ M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta s
    solución: Post a borrador; S018 por Windsor el 12/12; S022 a 13:00; regla en CLAUDE.md
    la próxima: Contar subidas de YouTube (incluida la hora de SUBIDA por Windsor) en las 24 h previas a cada horario: máx. 2 previas. Subida Windsor de días de largo después de 19:45 ART; Short del día siguiente a un largo a las 13:00. Buffer además limita a 2 posts de YouTube programados por día
    fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+M0091 · error · youtube · daily posting limit
+   qué: Short S024 a YouTube por Buffer 14/12 12:30
+   falló: daily posting limit
+   causa: Límite de subidas de YouTube en ventana de 24 h (2 previas: S022 y S023)
+   solución: Reprogramado una vez al 20/12 12:30 ART (hueco libre antes del solsticio); IG y TikTok salieron bien
+   la próxima: En el calendario de YouTube no encadenar 3 subidas en 24 h; el día después de un largo con corto por Windsor, el Short de la mañana corre riesgo
+   fuente: ciclo Vigilancia 14/12 tarde · registrada 2026-12-14T15:17
 
 ## metodo
 M0042 · metodo · youtube · Descripción de YouTube ≤ 5000 bytes
