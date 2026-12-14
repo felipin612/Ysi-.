@@ -1,109 +1,109 @@
 {
  "pieza": "S032",
- "variante_elegida": "doble_compuerta_p30_f4.0",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
  "dnsmos_antes": {
-  "SIG": 3.401,
-  "BAK": 4.09,
-  "OVRL": 3.181,
-  "tramos": 5
+  "SIG": 3.507,
+  "BAK": 4.128,
+  "OVRL": 3.286,
+  "tramos": 4
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.492,
-   "BAK": 4.16,
-   "OVRL": 3.291,
-   "tramos": 5,
-   "soplido_reduccion_db": 2.5
+   "SIG": 3.53,
+   "BAK": 4.164,
+   "OVRL": 3.322,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.9
   },
   "limite_30dB": {
-   "SIG": 3.49,
-   "BAK": 4.16,
-   "OVRL": 3.289,
-   "tramos": 5,
-   "soplido_reduccion_db": 2.4
+   "SIG": 3.531,
+   "BAK": 4.147,
+   "OVRL": 3.315,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.9
   },
   "doble_pasada": {
-   "SIG": 3.504,
-   "BAK": 4.157,
-   "OVRL": 3.3,
-   "tramos": 5,
-   "soplido_reduccion_db": 3.0
+   "SIG": 3.532,
+   "BAK": 4.178,
+   "OVRL": 3.33,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
   },
   "df_compuerta_p30_f2.5": {
-   "SIG": 3.502,
-   "BAK": 4.169,
-   "OVRL": 3.303,
-   "tramos": 5,
-   "soplido_reduccion_db": 6.1
+   "SIG": 3.523,
+   "BAK": 4.173,
+   "OVRL": 3.321,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.6
   },
   "doble_compuerta_p30_f2.5": {
-   "SIG": 3.507,
-   "BAK": 4.163,
-   "OVRL": 3.305,
-   "tramos": 5,
-   "soplido_reduccion_db": 6.5
+   "SIG": 3.52,
+   "BAK": 4.19,
+   "OVRL": 3.327,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.9
   },
   "doble_compuerta_p30_f4.0": {
-   "SIG": 3.506,
-   "BAK": 4.166,
-   "OVRL": 3.306,
-   "tramos": 5,
-   "soplido_reduccion_db": 7.2
+   "SIG": 3.52,
+   "BAK": 4.189,
+   "OVRL": 3.326,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.1
   }
  },
  "dnsmos_final": {
-  "SIG": 3.514,
-  "BAK": 4.174,
-  "OVRL": 3.319,
-  "tramos": 5
+  "SIG": 3.532,
+  "BAK": 4.191,
+  "OVRL": 3.337,
+  "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -2.1,
-  "despues": -9.3,
-  "reduccion_db": 7.2,
-  "cuadros": 97
+  "antes": -2.2,
+  "despues": -8.1,
+  "reduccion_db": 5.9,
+  "cuadros": 58
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 39.37,
-   "300-1000Hz": 42.12,
-   "1000-3000Hz": 34.58,
-   "3000-6000Hz": 28.76,
-   "6000-10000Hz": 19.47,
-   "10000-16000Hz": 5.5
+   "80-300Hz": 39.34,
+   "300-1000Hz": 41.93,
+   "1000-3000Hz": 34.56,
+   "3000-6000Hz": 29.46,
+   "6000-10000Hz": 19.71,
+   "10000-16000Hz": 7.47
   },
   "despues": {
-   "80-300Hz": 38.9,
-   "300-1000Hz": 41.6,
+   "80-300Hz": 38.88,
+   "300-1000Hz": 41.43,
    "1000-3000Hz": 33.98,
-   "3000-6000Hz": 28.19,
-   "6000-10000Hz": 18.85,
-   "10000-16000Hz": 2.17
+   "3000-6000Hz": 28.89,
+   "6000-10000Hz": 19.04,
+   "10000-16000Hz": 4.93
   },
   "cambio_db": {
-   "80-300Hz": -0.47,
-   "300-1000Hz": -0.52,
-   "1000-3000Hz": -0.6,
+   "80-300Hz": -0.46,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.58,
    "3000-6000Hz": -0.57,
-   "6000-10000Hz": -0.62,
-   "10000-16000Hz": -3.33
+   "6000-10000Hz": -0.67,
+   "10000-16000Hz": -2.54
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.1,
-  "correlacion_con_espectro_de_voz": 0.98
+  "nivel_relativo_a_voz_db": -23.3,
+  "correlacion_con_espectro_de_voz": 0.978
  },
  "whisper": {
-  "palabras_antes": 127,
+  "palabras_antes": 128,
   "palabras_despues": 128,
-  "diferencia": 0.0039,
-  "antes": "Cortar cebolla te hace llorar. Y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una enzima, la linaza, fabrica un primer compuesto. Y otra enzima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002, en Japón.",
-  "despues": "Cortar cebolla te hace llorar. Y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una enzima, la linaza, fabrica un primer compuesto. Y otra enzima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002, en Japón."
+  "diferencia": 0.0,
+  "antes": "Cortar cebolla te hace llorar y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una encima, la alinasa, fábrica un primer compuesto y otra encima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002 en Japón. An",
+  "despues": "Cortar cebolla te hace llorar, y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una encima, la alinasa, fábrica un primer compuesto. Y otra encima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002, en Japón"
  },
  "sonoridad": {
-  "original_lufs": -15.3,
-  "original_tp": -0.7,
-  "final_lufs": -15.7,
+  "original_lufs": -15.1,
+  "original_tp": -1.0,
+  "final_lufs": -15.2,
   "final_tp": -1.2
  },
  "efectos": {
@@ -111,7 +111,7 @@
   "pop": 13,
   "whoosh_energia_explicada_min": 1,
   "pops_que_bajan_energia_al_restar": 13,
-  "deriva_max_ms": 34.2,
+  "deriva_max_ms": 0,
   "whoosh_quitados": false,
   "whoosh_no_encontrados": [],
   "whoosh_restantes_antes": null,
@@ -119,12 +119,12 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 46.5,
-  "duracion_despues": 46.421,
-  "cuadros_antes": 1392,
-  "cuadros_despues": 1392,
-  "aac_kbps_antes": 101,
-  "aac_kbps_despues": 156,
+  "duracion_antes": 43.2,
+  "duracion_despues": 43.136,
+  "cuadros_antes": 1293,
+  "cuadros_despues": 1293,
+  "aac_kbps_antes": 100,
+  "aac_kbps_despues": 154,
   "video_md5_igual": true
  },
  "aceptada": true,

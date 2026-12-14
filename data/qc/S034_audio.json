@@ -1,117 +1,117 @@
 {
  "pieza": "S034",
- "variante_elegida": "doble_compuerta_p30_f2.5",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
  "dnsmos_antes": {
-  "SIG": 3.425,
-  "BAK": 4.032,
-  "OVRL": 3.171,
+  "SIG": 3.468,
+  "BAK": 4.087,
+  "OVRL": 3.242,
   "tramos": 4
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.462,
-   "BAK": 4.128,
-   "OVRL": 3.25,
+   "SIG": 3.488,
+   "BAK": 4.168,
+   "OVRL": 3.297,
    "tramos": 4,
-   "soplido_reduccion_db": 2.7
+   "soplido_reduccion_db": 1.9
   },
   "limite_30dB": {
-   "SIG": 3.465,
-   "BAK": 4.119,
-   "OVRL": 3.247,
+   "SIG": 3.492,
+   "BAK": 4.159,
+   "OVRL": 3.296,
    "tramos": 4,
-   "soplido_reduccion_db": 2.6
+   "soplido_reduccion_db": 1.8
   },
   "doble_pasada": {
-   "SIG": 3.485,
-   "BAK": 4.15,
-   "OVRL": 3.28,
+   "SIG": 3.513,
+   "BAK": 4.186,
+   "OVRL": 3.329,
    "tramos": 4,
-   "soplido_reduccion_db": 3.1
+   "soplido_reduccion_db": 2.5
   },
   "df_compuerta_p30_f2.5": {
-   "SIG": 3.452,
-   "BAK": 4.142,
-   "OVRL": 3.245,
+   "SIG": 3.483,
+   "BAK": 4.173,
+   "OVRL": 3.294,
    "tramos": 4,
-   "soplido_reduccion_db": 5.3
+   "soplido_reduccion_db": 8.7
   },
   "doble_compuerta_p30_f2.5": {
-   "SIG": 3.491,
-   "BAK": 4.164,
-   "OVRL": 3.29,
+   "SIG": 3.51,
+   "BAK": 4.189,
+   "OVRL": 3.325,
    "tramos": 4,
-   "soplido_reduccion_db": 5.5
+   "soplido_reduccion_db": 9.1
   },
   "doble_compuerta_p30_f4.0": {
-   "SIG": 3.487,
-   "BAK": 4.166,
-   "OVRL": 3.288,
+   "SIG": 3.511,
+   "BAK": 4.188,
+   "OVRL": 3.325,
    "tramos": 4,
-   "soplido_reduccion_db": 6.0
+   "soplido_reduccion_db": 9.6
   }
  },
  "dnsmos_final": {
-  "SIG": 3.499,
-  "BAK": 4.172,
-  "OVRL": 3.3,
+  "SIG": 3.501,
+  "BAK": 4.187,
+  "OVRL": 3.316,
   "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -1.5,
-  "despues": -7.1,
-  "reduccion_db": 5.6,
-  "cuadros": 100
+  "antes": -8.8,
+  "despues": -18.3,
+  "reduccion_db": 9.5,
+  "cuadros": 47
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 39.86,
-   "300-1000Hz": 42.37,
-   "1000-3000Hz": 34.42,
-   "3000-6000Hz": 28.6,
-   "6000-10000Hz": 18.21,
-   "10000-16000Hz": 5.13
+   "80-300Hz": 39.17,
+   "300-1000Hz": 41.87,
+   "1000-3000Hz": 34.64,
+   "3000-6000Hz": 29.13,
+   "6000-10000Hz": 16.57,
+   "10000-16000Hz": 6.37
   },
   "despues": {
-   "80-300Hz": 39.42,
-   "300-1000Hz": 41.87,
-   "1000-3000Hz": 33.85,
-   "3000-6000Hz": 28.04,
-   "6000-10000Hz": 17.5,
-   "10000-16000Hz": 1.15
+   "80-300Hz": 38.75,
+   "300-1000Hz": 41.37,
+   "1000-3000Hz": 34.03,
+   "3000-6000Hz": 28.5,
+   "6000-10000Hz": 15.45,
+   "10000-16000Hz": 2.72
   },
   "cambio_db": {
-   "80-300Hz": -0.44,
+   "80-300Hz": -0.42,
    "300-1000Hz": -0.5,
-   "1000-3000Hz": -0.57,
-   "3000-6000Hz": -0.56,
-   "6000-10000Hz": -0.71,
-   "10000-16000Hz": -3.98
+   "1000-3000Hz": -0.61,
+   "3000-6000Hz": -0.63,
+   "6000-10000Hz": -1.12,
+   "10000-16000Hz": -3.65
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.4,
-  "correlacion_con_espectro_de_voz": 0.981
+  "nivel_relativo_a_voz_db": -23.3,
+  "correlacion_con_espectro_de_voz": 0.991
  },
  "whisper": {
   "palabras_antes": 127,
   "palabras_despues": 127,
-  "diferencia": 0.0079,
-  "antes": "Tus dedos se arrugan en el agua y no es por mojarse. Durante años se creyó que la piel se hinchaba con agua, pero con los nervios del dedo dañados no se arrugan. Eso se sabe desde los años 30. Las arrugas las ordena tu sistema nervioso sin que lo decidas. Los vasos bajo la piel se achican y la piel se piega. ¿Y para qué haría eso tu cuerpo? En 2013 un equipo de Newcastle lo puso a prueba. Voluntar",
-  "despues": "Tus dedos se arrugan en el agua, y no es por mojarse. Durante años se creyó que la piel se hinchaba con agua, pero con los nervios del dedo dañados no se arrugan. Eso se sabe desde los años 30. Las arrugas las ordena tu sistema nervioso sin que lo decidas. Los vasos bajo la piel se achican y la piel se pliega. ¿Y para qué haría eso tu cuerpo? En 2013, un equipo de Newcastle lo puso a prueba. Volun"
+  "diferencia": 0.0,
+  "antes": "Tus dedos se arrugan en el agua y no es por mojarse. Durante años se creyó que la piel se hinchaba con agua, pero con los nervios del dedo dañados no se arrugan. Eso se sabe desde los años 30. Las arrugas las ordena tu sistema nervioso sin que lo decidas. Los vasos bajo la piel se achican y la piel se pliega. ¿Y para qué haría eso tu cuerpo? En 2013 un equipo de Newcastle lo puso a prueba. Volunta",
+  "despues": "Tus dedos se arrugan en el agua y no es por mojarse. Durante años se creyó que la piel se hinchaba con agua, pero con los nervios del dedo dañados no se arrugan. Eso se sabe desde los años 30. Las arrugas las ordena tu sistema nervioso sin que lo decidas. Los vasos bajo la piel se achican y la piel se pliega. ¿Y para qué haría eso tu cuerpo? En 2013 un equipo de Newcastle lo puso a prueba. Volunta"
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -1.0,
+  "original_tp": -1.4,
   "final_lufs": -15.0,
-  "final_tp": -1.2
+  "final_tp": -1.4
  },
  "efectos": {
   "whoosh": 0,
   "pop": 13,
   "whoosh_energia_explicada_min": 1,
   "pops_que_bajan_energia_al_restar": 13,
-  "deriva_max_ms": 0.9,
+  "deriva_max_ms": 0,
   "whoosh_quitados": false,
   "whoosh_no_encontrados": [],
   "whoosh_restantes_antes": null,
@@ -119,12 +119,12 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 40.8,
-  "duracion_despues": 40.768,
-  "cuadros_antes": 1222,
-  "cuadros_despues": 1222,
-  "aac_kbps_antes": 104,
-  "aac_kbps_despues": 159,
+  "duracion_antes": 38.4,
+  "duracion_despues": 38.4,
+  "cuadros_antes": 1151,
+  "cuadros_despues": 1151,
+  "aac_kbps_antes": 101,
+  "aac_kbps_despues": 155,
   "video_md5_igual": true
  },
  "aceptada": true,

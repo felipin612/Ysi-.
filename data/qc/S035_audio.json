@@ -2,116 +2,116 @@
  "pieza": "S035",
  "variante_elegida": "doble_compuerta_p30_f2.5",
  "dnsmos_antes": {
-  "SIG": 3.47,
-  "BAK": 4.11,
-  "OVRL": 3.248,
-  "tramos": 4
+  "SIG": 3.3,
+  "BAK": 4.012,
+  "OVRL": 3.059,
+  "tramos": 3
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.531,
-   "BAK": 4.182,
-   "OVRL": 3.339,
-   "tramos": 4,
-   "soplido_reduccion_db": 2.8
+   "SIG": 3.428,
+   "BAK": 4.172,
+   "OVRL": 3.239,
+   "tramos": 3,
+   "soplido_reduccion_db": 1.4
   },
   "limite_30dB": {
-   "SIG": 3.537,
-   "BAK": 4.175,
-   "OVRL": 3.34,
-   "tramos": 4,
-   "soplido_reduccion_db": 2.7
+   "SIG": 3.424,
+   "BAK": 4.171,
+   "OVRL": 3.234,
+   "tramos": 3,
+   "soplido_reduccion_db": 1.4
   },
   "doble_pasada": {
-   "SIG": 3.543,
-   "BAK": 4.188,
-   "OVRL": 3.352,
-   "tramos": 4,
-   "soplido_reduccion_db": 3.1
+   "SIG": 3.437,
+   "BAK": 4.177,
+   "OVRL": 3.248,
+   "tramos": 3,
+   "soplido_reduccion_db": 1.9
   },
   "df_compuerta_p30_f2.5": {
-   "SIG": 3.527,
-   "BAK": 4.196,
-   "OVRL": 3.343,
-   "tramos": 4,
-   "soplido_reduccion_db": 6.5
-  },
-  "doble_compuerta_p30_f2.5": {
-   "SIG": 3.531,
-   "BAK": 4.194,
-   "OVRL": 3.345,
-   "tramos": 4,
+   "SIG": 3.44,
+   "BAK": 4.19,
+   "OVRL": 3.255,
+   "tramos": 3,
    "soplido_reduccion_db": 6.8
   },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.443,
+   "BAK": 4.193,
+   "OVRL": 3.259,
+   "tramos": 3,
+   "soplido_reduccion_db": 7.0
+  },
   "doble_compuerta_p30_f4.0": {
-   "SIG": 3.528,
-   "BAK": 4.195,
-   "OVRL": 3.343,
-   "tramos": 4,
-   "soplido_reduccion_db": 7.5
+   "SIG": 3.431,
+   "BAK": 4.192,
+   "OVRL": 3.249,
+   "tramos": 3,
+   "soplido_reduccion_db": 8.1
   }
  },
  "dnsmos_final": {
-  "SIG": 3.534,
-  "BAK": 4.195,
-  "OVRL": 3.349,
-  "tramos": 4
+  "SIG": 3.446,
+  "BAK": 4.193,
+  "OVRL": 3.262,
+  "tramos": 3
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -1.9,
-  "despues": -8.7,
-  "reduccion_db": 6.8,
-  "cuadros": 123
+  "antes": -2.1,
+  "despues": -9.1,
+  "reduccion_db": 7.0,
+  "cuadros": 61
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 40.57,
-   "300-1000Hz": 40.34,
-   "1000-3000Hz": 35.37,
-   "3000-6000Hz": 31.3,
-   "6000-10000Hz": 13.83,
-   "10000-16000Hz": 4.1
+   "80-300Hz": 39.92,
+   "300-1000Hz": 41.65,
+   "1000-3000Hz": 35.43,
+   "3000-6000Hz": 30.26,
+   "6000-10000Hz": 11.27,
+   "10000-16000Hz": 4.43
   },
   "despues": {
-   "80-300Hz": 40.15,
-   "300-1000Hz": 39.84,
-   "1000-3000Hz": 34.82,
-   "3000-6000Hz": 30.73,
-   "6000-10000Hz": 12.85,
-   "10000-16000Hz": -0.59
+   "80-300Hz": 39.55,
+   "300-1000Hz": 41.19,
+   "1000-3000Hz": 34.91,
+   "3000-6000Hz": 29.74,
+   "6000-10000Hz": 9.64,
+   "10000-16000Hz": -0.66
   },
   "cambio_db": {
-   "80-300Hz": -0.42,
-   "300-1000Hz": -0.5,
-   "1000-3000Hz": -0.55,
-   "3000-6000Hz": -0.57,
-   "6000-10000Hz": -0.98,
-   "10000-16000Hz": -4.69
+   "80-300Hz": -0.37,
+   "300-1000Hz": -0.46,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -1.63,
+   "10000-16000Hz": -5.09
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.9,
-  "correlacion_con_espectro_de_voz": 0.972
+  "nivel_relativo_a_voz_db": -25.0,
+  "correlacion_con_espectro_de_voz": 0.981
  },
  "whisper": {
   "palabras_antes": 105,
-  "palabras_despues": 107,
-  "diferencia": 0.0377,
-  "antes": "El Viteltone viene de Italia y allá no es de Navidad. ¿Cómo terminó nuestra mesa de fin de año? Nació en el Piamonte en el norte de Italia. En italiano se llama Vitello Tonnato, ternera con atún. Y en Piamonte es Viteltona. ¿Te suena? Lo trajeron los inmigrantes italianos al río de la plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más. Acá casi solo de",
-  "despues": "El Vittel Toné viene de Italia y allá no es de Navidad. ¿Cómo terminó nuestra mesa de fin de año? Nació en el Piamonte, en el norte de Italia. En italiano se llama Vitello Tonato, Ternera con Atún. Y en Piamonte es Vittel Toná. ¿Te suena? Lo trajeron los inmigrantes italianos al Río de la Plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más. Acá casi sol"
+  "palabras_despues": 106,
+  "diferencia": 0.0521,
+  "antes": "El Viteltone viene de Italia y allá no es de Navidad. ¿Cómo terminó en nuestra mesa de fin de año? Nació en el Piamonte, en el norte de Italia. En italiano se llama Vitello Tornato, ternera con atún. Y en Piamontes Viteltona, ¿te suena? Lo trajeron los inmigrantes italianos al río de La Plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más, acá, casi solo",
+  "despues": "El biteltonne viene de Italia y allá no es de navidad. ¿Cómo terminó en nuestra mesa de fin de año? Nació en el Piamonte, en el norte de Italia. En italiano se llama bitello tonnato, ternera con atún. Y en Piamonte es biteltonna, ¿te suena? Lo trajeron los inmigrantes italianos al río de La Plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más, acá, casi "
  },
  "sonoridad": {
-  "original_lufs": -15.3,
-  "original_tp": -1.0,
-  "final_lufs": -15.6,
+  "original_lufs": -15.0,
+  "original_tp": -1.2,
+  "final_lufs": -15.0,
   "final_tp": -1.2
  },
  "efectos": {
   "whoosh": 0,
   "pop": 11,
   "whoosh_energia_explicada_min": 1,
-  "pops_que_bajan_energia_al_restar": 11,
-  "deriva_max_ms": 34.2,
+  "pops_que_bajan_energia_al_restar": 10,
+  "deriva_max_ms": 0,
   "whoosh_quitados": false,
   "whoosh_no_encontrados": [],
   "whoosh_restantes_antes": null,
@@ -119,12 +119,12 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 37.7,
-  "duracion_despues": 37.696,
-  "cuadros_antes": 1130,
-  "cuadros_despues": 1130,
-  "aac_kbps_antes": 103,
-  "aac_kbps_despues": 159,
+  "duracion_antes": 34.2,
+  "duracion_despues": 34.154,
+  "cuadros_antes": 1024,
+  "cuadros_despues": 1024,
+  "aac_kbps_antes": 96,
+  "aac_kbps_despues": 150,
   "video_md5_igual": true
  },
  "aceptada": true,

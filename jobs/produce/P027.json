@@ -6,9 +6,57 @@
   "S034",
   "S035"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-14T09:45:00-03:00",
  "creado_por": "director",
- "nota": "Rehace S032-S035 (antes P026, voz Chatterbox) con las voces de ElevenLabs generadas por el conector (orden de Felipe, correo 14/12 09:20 ART: 'utilizá el CONECTOR DE ELEVENLABS'). Marcos en S032-S034, Juanchi en S035. Frases en media/<ID>/voz_el (voz_conector.yml); tts.py las usa como toma ElevenLabs. Mismo guion, imagen y calendario (18 y 19/12). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS."
+ "nota": "Rehace S032-S035 (antes P026, voz Chatterbox) con las voces de ElevenLabs generadas por el conector (orden de Felipe, correo 14/12 09:20 ART: 'utilizá el CONECTOR DE ELEVENLABS'). Marcos en S032-S034, Juanchi en S035. Frases en media/<ID>/voz_el (voz_conector.yml); tts.py las usa como toma ElevenLabs. Mismo guion, imagen y calendario (18 y 19/12). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS.",
+ "inicio": "2026-12-14T09:34:59-03:00",
+ "resultados": {
+  "S032": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S032.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S032_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S032/S032.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S032/S032_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S032/S032_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S032/S032_mini_movil.jpg",
+   "duracion": 43.03,
+   "formato": "9:16",
+   "segundos": 409
+  },
+  "S033": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S033.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S033_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S033/S033.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S033/S033_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S033/S033_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S033/S033_mini_movil.jpg",
+   "duracion": 36.6,
+   "formato": "9:16",
+   "segundos": 304
+  },
+  "S034": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S034.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S034_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S034/S034.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S034/S034_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S034/S034_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S034/S034_mini_movil.jpg",
+   "duracion": 38.27,
+   "formato": "9:16",
+   "segundos": 316
+  },
+  "S035": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S035.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S035_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S035/S035.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S035/S035_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S035/S035_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S035/S035_mini_movil.jpg",
+   "duracion": 34.07,
+   "formato": "9:16",
+   "segundos": 303
+  }
+ },
+ "fin": "2026-12-14T09:57:10-03:00"
 }

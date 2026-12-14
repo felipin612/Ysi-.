@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:30:35-03:00",
+ "actualizado": "2026-12-14T09:56:57-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S035: 1 escenas 3D con Blender (4s)",
+   "tarea": "S035: 1 escenas 3D con Blender (3s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:09:16-03:00",
+   "ultima_actividad": "2026-12-14T09:53:47-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "trabajando",
-   "tarea": "Rehacer S032-S035 con voces del conector de ElevenLabs (P027)",
-   "progreso": 30,
-   "ultima_actividad": "2026-12-14T09:30:35-03:00",
+   "estado": "completado",
+   "tarea": "Limpieza de audio S035: aplicada",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-14T09:56:41-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -77,7 +77,7 @@
    "estado": "completado",
    "tarea": "Render S035",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:10:50-03:00",
+   "ultima_actividad": "2026-12-14T09:55:26-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -85,7 +85,7 @@
    "estado": "completado",
    "tarea": "Portada S035 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:12:13-03:00",
+   "ultima_actividad": "2026-12-14T09:56:48-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -133,7 +133,7 @@
    "estado": "completado",
    "tarea": "S035: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:12:20-03:00",
+   "ultima_actividad": "2026-12-14T09:56:57-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
