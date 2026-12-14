@@ -100,3 +100,8 @@
 {"t": "2026-12-14T15:17:43-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Vigilancia 14/12: S023 y S024 publicados; S034 programado 19/12 12:30", "100"]}
 {"t": "2026-12-14T15:17:43-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Vigilancia 14/12: S023 y S024 publicados; S034 programado 19/12 13:00", "100"]}
 {"t": "2026-12-14T15:17:43-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 14/12: Actions sin fallas (P026/P027 listos, voz_conector OK); Buffer 3 canales conectados", "100"]}
+{"t": "2026-12-14T19:24:05-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas diarias y análisis (consulta Windsor)", "20"]}
+{"t": "2026-12-14T19:24:05-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 14/12 y envío 20:00", "30"]}
+{"t": "2026-12-14T19:26:43-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 14/12 guardadas (data/stats/2026-12-14.json)", "100"]}
+{"t": "2026-12-14T19:27:10-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe 14/12 listo; esperando 20:00 para enviar", "85"]}
+{"t": "2026-12-14T20:00:27-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 14/12 enviado 20:00 ART", "100"]}

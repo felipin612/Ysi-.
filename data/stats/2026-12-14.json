@@ -1,0 +1,335 @@
+{
+  "fecha": "2026-12-14",
+  "actualizado": "2026-12-14T19:26:43-03:00",
+  "nota_general": "Consultas a Windsor.ai lanzadas 14/12 entre 19:24 y 19:27 ART (la hora indica el inicio; cada respuesta llegó en los minutos siguientes). Cada plataforma va separada con su propia métrica; no se suman entre sí. Lo que Windsor no devolvió se marca 'sin dato'; no se estima nada.",
+  "youtube": {
+    "fuente": "Windsor.ai, youtube, cuenta 133864. Canal diario (consulta 14/12 19:24 ART) y por video (consulta 14/12 19:25 ART).",
+    "limite_datos": "Canal diario disponible hasta el 12/12. 13/12 y 14/12 sin filas en Windsor (sin datos todavía). Los videos publicados el 13/12 (S022, S023) todavía no aparecen en la consulta por video. CTR no disponible en el conector. Retención: solo % visto medio por video.",
+    "canal_diario": [
+      {
+        "fecha": "2026-12-02",
+        "vistas": 112,
+        "minutos_vistos": 9,
+        "suscriptores_ganados": 0,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-03",
+        "vistas": 1085,
+        "minutos_vistos": 212,
+        "suscriptores_ganados": 3,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-04",
+        "vistas": 127,
+        "minutos_vistos": 57,
+        "suscriptores_ganados": 1,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-05",
+        "vistas": 2618,
+        "minutos_vistos": 444,
+        "suscriptores_ganados": 2,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-06",
+        "vistas": 2526,
+        "minutos_vistos": 329,
+        "suscriptores_ganados": 1,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-07",
+        "vistas": 1341,
+        "minutos_vistos": 272,
+        "suscriptores_ganados": 2,
+        "suscriptores_perdidos": 1
+      },
+      {
+        "fecha": "2026-12-08",
+        "vistas": 2326,
+        "minutos_vistos": 495,
+        "suscriptores_ganados": 3,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-09",
+        "vistas": 446,
+        "minutos_vistos": 82,
+        "suscriptores_ganados": 0,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-10",
+        "vistas": 1755,
+        "minutos_vistos": 372,
+        "suscriptores_ganados": 2,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-11",
+        "vistas": 1511,
+        "minutos_vistos": 643,
+        "suscriptores_ganados": 3,
+        "suscriptores_perdidos": 1
+      },
+      {
+        "fecha": "2026-12-12",
+        "vistas": 2871,
+        "minutos_vistos": 791,
+        "suscriptores_ganados": 1,
+        "suscriptores_perdidos": 0
+      },
+      {
+        "fecha": "2026-12-13",
+        "vistas": "sin datos todavía"
+      },
+      {
+        "fecha": "2026-12-14",
+        "vistas": "sin datos todavía"
+      }
+    ],
+    "resumen_canal": {
+      "02_12": {
+        "vistas": 16718,
+        "minutos_vistos": 3706,
+        "suscriptores_ganados": 18,
+        "suscriptores_perdidos": 2,
+        "neto": 16
+      },
+      "ultimos_7_dias_06_12": {
+        "vistas": 12776,
+        "minutos_vistos": 2984,
+        "suscriptores_ganados": 12,
+        "suscriptores_perdidos": 2,
+        "neto": 10
+      },
+      "ayer_13": "sin datos todavía (Windsor no trae la fila del 13/12)"
+    },
+    "por_tipo": {
+      "shorts": {
+        "n": 20,
+        "vistas_total": 16668,
+        "vistas_mediana": 1024.5,
+        "vistas_promedio": 833.4,
+        "minutos_vistos": 3598,
+        "retencion_media_pct": 49.0,
+        "retencion_mediana_pct": 44.7,
+        "suscriptores_ganados": 17,
+        "suscriptores_perdidos": 0
+      },
+      "largos_videoOnDemand": {
+        "n": 5,
+        "vistas_total": 62,
+        "vistas_mediana": 4,
+        "vistas_promedio": 12.4,
+        "minutos_vistos": 83,
+        "retencion_media_pct": 29.7,
+        "retencion_mediana_pct": 24.8,
+        "suscriptores_ganados": 0,
+        "suscriptores_perdidos": 0
+      }
+    },
+    "por_video_top5_vistas": [
+      {
+        "video": "bxC1kr19LKo",
+        "titulo": "El tiburón que podría tener 400 años (y cómo lo saben)",
+        "tipo": "shorts",
+        "publicado": "2026-12-11",
+        "vistas": 1213,
+        "retencion_media_pct": 77.09
+      },
+      {
+        "video": "9_1v1dILZ_I",
+        "titulo": "El animal que duerme con medio cerebro despierto",
+        "tipo": "shorts",
+        "publicado": "2026-12-08",
+        "vistas": 1537
+      },
+      {
+        "video": "GRqMSTVGt9Q",
+        "titulo": "La mujer que no siente miedo entró en pánico. ¿Qué pasó?",
+        "tipo": "shorts",
+        "publicado": "2026-12-05",
+        "vistas": 1396
+      },
+      {
+        "video": "iBqY9tP8_n8",
+        "titulo": "Dormir 6 horas durante dos semanas: lo que le hace a tu cerebro",
+        "tipo": "shorts",
+        "publicado": "2026-12-07",
+        "vistas": 1368
+      },
+      {
+        "video": "0Vhj12No-50",
+        "titulo": "Pidió tocar una serpiente 15 veces: la mujer que no siente miedo",
+        "tipo": "shorts",
+        "publicado": "2026-12-06",
+        "vistas": 1182
+      }
+    ],
+    "por_video_retencion_top3": [
+      {
+        "video": "hMbqWBUfG4g",
+        "titulo": "El chico que pasó 11 días sin dormir (y lo que le pasó después)",
+        "retencion_media_pct": 77.12,
+        "vistas": 1019
+      },
+      {
+        "video": "bxC1kr19LKo",
+        "retencion_media_pct": 77.09,
+        "vistas": 1213
+      },
+      {
+        "video": "0A-4RIYacG4",
+        "titulo": "¿Y si todos fuéramos millonarios mañana?",
+        "tipo": "videoOnDemand",
+        "retencion_media_pct": 75.78,
+        "vistas": 9
+      }
+    ],
+    "por_video_peor_retencion_shorts": [
+      {
+        "video": "uj9XcuB1IXo",
+        "titulo": "267 millones de kilos de yerba: el mate en números",
+        "retencion_media_pct": 33.67,
+        "vistas": 1070
+      },
+      {
+        "video": "7fFd96pcXfk",
+        "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+        "retencion_media_pct": 36.25,
+        "vistas": 170
+      },
+      {
+        "video": "5K74HIgItPI",
+        "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+        "retencion_media_pct": 37.5,
+        "vistas": 120
+      }
+    ],
+    "por_video_todos": "25 filas de Windsor (20 shorts, 5 largos), publicadas del 02/12 al 12/12; guardadas en la consulta 14/12 19:25 ART."
+  },
+  "tiktok": {
+    "fuente": "Windsor.ai, tiktok_organic (y.si521). Diario y por publicación, consulta 14/12 19:26 ART.",
+    "limite_datos": "daily_total_followers_count = total del día; followers_count = crecimiento neto diario. unique_video_views (alcance) sin dato en el diario. 14/12 parcial.",
+    "diario_02_13": {
+      "vistas_por_dia_en_publicaciones": "ver por publicación",
+      "seguidores_totales_al_13": 2,
+      "seguidores_netos_02_13": 0,
+      "perfil_visitas_13": 2
+    },
+    "publicaciones": {
+      "n": 24,
+      "vistas_total": 8955,
+      "vistas_mediana": 370,
+      "vistas_promedio": 373.1,
+      "likes_total": "ver consulta",
+      "vistas_promedio_sin_S022": 357.6,
+      "mejor": [
+        {
+          "id": "7718820366059080981",
+          "pieza": "S022",
+          "publicado": "2026-12-13 13:04 ART",
+          "vistas": 731,
+          "likes": 38
+        },
+        {
+          "id": "7718572192010636596",
+          "pieza": "S021",
+          "publicado": "2026-12-12 21:02 ART",
+          "vistas": 558,
+          "likes": 20
+        },
+        {
+          "id": "7718943289990221064",
+          "pieza": "S023",
+          "publicado": "2026-12-13 21:02 ART",
+          "vistas": 440,
+          "likes": 21
+        }
+      ],
+      "peor": [
+        {
+          "id": "7714788051599379733",
+          "publicado": "2026-12-02",
+          "vistas": 357,
+          "nota": "primera publicación"
+        },
+        {
+          "id": "7715110534353374465",
+          "publicado": "2026-12-03",
+          "vistas": 150
+        },
+        {
+          "id": "7715383314344873222",
+          "publicado": "2026-12-04",
+          "vistas": 118
+        }
+      ]
+    },
+    "nota_S022": "S022 (categoría H, Vucetich y las huellas): 731 vistas, la mejor publicación de la muestra de TikTok con 38 likes."
+  },
+  "instagram": {
+    "fuente": "Windsor.ai, instagram (ysi12337). Diario y por reel, consulta 14/12 19:27 ART.",
+    "limite_datos": "Seguidores: Windsor no entrega serie diaria confiable (followers_count del 14/12 vale 1 sin definir si es total o neto): sin dato confiable. Likes por reel: algunos null en la consulta.",
+    "diario_13_completo": {
+      "vistas": 1359,
+      "alcance_1d": 1134,
+      "cuentas_que_interactuaron": 49,
+      "interacciones_totales": 52
+    },
+    "diario_14_parcial": {
+      "vistas": 140,
+      "alcance_1d": 121,
+      "cuentas_que_interactuaron": 6
+    },
+    "reels": {
+      "n": 24,
+      "vistas_total": 3750,
+      "vistas_mediana": 123.5,
+      "vistas_promedio": 156.2,
+      "vistas_promedio_sin_S022": 108.2,
+      "mejor": [
+        {
+          "id": "17870667417680389",
+          "pieza": "S022",
+          "publicado": "2026-12-13 12:32 ART",
+          "vistas": 1261,
+          "alcance": 1031,
+          "me_gusta": 45,
+          "guardados": 1,
+          "compartidos": 1
+        }
+      ],
+      "pieza_23": {
+        "id": "17962824504277679",
+        "pieza": "S023",
+        "vistas": 139,
+        "publicado": "2026-12-13 19:31 ART"
+      },
+      "pieza_24": {
+        "id": "17972732013236673",
+        "pieza": "S024",
+        "vistas": 112,
+        "publicado": "2026-12-14 12:32 ART"
+      }
+    }
+  },
+  "analisis_muestra": {
+    "regla": "Cambios de estrategia solo con >= 5 publicaciones comparables o >= 14 días (manual, Mejora continua). Hoy no se cambia estrategia.",
+    "shorts_youtube": "n=20, muestra suficiente para describir. Mediana 1.025 vistas. Retención media 49%.",
+    "largos_youtube": "n=5 publicados entre el 02/12 y el 11/12. Mediana 4 vistas, retención media 30%. Cumple el mínimo de piezas, pero quedan 5 piezas en 10 días y todas por debajo de 50 vistas: se anota para vigilar, sin conclusión de estrategia.",
+    "serie_mujer_sin_miedo_youtube": "3 Shorts (947, 1.396 y 1.182 vistas). n=3: muestra insuficiente para concluir, señal a seguir.",
+    "H_argentina": "S022 es el único tema H de la muestra del día: 731 vistas en TikTok (casi el doble del promedio de 373) y 1.261 en Instagram (8 veces el promedio de 156). n=1: muestra insuficiente para concluir, pero es la publicación con más alcance de Instagram del período.",
+    "retencion": "Los Shorts con mejor retención (77%) son relatos con un personaje y un desenlace; los de peor retención (34–38%) son datos sueltos. n pequeño: solo como pista para el Guionista."
+  },
+  "pendientes": [
+    "YouTube: canal diario del 13/12 y 14/12 y videos S022/S023 todavía sin datos en Windsor.",
+    "Instagram: serie de seguidores sin dato confiable.",
+    "TikTok: alcance por video sin dato en el diario."
+  ]
+}
