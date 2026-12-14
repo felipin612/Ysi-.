@@ -18,6 +18,11 @@ M0016 · preferencia · guiones · Gancho al máximo
    Gancho de 5 s, 3 ganchos por pieza en meta.gancho, cero introducción, bucle abierto, interrupción de patrón cada 3–4 s en Shorts, re-gancho cada 60–90 s en largos, cierre en bucle.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
 
+## conocimiento
+M0086 · conocimiento · guiones · Verificación: fuentes que se citan entre sí no cuentan doble
+   Vitel toné: El Cronista y El Observador comparten párrafos y Wikipedia cita a El Observador; Artusi 1891 aparece en una sola fuente con dudas. Se usa solo lo que coincide y se deja afuera lo no confirmado. Precios 2,99: sin acceso al texto completo de Anderson y Simester, no se usan cifras de ventas del catálogo.
+   fuente: ciclo Producción 14/12 · registrada 2026-12-14T08:00
+
 ## decision
 M0043 · decision · guiones · Verificación de datos en paralelo con subagentes
    Para largos, un verificador por pieza con la lista de afirmaciones numeradas; devuelve CONFIRMADO/CORREGIDO/NO VERIFICABLE con cita y URL abierta. Lo no verificable se saca del guion (ej. 'la más valiosa de Europa', envergadura de la centolla).

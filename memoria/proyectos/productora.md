@@ -30,3 +30,8 @@ M0031 · preferencia · productora · Investigación de tendencias cada 2–5 d�
    La hace el ciclo de Producción cuando pasaron 2 días o más; nunca más de 5.
    fuente: correo 03/12 · registrada 2026-12-10T18:54
 
+## metodo
+M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
+   Al 14/12 había 9 posts de YouTube y 8 de IG/TikTok programados hasta el 18/12; P026 entra justo para el 18/12 y lo del 19/12 se programa cuando salgan los del 14-15/12. Contar programados por canal antes de agregar.
+   fuente: ciclo Producción 14/12 · registrada 2026-12-14T08:00
+

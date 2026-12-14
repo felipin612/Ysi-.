@@ -49,3 +49,4 @@
 {"t": "2026-12-14T09:12:13-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S035 (primer cuadro del video)"]}
 {"t": "2026-12-14T09:12:13-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S035", "50"]}
 {"t": "2026-12-14T09:12:20-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S035: GATE PASS"]}
+{"t": "2026-12-14T09:14:59-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "14/12: t006; P026 (S032–S035, 18–19/12) GATE PASS y audio aceptado; S032/S033 en Buffer (5 posts); ElevenLabs dic: 0 créditos (secreto vacío en Actions, aviso a Felipe); calendario a 21/12", "100"]}

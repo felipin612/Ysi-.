@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0087 · error · voces · ELEVENLABS_API_KEY vacía en Actions (P026)
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo Producción 14/12 · registrada 2026-12-14T09:14
+
 M0083 · error · estadisticas · La herramienta mcp__claude-code-remote__add_repo no aparece en la sesión; git pu
    qué: add_repo no disponible en la sesión del informe de estadísticas (13/12)
    falló: La herramienta mcp__claude-code-remote__add_repo no aparece en la sesión; git pull --ff-only falló porque el repo está con HEAD separado

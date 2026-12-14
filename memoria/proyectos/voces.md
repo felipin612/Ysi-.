@@ -58,6 +58,13 @@ M0035 · error · voces · La limpieza integrada no se aplicaba (S014–S019)
    solución: Variantes doble pasada + compuerta_residual que cumplen el control sin cambiarlo; v4 para piezas viejas
    la próxima: Revisar data/qc/<ID>_audio.json (aceptada: true) antes de programar; un aviso repetido es un error a arreglar, no a ignorar
    fuente: correo 09/12 19:50 · registrada 2026-12-10T18:54
+M0087 · error · voces · ELEVENLABS_API_KEY vacía en Actions (P026)
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo Producción 14/12 · registrada 2026-12-14T09:14
 
 ## metodo
 M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
