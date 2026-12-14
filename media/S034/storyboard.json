@@ -1,0 +1,155 @@
+{
+ "id": "S034",
+ "formato": "9:16",
+ "tema": "noche",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I068",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-14",
+  "notas": "Fuentes abiertas el 14/12: Newcastle University (09/01/2013): Kareklas, Nettle y Smulders, Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'; manos 30 min en agua tibia; con dedos arrugados fueron 12 % más rápidos con las bolitas mojadas; sin diferencia con objetos secos; las arrugas las causan vasos que se contraen bajo la piel, controlados por el sistema nervioso autónomo; antes se creía que la piel se hinchaba con agua. Nature News (Summers, 2013) y Scientific American: desde los años 30 se sabe que no ocurre con nervios dañados; Changizi (2011) propuso la función de agarre. 'Se cree' porque es hipótesis."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "No es el *agua*",
+   "etiqueta": "CUERPO",
+   "pose": "sorpresa",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "Tus dedos se *arrugan* en el agua. Y no es por mojarse."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Piel *hinchada*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Durante años se creyó que la piel se *hinchaba* con agua."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nervio dañado",
+    "= *sin* arrugas"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "Nature (2013)",
+   "narracion": "Pero con los nervios del dedo dañados, *no* se arrugan."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Desde los *años 30*",
+   "iconos": [
+    "calendario"
+   ],
+   "escenario": "antiguo",
+   "fuente": "Nature · Scientific American",
+   "narracion": "Eso se sabe desde los años *treinta*."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "cerebro",
+    "rayo"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Las arrugas las ordena tu *sistema nervioso*, sin que lo decidas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Vasos que",
+    "se *achican*"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "fuente": "Newcastle University",
+   "narracion": "Los vasos bajo la piel se *achican*, y la piel se pliega."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Para *qué*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Y para qué haría *eso* tu cuerpo?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Newcastle, 2013",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "prueba"
+    }
+   ],
+   "narracion": "En dos mil trece, un equipo de Newcastle lo puso a *prueba*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "30 minutos",
+    "en agua *tibia*"
+   ],
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "interior",
+   "personaje": false,
+   "fuente": "Newcastle University (2013)",
+   "narracion": "Voluntarios con las manos treinta *minutos* en agua tibia movieron bolitas."
+  },
+  {
+   "tipo": "numero",
+   "valor": 12,
+   "sufijo": " %",
+   "etiqueta": "más rápido con bolitas mojadas y dedos arrugados",
+   "fuente": "Biology Letters (2013)",
+   "iconos": [
+    "rayo"
+   ],
+   "narracion": "Con dedos arrugados, fueron un *doce* por ciento más rápidos con las mojadas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Objetos secos:",
+    "*cero* diferencia"
+   ],
+   "pose": "neutral",
+   "escenario": "interior",
+   "fuente": "Newcastle University (2013)",
+   "narracion": "Con objetos *secos*, no hubo diferencia."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "check"
+   ],
+   "escenario": "interior",
+   "narracion": "Por eso se cree que son un *agarre* para lo mojado."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Tu cuerpo *se prepara*",
+   "narracion": "No es el agua: es tu cuerpo *preparándose*."
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "S035",
+ "formato": "9:16",
+ "tema": "flat",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "idea": "I039",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-14",
+  "notas": "Fuentes abiertas el 14/12: Wikipedia 'Vitello tonnato' (plato piamontés de ternera fría con salsa de atún; en Argentina, Uruguay y Paraguay lo introdujeron inmigrantes italianos; se escribe vitel toné; plato tradicional de Navidad; en Italia entrada o principal); El Cronista (20/12/2021): nació en el Piamonte, 'vitel tonnà en piamontés o vitello tonnato en italiano', llegó con los inmigrantes, se eligió por ser frío para fiestas con calor, allá no es plato festivo; El Observador (23/12/2023): 'de a poco se olvida en su tierra', inmigrantes lo instalaron como símbolo navideño en el Río de la Plata, 'casi exclusivo de las fiestas', debate por las alcaparras. No se usa Artusi 1891 (una sola fuente, con dudas) ni fechas de llegada (fuentes no coinciden). Sin cifras."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*Vitel toné*",
+   "etiqueta": "NAVIDAD",
+   "pose": "sorpresa",
+   "iconos": [
+    "regalo"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "El vitel toné viene de *Italia*. Y allá no es de Navidad."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cómo *llegó*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Cómo terminó en *nuestra* mesa de fin de año?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Piamonte",
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "mapa_antiguo",
+     "en": "norte"
+    }
+   ],
+   "narracion": "Nació en el *Piamonte*, en el norte de Italia."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Vitello *tonnato*",
+    "ternera con atún"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "fuente": "El Cronista · Wikipedia",
+   "narracion": "En italiano se llama vitello *tonnato*: ternera con atún."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En piamontés:",
+    "vitel *tonnà*"
+   ],
+   "pose": "señala",
+   "escenario": "campo",
+   "fuente": "El Cronista · El Observador",
+   "narracion": "Y en piamontés, vitel *tonnà*. ¿Te suena?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "objeto": "barco",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "barco",
+     "en": "inmigrantes"
+    }
+   ],
+   "narracion": "Lo trajeron los inmigrantes *italianos* al Río de la Plata."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "sol",
+    "fuego"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Y acá encajó *perfecto*: un plato frío para fiestas con calor."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Allá y *acá*",
+   "a": {
+    "titulo": "Italia",
+    "puntos": [
+     "entrada o principal",
+     "cualquier día"
+    ],
+    "icono": "casa"
+   },
+   "b": {
+    "titulo": "Argentina",
+    "puntos": [
+     "casi solo en fiestas",
+     "símbolo navideño"
+    ],
+    "icono": "regalo"
+   },
+   "fuente": "Wikipedia · El Observador",
+   "narracion": "En Italia es una *entrada* más. Acá, casi solo de fiestas."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Allá se",
+    "*olvida*"
+   ],
+   "pose": "triste",
+   "escenario": "campo",
+   "fuente": "El Observador (2023)",
+   "narracion": "Hasta dicen que en su tierra se está *olvidando*."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "La *receta*",
+   "items": [
+    "Ternera fría",
+    "Salsa de atún",
+    "¿Alcaparras?"
+   ],
+   "iconos_items": [
+    "check",
+    "pez",
+    "pregunta"
+   ],
+   "fuente": "El Observador (2023)",
+   "narracion": "Ternera fría, salsa de *atún*... y la eterna pelea por las alcaparras."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Italiano *de acá*",
+   "narracion": "Un plato italiano que el calor volvió *argentino*."
+  }
+ ]
+}

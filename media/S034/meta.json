@@ -1,0 +1,37 @@
+{
+ "id": "S034",
+ "idea": "I068",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
+ "descripcion": "Durante años se creyó que los dedos se arrugaban porque la piel absorbía agua y se hinchaba. Pero desde los años 30 se sabe que con los nervios del dedo dañados no se arrugan: es una respuesta del sistema nervioso autónomo, que contrae los vasos sanguíneos bajo la piel. En 2013, Kareklas, Nettle y Smulders (Universidad de Newcastle) pusieron a voluntarios con las manos 30 minutos en agua tibia: con los dedos arrugados movieron bolitas mojadas un 12 % más rápido, y con objetos secos no hubo diferencia. La hipótesis: las arrugas mejoran el agarre de lo mojado.\n\nFuentes:\n- Newcastle University (2013), Get a grip. https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html\n- Nature News (2013), Science gets a grip on wrinkly fingers. https://www.nature.com/articles/nature.2013.12175\n- Scientific American, Why do our fingers and toes wrinkle during a bath? https://www.scientificamerican.com/article/why-do-our-fingers-and-toes-wrinkle-during-a-bath/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #ciencia #datoscuriosos",
+ "etiquetas": [
+  "dedos arrugados",
+  "por qué se arrugan los dedos",
+  "cuerpo humano",
+  "sistema nervioso",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Tus dedos no se arrugan por el agua: los arruga tu sistema nervioso. Y tiene una razón. #cuerpohumano #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "Los dedos se arrugan por orden del sistema nervioso, no por el agua",
+  "texto": "No es el *agua*",
+  "etiqueta": "CUERPO",
+  "composicion": "zoom",
+  "protagonista": "gota",
+  "paleta": "naturaleza",
+  "lado": "izquierda",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Tus dedos se arrugan en el agua. Y no es por mojarse.",
+  "alternativas": [
+   "Las arrugas de tus dedos las ordena tu cerebro.",
+   "Si el nervio está dañado, el dedo no se arruga."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

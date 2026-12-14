@@ -1,0 +1,1 @@
+{"t": "2026-12-14T07:59:34-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P026 (S032–S035, cortos 18–19/12) subido como pendiente; primer pedido con voces Marcos/Juanchi y ElevenLabs", "solucion": "Revisar 'toma ElevenLabs' en el log de produce.yml"}

@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-13T08:30:00-03:00",
+ "actualizado": "2026-12-14T08:40:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -542,13 +542,14 @@
    "fecha": "2026-12-18",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S032",
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+   "nota": "¿Por qué la cebolla te hace llorar? (I066, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P026 (14/12).",
+   "pedido": "P026"
   },
   {
    "fecha": "2026-12-18",
@@ -565,13 +566,98 @@
    "fecha": "2026-12-18",
    "hora": "19:30",
    "tipo": "corto",
+   "pieza": "S033",
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "¿Por qué todo cuesta 2,99? (I067, cat. C, neon), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día de largo (L008): YouTube por Windsor después de las 19:45; contar subidas de 24 h.",
+   "pedido": "P026"
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": "S034",
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "pedido": "P026",
+   "nota": "¿Por qué se arrugan los dedos en el agua? (I068, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día siguiente a largo (L008): YouTube 13:00 si el conteo de 24 h lo pide."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S035",
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "pedido": "P026",
+   "nota": "vitel toné piamontés (I039, cat. H, flat, voz Juanchi), estacional 18–23/12, serie datos, sin remisión al largo (R15). Pedido P026 (14/12)."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:30",
+   "tipo": "corto",
    "pieza": null,
    "plataformas": [
     "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) o tráiler de L008 (después de las 18:00). Día de largo: YouTube por Windsor."
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15)"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Candidato: I061 Úrsidas (pico 22/12)."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "18:00",
+   "tipo": "largo",
+   "pieza": null,
+   "plataformas": [
+    "youtube"
+   ],
+   "nota": "pendiente: LARGO del lunes (orden 13/12: 1–2 por semana). Pedido a más tardar el 19/12 18:00 (48 h). Voz: ElevenLabs solo si sobra cupo tras la reserva de Shorts; si no, Chatterbox."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Día de largo: YouTube por Windsor."
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás."

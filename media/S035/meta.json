@@ -1,0 +1,38 @@
+{
+ "id": "S035",
+ "idea": "I039",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "El vitel toné es piamontés y en Italia no es plato de Navidad",
+ "descripcion": "El vitel toné nació en el Piamonte, en el norte de Italia: vitello tonnato en italiano, vitel tonnà en piamontés, ternera fría con salsa de atún. Lo trajeron los inmigrantes italianos al Río de la Plata, y acá se volvió un clásico de las fiestas porque es un plato frío para un diciembre caluroso. En Italia se come como entrada o plato principal, sin ser algo especial de Navidad, y hay quienes dicen que allá se está olvidando. Lo que sigue sin resolverse: ¿lleva alcaparras o no?\n\nFuentes:\n- Wikipedia, Vitello tonnato. https://en.wikipedia.org/wiki/Vitello_tonnato\n- El Cronista (20/12/2021), La verdadera historia del vitel toné. https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad\n- El Observador (23/12/2023), La historia del vitel toné. https://www.elobservador.com.uy/nota/la-historia-del-vitel-tone-el-plato-navideno-que-de-a-poco-se-olvida-en-su-tierra-20231223193422\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #argentina #navidad #viteltone #datoscuriosos",
+ "etiquetas": [
+  "vitel toné",
+  "vitello tonnato",
+  "Navidad en Argentina",
+  "mesa fría",
+  "Piamonte",
+  "inmigración italiana",
+  "datos argentinos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "El vitel toné es piamontés… y en Italia no es de Navidad. Cómo se volvió el clásico de nuestras fiestas. #argentina #navidad #viteltone #datoscuriosos",
+ "miniatura": {
+  "idea": "El plato navideño argentino es italiano y allá no es de Navidad",
+  "texto": "Vino en *barco*",
+  "etiqueta": "NAVIDAD",
+  "composicion": "heroe",
+  "protagonista": "barco",
+  "paleta": "argentina",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "El vitel toné viene de Italia. Y allá no es de Navidad.",
+  "alternativas": [
+   "El plato más navideño de Argentina no es argentino.",
+   "¿Por qué comemos ternera fría con atún con 30 grados?"
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "S032",
+ "idea": "I066",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué la cebolla te hace llorar? La química del gas",
+ "descripcion": "Cuando cortás una cebolla rompés sus células y se mezclan químicos que estaban separados. Primero actúa una enzima, la alinasa; después, una segunda enzima (la sintasa del factor lacrimógeno) forma propanetial-S-óxido, un gas que llega a tus ojos, forma un ácido y activa los nervios: el cuerpo responde con lágrimas. Hasta 2002 se creía que alcanzaba con la alinasa; ese año un equipo japonés publicó en Nature que hacían falta dos enzimas, y en 2013 el hallazgo ganó un Ig Nobel. Un cuchillo bien afilado (rompe menos células) y la cebolla fría pueden ayudar.\n\nFuentes:\n- RSC Education, Propanethial-S-oxide. https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article\n- Scientific American, IgNobels 2013: The Tearless Onion. https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/\n- Imai et al. (2002), Nature 419: An onion enzyme that makes the eyes water. https://www.nature.com/articles/419685a\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #ciencia #quimica #cebolla #datoscuriosos",
+ "etiquetas": [
+  "cebolla",
+  "por qué la cebolla hace llorar",
+  "química",
+  "enzimas",
+  "Ig Nobel",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "¿Por qué la cebolla te hace llorar? Spoiler: no es emoción, es un gas. #ciencia #quimica #cocina #datoscuriosos",
+ "miniatura": {
+  "idea": "Cortar cebolla te hace llorar por un gas invisible",
+  "texto": "Llorás por un *gas*",
+  "etiqueta": "QUÍMICA",
+  "composicion": "personaje",
+  "protagonista": "gota",
+  "pose": "triste",
+  "paleta": "cuerpo",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Cortar cebolla te hace llorar. Y el culpable es un gas.",
+  "alternativas": [
+   "¿Por qué una verdura te hace llorar?",
+   "No llorás de emoción: es química."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

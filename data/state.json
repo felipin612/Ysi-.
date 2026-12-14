@@ -1,51 +1,51 @@
 {
- "actualizado": "2026-12-13T20:00:13-03:00",
+ "actualizado": "2026-12-14T07:59:34-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 13/12 enviado a Felipe",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-13T20:00:13-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 14/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-14T07:53:25-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "r012: tendencias de edición 2025-2026 (ritmo, subtítulos, SFX, gancho)",
+   "tarea": "t006 (14/12): formato ¿Por qué…? a producción, 5 ideas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-12T21:13:14-03:00",
+   "ultima_actividad": "2026-12-14T07:59:34-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "13/12: I064 cosquillas (S028), I043 birome (S029), I056 perihelio (S030), I065 Yamaguchi (S031) para 16-17/12",
+   "tarea": "P026: S032–S035 (18 y 19/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T08:04:21-03:00",
+   "ultima_actividad": "2026-12-14T07:59:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "Guiones S028-S031 (12 escenas, 3 ganchos, palabras clave marcadas en la narración)",
+   "tarea": "P026: S032–S035 (18 y 19/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T08:04:22-03:00",
+   "ultima_actividad": "2026-12-14T07:59:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S028-S031 verificados (Nature Neurosci., JCN, Science; Casa Rosada, DPMA, ASME, RAE; USNO, NOAA, timeanddate, EarthSky; Guinness, Japan Times). Datos en disputa omitidos",
+   "tarea": "P026: S032–S035 (18 y 19/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T08:04:22-03:00",
+   "ultima_actividad": "2026-12-14T07:59:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "Tema neon + formato de Shorts inspirado en @proyecto_atom (r013)",
+   "tarea": "P026: S032–S035 (18 y 19/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-13T15:37:54-03:00",
+   "ultima_actividad": "2026-12-14T07:59:34-03:00",
    "errores": [],
    "pendientes": []
   },

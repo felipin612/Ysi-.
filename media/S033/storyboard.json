@@ -1,0 +1,153 @@
+{
+ "id": "S033",
+ "formato": "9:16",
+ "tema": "neon",
+ "escenario": "ciudad",
+ "categoria": "C",
+ "idea": "I067",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-14",
+  "notas": "Fuentes abiertas el 14/12: RePEc, Thomas y Morwitz (2005), Journal of Consumer Research 32(1) 54-64 'Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition' (cinco experimentos; el efecto ocurre solo cuando cambia el dígito de la izquierda, p. ej. 2,99 vs 3,00); SternBusiness (los autores: 'como procesamos de izquierda a derecha', 2,99 'podría' codificarse como bastante menor que 3,00; sin efecto de 3,60 a 3,59); Kellogg/Springer, Anderson y Simester (2003), Quantitative Marketing and Economics 1: 93-110 (terminar en 9 aumentó la demanda en los tres experimentos de campo; más fuerte en productos nuevos; 'alguna evidencia' de que rinde menos con carteles de 'Sale'). No se usan cifras de ventas del catálogo (no verificadas)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*2,99* no es 2",
+   "etiqueta": "PRECIOS",
+   "pose": "sorpresa",
+   "iconos": [
+    "precio"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "dinero",
+   "narracion": "Dos noventa y nueve parece mucho más *barato* que tres."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué el *9*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Tu cerebro te *engaña*. Y las tiendas lo saben."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Izquierda",
+    "→ *derecha*"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "narracion": "Leemos los precios de *izquierda* a derecha."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*2*,99",
+    "pesa el primero"
+   ],
+   "pose": "señala",
+   "escenario": "interior",
+   "fuente": "Thomas y Morwitz (2005)",
+   "narracion": "Y según dos investigadores, el primer número pesa *más* que el resto."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "globo": "¿Dos y algo?",
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "billetes",
+     "en": "algo"
+    }
+   ],
+   "narracion": "Por eso, a veces, dos noventa y nueve se siente como dos y *algo*."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Thomas y *Morwitz*",
+   "sub": "5 experimentos · 2005",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "abstracto",
+   "fuente": "Journal of Consumer Research (2005)",
+   "narracion": "Lo probaron Manoj Thomas y Vicki Morwitz en *cinco* experimentos."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Solo si *cambia*",
+   "a": {
+    "titulo": "3,00 → 2,99",
+    "puntos": [
+     "cambia el primero",
+     "parece más barato"
+    ],
+    "icono": "check"
+   },
+   "b": {
+    "titulo": "3,60 → 3,59",
+    "puntos": [
+     "mismo primero",
+     "no pasa nada"
+    ],
+    "icono": "cruz"
+   },
+   "fuente": "Thomas y Morwitz (2005)",
+   "narracion": "Pero el truco solo funciona si cambia el *primer* número."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Ventas reales",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "tarjeta",
+     "en": "ventas"
+    }
+   ],
+   "narracion": "Otro estudio probó precios terminados en nueve con ventas *reales*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "3 de 3",
+    "*más* ventas"
+   ],
+   "iconos": [
+    "sube"
+   ],
+   "escenario": "ciudad",
+   "personaje": false,
+   "fuente": "Anderson y Simester (2003)",
+   "narracion": "En los *tres* experimentos, el nueve hizo vender más."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "¿Cuándo *rinde*?",
+   "items": [
+    "Más con productos nuevos",
+    "Menos con cartel de oferta"
+   ],
+   "iconos_items": [
+    "estrella",
+    "precio"
+   ],
+   "fuente": "Anderson y Simester (2003)",
+   "narracion": "Funcionó más con productos *nuevos*, y al parecer menos con carteles de oferta."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Leé el *primero*",
+   "narracion": "La próxima vez que veas un nueve, leé el precio *entero*."
+  }
+ ]
+}

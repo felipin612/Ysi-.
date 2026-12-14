@@ -861,11 +861,14 @@
     "serie": 8
    },
    "puntaje_total": 77.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-04",
    "creada_por": "tendencias (t001)",
-   "nota": "Oportuno: publicar 18-23/12 (búsquedas de 'vitel toné receta' crecieron 4.400 % el 31/12/2025 según El Cronista/Google Trends). Origen piemontés por verificar."
+   "nota": "Oportuno: publicar 18-23/12 (búsquedas de 'vitel toné receta' crecieron 4.400 % el 31/12/2025 según El Cronista/Google Trends). Origen piemontés por verificar. | 14/12: S035 (19/12 19:30). Verificado: Wikipedia, El Cronista, El Observador; sin Artusi ni la cifra de búsquedas (no verificables con 2 fuentes).",
+   "piezas": [
+    "S035"
+   ]
   },
   {
    "id": "I040",
@@ -1412,6 +1415,188 @@
    "piezas": [
     "S031"
    ]
+  },
+  {
+   "id": "I066",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué la cebolla te hace llorar? La química del gas",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 9,
+    "competencia": 4,
+    "serie": 8
+   },
+   "puntaje_total": 72.5,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "Formato ¿Por qué…? cotidiano (r013/t006). Verificado 14/12: RSC Education, Scientific American (Ig Nobel 2013), Nature 2002.",
+   "piezas": [
+    "S032"
+   ]
+  },
+  {
+   "id": "I067",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué casi todo cuesta 2,99 y no 3? El efecto del primer número",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.5,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "Tema neon (cifras/dinero) con ángulo de psicología, no de inflación (economía rinde poco en nuestros Shorts). Verificado 14/12: Thomas y Morwitz 2005, Anderson y Simester 2003.",
+   "piezas": [
+    "S033"
+   ]
+  },
+  {
+   "id": "I068",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 8,
+    "facilidad": 9,
+    "competencia": 4,
+    "serie": 8
+   },
+   "puntaje_total": 74.0,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "Cuerpo/persona rinde mejor en nuestros datos (t005). Verificado 14/12: Newcastle University 2013, Nature News, Scientific American.",
+   "piezas": [
+    "S034"
+   ]
+  },
+  {
+   "id": "I069",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 5,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 4,
+    "serie": 8
+   },
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "t006: formato ¿Por qué…? cotidiano. Tema sugerido; ningún dato verificado todavía (hipótesis de enfriamiento cerebral vs. contagio social: separar lo probado de lo discutido).",
+   "piezas": []
+  },
+  {
+   "id": "I070",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué te da hipo? Y por qué los remedios caseros casi no tienen prueba",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 7,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 70.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "t006: ¿Es cierto que…? Tema sugerido; verificar en fuentes médicas (NHS, Mayo Clinic) antes de producir.",
+   "piezas": []
+  },
+  {
+   "id": "I071",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el cielo es celeste y el atardecer naranja?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 4,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 3,
+    "serie": 8
+   },
+   "puntaje_total": 65.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "t006: pregunta cotidiana evergreen; dispersión de Rayleigh (NASA/física). Tema noche o neon. Verificar antes de producir.",
+   "piezas": []
+  },
+  {
+   "id": "I072",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el auto se empaña por dentro y cómo sacarlo más rápido?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 7,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 7
+   },
+   "puntaje_total": 67.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "t006: autos (r013). Punto de rocío y aire acondicionado; verificar con fuente técnica antes de producir.",
+   "piezas": []
+  },
+  {
+   "id": "I073",
+   "categoria": "A",
+   "titulo_provisional": "¿Es cierto que hay que esperar para meterse al agua después de comer?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-14",
+   "creada_por": "director/tendencias (t006)",
+   "nota": "t006: verano y vacaciones (oportuno dic–ene). Mito: verificar con Cruz Roja / fuentes médicas antes de producir.",
+   "piezas": []
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

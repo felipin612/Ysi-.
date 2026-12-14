@@ -1,0 +1,39 @@
+{
+ "id": "S033",
+ "idea": "I067",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué casi todo cuesta 2,99 y no 3? El truco del primer número",
+ "descripcion": "Leemos los precios de izquierda a derecha y el primer número pesa más que el resto: por eso, a veces, 2,99 se siente bastante más barato que 3. Manoj Thomas y Vicki Morwitz lo estudiaron en cinco experimentos (Journal of Consumer Research, 2005) y vieron que el efecto aparece solo cuando cambia el número de la izquierda: de 3 a 2,99 sí, de 3,60 a 3,59 no. En ventas reales, Eric Anderson y Duncan Simester (2003) encontraron que terminar el precio en 9 aumentó la demanda en sus tres experimentos de campo, más en productos nuevos y, según algunos datos, menos cuando había carteles de oferta.\n\nFuentes:\n- Thomas y Morwitz (2005), Journal of Consumer Research 32(1): 54-64. https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html\n- SternBusiness (NYU), Penny wise and pound foolish. https://w4.stern.nyu.edu/sternbusiness/fall_2005/pennySaved.html\n- Anderson y Simester (2003), Quantitative Marketing and Economics 1: 93-110. https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #psicologia #precios #cerebro #datoscuriosos",
+ "etiquetas": [
+  "precios terminados en 9",
+  "2,99",
+  "efecto del dígito izquierdo",
+  "psicología de precios",
+  "cerebro",
+  "marketing",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Por qué todo cuesta 2,99 y no 3? Tu cerebro lee el primer número y se queda ahí. #psicologia #precios #cerebro #datoscuriosos",
+ "miniatura": {
+  "idea": "2,99 se siente mucho más barato que 3",
+  "texto": "Tu cerebro *cae*",
+  "etiqueta": "PRECIOS",
+  "composicion": "numero",
+  "numero": "2,99",
+  "protagonista": "precio",
+  "paleta": "dinero",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Dos noventa y nueve parece mucho más barato que tres.",
+  "alternativas": [
+   "¿Por qué casi nada cuesta un número redondo?",
+   "Un centavo que tu cerebro convierte en un peso."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

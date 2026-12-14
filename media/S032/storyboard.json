@@ -1,0 +1,172 @@
+{
+ "id": "S032",
+ "formato": "9:16",
+ "tema": "stickman",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I066",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-14",
+  "notas": "Fuentes abiertas el 14/12: RSC Education 'Propanethial-S-oxide' (al dañarse la célula se abren 'bolsitas' con alinasa; proceso en dos pasos: alinasa y después la sintasa del factor lacrimógeno forman propanetial-S-óxido, gas parecido al lacrimógeno; en el ojo forma un ácido que estimula una respuesta nerviosa y provoca lágrimas; antes se creía un solo paso con alinasa; en 2002 científicos japoneses lo publicaron en Nature; cuchillo muy afilado minimiza el daño, enfriar 'podría ayudar'); Scientific American (Ig Nobel 2013 de Química para Imai et al., Nature 2002, 'An onion enzyme that makes the eyes water'). PubMed no abrió (captcha): el año y la revista salen de RSC y SciAm. Sin cifras en pantalla."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Culpa de un *gas*",
+   "etiqueta": "COCINA",
+   "pose": "triste",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "Cortar *cebolla* te hace llorar. Y el culpable es un gas."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *llorás*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Cómo hace una verdura para hacerte *llorar*?"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "explica",
+   "texto": "Células",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "célula"
+    }
+   ],
+   "narracion": "La cebolla guarda sus químicos en *bolsitas* separadas, dentro de cada célula."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El cuchillo",
+    "*rompe* todo"
+   ],
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "narracion": "Al cortarla, el cuchillo rompe esas bolsitas y todo se *mezcla*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Enzima 1:",
+    "*alinasa*"
+   ],
+   "iconos": [
+    "ciencia"
+   ],
+   "escenario": "laboratorio",
+   "personaje": false,
+   "fuente": "RSC Education",
+   "narracion": "Una enzima, la *alinasa*, fabrica un primer compuesto."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "enzima"
+    }
+   ],
+   "narracion": "Y otra enzima lo convierte en un *gas* que sube a tus ojos."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "La *segunda* enzima",
+   "hitos": [
+    {
+     "fecha": "Antes",
+     "texto": "se creía: una sola enzima"
+    },
+    {
+     "fecha": "2002",
+     "texto": "Japón: son dos (Nature)"
+    },
+    {
+     "fecha": "2013",
+     "texto": "premio Ig Nobel"
+    }
+   ],
+   "fuente": "RSC Education · Scientific American",
+   "narracion": "Esa segunda enzima se descubrió en dos mil *dos*, en Japón."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "cruz"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Antes se creía que alcanzaba con una sola. Estaban *equivocados*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Gas + ojo",
+    "= *ácido*"
+   ],
+   "pose": "triste",
+   "escenario": "interior",
+   "fuente": "RSC Education",
+   "narracion": "En tus ojos, el gas forma un *ácido* que activa los nervios."
+  },
+  {
+   "tipo": "escenario",
+   "pose": "triste",
+   "iconos": [
+    "gota"
+   ],
+   "modo_iconos": "lluvia",
+   "escenario": "interior",
+   "narracion": "Y el cuerpo responde como sabe: *lágrimas*."
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Premio *Ig Nobel*",
+   "sub": "Química, 2013",
+   "iconos": [
+    "trofeo"
+   ],
+   "escenario": "abstracto",
+   "fuente": "Scientific American",
+   "narracion": "El hallazgo hasta ganó un premio Ig *Nobel* en dos mil trece."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Puede *ayudar*",
+   "items": [
+    "Cuchillo bien afilado",
+    "Cebolla fría"
+   ],
+   "iconos_items": [
+    "check",
+    "hielo"
+   ],
+   "fuente": "RSC Education",
+   "narracion": "Lo que puede ayudar: cuchillo bien *afilado* y cebolla fría."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pura *química*",
+   "narracion": "No llorás de emoción: llorás por pura *química*."
+  }
+ ]
+}

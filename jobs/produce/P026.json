@@ -1,0 +1,9 @@
+{
+ "id": "P026",
+ "piezas": ["S032", "S033", "S034", "S035"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-14T08:40:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 18/12 y 19/12 (serie datos curiosos, sin remisión al largo, R15): S032 cebolla (I066, cat. D, stickman, 18/12 12:30; RSC, SciAm, Nature 2002), S033 precios 2,99 (I067, cat. C, neon, 18/12 19:30; Thomas y Morwitz 2005, Anderson y Simester 2003), S034 dedos arrugados (I068, cat. A, noche, 19/12 12:30; Newcastle 2013, Nature), S035 vitel toné (I039, cat. H, flat, voz Juanchi, 19/12 19:30; Wikipedia, El Cronista, El Observador). Formato ¿Por qué…? (r013) y primer tema neon. Primer pedido con voz Marcos/Juanchi y ElevenLabs (plan Creator 13/12): revisar 'toma ElevenLabs' en el log. *Palabras clave* en cada escena, gancho con fondo3d. Miniaturas personaje/cuerpo, numero/dinero, zoom/naturaleza, heroe/argentina (MINIATURA OK). No se programa sin data/qc/<ID>_audio.json aceptada."
+}
