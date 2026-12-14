@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:14:59-03:00",
+ "actualizado": "2026-12-14T09:30:35-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Limpieza de audio S035: aplicada",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:12:06-03:00",
+   "estado": "trabajando",
+   "tarea": "Rehacer S032-S035 con voces del conector de ElevenLabs (P027)",
+   "progreso": 30,
+   "ultima_actividad": "2026-12-14T09:30:35-03:00",
    "errores": [],
    "pendientes": []
   },

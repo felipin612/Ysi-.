@@ -1,0 +1,14 @@
+{
+ "id": "P027",
+ "piezas": [
+  "S032",
+  "S033",
+  "S034",
+  "S035"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-14T09:45:00-03:00",
+ "creado_por": "director",
+ "nota": "Rehace S032-S035 (antes P026, voz Chatterbox) con las voces de ElevenLabs generadas por el conector (orden de Felipe, correo 14/12 09:20 ART: 'utilizá el CONECTOR DE ELEVENLABS'). Marcos en S032-S034, Juanchi en S035. Frases en media/<ID>/voz_el (voz_conector.yml); tts.py las usa como toma ElevenLabs. Mismo guion, imagen y calendario (18 y 19/12). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS."
+}
