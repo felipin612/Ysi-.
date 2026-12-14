@@ -24,7 +24,89 @@
    ],
    "escenario": "interior",
    "fondo3d": "cerebro",
-   "narracion": "Cortar *cebolla* te hace llorar. Y el culpable es un gas."
+   "narracion": "Cortar *cebolla* te hace llorar. Y el culpable es un gas.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Cortar",
+     "t0": 0,
+     "t1": 0.518
+    },
+    {
+     "w": "cebolla",
+     "t0": 0.518,
+     "t1": 0.929
+    },
+    {
+     "w": "te",
+     "t0": 0.929,
+     "t1": 1.071
+    },
+    {
+     "w": "hace",
+     "t0": 1.071,
+     "t1": 1.25
+    },
+    {
+     "w": "llorar.",
+     "t0": 1.25,
+     "t1": 1.643
+    },
+    {
+     "w": "Y",
+     "t0": 1.643,
+     "t1": 2.036
+    },
+    {
+     "w": "el",
+     "t0": 2.036,
+     "t1": 2.143
+    },
+    {
+     "w": "culpable",
+     "t0": 2.143,
+     "t1": 2.571
+    },
+    {
+     "w": "es",
+     "t0": 2.571,
+     "t1": 2.75
+    },
+    {
+     "w": "un",
+     "t0": 2.75,
+     "t1": 2.857
+    },
+    {
+     "w": "gas.",
+     "t0": 2.857,
+     "t1": 3.018
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cortar cebolla te hace llorar y el culpable es un gas"
+   },
+   "audio": "media/S032/voz/s01.wav",
+   "dur": 3.63,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 90,
+     "tipo": "golpe",
+     "w": "gas"
+    }
+   ],
+   "fondo3d_src": "3d/S032/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -34,7 +116,60 @@
     "pregunta"
    ],
    "escenario": "interior",
-   "narracion": "¿Cómo hace una verdura para hacerte *llorar*?"
+   "narracion": "¿Cómo hace una verdura para hacerte *llorar*?",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "hace",
+     "t0": 0.232,
+     "t1": 0.411
+    },
+    {
+     "w": "una",
+     "t0": 0.411,
+     "t1": 0.554
+    },
+    {
+     "w": "verdura",
+     "t0": 0.554,
+     "t1": 0.893
+    },
+    {
+     "w": "para",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "hacerte",
+     "t0": 1.036,
+     "t1": 1.357
+    },
+    {
+     "w": "llorar?",
+     "t0": 1.357,
+     "t1": 1.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como hace una verdura para hacerte llorar"
+   },
+   "audio": "media/S032/voz/s02.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "llorar"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -44,10 +179,93 @@
    "stickers": [
     {
      "n": "microscopio",
-     "en": "célula"
+     "en": "célula",
+     "a": 105
     }
    ],
-   "narracion": "La cebolla guarda sus químicos en *bolsitas* separadas, dentro de cada célula."
+   "narracion": "La cebolla guarda sus químicos en *bolsitas* separadas, dentro de cada célula.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "cebolla",
+     "t0": 0.179,
+     "t1": 0.571
+    },
+    {
+     "w": "guarda",
+     "t0": 0.571,
+     "t1": 0.875
+    },
+    {
+     "w": "sus",
+     "t0": 0.875,
+     "t1": 1.0
+    },
+    {
+     "w": "químicos",
+     "t0": 1.0,
+     "t1": 1.429
+    },
+    {
+     "w": "en",
+     "t0": 1.429,
+     "t1": 1.589
+    },
+    {
+     "w": "bolsitas",
+     "t0": 1.589,
+     "t1": 1.982
+    },
+    {
+     "w": "separadas,",
+     "t0": 1.982,
+     "t1": 2.607
+    },
+    {
+     "w": "dentro",
+     "t0": 2.607,
+     "t1": 3.071
+    },
+    {
+     "w": "de",
+     "t0": 3.071,
+     "t1": 3.286
+    },
+    {
+     "w": "cada",
+     "t0": 3.286,
+     "t1": 3.464
+    },
+    {
+     "w": "célula.",
+     "t0": 3.464,
+     "t1": 3.911
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la cebolla guarda sus quimicos en bolsitas separadas dentro de cada celula"
+   },
+   "audio": "media/S032/voz/s03.wav",
+   "dur": 4.53,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "golpe",
+     "w": "bolsitas"
+    },
+    {
+     "f": 108,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -57,7 +275,85 @@
    ],
    "pose": "sorpresa",
    "escenario": "interior",
-   "narracion": "Al cortarla, el cuchillo rompe esas bolsitas y todo se *mezcla*."
+   "narracion": "Al cortarla, el cuchillo rompe esas bolsitas y todo se *mezcla*.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "cortarla,",
+     "t0": 0.196,
+     "t1": 0.661
+    },
+    {
+     "w": "el",
+     "t0": 1.143,
+     "t1": 1.161
+    },
+    {
+     "w": "cuchillo",
+     "t0": 1.161,
+     "t1": 1.482
+    },
+    {
+     "w": "rompe",
+     "t0": 1.482,
+     "t1": 1.804
+    },
+    {
+     "w": "esas",
+     "t0": 1.804,
+     "t1": 1.929
+    },
+    {
+     "w": "bolsitas",
+     "t0": 1.929,
+     "t1": 2.393
+    },
+    {
+     "w": "y",
+     "t0": 2.393,
+     "t1": 2.696
+    },
+    {
+     "w": "todo",
+     "t0": 2.696,
+     "t1": 2.875
+    },
+    {
+     "w": "se",
+     "t0": 2.875,
+     "t1": 3.018
+    },
+    {
+     "w": "mezcla.",
+     "t0": 3.018,
+     "t1": 3.339
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al cortarla el cuchillo rompe esas bolsitas y todo se mezcla"
+   },
+   "audio": "media/S032/voz/s04.wav",
+   "dur": 3.95,
+   "acentos": [
+    {
+     "f": 48,
+     "tipo": "golpe",
+     "w": "rompe"
+    },
+    {
+     "f": 95,
+     "tipo": "golpe",
+     "w": "mezcla"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -71,7 +367,72 @@
    "escenario": "laboratorio",
    "personaje": false,
    "fuente": "RSC Education",
-   "narracion": "Una enzima, la *alinasa*, fabrica un primer compuesto."
+   "narracion": "Una enzima, la *alinasa*, fabrica un primer compuesto.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "enzima,",
+     "t0": 0.214,
+     "t1": 0.643
+    },
+    {
+     "w": "la",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "alinasa,",
+     "t0": 0.982,
+     "t1": 1.696
+    },
+    {
+     "w": "fabrica",
+     "t0": 1.696,
+     "t1": 2.107
+    },
+    {
+     "w": "un",
+     "t0": 2.107,
+     "t1": 2.143
+    },
+    {
+     "w": "primer",
+     "t0": 2.143,
+     "t1": 2.339
+    },
+    {
+     "w": "compuesto.",
+     "t0": 2.339,
+     "t1": 2.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "una enzima la linaza fabrica un primer compuesto"
+   },
+   "audio": "media/S032/voz/s05.wav",
+   "dur": 3.43,
+   "stickers": [
+    {
+     "n": "fabrica",
+     "en": "fabrica",
+     "a": 52
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -83,10 +444,94 @@
    "stickers": [
     {
      "n": "molecula",
-     "en": "enzima"
+     "en": "enzima",
+     "a": 6
     }
    ],
-   "narracion": "Y otra enzima lo convierte en un *gas* que sube a tus ojos."
+   "narracion": "Y otra enzima lo convierte en un *gas* que sube a tus ojos.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "otra",
+     "t0": 0.089,
+     "t1": 0.179
+    },
+    {
+     "w": "enzima",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "lo",
+     "t0": 0.518,
+     "t1": 0.625
+    },
+    {
+     "w": "convierte",
+     "t0": 0.625,
+     "t1": 1.018
+    },
+    {
+     "w": "en",
+     "t0": 1.018,
+     "t1": 1.143
+    },
+    {
+     "w": "un",
+     "t0": 1.143,
+     "t1": 1.232
+    },
+    {
+     "w": "gas",
+     "t0": 1.232,
+     "t1": 1.411
+    },
+    {
+     "w": "que",
+     "t0": 1.411,
+     "t1": 1.536
+    },
+    {
+     "w": "sube",
+     "t0": 1.536,
+     "t1": 1.786
+    },
+    {
+     "w": "a",
+     "t0": 1.786,
+     "t1": 1.857
+    },
+    {
+     "w": "tus",
+     "t0": 1.857,
+     "t1": 1.929
+    },
+    {
+     "w": "ojos.",
+     "t0": 1.929,
+     "t1": 2.179
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 2,
+    "oido": "y otra encima lo convierte en un gas que sube a tus ojos"
+   },
+   "audio": "media/S032/voz/s06.wav",
+   "dur": 2.8,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "golpe",
+     "w": "gas"
+    }
+   ]
   },
   {
    "tipo": "linea_tiempo",
@@ -106,7 +551,84 @@
     }
    ],
    "fuente": "RSC Education · Scientific American",
-   "narracion": "Esa segunda enzima se descubrió en dos mil *dos*, en Japón."
+   "narracion": "Esa segunda enzima se descubrió en dos mil *dos*, en Japón.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Esa",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "segunda",
+     "t0": 0.25,
+     "t1": 0.518
+    },
+    {
+     "w": "enzima",
+     "t0": 0.518,
+     "t1": 0.875
+    },
+    {
+     "w": "se",
+     "t0": 0.875,
+     "t1": 0.964
+    },
+    {
+     "w": "descubrió",
+     "t0": 0.964,
+     "t1": 1.429
+    },
+    {
+     "w": "en",
+     "t0": 1.429,
+     "t1": 1.518
+    },
+    {
+     "w": "dos",
+     "t0": 1.518,
+     "t1": 1.685
+    },
+    {
+     "w": "mil",
+     "t0": 1.685,
+     "t1": 1.851
+    },
+    {
+     "w": "dos,",
+     "t0": 1.851,
+     "t1": 2.018
+    },
+    {
+     "w": "en",
+     "t0": 2.375,
+     "t1": 2.446
+    },
+    {
+     "w": "Japón.",
+     "t0": 2.446,
+     "t1": 2.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esa segunda enzima se descubrio en dos mil dos en japon"
+   },
+   "audio": "media/S032/voz/s07.wav",
+   "dur": 5.0,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "golpe",
+     "w": "dos"
+    },
+    {
+     "f": 108,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -115,7 +637,79 @@
     "cruz"
    ],
    "escenario": "ciudad",
-   "narracion": "Antes se creía que alcanzaba con una sola. Estaban *equivocados*."
+   "narracion": "Antes se creía que alcanzaba con una sola. Estaban *equivocados*.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Antes",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "se",
+     "t0": 0.321,
+     "t1": 0.482
+    },
+    {
+     "w": "creía",
+     "t0": 0.482,
+     "t1": 0.804
+    },
+    {
+     "w": "que",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "alcanzaba",
+     "t0": 0.893,
+     "t1": 1.357
+    },
+    {
+     "w": "con",
+     "t0": 1.357,
+     "t1": 1.536
+    },
+    {
+     "w": "una",
+     "t0": 1.536,
+     "t1": 1.679
+    },
+    {
+     "w": "sola.",
+     "t0": 1.679,
+     "t1": 1.929
+    },
+    {
+     "w": "Estaban",
+     "t0": 2.304,
+     "t1": 2.696
+    },
+    {
+     "w": "equivocados.",
+     "t0": 2.696,
+     "t1": 3.232
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "antes se creia que alcanzaba con una sola estaban equivocados"
+   },
+   "audio": "media/S032/voz/s08.wav",
+   "dur": 3.86,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 85,
+     "tipo": "golpe",
+     "w": "equivocados"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -126,7 +720,93 @@
    "pose": "triste",
    "escenario": "interior",
    "fuente": "RSC Education",
-   "narracion": "En tus ojos, el gas forma un *ácido* que activa los nervios."
+   "narracion": "En tus ojos, el gas forma un *ácido* que activa los nervios.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "tus",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "ojos,",
+     "t0": 0.214,
+     "t1": 0.536
+    },
+    {
+     "w": "el",
+     "t0": 0.893,
+     "t1": 1.054
+    },
+    {
+     "w": "gas",
+     "t0": 1.054,
+     "t1": 1.196
+    },
+    {
+     "w": "forma",
+     "t0": 1.196,
+     "t1": 1.5
+    },
+    {
+     "w": "un",
+     "t0": 1.5,
+     "t1": 1.679
+    },
+    {
+     "w": "ácido",
+     "t0": 1.679,
+     "t1": 1.964
+    },
+    {
+     "w": "que",
+     "t0": 1.964,
+     "t1": 2.107
+    },
+    {
+     "w": "activa",
+     "t0": 2.107,
+     "t1": 2.393
+    },
+    {
+     "w": "los",
+     "t0": 2.393,
+     "t1": 2.482
+    },
+    {
+     "w": "nervios.",
+     "t0": 2.482,
+     "t1": 2.875
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en tus ojos el gas forma un acido que activa los nervios"
+   },
+   "audio": "media/S032/voz/s09.wav",
+   "dur": 3.49,
+   "stickers": [
+    {
+     "n": "ojo",
+     "en": "ojos",
+     "a": 7
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "golpe",
+     "w": "ácido"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -136,7 +816,60 @@
    ],
    "modo_iconos": "lluvia",
    "escenario": "interior",
-   "narracion": "Y el cuerpo responde como sabe: *lágrimas*."
+   "narracion": "Y el cuerpo responde como sabe: *lágrimas*.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.071
+    },
+    {
+     "w": "el",
+     "t0": 0.071,
+     "t1": 0.161
+    },
+    {
+     "w": "cuerpo",
+     "t0": 0.161,
+     "t1": 0.446
+    },
+    {
+     "w": "responde",
+     "t0": 0.446,
+     "t1": 1.089
+    },
+    {
+     "w": "como",
+     "t0": 1.089,
+     "t1": 1.214
+    },
+    {
+     "w": "sabe:",
+     "t0": 1.214,
+     "t1": 1.482
+    },
+    {
+     "w": "lágrimas.",
+     "t0": 1.786,
+     "t1": 2.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el cuerpo responde como sabe lagrimas"
+   },
+   "audio": "media/S032/voz/s10.wav",
+   "dur": 2.82,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "golpe",
+     "w": "lágrimas"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -147,7 +880,85 @@
    ],
    "escenario": "abstracto",
    "fuente": "Scientific American",
-   "narracion": "El hallazgo hasta ganó un premio Ig *Nobel* en dos mil trece."
+   "narracion": "El hallazgo hasta ganó un premio Ig *Nobel* en dos mil trece.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "hallazgo",
+     "t0": 0.107,
+     "t1": 0.482
+    },
+    {
+     "w": "hasta",
+     "t0": 0.482,
+     "t1": 0.625
+    },
+    {
+     "w": "ganó",
+     "t0": 0.625,
+     "t1": 0.911
+    },
+    {
+     "w": "un",
+     "t0": 0.911,
+     "t1": 0.911
+    },
+    {
+     "w": "premio",
+     "t0": 0.911,
+     "t1": 1.232
+    },
+    {
+     "w": "Ig",
+     "t0": 1.232,
+     "t1": 1.607
+    },
+    {
+     "w": "Nobel",
+     "t0": 1.607,
+     "t1": 1.982
+    },
+    {
+     "w": "en",
+     "t0": 1.982,
+     "t1": 2.232
+    },
+    {
+     "w": "dos",
+     "t0": 2.232,
+     "t1": 2.369
+    },
+    {
+     "w": "mil",
+     "t0": 2.369,
+     "t1": 2.506
+    },
+    {
+     "w": "trece.",
+     "t0": 2.506,
+     "t1": 2.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.833,
+    "tomas": 4,
+    "oido": "el ayasgo hasta gano un premio mila nobel en dos mil trece"
+   },
+   "audio": "media/S032/voz/s11.wav",
+   "dur": 3.25,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "golpe",
+     "w": "Ig"
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -161,12 +972,140 @@
     "hielo"
    ],
    "fuente": "RSC Education",
-   "narracion": "Lo que puede ayudar: cuchillo bien *afilado* y cebolla fría."
+   "narracion": "Lo que puede ayudar: cuchillo bien *afilado* y cebolla fría.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "que",
+     "t0": 0.196,
+     "t1": 0.304
+    },
+    {
+     "w": "puede",
+     "t0": 0.304,
+     "t1": 0.5
+    },
+    {
+     "w": "ayudar:",
+     "t0": 0.5,
+     "t1": 0.821
+    },
+    {
+     "w": "cuchillo",
+     "t0": 1.125,
+     "t1": 1.446
+    },
+    {
+     "w": "bien",
+     "t0": 1.446,
+     "t1": 1.625
+    },
+    {
+     "w": "afilado",
+     "t0": 1.625,
+     "t1": 2.089
+    },
+    {
+     "w": "y",
+     "t0": 2.089,
+     "t1": 2.232
+    },
+    {
+     "w": "cebolla",
+     "t0": 2.232,
+     "t1": 2.536
+    },
+    {
+     "w": "fría.",
+     "t0": 2.536,
+     "t1": 2.875
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo que puede ayudar cuchillo bien afilado y cebolla fria"
+   },
+   "audio": "media/S032/voz/s12.wav",
+   "dur": 4.0,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "afilado"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Pura *química*",
-   "narracion": "No llorás de emoción: llorás por pura *química*."
+   "narracion": "No llorás de emoción: llorás por pura *química*.",
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "llorás",
+     "t0": 0.107,
+     "t1": 0.375
+    },
+    {
+     "w": "de",
+     "t0": 0.375,
+     "t1": 0.536
+    },
+    {
+     "w": "emoción:",
+     "t0": 0.536,
+     "t1": 0.964
+    },
+    {
+     "w": "llorás",
+     "t0": 1.196,
+     "t1": 1.411
+    },
+    {
+     "w": "por",
+     "t0": 1.411,
+     "t1": 1.571
+    },
+    {
+     "w": "pura",
+     "t0": 1.571,
+     "t1": 1.893
+    },
+    {
+     "w": "química.",
+     "t0": 1.893,
+     "t1": 2.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no lloras de emocion lloras por pura quimica"
+   },
+   "audio": "media/S032/voz/s13.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "golpe",
+     "w": "química"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 46.26,
+ "musica": "musica/pad_ambar.wav"
 }

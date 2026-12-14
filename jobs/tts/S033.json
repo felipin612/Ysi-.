@@ -1,0 +1,815 @@
+{
+ "id": "S033",
+ "formato": "9:16",
+ "out_dir": "media/S033/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Dos noventa y nueve parece mucho más barato que tres.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s02",
+   "text": "Tu cerebro te engaña. Y las tiendas lo saben.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s03",
+   "text": "Leemos los precios de izquierda a derecha.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s04",
+   "text": "Y según dos investigadores, el primer número pesa más que el resto.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s05",
+   "text": "Por eso, a veces, dos noventa y nueve se siente como dos y algo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s06",
+   "text": "Lo probaron Manoj Thomas y Vicki Morwitz en cinco experimentos.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s07",
+   "text": "Pero el truco solo funciona si cambia el primer número.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s08",
+   "text": "Otro estudio probó precios terminados en nueve con ventas reales.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s09",
+   "text": "En los tres experimentos, el nueve hizo vender más.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s10",
+   "text": "Funcionó más con productos nuevos, y al parecer menos con carteles de oferta.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s11",
+   "text": "La próxima vez que veas un nueve, leé el precio entero.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "chatterbox-multilingual"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S033/voz/s01.wav",
+   "dur": 2.43,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "dos noventa y nueve parece mucho mas barato que tres"
+   },
+   "palabras": [
+    {
+     "w": "Dos",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "noventa",
+     "t0": 0.25,
+     "t1": 0.417
+    },
+    {
+     "w": "y",
+     "t0": 0.417,
+     "t1": 0.583
+    },
+    {
+     "w": "nueve",
+     "t0": 0.583,
+     "t1": 0.75
+    },
+    {
+     "w": "parece",
+     "t0": 0.75,
+     "t1": 1.179
+    },
+    {
+     "w": "mucho",
+     "t0": 1.179,
+     "t1": 1.5
+    },
+    {
+     "w": "más",
+     "t0": 1.5,
+     "t1": 1.643
+    },
+    {
+     "w": "barato",
+     "t0": 1.643,
+     "t1": 1.964
+    },
+    {
+     "w": "que",
+     "t0": 1.964,
+     "t1": 2.089
+    },
+    {
+     "w": "tres.",
+     "t0": 2.089,
+     "t1": 2.304
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S033/voz/s02.wav",
+   "dur": 2.34,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu cerebro te engana y las tiendas lo saben"
+   },
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "cerebro",
+     "t0": 0.143,
+     "t1": 0.571
+    },
+    {
+     "w": "te",
+     "t0": 0.571,
+     "t1": 0.679
+    },
+    {
+     "w": "engaña.",
+     "t0": 0.679,
+     "t1": 1.054
+    },
+    {
+     "w": "Y",
+     "t0": 1.054,
+     "t1": 1.339
+    },
+    {
+     "w": "las",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "tiendas",
+     "t0": 1.5,
+     "t1": 1.911
+    },
+    {
+     "w": "lo",
+     "t0": 1.911,
+     "t1": 2.0
+    },
+    {
+     "w": "saben.",
+     "t0": 2.0,
+     "t1": 2.232
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S033/voz/s03.wav",
+   "dur": 1.96,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "leemos los precios de izquierda a derecha"
+   },
+   "palabras": [
+    {
+     "w": "Leemos",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "los",
+     "t0": 0.304,
+     "t1": 0.464
+    },
+    {
+     "w": "precios",
+     "t0": 0.464,
+     "t1": 0.821
+    },
+    {
+     "w": "de",
+     "t0": 0.821,
+     "t1": 0.929
+    },
+    {
+     "w": "izquierda",
+     "t0": 0.929,
+     "t1": 1.375
+    },
+    {
+     "w": "a",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "derecha.",
+     "t0": 1.464,
+     "t1": 1.839
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S033/voz/s04.wav",
+   "dur": 3.29,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y segun dos investigadores el primer numero pesa mas que has resto"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "según",
+     "t0": 0.161,
+     "t1": 0.393
+    },
+    {
+     "w": "dos",
+     "t0": 0.393,
+     "t1": 0.607
+    },
+    {
+     "w": "investigadores,",
+     "t0": 0.607,
+     "t1": 1.304
+    },
+    {
+     "w": "el",
+     "t0": 1.625,
+     "t1": 1.75
+    },
+    {
+     "w": "primer",
+     "t0": 1.75,
+     "t1": 1.946
+    },
+    {
+     "w": "número",
+     "t0": 1.946,
+     "t1": 2.214
+    },
+    {
+     "w": "pesa",
+     "t0": 2.214,
+     "t1": 2.607
+    },
+    {
+     "w": "más",
+     "t0": 2.607,
+     "t1": 2.714
+    },
+    {
+     "w": "que",
+     "t0": 2.714,
+     "t1": 2.857
+    },
+    {
+     "w": "el",
+     "t0": 2.857,
+     "t1": 2.946
+    },
+    {
+     "w": "resto.",
+     "t0": 2.946,
+     "t1": 3.179
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S033/voz/s05.wav",
+   "dur": 2.74,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "por eso a veces doscientos noventa y nueve se siente como dos y algo"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "eso,",
+     "t0": 0.107,
+     "t1": 0.232
+    },
+    {
+     "w": "a",
+     "t0": 0.232,
+     "t1": 0.321
+    },
+    {
+     "w": "veces,",
+     "t0": 0.321,
+     "t1": 0.5
+    },
+    {
+     "w": "dos",
+     "t0": 0.5,
+     "t1": 0.701
+    },
+    {
+     "w": "noventa",
+     "t0": 0.701,
+     "t1": 0.902
+    },
+    {
+     "w": "y",
+     "t0": 0.902,
+     "t1": 1.103
+    },
+    {
+     "w": "nueve",
+     "t0": 1.103,
+     "t1": 1.304
+    },
+    {
+     "w": "se",
+     "t0": 1.304,
+     "t1": 1.589
+    },
+    {
+     "w": "siente",
+     "t0": 1.589,
+     "t1": 1.839
+    },
+    {
+     "w": "como",
+     "t0": 1.839,
+     "t1": 2.054
+    },
+    {
+     "w": "dos",
+     "t0": 2.054,
+     "t1": 2.214
+    },
+    {
+     "w": "y",
+     "t0": 2.214,
+     "t1": 2.411
+    },
+    {
+     "w": "algo.",
+     "t0": 2.411,
+     "t1": 2.625
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S033/voz/s06.wav",
+   "dur": 3.38,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 4,
+    "oido": "lo probaron manoj tomas y vicky morwitz en cinco experimentos"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "probaron",
+     "t0": 0.179,
+     "t1": 0.554
+    },
+    {
+     "w": "Manoj",
+     "t0": 0.554,
+     "t1": 0.857
+    },
+    {
+     "w": "Thomas",
+     "t0": 0.857,
+     "t1": 1.286
+    },
+    {
+     "w": "y",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "Vicki",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "Morwitz",
+     "t0": 1.696,
+     "t1": 2.125
+    },
+    {
+     "w": "en",
+     "t0": 2.125,
+     "t1": 2.304
+    },
+    {
+     "w": "cinco",
+     "t0": 2.304,
+     "t1": 2.518
+    },
+    {
+     "w": "experimentos.",
+     "t0": 2.518,
+     "t1": 3.268
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S033/voz/s07.wav",
+   "dur": 2.26,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero el truco solo funciona si cambia el primer numero"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "el",
+     "t0": 0.143,
+     "t1": 0.304
+    },
+    {
+     "w": "truco",
+     "t0": 0.304,
+     "t1": 0.554
+    },
+    {
+     "w": "solo",
+     "t0": 0.554,
+     "t1": 0.768
+    },
+    {
+     "w": "funciona",
+     "t0": 0.768,
+     "t1": 1.214
+    },
+    {
+     "w": "si",
+     "t0": 1.214,
+     "t1": 1.393
+    },
+    {
+     "w": "cambia",
+     "t0": 1.393,
+     "t1": 1.679
+    },
+    {
+     "w": "el",
+     "t0": 1.679,
+     "t1": 1.732
+    },
+    {
+     "w": "primer",
+     "t0": 1.732,
+     "t1": 1.893
+    },
+    {
+     "w": "número.",
+     "t0": 1.893,
+     "t1": 2.143
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S033/voz/s08.wav",
+   "dur": 3.17,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "otro estudio probo precios terminados en nueve con ventas reales"
+   },
+   "palabras": [
+    {
+     "w": "Otro",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "estudio",
+     "t0": 0.196,
+     "t1": 0.5
+    },
+    {
+     "w": "probó",
+     "t0": 0.5,
+     "t1": 0.875
+    },
+    {
+     "w": "precios",
+     "t0": 0.875,
+     "t1": 1.196
+    },
+    {
+     "w": "terminados",
+     "t0": 1.196,
+     "t1": 1.696
+    },
+    {
+     "w": "en",
+     "t0": 1.696,
+     "t1": 1.804
+    },
+    {
+     "w": "nueve",
+     "t0": 1.804,
+     "t1": 1.982
+    },
+    {
+     "w": "con",
+     "t0": 1.982,
+     "t1": 2.214
+    },
+    {
+     "w": "ventas",
+     "t0": 2.214,
+     "t1": 2.518
+    },
+    {
+     "w": "reales.",
+     "t0": 2.518,
+     "t1": 3.054
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S033/voz/s09.wav",
+   "dur": 2.57,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en los tres experimentos el nueve hizo vender mas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "los",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "tres",
+     "t0": 0.25,
+     "t1": 0.429
+    },
+    {
+     "w": "experimentos,",
+     "t0": 0.429,
+     "t1": 1.375
+    },
+    {
+     "w": "el",
+     "t0": 1.375,
+     "t1": 1.554
+    },
+    {
+     "w": "nueve",
+     "t0": 1.554,
+     "t1": 1.75
+    },
+    {
+     "w": "hizo",
+     "t0": 1.75,
+     "t1": 2.0
+    },
+    {
+     "w": "vender",
+     "t0": 2.0,
+     "t1": 2.214
+    },
+    {
+     "w": "más.",
+     "t0": 2.214,
+     "t1": 2.446
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S033/voz/s10.wav",
+   "dur": 3.42,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "funciono mas con productos nuevos y al parecer menos con carteles de oferta"
+   },
+   "palabras": [
+    {
+     "w": "Funcionó",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "más",
+     "t0": 0.357,
+     "t1": 0.482
+    },
+    {
+     "w": "con",
+     "t0": 0.482,
+     "t1": 0.643
+    },
+    {
+     "w": "productos",
+     "t0": 0.643,
+     "t1": 0.964
+    },
+    {
+     "w": "nuevos,",
+     "t0": 0.964,
+     "t1": 1.321
+    },
+    {
+     "w": "y",
+     "t0": 1.321,
+     "t1": 1.732
+    },
+    {
+     "w": "al",
+     "t0": 1.732,
+     "t1": 1.821
+    },
+    {
+     "w": "parecer",
+     "t0": 1.821,
+     "t1": 2.054
+    },
+    {
+     "w": "menos",
+     "t0": 2.054,
+     "t1": 2.357
+    },
+    {
+     "w": "con",
+     "t0": 2.357,
+     "t1": 2.554
+    },
+    {
+     "w": "carteles",
+     "t0": 2.554,
+     "t1": 2.911
+    },
+    {
+     "w": "de",
+     "t0": 2.911,
+     "t1": 3.0
+    },
+    {
+     "w": "oferta.",
+     "t0": 3.0,
+     "t1": 3.304
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S033/voz/s11.wav",
+   "dur": 3.07,
+   "voz": "narrador",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la proxima vez que veas un nueve lee el precio entero"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "próxima",
+     "t0": 0.179,
+     "t1": 0.446
+    },
+    {
+     "w": "vez",
+     "t0": 0.446,
+     "t1": 0.75
+    },
+    {
+     "w": "que",
+     "t0": 0.75,
+     "t1": 0.893
+    },
+    {
+     "w": "veas",
+     "t0": 0.893,
+     "t1": 1.125
+    },
+    {
+     "w": "un",
+     "t0": 1.125,
+     "t1": 1.232
+    },
+    {
+     "w": "nueve,",
+     "t0": 1.232,
+     "t1": 1.464
+    },
+    {
+     "w": "leé",
+     "t0": 1.786,
+     "t1": 2.071
+    },
+    {
+     "w": "el",
+     "t0": 2.071,
+     "t1": 2.25
+    },
+    {
+     "w": "precio",
+     "t0": 2.25,
+     "t1": 2.536
+    },
+    {
+     "w": "entero.",
+     "t0": 2.536,
+     "t1": 2.946
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s06"
+ ],
+ "finished": "2026-12-14T11:35:42+0000",
+ "seconds": 748
+}

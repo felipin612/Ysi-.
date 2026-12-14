@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S034",
+  "fecha": "2026-12-14T08:54:33-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S034_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S034_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.189,
+   "bordes": 0.066,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "naturaleza",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Los dedos se arrugan por orden del sistema nervioso, no por el agua'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'No es el *agua*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'CUERPO' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['agua']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'gota'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'naturaleza', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.189 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.066 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

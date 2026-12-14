@@ -24,7 +24,94 @@
    ],
    "escenario": "ciudad",
    "fondo3d": "ciudad",
-   "narracion": "El vitel toné viene de *Italia*. Y allá no es de Navidad."
+   "narracion": "El vitel toné viene de *Italia*. Y allá no es de Navidad.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "vitel",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "toné",
+     "t0": 0.554,
+     "t1": 0.821
+    },
+    {
+     "w": "viene",
+     "t0": 0.821,
+     "t1": 1.446
+    },
+    {
+     "w": "de",
+     "t0": 1.446,
+     "t1": 1.643
+    },
+    {
+     "w": "Italia.",
+     "t0": 1.643,
+     "t1": 1.946
+    },
+    {
+     "w": "Y",
+     "t0": 1.946,
+     "t1": 2.446
+    },
+    {
+     "w": "allá",
+     "t0": 2.446,
+     "t1": 2.661
+    },
+    {
+     "w": "no",
+     "t0": 2.661,
+     "t1": 3.071
+    },
+    {
+     "w": "es",
+     "t0": 3.071,
+     "t1": 3.232
+    },
+    {
+     "w": "de",
+     "t0": 3.232,
+     "t1": 3.304
+    },
+    {
+     "w": "Navidad.",
+     "t0": 3.304,
+     "t1": 3.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 2,
+    "oido": "el vitell tone viene de italia y alla no es de navidad"
+   },
+   "audio": "media/S035/voz/s01.wav",
+   "dur": 4.25,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "Italia"
+    },
+    {
+     "f": 103,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S035/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -34,7 +121,69 @@
     "pregunta"
    ],
    "escenario": "interior",
-   "narracion": "¿Cómo terminó en *nuestra* mesa de fin de año?"
+   "narracion": "¿Cómo terminó en *nuestra* mesa de fin de año?",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "terminó",
+     "t0": 0.196,
+     "t1": 0.589
+    },
+    {
+     "w": "en",
+     "t0": 0.589,
+     "t1": 0.589
+    },
+    {
+     "w": "nuestra",
+     "t0": 0.589,
+     "t1": 0.732
+    },
+    {
+     "w": "mesa",
+     "t0": 0.732,
+     "t1": 1.125
+    },
+    {
+     "w": "de",
+     "t0": 1.125,
+     "t1": 1.286
+    },
+    {
+     "w": "fin",
+     "t0": 1.286,
+     "t1": 1.429
+    },
+    {
+     "w": "de",
+     "t0": 1.429,
+     "t1": 1.571
+    },
+    {
+     "w": "año?",
+     "t0": 1.571,
+     "t1": 1.786
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "como termino nuestra mesa de fin de ano"
+   },
+   "audio": "media/S035/voz/s02.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -44,10 +193,73 @@
    "stickers": [
     {
      "n": "mapa_antiguo",
-     "en": "norte"
+     "en": "norte",
+     "a": 39
     }
    ],
-   "narracion": "Nació en el *Piamonte*, en el norte de Italia."
+   "narracion": "Nació en el *Piamonte*, en el norte de Italia.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Nació",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "en",
+     "t0": 0.339,
+     "t1": 0.411
+    },
+    {
+     "w": "el",
+     "t0": 0.411,
+     "t1": 0.5
+    },
+    {
+     "w": "Piamonte,",
+     "t0": 0.5,
+     "t1": 0.946
+    },
+    {
+     "w": "en",
+     "t0": 0.946,
+     "t1": 1.161
+    },
+    {
+     "w": "el",
+     "t0": 1.161,
+     "t1": 1.25
+    },
+    {
+     "w": "norte",
+     "t0": 1.25,
+     "t1": 1.464
+    },
+    {
+     "w": "de",
+     "t0": 1.464,
+     "t1": 1.589
+    },
+    {
+     "w": "Italia.",
+     "t0": 1.589,
+     "t1": 1.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nacio en el piamonte en el norte de italia"
+   },
+   "audio": "media/S035/voz/s03.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -58,7 +270,70 @@
    "pose": "explica",
    "escenario": "interior",
    "fuente": "El Cronista · Wikipedia",
-   "narracion": "En italiano se llama vitello *tonnato*: ternera con atún."
+   "narracion": "En italiano se llama vitello *tonnato*: ternera con atún.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "italiano",
+     "t0": 0.179,
+     "t1": 0.411
+    },
+    {
+     "w": "se",
+     "t0": 0.411,
+     "t1": 0.643
+    },
+    {
+     "w": "llama",
+     "t0": 0.643,
+     "t1": 0.786
+    },
+    {
+     "w": "vitello",
+     "t0": 0.786,
+     "t1": 1.214
+    },
+    {
+     "w": "tonnato:",
+     "t0": 1.214,
+     "t1": 1.946
+    },
+    {
+     "w": "ternera",
+     "t0": 1.946,
+     "t1": 2.429
+    },
+    {
+     "w": "con",
+     "t0": 2.429,
+     "t1": 2.607
+    },
+    {
+     "w": "atún.",
+     "t0": 2.607,
+     "t1": 2.893
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "en italiano se llama vitello tornato ternera con atun"
+   },
+   "audio": "media/S035/voz/s04.wav",
+   "dur": 3.5,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "tonnato"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -69,7 +344,60 @@
    "pose": "señala",
    "escenario": "campo",
    "fuente": "El Cronista · El Observador",
-   "narracion": "Y en piamontés, vitel *tonnà*. ¿Te suena?"
+   "narracion": "Y en piamontés, vitel *tonnà*. ¿Te suena?",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "en",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "piamontés,",
+     "t0": 0.286,
+     "t1": 0.821
+    },
+    {
+     "w": "vitel",
+     "t0": 0.821,
+     "t1": 1.384
+    },
+    {
+     "w": "tonnà.",
+     "t0": 1.384,
+     "t1": 1.946
+    },
+    {
+     "w": "¿Te",
+     "t0": 1.946,
+     "t1": 2.125
+    },
+    {
+     "w": "suena?",
+     "t0": 2.125,
+     "t1": 2.429
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.769,
+    "tomas": 4,
+    "oido": "y en piamontes viteltona te suena"
+   },
+   "audio": "media/S035/voz/s05.wav",
+   "dur": 3.04,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "tonnà"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -79,10 +407,79 @@
    "stickers": [
     {
      "n": "barco",
-     "en": "inmigrantes"
+     "en": "inmigrantes",
+     "a": 20
     }
    ],
-   "narracion": "Lo trajeron los inmigrantes *italianos* al Río de la Plata."
+   "narracion": "Lo trajeron los inmigrantes *italianos* al Río de la Plata.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "trajeron",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "los",
+     "t0": 0.518,
+     "t1": 0.625
+    },
+    {
+     "w": "inmigrantes",
+     "t0": 0.625,
+     "t1": 1.143
+    },
+    {
+     "w": "italianos",
+     "t0": 1.143,
+     "t1": 1.625
+    },
+    {
+     "w": "al",
+     "t0": 1.625,
+     "t1": 1.75
+    },
+    {
+     "w": "Río",
+     "t0": 1.75,
+     "t1": 2.018
+    },
+    {
+     "w": "de",
+     "t0": 2.018,
+     "t1": 2.089
+    },
+    {
+     "w": "la",
+     "t0": 2.089,
+     "t1": 2.179
+    },
+    {
+     "w": "Plata.",
+     "t0": 2.179,
+     "t1": 2.429
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo trajeron los inmigrantes italianos al rio de la plata"
+   },
+   "audio": "media/S035/voz/s06.wav",
+   "dur": 3.04,
+   "acentos": [
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "italianos"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -92,7 +489,79 @@
     "fuego"
    ],
    "escenario": "ciudad",
-   "narracion": "Y acá encajó *perfecto*: un plato frío para fiestas con calor."
+   "narracion": "Y acá encajó *perfecto*: un plato frío para fiestas con calor.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "acá",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "encajó",
+     "t0": 0.339,
+     "t1": 0.75
+    },
+    {
+     "w": "perfecto:",
+     "t0": 0.75,
+     "t1": 1.411
+    },
+    {
+     "w": "un",
+     "t0": 1.607,
+     "t1": 1.821
+    },
+    {
+     "w": "plato",
+     "t0": 1.821,
+     "t1": 2.125
+    },
+    {
+     "w": "frío",
+     "t0": 2.125,
+     "t1": 2.482
+    },
+    {
+     "w": "para",
+     "t0": 2.482,
+     "t1": 2.714
+    },
+    {
+     "w": "fiestas",
+     "t0": 2.714,
+     "t1": 3.107
+    },
+    {
+     "w": "con",
+     "t0": 3.107,
+     "t1": 3.25
+    },
+    {
+     "w": "calor.",
+     "t0": 3.25,
+     "t1": 3.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y aca encajo perfecto un plato frio para fiestas con calor"
+   },
+   "audio": "media/S035/voz/s07.wav",
+   "dur": 4.1,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -114,7 +583,83 @@
     "icono": "regalo"
    },
    "fuente": "Wikipedia · El Observador",
-   "narracion": "En Italia es una *entrada* más. Acá, casi solo de fiestas."
+   "narracion": "En Italia es una *entrada* más. Acá, casi solo de fiestas.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "Italia",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "es",
+     "t0": 0.5,
+     "t1": 0.839
+    },
+    {
+     "w": "una",
+     "t0": 0.839,
+     "t1": 0.964
+    },
+    {
+     "w": "entrada",
+     "t0": 0.964,
+     "t1": 1.25
+    },
+    {
+     "w": "más.",
+     "t0": 1.25,
+     "t1": 1.554
+    },
+    {
+     "w": "Acá,",
+     "t0": 1.929,
+     "t1": 2.304
+    },
+    {
+     "w": "casi",
+     "t0": 2.304,
+     "t1": 2.732
+    },
+    {
+     "w": "solo",
+     "t0": 2.732,
+     "t1": 3.036
+    },
+    {
+     "w": "de",
+     "t0": 3.036,
+     "t1": 3.196
+    },
+    {
+     "w": "fiestas.",
+     "t0": 3.196,
+     "t1": 3.607
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en italia es una entrada mas aca casi solo de fiestas"
+   },
+   "audio": "media/S035/voz/s08.wav",
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 100,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -125,7 +670,70 @@
    "pose": "triste",
    "escenario": "campo",
    "fuente": "El Observador (2023)",
-   "narracion": "Hasta dicen que en su tierra se está *olvidando*."
+   "narracion": "Hasta dicen que en su tierra se está *olvidando*.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Hasta",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "dicen",
+     "t0": 0.286,
+     "t1": 0.607
+    },
+    {
+     "w": "que",
+     "t0": 0.607,
+     "t1": 0.804
+    },
+    {
+     "w": "en",
+     "t0": 0.804,
+     "t1": 0.875
+    },
+    {
+     "w": "su",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "tierra",
+     "t0": 0.982,
+     "t1": 1.286
+    },
+    {
+     "w": "se",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "está",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "olvidando.",
+     "t0": 1.696,
+     "t1": 2.196
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hasta dicen que en su tierra se esta olvidando"
+   },
+   "audio": "media/S035/voz/s09.wav",
+   "dur": 2.8,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "golpe",
+     "w": "olvidando"
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -141,12 +749,154 @@
     "pregunta"
    ],
    "fuente": "El Observador (2023)",
-   "narracion": "Ternera fría, salsa de *atún*... y la eterna pelea por las alcaparras."
+   "narracion": "Ternera fría, salsa de *atún*... y la eterna pelea por las alcaparras.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Ternera",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "fría,",
+     "t0": 0.411,
+     "t1": 0.804
+    },
+    {
+     "w": "salsa",
+     "t0": 1.071,
+     "t1": 1.357
+    },
+    {
+     "w": "de",
+     "t0": 1.357,
+     "t1": 1.571
+    },
+    {
+     "w": "atún...",
+     "t0": 1.571,
+     "t1": 1.857
+    },
+    {
+     "w": "y",
+     "t0": 1.857,
+     "t1": 2.196
+    },
+    {
+     "w": "la",
+     "t0": 2.196,
+     "t1": 2.304
+    },
+    {
+     "w": "eterna",
+     "t0": 2.304,
+     "t1": 2.571
+    },
+    {
+     "w": "pelea",
+     "t0": 2.571,
+     "t1": 3.0
+    },
+    {
+     "w": "por",
+     "t0": 3.0,
+     "t1": 3.143
+    },
+    {
+     "w": "las",
+     "t0": 3.143,
+     "t1": 3.286
+    },
+    {
+     "w": "alcaparras.",
+     "t0": 3.286,
+     "t1": 3.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "ternera fria salsa de atun y la eterna pelea por las alcapadas"
+   },
+   "audio": "media/S035/voz/s10.wav",
+   "dur": 4.35,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "atún"
+    },
+    {
+     "f": 103,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Italiano *de acá*",
-   "narracion": "Un plato italiano que el calor volvió *argentino*."
+   "narracion": "Un plato italiano que el calor volvió *argentino*.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "plato",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "italiano",
+     "t0": 0.411,
+     "t1": 0.696
+    },
+    {
+     "w": "que",
+     "t0": 0.696,
+     "t1": 0.982
+    },
+    {
+     "w": "el",
+     "t0": 0.982,
+     "t1": 1.107
+    },
+    {
+     "w": "calor",
+     "t0": 1.107,
+     "t1": 1.25
+    },
+    {
+     "w": "volvió",
+     "t0": 1.25,
+     "t1": 1.536
+    },
+    {
+     "w": "argentino.",
+     "t0": 1.536,
+     "t1": 2.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un plato italiano que el calor volvio argentino"
+   },
+   "audio": "media/S035/voz/s11.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "golpe",
+     "w": "argentino"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 37.58,
+ "musica": "musica/pad_ambar.wav"
 }

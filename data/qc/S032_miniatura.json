@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S032",
+  "fecha": "2026-12-14T08:22:01-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S032_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S032_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.242,
+   "bordes": 0.092,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "personaje",
+   "paleta": "cuerpo",
+   "pose": "triste"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Cortar cebolla te hace llorar por un gas invisible'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'Llorás por un *gas*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'QUÍMICA' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['gas']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "personaje (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "personaje con pose 'triste'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('personaje', 'cuerpo', 'triste') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.242 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.092 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

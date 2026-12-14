@@ -1,0 +1,132 @@
+{
+ "pieza": "S033",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.485,
+  "BAK": 4.125,
+  "OVRL": 3.271,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.51,
+   "BAK": 4.166,
+   "OVRL": 3.313,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.9
+  },
+  "limite_30dB": {
+   "SIG": 3.513,
+   "BAK": 4.168,
+   "OVRL": 3.316,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.8
+  },
+  "doble_pasada": {
+   "SIG": 3.52,
+   "BAK": 4.176,
+   "OVRL": 3.326,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.504,
+   "BAK": 4.173,
+   "OVRL": 3.31,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.0
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.517,
+   "BAK": 4.184,
+   "OVRL": 3.327,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.3
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.515,
+   "BAK": 4.183,
+   "OVRL": 3.325,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.518,
+  "BAK": 4.176,
+  "OVRL": 3.322,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.4,
+  "despues": -11.9,
+  "reduccion_db": 7.5,
+  "cuadros": 83
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.81,
+   "300-1000Hz": 41.99,
+   "1000-3000Hz": 34.15,
+   "3000-6000Hz": 27.85,
+   "6000-10000Hz": 15.12,
+   "10000-16000Hz": 2.97
+  },
+  "despues": {
+   "80-300Hz": 39.36,
+   "300-1000Hz": 41.49,
+   "1000-3000Hz": 33.6,
+   "3000-6000Hz": 27.28,
+   "6000-10000Hz": 14.19,
+   "10000-16000Hz": -1.27
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.93,
+   "10000-16000Hz": -4.24
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.7,
+  "correlacion_con_espectro_de_voz": 0.986
+ },
+ "whisper": {
+  "palabras_antes": 110,
+  "palabras_despues": 108,
+  "diferencia": 0.0367,
+  "antes": "2.99 parece mucho más barato que 3. Tu cerebro te engañe y las tiendas lo saben. Leemos los precios de izquierda a derecha. Y según dos investigadores, el primer número pesa más que has resto. Por eso a veces 2.99 se siente como 2 y algo. Lo probaron Manojotomas y Vicky Morwitz en 5 experimentos. Pero el truco solo funciona si cambia el primer número. Otro estudio probó precios terminados en 9 con",
+  "despues": "299 parece mucho más barato que 3. Tu cerebro te engañe y las tiendas lo saben. Leemos los precios de izquierda a derecha. Y según dos investigadores, el primer número pesa más que es resto. Por eso a veces 299 se siente como 2 y algo. Lo probaron Manojotomas y Vicky Morwitz en 5 experimentos. Pero el truco solo funciona si cambia el primer número. Otro estudio probó precios terminados en 9 con ve"
+ },
+ "sonoridad": {
+  "original_lufs": -15.2,
+  "original_tp": -1.6,
+  "final_lufs": -15.2,
+  "final_tp": -1.6
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 11,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 38.122,
+  "duracion_despues": 38.122,
+  "cuadros_antes": 1143,
+  "cuadros_despues": 1143,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 159,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

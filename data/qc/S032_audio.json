@@ -1,0 +1,132 @@
+{
+ "pieza": "S032",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.401,
+  "BAK": 4.09,
+  "OVRL": 3.181,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.492,
+   "BAK": 4.16,
+   "OVRL": 3.291,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.5
+  },
+  "limite_30dB": {
+   "SIG": 3.49,
+   "BAK": 4.16,
+   "OVRL": 3.289,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.4
+  },
+  "doble_pasada": {
+   "SIG": 3.504,
+   "BAK": 4.157,
+   "OVRL": 3.3,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.502,
+   "BAK": 4.169,
+   "OVRL": 3.303,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.507,
+   "BAK": 4.163,
+   "OVRL": 3.305,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.5
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.506,
+   "BAK": 4.166,
+   "OVRL": 3.306,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.514,
+  "BAK": 4.174,
+  "OVRL": 3.319,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.1,
+  "despues": -9.3,
+  "reduccion_db": 7.2,
+  "cuadros": 97
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.37,
+   "300-1000Hz": 42.12,
+   "1000-3000Hz": 34.58,
+   "3000-6000Hz": 28.76,
+   "6000-10000Hz": 19.47,
+   "10000-16000Hz": 5.5
+  },
+  "despues": {
+   "80-300Hz": 38.9,
+   "300-1000Hz": 41.6,
+   "1000-3000Hz": 33.98,
+   "3000-6000Hz": 28.19,
+   "6000-10000Hz": 18.85,
+   "10000-16000Hz": 2.17
+  },
+  "cambio_db": {
+   "80-300Hz": -0.47,
+   "300-1000Hz": -0.52,
+   "1000-3000Hz": -0.6,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.62,
+   "10000-16000Hz": -3.33
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.1,
+  "correlacion_con_espectro_de_voz": 0.98
+ },
+ "whisper": {
+  "palabras_antes": 127,
+  "palabras_despues": 128,
+  "diferencia": 0.0039,
+  "antes": "Cortar cebolla te hace llorar. Y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una enzima, la linaza, fabrica un primer compuesto. Y otra enzima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002, en Japón.",
+  "despues": "Cortar cebolla te hace llorar. Y el culpable es un gas. ¿Cómo hace una verdura para hacerte llorar? La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula. Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla. Una enzima, la linaza, fabrica un primer compuesto. Y otra enzima lo convierte en un gas que sube a tus ojos. Esa segunda enzima se descubrió en 2002, en Japón."
+ },
+ "sonoridad": {
+  "original_lufs": -15.3,
+  "original_tp": -0.7,
+  "final_lufs": -15.7,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 13,
+  "deriva_max_ms": 34.2,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.5,
+  "duracion_despues": 46.421,
+  "cuadros_antes": 1392,
+  "cuadros_despues": 1392,
+  "aac_kbps_antes": 101,
+  "aac_kbps_despues": 156,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

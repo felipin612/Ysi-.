@@ -24,7 +24,90 @@
    ],
    "escenario": "interior",
    "fondo3d": "cerebro",
-   "narracion": "Tus dedos se *arrugan* en el agua. Y no es por mojarse."
+   "narracion": "Tus dedos se *arrugan* en el agua. Y no es por mojarse.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Tus",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "dedos",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "se",
+     "t0": 0.518,
+     "t1": 0.625
+    },
+    {
+     "w": "arrugan",
+     "t0": 0.625,
+     "t1": 0.911
+    },
+    {
+     "w": "en",
+     "t0": 0.911,
+     "t1": 1.0
+    },
+    {
+     "w": "el",
+     "t0": 1.0,
+     "t1": 1.107
+    },
+    {
+     "w": "agua.",
+     "t0": 1.107,
+     "t1": 1.321
+    },
+    {
+     "w": "Y",
+     "t0": 1.321,
+     "t1": 1.607
+    },
+    {
+     "w": "no",
+     "t0": 1.607,
+     "t1": 1.732
+    },
+    {
+     "w": "es",
+     "t0": 1.732,
+     "t1": 1.857
+    },
+    {
+     "w": "por",
+     "t0": 1.857,
+     "t1": 1.946
+    },
+    {
+     "w": "mojarse.",
+     "t0": 1.946,
+     "t1": 2.393
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tus dedos se arrugan en el agua y no es por mojarse"
+   },
+   "audio": "media/S034/voz/s01.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "agua"
+    }
+   ],
+   "fondo3d_src": "3d/S034/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -34,7 +117,88 @@
     "pregunta"
    ],
    "escenario": "interior",
-   "narracion": "Durante años se creyó que la piel se *hinchaba* con agua."
+   "narracion": "Durante años se creyó que la piel se *hinchaba* con agua.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Durante",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "años",
+     "t0": 0.411,
+     "t1": 0.643
+    },
+    {
+     "w": "se",
+     "t0": 0.643,
+     "t1": 0.857
+    },
+    {
+     "w": "creyó",
+     "t0": 0.857,
+     "t1": 1.143
+    },
+    {
+     "w": "que",
+     "t0": 1.143,
+     "t1": 1.214
+    },
+    {
+     "w": "la",
+     "t0": 1.214,
+     "t1": 1.339
+    },
+    {
+     "w": "piel",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "se",
+     "t0": 1.5,
+     "t1": 1.696
+    },
+    {
+     "w": "hinchaba",
+     "t0": 1.696,
+     "t1": 2.036
+    },
+    {
+     "w": "con",
+     "t0": 2.036,
+     "t1": 2.232
+    },
+    {
+     "w": "agua.",
+     "t0": 2.232,
+     "t1": 2.429
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 2,
+    "oido": "durante anos se creyo que la piel se hinchaba con agua"
+   },
+   "audio": "media/S034/voz/s02.wav",
+   "dur": 3.03,
+   "stickers": [
+    {
+     "n": "pelota",
+     "en": "hinchaba",
+     "a": 52
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "golpe",
+     "w": "hinchaba"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -45,7 +209,75 @@
    "pose": "señala",
    "escenario": "laboratorio",
    "fuente": "Nature (2013)",
-   "narracion": "Pero con los nervios del dedo dañados, *no* se arrugan."
+   "narracion": "Pero con los nervios del dedo dañados, *no* se arrugan.",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "con",
+     "t0": 0.107,
+     "t1": 0.25
+    },
+    {
+     "w": "los",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "nervios",
+     "t0": 0.357,
+     "t1": 0.661
+    },
+    {
+     "w": "del",
+     "t0": 0.661,
+     "t1": 0.786
+    },
+    {
+     "w": "dedo",
+     "t0": 0.786,
+     "t1": 1.036
+    },
+    {
+     "w": "dañados,",
+     "t0": 1.036,
+     "t1": 1.429
+    },
+    {
+     "w": "no",
+     "t0": 1.429,
+     "t1": 1.857
+    },
+    {
+     "w": "se",
+     "t0": 1.857,
+     "t1": 1.982
+    },
+    {
+     "w": "arrugan.",
+     "t0": 1.982,
+     "t1": 2.357
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero con los nervios del dedo danados no se arrugan"
+   },
+   "audio": "media/S034/voz/s03.wav",
+   "dur": 2.97,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -55,7 +287,60 @@
    ],
    "escenario": "antiguo",
    "fuente": "Nature · Scientific American",
-   "narracion": "Eso se sabe desde los años *treinta*."
+   "narracion": "Eso se sabe desde los años *treinta*.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Eso",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "se",
+     "t0": 0.268,
+     "t1": 0.411
+    },
+    {
+     "w": "sabe",
+     "t0": 0.411,
+     "t1": 0.661
+    },
+    {
+     "w": "desde",
+     "t0": 0.661,
+     "t1": 0.839
+    },
+    {
+     "w": "los",
+     "t0": 0.839,
+     "t1": 1.0
+    },
+    {
+     "w": "años",
+     "t0": 1.0,
+     "t1": 1.214
+    },
+    {
+     "w": "treinta.",
+     "t0": 1.214,
+     "t1": 1.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "eso se sabe desde los anos treinta"
+   },
+   "audio": "media/S034/voz/s04.wav",
+   "dur": 2.2,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "treinta"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -65,7 +350,84 @@
     "rayo"
    ],
    "escenario": "laboratorio",
-   "narracion": "Las arrugas las ordena tu *sistema nervioso*, sin que lo decidas."
+   "narracion": "Las arrugas las ordena tu *sistema nervioso*, sin que lo decidas.",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "arrugas",
+     "t0": 0.25,
+     "t1": 0.768
+    },
+    {
+     "w": "las",
+     "t0": 0.768,
+     "t1": 1.143
+    },
+    {
+     "w": "ordena",
+     "t0": 1.143,
+     "t1": 1.607
+    },
+    {
+     "w": "tu",
+     "t0": 1.607,
+     "t1": 1.679
+    },
+    {
+     "w": "sistema",
+     "t0": 1.679,
+     "t1": 2.018
+    },
+    {
+     "w": "nervioso,",
+     "t0": 2.018,
+     "t1": 2.536
+    },
+    {
+     "w": "sin",
+     "t0": 2.536,
+     "t1": 3.0
+    },
+    {
+     "w": "que",
+     "t0": 3.0,
+     "t1": 3.143
+    },
+    {
+     "w": "lo",
+     "t0": 3.143,
+     "t1": 3.25
+    },
+    {
+     "w": "decidas.",
+     "t0": 3.25,
+     "t1": 3.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las arrugas las ordena tu sistema nervioso sin que lo decidas"
+   },
+   "audio": "media/S034/voz/s05.wav",
+   "dur": 4.26,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "golpe",
+     "w": "sistema"
+    },
+    {
+     "f": 102,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -76,7 +438,85 @@
    "pose": "explica",
    "escenario": "interior",
    "fuente": "Newcastle University",
-   "narracion": "Los vasos bajo la piel se *achican*, y la piel se pliega."
+   "narracion": "Los vasos bajo la piel se *achican*, y la piel se pliega.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "vasos",
+     "t0": 0.179,
+     "t1": 0.5
+    },
+    {
+     "w": "bajo",
+     "t0": 0.5,
+     "t1": 0.661
+    },
+    {
+     "w": "la",
+     "t0": 0.661,
+     "t1": 0.821
+    },
+    {
+     "w": "piel",
+     "t0": 0.821,
+     "t1": 1.036
+    },
+    {
+     "w": "se",
+     "t0": 1.036,
+     "t1": 1.214
+    },
+    {
+     "w": "achican,",
+     "t0": 1.214,
+     "t1": 1.607
+    },
+    {
+     "w": "y",
+     "t0": 1.607,
+     "t1": 1.875
+    },
+    {
+     "w": "la",
+     "t0": 1.875,
+     "t1": 1.982
+    },
+    {
+     "w": "piel",
+     "t0": 1.982,
+     "t1": 2.179
+    },
+    {
+     "w": "se",
+     "t0": 2.179,
+     "t1": 2.286
+    },
+    {
+     "w": "pliega.",
+     "t0": 2.286,
+     "t1": 2.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los vasos bajo la piel se achican y la piel se pliega"
+   },
+   "audio": "media/S034/voz/s06.wav",
+   "dur": 3.26,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "achican"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -86,7 +526,59 @@
     "pregunta"
    ],
    "escenario": "interior",
-   "narracion": "¿Y para qué haría *eso* tu cuerpo?"
+   "narracion": "¿Y para qué haría *eso* tu cuerpo?",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "para",
+     "t0": 0.161,
+     "t1": 0.304
+    },
+    {
+     "w": "qué",
+     "t0": 0.304,
+     "t1": 0.464
+    },
+    {
+     "w": "haría",
+     "t0": 0.464,
+     "t1": 0.679
+    },
+    {
+     "w": "eso",
+     "t0": 0.679,
+     "t1": 0.893
+    },
+    {
+     "w": "tu",
+     "t0": 0.893,
+     "t1": 0.982
+    },
+    {
+     "w": "cuerpo?",
+     "t0": 0.982,
+     "t1": 1.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y para que haria eso tu cuerpo"
+   },
+   "audio": "media/S034/voz/s07.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 33,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -96,10 +588,93 @@
    "stickers": [
     {
      "n": "microscopio",
-     "en": "prueba"
+     "en": "prueba",
+     "a": 90
     }
    ],
-   "narracion": "En dos mil trece, un equipo de Newcastle lo puso a *prueba*."
+   "narracion": "En dos mil trece, un equipo de Newcastle lo puso a *prueba*.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "dos",
+     "t0": 0.196,
+     "t1": 0.423
+    },
+    {
+     "w": "mil",
+     "t0": 0.423,
+     "t1": 0.649
+    },
+    {
+     "w": "trece,",
+     "t0": 0.649,
+     "t1": 0.875
+    },
+    {
+     "w": "un",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "equipo",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "de",
+     "t0": 1.696,
+     "t1": 1.893
+    },
+    {
+     "w": "Newcastle",
+     "t0": 1.893,
+     "t1": 2.482
+    },
+    {
+     "w": "lo",
+     "t0": 2.482,
+     "t1": 2.661
+    },
+    {
+     "w": "puso",
+     "t0": 2.661,
+     "t1": 2.911
+    },
+    {
+     "w": "a",
+     "t0": 2.911,
+     "t1": 2.982
+    },
+    {
+     "w": "prueba.",
+     "t0": 2.982,
+     "t1": 3.196
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil trece un equipo de newcastle lo puso a prueba"
+   },
+   "audio": "media/S034/voz/s08.wav",
+   "dur": 3.81,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 93,
+     "tipo": "golpe",
+     "w": "prueba"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -113,7 +688,88 @@
    "escenario": "interior",
    "personaje": false,
    "fuente": "Newcastle University (2013)",
-   "narracion": "Voluntarios con las manos treinta *minutos* en agua tibia movieron bolitas."
+   "narracion": "Voluntarios con las manos treinta *minutos* en agua tibia movieron bolitas.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Voluntarios",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "con",
+     "t0": 0.429,
+     "t1": 0.571
+    },
+    {
+     "w": "las",
+     "t0": 0.571,
+     "t1": 0.679
+    },
+    {
+     "w": "manos",
+     "t0": 0.679,
+     "t1": 0.839
+    },
+    {
+     "w": "treinta",
+     "t0": 0.839,
+     "t1": 1.125
+    },
+    {
+     "w": "minutos",
+     "t0": 1.125,
+     "t1": 1.411
+    },
+    {
+     "w": "en",
+     "t0": 1.411,
+     "t1": 1.607
+    },
+    {
+     "w": "agua",
+     "t0": 1.607,
+     "t1": 1.732
+    },
+    {
+     "w": "tibia",
+     "t0": 1.732,
+     "t1": 2.018
+    },
+    {
+     "w": "movieron",
+     "t0": 2.018,
+     "t1": 2.304
+    },
+    {
+     "w": "bolitas.",
+     "t0": 2.304,
+     "t1": 2.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "voluntarios con las manos treinta minutos en agua tibia movieron bolitas"
+   },
+   "audio": "media/S034/voz/s09.wav",
+   "dur": 3.3,
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "agua",
+     "a": 49
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "minutos"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -124,7 +780,94 @@
    "iconos": [
     "rayo"
    ],
-   "narracion": "Con dedos arrugados, fueron un *doce* por ciento más rápidos con las mojadas."
+   "narracion": "Con dedos arrugados, fueron un *doce* por ciento más rápidos con las mojadas.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "dedos",
+     "t0": 0.196,
+     "t1": 0.518
+    },
+    {
+     "w": "arrugados,",
+     "t0": 0.518,
+     "t1": 1.054
+    },
+    {
+     "w": "fueron",
+     "t0": 1.054,
+     "t1": 1.536
+    },
+    {
+     "w": "un",
+     "t0": 1.536,
+     "t1": 1.75
+    },
+    {
+     "w": "doce",
+     "t0": 1.75,
+     "t1": 1.964
+    },
+    {
+     "w": "por",
+     "t0": 1.964,
+     "t1": 2.125
+    },
+    {
+     "w": "ciento",
+     "t0": 2.125,
+     "t1": 2.286
+    },
+    {
+     "w": "más",
+     "t0": 2.286,
+     "t1": 2.625
+    },
+    {
+     "w": "rápidos",
+     "t0": 2.625,
+     "t1": 3.018
+    },
+    {
+     "w": "con",
+     "t0": 3.018,
+     "t1": 3.179
+    },
+    {
+     "w": "las",
+     "t0": 3.179,
+     "t1": 3.304
+    },
+    {
+     "w": "mojadas.",
+     "t0": 3.304,
+     "t1": 3.714
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con dedos arrugados fueron un doce por ciento mas rapidos con las mojadas"
+   },
+   "audio": "media/S034/voz/s10.wav",
+   "dur": 4.33,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "doce"
+    },
+    {
+     "f": 103,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -135,7 +878,54 @@
    "pose": "neutral",
    "escenario": "interior",
    "fuente": "Newcastle University (2013)",
-   "narracion": "Con objetos *secos*, no hubo diferencia."
+   "narracion": "Con objetos *secos*, no hubo diferencia.",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "objetos",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "secos,",
+     "t0": 0.5,
+     "t1": 1.054
+    },
+    {
+     "w": "no",
+     "t0": 1.054,
+     "t1": 1.357
+    },
+    {
+     "w": "hubo",
+     "t0": 1.357,
+     "t1": 1.571
+    },
+    {
+     "w": "diferencia.",
+     "t0": 1.571,
+     "t1": 1.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con objetos secos no hubo diferencia"
+   },
+   "audio": "media/S034/voz/s11.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -144,12 +934,144 @@
     "check"
    ],
    "escenario": "interior",
-   "narracion": "Por eso se cree que son un *agarre* para lo mojado."
+   "narracion": "Por eso se cree que son un *agarre* para lo mojado.",
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "eso",
+     "t0": 0.107,
+     "t1": 0.214
+    },
+    {
+     "w": "se",
+     "t0": 0.214,
+     "t1": 0.321
+    },
+    {
+     "w": "cree",
+     "t0": 0.321,
+     "t1": 0.518
+    },
+    {
+     "w": "que",
+     "t0": 0.518,
+     "t1": 0.643
+    },
+    {
+     "w": "son",
+     "t0": 0.643,
+     "t1": 0.786
+    },
+    {
+     "w": "un",
+     "t0": 0.786,
+     "t1": 0.929
+    },
+    {
+     "w": "agarre",
+     "t0": 0.929,
+     "t1": 1.214
+    },
+    {
+     "w": "para",
+     "t0": 1.214,
+     "t1": 1.375
+    },
+    {
+     "w": "lo",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "mojado.",
+     "t0": 1.464,
+     "t1": 1.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "por eso se cree que son un agarre para el mojado"
+   },
+   "audio": "media/S034/voz/s12.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 48,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Tu cuerpo *se prepara*",
-   "narracion": "No es el agua: es tu cuerpo *preparándose*."
+   "narracion": "No es el agua: es tu cuerpo *preparándose*.",
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "es",
+     "t0": 0.107,
+     "t1": 0.214
+    },
+    {
+     "w": "el",
+     "t0": 0.214,
+     "t1": 0.321
+    },
+    {
+     "w": "agua:",
+     "t0": 0.321,
+     "t1": 0.571
+    },
+    {
+     "w": "es",
+     "t0": 0.893,
+     "t1": 1.125
+    },
+    {
+     "w": "tu",
+     "t0": 1.125,
+     "t1": 1.214
+    },
+    {
+     "w": "cuerpo",
+     "t0": 1.214,
+     "t1": 1.464
+    },
+    {
+     "w": "preparándose.",
+     "t0": 1.464,
+     "t1": 2.161
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no es el agua es tu cuerpo preparandose"
+   },
+   "audio": "media/S034/voz/s13.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 48,
+     "tipo": "golpe",
+     "w": "preparándose"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 40.66,
+ "musica": "musica/pad_ambar.wav"
 }

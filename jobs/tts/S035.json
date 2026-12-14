@@ -1,0 +1,775 @@
+{
+ "id": "S035",
+ "formato": "9:16",
+ "out_dir": "media/S035/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El vitel toné viene de Italia. Y allá no es de Navidad.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s02",
+   "text": "¿Cómo terminó en nuestra mesa de fin de año?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s03",
+   "text": "Nació en el Piamonte, en el norte de Italia.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s04",
+   "text": "En italiano se llama vitello tonnato: ternera con atún.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s05",
+   "text": "Y en piamontés, vitel tonnà. ¿Te suena?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s06",
+   "text": "Lo trajeron los inmigrantes italianos al Río de la Plata.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s07",
+   "text": "Y acá encajó perfecto: un plato frío para fiestas con calor.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s08",
+   "text": "En Italia es una entrada más. Acá, casi solo de fiestas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s09",
+   "text": "Hasta dicen que en su tierra se está olvidando.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s10",
+   "text": "Ternera fría, salsa de atún... y la eterna pelea por las alcaparras.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s11",
+   "text": "Un plato italiano que el calor volvió argentino.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.55
+  }
+ ],
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "chatterbox-multilingual"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S035/voz/s01.wav",
+   "dur": 3.75,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 2,
+    "oido": "el vitell tone viene de italia y alla no es de navidad"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "vitel",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "toné",
+     "t0": 0.554,
+     "t1": 0.821
+    },
+    {
+     "w": "viene",
+     "t0": 0.821,
+     "t1": 1.446
+    },
+    {
+     "w": "de",
+     "t0": 1.446,
+     "t1": 1.643
+    },
+    {
+     "w": "Italia.",
+     "t0": 1.643,
+     "t1": 1.946
+    },
+    {
+     "w": "Y",
+     "t0": 1.946,
+     "t1": 2.446
+    },
+    {
+     "w": "allá",
+     "t0": 2.446,
+     "t1": 2.661
+    },
+    {
+     "w": "no",
+     "t0": 2.661,
+     "t1": 3.071
+    },
+    {
+     "w": "es",
+     "t0": 3.071,
+     "t1": 3.232
+    },
+    {
+     "w": "de",
+     "t0": 3.232,
+     "t1": 3.304
+    },
+    {
+     "w": "Navidad.",
+     "t0": 3.304,
+     "t1": 3.643
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S035/voz/s02.wav",
+   "dur": 1.89,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "como termino nuestra mesa de fin de ano"
+   },
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "terminó",
+     "t0": 0.196,
+     "t1": 0.589
+    },
+    {
+     "w": "en",
+     "t0": 0.589,
+     "t1": 0.589
+    },
+    {
+     "w": "nuestra",
+     "t0": 0.589,
+     "t1": 0.732
+    },
+    {
+     "w": "mesa",
+     "t0": 0.732,
+     "t1": 1.125
+    },
+    {
+     "w": "de",
+     "t0": 1.125,
+     "t1": 1.286
+    },
+    {
+     "w": "fin",
+     "t0": 1.286,
+     "t1": 1.429
+    },
+    {
+     "w": "de",
+     "t0": 1.429,
+     "t1": 1.571
+    },
+    {
+     "w": "año?",
+     "t0": 1.571,
+     "t1": 1.786
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S035/voz/s03.wav",
+   "dur": 1.91,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nacio en el piamonte en el norte de italia"
+   },
+   "palabras": [
+    {
+     "w": "Nació",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "en",
+     "t0": 0.339,
+     "t1": 0.411
+    },
+    {
+     "w": "el",
+     "t0": 0.411,
+     "t1": 0.5
+    },
+    {
+     "w": "Piamonte,",
+     "t0": 0.5,
+     "t1": 0.946
+    },
+    {
+     "w": "en",
+     "t0": 0.946,
+     "t1": 1.161
+    },
+    {
+     "w": "el",
+     "t0": 1.161,
+     "t1": 1.25
+    },
+    {
+     "w": "norte",
+     "t0": 1.25,
+     "t1": 1.464
+    },
+    {
+     "w": "de",
+     "t0": 1.464,
+     "t1": 1.589
+    },
+    {
+     "w": "Italia.",
+     "t0": 1.589,
+     "t1": 1.804
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S035/voz/s04.wav",
+   "dur": 3.0,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "en italiano se llama vitello tornato ternera con atun"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "italiano",
+     "t0": 0.179,
+     "t1": 0.411
+    },
+    {
+     "w": "se",
+     "t0": 0.411,
+     "t1": 0.643
+    },
+    {
+     "w": "llama",
+     "t0": 0.643,
+     "t1": 0.786
+    },
+    {
+     "w": "vitello",
+     "t0": 0.786,
+     "t1": 1.214
+    },
+    {
+     "w": "tonnato:",
+     "t0": 1.214,
+     "t1": 1.946
+    },
+    {
+     "w": "ternera",
+     "t0": 1.946,
+     "t1": 2.429
+    },
+    {
+     "w": "con",
+     "t0": 2.429,
+     "t1": 2.607
+    },
+    {
+     "w": "atún.",
+     "t0": 2.607,
+     "t1": 2.893
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S035/voz/s05.wav",
+   "dur": 2.54,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": false,
+    "score": 0.769,
+    "tomas": 4,
+    "oido": "y en piamontes viteltona te suena"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "en",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "piamontés,",
+     "t0": 0.286,
+     "t1": 0.821
+    },
+    {
+     "w": "vitel",
+     "t0": 0.821,
+     "t1": 1.384
+    },
+    {
+     "w": "tonnà.",
+     "t0": 1.384,
+     "t1": 1.946
+    },
+    {
+     "w": "¿Te",
+     "t0": 1.946,
+     "t1": 2.125
+    },
+    {
+     "w": "suena?",
+     "t0": 2.125,
+     "t1": 2.429
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S035/voz/s06.wav",
+   "dur": 2.54,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo trajeron los inmigrantes italianos al rio de la plata"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "trajeron",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "los",
+     "t0": 0.518,
+     "t1": 0.625
+    },
+    {
+     "w": "inmigrantes",
+     "t0": 0.625,
+     "t1": 1.143
+    },
+    {
+     "w": "italianos",
+     "t0": 1.143,
+     "t1": 1.625
+    },
+    {
+     "w": "al",
+     "t0": 1.625,
+     "t1": 1.75
+    },
+    {
+     "w": "Río",
+     "t0": 1.75,
+     "t1": 2.018
+    },
+    {
+     "w": "de",
+     "t0": 2.018,
+     "t1": 2.089
+    },
+    {
+     "w": "la",
+     "t0": 2.089,
+     "t1": 2.179
+    },
+    {
+     "w": "Plata.",
+     "t0": 2.179,
+     "t1": 2.429
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S035/voz/s07.wav",
+   "dur": 3.6,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y aca encajo perfecto un plato frio para fiestas con calor"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "acá",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "encajó",
+     "t0": 0.339,
+     "t1": 0.75
+    },
+    {
+     "w": "perfecto:",
+     "t0": 0.75,
+     "t1": 1.411
+    },
+    {
+     "w": "un",
+     "t0": 1.607,
+     "t1": 1.821
+    },
+    {
+     "w": "plato",
+     "t0": 1.821,
+     "t1": 2.125
+    },
+    {
+     "w": "frío",
+     "t0": 2.125,
+     "t1": 2.482
+    },
+    {
+     "w": "para",
+     "t0": 2.482,
+     "t1": 2.714
+    },
+    {
+     "w": "fiestas",
+     "t0": 2.714,
+     "t1": 3.107
+    },
+    {
+     "w": "con",
+     "t0": 3.107,
+     "t1": 3.25
+    },
+    {
+     "w": "calor.",
+     "t0": 3.25,
+     "t1": 3.482
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S035/voz/s08.wav",
+   "dur": 3.72,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en italia es una entrada mas aca casi solo de fiestas"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "Italia",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "es",
+     "t0": 0.5,
+     "t1": 0.839
+    },
+    {
+     "w": "una",
+     "t0": 0.839,
+     "t1": 0.964
+    },
+    {
+     "w": "entrada",
+     "t0": 0.964,
+     "t1": 1.25
+    },
+    {
+     "w": "más.",
+     "t0": 1.25,
+     "t1": 1.554
+    },
+    {
+     "w": "Acá,",
+     "t0": 1.929,
+     "t1": 2.304
+    },
+    {
+     "w": "casi",
+     "t0": 2.304,
+     "t1": 2.732
+    },
+    {
+     "w": "solo",
+     "t0": 2.732,
+     "t1": 3.036
+    },
+    {
+     "w": "de",
+     "t0": 3.036,
+     "t1": 3.196
+    },
+    {
+     "w": "fiestas.",
+     "t0": 3.196,
+     "t1": 3.607
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S035/voz/s09.wav",
+   "dur": 2.3,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hasta dicen que en su tierra se esta olvidando"
+   },
+   "palabras": [
+    {
+     "w": "Hasta",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "dicen",
+     "t0": 0.286,
+     "t1": 0.607
+    },
+    {
+     "w": "que",
+     "t0": 0.607,
+     "t1": 0.804
+    },
+    {
+     "w": "en",
+     "t0": 0.804,
+     "t1": 0.875
+    },
+    {
+     "w": "su",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "tierra",
+     "t0": 0.982,
+     "t1": 1.286
+    },
+    {
+     "w": "se",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "está",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "olvidando.",
+     "t0": 1.696,
+     "t1": 2.196
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S035/voz/s10.wav",
+   "dur": 3.85,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "ternera fria salsa de atun y la eterna pelea por las alcapadas"
+   },
+   "palabras": [
+    {
+     "w": "Ternera",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "fría,",
+     "t0": 0.411,
+     "t1": 0.804
+    },
+    {
+     "w": "salsa",
+     "t0": 1.071,
+     "t1": 1.357
+    },
+    {
+     "w": "de",
+     "t0": 1.357,
+     "t1": 1.571
+    },
+    {
+     "w": "atún...",
+     "t0": 1.571,
+     "t1": 1.857
+    },
+    {
+     "w": "y",
+     "t0": 1.857,
+     "t1": 2.196
+    },
+    {
+     "w": "la",
+     "t0": 2.196,
+     "t1": 2.304
+    },
+    {
+     "w": "eterna",
+     "t0": 2.304,
+     "t1": 2.571
+    },
+    {
+     "w": "pelea",
+     "t0": 2.571,
+     "t1": 3.0
+    },
+    {
+     "w": "por",
+     "t0": 3.0,
+     "t1": 3.143
+    },
+    {
+     "w": "las",
+     "t0": 3.143,
+     "t1": 3.286
+    },
+    {
+     "w": "alcaparras.",
+     "t0": 3.286,
+     "t1": 3.732
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S035/voz/s11.wav",
+   "dur": 2.12,
+   "voz": "narrador_ar",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un plato italiano que el calor volvio argentino"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "plato",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "italiano",
+     "t0": 0.411,
+     "t1": 0.696
+    },
+    {
+     "w": "que",
+     "t0": 0.696,
+     "t1": 0.982
+    },
+    {
+     "w": "el",
+     "t0": 0.982,
+     "t1": 1.107
+    },
+    {
+     "w": "calor",
+     "t0": 1.107,
+     "t1": 1.25
+    },
+    {
+     "w": "volvió",
+     "t0": 1.25,
+     "t1": 1.536
+    },
+    {
+     "w": "argentino.",
+     "t0": 1.536,
+     "t1": 2.0
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s05"
+ ],
+ "finished": "2026-12-14T12:08:02+0000",
+ "seconds": 788
+}
