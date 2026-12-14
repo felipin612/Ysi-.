@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:56:57-03:00",
+ "actualizado": "2026-12-14T10:02:04-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S035: aplicada",
+   "tarea": "S032-S035 con voces de ElevenLabs (conector)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:56:41-03:00",
+   "ultima_actividad": "2026-12-14T10:02:04-03:00",
    "errores": [],
    "pendientes": []
   },

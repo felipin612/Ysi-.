@@ -6,12 +6,20 @@
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-14T09:14:43-03:00",
- "sha256": "0ebd3332b0351ce1fde3333ca91537a2a68be35be92544bf88af09450c68f77b",
+ "sha256": null,
  "formato": "9:16",
  "tema": "neon",
  "categoria": "C",
  "idea": "I067",
  "titulo": "¿Por qué casi todo cuesta 2,99 y no 3? El truco del primer número",
  "duracion": 38.06,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "historial": [
+  {
+   "t": "2026-12-14T10:02:00-03:00",
+   "cambio": "video reemplazado por la versión con voces de ElevenLabs (P027); asset Buffer 6b1fe88d8aa25b46b6d6b35b",
+   "sha256_anterior": "0ebd3332b0351ce1fde3333ca91537a2a68be35be92544bf88af09450c68f77b"
+  }
+ ],
+ "pedido": "P027"
 }

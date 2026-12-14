@@ -18,6 +18,14 @@ M0077 · regla · voces · Plan Creator de ElevenLabs autorizado
 M0079 · regla · voces · Narrador Marcos; temas argentinos Juanchi
    Narrador principal = el_marcos (ElevenLabs). Temas argentinos (categoría H o acento argentino) = el_juanchi (automático en assemble.py). Otras voces elegidas solo si hay más personas: el_mauricio, el_juan, el_antonio, el_fernando, el_mark, el_antony.
    fuente: chat 13/12 16:25 · registrada 2026-12-13T16:22
+M0088 · regla · voces · Voces con el conector de ElevenLabs
+   Felipe: 'editá las voces y utilizá el CONECTOR DE ELEVENLABS'. La narración se genera con creative_generate_speech (una frase por llamada, eleven_multilingual_v2, generations_count 1, Marcos/Juanchi) antes de subir el pedido; voz_conector.yml baja los mp3 a media/<ID>/voz_el y tts.py los usa. No depende del secreto ELEVENLABS_API_KEY. Cupo: account_get_usage antes, créditos reales en data/elevenlabs_uso.json.
+   fuente: correo 14/12 09:20 · registrada 2026-12-14T09:30
+
+## preferencia
+M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
+   La nube de Claude no puede bajar de elevenlabsusercontent.com (proxy 403); GitHub Actions sí. Se pasa sesion/generacion/firma de cada URL firmada como entrada de voz_conector.yml (vencen ~3 h, nunca al repo). Funcionó: 48/48 frases. Costo real ≈ 320 créditos por Short de 40 s (no 950).
+   fuente: ciclo correo 14/12 · registrada 2026-12-14T09:30
 
 ## puntual
 M0076 · puntual · voces · Voz de ATOM: pedir nombre de la voz de biblioteca

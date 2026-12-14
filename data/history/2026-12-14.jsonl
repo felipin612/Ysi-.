@@ -95,3 +95,4 @@
 {"t": "2026-12-14T09:56:49-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S035 (primer cuadro del video)"]}
 {"t": "2026-12-14T09:56:49-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S035", "50"]}
 {"t": "2026-12-14T09:56:57-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S035: GATE PASS"]}
+{"t": "2026-12-14T10:02:04-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "S032-S035 con voces de ElevenLabs (conector)", "100"]}

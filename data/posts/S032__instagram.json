@@ -6,12 +6,20 @@
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-14T09:14:42-03:00",
- "sha256": "0e3348c0dadcf024f95ca630a64a5c53042ea45b3e4a8ed419613c74bf57809d",
+ "sha256": null,
  "formato": "9:16",
  "tema": "stickman",
  "categoria": "D",
  "idea": "I066",
  "titulo": "¿Por qué la cebolla te hace llorar? La química del gas",
  "duracion": 46.26,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "historial": [
+  {
+   "t": "2026-12-14T10:02:00-03:00",
+   "cambio": "video reemplazado por la versión con voces de ElevenLabs (P027); asset Buffer 6b1fe88b3a229953171ca125",
+   "sha256_anterior": "0e3348c0dadcf024f95ca630a64a5c53042ea45b3e4a8ed419613c74bf57809d"
+  }
+ ],
+ "pedido": "P027"
 }
