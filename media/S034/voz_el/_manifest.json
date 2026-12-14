@@ -1,0 +1,61 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-14",
+ "frases": {
+  "s01": {
+   "text": "Tus dedos se arrugan en el agua. Y no es por mojarse.",
+   "generation_id": "HbGdwF4QDW8qGS4BwEuD"
+  },
+  "s02": {
+   "text": "Durante años se creyó que la piel se hinchaba con agua.",
+   "generation_id": "d4CdGmB9ePiVDW5pPpCN"
+  },
+  "s03": {
+   "text": "Pero con los nervios del dedo dañados, no se arrugan.",
+   "generation_id": "lBgv48Retjkb5cu5TAS1"
+  },
+  "s04": {
+   "text": "Eso se sabe desde los años treinta.",
+   "generation_id": "6oYuVjs9N9B7u27I7Y68"
+  },
+  "s05": {
+   "text": "Las arrugas las ordena tu sistema nervioso, sin que lo decidas.",
+   "generation_id": "srnOfusI6l9K4iHubOJy"
+  },
+  "s06": {
+   "text": "Los vasos bajo la piel se achican, y la piel se pliega.",
+   "generation_id": "9rAdRWCibVWcL46kLXB1"
+  },
+  "s07": {
+   "text": "¿Y para qué haría eso tu cuerpo?",
+   "generation_id": "SldUvqqxJfo51tKuSeoq"
+  },
+  "s08": {
+   "text": "En dos mil trece, un equipo de Newcastle lo puso a prueba.",
+   "generation_id": "K1MIRLnJRI7YFl6gISbR"
+  },
+  "s09": {
+   "text": "Voluntarios con las manos treinta minutos en agua tibia movieron bolitas.",
+   "generation_id": "HFpqkUkiUfhAStLvEVB6"
+  },
+  "s10": {
+   "text": "Con dedos arrugados, fueron un doce por ciento más rápidos con las mojadas.",
+   "generation_id": "ziAMI9dHItaDkPet3HmF"
+  },
+  "s11": {
+   "text": "Con objetos secos, no hubo diferencia.",
+   "generation_id": "TCM2ZWcAgXgb9szrKAu2"
+  },
+  "s12": {
+   "text": "Por eso se cree que son un agarre para lo mojado.",
+   "generation_id": "ylKqJdPTr5vAjY638ptw"
+  },
+  "s13": {
+   "text": "No es el agua: es tu cuerpo preparándose.",
+   "generation_id": "HDzj4sslISUVEo0LZQGT"
+  }
+ }
+}

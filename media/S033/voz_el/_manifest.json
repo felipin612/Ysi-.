@@ -1,0 +1,53 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-14",
+ "frases": {
+  "s01": {
+   "text": "Dos noventa y nueve parece mucho más barato que tres.",
+   "generation_id": "aBCkdwpisjs4v444QWOo"
+  },
+  "s02": {
+   "text": "Tu cerebro te engaña. Y las tiendas lo saben.",
+   "generation_id": "bE4rZuaCvBCkUm7lWgHs"
+  },
+  "s03": {
+   "text": "Leemos los precios de izquierda a derecha.",
+   "generation_id": "yqiTUcJTDWwbqMhxwouA"
+  },
+  "s04": {
+   "text": "Y según dos investigadores, el primer número pesa más que el resto.",
+   "generation_id": "iBSg8rOD9brE7k6zGAxz"
+  },
+  "s05": {
+   "text": "Por eso, a veces, dos noventa y nueve se siente como dos y algo.",
+   "generation_id": "6wSszTL5ld3j5Q1paANR"
+  },
+  "s06": {
+   "text": "Lo probaron Manoj Thomas y Vicki Morwitz en cinco experimentos.",
+   "generation_id": "KhFrv0Xe4XMEoCLm7mfz"
+  },
+  "s07": {
+   "text": "Pero el truco solo funciona si cambia el primer número.",
+   "generation_id": "R77NEEhCXlWosSCLuux1"
+  },
+  "s08": {
+   "text": "Otro estudio probó precios terminados en nueve con ventas reales.",
+   "generation_id": "Y0mfGTfr0NCe3V9na4Co"
+  },
+  "s09": {
+   "text": "En los tres experimentos, el nueve hizo vender más.",
+   "generation_id": "8rFt8AKhTZXTlT7qtdjw"
+  },
+  "s10": {
+   "text": "Funcionó más con productos nuevos, y al parecer menos con carteles de oferta.",
+   "generation_id": "iRsQyYpQU6F3Cg4dTuwL"
+  },
+  "s11": {
+   "text": "La próxima vez que veas un nueve, leé el precio entero.",
+   "generation_id": "kYU5iRgAT1CCZSj6h5jx"
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "pieza": "S035",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.47,
+  "BAK": 4.11,
+  "OVRL": 3.248,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.531,
+   "BAK": 4.182,
+   "OVRL": 3.339,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.8
+  },
+  "limite_30dB": {
+   "SIG": 3.537,
+   "BAK": 4.175,
+   "OVRL": 3.34,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.7
+  },
+  "doble_pasada": {
+   "SIG": 3.543,
+   "BAK": 4.188,
+   "OVRL": 3.352,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.1
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.527,
+   "BAK": 4.196,
+   "OVRL": 3.343,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.531,
+   "BAK": 4.194,
+   "OVRL": 3.345,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.528,
+   "BAK": 4.195,
+   "OVRL": 3.343,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.534,
+  "BAK": 4.195,
+  "OVRL": 3.349,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.9,
+  "despues": -8.7,
+  "reduccion_db": 6.8,
+  "cuadros": 123
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 40.57,
+   "300-1000Hz": 40.34,
+   "1000-3000Hz": 35.37,
+   "3000-6000Hz": 31.3,
+   "6000-10000Hz": 13.83,
+   "10000-16000Hz": 4.1
+  },
+  "despues": {
+   "80-300Hz": 40.15,
+   "300-1000Hz": 39.84,
+   "1000-3000Hz": 34.82,
+   "3000-6000Hz": 30.73,
+   "6000-10000Hz": 12.85,
+   "10000-16000Hz": -0.59
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.98,
+   "10000-16000Hz": -4.69
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.9,
+  "correlacion_con_espectro_de_voz": 0.972
+ },
+ "whisper": {
+  "palabras_antes": 105,
+  "palabras_despues": 107,
+  "diferencia": 0.0377,
+  "antes": "El Viteltone viene de Italia y allá no es de Navidad. ¿Cómo terminó nuestra mesa de fin de año? Nació en el Piamonte en el norte de Italia. En italiano se llama Vitello Tonnato, ternera con atún. Y en Piamonte es Viteltona. ¿Te suena? Lo trajeron los inmigrantes italianos al río de la plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más. Acá casi solo de",
+  "despues": "El Vittel Toné viene de Italia y allá no es de Navidad. ¿Cómo terminó nuestra mesa de fin de año? Nació en el Piamonte, en el norte de Italia. En italiano se llama Vitello Tonato, Ternera con Atún. Y en Piamonte es Vittel Toná. ¿Te suena? Lo trajeron los inmigrantes italianos al Río de la Plata. Y acá encajó perfecto, un plato frío para fiestas con calor. En Italia es una entrada más. Acá casi sol"
+ },
+ "sonoridad": {
+  "original_lufs": -15.3,
+  "original_tp": -1.0,
+  "final_lufs": -15.6,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 11,
+  "deriva_max_ms": 34.2,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 37.7,
+  "duracion_despues": 37.696,
+  "cuadros_antes": 1130,
+  "cuadros_despues": 1130,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 159,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

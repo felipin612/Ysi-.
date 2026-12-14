@@ -1,0 +1,53 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "CzkPDbeaChfMe9viILX7",
+ "creado": "2026-12-14",
+ "frases": {
+  "s01": {
+   "text": "El vitel toné viene de Italia. Y allá no es de Navidad.",
+   "generation_id": "glITudQXmtLvsVooszTO"
+  },
+  "s02": {
+   "text": "¿Cómo terminó en nuestra mesa de fin de año?",
+   "generation_id": "2olBAV5cAtsZ9Ls63QGN"
+  },
+  "s03": {
+   "text": "Nació en el Piamonte, en el norte de Italia.",
+   "generation_id": "glEhCkTYfOjBgNUuxVUx"
+  },
+  "s04": {
+   "text": "En italiano se llama vitello tonnato: ternera con atún.",
+   "generation_id": "nvW03aO9CpV1nnWwT9FW"
+  },
+  "s05": {
+   "text": "Y en piamontés, vitel tonnà. ¿Te suena?",
+   "generation_id": "OdxSji7R2Ye8N4TvE7Ho"
+  },
+  "s06": {
+   "text": "Lo trajeron los inmigrantes italianos al Río de la Plata.",
+   "generation_id": "dFVRDq4OVsg0f2NH3qdK"
+  },
+  "s07": {
+   "text": "Y acá encajó perfecto: un plato frío para fiestas con calor.",
+   "generation_id": "pXm1vC5y4a3NFRNfhMjM"
+  },
+  "s08": {
+   "text": "En Italia es una entrada más. Acá, casi solo de fiestas.",
+   "generation_id": "VoiwZ7EQQhbSi5mMMWzx"
+  },
+  "s09": {
+   "text": "Hasta dicen que en su tierra se está olvidando.",
+   "generation_id": "HAL2oKIKCnL40nQnxCJ2"
+  },
+  "s10": {
+   "text": "Ternera fría, salsa de atún... y la eterna pelea por las alcaparras.",
+   "generation_id": "JPa3oOOeE1P619GjEGe6"
+  },
+  "s11": {
+   "text": "Un plato italiano que el calor volvió argentino.",
+   "generation_id": "88y9WL5Gw7fbrYj5ZyH3"
+  }
+ }
+}

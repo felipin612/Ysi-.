@@ -1,0 +1,37 @@
+name: Voces desde el conector de ElevenLabs
+# Orden de Felipe (correo 14/12/2026 09:20 ART): "utilizá el CONECTOR DE ELEVENLABS".
+# Jarvis genera cada frase con el conector de ElevenLabs (plan Creator) y pasa aquí la parte variable de la URL
+# firmada de cada audio (vence en pocas horas: va como entrada, NUNCA se escribe en el repo). Este workflow las baja
+# a media/<ID>/voz_el/<frase>.mp3; tts.py las usa como toma ElevenLabs si el texto coincide con _manifest.json.
+on:
+  workflow_dispatch:
+    inputs:
+      frases: {description: 'ID/frase=sesion/generacion/firma separados por espacios', required: true}
+      expira: {description: 'Expires de las URLs firmadas', required: true}
+      workspace: {description: 'Workspace del contenido', required: true}
+concurrency: {group: voz-conector, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar frases
+        env: {FRASES: '${{ inputs.frases }}', EXP: '${{ inputs.expira }}', WS: '${{ inputs.workspace }}'}
+        run: |
+          fallas=0
+          for par in $FRASES; do
+            dst="${par%%=*}"; v="${par#*=}"
+            ses="${v%%/*}"; rest="${v#*/}"; gen="${rest%%/*}"; sig="${rest#*/}"
+            pieza="${dst%%/*}"; frase="${dst#*/}"
+            mkdir -p "media/$pieza/voz_el"
+            url="https://elevenlabsusercontent.com/database/workspace/$WS/content_generation/$ses/$gen/content.mp3?Expires=$EXP&KeyName=assets-cdn-key-1&Signature=$sig"
+            ok=0
+            for i in 1 2; do curl -fsSL -o "media/$pieza/voz_el/$frase.mp3" "$url" && ok=1 && break; sleep 3; done
+            if [ $ok = 1 ] && [ "$(stat -c%s "media/$pieza/voz_el/$frase.mp3")" -gt 4000 ]; then echo "OK $dst"; else echo "FALLO $dst"; rm -f "media/$pieza/voz_el/$frase.mp3"; fallas=$((fallas+1)); fi
+          done
+          echo "fallas: $fallas"
+          git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
+          git add media/*/voz_el && git commit -qm "Voces del conector de ElevenLabs ($(date -u +%FT%TZ))" && git pull -q --rebase -X theirs && git push -q
+          [ $fallas = 0 ]

@@ -220,6 +220,26 @@ def alinear(texto, words, corte, tempo):
             for w, t in zip(script, times)]
 
 
+def conector_toma(job, it, destino):
+    """Frase ya generada con el conector de ElevenLabs (orden de Felipe 14/12: "utilizá el CONECTOR DE ELEVENLABS").
+    Está en media/<ID>/voz_el/<frase>.mp3 (la baja voz_conector.yml) y solo se usa si el texto coincide con _manifest.json.
+    No gasta créditos acá: ya se gastaron en el conector (se anotan en data/elevenlabs_uso.json)."""
+    if not hay_conector(job, it):
+        return False
+    mp3 = (ROOT / job["out_dir"]).parent / "voz_el" / f"{it['name']}.mp3"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(mp3), "-ar", "48000", "-ac", "1", str(destino)], check=True)
+    return True
+
+
+def hay_conector(job, it):
+    d = (ROOT / job["out_dir"]).parent / "voz_el"
+    try:
+        man = json.loads((d / "_manifest.json").read_text())
+    except Exception:
+        return False
+    return (d / f"{it['name']}.mp3").exists() and (man.get("frases", {}).get(it["name"]) or {}).get("text") == it["text"]
+
+
 def main(job_path):
     job_file = ROOT / job_path
     job = json.loads(job_file.read_text())
@@ -242,6 +262,8 @@ def main(job_path):
     for idx, it in enumerate(job["items"]):
         c = parcial.get(it["name"])
         if c and c.get("firma") == firma(it) and (out / f"{it['name']}.wav").exists():
+            if hay_conector(job, it) and c["res"].get("motor") != "elevenlabs-conector":
+                continue   # hay toma del conector de ElevenLabs: reemplaza a la frase vieja (Chatterbox) del caché
             res_by_idx[idx] = c["res"]
     if res_by_idx:
         print(f"[tts] reanudación: {len(res_by_idx)}/{len(job['items'])} frases ya hechas en una ejecución anterior", flush=True)
@@ -283,8 +305,15 @@ def main(job_path):
         wav_path = out / f"{it['name']}.wav"
         raw = out / f"{it['name']}.raw.wav"
         tomas = []
+        motor_frase = None
+        # 14/12: primero la toma hecha con el conector de ElevenLabs (si existe y el texto coincide).
+        cand = out / f"{it['name']}.c0.wav"
+        if conector_toma(job, it, cand):
+            ev = evaluar(asr, cand, it["text"]); ev["archivo"] = cand; tomas.append(ev)
+            motor_frase = "elevenlabs-conector"; motores.add("elevenlabs-conector")
+            print(f"{it['name']} toma conector ElevenLabs: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)
         # ElevenLabs (si hay clave y cupo): hasta 2 tomas, porque cada una gasta créditos.
-        for intento in range(2):
+        for intento in (range(2) if not tomas else []):
             cand = out / f"{it['name']}.e{intento}.wav"
             if not elevenlabs_tts(p, it["text"], cand, job.get("formato", "16:9")):
                 break
@@ -292,9 +321,10 @@ def main(job_path):
             print(f"{it['name']} toma ElevenLabs {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)
             if ev["ok"]:
                 break
-        if tomas:
-            motores.add("elevenlabs")
+        if tomas and not motor_frase:
+            motores.add("elevenlabs"); motor_frase = "elevenlabs"
         if not tomas:
+            motor_frase = "chatterbox-multilingual"
             chatterbox()
             import torch, torchaudio
             motores.add("chatterbox-multilingual")
@@ -335,7 +365,7 @@ def main(job_path):
                         f"{trim}{fade}{chain}loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", str(wav_path)], check=True)
         raw.unlink()
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav_path)]).decode().strip())
-        res_by_idx[idx] = {"name": it["name"], "file": str(wav_path.relative_to(ROOT)), "dur": round(dur, 2), "voz": pname,
+        res_by_idx[idx] = {"name": it["name"], "file": str(wav_path.relative_to(ROOT)), "dur": round(dur, 2), "voz": pname, "motor": motor_frase,
                            "verificacion": {"ok": best["ok"], "score": best["score"], "tomas": len(tomas), "oido": best["hyp"]},
                            "palabras": alinear(it["text"], ws, ini, tempo)}
         parcial[it["name"]] = {"firma": firma(it), "res": res_by_idx[idx]}

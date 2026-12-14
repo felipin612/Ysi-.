@@ -1,0 +1,61 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-14",
+ "frases": {
+  "s01": {
+   "text": "Cortar cebolla te hace llorar. Y el culpable es un gas.",
+   "generation_id": "yqxVdHSEdHIPmDCM9BAx"
+  },
+  "s02": {
+   "text": "¿Cómo hace una verdura para hacerte llorar?",
+   "generation_id": "7neYVlppW44HnJNqFcNs"
+  },
+  "s03": {
+   "text": "La cebolla guarda sus químicos en bolsitas separadas, dentro de cada célula.",
+   "generation_id": "BhSR1cyWlQ8MXDqzehjZ"
+  },
+  "s04": {
+   "text": "Al cortarla, el cuchillo rompe esas bolsitas y todo se mezcla.",
+   "generation_id": "BWwBihs4FJBVcfm7Ui1F"
+  },
+  "s05": {
+   "text": "Una enzima, la alinasa, fabrica un primer compuesto.",
+   "generation_id": "sJixThfeknoUW2H7Ryj5"
+  },
+  "s06": {
+   "text": "Y otra enzima lo convierte en un gas que sube a tus ojos.",
+   "generation_id": "TUZ4CVAK2J3EiWD9mCVi"
+  },
+  "s07": {
+   "text": "Esa segunda enzima se descubrió en dos mil dos, en Japón.",
+   "generation_id": "ygVVPYTbtat2lHxvFEFe"
+  },
+  "s08": {
+   "text": "Antes se creía que alcanzaba con una sola. Estaban equivocados.",
+   "generation_id": "CdwM1ARtlzOOVzGUtkIW"
+  },
+  "s09": {
+   "text": "En tus ojos, el gas forma un ácido que activa los nervios.",
+   "generation_id": "aDZcGNKD8kK3j7T4oQQt"
+  },
+  "s10": {
+   "text": "Y el cuerpo responde como sabe: lágrimas.",
+   "generation_id": "vJrFpIHhelIyWazLdHno"
+  },
+  "s11": {
+   "text": "El hallazgo hasta ganó un premio Ig Nobel en dos mil trece.",
+   "generation_id": "whiAd2OsrHOaKXswxfCT"
+  },
+  "s12": {
+   "text": "Lo que puede ayudar: cuchillo bien afilado y cebolla fría.",
+   "generation_id": "LEFRlFwo1cF85KNl5Ol4"
+  },
+  "s13": {
+   "text": "No llorás de emoción: llorás por pura química.",
+   "generation_id": "oECct4bBbqXXRgSS3EHL"
+  }
+ }
+}
