@@ -4,7 +4,7 @@
  "post_id": "6b1d8f96e4127730e177df6e",
  "programado": "2026-12-15T13:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-12T15:17:23-03:00",
  "sha256": "1de62b36b5b1f0f1eae41408f372e8d1b86f89ac48b49d9f8ff360bafa32cd2e",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I058",
  "titulo": "¿Qué es El Niño y por qué este verano te importa?",
  "duracion": 47.14,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-15T15:16:37-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-15T15:16:37-03:00",
+   "publicado_en": "2026-12-15T13:08:45-03:00"
+  }
+ ],
+ "publicado_en": "2026-12-15T13:08:45-03:00"
 }

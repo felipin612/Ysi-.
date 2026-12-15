@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T09:45:12-03:00",
+ "actualizado": "2026-12-15T15:17:04-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,26 +90,26 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "completado",
-   "tarea": "Vigilancia 14/12: S023 publicado (nTbTHZJXodg); S024 rechazado por límite diario → reprogramado 20/12 12:30; L006 hoy 18:00 programado",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-14T15:17:43-03:00",
+   "estado": "con_errores",
+   "tarea": "S026 rechazado (límite diario), reprogramado 22/12 12:30; backlog de Shorts sin YouTube",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-15T15:17:04-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "Vigilancia 14/12: S023 y S024 publicados; S034 programado 19/12 13:00",
+   "tarea": "S036 programado 20/12 13:00; S025/S026 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T15:17:43-03:00",
+   "ultima_actividad": "2026-12-15T15:17:04-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "Vigilancia 14/12: S023 y S024 publicados; S034 programado 19/12 12:30",
+   "tarea": "S036 programado 20/12 12:30; S025/S026 publicados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T15:17:43-03:00",
+   "ultima_actividad": "2026-12-15T15:17:04-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 14/12: Actions sin fallas (P026/P027 listos, voz_conector OK); Buffer 3 canales conectados",
+   "tarea": "Vigilancia 15/12 tarde: Actions OK, canales conectados, alerta YouTube enviada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T15:17:43-03:00",
+   "ultima_actividad": "2026-12-15T15:17:04-03:00",
    "errores": [],
    "pendientes": []
   },

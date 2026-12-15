@@ -23,6 +23,13 @@ M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del dí
    solución: El corto de las 19:30 en días de largo va por Windsor upload_video
    la próxima: Contar los posts de YouTube del día antes de programar
    fuente: CLAUDE.md 09/12 · registrada 2026-12-10T18:54
+M0101 · error · publicacion · YouTube rechaza Shorts con 1 subida en 24 h
+   qué: S026 YouTube 15/12 13:00 por Buffer
+   falló: daily posting limit con solo L006 (18:05 del 14/12) en las 24 h previas
+   causa: Desconocida: el límite real del canal es más bajo que 'máx. 2 en 24 h' (hipótesis: canal sin verificación por teléfono)
+   solución: Reprogramado una vez al 22/12 12:30; alerta a Felipe
+   la próxima: No programar más de 1 Short de YouTube por día además de los largos hasta tener datos; contar también los largos. La subida de Windsor de S025 (14/12) quedó sin hacer: el ciclo de las 19:30 debe ejecutarla o anotarla
+   fuente: ciclo Vigilancia 15/12 tarde · registrada 2026-12-15T15:17
 
 ## metodo
 M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente

@@ -2,7 +2,7 @@
  "id": "S026",
  "plataforma": "youtube",
  "post_id": "6b1d8f84669944ad5febe15b",
- "programado": "2026-12-15T13:00:00-03:00",
+ "programado": "2026-12-22T12:30:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-12T15:17:23-03:00",
@@ -13,5 +13,21 @@
  "idea": "I058",
  "titulo": "¿Qué es El Niño y por qué este verano te importa?",
  "duracion": 47.14,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "error": "15/12 13:00 rechazado por YouTube: daily posting limit (1 sola subida, L006, en las 24 h previas)",
+ "cambios": [
+  {
+   "t": "2026-12-15T15:16:37-03:00",
+   "error": "15/12 13:00 rechazado por YouTube: daily posting limit (1 sola subida, L006, en las 24 h previas)"
+  },
+  {
+   "t": "2026-12-15T15:16:37-03:00",
+   "programado": "2026-12-22T12:30:00-03:00"
+  },
+  {
+   "t": "2026-12-15T15:16:37-03:00",
+   "reprogramaciones": "1"
+  }
+ ],
+ "reprogramaciones": "1"
 }
