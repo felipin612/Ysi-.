@@ -109,14 +109,19 @@ def audio(p):
     return {"lufs_integrado": lufs}
 
 
+_ASR = None
+
+
 def voz(p):
+    global _ASR
     try:
         from faster_whisper import WhisperModel
-    except Exception:
-        return {}
-    m = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = m.transcribe(str(p), language="es", word_timestamps=True)
-    ws = [w for s in segs for w in (s.words or [])]
+        if _ASR is None:
+            _ASR = WhisperModel("small", device="cpu", compute_type="int8")
+        segs, _ = _ASR.transcribe(str(p), language="es", word_timestamps=True)
+        ws = [w for s in segs for w in (s.words or [])]
+    except Exception as e:   # video sin audio u otro problema: no frena el estudio
+        return {"error": str(e)[:120]}
     if len(ws) < 5:
         return {"palabras": len(ws)}
     habla = ws[-1].end - ws[0].start
@@ -151,8 +156,13 @@ def hoja(frames, cortes_, destino, titulo):
 def main(vdir, odir, hdir):
     vdir, odir, hdir = map(pathlib.Path, (vdir, odir, hdir))
     odir.mkdir(parents=True, exist_ok=True); hdir.mkdir(parents=True, exist_ok=True)
-    resumen = []
+    resumen, vistos = [], set()
+    import hashlib
     for p in sorted(vdir.glob("*.mp4")):
+        h = hashlib.md5(p.read_bytes()).hexdigest()
+        if h in vistos or p.stat().st_size < 1_000_000:   # duplicados y clips de muestra muy cortos
+            continue
+        vistos.add(h)
         info = {"id": p.stem, **probe(p)}
         meta = p.with_suffix(".info.json")
         if meta.exists():
