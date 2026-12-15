@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-15T15:17:04-03:00",
+ "actualizado": "2026-12-15T19:56:58-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 15/12: P028 listo (S036–S039, 20–21/12, GATE PASS en el intento 2 tras arreglar el limitador); S034 YT + S035 IG/TikTok programados; ElevenLabs dic: 2.730/124.532 créditos",
+   "tarea": "Informe diario 15/12 enviado (asunto con error: 'DIARIA')",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:45:12-03:00",
+   "ultima_actividad": "2026-12-15T19:56:58-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 14/12 guardadas (data/stats/2026-12-14.json)",
+   "tarea": "Estadísticas 15/12 guardadas (data/stats/2026-12-15.json)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T19:26:43-03:00",
+   "ultima_actividad": "2026-12-15T19:56:57-03:00",
    "errores": [],
    "pendientes": []
   },

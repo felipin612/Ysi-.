@@ -66,3 +66,7 @@
 {"t": "2026-12-15T15:17:04-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S036 programado 20/12 12:30; S025/S026 publicados", "100"]}
 {"t": "2026-12-15T15:17:04-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S036 programado 20/12 13:00; S025/S026 publicados", "100"]}
 {"t": "2026-12-15T15:17:04-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 15/12 tarde: Actions OK, canales conectados, alerta YouTube enviada", "100"]}
+{"t": "2026-12-15T19:24:22-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 15/12 e informe diario (Windsor youtube/tiktok/instagram)", "20"]}
+{"t": "2026-12-15T19:24:22-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 15/12 y correo 20:00", "30"]}
+{"t": "2026-12-15T19:56:58-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 15/12 guardadas (data/stats/2026-12-15.json)", "100"]}
+{"t": "2026-12-15T19:56:58-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 15/12 enviado (asunto con error: 'DIARIA')", "100"]}

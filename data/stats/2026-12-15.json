@@ -1,0 +1,932 @@
+{
+ "fecha": "2026-12-15",
+ "actualizado": "2026-12-15T19:26:43-03:00",
+ "nota_general": "Consultas Windsor.ai lanzadas 15/12 entre 19:24 y 19:30 ART (hora de inicio). Cada plataforma va separada con su propia métrica; no se suman entre sí. Lo que Windsor no devolvió se marca 'sin datos'; no se estima nada. Datos al 15/12 ~19:30 ART: el día 15/12 es parcial en todas las plataformas.",
+ "youtube": {
+  "fuente": "Windsor.ai, youtube, cuenta 133864. Canal diario (consulta 15/12 19:24 ART) y por video (consulta 15/12 19:25 ART).",
+  "limite_datos": "Canal diario disponible hasta el 13/12. 14/12 y 15/12 sin filas (sin datos todavía). CTR no disponible en el conector. Retención: solo % visto medio por video (no hay curva de retención en este informe).",
+  "canal_diario": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 112,
+    "minutos_vistos": 9,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 1085,
+    "minutos_vistos": 212,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 127,
+    "minutos_vistos": 57,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 2618,
+    "minutos_vistos": 444,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 2526,
+    "minutos_vistos": 329,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 1341,
+    "minutos_vistos": 272,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 1
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 2326,
+    "minutos_vistos": 495,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-09",
+    "vistas": 446,
+    "minutos_vistos": 82,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-10",
+    "vistas": 1755,
+    "minutos_vistos": 372,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-11",
+    "vistas": 1512,
+    "minutos_vistos": 643,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 1
+   },
+   {
+    "fecha": "2026-12-12",
+    "vistas": 2871,
+    "minutos_vistos": 791,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-13",
+    "vistas": 2596,
+    "minutos_vistos": 560,
+    "suscriptores_ganados": 5,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": "sin datos todavía"
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": "sin datos todavía"
+   }
+  ],
+  "resumen_canal": {
+   "f_02_13": {
+    "vistas": 19315,
+    "minutos": 4266,
+    "subs_ganados": 23,
+    "subs_perdidos": 2,
+    "neto": 21
+   },
+   "ultimos_7_dias_07_13": {
+    "vistas": 12847,
+    "minutos": 3215,
+    "subs_ganados": 16,
+    "subs_perdidos": 2,
+    "neto": 14
+   }
+  },
+  "por_tipo": {
+   "shorts": {
+    "n": 22,
+    "vistas_total": 19263,
+    "vistas_mediana": 1043.0,
+    "vistas_promedio": 875.6,
+    "minutos": 4155,
+    "retencion_media_pct_simple": 48.7,
+    "retencion_mediana_pct": 44.9,
+    "subs_ganados": 22
+   },
+   "largos_videoOnDemand": {
+    "n": 5,
+    "vistas_total": 63,
+    "vistas_mediana": 4,
+    "vistas_promedio": 12.6,
+    "minutos": 83,
+    "retencion_media_pct_simple": 29.5,
+    "retencion_mediana_pct": 24.8,
+    "subs_ganados": 0
+   }
+  },
+  "mejores_por_vistas": [
+   {
+    "video": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "vistas": 1538
+   },
+   {
+    "video": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico",
+    "vistas": 1398
+   },
+   {
+    "video": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas",
+    "vistas": 1369
+   }
+  ],
+  "mejores_shorts_por_retencion_media": [
+   {
+    "video": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "retencion_pct": 77.12
+   },
+   {
+    "video": "bxC1kr19LKo",
+    "titulo": "El tiburón que podría tener 400 años",
+    "retencion_pct": 77.02
+   }
+  ],
+  "peores_shorts_por_retencion_media": [
+   {
+    "video": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "retencion_pct": 33.67
+   },
+   {
+    "video": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "retencion_pct": 36.25
+   }
+  ],
+  "videos": [
+   {
+    "video": "0A-4RIYacG4",
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "tipo": "videoOnDemand",
+    "vistas": 9,
+    "minutos": 21,
+    "retencion_media_pct": 75.78,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "tipo": "shorts",
+    "vistas": 218,
+    "minutos": 12,
+    "retencion_media_pct": 40.41,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "tipo": "shorts",
+    "vistas": 170,
+    "minutos": 13,
+    "retencion_media_pct": 36.25,
+    "suscriptores_ganados": 1
+   },
+   {
+    "video": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "tipo": "shorts",
+    "vistas": 947,
+    "minutos": 224,
+    "retencion_media_pct": 58.74,
+    "suscriptores_ganados": 3
+   },
+   {
+    "video": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "tipo": "shorts",
+    "vistas": 120,
+    "minutos": 4,
+    "retencion_media_pct": 37.5,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "PrilYCGpiv0",
+    "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
+    "tipo": "videoOnDemand",
+    "vistas": 46,
+    "minutos": 48,
+    "retencion_media_pct": 29.52,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "tipo": "shorts",
+    "vistas": 1019,
+    "minutos": 249,
+    "retencion_media_pct": 77.12,
+    "suscriptores_ganados": 2
+   },
+   {
+    "video": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico",
+    "tipo": "shorts",
+    "vistas": 1398,
+    "minutos": 198,
+    "retencion_media_pct": 42.31,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "tipo": "shorts",
+    "vistas": 352,
+    "minutos": 16,
+    "retencion_media_pct": 40.86,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "tipo": "shorts",
+    "vistas": 1182,
+    "minutos": 151,
+    "retencion_media_pct": 37.81,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "tipo": "shorts",
+    "vistas": 1070,
+    "minutos": 129,
+    "retencion_media_pct": 33.67,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "WZ3_Cw7ztqE",
+    "titulo": "¿Y si dejaras de dormir?",
+    "tipo": "videoOnDemand",
+    "vistas": 3,
+    "minutos": 8,
+    "retencion_media_pct": 24.83,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas",
+    "tipo": "shorts",
+    "vistas": 1369,
+    "minutos": 252,
+    "retencion_media_pct": 49.27,
+    "suscriptores_ganados": 2
+   },
+   {
+    "video": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "tipo": "shorts",
+    "vistas": 1538,
+    "minutos": 292,
+    "retencion_media_pct": 44.04,
+    "suscriptores_ganados": 3
+   },
+   {
+    "video": "DhpYrCVrnnY",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "tipo": "shorts",
+    "vistas": 1110,
+    "minutos": 245,
+    "retencion_media_pct": 55.99,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "Hb84iCpmfjI",
+    "titulo": "¿Y si los aztecas hubieran derrotado a Cortés?",
+    "tipo": "videoOnDemand",
+    "vistas": 4,
+    "minutos": 6,
+    "retencion_media_pct": 14.07,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "vk9ruvMFPb4",
+    "titulo": "El pulpo tiene tres corazones",
+    "tipo": "shorts",
+    "vistas": 276,
+    "minutos": 47,
+    "retencion_media_pct": 44.95,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "v566DruehhU",
+    "titulo": "¿De dónde salió el aguinaldo?",
+    "tipo": "shorts",
+    "vistas": 846,
+    "minutos": 143,
+    "retencion_media_pct": 48.57,
+    "suscriptores_ganados": 1
+   },
+   {
+    "video": "np4HH6G_alo",
+    "titulo": "¿Por qué bostezamos y por qué se contagia?",
+    "tipo": "shorts",
+    "vistas": 1033,
+    "minutos": 270,
+    "retencion_media_pct": 52.59,
+    "suscriptores_ganados": 2
+   },
+   {
+    "video": "9MU4TUptA5c",
+    "titulo": "Cortés no conquistó solo a los aztecas",
+    "tipo": "shorts",
+    "vistas": 9,
+    "minutos": 0,
+    "retencion_media_pct": 44.37,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "bxC1kr19LKo",
+    "titulo": "El tiburón que podría tener 400 años",
+    "tipo": "shorts",
+    "vistas": 1216,
+    "minutos": 574,
+    "retencion_media_pct": 77.02,
+    "suscriptores_ganados": 2
+   },
+   {
+    "video": "kNeqe7ctR50",
+    "titulo": "¿Y si pudieras vivir 500 años?",
+    "tipo": "videoOnDemand",
+    "vistas": 1,
+    "minutos": 0,
+    "retencion_media_pct": 3.08,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "Qp1pZVqwY7c",
+    "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
+    "tipo": "shorts",
+    "vistas": 856,
+    "minutos": 299,
+    "retencion_media_pct": 49.45,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "Q2aBMY0dsRk",
+    "titulo": "¿Por qué los flamencos son rosados?",
+    "tipo": "shorts",
+    "vistas": 1053,
+    "minutos": 209,
+    "retencion_media_pct": 43.92,
+    "suscriptores_ganados": 1
+   },
+   {
+    "video": "4kqi9sg4338",
+    "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
+    "tipo": "shorts",
+    "vistas": 1210,
+    "minutos": 350,
+    "retencion_media_pct": 64.35,
+    "suscriptores_ganados": 0
+   },
+   {
+    "video": "nTbTHZJXodg",
+    "titulo": "¿Por qué los aviones vuelan tan alto?",
+    "tipo": "shorts",
+    "vistas": 1053,
+    "minutos": 198,
+    "retencion_media_pct": 44.81,
+    "suscriptores_ganados": 1
+   },
+   {
+    "video": "Xr8xw6bdAbU",
+    "titulo": "El primer crimen resuelto con huellas fue en Argentina",
+    "tipo": "shorts",
+    "vistas": 1218,
+    "minutos": 280,
+    "retencion_media_pct": 46.42,
+    "suscriptores_ganados": 4
+   }
+  ]
+ },
+ "tiktok_organic": {
+  "fuente": "Windsor.ai, tiktok_organic, cuenta '¿Y SI…?' (consulta 15/12 19:26 ART). Por publicación y seguidores diarios.",
+  "limite_datos": "Alcance por video sin dato en el conector diario. daily_total_followers_count = total de seguidores del día (no es crecimiento). followers_count (neto) = 0 en todo el período.",
+  "publicaciones": {
+   "n": 26,
+   "vistas_total": 9755,
+   "vistas_mediana": 370.0,
+   "vistas_promedio": 375.2,
+   "likes": 490,
+   "comentarios": 6,
+   "compartidos": 10
+  },
+  "seguidores_total_diario": [
+   {
+    "fecha": "2026-12-06",
+    "seguidores_total": 1
+   },
+   {
+    "fecha": "2026-12-07",
+    "seguidores_total": 1
+   },
+   {
+    "fecha": "2026-12-08",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-09",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-10",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-11",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-12",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-13",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-14",
+    "seguidores_total": 2
+   },
+   {
+    "fecha": "2026-12-15",
+    "seguidores_total": 3
+   }
+  ],
+  "videos": [
+   {
+    "fecha": "2026-12-02",
+    "vistas": 357,
+    "likes": 16,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-03",
+    "vistas": 150,
+    "likes": 8,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 118,
+    "likes": 4,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-04",
+    "vistas": 132,
+    "likes": 6,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 418,
+    "likes": 26,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-05",
+    "vistas": 497,
+    "likes": 14,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 506,
+    "likes": 35,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 580,
+    "likes": 32,
+    "comentarios": 3,
+    "compartidos": 4
+   },
+   {
+    "fecha": "2026-12-06",
+    "vistas": 462,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-07",
+    "vistas": 474,
+    "likes": 23,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 330,
+    "likes": 4,
+    "comentarios": 1,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-08",
+    "vistas": 372,
+    "likes": 24,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-09",
+    "vistas": 102,
+    "likes": 10,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-09",
+    "vistas": 102,
+    "likes": 10,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-10",
+    "vistas": 336,
+    "likes": 18,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-10",
+    "vistas": 234,
+    "likes": 12,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-11",
+    "vistas": 365,
+    "likes": 17,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-11",
+    "vistas": 457,
+    "likes": 34,
+    "comentarios": 1,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-12",
+    "vistas": 364,
+    "likes": 18,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-12",
+    "vistas": 368,
+    "likes": 22,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-13",
+    "vistas": 731,
+    "likes": 38,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-13",
+    "vistas": 558,
+    "likes": 20,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": 543,
+    "likes": 32,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": 441,
+    "likes": 21,
+    "comentarios": 1,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": 249,
+    "likes": 7,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": 509,
+    "likes": 28,
+    "comentarios": 0,
+    "compartidos": 0
+   }
+  ]
+ },
+ "instagram": {
+  "fuente": "Windsor.ai, instagram, ysi12337 (consulta 15/12 19:27 ART). Diario de cuenta y medios publicados.",
+  "limite_datos": "15/12 parcial. Seguidores: Windsor no devolvió 'new followers' en la consulta de hoy (sin dato).",
+  "diario": [
+   {
+    "fecha": "2026-12-13",
+    "vistas": 1359,
+    "alcance": 1134,
+    "interacciones": 52
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": 265,
+    "alcance": 234,
+    "interacciones": 8
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": 122,
+    "alcance": 107,
+    "interacciones": 0
+   }
+  ],
+  "reels": {
+   "n": 26,
+   "vistas_mediana": 123.5,
+   "vistas_promedio": 153.9,
+   "vistas_total": 4001
+  },
+  "medios": [
+   {
+    "fecha": "2026-12-02",
+    "tipo": "REELS",
+    "vistas": 117,
+    "alcance": 108,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Un billete de 100 billones (S001)"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "REELS",
+    "vistas": 4,
+    "alcance": 4,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Alemania 1923"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "REELS",
+    "vistas": 26,
+    "alcance": 22,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Ella no puede sentir miedo"
+   },
+   {
+    "fecha": "2026-12-04",
+    "tipo": "REELS",
+    "vistas": 20,
+    "alcance": 19,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Hungría 1946"
+   },
+   {
+    "fecha": "2026-12-04",
+    "tipo": "REELS",
+    "vistas": 18,
+    "alcance": 18,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Hiroshima (Yamaguchi)"
+   },
+   {
+    "fecha": "2026-12-05",
+    "tipo": "REELS",
+    "vistas": 122,
+    "alcance": 110,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "11 días sin dormir"
+   },
+   {
+    "fecha": "2026-12-05",
+    "tipo": "REELS",
+    "vistas": 136,
+    "alcance": 118,
+    "me_gusta": 1,
+    "guardados": 0,
+    "titulo": "La mujer sin miedo sintió pánico"
+   },
+   {
+    "fecha": "2026-12-06",
+    "tipo": "REELS",
+    "vistas": 149,
+    "alcance": 128,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Serpiente 15 veces"
+   },
+   {
+    "fecha": "2026-12-06",
+    "tipo": "REELS",
+    "vistas": 124,
+    "alcance": 116,
+    "me_gusta": 1,
+    "guardados": 0,
+    "titulo": "267 millones de kilos de yerba"
+   },
+   {
+    "fecha": "2026-12-07",
+    "tipo": "REELS",
+    "vistas": 115,
+    "alcance": 107,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Dormir 6 horas"
+   },
+   {
+    "fecha": "2026-12-07",
+    "tipo": "REELS",
+    "vistas": 136,
+    "alcance": 119,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Hiroshima (2)"
+   },
+   {
+    "fecha": "2026-12-08",
+    "tipo": "REELS",
+    "vistas": 134,
+    "alcance": 122,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Delfines medio cerebro"
+   },
+   {
+    "fecha": "2026-12-08",
+    "tipo": "REELS",
+    "vistas": 127,
+    "alcance": 110,
+    "me_gusta": 1,
+    "guardados": 0,
+    "titulo": "Teclado alfabético"
+   },
+   {
+    "fecha": "2026-12-09",
+    "tipo": "REELS",
+    "vistas": 117,
+    "alcance": 110,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Cortés"
+   },
+   {
+    "fecha": "2026-12-09",
+    "tipo": "REELS",
+    "vistas": 120,
+    "alcance": 110,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Pulpo"
+   },
+   {
+    "fecha": "2026-12-10",
+    "tipo": "REELS",
+    "vistas": 135,
+    "alcance": 116,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Bostezo"
+   },
+   {
+    "fecha": "2026-12-10",
+    "tipo": "REELS",
+    "vistas": 122,
+    "alcance": 101,
+    "me_gusta": 4,
+    "guardados": 0,
+    "titulo": "Aguinaldo"
+   },
+   {
+    "fecha": "2026-12-11",
+    "tipo": "REELS",
+    "vistas": 133,
+    "alcance": 118,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Tiburón 400 años"
+   },
+   {
+    "fecha": "2026-12-11",
+    "tipo": "REELS",
+    "vistas": 130,
+    "alcance": 115,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "Marte"
+   },
+   {
+    "fecha": "2026-12-12",
+    "tipo": "REELS",
+    "vistas": 123,
+    "alcance": 102,
+    "me_gusta": 7,
+    "guardados": 0,
+    "titulo": "Gemínidas"
+   },
+   {
+    "fecha": "2026-12-12",
+    "tipo": "REELS",
+    "vistas": 130,
+    "alcance": 115,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Flamencos"
+   },
+   {
+    "fecha": "2026-12-13",
+    "tipo": "REELS",
+    "vistas": 139,
+    "alcance": 119,
+    "me_gusta": 1,
+    "guardados": 0,
+    "titulo": "Aviones"
+   },
+   {
+    "fecha": "2026-12-13",
+    "tipo": "REELS",
+    "vistas": 1261,
+    "alcance": 1031,
+    "me_gusta": 45,
+    "guardados": 1,
+    "titulo": "Huella dactilar Necochea (S022)"
+   },
+   {
+    "fecha": "2026-12-14",
+    "tipo": "REELS",
+    "vistas": 124,
+    "alcance": 111,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Centolla"
+   },
+   {
+    "fecha": "2026-12-14",
+    "tipo": "REELS",
+    "vistas": 123,
+    "alcance": 105,
+    "me_gusta": 2,
+    "guardados": 0,
+    "titulo": "Ushuaia 21/12"
+   },
+   {
+    "fecha": "2026-12-15",
+    "tipo": "REELS",
+    "vistas": 116,
+    "alcance": 103,
+    "me_gusta": 0,
+    "guardados": 0,
+    "titulo": "El Niño"
+   }
+  ]
+ }
+}
