@@ -1,0 +1,132 @@
+{
+ "pieza": "S038",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.446,
+  "BAK": 4.08,
+  "OVRL": 3.222,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.545,
+   "BAK": 4.177,
+   "OVRL": 3.358,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.9
+  },
+  "limite_30dB": {
+   "SIG": 3.54,
+   "BAK": 4.175,
+   "OVRL": 3.353,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.8
+  },
+  "doble_pasada": {
+   "SIG": 3.56,
+   "BAK": 4.187,
+   "OVRL": 3.378,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.3
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.536,
+   "BAK": 4.174,
+   "OVRL": 3.346,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.547,
+   "BAK": 4.187,
+   "OVRL": 3.362,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.541,
+   "BAK": 4.188,
+   "OVRL": 3.357,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.544,
+  "BAK": 4.191,
+  "OVRL": 3.363,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.1,
+  "despues": -9.4,
+  "reduccion_db": 6.3,
+  "cuadros": 69
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.32,
+   "300-1000Hz": 41.92,
+   "1000-3000Hz": 35.09,
+   "3000-6000Hz": 29.56,
+   "6000-10000Hz": 20.52,
+   "10000-16000Hz": 8.0
+  },
+  "despues": {
+   "80-300Hz": 38.84,
+   "300-1000Hz": 41.41,
+   "1000-3000Hz": 34.52,
+   "3000-6000Hz": 29.01,
+   "6000-10000Hz": 20.0,
+   "10000-16000Hz": 6.19
+  },
+  "cambio_db": {
+   "80-300Hz": -0.48,
+   "300-1000Hz": -0.51,
+   "1000-3000Hz": -0.57,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -0.52,
+   "10000-16000Hz": -1.81
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.2,
+  "correlacion_con_espectro_de_voz": 0.978
+ },
+ "whisper": {
+  "palabras_antes": 130,
+  "palabras_despues": 130,
+  "diferencia": 0.0077,
+  "antes": "mañana hay lluvia de estrellas y desde argentina no va a saber ninguna se llaman úrsidas y aparecen cada diciembre cerca de navidad este año su pico es este martes 22 de diciembre y de dónde salen de un cometa son polvo del cometa tátel que vuelve cerca del sol cada 13 años y medio en su mejor momento hasta 10 estrellas fugaces por hora pocas sí pero el problema para nosotros es otro parecen salir",
+  "despues": "Mañana hay lluvia de estrellas, y desde Argentina no va a saber ninguna. Se llaman Úrsidas y aparecen cada diciembre, cerca de Navidad. Este año su pico es este martes 22 de diciembre. Y de dónde salen? De un cometa. Son polvo del cometa Tattel, que vuelve cerca del sol cada 13 años y medio. En su mejor momento hasta 10 estrellas fugaces por hora. Pocas, sí, pero el problema para nosotros es otro."
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.7,
+  "final_lufs": -15.0,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 38.762,
+  "duracion_despues": 38.762,
+  "cuadros_antes": 1162,
+  "cuadros_despues": 1162,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 159,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

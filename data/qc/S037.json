@@ -1,0 +1,83 @@
+[
+ {
+  "id": "S037",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/S037.mp4",
+  "sha256": "dbcfb433190c2f432a880114025c7d63aa479997d3fb95e441988b884e9a535f",
+  "fecha": "2026-12-15T08:23:16-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "44.2s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.1 LUFS, pico -1.7 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.45s, 10 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 4.35s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/S037/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 57 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 44.20s vs escenas 44.03s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "dbcfb433190c2f43"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "remisiones al largo sin largo_relacionado: []"
+   },
+   {
+    "regla": "R13",
+    "ok": true,
+    "detalle": "idea única, 2–3 palabras, protagonista, variedad y vista en celular OK"
+   }
+  ],
+  "duracion": 44.2,
+  "lufs": -15.1
+ }
+]

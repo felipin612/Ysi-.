@@ -27,7 +27,98 @@
    "escenario": "campo",
    "fondo3d": "campo",
    "narracion": "¿Esperar una hora después de comer para meterte al agua? Es un *mito*.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿Esperar",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "una",
+     "t0": 0.375,
+     "t1": 0.464
+    },
+    {
+     "w": "hora",
+     "t0": 0.464,
+     "t1": 0.643
+    },
+    {
+     "w": "después",
+     "t0": 0.643,
+     "t1": 0.875
+    },
+    {
+     "w": "de",
+     "t0": 0.875,
+     "t1": 1.089
+    },
+    {
+     "w": "comer",
+     "t0": 1.089,
+     "t1": 1.357
+    },
+    {
+     "w": "para",
+     "t0": 1.357,
+     "t1": 1.589
+    },
+    {
+     "w": "meterte",
+     "t0": 1.589,
+     "t1": 1.946
+    },
+    {
+     "w": "al",
+     "t0": 1.946,
+     "t1": 2.071
+    },
+    {
+     "w": "agua?",
+     "t0": 2.071,
+     "t1": 2.286
+    },
+    {
+     "w": "Es",
+     "t0": 2.286,
+     "t1": 2.589
+    },
+    {
+     "w": "un",
+     "t0": 2.589,
+     "t1": 2.714
+    },
+    {
+     "w": "mito.",
+     "t0": 2.714,
+     "t1": 2.982
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esperar una hora despues de comer para meterte al agua es un mito"
+   },
+   "audio": "media/S036/voz/s01.wav",
+   "dur": 3.6,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 62,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 85,
+     "tipo": "golpe",
+     "w": "mito"
+    }
+   ],
+   "fondo3d_src": "3d/S036/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -38,7 +129,82 @@
    ],
    "escenario": "campo",
    "narracion": "La idea era que la sangre se iba al *estómago*.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "idea",
+     "t0": 0.125,
+     "t1": 0.321
+    },
+    {
+     "w": "era",
+     "t0": 0.321,
+     "t1": 0.607
+    },
+    {
+     "w": "que",
+     "t0": 0.607,
+     "t1": 0.732
+    },
+    {
+     "w": "la",
+     "t0": 0.732,
+     "t1": 0.839
+    },
+    {
+     "w": "sangre",
+     "t0": 0.839,
+     "t1": 1.036
+    },
+    {
+     "w": "se",
+     "t0": 1.036,
+     "t1": 1.196
+    },
+    {
+     "w": "iba",
+     "t0": 1.196,
+     "t1": 1.339
+    },
+    {
+     "w": "al",
+     "t0": 1.339,
+     "t1": 1.464
+    },
+    {
+     "w": "estómago.",
+     "t0": 1.464,
+     "t1": 1.804
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la idea era que la sangre se iba al estomago"
+   },
+   "audio": "media/S036/voz/s02.wav",
+   "dur": 2.5,
+   "stickers": [
+    {
+     "n": "corazon",
+     "en": "sangre",
+     "a": 26
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 48,
+     "tipo": "golpe",
+     "w": "estómago"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -51,7 +217,84 @@
    "escenario": "laboratorio",
    "fuente": "UT Austin (2019)",
    "narracion": "Sin sangre en brazos y piernas, vendría un *calambre* y te hundirías.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "sangre",
+     "t0": 0.179,
+     "t1": 0.482
+    },
+    {
+     "w": "en",
+     "t0": 0.625,
+     "t1": 0.643
+    },
+    {
+     "w": "brazos",
+     "t0": 0.643,
+     "t1": 0.875
+    },
+    {
+     "w": "y",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "piernas,",
+     "t0": 0.982,
+     "t1": 1.357
+    },
+    {
+     "w": "vendría",
+     "t0": 1.607,
+     "t1": 2.018
+    },
+    {
+     "w": "un",
+     "t0": 2.018,
+     "t1": 2.107
+    },
+    {
+     "w": "calambre",
+     "t0": 2.107,
+     "t1": 2.446
+    },
+    {
+     "w": "y",
+     "t0": 2.446,
+     "t1": 2.696
+    },
+    {
+     "w": "te",
+     "t0": 2.696,
+     "t1": 2.804
+    },
+    {
+     "w": "hundirías.",
+     "t0": 2.804,
+     "t1": 3.196
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sin sangre en brazos y piernas vendria un calambre y te hundirias"
+   },
+   "audio": "media/S036/voz/s03.wav",
+   "dur": 3.82,
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "golpe",
+     "w": "calambre"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -62,12 +305,95 @@
    "stickers": [
     {
      "n": "pergamino",
-     "en": "manual"
+     "en": "manual",
+     "a": 43
     }
    ],
    "fuente": "CBS8 / Dignity Health",
    "narracion": "Uno de los primeros registros es un *manual* scout de mil novecientos ocho.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Uno",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "de",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "los",
+     "t0": 0.268,
+     "t1": 0.375
+    },
+    {
+     "w": "primeros",
+     "t0": 0.375,
+     "t1": 0.714
+    },
+    {
+     "w": "registros",
+     "t0": 0.714,
+     "t1": 1.143
+    },
+    {
+     "w": "es",
+     "t0": 1.143,
+     "t1": 1.304
+    },
+    {
+     "w": "un",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "manual",
+     "t0": 1.411,
+     "t1": 1.679
+    },
+    {
+     "w": "scout",
+     "t0": 1.679,
+     "t1": 2.036
+    },
+    {
+     "w": "de",
+     "t0": 2.036,
+     "t1": 2.268
+    },
+    {
+     "w": "mil",
+     "t0": 2.268,
+     "t1": 2.595
+    },
+    {
+     "w": "novecientos",
+     "t0": 2.595,
+     "t1": 2.923
+    },
+    {
+     "w": "ocho.",
+     "t0": 2.923,
+     "t1": 3.25
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "uno de los primeros registros es un manual scout de mil novecientos ocho"
+   },
+   "audio": "media/S036/voz/s04.wav",
+   "dur": 3.86,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "manual"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -83,7 +409,83 @@
    "personaje": false,
    "fuente": "Girl Scouts (1918), vía CBS8",
    "narracion": "Otro manual, de mil novecientos dieciocho, pedía esperar hora y *media*.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Otro",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "manual,",
+     "t0": 0.25,
+     "t1": 0.554
+    },
+    {
+     "w": "de",
+     "t0": 0.732,
+     "t1": 0.786
+    },
+    {
+     "w": "mil",
+     "t0": 0.786,
+     "t1": 1.161
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.161,
+     "t1": 1.536
+    },
+    {
+     "w": "dieciocho,",
+     "t0": 1.536,
+     "t1": 1.911
+    },
+    {
+     "w": "pedía",
+     "t0": 2.179,
+     "t1": 2.446
+    },
+    {
+     "w": "esperar",
+     "t0": 2.482,
+     "t1": 2.75
+    },
+    {
+     "w": "hora",
+     "t0": 2.75,
+     "t1": 3.071
+    },
+    {
+     "w": "y",
+     "t0": 3.071,
+     "t1": 3.179
+    },
+    {
+     "w": "media.",
+     "t0": 3.179,
+     "t1": 3.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "otro manual de mil novecientos dieciocho pedia a esperar hora y media"
+   },
+   "audio": "media/S036/voz/s05.wav",
+   "dur": 3.94,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 86,
+     "tipo": "golpe",
+     "w": "hora"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -93,7 +495,49 @@
    ],
    "escenario": "campo",
    "narracion": "Pero, ¿alguien lo había *comprobado*?",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Pero,",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "¿alguien",
+     "t0": 0.214,
+     "t1": 0.946
+    },
+    {
+     "w": "lo",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "había",
+     "t0": 1.036,
+     "t1": 1.214
+    },
+    {
+     "w": "comprobado?",
+     "t0": 1.214,
+     "t1": 1.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero alguien lo habia comprobado"
+   },
+   "audio": "media/S036/voz/s06.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "comprobado"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -104,7 +548,92 @@
    "escenario": "interior",
    "fuente": "Cruz Roja Americana, vía CBS8",
    "narracion": "En dos mil once, la Cruz Roja revisó *cincuenta* años de estudios.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "dos",
+     "t0": 0.143,
+     "t1": 0.31
+    },
+    {
+     "w": "mil",
+     "t0": 0.31,
+     "t1": 0.476
+    },
+    {
+     "w": "once,",
+     "t0": 0.476,
+     "t1": 0.643
+    },
+    {
+     "w": "la",
+     "t0": 0.911,
+     "t1": 1.0
+    },
+    {
+     "w": "Cruz",
+     "t0": 1.0,
+     "t1": 1.125
+    },
+    {
+     "w": "Roja",
+     "t0": 1.125,
+     "t1": 1.411
+    },
+    {
+     "w": "revisó",
+     "t0": 1.411,
+     "t1": 1.732
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.732,
+     "t1": 2.0
+    },
+    {
+     "w": "años",
+     "t0": 2.0,
+     "t1": 2.321
+    },
+    {
+     "w": "de",
+     "t0": 2.321,
+     "t1": 2.482
+    },
+    {
+     "w": "estudios.",
+     "t0": 2.482,
+     "t1": 2.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil once la cruz roja reviso cincuenta anos de estudios"
+   },
+   "audio": "media/S036/voz/s07.wav",
+   "dur": 3.46,
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "estudios",
+     "a": 75
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "cincuenta"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -115,7 +644,68 @@
     "check"
    ],
    "narracion": "Resultado: *ningún* caso de ahogamiento por haber comido antes.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Resultado:",
+     "t0": 0,
+     "t1": 0.536
+    },
+    {
+     "w": "ningún",
+     "t0": 0.786,
+     "t1": 1.018
+    },
+    {
+     "w": "caso",
+     "t0": 1.018,
+     "t1": 1.339
+    },
+    {
+     "w": "de",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "ahogamiento",
+     "t0": 1.5,
+     "t1": 1.929
+    },
+    {
+     "w": "por",
+     "t0": 1.929,
+     "t1": 2.179
+    },
+    {
+     "w": "haber",
+     "t0": 2.179,
+     "t1": 2.304
+    },
+    {
+     "w": "comido",
+     "t0": 2.304,
+     "t1": 2.625
+    },
+    {
+     "w": "antes.",
+     "t0": 2.625,
+     "t1": 2.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resultado ningun caso de ahogamiento por haber comido antes"
+   },
+   "audio": "media/S036/voz/s08.wav",
+   "dur": 3.45,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -127,7 +717,97 @@
    "escenario": "campo",
    "fuente": "Cruz Roja Americana (2021)",
    "narracion": "Nadar dentro de la hora de comer *no* aumenta el riesgo de ahogarse.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Nadar",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "dentro",
+     "t0": 0.304,
+     "t1": 0.482
+    },
+    {
+     "w": "de",
+     "t0": 0.482,
+     "t1": 0.679
+    },
+    {
+     "w": "la",
+     "t0": 0.679,
+     "t1": 0.75
+    },
+    {
+     "w": "hora",
+     "t0": 0.75,
+     "t1": 0.893
+    },
+    {
+     "w": "de",
+     "t0": 0.893,
+     "t1": 1.0
+    },
+    {
+     "w": "comer",
+     "t0": 1.0,
+     "t1": 1.304
+    },
+    {
+     "w": "no",
+     "t0": 1.304,
+     "t1": 1.661
+    },
+    {
+     "w": "aumenta",
+     "t0": 1.661,
+     "t1": 2.089
+    },
+    {
+     "w": "el",
+     "t0": 2.089,
+     "t1": 2.179
+    },
+    {
+     "w": "riesgo",
+     "t0": 2.179,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.554
+    },
+    {
+     "w": "ahogarse.",
+     "t0": 2.554,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadar dentro de la hora de comer no aumenta el riesgo de ahogarse"
+   },
+   "audio": "media/S036/voz/s09.wav",
+   "dur": 3.46,
+   "stickers": [
+    {
+     "n": "reloj",
+     "en": "hora",
+     "a": 23
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -138,13 +818,192 @@
    "escenario": "campo",
    "fuente": "UAMS, vía CBS8",
    "narracion": "Si nadás fuerte con la panza llena, como mucho, algo de *molestia*.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "nadás",
+     "t0": 0.143,
+     "t1": 0.393
+    },
+    {
+     "w": "fuerte",
+     "t0": 0.393,
+     "t1": 0.625
+    },
+    {
+     "w": "con",
+     "t0": 0.625,
+     "t1": 0.804
+    },
+    {
+     "w": "la",
+     "t0": 0.804,
+     "t1": 0.911
+    },
+    {
+     "w": "panza",
+     "t0": 0.911,
+     "t1": 1.179
+    },
+    {
+     "w": "llena,",
+     "t0": 1.179,
+     "t1": 1.5
+    },
+    {
+     "w": "como",
+     "t0": 1.607,
+     "t1": 1.714
+    },
+    {
+     "w": "mucho,",
+     "t0": 1.714,
+     "t1": 1.964
+    },
+    {
+     "w": "algo",
+     "t0": 2.214,
+     "t1": 2.339
+    },
+    {
+     "w": "de",
+     "t0": 2.339,
+     "t1": 2.446
+    },
+    {
+     "w": "molestia.",
+     "t0": 2.446,
+     "t1": 2.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "si nada es fuerte con la panza llena como mucho algo de molestia"
+   },
+   "audio": "media/S036/voz/s10.wav",
+   "dur": 3.44,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 77,
+     "tipo": "golpe",
+     "w": "molestia"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "*Mito* derribado",
    "narracion": "Así que la próxima vez que te digan que esperes una hora: es un *mito*.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "que",
+     "t0": 0.196,
+     "t1": 0.357
+    },
+    {
+     "w": "la",
+     "t0": 0.357,
+     "t1": 0.482
+    },
+    {
+     "w": "próxima",
+     "t0": 0.482,
+     "t1": 0.732
+    },
+    {
+     "w": "vez",
+     "t0": 0.732,
+     "t1": 0.982
+    },
+    {
+     "w": "que",
+     "t0": 0.982,
+     "t1": 1.107
+    },
+    {
+     "w": "te",
+     "t0": 1.107,
+     "t1": 1.214
+    },
+    {
+     "w": "digan",
+     "t0": 1.214,
+     "t1": 1.482
+    },
+    {
+     "w": "que",
+     "t0": 1.482,
+     "t1": 1.589
+    },
+    {
+     "w": "esperes",
+     "t0": 1.589,
+     "t1": 1.911
+    },
+    {
+     "w": "una",
+     "t0": 1.911,
+     "t1": 2.018
+    },
+    {
+     "w": "hora:",
+     "t0": 2.018,
+     "t1": 2.214
+    },
+    {
+     "w": "es",
+     "t0": 2.214,
+     "t1": 2.589
+    },
+    {
+     "w": "un",
+     "t0": 2.589,
+     "t1": 2.732
+    },
+    {
+     "w": "mito.",
+     "t0": 2.732,
+     "t1": 2.964
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que la proxima vez que te digan que esperes una hora es un mito"
+   },
+   "audio": "media/S036/voz/s11.wav",
+   "dur": 3.57,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 86,
+     "tipo": "golpe",
+     "w": "mito"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 37.6,
+ "musica": "musica/pad_ambar.wav"
 }

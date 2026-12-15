@@ -1,0 +1,132 @@
+{
+ "pieza": "S037",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.329,
+  "BAK": 4.017,
+  "OVRL": 3.087,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.44,
+   "BAK": 4.119,
+   "OVRL": 3.224,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.6
+  },
+  "limite_30dB": {
+   "SIG": 3.442,
+   "BAK": 4.116,
+   "OVRL": 3.225,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.452,
+   "BAK": 4.132,
+   "OVRL": 3.24,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.1
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.416,
+   "BAK": 4.133,
+   "OVRL": 3.208,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.2
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.421,
+   "BAK": 4.123,
+   "OVRL": 3.208,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.5
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.421,
+   "BAK": 4.124,
+   "OVRL": 3.207,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.6
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.416,
+  "BAK": 4.127,
+  "OVRL": 3.204,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.6,
+  "despues": -9.1,
+  "reduccion_db": 7.5,
+  "cuadros": 128
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.56,
+   "300-1000Hz": 41.87,
+   "1000-3000Hz": 36.17,
+   "3000-6000Hz": 31.11,
+   "6000-10000Hz": 13.88,
+   "10000-16000Hz": 5.42
+  },
+  "despues": {
+   "80-300Hz": 39.18,
+   "300-1000Hz": 41.42,
+   "1000-3000Hz": 35.65,
+   "3000-6000Hz": 30.62,
+   "6000-10000Hz": 12.87,
+   "10000-16000Hz": 2.06
+  },
+  "cambio_db": {
+   "80-300Hz": -0.38,
+   "300-1000Hz": -0.45,
+   "1000-3000Hz": -0.52,
+   "3000-6000Hz": -0.49,
+   "6000-10000Hz": -1.01,
+   "10000-16000Hz": -3.36
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.8,
+  "correlacion_con_espectro_de_voz": 0.982
+ },
+ "whisper": {
+  "palabras_antes": 144,
+  "palabras_despues": 144,
+  "diferencia": 0.0208,
+  "antes": "El truco, el juego de cartas donde mentir está permitido. Se juega con la baraja española de 40 cartas, sin ochos ni nueves. La carta más fuerte no es un rey, es el ancho de espada. Le siguen el ancho de basto y los 7 de espada y de oro. Lo raro, le puedes hacer señas a tu compañero. Y vale, levantar las cejas, por ejemplo, avisa que tenés el ancho de espada, guiñar un ojo, el ancho de basto, mord",
+  "despues": "El truco, el juego de cartas donde mentir está permitido. Se juega con la baraja española de 40 cartas, sin ochos ni nueves. La carta más fuerte no es un rey, es el ancho de espada. Le siguen el ancho de basto y los 7 de espada y de oro. Lo raro, le puedes hacer señas a tu compañero. Y vale, levantar las cejas, por ejemplo, avisa que tenés el ancho de espada. Guiñar un ojo, el ancho de basto, mord"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.2,
+  "final_lufs": -15.0,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 44.3,
+  "duracion_despues": 44.202,
+  "cuadros_antes": 1325,
+  "cuadros_despues": 1325,
+  "aac_kbps_antes": 102,
+  "aac_kbps_despues": 159,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

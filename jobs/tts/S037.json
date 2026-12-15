@@ -76,5 +76,925 @@
    "exaggeration": 0.6
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S037/voz/s01.wav",
+   "dur": 2.95,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el truco el juego de cartas donde mentir esta permitido"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "truco:",
+     "t0": 0.161,
+     "t1": 0.518
+    },
+    {
+     "w": "el",
+     "t0": 0.875,
+     "t1": 0.964
+    },
+    {
+     "w": "juego",
+     "t0": 0.964,
+     "t1": 1.143
+    },
+    {
+     "w": "de",
+     "t0": 1.143,
+     "t1": 1.286
+    },
+    {
+     "w": "cartas",
+     "t0": 1.286,
+     "t1": 1.643
+    },
+    {
+     "w": "donde",
+     "t0": 1.643,
+     "t1": 1.75
+    },
+    {
+     "w": "mentir",
+     "t0": 1.75,
+     "t1": 2.179
+    },
+    {
+     "w": "está",
+     "t0": 2.179,
+     "t1": 2.339
+    },
+    {
+     "w": "permitido.",
+     "t0": 2.339,
+     "t1": 2.839
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S037/voz/s02.wav",
+   "dur": 3.85,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se juega con la baraja espanola de cuarenta cartas sin ochos ni nueves"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "juega",
+     "t0": 0.143,
+     "t1": 0.464
+    },
+    {
+     "w": "con",
+     "t0": 0.464,
+     "t1": 0.589
+    },
+    {
+     "w": "la",
+     "t0": 0.589,
+     "t1": 0.696
+    },
+    {
+     "w": "baraja",
+     "t0": 0.696,
+     "t1": 0.929
+    },
+    {
+     "w": "española",
+     "t0": 0.929,
+     "t1": 1.393
+    },
+    {
+     "w": "de",
+     "t0": 1.393,
+     "t1": 1.518
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.518,
+     "t1": 1.804
+    },
+    {
+     "w": "cartas,",
+     "t0": 1.804,
+     "t1": 2.464
+    },
+    {
+     "w": "sin",
+     "t0": 2.661,
+     "t1": 2.786
+    },
+    {
+     "w": "ochos",
+     "t0": 2.786,
+     "t1": 3.196
+    },
+    {
+     "w": "ni",
+     "t0": 3.196,
+     "t1": 3.357
+    },
+    {
+     "w": "nueves.",
+     "t0": 3.357,
+     "t1": 3.732
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S037/voz/s03.wav",
+   "dur": 2.71,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la carta mas fuerte no es un rey es el ancho de espada"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "carta",
+     "t0": 0.107,
+     "t1": 0.268
+    },
+    {
+     "w": "más",
+     "t0": 0.268,
+     "t1": 0.446
+    },
+    {
+     "w": "fuerte",
+     "t0": 0.446,
+     "t1": 0.696
+    },
+    {
+     "w": "no",
+     "t0": 0.696,
+     "t1": 0.911
+    },
+    {
+     "w": "es",
+     "t0": 0.911,
+     "t1": 1.054
+    },
+    {
+     "w": "un",
+     "t0": 1.054,
+     "t1": 1.161
+    },
+    {
+     "w": "rey:",
+     "t0": 1.161,
+     "t1": 1.643
+    },
+    {
+     "w": "es",
+     "t0": 1.661,
+     "t1": 1.821
+    },
+    {
+     "w": "el",
+     "t0": 1.821,
+     "t1": 1.929
+    },
+    {
+     "w": "ancho",
+     "t0": 1.929,
+     "t1": 2.179
+    },
+    {
+     "w": "de",
+     "t0": 2.179,
+     "t1": 2.286
+    },
+    {
+     "w": "espada.",
+     "t0": 2.286,
+     "t1": 2.589
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S037/voz/s04.wav",
+   "dur": 2.68,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "le siguen el ancho de basto y los siete de espada y de oro"
+   },
+   "palabras": [
+    {
+     "w": "Le",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "siguen",
+     "t0": 0.143,
+     "t1": 0.446
+    },
+    {
+     "w": "el",
+     "t0": 0.446,
+     "t1": 0.554
+    },
+    {
+     "w": "ancho",
+     "t0": 0.554,
+     "t1": 0.786
+    },
+    {
+     "w": "de",
+     "t0": 0.786,
+     "t1": 0.857
+    },
+    {
+     "w": "basto",
+     "t0": 0.857,
+     "t1": 1.179
+    },
+    {
+     "w": "y",
+     "t0": 1.179,
+     "t1": 1.232
+    },
+    {
+     "w": "los",
+     "t0": 1.232,
+     "t1": 1.339
+    },
+    {
+     "w": "sietes",
+     "t0": 1.339,
+     "t1": 1.536
+    },
+    {
+     "w": "de",
+     "t0": 1.536,
+     "t1": 1.732
+    },
+    {
+     "w": "espada",
+     "t0": 1.732,
+     "t1": 2.107
+    },
+    {
+     "w": "y",
+     "t0": 2.107,
+     "t1": 2.339
+    },
+    {
+     "w": "de",
+     "t0": 2.339,
+     "t1": 2.429
+    },
+    {
+     "w": "oro.",
+     "t0": 2.429,
+     "t1": 2.571
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S037/voz/s05.wav",
+   "dur": 3.02,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "lo raro le puedes hacer senas a tu companero y vale"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "raro:",
+     "t0": 0.125,
+     "t1": 0.411
+    },
+    {
+     "w": "le",
+     "t0": 0.821,
+     "t1": 0.982
+    },
+    {
+     "w": "podés",
+     "t0": 0.982,
+     "t1": 1.143
+    },
+    {
+     "w": "hacer",
+     "t0": 1.143,
+     "t1": 1.321
+    },
+    {
+     "w": "señas",
+     "t0": 1.321,
+     "t1": 1.643
+    },
+    {
+     "w": "a",
+     "t0": 1.643,
+     "t1": 1.714
+    },
+    {
+     "w": "tu",
+     "t0": 1.714,
+     "t1": 1.768
+    },
+    {
+     "w": "compañero.",
+     "t0": 1.768,
+     "t1": 2.607
+    },
+    {
+     "w": "Y",
+     "t0": 2.607,
+     "t1": 2.768
+    },
+    {
+     "w": "vale.",
+     "t0": 2.768,
+     "t1": 2.911
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S037/voz/s06.wav",
+   "dur": 2.91,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "levantar las cejas por ejemplo avisa que tenes el ancho de espada"
+   },
+   "palabras": [
+    {
+     "w": "Levantar",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "las",
+     "t0": 0.339,
+     "t1": 0.429
+    },
+    {
+     "w": "cejas,",
+     "t0": 0.429,
+     "t1": 0.661
+    },
+    {
+     "w": "por",
+     "t0": 0.768,
+     "t1": 0.804
+    },
+    {
+     "w": "ejemplo,",
+     "t0": 0.804,
+     "t1": 1.036
+    },
+    {
+     "w": "avisa",
+     "t0": 1.446,
+     "t1": 1.821
+    },
+    {
+     "w": "que",
+     "t0": 1.821,
+     "t1": 1.929
+    },
+    {
+     "w": "tenés",
+     "t0": 1.929,
+     "t1": 2.179
+    },
+    {
+     "w": "el",
+     "t0": 2.179,
+     "t1": 2.268
+    },
+    {
+     "w": "ancho",
+     "t0": 2.268,
+     "t1": 2.429
+    },
+    {
+     "w": "de",
+     "t0": 2.429,
+     "t1": 2.5
+    },
+    {
+     "w": "espada.",
+     "t0": 2.5,
+     "t1": 2.804
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S037/voz/s07.wav",
+   "dur": 3.48,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "guinar un ojo el ancho de basto morders el labio un tres"
+   },
+   "palabras": [
+    {
+     "w": "Guiñar",
+     "t0": 0,
+     "t1": 0.321
+    },
+    {
+     "w": "un",
+     "t0": 0.321,
+     "t1": 0.411
+    },
+    {
+     "w": "ojo,",
+     "t0": 0.411,
+     "t1": 0.714
+    },
+    {
+     "w": "el",
+     "t0": 0.875,
+     "t1": 0.964
+    },
+    {
+     "w": "ancho",
+     "t0": 0.964,
+     "t1": 1.25
+    },
+    {
+     "w": "de",
+     "t0": 1.25,
+     "t1": 1.357
+    },
+    {
+     "w": "basto.",
+     "t0": 1.357,
+     "t1": 1.768
+    },
+    {
+     "w": "Morderse",
+     "t0": 1.768,
+     "t1": 2.393
+    },
+    {
+     "w": "el",
+     "t0": 2.393,
+     "t1": 2.518
+    },
+    {
+     "w": "labio,",
+     "t0": 2.518,
+     "t1": 2.875
+    },
+    {
+     "w": "un",
+     "t0": 3.054,
+     "t1": 3.161
+    },
+    {
+     "w": "tres.",
+     "t0": 3.161,
+     "t1": 3.357
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S037/voz/s08.wav",
+   "dur": 3.31,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y si el rival te esta mirando hace senas falsas para enganarlo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "si",
+     "t0": 0.125,
+     "t1": 0.25
+    },
+    {
+     "w": "el",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "rival",
+     "t0": 0.357,
+     "t1": 0.536
+    },
+    {
+     "w": "te",
+     "t0": 0.536,
+     "t1": 0.679
+    },
+    {
+     "w": "está",
+     "t0": 0.679,
+     "t1": 0.804
+    },
+    {
+     "w": "mirando,",
+     "t0": 0.804,
+     "t1": 1.232
+    },
+    {
+     "w": "hacés",
+     "t0": 1.232,
+     "t1": 1.946
+    },
+    {
+     "w": "señas",
+     "t0": 1.946,
+     "t1": 2.339
+    },
+    {
+     "w": "falsas",
+     "t0": 2.339,
+     "t1": 2.625
+    },
+    {
+     "w": "para",
+     "t0": 2.625,
+     "t1": 2.75
+    },
+    {
+     "w": "engañarlo.",
+     "t0": 2.75,
+     "t1": 3.196
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S037/voz/s09.wav",
+   "dur": 3.74,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "el mejor envio es treinta y tres siete y seis del mismo palo"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "mejor",
+     "t0": 0.143,
+     "t1": 0.357
+    },
+    {
+     "w": "envido",
+     "t0": 0.357,
+     "t1": 0.643
+    },
+    {
+     "w": "es",
+     "t0": 0.643,
+     "t1": 0.75
+    },
+    {
+     "w": "treinta",
+     "t0": 0.75,
+     "t1": 0.899
+    },
+    {
+     "w": "y",
+     "t0": 0.899,
+     "t1": 1.048
+    },
+    {
+     "w": "tres:",
+     "t0": 1.048,
+     "t1": 1.196
+    },
+    {
+     "w": "siete",
+     "t0": 1.554,
+     "t1": 1.946
+    },
+    {
+     "w": "y",
+     "t0": 1.946,
+     "t1": 2.125
+    },
+    {
+     "w": "seis",
+     "t0": 2.125,
+     "t1": 2.446
+    },
+    {
+     "w": "del",
+     "t0": 2.446,
+     "t1": 2.946
+    },
+    {
+     "w": "mismo",
+     "t0": 2.946,
+     "t1": 3.25
+    },
+    {
+     "w": "palo.",
+     "t0": 3.25,
+     "t1": 3.625
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S037/voz/s10.wav",
+   "dur": 2.88,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "pero lo puedes cantar con cartas malas el farol es parte del juego"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "lo",
+     "t0": 0.196,
+     "t1": 0.286
+    },
+    {
+     "w": "podés",
+     "t0": 0.286,
+     "t1": 0.464
+    },
+    {
+     "w": "cantar",
+     "t0": 0.464,
+     "t1": 0.804
+    },
+    {
+     "w": "con",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "cartas",
+     "t0": 0.893,
+     "t1": 1.232
+    },
+    {
+     "w": "malas:",
+     "t0": 1.232,
+     "t1": 1.571
+    },
+    {
+     "w": "el",
+     "t0": 1.75,
+     "t1": 1.857
+    },
+    {
+     "w": "farol",
+     "t0": 1.857,
+     "t1": 2.107
+    },
+    {
+     "w": "es",
+     "t0": 2.107,
+     "t1": 2.214
+    },
+    {
+     "w": "parte",
+     "t0": 2.214,
+     "t1": 2.375
+    },
+    {
+     "w": "del",
+     "t0": 2.375,
+     "t1": 2.571
+    },
+    {
+     "w": "juego.",
+     "t0": 2.571,
+     "t1": 2.768
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S037/voz/s11.wav",
+   "dur": 2.45,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se juega a treinta quince malas y quince buenas"
+   },
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "juega",
+     "t0": 0.143,
+     "t1": 0.375
+    },
+    {
+     "w": "a",
+     "t0": 0.375,
+     "t1": 0.429
+    },
+    {
+     "w": "treinta:",
+     "t0": 0.429,
+     "t1": 0.679
+    },
+    {
+     "w": "quince",
+     "t0": 0.929,
+     "t1": 1.304
+    },
+    {
+     "w": "malas",
+     "t0": 1.304,
+     "t1": 1.714
+    },
+    {
+     "w": "y",
+     "t0": 1.714,
+     "t1": 1.911
+    },
+    {
+     "w": "quince",
+     "t0": 1.911,
+     "t1": 2.125
+    },
+    {
+     "w": "buenas.",
+     "t0": 2.125,
+     "t1": 2.339
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S037/voz/s12.wav",
+   "dur": 3.31,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en el truco no gana el de mejores cartas gana el que mejor miente"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "el",
+     "t0": 0.143,
+     "t1": 0.232
+    },
+    {
+     "w": "truco",
+     "t0": 0.232,
+     "t1": 0.464
+    },
+    {
+     "w": "no",
+     "t0": 0.464,
+     "t1": 0.571
+    },
+    {
+     "w": "gana",
+     "t0": 0.571,
+     "t1": 0.768
+    },
+    {
+     "w": "el",
+     "t0": 0.768,
+     "t1": 0.821
+    },
+    {
+     "w": "de",
+     "t0": 0.821,
+     "t1": 0.893
+    },
+    {
+     "w": "mejores",
+     "t0": 0.893,
+     "t1": 1.071
+    },
+    {
+     "w": "cartas:",
+     "t0": 1.071,
+     "t1": 1.589
+    },
+    {
+     "w": "gana",
+     "t0": 1.786,
+     "t1": 2.339
+    },
+    {
+     "w": "el",
+     "t0": 2.339,
+     "t1": 2.464
+    },
+    {
+     "w": "que",
+     "t0": 2.464,
+     "t1": 2.571
+    },
+    {
+     "w": "mejor",
+     "t0": 2.571,
+     "t1": 2.839
+    },
+    {
+     "w": "miente.",
+     "t0": 2.839,
+     "t1": 3.196
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-15T11:19:01+0000",
+ "seconds": 18
 }

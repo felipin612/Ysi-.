@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:11:16-03:00",
+ "actualizado": "2026-12-15T08:27:57-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S035: 1 escenas 3D con Blender (3s)",
+   "tarea": "S038: 1 escenas 3D con Blender (4s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:53:47-03:00",
+   "ultima_actividad": "2026-12-15T08:24:36-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "S036–S039 con el conector de ElevenLabs (48 frases, 1437 créditos)",
+   "tarea": "Limpieza de audio S038: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:08:52-03:00",
+   "ultima_actividad": "2026-12-15T08:27:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S035",
+   "tarea": "Render S038",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:55:26-03:00",
+   "ultima_actividad": "2026-12-15T08:26:42-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S035 (primer cuadro del video)",
+   "tarea": "Portada S038 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:56:48-03:00",
+   "ultima_actividad": "2026-12-15T08:27:50-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,10 +130,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "S035: GATE PASS",
+   "estado": "con_errores",
+   "tarea": "S038: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T09:56:57-03:00",
+   "ultima_actividad": "2026-12-15T08:27:57-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
@@ -162,6 +162,10 @@
     {
      "t": "2026-12-11T16:50:49-03:00",
      "error": "L008 no pasó el control (ver data/qc/L008.json)"
+    },
+    {
+     "t": "2026-12-15T08:27:57-03:00",
+     "error": "S038 no pasó el control (ver data/qc/S038.json)"
     }
    ],
    "pendientes": []

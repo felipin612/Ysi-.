@@ -26,7 +26,98 @@
    "escenario": "espacio",
    "fondo3d": "planeta",
    "narracion": "Mañana hay lluvia de *estrellas*. Y desde Argentina no vas a ver ninguna.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Mañana",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "hay",
+     "t0": 0.357,
+     "t1": 0.536
+    },
+    {
+     "w": "lluvia",
+     "t0": 0.536,
+     "t1": 0.821
+    },
+    {
+     "w": "de",
+     "t0": 0.821,
+     "t1": 0.893
+    },
+    {
+     "w": "estrellas.",
+     "t0": 0.893,
+     "t1": 1.393
+    },
+    {
+     "w": "Y",
+     "t0": 1.607,
+     "t1": 1.982
+    },
+    {
+     "w": "desde",
+     "t0": 1.982,
+     "t1": 2.107
+    },
+    {
+     "w": "Argentina",
+     "t0": 2.107,
+     "t1": 2.429
+    },
+    {
+     "w": "no",
+     "t0": 2.429,
+     "t1": 2.732
+    },
+    {
+     "w": "vas",
+     "t0": 2.732,
+     "t1": 2.875
+    },
+    {
+     "w": "a",
+     "t0": 2.875,
+     "t1": 2.982
+    },
+    {
+     "w": "ver",
+     "t0": 2.982,
+     "t1": 3.089
+    },
+    {
+     "w": "ninguna.",
+     "t0": 3.089,
+     "t1": 3.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "manana hay lluvia de estrellas y desde argentina no vas a ver ninguna"
+   },
+   "audio": "media/S038/voz/s01.wav",
+   "dur": 3.93,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 63,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 86,
+     "tipo": "golpe",
+     "w": "vas"
+    }
+   ],
+   "fondo3d_src": "3d/S038/s01.mp4"
   },
   {
    "tipo": "titulo",
@@ -38,7 +129,73 @@
    "escenario": "espacio",
    "fuente": "Star Walk · IGN",
    "narracion": "Se llaman *Úrsidas*, y aparecen cada diciembre, cerca de Navidad.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "llaman",
+     "t0": 0.143,
+     "t1": 0.429
+    },
+    {
+     "w": "Úrsidas,",
+     "t0": 0.429,
+     "t1": 1.054
+    },
+    {
+     "w": "y",
+     "t0": 1.054,
+     "t1": 1.393
+    },
+    {
+     "w": "aparecen",
+     "t0": 1.393,
+     "t1": 1.75
+    },
+    {
+     "w": "cada",
+     "t0": 1.75,
+     "t1": 1.893
+    },
+    {
+     "w": "diciembre,",
+     "t0": 1.893,
+     "t1": 2.304
+    },
+    {
+     "w": "cerca",
+     "t0": 2.304,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.679
+    },
+    {
+     "w": "Navidad.",
+     "t0": 2.679,
+     "t1": 2.964
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se llaman ursidas y aparecen cada diciembre cerca de navidad"
+   },
+   "audio": "media/S038/voz/s02.wav",
+   "dur": 3.57,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -50,7 +207,74 @@
    "escenario": "espacio",
    "fuente": "IMO · AMS (vía Star Walk y EarthSky)",
    "narracion": "Este año, su pico es este martes *veintidós* de diciembre.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Este",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "año,",
+     "t0": 0.196,
+     "t1": 0.429
+    },
+    {
+     "w": "su",
+     "t0": 0.429,
+     "t1": 0.714
+    },
+    {
+     "w": "pico",
+     "t0": 0.714,
+     "t1": 0.982
+    },
+    {
+     "w": "es",
+     "t0": 0.982,
+     "t1": 1.071
+    },
+    {
+     "w": "este",
+     "t0": 1.071,
+     "t1": 1.25
+    },
+    {
+     "w": "martes",
+     "t0": 1.25,
+     "t1": 1.571
+    },
+    {
+     "w": "veintidós",
+     "t0": 1.571,
+     "t1": 1.893
+    },
+    {
+     "w": "de",
+     "t0": 1.893,
+     "t1": 2.071
+    },
+    {
+     "w": "diciembre.",
+     "t0": 2.071,
+     "t1": 2.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "este ano su pico es este martes veintidos de diciembre"
+   },
+   "audio": "media/S038/voz/s03.wav",
+   "dur": 3.02,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "veintidós"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -61,7 +285,59 @@
    ],
    "escenario": "espacio",
    "narracion": "¿Y de dónde salen? De un *cometa*.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "de",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "dónde",
+     "t0": 0.286,
+     "t1": 0.411
+    },
+    {
+     "w": "salen?",
+     "t0": 0.411,
+     "t1": 0.875
+    },
+    {
+     "w": "De",
+     "t0": 0.875,
+     "t1": 1.429
+    },
+    {
+     "w": "un",
+     "t0": 1.429,
+     "t1": 1.554
+    },
+    {
+     "w": "cometa.",
+     "t0": 1.554,
+     "t1": 1.875
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y de donde salen de un cometa"
+   },
+   "audio": "media/S038/voz/s04.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "cometa"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -77,7 +353,110 @@
    "escenario": "espacio",
    "fuente": "Star Walk · EarthSky",
    "narracion": "Son polvo del cometa *Tuttle*, que vuelve cerca del Sol cada trece años y medio.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Son",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "polvo",
+     "t0": 0.179,
+     "t1": 0.518
+    },
+    {
+     "w": "del",
+     "t0": 0.518,
+     "t1": 0.643
+    },
+    {
+     "w": "cometa",
+     "t0": 0.643,
+     "t1": 0.982
+    },
+    {
+     "w": "Tuttle,",
+     "t0": 0.982,
+     "t1": 1.5
+    },
+    {
+     "w": "que",
+     "t0": 1.5,
+     "t1": 1.696
+    },
+    {
+     "w": "vuelve",
+     "t0": 1.696,
+     "t1": 1.929
+    },
+    {
+     "w": "cerca",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "del",
+     "t0": 2.107,
+     "t1": 2.339
+    },
+    {
+     "w": "Sol",
+     "t0": 2.339,
+     "t1": 2.554
+    },
+    {
+     "w": "cada",
+     "t0": 2.554,
+     "t1": 2.804
+    },
+    {
+     "w": "trece",
+     "t0": 2.804,
+     "t1": 3.107
+    },
+    {
+     "w": "años",
+     "t0": 3.107,
+     "t1": 3.357
+    },
+    {
+     "w": "y",
+     "t0": 3.357,
+     "t1": 3.482
+    },
+    {
+     "w": "medio.",
+     "t0": 3.482,
+     "t1": 3.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "son polvo del cometa tattel que vuelve cerca del sol cada trece anos y medio"
+   },
+   "audio": "media/S038/voz/s05.wav",
+   "dur": 4.26,
+   "stickers": [
+    {
+     "n": "sol",
+     "en": "Sol",
+     "a": 71
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 108,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -89,7 +468,82 @@
     "estrella"
    ],
    "narracion": "En su mejor momento, hasta *diez* estrellas fugaces por hora.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "su",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "mejor",
+     "t0": 0.25,
+     "t1": 0.482
+    },
+    {
+     "w": "momento,",
+     "t0": 0.482,
+     "t1": 0.804
+    },
+    {
+     "w": "hasta",
+     "t0": 0.804,
+     "t1": 1.054
+    },
+    {
+     "w": "diez",
+     "t0": 1.054,
+     "t1": 1.25
+    },
+    {
+     "w": "estrellas",
+     "t0": 1.25,
+     "t1": 1.661
+    },
+    {
+     "w": "fugaces",
+     "t0": 1.661,
+     "t1": 2.018
+    },
+    {
+     "w": "por",
+     "t0": 2.018,
+     "t1": 2.232
+    },
+    {
+     "w": "hora.",
+     "t0": 2.232,
+     "t1": 2.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en su mejor momento hasta diez estrellas fugaces por hora"
+   },
+   "audio": "media/S038/voz/s06.wav",
+   "dur": 2.99,
+   "stickers": [
+    {
+     "n": "telescopio",
+     "en": "estrellas",
+     "a": 39
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 36,
+     "tipo": "golpe",
+     "w": "diez"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -99,7 +553,73 @@
    ],
    "escenario": "espacio",
    "narracion": "Pocas, sí. Pero el problema para nosotros es *otro*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Pocas,",
+     "t0": 0,
+     "t1": 0.464
+    },
+    {
+     "w": "sí.",
+     "t0": 0.536,
+     "t1": 0.714
+    },
+    {
+     "w": "Pero",
+     "t0": 1.161,
+     "t1": 1.304
+    },
+    {
+     "w": "el",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "problema",
+     "t0": 1.411,
+     "t1": 1.679
+    },
+    {
+     "w": "para",
+     "t0": 1.679,
+     "t1": 1.857
+    },
+    {
+     "w": "nosotros",
+     "t0": 1.857,
+     "t1": 2.107
+    },
+    {
+     "w": "es",
+     "t0": 2.107,
+     "t1": 2.304
+    },
+    {
+     "w": "otro.",
+     "t0": 2.304,
+     "t1": 2.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pocas si pero el problema para nosotros es otro"
+   },
+   "audio": "media/S038/voz/s07.wav",
+   "dur": 3.09,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 73,
+     "tipo": "golpe",
+     "w": "otro"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -108,13 +628,86 @@
    "stickers": [
     {
      "n": "telescopio",
-     "en": "norte"
+     "en": "norte",
+     "a": 55
     }
    ],
    "escenario": "espacio",
    "fuente": "EarthSky · IGN",
    "narracion": "Parecen salir de la Osa *Menor*, muy al norte del cielo.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Parecen",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "salir",
+     "t0": 0.357,
+     "t1": 0.625
+    },
+    {
+     "w": "de",
+     "t0": 0.625,
+     "t1": 0.768
+    },
+    {
+     "w": "la",
+     "t0": 0.768,
+     "t1": 0.875
+    },
+    {
+     "w": "Osa",
+     "t0": 0.875,
+     "t1": 1.107
+    },
+    {
+     "w": "Menor,",
+     "t0": 1.107,
+     "t1": 1.321
+    },
+    {
+     "w": "muy",
+     "t0": 1.518,
+     "t1": 1.679
+    },
+    {
+     "w": "al",
+     "t0": 1.679,
+     "t1": 1.786
+    },
+    {
+     "w": "norte",
+     "t0": 1.786,
+     "t1": 1.964
+    },
+    {
+     "w": "del",
+     "t0": 1.964,
+     "t1": 2.143
+    },
+    {
+     "w": "cielo.",
+     "t0": 2.143,
+     "t1": 2.304
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "parecen salir de la osa menor muy al norte del cielo"
+   },
+   "audio": "media/S038/voz/s08.wav",
+   "dur": 2.91,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "Menor"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -127,7 +720,97 @@
    "escenario": "espacio",
    "fuente": "Star Walk",
    "narracion": "Al sur de los catorce grados sur, ese punto *nunca* sale del horizonte.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "sur",
+     "t0": 0.143,
+     "t1": 0.304
+    },
+    {
+     "w": "de",
+     "t0": 0.304,
+     "t1": 0.411
+    },
+    {
+     "w": "los",
+     "t0": 0.411,
+     "t1": 0.518
+    },
+    {
+     "w": "catorce",
+     "t0": 0.518,
+     "t1": 0.821
+    },
+    {
+     "w": "grados",
+     "t0": 0.821,
+     "t1": 1.214
+    },
+    {
+     "w": "sur,",
+     "t0": 1.214,
+     "t1": 1.393
+    },
+    {
+     "w": "ese",
+     "t0": 1.714,
+     "t1": 1.982
+    },
+    {
+     "w": "punto",
+     "t0": 1.982,
+     "t1": 2.214
+    },
+    {
+     "w": "nunca",
+     "t0": 2.214,
+     "t1": 2.446
+    },
+    {
+     "w": "sale",
+     "t0": 2.446,
+     "t1": 2.732
+    },
+    {
+     "w": "del",
+     "t0": 2.732,
+     "t1": 2.875
+    },
+    {
+     "w": "horizonte.",
+     "t0": 2.875,
+     "t1": 3.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al sur de los catorce grados sur ese punto nunca sale del horizonte"
+   },
+   "audio": "media/S038/voz/s09.wav",
+   "dur": 3.87,
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "grados",
+     "a": 26
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "nunca"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -137,7 +820,77 @@
    ],
    "escenario": "campo",
    "narracion": "Y toda Argentina está más al *sur* que eso.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "toda",
+     "t0": 0.125,
+     "t1": 0.25
+    },
+    {
+     "w": "Argentina",
+     "t0": 0.25,
+     "t1": 0.625
+    },
+    {
+     "w": "está",
+     "t0": 0.625,
+     "t1": 0.911
+    },
+    {
+     "w": "más",
+     "t0": 0.911,
+     "t1": 1.054
+    },
+    {
+     "w": "al",
+     "t0": 1.054,
+     "t1": 1.214
+    },
+    {
+     "w": "sur",
+     "t0": 1.214,
+     "t1": 1.339
+    },
+    {
+     "w": "que",
+     "t0": 1.339,
+     "t1": 1.5
+    },
+    {
+     "w": "eso.",
+     "t0": 1.5,
+     "t1": 1.661
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y toda argentina esta mas al sur que eso"
+   },
+   "audio": "media/S038/voz/s10.wav",
+   "dur": 2.5,
+   "stickers": [
+    {
+     "n": "bandera_arg",
+     "en": "Argentina",
+     "a": 9
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "sur"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -152,13 +905,159 @@
    "personaje": false,
    "fuente": "EarthSky · IGN",
    "narracion": "Y ni en el norte será fácil: la Luna va a estar casi *llena*.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ni",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "en",
+     "t0": 0.214,
+     "t1": 0.321
+    },
+    {
+     "w": "el",
+     "t0": 0.321,
+     "t1": 0.411
+    },
+    {
+     "w": "norte",
+     "t0": 0.411,
+     "t1": 0.589
+    },
+    {
+     "w": "será",
+     "t0": 0.589,
+     "t1": 0.786
+    },
+    {
+     "w": "fácil:",
+     "t0": 0.786,
+     "t1": 1.107
+    },
+    {
+     "w": "la",
+     "t0": 1.339,
+     "t1": 1.411
+    },
+    {
+     "w": "Luna",
+     "t0": 1.411,
+     "t1": 1.589
+    },
+    {
+     "w": "va",
+     "t0": 1.589,
+     "t1": 1.696
+    },
+    {
+     "w": "a",
+     "t0": 1.696,
+     "t1": 1.75
+    },
+    {
+     "w": "estar",
+     "t0": 1.75,
+     "t1": 1.875
+    },
+    {
+     "w": "casi",
+     "t0": 1.875,
+     "t1": 2.089
+    },
+    {
+     "w": "llena.",
+     "t0": 2.089,
+     "t1": 2.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ni en el norte sera facil la luna va a estar casi llena"
+   },
+   "audio": "media/S038/voz/s11.wav",
+   "dur": 3.01,
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "golpe",
+     "w": "llena"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Solo para el *norte*",
    "narracion": "Mañana llueven estrellas. Pero solo para el *norte*.",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Mañana",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "llueven",
+     "t0": 0.357,
+     "t1": 0.661
+    },
+    {
+     "w": "estrellas.",
+     "t0": 0.661,
+     "t1": 1.143
+    },
+    {
+     "w": "Pero",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "solo",
+     "t0": 1.714,
+     "t1": 1.875
+    },
+    {
+     "w": "para",
+     "t0": 1.875,
+     "t1": 2.071
+    },
+    {
+     "w": "el",
+     "t0": 2.071,
+     "t1": 2.179
+    },
+    {
+     "w": "norte.",
+     "t0": 2.179,
+     "t1": 2.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.824,
+    "tomas": 1,
+    "oido": "manana llueve en estrellas pero solo para el norte"
+   },
+   "audio": "media/S038/voz/s12.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 69,
+     "tipo": "golpe",
+     "w": "norte"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 38.65,
+ "musica": "musica/pad_ambar.wav"
 }

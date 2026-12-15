@@ -1,0 +1,132 @@
+{
+ "pieza": "S036",
+ "variante_elegida": "doble_pasada",
+ "dnsmos_antes": {
+  "SIG": 3.437,
+  "BAK": 4.077,
+  "OVRL": 3.192,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.493,
+   "BAK": 4.156,
+   "OVRL": 3.29,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.3
+  },
+  "limite_30dB": {
+   "SIG": 3.495,
+   "BAK": 4.158,
+   "OVRL": 3.293,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.3
+  },
+  "doble_pasada": {
+   "SIG": 3.51,
+   "BAK": 4.172,
+   "OVRL": 3.311,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.8
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.491,
+   "BAK": 4.152,
+   "OVRL": 3.286,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.494,
+   "BAK": 4.163,
+   "OVRL": 3.295,
+   "tramos": 4,
+   "soplido_reduccion_db": 9.3
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.495,
+   "BAK": 4.167,
+   "OVRL": 3.298,
+   "tramos": 4,
+   "soplido_reduccion_db": 10.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.509,
+  "BAK": 4.168,
+  "OVRL": 3.31,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.1,
+  "despues": -9.0,
+  "reduccion_db": 3.9,
+  "cuadros": 54
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.9,
+   "300-1000Hz": 41.73,
+   "1000-3000Hz": 35.09,
+   "3000-6000Hz": 29.66,
+   "6000-10000Hz": 18.95,
+   "10000-16000Hz": 6.71
+  },
+  "despues": {
+   "80-300Hz": 38.49,
+   "300-1000Hz": 41.26,
+   "1000-3000Hz": 34.59,
+   "3000-6000Hz": 29.19,
+   "6000-10000Hz": 18.55,
+   "10000-16000Hz": 5.95
+  },
+  "cambio_db": {
+   "80-300Hz": -0.41,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.5,
+   "3000-6000Hz": -0.47,
+   "6000-10000Hz": -0.4,
+   "10000-16000Hz": -0.76
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.6,
+  "correlacion_con_espectro_de_voz": 0.984
+ },
+ "whisper": {
+  "palabras_antes": 120,
+  "palabras_despues": 120,
+  "diferencia": 0.0,
+  "antes": "Esperar una hora después de comer para meterte al agua es un mito. La idea era que la sangre se iba al estómago. Sin sangre, en brazos y piernas. Vendría un calambre y te hundirías. Uno de los primeros registros es un manual Scout de 1908. Otro manual, de 1918, pedía a esperar hora y media. Pero ¿alguien lo había comprobado? En 2011, la Cruz Roja revisó 50 años de estudios. Resultado, ningún caso ",
+  "despues": "Esperar una hora después de comer para meterte al agua es un mito. La idea era que la sangre se iba al estómago. Sin sangre, en brazos y piernas. Vendría un calambre y te hundirías. Uno de los primeros registros es un manual Scout de 1908. Otro manual, de 1918, pedía a esperar hora y media. Pero ¿alguien lo había comprobado? En 2011, la Cruz Roja revisó 50 años de estudios. Resultado, ningún caso "
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.7,
+  "final_lufs": -15.1,
+  "final_tp": -1.8
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 11,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 10,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 37.738,
+  "duracion_despues": 37.738,
+  "cuadros_antes": 1131,
+  "cuadros_despues": 1131,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 166,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

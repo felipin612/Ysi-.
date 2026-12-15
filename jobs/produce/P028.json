@@ -6,9 +6,35 @@
   "S038",
   "S039"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-15T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del 20/12 y 21/12 (serie datos curiosos, sin remisión al largo, R15), primeros con estilo 'cine' (orden 14/12 21:16: subtítulos que se arman palabra por palabra, temas por escena rayosx/archivo, tema ocaso en la rotación): S036 nadar después de comer (I073, cat. A, ocaso, 20/12 12:30; Cruz Roja Americana, CBS8, UT Austin), S037 truco (I042, cat. H, stickman, voz Juanchi, 20/12 19:30; Pagat, El Cronista, La Nación), S038 Úrsidas (I061, cat. D, noche, 21/12 12:30; EarthSky, Star Walk, IGN), S039 hipo (I070, cat. A, flat, 21/12 19:30; MSD Manuals, MedlinePlus, Guinness, Smithsonian). Voces generadas con el conector de ElevenLabs (48 frases, 1.437 créditos; Marcos y Juanchi) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49525756752, 48/48 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS."
+ "nota": "Cortos del 20/12 y 21/12 (serie datos curiosos, sin remisión al largo, R15), primeros con estilo 'cine' (orden 14/12 21:16: subtítulos que se arman palabra por palabra, temas por escena rayosx/archivo, tema ocaso en la rotación): S036 nadar después de comer (I073, cat. A, ocaso, 20/12 12:30; Cruz Roja Americana, CBS8, UT Austin), S037 truco (I042, cat. H, stickman, voz Juanchi, 20/12 19:30; Pagat, El Cronista, La Nación), S038 Úrsidas (I061, cat. D, noche, 21/12 12:30; EarthSky, Star Walk, IGN), S039 hipo (I070, cat. A, flat, 21/12 19:30; MSD Manuals, MedlinePlus, Guinness, Smithsonian). Voces generadas con el conector de ElevenLabs (48 frases, 1.437 créditos; Marcos y Juanchi) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49525756752, 48/48 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS.",
+ "inicio": "2026-12-15T08:12:42-03:00",
+ "resultados": {
+  "S036": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S036.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S036_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S036/S036.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S036/S036_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S036/S036_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S036/S036_mini_movil.jpg",
+   "duracion": 37.6,
+   "formato": "9:16",
+   "segundos": 359
+  },
+  "S037": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S037.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S037_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S037/S037.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S037/S037_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S037/S037_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S037/S037_mini_movil.jpg",
+   "duracion": 44.11,
+   "formato": "9:16",
+   "segundos": 285
+  }
+ },
+ "error": "RuntimeError: GATE FAIL S038"
 }

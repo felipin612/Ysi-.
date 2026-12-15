@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S037",
+  "fecha": "2026-12-15T08:23:09-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S037_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S037_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.26,
+   "bordes": 0.09,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "argentina",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'En el truco las señas y el engaño son parte de las reglas'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Mentir *vale*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'TRUCO' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['mentir', 'vale']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'ojo'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'argentina', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.260 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.090 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]
