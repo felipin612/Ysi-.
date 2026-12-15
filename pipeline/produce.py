@@ -199,7 +199,7 @@ def fondos_3d(pieza, sbp):
         rel = f"3d/{pieza}/{s.get('id', f's{i:02d}')}.mp4"
         out = ROOT / "render/public" / rel
         try:
-            r = run(os.environ.get("BLENDER_PY", sys.executable), "pipeline/blender3d.py", preset, s.get("tema3d") or {"neon": "noche"}.get(sb.get("tema", "flat"), sb.get("tema", "flat")), fmt,
+            r = run(os.environ.get("BLENDER_PY", sys.executable), "pipeline/blender3d.py", preset, s.get("tema3d") or {"neon": "noche", "rayosx": "noche", "ocaso": "noche", "archivo": "stickman"}.get(sb.get("tema", "flat"), sb.get("tema", "flat")), fmt,
                     f"{dur + 0.5:.2f}", str(out), f"--semilla={i + 1}", check=False).returncode
         except OSError:
             r = 1

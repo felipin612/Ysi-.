@@ -2,8 +2,16 @@
 
 # Memoria · diseno
 
+## regla
+M0094 · regla · diseno · Estilo cine (estudio de @proyecto_atom cuadro por cuadro)
+   Felipe autorizó tomar el estilo de ATOM. Todo storyboard nuevo: estilo_visual cine, tema rayosx en escenas 'por dentro', archivo en historia, ocaso en rotación, un protagonista por escena. No se copian personajes, escenas, guiones, voz ni cierre de ATOM (regla 7). Detalle r014.
+   fuente: correo 14/12 21:16 · registrada 2026-12-14T21:50
+
 ## preferencia
 M0070 · preferencia · diseno · Estilo de referencia @proyecto_atom (adaptado, sin copiar)
    Tema neon para cifras/dinero, Shorts de preguntas cotidianas ¿Por qué...? 30-60 s, gancho en el primer segundo, stickman + 3D con cámara. Detalle r013.
    fuente: correo 13/12 14:45 · registrada 2026-12-13T15:37
+M0095 · preferencia · diseno · Método: estudiar videos de referencia sin guardarlos
+   estudio_estilo.yml baja videos al runner (yt-dlp o mp4 de la web), mide cortes/cámara/color/subtítulos/voz y guarda solo números; hojas de cuadros en release BORRADOR (los artefactos de Actions no se pueden bajar desde la nube: proxy). Instagram/TikTok/YouTube bloquean; la web de ATOM tiene 12 reels de ejemplo. Borrar borradores con estudio_limpiar.yml.
+   fuente: ciclo correo 15/12 · registrada 2026-12-14T21:50
 

@@ -33,9 +33,19 @@ M0083 · error · estadisticas · La herramienta mcp__claude-code-remote__add_re
    solución: Trabajar sobre la copia local /home/claude/ysi-. (último commit 7c4a17d) y avisar en el informe
    la próxima: Antes de confiar en la copia local, comprobar la rama; si hay HEAD separado, no hacer pull sin revisar
    fuente: ciclo estadísticas 13/12 19:20 ART · registrada 2026-12-13T19:31
+M0092 · error · estadisticas · Herramienta add_repo no visible en la tarea de estadísticas
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: tarea programada 14/12 19:23 ART · registrada 2026-12-14T20:00
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
    get_data puede volver como tarea en segundo plano (task-notification). Esperar con sleep corto y ReadNotifications. Un segundo get_data con los mismos parámetros devuelve el mismo resultado; no hace falta repetirlo.
    fuente: ciclo estadísticas 12/12 · registrada 2026-12-12T19:27
+M0093 · metodo · estadisticas · Windsor: 6 consultas en paralelo con get_data
+   Lanzar youtube (canal y por video), tiktok_organic (diario y por video) e instagram (diario y por media) en un solo bloque con date_from 2026-12-01 y date_to 2026-12-14. Todas volvieron en segundo plano en 2 a 4 min y se leyeron con las notificaciones; ninguna repitió consulta. El canal de YouTube trajo 12/12 y no 13/12 ni 14/12.
+   fuente: tarea programada 14/12 19:23 ART · registrada 2026-12-14T20:00
 

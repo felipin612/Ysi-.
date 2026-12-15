@@ -42,6 +42,27 @@ export const THEMES = {
     bg: '#1A1145', bg2: '#2B1A66', text: '#FFFFFF', muted: '#CFC6FF', card: '#FFFFFF',
     accent: '#2EF2FF', a2: '#FF3DCB', a3: '#FFE14D', ok: '#4DFF9A', ink: '#120A33', sol: '#FF3DCB',
   },
+  // 15/12 · Estilo "cine" (estudio cuadro por cuadro de @proyecto_atom, r014): paletas PROPIAS para sus recursos de
+  // estilo. rayosx = vista "por dentro" sobre azul de plano con rejilla y brillo cian; archivo = papel sepia para
+  // momentos históricos; ocaso = exterior cálido de atardecer (fondos ricos y saturados, nunca pastel lavado).
+  rayosx: {
+    ...base, nombre: 'rayosx', escenario: 'espacio', rejilla: true,
+    cielo: ['#06123A', '#0C2366'], suelo: '#0A1B52', suelo2: '#071440', lejos: '#13307A', cerca: '#0E2560',
+    bg: '#081A4A', bg2: '#0C2366', text: '#FFFFFF', muted: '#B9D3FF', card: '#FFFFFF',
+    accent: '#5CE1FF', a2: '#3F8CFF', a3: '#FF5C8A', ok: '#4DFFB0', ink: '#04102E', sol: '#7FE9FF',
+  },
+  archivo: {
+    ...base, nombre: 'archivo', escenario: 'ciudad', papel: true,
+    cielo: ['#C9A97A', '#E8D3AE'], suelo: '#A9875C', suelo2: '#8E6E47', lejos: '#B89A72', cerca: '#9A7B54',
+    bg: '#D9BF94', bg2: '#C9A97A', text: '#2A1C10', muted: '#5C4630', card: '#F4E7CF',
+    accent: '#C0392B', a2: '#2C3E50', a3: '#8E44AD', ok: '#2E7D32', ink: '#2A1C10', sol: '#F5D58A',
+  },
+  ocaso: {
+    ...base, nombre: 'ocaso', escenario: 'campo',
+    cielo: ['#3B2A6B', '#F28C5B'], suelo: '#6B4A2E', suelo2: '#553A24', lejos: '#7A4E6E', cerca: '#5A3A58',
+    bg: '#4A2F6B', bg2: '#F28C5B', text: '#FFFFFF', muted: '#F3D9C8', card: '#FFFFFF',
+    accent: '#FFC24B', a2: '#5CC8FF', a3: '#FF5C5C', ok: '#4DDB8A', ink: '#1E1230', sol: '#FFD27A',
+  },
 };
 // Compatibilidad con guiones anteriores.
 THEMES.infografia = THEMES.flat;

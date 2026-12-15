@@ -7,7 +7,7 @@ import {CapaStickers} from './Ilustraciones.jsx';
 import {iconoBase} from './Iconos.jsx';
 
 // Estilo de las ilustraciones según el tema del video (coherencia visual, orden de Felipe 07/12): se puede fijar con sb.estilo_ilustraciones.
-const ESTILO_ILU = {flat: 'sticker', stickman: 'doodle', noche: 'brillo', neon: 'brillo'};
+const ESTILO_ILU = {flat: 'sticker', stickman: 'doodle', noche: 'brillo', neon: 'brillo', rayosx: 'brillo', archivo: 'doodle', ocaso: 'brillo'};
 
 const FPS = 30;
 export const sceneFrames = (s) => Math.max(15, Math.round((s.dur || 4) * FPS));
@@ -101,6 +101,69 @@ const Captions = ({s, t, frames, lead}) => {
   );
 };
 
+// ---- Estilo "cine" (orden de Felipe 14/12 21:16 ART: tomar el estilo de @proyecto_atom, estudiado cuadro por cuadro
+// en research/r014_estilo_atom.md). Versión PROPIA de sus recursos de estilo, sin copiar personajes, escenas ni textos:
+// subtítulos chicos en minúscula normal, que se ARMAN palabra por palabra (las dichas quedan,
+// la que suena brilla) y la palabra clave en un recuadro fino; el dibujo ocupa toda la pantalla debajo.
+const CaptionsCine = ({s, t, frames, lead}) => {
+  const f = useCurrentFrame() - lead;
+  const {width, height} = useVideoConfig();
+  const u = Math.min(width, height) / 1080;
+  const vertical = height > width;
+  const speech = Math.max(1, frames - lead - Math.round((s.pausa ?? 0.35) * FPS));
+  const gs = grupos(s, speech, vertical ? 6 : 8);
+  const gi = gs.findIndex((c) => f >= c.from && f < c.to);
+  if (gi < 0) return null;
+  const g = gs[gi];
+  const keys = clavesDe(s);
+  return (
+    // Abajo del centro (no arriba como la referencia): arriba nuestras escenas tienen títulos y tarjetas y se pisarían.
+    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 330 : 70) * u}}>
+      <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', maxWidth: '78%', fontFamily: FONT, fontWeight: 700,
+        fontSize: (vertical ? 50 : 40) * u, lineHeight: 1.3, color: '#FFFFFF', textShadow: `0 ${2 * u}px ${10 * u}px rgba(0,0,0,0.75)`}}>
+        {g.words.map((w, i) => {
+          const lf = f - w.a + 1;
+          if (lf < 0) return null;                       // la frase se arma: cada palabra aparece cuando se dice
+          const on = f >= w.a && f < Math.max(w.b, w.a + 3);
+          const txt = w.w.replace(/[*]/g, '');
+          const ent = interpolate(lf, [0, 4], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+          const clave = keys.has(norm(w.w));
+          return (
+            <span key={i} style={{display: 'inline-block', margin: `${3 * u}px ${8 * u}px`, opacity: (on || clave ? 1 : 0.82) * ent,
+              transform: `translateY(${(1 - ent) * 10 * u}px)`, position: 'relative', fontWeight: clave ? 800 : 700}}>
+              {clave && <span style={{position: 'absolute', left: -7 * u, right: -7 * u, top: 1 * u, bottom: -1 * u, borderRadius: 6 * u,
+                border: `${2.5 * u}px solid ${t.accent}`, background: 'rgba(255,255,255,0.10)', opacity: ent}} />}
+              <span style={{position: 'relative'}}>{txt}</span>
+            </span>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Gradación "cine": viñeta, sombra arriba (lectura de los subtítulos) y un halo de luz suave.
+const GradoCine = ({t}) => (
+  <AbsoluteFill style={{pointerEvents: 'none'}}>
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.45) 100%)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 32%, rgba(0,0,0,0) 80%, rgba(0,0,0,0.30) 100%)'}} />
+    <AbsoluteFill style={{background: `radial-gradient(circle at 70% 30%, ${t.sol}33 0%, rgba(0,0,0,0) 40%)`, mixBlendMode: 'screen'}} />
+  </AbsoluteFill>
+);
+
+// Rejilla de plano (tema rayosx): escenas "por dentro" sobre fondo azul de plano con líneas finas.
+const Rejilla = ({t}) => (
+  <AbsoluteFill style={{pointerEvents: 'none', opacity: 0.35,
+    backgroundImage: `linear-gradient(${t.a2}66 3px, transparent 3px), linear-gradient(90deg, ${t.a2}66 3px, transparent 3px)`,
+    backgroundSize: '90px 90px'}} />
+);
+
+// Papel de archivo (tema archivo): textura cálida para los momentos históricos.
+const Papel = () => (
+  <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'multiply',
+    background: 'radial-gradient(ellipse at 50% 50%, rgba(255,240,210,0) 40%, rgba(120,80,40,0.35) 100%), repeating-linear-gradient(17deg, rgba(110,80,50,0.05) 0 3px, rgba(0,0,0,0) 3px 9px)'}} />
+);
+
 // Cámara viva: encuadres que cambian (zoom/desplazamiento) en los acentos "encuadre", golpe de zoom con sacudida
 // corta en cada palabra clave ("golpe") e impacto de entrada en el gancho. Tope de zoom 1,14 (más se ve amateur y corta lo de arriba).
 // Encuadres con desplazamiento hacia abajo (y > 0) y origen alto: lo de arriba (etiquetas, títulos) no se corta.
@@ -141,12 +204,14 @@ const Wipe = ({t}) => {
   );
 };
 
-const SceneFrame = ({s, sb, t, d, i}) => {
+const SceneFrame = ({s, sb, t: tv, d, i}) => {
   const f = useCurrentFrame();
+  const t = (s.tema && THEMES[s.tema]) || tv;   // tema por escena (p. ej. rayosx para "por dentro", archivo para historia)
   const {width, height} = useVideoConfig();
   const vertical = height > width;
   const Comp = SCENES[s.tipo] || SCENES.texto;
-  const esc = s.escenario || (s.tipo === 'gancho' ? sb.escenario : null) || ESCENARIO_DEF[s.tipo] || sb.escenario || t.escenario;
+  // Con tema por escena (estilo cine) manda el escenario del tema: la vista "por dentro" o el archivo cambian todo el fondo.
+  const esc = (s.tema && THEMES[s.tema] ? t.escenario : null) || s.escenario || (s.tipo === 'gancho' ? sb.escenario : null) || ESCENARIO_DEF[s.tipo] || sb.escenario || t.escenario;
   // Cámara: entrada con zoom y empuje lento durante la escena (nada queda quieto).
   const enter = i === 0 ? 1 : interpolate(f, [0, 8], [1.08, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const push = interpolate(f, [0, d], [1, 1.05]);
@@ -155,7 +220,7 @@ const SceneFrame = ({s, sb, t, d, i}) => {
   const fondo = s.fondo3d_src
     // Fondo 3D renderizado con Blender (pipeline/blender3d.py): reemplaza al fondo plano; el contenido va encima.
     ? <AbsoluteFill><OffthreadVideo src={staticFile(s.fondo3d_src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
-    : <Fondo t={t} escenario={esc} />;
+    : <AbsoluteFill><Fondo t={t} escenario={esc} />{t.rejilla && <Rejilla t={t} />}{t.papel && <Papel />}</AbsoluteFill>;
   if (!c) {
     return (
       <AbsoluteFill style={{transform: `scale(${enter * push}) translateX(${pan}px)`}}>
@@ -194,14 +259,17 @@ export const Video = ({sb}) => {
         <Sequence key={`a${i}`} from={from} durationInFrames={d}>
           {s.audio && <Sequence from={lead}><Audio src={staticFile(s.audio)} /></Sequence>}
           {sb.ilustraciones !== false && <CapaStickers s={s} i={i} lead={lead} d={d} estilo={sb.estilo_ilustraciones || ESTILO_ILU[sb.tema] || 'sticker'} resolver={iconoBase} />}
-          {sb.subtitulos !== false && <Captions s={s} t={t} frames={d} lead={lead} />}
+          {sb.estilo_visual === 'cine' && <GradoCine t={(s.tema && THEMES[s.tema]) || t} />}
+          {sb.subtitulos !== false && (sb.estilo_visual === 'cine'
+            ? <CaptionsCine s={s} t={(s.tema && THEMES[s.tema]) || t} frames={d} lead={lead} />
+            : <Captions s={s} t={t} frames={d} lead={lead} />)}
         </Sequence>
       ))}
       {seqs.slice(1).map(({from, i}) => (
         <Sequence key={`w${i}`} from={from - 7} durationInFrames={14}>
           {/* Whoosh de transición: APAGADO por defecto desde el 06/12 (Felipe: "no queda bien, elimina los woosh"). Solo con "whoosh": true. */}
           {sb.sfx !== false && sb.whoosh === true && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />}
-          {(sb.transiciones ?? 'barrido') === 'barrido' && i % 3 === 0 && <Wipe t={t} />}
+          {(sb.transiciones ?? (sb.estilo_visual === 'cine' ? 'corte' : 'barrido')) === 'barrido' && i % 3 === 0 && <Wipe t={t} />}
         </Sequence>
       ))}
       {sb.sfx !== false && seqs.map(({from, i}) => (

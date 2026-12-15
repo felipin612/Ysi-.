@@ -59,6 +59,12 @@ Vale para la miniatura de YouTube (`<ID>_mini.jpg`) y la portada (primer cuadro 
   - `paleta`: espacio, historia, dinero, naturaleza, cuerpo, tecnologia, argentina, misterio, alerta, sol (si falta, se elige por el protagonista). `lado`: `derecha` (por defecto) | `izquierda`.
 - Probar antes de producir: `python pipeline/miniatura_check.py meta media/<ID>/meta.json` (debe decir MINIATURA OK).
 
+## Estilo "cine" (orden de Felipe, 14/12/2026 21:16; estudio en research/r014_estilo_atom.md)
+- Storyboard: `"estilo_visual": "cine"` en todo Short y largo nuevo. Cambia los subtítulos (chicos, minúscula normal, la frase se arma palabra por palabra, la palabra clave de `*asteriscos*` en recuadro fino), suma gradación de cine (viñeta, sombra y halo) y usa cortes limpios (sin barrido de color; `"transiciones": "barrido"` lo vuelve a poner).
+- Tema por escena: `"tema": "rayosx"` en las escenas que explican el mecanismo "por dentro" (azul de plano con rejilla), `"tema": "archivo"` en los momentos históricos (papel sepia, con fecha), y el resto con el tema del video. Tema `ocaso` (exterior cálido y saturado) se suma a la rotación de temas.
+- Un protagonista grande por escena y lo menos posible de tarjetas blancas; cifras cortas.
+- Nunca copiar personajes, escenas, textos, voz ni el cierre de @proyecto_atom (regla 7).
+
 ## media/<ID>/storyboard.json
 ```json
 {

@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0092 · error · estadisticas · Herramienta add_repo no visible en la tarea de estadísticas
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: tarea programada 14/12 19:23 ART · registrada 2026-12-14T20:00
+
 M0091 · error · youtube · daily posting limit
    qué: Short S024 a YouTube por Buffer 14/12 12:30
    falló: daily posting limit
