@@ -50,8 +50,13 @@ jobs:
         run: |
           python pipeline/estudio_estilo.py /tmp/ref "research/${{ inputs.carpeta }}" /tmp/hojas
           if [ -n "${{ inputs.propios }}" ]; then python pipeline/estudio_estilo.py /tmp/prop "research/${{ inputs.carpeta }}/propios" /tmp/hojas/propios; fi
-      - uses: actions/upload-artifact@v4
-        with: {name: hojas, path: /tmp/hojas, retention-days: 3}
+      - name: Hojas de cuadros en un borrador privado (no público)
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          # Un release en BORRADOR solo lo ven quienes tienen acceso al repo: las hojas no quedan públicas.
+          cd /tmp/hojas && zip -qr /tmp/hojas.zip . && cd -
+          T="estudio-${{ inputs.carpeta }}-${{ github.run_id }}"
+          gh release create "$T" /tmp/hojas.zip --draft --title "Hojas de estudio (privado) $T" --notes "Borrador privado: hojas de cuadros para estudio de estilo. Se borra al terminar el análisis." -R "${{ github.repository }}"
       - name: Guardar números
         run: |
           git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
