@@ -24,3 +24,8 @@ M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del dí
    la próxima: Contar los posts de YouTube del día antes de programar
    fuente: CLAUDE.md 09/12 · registrada 2026-12-10T18:54
 
+## metodo
+M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
+   Con 10 programados por canal, S035 YouTube (19/12 19:30) se programa recién cuando sale S026 (15/12 13:00). 20/12 12:30 de YouTube lo ocupa S024: S036 debe ir a otro horario o por Windsor tras contar las subidas de 24 h.
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
+

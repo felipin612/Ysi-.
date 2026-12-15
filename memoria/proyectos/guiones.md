@@ -33,6 +33,9 @@ M0064 · decision · guiones · Datos en disputa entre fuentes: se omiten o se d
 M0065 · decision · guiones [HIPÓTESIS] · Elegir cortos con gancho de persona o cuerpo
    Según t005 (Shorts 02-09/12) rinden más los ganchos de persona o cuerpo y menos los de economía y números: P025 suma S028 cosquillas (cuerpo) y S031 Yamaguchi (persona). Conclusión firme cuando haya >= 5 piezas comparables.
    fuente: ciclo Producción 13/12 · registrada 2026-12-13T08:05
+M0098 · decision · guiones · Primeros Shorts con estilo cine (S036-S039)
+   P028 estrena estilo_visual cine con temas por escena (rayosx en mecanismos, archivo en momentos históricos, ocaso en S036). Si el origen de un tema se discute (truco), el guion no afirma un origen y lo dice en la descripción.
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
 
 ## metodo
 M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar

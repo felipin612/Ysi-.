@@ -78,6 +78,9 @@ M0087 · error · voces · ELEVENLABS_API_KEY vacía en Actions (P026)
 M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
    Con ELEVENLABS_API_KEY y cupo (tope 112k/mes en data/elevenlabs_uso.json) genera en ElevenLabs (máx. 2 tomas); si no, Chatterbox clonando la muestra pública de la misma voz (se descarga en Actions).
    fuente: ciclo 13/12 · registrada 2026-12-13T16:22
+M0096 · metodo · voces · Conector ElevenLabs: usar media[].url para voz_conector
+   En creative_get_flow_run_status, las URLs de media[].url no llevan response-content-disposition y su Signature es la que espera voz_conector.yml (download_url sí la lleva). Pedir el estado en tandas de ≤14-20 sesiones (la respuesta se guarda en archivo). Costo real: ~0,5 crédito por carácter (48 frases de Shorts = 1437 créditos ≈ 360 por Short).
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0017 [reemplazada → M0079] Narrador principal: Nahuel
