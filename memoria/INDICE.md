@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
 # Índice de memoria de Jarvis · 2026-12-15T19:57
-96 entradas vigentes de 101 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+98 entradas vigentes de 103 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -23,6 +23,7 @@
 - M0059 [preferencia, hipótesis] Swish suave solo en barridos (a confirmar) (2026-12-12)
 
 ## estadisticas
+- M0102 [correccion] Asunto exacto del informe diario (2026-12-15)
 - M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
 
 ## guiones

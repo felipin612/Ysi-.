@@ -2,6 +2,18 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0103 · error · estadisticas · Asunto mal tipeado en el correo diario
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo informe 15/12 · registrada 2026-12-15T19:57
+
+M0102 · correccion · estadisticas · Asunto exacto del informe diario
+   El asunto es '¿Y SI...? | INFORME DIARIO DE LA PRODUCTORA'. El 15/12 se envió como 'INFORME DIARIA' (error de tipeo): copiar el asunto literal de CLAUDE.md antes de enviar.
+   fuente: ciclo informe 15/12 · registrada 2026-12-15T19:57
+
 M0101 · error · publicacion · YouTube rechaza Shorts con 1 subida en 24 h
    qué: S026 YouTube 15/12 13:00 por Buffer
    falló: daily posting limit con solo L006 (18:05 del 14/12) en las 24 h previas
