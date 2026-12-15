@@ -1,0 +1,58 @@
+name: Estudio de estilo (referencia)
+# Orden de Felipe (correo 14/12/2026 21:16 ART): analizar cuadro por cuadro el estilo de @proyecto_atom y usarlo.
+# Los videos ajenos se bajan solo al runner (no al repo). Al repo van números; las hojas de cuadros, a un artefacto de 3 días.
+on:
+  workflow_dispatch:
+    inputs:
+      fuentes: {description: 'URLs (perfil, playlist o video) separadas por espacios', required: true}
+      maximo: {description: 'Máximo de videos a analizar', required: false, default: '10'}
+      carpeta: {description: 'Carpeta en research/', required: false, default: 'estilo_atom'}
+      propios: {description: 'Piezas propias a comparar (IDs separados por espacios, desde la rama publicar)', required: false, default: ''}
+concurrency: {group: estudio-estilo, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  estudiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -U yt-dlp opencv-python-headless numpy "scenedetect[opencv]" faster-whisper
+      - name: Bajar videos de referencia (solo al runner)
+        env: {FUENTES: '${{ inputs.fuentes }}', MAX: '${{ inputs.maximo }}'}
+        run: |
+          mkdir -p /tmp/ref /tmp/log
+          for u in $FUENTES; do
+            echo "== $u"
+            yt-dlp --no-warnings --ignore-errors --playlist-end "$MAX" --max-downloads "$MAX" -f "mp4/best[ext=mp4]/best" \
+              --write-info-json -o "/tmp/ref/%(extractor)s_%(id)s.%(ext)s" "$u" 2>&1 | tail -15 || true
+          done
+          # Si la fuente es una página web, buscar mp4 enlazados
+          for u in $FUENTES; do
+            case "$u" in *instagram*|*tiktok*|*youtube*|*youtu.be*) continue;; esac
+            curl -fsSL "$u" -o /tmp/log/pagina.html || continue
+            grep -oE 'https?://[^"'"'"' ]+\.mp4[^"'"'"' ]*' /tmp/log/pagina.html | sort -u | head -"$MAX" | while read m; do
+              n=$(echo "$m" | md5sum | cut -c1-10); curl -fsSL "$m" -o "/tmp/ref/web_$n.mp4" && echo "web mp4: $m"
+            done
+          done
+          ls -la /tmp/ref | head -40
+      - name: Piezas propias para comparar
+        if: ${{ inputs.propios != '' }}
+        env: {PROPIOS: '${{ inputs.propios }}'}
+        run: |
+          mkdir -p /tmp/prop
+          for id in $PROPIOS; do curl -fsSL -o "/tmp/prop/$id.mp4" "https://raw.githubusercontent.com/${{ github.repository }}/publicar/$id.mp4" || echo "no está $id"; done
+      - name: Analizar
+        run: |
+          python pipeline/estudio_estilo.py /tmp/ref "research/${{ inputs.carpeta }}" /tmp/hojas
+          if [ -n "${{ inputs.propios }}" ]; then python pipeline/estudio_estilo.py /tmp/prop "research/${{ inputs.carpeta }}/propios" /tmp/hojas/propios; fi
+      - uses: actions/upload-artifact@v4
+        with: {name: hojas, path: /tmp/hojas, retention-days: 3}
+      - name: Guardar números
+        run: |
+          git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
+          git add research/${{ inputs.carpeta }} && git commit -qm "Estudio de estilo: métricas ${{ inputs.carpeta }}" && git pull -q --rebase -X theirs && git push -q || echo "sin cambios"
