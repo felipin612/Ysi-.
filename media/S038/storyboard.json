@@ -439,14 +439,6 @@
    },
    "audio": "media/S038/voz/s05.wav",
    "dur": 4.26,
-   "stickers": [
-    {
-     "n": "sol",
-     "en": "Sol",
-     "a": 71
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 55,
@@ -456,7 +448,15 @@
      "f": 108,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "sol",
+     "en": "Sol",
+     "a": 71
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -529,6 +529,13 @@
    },
    "audio": "media/S038/voz/s06.wav",
    "dur": 2.99,
+   "acentos": [
+    {
+     "f": 36,
+     "tipo": "golpe",
+     "w": "diez"
+    }
+   ],
    "stickers": [
     {
      "n": "telescopio",
@@ -536,14 +543,7 @@
      "a": 39
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 36,
-     "tipo": "golpe",
-     "w": "diez"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",
@@ -796,6 +796,13 @@
    },
    "audio": "media/S038/voz/s09.wav",
    "dur": 3.87,
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "nunca"
+    }
+   ],
    "stickers": [
     {
      "n": "termometro",
@@ -803,14 +810,7 @@
      "a": 26
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 70,
-     "tipo": "golpe",
-     "w": "nunca"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",
@@ -876,6 +876,13 @@
    },
    "audio": "media/S038/voz/s10.wav",
    "dur": 2.5,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "sur"
+    }
+   ],
    "stickers": [
     {
      "n": "bandera_arg",
@@ -883,14 +890,7 @@
      "a": 9
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 40,
-     "tipo": "golpe",
-     "w": "sur"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",

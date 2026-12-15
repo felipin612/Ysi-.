@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:27:57-03:00",
+ "actualizado": "2026-12-15T09:15:43-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S038: 1 escenas 3D con Blender (4s)",
+   "tarea": "S039: 1 escenas 3D con Blender (3s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:24:36-03:00",
+   "ultima_actividad": "2026-12-15T09:12:13-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S038: aplicada",
+   "tarea": "Limpieza de audio S039: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:27:44-03:00",
+   "ultima_actividad": "2026-12-15T09:15:30-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S038",
+   "tarea": "Render S039",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:26:42-03:00",
+   "ultima_actividad": "2026-12-15T09:14:32-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S038 (primer cuadro del video)",
+   "tarea": "Portada S039 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:27:50-03:00",
+   "ultima_actividad": "2026-12-15T09:15:35-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,10 +130,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "con_errores",
-   "tarea": "S038: GATE FAIL",
+   "estado": "completado",
+   "tarea": "S039: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:27:57-03:00",
+   "ultima_actividad": "2026-12-15T09:15:43-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

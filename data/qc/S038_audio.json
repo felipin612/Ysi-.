@@ -52,9 +52,9 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.544,
-  "BAK": 4.191,
-  "OVRL": 3.363,
+  "SIG": 3.54,
+  "BAK": 4.192,
+  "OVRL": 3.359,
   "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
@@ -74,31 +74,31 @@
   },
   "despues": {
    "80-300Hz": 38.84,
-   "300-1000Hz": 41.41,
+   "300-1000Hz": 41.42,
    "1000-3000Hz": 34.52,
    "3000-6000Hz": 29.01,
    "6000-10000Hz": 20.0,
-   "10000-16000Hz": 6.19
+   "10000-16000Hz": 6.15
   },
   "cambio_db": {
    "80-300Hz": -0.48,
-   "300-1000Hz": -0.51,
+   "300-1000Hz": -0.5,
    "1000-3000Hz": -0.57,
    "3000-6000Hz": -0.55,
    "6000-10000Hz": -0.52,
-   "10000-16000Hz": -1.81
+   "10000-16000Hz": -1.85
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.2,
+  "nivel_relativo_a_voz_db": -23.3,
   "correlacion_con_espectro_de_voz": 0.978
  },
  "whisper": {
   "palabras_antes": 130,
   "palabras_despues": 130,
-  "diferencia": 0.0077,
+  "diferencia": 0.0231,
   "antes": "mañana hay lluvia de estrellas y desde argentina no va a saber ninguna se llaman úrsidas y aparecen cada diciembre cerca de navidad este año su pico es este martes 22 de diciembre y de dónde salen de un cometa son polvo del cometa tátel que vuelve cerca del sol cada 13 años y medio en su mejor momento hasta 10 estrellas fugaces por hora pocas sí pero el problema para nosotros es otro parecen salir",
-  "despues": "Mañana hay lluvia de estrellas, y desde Argentina no va a saber ninguna. Se llaman Úrsidas y aparecen cada diciembre, cerca de Navidad. Este año su pico es este martes 22 de diciembre. Y de dónde salen? De un cometa. Son polvo del cometa Tattel, que vuelve cerca del sol cada 13 años y medio. En su mejor momento hasta 10 estrellas fugaces por hora. Pocas, sí, pero el problema para nosotros es otro."
+  "despues": "Mañana hay lluvia de estrellas y desde Argentina no va a saber ninguna. Se llaman úrsidas y aparecen cada diciembre cerca de Navidad. Este año su pico es este martes 22 de diciembre y de donde salen? De un cometa. Son polvo del cometa Tattel que vuelve cerca del sol cada 13 años y medio. En su mejor momento hasta 10 estrellas fugaces por hora. Pocas, sí, pero el problema para nosotros es otro. Par"
  },
  "sonoridad": {
   "original_lufs": -15.0,

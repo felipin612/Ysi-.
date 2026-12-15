@@ -1,0 +1,132 @@
+{
+ "pieza": "S039",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.513,
+  "BAK": 4.123,
+  "OVRL": 3.3,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.548,
+   "BAK": 4.167,
+   "OVRL": 3.349,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.1
+  },
+  "limite_30dB": {
+   "SIG": 3.548,
+   "BAK": 4.166,
+   "OVRL": 3.348,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.0
+  },
+  "doble_pasada": {
+   "SIG": 3.555,
+   "BAK": 4.172,
+   "OVRL": 3.358,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.6
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.542,
+   "BAK": 4.174,
+   "OVRL": 3.346,
+   "tramos": 5,
+   "soplido_reduccion_db": 8.0
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.551,
+   "BAK": 4.174,
+   "OVRL": 3.353,
+   "tramos": 5,
+   "soplido_reduccion_db": 8.3
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.545,
+   "BAK": 4.174,
+   "OVRL": 3.348,
+   "tramos": 5,
+   "soplido_reduccion_db": 9.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.545,
+  "BAK": 4.179,
+  "OVRL": 3.351,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.0,
+  "despues": -12.4,
+  "reduccion_db": 8.4,
+  "cuadros": 84
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.49,
+   "300-1000Hz": 41.83,
+   "1000-3000Hz": 34.82,
+   "3000-6000Hz": 29.67,
+   "6000-10000Hz": 19.24,
+   "10000-16000Hz": 6.68
+  },
+  "despues": {
+   "80-300Hz": 39.05,
+   "300-1000Hz": 41.32,
+   "1000-3000Hz": 34.26,
+   "3000-6000Hz": 29.12,
+   "6000-10000Hz": 18.63,
+   "10000-16000Hz": 4.12
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.51,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -0.61,
+   "10000-16000Hz": -2.56
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.983
+ },
+ "whisper": {
+  "palabras_antes": 143,
+  "palabras_despues": 143,
+  "diferencia": 0.007,
+  "antes": "Un hombre tuvo hipo durante 68 años seguidos. Pero antes, ¿qué pasa en tu cuerpo cuando te da hipo? Tu diafragma, el músculo con el que respiras, se contrae solo. Enseguida se cierran las cuerdas vocales, ese golpe es el tique. Lo disparan comer rápido, las bebidas con gas, el alcohol o los nervios. Y los remedios, aguantar el aire, tomar agua fría, respirar en una bolsa. No hay prueba de que func",
+  "despues": "Un hombre tuvo hipo durante 68 años seguidos. Pero antes, ¿qué pasa en tu cuerpo cuando te da hipo? Tu diafragma, el músculo con el que respiras, se contrae solo. Enseguida se cierran las cuerdas vocales. Ese golpe es el tique. Lo disparan comer rápido, las bebidas con gas, el alcohol o los nervios. Y los remedios, aguantar el aire, tomar agua fría, respirar en una bolsa. No hay prueba de que func"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.6,
+  "final_lufs": -15.0,
+  "final_tp": -1.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.098,
+  "duracion_despues": 45.098,
+  "cuadros_antes": 1352,
+  "cuadros_despues": 1352,
+  "aac_kbps_antes": 107,
+  "aac_kbps_despues": 164,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
