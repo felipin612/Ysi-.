@@ -61,3 +61,4 @@
 {"t": "2026-12-15T09:15:35-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S039 (primer cuadro del video)"]}
 {"t": "2026-12-15T09:15:35-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S039", "50"]}
 {"t": "2026-12-15T09:15:43-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S039: GATE PASS"]}
+{"t": "2026-12-15T09:45:13-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 15/12: P028 listo (S036–S039, 20–21/12, GATE PASS en el intento 2 tras arreglar el limitador); S034 YT + S035 IG/TikTok programados; ElevenLabs dic: 2.730/124.532 créditos", "100"]}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-15T09:15:43-03:00",
+ "actualizado": "2026-12-15T09:45:12-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 15/12: P028 (S036–S039, cortos 20–21/12, estilo cine, voces ElevenLabs por conector) en producción; S034 YT + S035 IG/TikTok programados; ElevenLabs dic: 2.730/124.532 créditos",
+   "tarea": "Producción 15/12: P028 listo (S036–S039, 20–21/12, GATE PASS en el intento 2 tras arreglar el limitador); S034 YT + S035 IG/TikTok programados; ElevenLabs dic: 2.730/124.532 créditos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:11:16-03:00",
+   "ultima_actividad": "2026-12-15T09:45:12-03:00",
    "errores": [],
    "pendientes": []
   },

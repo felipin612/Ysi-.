@@ -18,3 +18,8 @@ M0099 · error · produccion · R04: pico -0,9 dBFS en S038 tras capa SFX
    la próxima: Dejar ≥ 2 dB de margen entre el limitador y el tope de R04 cuando después se codifica en AAC
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:03
 
+## metodo
+M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)
+   Con el limitador de capa_sfx en 0.71, S038 quedó en -1,7 dBFS y S039 en -2,8 dBFS, sonoridad -15,1 LUFS sin cambios. El reintento reutiliza las piezas que ya pasaron.
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:45
+

@@ -3,3 +3,4 @@
 {"t": "2026-12-15T08:27:57-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P028 falló (intento 1): RuntimeError: GATE FAIL S038", "solucion": "Se reintenta en la próxima ejecución"}
 {"t": "2026-12-15T09:02:58-03:00", "nivel": "aviso", "origen": "calidad", "mensaje": "P028 intento 1: GATE FAIL R04 en S038 (pico -0,9 dBFS tras el AAC); S036 y S037 pasaron; S039 no llegó a producirse", "solucion": "Limitador de capa_sfx.py bajado a -3 dBFS (rules.json intacto); P028 reenviado, intento 2 de 2"}
 {"t": "2026-12-15T09:15:55-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P028 listo: S036, S037, S038, S039", "solucion": ""}
+{"t": "2026-12-15T09:45:12-03:00", "nivel": "info", "origen": "produccion", "mensaje": "P028 listo en el intento 2: S036–S039 con GATE PASS, audio limpio aceptado y voces del conector de ElevenLabs; hojas de control revisadas", "solucion": "Vigilancia: programar en Buffer cuando haya cupo (20/12 y 21/12)"}
