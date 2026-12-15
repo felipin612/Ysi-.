@@ -1,2 +1,7 @@
 {"t": "2026-12-15T07:54:14-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de Producción 15/12: Shorts 20–21/12, programación Buffer", "10"]}
 {"t": "2026-12-15T07:54:14-03:00", "trabajador": "temas", "accion": "set", "datos": ["trabajando", "Elegir ideas para 20–21/12", "20"]}
+{"t": "2026-12-15T08:08:51-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "P028: S036–S039 (20 y 21/12)", "100"]}
+{"t": "2026-12-15T08:08:52-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "P028: S036–S039 (20 y 21/12)", "100"]}
+{"t": "2026-12-15T08:08:52-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "P028: S036–S039 (20 y 21/12)", "100"]}
+{"t": "2026-12-15T08:08:52-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "P028: S036–S039 (20 y 21/12)", "100"]}
+{"t": "2026-12-15T08:08:52-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "S036–S039 con el conector de ElevenLabs (48 frases, 1437 créditos)", "100"]}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T07:54:14-03:00",
+ "actualizado": "2026-12-15T08:08:52-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -18,34 +18,34 @@
    "pendientes": []
   },
   "temas": {
-   "estado": "trabajando",
-   "tarea": "Elegir ideas para 20–21/12",
-   "progreso": 20,
-   "ultima_actividad": "2026-12-15T07:54:14-03:00",
+   "estado": "completado",
+   "tarea": "P028: S036–S039 (20 y 21/12)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-15T08:08:51-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "P026: S032–S035 (18 y 19/12)",
+   "tarea": "P028: S036–S039 (20 y 21/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T07:59:33-03:00",
+   "ultima_actividad": "2026-12-15T08:08:52-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "P026: S032–S035 (18 y 19/12)",
+   "tarea": "P028: S036–S039 (20 y 21/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T07:59:33-03:00",
+   "ultima_actividad": "2026-12-15T08:08:52-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "P026: S032–S035 (18 y 19/12)",
+   "tarea": "P028: S036–S039 (20 y 21/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T07:59:34-03:00",
+   "ultima_actividad": "2026-12-15T08:08:52-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "S032-S035 con voces de ElevenLabs (conector)",
+   "tarea": "S036–S039 con el conector de ElevenLabs (48 frases, 1437 créditos)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T10:02:04-03:00",
+   "ultima_actividad": "2026-12-15T08:08:52-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -930,11 +930,14 @@
     "serie": 8
    },
    "puntaje_total": 79.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-05",
    "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Origen (naipes españoles, juegos de envite), señas, por qué se miente. Datos por verificar con fuentes históricas; no inventar fechas de origen. Todo dato se verifica antes de producir."
+   "nota": "Origen (naipes españoles, juegos de envite), señas, por qué se miente. Datos por verificar con fuentes históricas; no inventar fechas de origen. Todo dato se verifica antes de producir. | 15/12: S037 (pedido P028).",
+   "piezas": [
+    "S037"
+   ]
   },
   {
    "id": "I043",
@@ -1333,11 +1336,11 @@
    "serie": "datos",
    "puntajes": null,
    "puntaje_total": 68.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-10",
    "creada_por": "tendencias",
-   "nota": "t004: Úrsidas, pico 22/12, cometa 8P/Tuttle; al sur de ~14° S el radiante no sale. Reserva para 21–22/12, sin chocar con I055. Verificar en fuente oficial (IMO, NASA) antes de producir.",
+   "nota": "t004: Úrsidas, pico 22/12, cometa 8P/Tuttle; al sur de ~14° S el radiante no sale. Reserva para 21–22/12, sin chocar con I055. Verificar en fuente oficial (IMO, NASA) antes de producir. | 15/12: S038 (pedido P028).",
    "piezas": null
   },
   {
@@ -1525,12 +1528,14 @@
     "serie": 8
    },
    "puntaje_total": 70.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-14",
    "creada_por": "director/tendencias (t006)",
-   "nota": "t006: ¿Es cierto que…? Tema sugerido; verificar en fuentes médicas (NHS, Mayo Clinic) antes de producir.",
-   "piezas": []
+   "nota": "t006: ¿Es cierto que…? Tema sugerido; verificar en fuentes médicas (NHS, Mayo Clinic) antes de producir. | 15/12: S039 (pedido P028).",
+   "piezas": [
+    "S039"
+   ]
   },
   {
    "id": "I071",
@@ -1591,12 +1596,14 @@
     "serie": 8
    },
    "puntaje_total": 72.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-14",
    "creada_por": "director/tendencias (t006)",
-   "nota": "t006: verano y vacaciones (oportuno dic–ene). Mito: verificar con Cruz Roja / fuentes médicas antes de producir.",
-   "piezas": []
+   "nota": "t006: verano y vacaciones (oportuno dic–ene). Mito: verificar con Cruz Roja / fuentes médicas antes de producir. | 15/12: S036 (pedido P028).",
+   "piezas": [
+    "S036"
+   ]
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",
