@@ -12,7 +12,7 @@ Tiempos: los mismos que usa Video.jsx, leídos del storyboard (pipeline/ritmo.py
 - sticker con "a" (aparece un dibujo)   -> pop.wav       pico ≈ -21 dBFS (se omite si cae a < 0,25 s de otro efecto)
 - barrido de transición (cada 3 escenas, el mismo que dibuja Video.jsx) -> swish.wav pico ≈ -24 dBFS
   (swish corto y suave, distinto del whoosh retirado el 06/12; se apaga con "swish": false en el storyboard)
-Todo se apaga con "sfx": false o "ritmo": false. Después de sumar: limitador a -1,9 dBFS (R04 pide pico ≤ -1 dB).
+Todo se apaga con "sfx": false o "ritmo": false. Después de sumar: limitador a -3 dBFS (R04 pide pico ≤ -1 dB; con -1,9 el AAC dejó S038 en -0,9 dBFS el 15/12).
 
 Uso: python pipeline/capa_sfx.py out/<ID>.mp4 media/<ID>/storyboard.json [informe.json]
 """
@@ -90,7 +90,7 @@ def aplicar(mp4, sb, informe=None):
     tmp = mp4.with_name(mp4.stem + "_sfx.mp4")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-f", "f32le", "-ar", str(SR), "-ac", "2",
                     "-i", str(wav.with_suffix(".f32")), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
-                    "-af", "alimiter=limit=0.80:attack=1:release=40:level=false", "-c:a", "aac", "-b:a", "192k",
+                    "-af", "alimiter=limit=0.71:attack=1:release=40:level=false", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(tmp)], check=True)
     wav.with_suffix(".f32").unlink(missing_ok=True)
     tmp.replace(mp4)

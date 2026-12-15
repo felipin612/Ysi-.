@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0099 · error · produccion · R04: pico -0,9 dBFS en S038 tras capa SFX
+   qué: Producir S038 (P028)
+   falló: GATE FAIL R04: pico -0,9 dBFS (máx -1,0)
+   causa: El limitador de capa_sfx.py a -1,9 dBFS se aplica antes del AAC y la codificación sube los picos
+   solución: Limitador bajado a -3 dBFS (0.71) en capa_sfx.py; rules.json sin tocar
+   la próxima: Dejar ≥ 2 dB de margen entre el limitador y el tope de R04 cuando después se codifica en AAC
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:03
+
 M0092 · error · estadisticas · Herramienta add_repo no visible en la tarea de estadísticas
    qué: None
    falló: None

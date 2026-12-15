@@ -10,4 +10,11 @@ M0047 · error · produccion · gancho 5,06 s y 15 palabras (máx. 5,5 s y 14)
    solución: Pendiente: el Guionista acorta el gancho y se resube P023 en el ciclo 12/12 08:00 (no se editó en el ciclo de informe porque cambia la voz ya generada)
    la próxima: Antes de subir un pedido de largo, validar R06 del gancho (≤5,5 s y ≤14 palabras)
    fuente: data/events 11/12 16:50 ART · registrada 2026-12-11T19:26
+M0099 · error · produccion · R04: pico -0,9 dBFS en S038 tras capa SFX
+   qué: Producir S038 (P028)
+   falló: GATE FAIL R04: pico -0,9 dBFS (máx -1,0)
+   causa: El limitador de capa_sfx.py a -1,9 dBFS se aplica antes del AAC y la codificación sube los picos
+   solución: Limitador bajado a -3 dBFS (0.71) en capa_sfx.py; rules.json sin tocar
+   la próxima: Dejar ≥ 2 dB de margen entre el limitador y el tope de R04 cuando después se codifica en AAC
+   fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:03
 
