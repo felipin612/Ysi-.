@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T20:00:27-03:00",
+ "actualizado": "2026-12-15T07:54:14-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 14/12 enviado 20:00 ART",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-14T20:00:27-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 15/12: Shorts 20–21/12, programación Buffer",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-15T07:54:14-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -18,10 +18,10 @@
    "pendientes": []
   },
   "temas": {
-   "estado": "completado",
-   "tarea": "P026: S032–S035 (18 y 19/12)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-14T07:59:33-03:00",
+   "estado": "trabajando",
+   "tarea": "Elegir ideas para 20–21/12",
+   "progreso": 20,
+   "ultima_actividad": "2026-12-15T07:54:14-03:00",
    "errores": [],
    "pendientes": []
   },

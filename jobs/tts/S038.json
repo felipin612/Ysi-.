@@ -1,0 +1,80 @@
+{
+ "id": "S038",
+ "formato": "9:16",
+ "out_dir": "media/S038/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Mañana hay lluvia de estrellas. Y desde Argentina no vas a ver ninguna.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s02",
+   "text": "Se llaman Úrsidas, y aparecen cada diciembre, cerca de Navidad.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s03",
+   "text": "Este año, su pico es este martes veintidós de diciembre.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s04",
+   "text": "¿Y de dónde salen? De un cometa.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s05",
+   "text": "Son polvo del cometa Tuttle, que vuelve cerca del Sol cada trece años y medio.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s06",
+   "text": "En su mejor momento, hasta diez estrellas fugaces por hora.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s07",
+   "text": "Pocas, sí. Pero el problema para nosotros es otro.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s08",
+   "text": "Parecen salir de la Osa Menor, muy al norte del cielo.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s09",
+   "text": "Al sur de los catorce grados sur, ese punto nunca sale del horizonte.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s10",
+   "text": "Y toda Argentina está más al sur que eso.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s11",
+   "text": "Y ni en el norte será fácil: la Luna va a estar casi llena.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  },
+  {
+   "name": "s12",
+   "text": "Mañana llueven estrellas. Pero solo para el norte.",
+   "voz": "narrador",
+   "exaggeration": 0.55
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,37 @@
+{
+ "id": "S037",
+ "idea": "I042",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "Truco: el juego de cartas donde mentir y hacer señas vale",
+ "descripcion": "El truco se juega con la baraja española de 40 cartas, sin ochos ni nueves. La carta más fuerte es el ancho de espada, seguida del ancho de basto y los sietes de espada y de oro. Las señas al compañero están permitidas (levantar las cejas avisa el ancho de espada; guiñar un ojo, el ancho de basto; morderse el labio, un tres), y también se pueden hacer señas falsas para confundir al rival. El mejor envido es 33 (siete y seis del mismo palo), pero se puede cantar con cualquier mano: farolear es parte del juego. Se juega a 30 puntos, 15 malas y 15 buenas. Sobre su origen hay varias versiones (el truc de Cataluña y el sur de Francia, o una raíz árabe), y no hay acuerdo.\n\nFuentes:\n- Pagat, Argentinean Truco. https://pagat.com/put/truco_ar.html\n- El Cronista (08/07/2026), Ni argentino ni español: el truco. https://www.cronista.com/informacion-gral/ni-argentino-ni-espanol-el-truco-lo-crearon-hace-600-anos-y-mucho-mas-lejos-de-lo-que-se-creia/\n- La Nación (2011), Truco: un juego que unió campo y ciudad. https://www.lanacion.com.ar/economia/campo/truco-un-juego-que-unio-campo-y-ciudad-nid1400721/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #truco #argentina #datoscuriosos",
+ "etiquetas": [
+  "truco",
+  "truco argentino",
+  "señas del truco",
+  "ancho de espada",
+  "argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "24",
+ "leyenda": "El truco: el juego donde hacer señas está permitido y mentir es parte de la estrategia. ¿Quiero? #truco #argentina #datoscuriosos",
+ "miniatura": {
+  "idea": "En el truco las señas y el engaño son parte de las reglas",
+  "texto": "Mentir *vale*",
+  "etiqueta": "TRUCO",
+  "composicion": "zoom",
+  "protagonista": "ojo",
+  "paleta": "argentina",
+  "lado": "izquierda",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "El truco: el juego de cartas donde mentir está permitido.",
+  "alternativas": [
+   "En este juego, hacerle señas a tu compañero no es trampa.",
+   "La carta más fuerte del truco no es un rey."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

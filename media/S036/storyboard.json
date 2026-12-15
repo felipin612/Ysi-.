@@ -1,0 +1,150 @@
+{
+ "id": "S036",
+ "formato": "9:16",
+ "tema": "ocaso",
+ "estilo_visual": "cine",
+ "escenario": "campo",
+ "categoria": "A",
+ "idea": "I073",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-15",
+  "notas": "Fuentes abiertas el 15/12: Cruz Roja Americana (artículo 08/07/2024, Consejo Asesor Científico, jun. 2021): nadar dentro de la hora de comer no aumenta el riesgo de ahogarse; ninguna organización médica o de seguridad recomienda esperar. CBS8 VERIFY: en 2011 la Cruz Roja revisó 50 años de literatura y no encontró casos de ahogamiento o casi ahogamiento por haber comido; primer registro del consejo en el manual scout de 1908 (Scouting for Boys: no bañarse 'muy poco después de comer' por calambres); manual de Girl Scouts 1918: 'hora y media'; Univ. de Arkansas (UAMS): como mucho algo de calambre si se hace ejercicio fuerte. UT Austin (2019): el mito de la sangre que se va al estómago y el calambre. Se dice 'en lo revisado' y 'molestia', sin exagerar."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Esperar *una hora*?",
+   "etiqueta": "VERANO",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj",
+    "gota"
+   ],
+   "escenario": "campo",
+   "fondo3d": "campo",
+   "narracion": "¿Esperar una hora después de comer para meterte al agua? Es un *mito*.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿De dónde *salió*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "La idea era que la sangre se iba al *estómago*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Sangre al estómago",
+    "= *calambre*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "UT Austin (2019)",
+   "narracion": "Sin sangre en brazos y piernas, vendría un *calambre* y te hundirías.",
+   "id": "s03"
+  },
+  {
+   "tipo": "escenario",
+   "tema": "archivo",
+   "pose": "camina",
+   "texto": "Manual scout, *1908*",
+   "escenario": "antiguo",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "manual"
+    }
+   ],
+   "fuente": "CBS8 / Dignity Health",
+   "narracion": "Uno de los primeros registros es un *manual* scout de mil novecientos ocho.",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Esperá",
+    "*hora y media*"
+   ],
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "antiguo",
+   "personaje": false,
+   "fuente": "Girl Scouts (1918), vía CBS8",
+   "narracion": "Otro manual, de mil novecientos dieciocho, pedía esperar hora y *media*.",
+   "id": "s05"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "campo",
+   "narracion": "Pero, ¿alguien lo había *comprobado*?",
+   "id": "s06"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Cruz Roja, *2011*",
+   "iconos": [
+    "libro"
+   ],
+   "escenario": "interior",
+   "fuente": "Cruz Roja Americana, vía CBS8",
+   "narracion": "En dos mil once, la Cruz Roja revisó *cincuenta* años de estudios.",
+   "id": "s07"
+  },
+  {
+   "tipo": "numero",
+   "valor": 0,
+   "etiqueta": "ahogamientos por haber comido, en lo revisado",
+   "fuente": "Cruz Roja Americana, vía CBS8",
+   "iconos": [
+    "check"
+   ],
+   "narracion": "Resultado: *ningún* caso de ahogamiento por haber comido antes.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Comer antes:",
+    "*no* suma riesgo"
+   ],
+   "pose": "feliz",
+   "escenario": "campo",
+   "fuente": "Cruz Roja Americana (2021)",
+   "narracion": "Nadar dentro de la hora de comer *no* aumenta el riesgo de ahogarse.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "pan"
+   ],
+   "escenario": "campo",
+   "fuente": "UAMS, vía CBS8",
+   "narracion": "Si nadás fuerte con la panza llena, como mucho, algo de *molestia*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "*Mito* derribado",
+   "narracion": "Así que la próxima vez que te digan que esperes una hora: es un *mito*.",
+   "id": "s11"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "S039",
+ "formato": "9:16",
+ "out_dir": "media/S039/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Un hombre tuvo hipo durante sesenta y ocho años seguidos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Pero antes: ¿qué pasa en tu cuerpo cuando te da hipo?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Tu diafragma, el músculo con el que respirás, se contrae solo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Enseguida se cierran las cuerdas vocales. Ese golpe es el hic.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Lo disparan comer rápido, las bebidas con gas, el alcohol o los nervios.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "¿Y los remedios? Aguantar el aire, tomar agua fría, respirar en una bolsa.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "No hay prueba de que funcionen. Eso sí, no hacen daño.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Ahora sí: en mil novecientos veintidós, Charles Osborne levantaba un cerdo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Se cayó, y el hipo no se le fue más.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Se estima que tuvo unos cuatrocientos treinta millones de hipos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "En mil novecientos noventa se le fue de golpe, y nadie sabe por qué.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Si a vos te dura más de dos o tres días, consultá a un médico.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Tu hipo dura minutos. El de Osborne, sesenta y ocho años.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

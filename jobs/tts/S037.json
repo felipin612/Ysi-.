@@ -1,0 +1,80 @@
+{
+ "id": "S037",
+ "formato": "9:16",
+ "out_dir": "media/S037/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El truco: el juego de cartas donde mentir está permitido.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Se juega con la baraja española de cuarenta cartas, sin ochos ni nueves.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "La carta más fuerte no es un rey: es el ancho de espada.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Le siguen el ancho de basto y los sietes de espada y de oro.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Lo raro: le podés hacer señas a tu compañero. Y vale.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Levantar las cejas, por ejemplo, avisa que tenés el ancho de espada.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Guiñar un ojo, el ancho de basto. Morderse el labio, un tres.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Y si el rival te está mirando, hacés señas falsas para engañarlo.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "El mejor envido es treinta y tres: siete y seis del mismo palo.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Pero lo podés cantar con cartas malas: el farol es parte del juego.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Se juega a treinta: quince malas y quince buenas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "En el truco no gana el de mejores cartas: gana el que mejor miente.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

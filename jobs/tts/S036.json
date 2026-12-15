@@ -1,0 +1,74 @@
+{
+ "id": "S036",
+ "formato": "9:16",
+ "out_dir": "media/S036/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Esperar una hora después de comer para meterte al agua? Es un mito.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "La idea era que la sangre se iba al estómago.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Sin sangre en brazos y piernas, vendría un calambre y te hundirías.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Uno de los primeros registros es un manual scout de mil novecientos ocho.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Otro manual, de mil novecientos dieciocho, pedía esperar hora y media.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Pero, ¿alguien lo había comprobado?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "En dos mil once, la Cruz Roja revisó cincuenta años de estudios.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Resultado: ningún caso de ahogamiento por haber comido antes.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Nadar dentro de la hora de comer no aumenta el riesgo de ahogarse.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Si nadás fuerte con la panza llena, como mucho, algo de molestia.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Así que la próxima vez que te digan que esperes una hora: es un mito.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

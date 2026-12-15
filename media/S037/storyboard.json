@@ -1,0 +1,157 @@
+{
+ "id": "S037",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "H",
+ "idea": "I042",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-15",
+  "notas": "Fuentes abiertas el 15/12: Pagat (Argentinean Truco): baraja española de 40 cartas (1–7 y 10–12, sin 8 ni 9); orden de cartas bravas: ancho de espada, ancho de basto, 7 de espada, 7 de oro; señas al compañero permitidas (cejas arriba = ancho de espada, guiñar un ojo = ancho de basto, morder el labio = un 3), señas falsas para confundir; farolear y apostar sin importar las cartas es parte del juego; envido máximo 33 (7 y 6 del mismo palo); partida a 30 (15 malas y 15 buenas). El Cronista (08/07/2026) y La Nación (2011): baraja de 40 sin ochos ni nueves, 30 puntos malas y buenas, juego de engaño. El origen se discute (Cataluña/Provenza o mundo árabe): por eso el guion no afirma un origen."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Acá *mentir* vale",
+   "etiqueta": "TRUCO",
+   "pose": "feliz",
+   "iconos": [
+    "ojo"
+   ],
+   "escenario": "interior",
+   "fondo3d": "ciudad",
+   "narracion": "El truco: el juego de cartas donde *mentir* está permitido.",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "40 cartas",
+    "sin *8* ni *9*"
+   ],
+   "pose": "sostiene",
+   "escenario": "interior",
+   "fuente": "Pagat · El Cronista",
+   "narracion": "Se juega con la baraja española de *cuarenta* cartas, sin ochos ni nueves.",
+   "id": "s02"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "espada",
+     "en": "espada"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Pagat",
+   "narracion": "La carta más fuerte no es un rey: es el *ancho* de espada.",
+   "id": "s03"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Las *bravas*",
+   "items": [
+    "1 de espada",
+    "1 de basto",
+    "7 de espada",
+    "7 de oro"
+   ],
+   "fuente": "Pagat",
+   "narracion": "Le siguen el ancho de basto y los *sietes* de espada y de oro.",
+   "id": "s04"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y las *señas*?",
+   "pose": "piensa",
+   "iconos": [
+    "ojo"
+   ],
+   "escenario": "interior",
+   "narracion": "Lo raro: le podés hacer *señas* a tu compañero. Y vale.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cejas arriba",
+    "= *ancho* de espada"
+   ],
+   "pose": "señala",
+   "escenario": "interior",
+   "fuente": "Pagat",
+   "narracion": "Levantar las cejas, por ejemplo, avisa que tenés el *ancho* de espada.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "stickers": [
+    "mate"
+   ],
+   "escenario": "interior",
+   "fuente": "Pagat",
+   "narracion": "Guiñar un ojo, el ancho de basto. Morderse el labio, un *tres*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Señas *falsas*",
+    "también"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "fuente": "Pagat",
+   "narracion": "Y si el rival te está mirando, hacés señas *falsas* para engañarlo.",
+   "id": "s08"
+  },
+  {
+   "tipo": "numero",
+   "valor": 33,
+   "etiqueta": "el envido más alto: 7 y 6 del mismo palo",
+   "fuente": "Pagat",
+   "iconos": [
+    "trofeo"
+   ],
+   "narracion": "El mejor envido es *treinta y tres*: siete y seis del mismo palo.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "interior",
+   "fuente": "Pagat",
+   "narracion": "Pero lo podés cantar con cartas malas: el *farol* es parte del juego.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "A 30 puntos:",
+    "*malas* y *buenas*"
+   ],
+   "pose": "neutral",
+   "escenario": "interior",
+   "fuente": "Pagat · El Cronista",
+   "narracion": "Se juega a treinta: quince *malas* y quince buenas.",
+   "id": "s11"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Gana el que *miente*",
+   "narracion": "En el truco no gana el de mejores cartas: gana el que mejor *miente*.",
+   "id": "s12"
+  }
+ ]
+}

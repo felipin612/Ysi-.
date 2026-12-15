@@ -1,0 +1,57 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-15",
+ "frases": {
+  "s01": {
+   "text": "Mañana hay lluvia de estrellas. Y desde Argentina no vas a ver ninguna.",
+   "generation_id": "L2tCNZqWGmKatC7TAxj6"
+  },
+  "s02": {
+   "text": "Se llaman Úrsidas, y aparecen cada diciembre, cerca de Navidad.",
+   "generation_id": "RrmNMPebWCIXQt1m8nWX"
+  },
+  "s03": {
+   "text": "Este año, su pico es este martes veintidós de diciembre.",
+   "generation_id": "YGeTEpHmpApL6N5hm4qW"
+  },
+  "s04": {
+   "text": "¿Y de dónde salen? De un cometa.",
+   "generation_id": "NJQfAnPkr4jMcC78SPnZ"
+  },
+  "s05": {
+   "text": "Son polvo del cometa Tuttle, que vuelve cerca del Sol cada trece años y medio.",
+   "generation_id": "tMpJijfZrtFD73AYqcuP"
+  },
+  "s06": {
+   "text": "En su mejor momento, hasta diez estrellas fugaces por hora.",
+   "generation_id": "iX3a27BPoIArhXEMhako"
+  },
+  "s07": {
+   "text": "Pocas, sí. Pero el problema para nosotros es otro.",
+   "generation_id": "QXCpezdDqMmVmqNry9iQ"
+  },
+  "s08": {
+   "text": "Parecen salir de la Osa Menor, muy al norte del cielo.",
+   "generation_id": "PjW6AStNfY1VD0IO4mpx"
+  },
+  "s09": {
+   "text": "Al sur de los catorce grados sur, ese punto nunca sale del horizonte.",
+   "generation_id": "rELy4XRO1ftU9END9di7"
+  },
+  "s10": {
+   "text": "Y toda Argentina está más al sur que eso.",
+   "generation_id": "m9CoH5V1P5c8TvmbbNS0"
+  },
+  "s11": {
+   "text": "Y ni en el norte será fácil: la Luna va a estar casi llena.",
+   "generation_id": "ed5xccHoYewyMqDJH6Nr"
+  },
+  "s12": {
+   "text": "Mañana llueven estrellas. Pero solo para el norte.",
+   "generation_id": "0ZYhJWmV0pdbVnD04ciH"
+  }
+ }
+}

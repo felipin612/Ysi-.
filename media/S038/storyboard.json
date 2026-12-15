@@ -1,0 +1,164 @@
+{
+ "id": "S038",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "escenario": "espacio",
+ "categoria": "D",
+ "idea": "I061",
+ "verificado": true,
+ "emocion": 0.55,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-15",
+  "notas": "Fuentes abiertas el 15/12: EarthSky (2026): pico estimado 22/12/2026 20:59 UTC (AMS), 5–10 meteoros por hora, radiante cerca de Kochab en la Osa Menor, para latitudes templadas del sur el radiante queda bajo el horizonte, Luna llena el 24/12 01:28 UTC (gibosa brillante). Star Walk: pico ~22:00 UTC del 22/12 (IMO), activas 17–26/12, ZHR 10, cometa 8P/Tuttle cada ~13,6 años, 'al sur de unos 14° S el radiante nunca sale'. IGN: pico 22/12 22 h UT, Luna casi llena. La afirmación sobre Argentina: su punto más al norte está al sur de los 21° S, es decir, todo el país queda al sur de 14° S. 22/12/2026 es martes (el Short sale el 21/12: 'mañana')."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "No la *vas a ver*",
+   "etiqueta": "22/12",
+   "pose": "triste",
+   "iconos": [
+    "estrella"
+   ],
+   "escenario": "espacio",
+   "fondo3d": "planeta",
+   "narracion": "Mañana hay lluvia de *estrellas*. Y desde Argentina no vas a ver ninguna.",
+   "id": "s01"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "Las *Úrsidas*",
+   "iconos": [
+    "estrella",
+    "calendario"
+   ],
+   "escenario": "espacio",
+   "fuente": "Star Walk · IGN",
+   "narracion": "Se llaman *Úrsidas*, y aparecen cada diciembre, cerca de Navidad.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pico:",
+    "*22 de diciembre*"
+   ],
+   "pose": "señala",
+   "escenario": "espacio",
+   "fuente": "IMO · AMS (vía Star Walk y EarthSky)",
+   "narracion": "Este año, su pico es este martes *veintidós* de diciembre.",
+   "id": "s03"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿De *dónde* vienen?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Y de dónde salen? De un *cometa*.",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Cometa",
+    "*8P/Tuttle*"
+   ],
+   "personaje": false,
+   "iconos": [
+    "cohete"
+   ],
+   "escenario": "espacio",
+   "fuente": "Star Walk · EarthSky",
+   "narracion": "Son polvo del cometa *Tuttle*, que vuelve cerca del Sol cada trece años y medio.",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 10,
+   "sufijo": " por hora",
+   "etiqueta": "estrellas fugaces en el mejor momento, con cielo oscuro",
+   "fuente": "Star Walk · EarthSky",
+   "iconos": [
+    "estrella"
+   ],
+   "narracion": "En su mejor momento, hasta *diez* estrellas fugaces por hora.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "espacio",
+   "narracion": "Pocas, sí. Pero el problema para nosotros es *otro*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "camina",
+   "texto": "Osa *Menor*",
+   "stickers": [
+    {
+     "n": "telescopio",
+     "en": "norte"
+    }
+   ],
+   "escenario": "espacio",
+   "fuente": "EarthSky · IGN",
+   "narracion": "Parecen salir de la Osa *Menor*, muy al norte del cielo.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Al sur de 14° S",
+    "el punto *no sale*"
+   ],
+   "pose": "explica",
+   "escenario": "espacio",
+   "fuente": "Star Walk",
+   "narracion": "Al sur de los catorce grados sur, ese punto *nunca* sale del horizonte.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "iconos": [
+    "bandera"
+   ],
+   "escenario": "campo",
+   "narracion": "Y toda Argentina está más al *sur* que eso.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Y encima:",
+    "Luna casi *llena*"
+   ],
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "espacio",
+   "personaje": false,
+   "fuente": "EarthSky · IGN",
+   "narracion": "Y ni en el norte será fácil: la Luna va a estar casi *llena*.",
+   "id": "s11"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Solo para el *norte*",
+   "narracion": "Mañana llueven estrellas. Pero solo para el *norte*.",
+   "id": "s12"
+  }
+ ]
+}

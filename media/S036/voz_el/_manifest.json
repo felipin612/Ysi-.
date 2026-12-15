@@ -1,0 +1,53 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-15",
+ "frases": {
+  "s01": {
+   "text": "¿Esperar una hora después de comer para meterte al agua? Es un mito.",
+   "generation_id": "O7eHfqQu1rBOviXFpC0h"
+  },
+  "s02": {
+   "text": "La idea era que la sangre se iba al estómago.",
+   "generation_id": "xEbzeQl97i11PbXyPSBq"
+  },
+  "s03": {
+   "text": "Sin sangre en brazos y piernas, vendría un calambre y te hundirías.",
+   "generation_id": "5VDa8t2UfHVT1GglAWju"
+  },
+  "s04": {
+   "text": "Uno de los primeros registros es un manual scout de mil novecientos ocho.",
+   "generation_id": "Ot6dusjxCO3e0Zn3VxVt"
+  },
+  "s05": {
+   "text": "Otro manual, de mil novecientos dieciocho, pedía esperar hora y media.",
+   "generation_id": "ez7jy07iHUw8RNfFaxeY"
+  },
+  "s06": {
+   "text": "Pero, ¿alguien lo había comprobado?",
+   "generation_id": "hNXualtZAju9RhbZiAAT"
+  },
+  "s07": {
+   "text": "En dos mil once, la Cruz Roja revisó cincuenta años de estudios.",
+   "generation_id": "Ju4jASRP5x9F1wgexxDM"
+  },
+  "s08": {
+   "text": "Resultado: ningún caso de ahogamiento por haber comido antes.",
+   "generation_id": "vwSLfqrlZ1kYC6qAG1up"
+  },
+  "s09": {
+   "text": "Nadar dentro de la hora de comer no aumenta el riesgo de ahogarse.",
+   "generation_id": "g6Ifx5SHGFwiRly51NzH"
+  },
+  "s10": {
+   "text": "Si nadás fuerte con la panza llena, como mucho, algo de molestia.",
+   "generation_id": "hyfbVR7WTvxzDCBgG5Bo"
+  },
+  "s11": {
+   "text": "Así que la próxima vez que te digan que esperes una hora: es un mito.",
+   "generation_id": "bUfuJ6KtpT9c0NI7LqwZ"
+  }
+ }
+}

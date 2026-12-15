@@ -1,0 +1,37 @@
+{
+ "id": "S039",
+ "idea": "I070",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué te da hipo? El hombre que lo tuvo 68 años",
+ "descripcion": "El hipo es un espasmo involuntario del diafragma seguido de un cierre rápido de las cuerdas vocales: ese cierre es el \"hic\". Lo disparan comer rápido o mucho, las bebidas con gas, el alcohol o los nervios. Los remedios caseros (aguantar la respiración, tomar agua fría, respirar en una bolsa de papel) no tienen prueba de que funcionen, aunque no hacen daño. Si dura más de 2 o 3 días, hay que consultar a un médico. El récord: Charles Osborne empezó a tener hipo en 1922 en Nebraska, al levantar un cerdo, y no paró hasta 1990: 68 años y, según una estimación, unos 430 millones de hipos. Se le fue de golpe y nadie sabe por qué.\n\nFuentes:\n- MSD Manuals, Hiccups. https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/hiccups\n- MedlinePlus, Hiccups. https://medlineplus.gov/hiccups.html\n- Guinness World Records, Longest attack of hiccups. https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups\n- Smithsonian Magazine (2022), The curious case of Charles Osborne. https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccupped-for-68-years-straight-180980232/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #hipo #datoscuriosos",
+ "etiquetas": [
+  "hipo",
+  "por qué da hipo",
+  "remedios para el hipo",
+  "Charles Osborne",
+  "cuerpo humano",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Un hombre tuvo hipo 68 años seguidos. Qué es el hipo y por qué los remedios caseros no tienen prueba. #cuerpohumano #hipo #datoscuriosos",
+ "miniatura": {
+  "idea": "Un hombre tuvo hipo durante 68 años",
+  "texto": "Años de *hipo*",
+  "composicion": "numero",
+  "numero": "68",
+  "protagonista": "reloj",
+  "paleta": "cuerpo",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Un hombre tuvo hipo durante sesenta y ocho años seguidos.",
+  "alternativas": [
+   "Aguantar la respiración para el hipo no tiene ninguna prueba.",
+   "Ese hic que hacés es tu garganta cerrándose de golpe."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}

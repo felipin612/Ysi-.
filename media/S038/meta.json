@@ -1,0 +1,37 @@
+{
+ "id": "S038",
+ "idea": "I061",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "La lluvia de estrellas de Navidad que desde Argentina no se ve",
+ "descripcion": "Las Úrsidas son la lluvia de meteoros de cada diciembre (activas del 17 al 26). En 2026 su pico es el martes 22 de diciembre, alrededor de las 21–22 UTC según la AMS y la IMO. Son polvo del cometa 8P/Tuttle, que vuelve cerca del Sol cada unos 13,6 años, y en su mejor momento dejan hasta unas 10 estrellas fugaces por hora con cielo oscuro. Parecen salir de la Osa Menor, cerca de la estrella Kochab, muy al norte del cielo: al sur de unos 14° S ese punto (el radiante) nunca sale del horizonte, y toda Argentina está más al sur. Además, este año la Luna va a estar casi llena (llena el 24/12).\n\nFuentes:\n- EarthSky, 2026 Ursid meteor shower: All you need to know. https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/\n- Star Walk, Ursids 2026. https://starwalk.space/en/news/ursids-meteor-shower\n- Instituto Geográfico Nacional (España), Úrsidas. https://astronomia.ign.es/en/web/guest/ursidas\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #astronomia #lluviadeestrellas #ursidas #datoscuriosos",
+ "etiquetas": [
+  "Úrsidas",
+  "lluvia de estrellas",
+  "lluvia de meteoros diciembre",
+  "astronomía",
+  "Argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Mañana hay lluvia de estrellas… pero desde Argentina no se ve ninguna. Te cuento por qué. #astronomia #lluviadeestrellas #ursidas #datoscuriosos",
+ "miniatura": {
+  "idea": "La lluvia de estrellas de Navidad no se ve desde Argentina",
+  "texto": "Acá *no* se ve",
+  "etiqueta": "22/12",
+  "composicion": "heroe",
+  "protagonista": "estrella",
+  "paleta": "espacio",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Mañana hay lluvia de estrellas. Y desde Argentina no vas a ver ninguna.",
+  "alternativas": [
+   "Hay una lluvia de estrellas en Navidad que el sur nunca ve.",
+   "Al sur de los 14 grados, esta lluvia de estrellas no existe."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

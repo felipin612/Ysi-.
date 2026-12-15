@@ -1,0 +1,57 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "CzkPDbeaChfMe9viILX7",
+ "creado": "2026-12-15",
+ "frases": {
+  "s01": {
+   "text": "El truco: el juego de cartas donde mentir está permitido.",
+   "generation_id": "7YPTCPoqIGRNoPCCxfXs"
+  },
+  "s02": {
+   "text": "Se juega con la baraja española de cuarenta cartas, sin ochos ni nueves.",
+   "generation_id": "TBPwpg1zKHM9Ie8DG8MJ"
+  },
+  "s03": {
+   "text": "La carta más fuerte no es un rey: es el ancho de espada.",
+   "generation_id": "n1j65zAHAOqwFF9YS4Cx"
+  },
+  "s04": {
+   "text": "Le siguen el ancho de basto y los sietes de espada y de oro.",
+   "generation_id": "KBcHBE0WXfB5jieEoR0u"
+  },
+  "s05": {
+   "text": "Lo raro: le podés hacer señas a tu compañero. Y vale.",
+   "generation_id": "r6nRnlqEPX52GTCi6LxD"
+  },
+  "s06": {
+   "text": "Levantar las cejas, por ejemplo, avisa que tenés el ancho de espada.",
+   "generation_id": "c7TELhQNCBEGsUkhPSUB"
+  },
+  "s07": {
+   "text": "Guiñar un ojo, el ancho de basto. Morderse el labio, un tres.",
+   "generation_id": "yPZHti86F5Vu0A3uBA9b"
+  },
+  "s08": {
+   "text": "Y si el rival te está mirando, hacés señas falsas para engañarlo.",
+   "generation_id": "wkdhQfTS8CJH3IYlBLsF"
+  },
+  "s09": {
+   "text": "El mejor envido es treinta y tres: siete y seis del mismo palo.",
+   "generation_id": "8rXojftdEsSlYjKocBX2"
+  },
+  "s10": {
+   "text": "Pero lo podés cantar con cartas malas: el farol es parte del juego.",
+   "generation_id": "2TCB3UsqnnS5Rudli3wt"
+  },
+  "s11": {
+   "text": "Se juega a treinta: quince malas y quince buenas.",
+   "generation_id": "ZfMIIieyj8jFkbxjEZkx"
+  },
+  "s12": {
+   "text": "En el truco no gana el de mejores cartas: gana el que mejor miente.",
+   "generation_id": "HgyuPTfeYGCX4rDW1ewN"
+  }
+ }
+}

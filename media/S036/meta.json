@@ -1,0 +1,38 @@
+{
+ "id": "S036",
+ "idea": "I073",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Hay que esperar una hora para nadar después de comer?",
+ "descripcion": "El consejo de esperar una hora (o más) después de comer para meterse al agua es un mito. La idea era que la sangre se iba al estómago, que brazos y piernas se quedaban sin ella y que venía un calambre. Uno de los primeros registros es el manual scout de 1908, y un manual de Girl Scouts de 1918 pedía esperar hora y media. En 2011 la Cruz Roja Americana revisó 50 años de estudios y no encontró casos de ahogamiento por haber comido antes, y su Consejo Asesor Científico concluye que nadar dentro de la hora de comer no aumenta el riesgo de ahogarse. Como mucho, nadar fuerte con la panza llena puede dar algo de molestia.\n\nFuentes:\n- American Red Cross, Does eating right before swimming have health risks or increase the risk of drowning? https://www.redcross.org/take-a-class/resources/articles/eating-before-swimming-myth\n- CBS8 VERIFY, Swimming 30 minutes after eating is not dangerous. https://www.cbs8.com/article/news/verify/swimming-30-minutes-after-eating-not-dangerous-drowning-risk-cramps-digestion-blood-flow/536-aa7cb9eb-072d-4d5f-a41b-c12d2c42b5d6\n- University of Texas, Think Twice (2019), Is it safe to swim on a full stomach? https://sites.utexas.edu/think-twice/2019/05/21/is-it-safe-to-swim-on-a-full-stomach/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #verano #mitos #datoscuriosos",
+ "etiquetas": [
+  "nadar después de comer",
+  "esperar una hora para nadar",
+  "mitos",
+  "verano",
+  "Cruz Roja",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Hay que esperar una hora para meterse al agua después de comer? La Cruz Roja revisó 50 años de estudios. #verano #mitos #datoscuriosos",
+ "miniatura": {
+  "idea": "Esperar una hora para nadar después de comer es un mito",
+  "texto": "Puro *mito*",
+  "etiqueta": "VERANO",
+  "composicion": "personaje",
+  "protagonista": "gota",
+  "pose": "sorpresa",
+  "paleta": "sol",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "¿Esperar una hora después de comer para meterte al agua? Es un mito.",
+  "alternativas": [
+   "La Cruz Roja buscó ahogados por comer antes de nadar. Encontró cero.",
+   "El consejo de esperar una hora para nadar sale de un manual de 1908."
+  ],
+  "tipo": "contradicción"
+ },
+ "demo": false
+}

@@ -1,0 +1,166 @@
+{
+ "id": "S039",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I070",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-15",
+  "notas": "Fuentes abiertas el 15/12: MSD Manuals (abr. 2026): espasmos involuntarios del diafragma seguidos de un cierre rápido y ruidoso de la glotis; la mayoría de los remedios no funcionan o apenas, ninguno mejor que otro, pero no hacen daño; consultar si dura más de 2 o 3 días (de inmediato con síntomas neurológicos). MedlinePlus (2025): el cierre de las cuerdas vocales causa el 'hic'; disparadores: comer rápido o mucho, bebidas con gas, alcohol, nervios o excitación; remedios (bolsa de papel, agua fría, aguantar la respiración): 'no hay prueba de que funcionen, pero no hacen daño'. Guinness World Records: Charles Osborne empezó en 1922 al levantar un cerdo y siguió hasta febrero de 1990. Smithsonian (2022): 13/06/1922, Nebraska, 68 años, unos 430 millones de hipos estimados (cifra de una estimación publicada; se dice 'se estima'), paró en 1990 por razones desconocidas."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "68 años con *hipo*",
+   "etiqueta": "CUERPO",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "interior",
+   "fondo3d": "reloj",
+   "narracion": "Un hombre tuvo *hipo* durante sesenta y ocho años seguidos.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué *es* el hipo?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Pero antes: ¿qué pasa en tu cuerpo cuando te da *hipo*?",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Diafragma:",
+    "*espasmo*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "MSD Manuals",
+   "narracion": "Tu diafragma, el músculo con el que respirás, se contrae *solo*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "tema": "rayosx",
+   "iconos": [
+    "rayo"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "MedlinePlus",
+   "narracion": "Enseguida se cierran las cuerdas vocales. Ese golpe es el *hic*.",
+   "pose": "explica",
+   "id": "s04"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo *dispara*",
+   "items": [
+    "Comer rápido",
+    "Bebidas con gas",
+    "Alcohol",
+    "Nervios"
+   ],
+   "fuente": "MedlinePlus",
+   "narracion": "Lo disparan comer rápido, las bebidas con *gas*, el alcohol o los nervios.",
+   "id": "s05"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Y los remedios? Aguantar el aire, tomar agua fría, respirar en una *bolsa*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Remedios caseros:",
+    "*sin* prueba"
+   ],
+   "pose": "señala",
+   "escenario": "interior",
+   "fuente": "MedlinePlus · MSD Manuals",
+   "narracion": "No hay *prueba* de que funcionen. Eso sí, no hacen daño.",
+   "id": "s07"
+  },
+  {
+   "tipo": "escenario",
+   "tema": "archivo",
+   "pose": "camina",
+   "texto": "Nebraska, *1922*",
+   "escenario": "campo",
+   "fuente": "Smithsonian (2022)",
+   "narracion": "Ahora sí: en mil novecientos veintidós, Charles Osborne levantaba un *cerdo*.",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "tema": "archivo",
+   "pose": "sorpresa",
+   "escenario": "campo",
+   "fuente": "Guinness World Records",
+   "narracion": "Se cayó, y el hipo no se le fue *más*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "numero",
+   "valor": 430,
+   "sufijo": " millones",
+   "etiqueta": "de hipos, según una estimación",
+   "fuente": "Smithsonian (2022)",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "Se estima que tuvo unos *cuatrocientos treinta* millones de hipos.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Paró en 1990",
+    "sin saber *por qué*"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "fuente": "Guinness · Smithsonian",
+   "narracion": "En mil novecientos noventa se le fue de golpe, y nadie sabe *por qué*.",
+   "id": "s11"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "alerta"
+   ],
+   "stickers": [
+    "pildora"
+   ],
+   "escenario": "interior",
+   "fuente": "MSD Manuals",
+   "narracion": "Si a vos te dura más de dos o tres días, consultá a un *médico*.",
+   "id": "s12"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Récord: *68 años*",
+   "narracion": "Tu hipo dura minutos. El de Osborne, *sesenta y ocho* años.",
+   "id": "s13"
+  }
+ ]
+}

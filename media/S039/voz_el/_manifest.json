@@ -1,0 +1,61 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-15",
+ "frases": {
+  "s01": {
+   "text": "Un hombre tuvo hipo durante sesenta y ocho años seguidos.",
+   "generation_id": "q1a29S93OfUJiPi74B5C"
+  },
+  "s02": {
+   "text": "Pero antes: ¿qué pasa en tu cuerpo cuando te da hipo?",
+   "generation_id": "VruTw389CLernQv0DgTJ"
+  },
+  "s03": {
+   "text": "Tu diafragma, el músculo con el que respirás, se contrae solo.",
+   "generation_id": "7B2hF50JKJREdLo2NwDm"
+  },
+  "s04": {
+   "text": "Enseguida se cierran las cuerdas vocales. Ese golpe es el hic.",
+   "generation_id": "QFIGqqHnNPpt4FW2aTAz"
+  },
+  "s05": {
+   "text": "Lo disparan comer rápido, las bebidas con gas, el alcohol o los nervios.",
+   "generation_id": "c5NZloA0s6HWFcDB9bLN"
+  },
+  "s06": {
+   "text": "¿Y los remedios? Aguantar el aire, tomar agua fría, respirar en una bolsa.",
+   "generation_id": "Mk6zA3xWeREdtbFBGU4w"
+  },
+  "s07": {
+   "text": "No hay prueba de que funcionen. Eso sí, no hacen daño.",
+   "generation_id": "XPVwKl7eDvVIxgDHzWwj"
+  },
+  "s08": {
+   "text": "Ahora sí: en mil novecientos veintidós, Charles Osborne levantaba un cerdo.",
+   "generation_id": "z0Vi6nvqyZWf9CjA0B44"
+  },
+  "s09": {
+   "text": "Se cayó, y el hipo no se le fue más.",
+   "generation_id": "OhDnUQWMivWyI1JZ6Lvj"
+  },
+  "s10": {
+   "text": "Se estima que tuvo unos cuatrocientos treinta millones de hipos.",
+   "generation_id": "5HmGNwSU0f6zoBuPpk8y"
+  },
+  "s11": {
+   "text": "En mil novecientos noventa se le fue de golpe, y nadie sabe por qué.",
+   "generation_id": "FtYjElgFBagevitNPmjx"
+  },
+  "s12": {
+   "text": "Si a vos te dura más de dos o tres días, consultá a un médico.",
+   "generation_id": "8k41CB4gFZb2kRqMeU2i"
+  },
+  "s13": {
+   "text": "Tu hipo dura minutos. El de Osborne, sesenta y ocho años.",
+   "generation_id": "sG7ZDrqiJ4YnXgijtfvj"
+  }
+ }
+}
