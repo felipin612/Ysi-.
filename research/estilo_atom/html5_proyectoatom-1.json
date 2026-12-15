@@ -80,10 +80,10 @@
   "lufs_integrado": -14.2
  },
  "voz": {
-  "palabras": 290,
-  "palabras_por_seg": 3.02,
+  "palabras": 289,
+  "palabras_por_seg": 3.01,
   "primera_palabra_s": 0.0,
   "pausas_mayores_04s": 2,
-  "pausa_media_s": 0.04
+  "pausa_media_s": 0.038
  }
 }

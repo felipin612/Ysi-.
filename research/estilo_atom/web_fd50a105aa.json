@@ -23,7 +23,7 @@
   9.6
  ],
  "movimiento": {
-  "flujo_medio": 1.491,
+  "flujo_medio": 1.49,
   "flujo_p90": 4.337,
   "zoom_medio": -0.0726,
   "cuadros_con_zoom_%": 50.8,
@@ -73,7 +73,7 @@
   "palabras": 196,
   "palabras_por_seg": 3.21,
   "primera_palabra_s": 0.0,
-  "pausas_mayores_04s": 12,
-  "pausa_media_s": 0.05
+  "pausas_mayores_04s": 13,
+  "pausa_media_s": 0.049
  }
 }
