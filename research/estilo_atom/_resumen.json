@@ -1,0 +1,86 @@
+[
+ {
+  "id": "html5_proyectoatom-1",
+  "duracion": 96.4,
+  "planos": 16,
+  "plano_medio_s": 6.02,
+  "cortes_por_10s": 1.66
+ },
+ {
+  "id": "web_0147d0e7db",
+  "duracion": 52.88,
+  "planos": 11,
+  "plano_medio_s": 4.81,
+  "cortes_por_10s": 2.08
+ },
+ {
+  "id": "web_1a7ba1b14e",
+  "duracion": 67.17,
+  "planos": 15,
+  "plano_medio_s": 4.48,
+  "cortes_por_10s": 2.23
+ },
+ {
+  "id": "web_46089c9199",
+  "duracion": 66.4,
+  "planos": 10,
+  "plano_medio_s": 6.64,
+  "cortes_por_10s": 1.51
+ },
+ {
+  "id": "web_47c40de00f",
+  "duracion": 53.37,
+  "planos": 7,
+  "plano_medio_s": 7.62,
+  "cortes_por_10s": 1.31
+ },
+ {
+  "id": "web_8ad60d2c48",
+  "duracion": 64.23,
+  "planos": 6,
+  "plano_medio_s": 10.71,
+  "cortes_por_10s": 0.93
+ },
+ {
+  "id": "web_a65fdb9bf1",
+  "duracion": 60.23,
+  "planos": 3,
+  "plano_medio_s": 20.08,
+  "cortes_por_10s": 0.5
+ },
+ {
+  "id": "web_aacb9a9ea5",
+  "duracion": 19.0,
+  "planos": 8,
+  "plano_medio_s": 2.38,
+  "cortes_por_10s": 4.21
+ },
+ {
+  "id": "web_e84a371ca0",
+  "duracion": 63.52,
+  "planos": 6,
+  "plano_medio_s": 10.59,
+  "cortes_por_10s": 0.94
+ },
+ {
+  "id": "web_ea5ff17c3e",
+  "duracion": 123.3,
+  "planos": 2,
+  "plano_medio_s": 61.65,
+  "cortes_por_10s": 0.16
+ },
+ {
+  "id": "web_fd50a105aa",
+  "duracion": 62.17,
+  "planos": 9,
+  "plano_medio_s": 6.91,
+  "cortes_por_10s": 1.45
+ },
+ {
+  "id": "web_ff49934983",
+  "duracion": 76.42,
+  "planos": 1,
+  "plano_medio_s": 76.42,
+  "cortes_por_10s": 0.13
+ }
+]

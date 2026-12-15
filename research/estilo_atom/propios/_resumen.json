@@ -1,0 +1,30 @@
+[
+ {
+  "id": "S032",
+  "duracion": 43.14,
+  "planos": 3,
+  "plano_medio_s": 14.37,
+  "cortes_por_10s": 0.7
+ },
+ {
+  "id": "S033",
+  "duracion": 36.69,
+  "planos": 5,
+  "plano_medio_s": 7.33,
+  "cortes_por_10s": 1.36
+ },
+ {
+  "id": "S034",
+  "duracion": 38.4,
+  "planos": 8,
+  "plano_medio_s": 4.8,
+  "cortes_por_10s": 2.08
+ },
+ {
+  "id": "S035",
+  "duracion": 34.15,
+  "planos": 6,
+  "plano_medio_s": 5.69,
+  "cortes_por_10s": 1.76
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "id": "web_8ad60d2c48",
+ "ancho": 720,
+ "alto": 1280,
+ "fps": 60.0,
+ "duracion": 64.23,
+ "planos": 6,
+ "plano_medio_s": 10.71,
+ "plano_mediana_s": 9.64,
+ "plano_min_s": 3.28,
+ "plano_max_s": 21.12,
+ "cortes_por_10s": 0.93,
+ "primer_corte_s": 7.68,
+ "duraciones_planos": [
+  7.68,
+  21.12,
+  5.05,
+  3.28,
+  11.6,
+  15.5
+ ],
+ "movimiento": {
+  "flujo_medio": 2.038,
+  "flujo_p90": 4.683,
+  "zoom_medio": -0.1192,
+  "cuadros_con_zoom_%": 57.8,
+  "paneo_medio_x": -0.284,
+  "paneo_medio_y": -0.04,
+  "cuadros_quietos_%": 12.9
+ },
+ "color": {
+  "brillo_medio": 0.493,
+  "saturacion_media": 0.567,
+  "brillo_desvio": 0.153
+ },
+ "paleta": [
+  {
+   "hex": "#11183c",
+   "peso": 0.356
+  },
+  {
+   "hex": "#744a3b",
+   "peso": 0.234
+  },
+  {
+   "hex": "#c18b73",
+   "peso": 0.189
+  },
+  {
+   "hex": "#3e5885",
+   "peso": 0.081
+  },
+  {
+   "hex": "#eedac0",
+   "peso": 0.073
+  },
+  {
+   "hex": "#71acad",
+   "peso": 0.067
+  }
+ ],
+ "texto": {
+  "cuadros_con_texto_%": 79.8,
+  "altura_texto_media": 0.343
+ },
+ "audio": {
+  "lufs_integrado": -21.2
+ },
+ "voz": {
+  "palabras": 201,
+  "palabras_por_seg": 3.19,
+  "primera_palabra_s": 0.0,
+  "pausas_mayores_04s": 14,
+  "pausa_media_s": 0.061
+ }
+}

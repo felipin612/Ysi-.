@@ -1,0 +1,89 @@
+{
+ "id": "html5_proyectoatom-1",
+ "ancho": 720,
+ "alto": 1280,
+ "fps": 30.0,
+ "duracion": 96.4,
+ "titulo": "ATOM · Tu IA hace el video viral. Tú solo lo subes. (1)",
+ "url": "https://proyectoatom.lat/",
+ "vistas": null,
+ "planos": 16,
+ "plano_medio_s": 6.02,
+ "plano_mediana_s": 4.78,
+ "plano_min_s": 2.6,
+ "plano_max_s": 11.07,
+ "cortes_por_10s": 1.66,
+ "primer_corte_s": 8.33,
+ "duraciones_planos": [
+  8.33,
+  4.83,
+  4.2,
+  11.07,
+  3.9,
+  4.73,
+  3.67,
+  3.83,
+  2.6,
+  10.07,
+  4.37,
+  6.17,
+  9.1,
+  4.3,
+  9.93,
+  5.17
+ ],
+ "movimiento": {
+  "flujo_medio": 3.26,
+  "flujo_p90": 9.334,
+  "zoom_medio": 0.279,
+  "cuadros_con_zoom_%": 70.6,
+  "paneo_medio_x": 0.515,
+  "paneo_medio_y": -0.176,
+  "cuadros_quietos_%": 1.4
+ },
+ "color": {
+  "brillo_medio": 0.681,
+  "saturacion_media": 0.448,
+  "brillo_desvio": 0.252
+ },
+ "paleta": [
+  {
+   "hex": "#1e1c36",
+   "peso": 0.275
+  },
+  {
+   "hex": "#a6d0e4",
+   "peso": 0.185
+  },
+  {
+   "hex": "#f0cc9b",
+   "peso": 0.167
+  },
+  {
+   "hex": "#6b3fb2",
+   "peso": 0.136
+  },
+  {
+   "hex": "#f6f5f8",
+   "peso": 0.133
+  },
+  {
+   "hex": "#9a2e1c",
+   "peso": 0.104
+  }
+ ],
+ "texto": {
+  "cuadros_con_texto_%": 94.2,
+  "altura_texto_media": 0.354
+ },
+ "audio": {
+  "lufs_integrado": -14.2
+ },
+ "voz": {
+  "palabras": 290,
+  "palabras_por_seg": 3.02,
+  "primera_palabra_s": 0.0,
+  "pausas_mayores_04s": 2,
+  "pausa_media_s": 0.04
+ }
+}
