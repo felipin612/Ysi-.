@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T19:29:23-03:00",
+ "actualizado": "2026-12-16T20:00:26-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Informe 16/12 listo; correo 20:00 pendiente",
-   "progreso": 90,
-   "ultima_actividad": "2026-12-16T19:29:23-03:00",
+   "estado": "completado",
+   "tarea": "Informe diario 16/12 enviado 20:00; L007 alerta; reprogramar 17/12 08:00",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-16T20:00:26-03:00",
    "errores": [],
    "pendientes": []
   },
