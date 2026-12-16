@@ -53,3 +53,8 @@
 {"t": "2026-12-16T15:17:34-03:00", "trabajador": "youtube", "accion": "set", "datos": ["con_errores", "S028 rechazado 12:30 (límite diario) → 24/12 19:30; YouTube pasa a 1 subida por día a la noche (7 Shorts movidos); L007 hoy 18:00 programado", "100"]}
 {"t": "2026-12-16T15:17:34-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S027 y S028 publicados; S038 programado 21/12 12:30", "100"]}
 {"t": "2026-12-16T15:17:34-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S027 y S028 publicados; S038 programado 21/12 13:00", "100"]}
+{"t": "2026-12-16T19:24:33-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 16/12 y informe diario", "20"]}
+{"t": "2026-12-16T19:24:33-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 16/12", "30"]}
+{"t": "2026-12-16T19:28:51-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 16/12 listas; alerta L007 enviada", "80"]}
+{"t": "2026-12-16T19:29:23-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 16/12 guardadas (data/stats/2026-12-16.json); informe data/reports/2026-12-16.md; alerta L007 enviada", "100"]}
+{"t": "2026-12-16T19:29:23-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe 16/12 listo; correo 20:00 pendiente", "90"]}

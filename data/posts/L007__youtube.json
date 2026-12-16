@@ -20,5 +20,11 @@
    "t": "2026-12-10T07:52:09-03:00",
    "archivo": "L007_v4.mp4"
   }
- ]
+ ],
+ "estado_verificado_16_12": {
+  "hora": "2026-12-16T19:36:00-03:00",
+  "buffer_status": "error",
+  "buffer_error": "The daily posting limit for this channel has been reached",
+  "nota": "NO publicado. Programado originalmente 16/12 18:00 ART. Pendiente reprogramar (Director, sin superar el cupo diario de YouTube)."
+ }
 }
