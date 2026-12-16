@@ -1,0 +1,132 @@
+{
+ "pieza": "S041",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.449,
+  "BAK": 4.102,
+  "OVRL": 3.234,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.528,
+   "BAK": 4.163,
+   "OVRL": 3.331,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.6
+  },
+  "limite_30dB": {
+   "SIG": 3.53,
+   "BAK": 4.163,
+   "OVRL": 3.334,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.6
+  },
+  "doble_pasada": {
+   "SIG": 3.543,
+   "BAK": 4.166,
+   "OVRL": 3.343,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.1
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.518,
+   "BAK": 4.155,
+   "OVRL": 3.318,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.53,
+   "BAK": 4.173,
+   "OVRL": 3.334,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.527,
+   "BAK": 4.176,
+   "OVRL": 3.333,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.53,
+  "BAK": 4.171,
+  "OVRL": 3.332,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.5,
+  "despues": -10.2,
+  "reduccion_db": 6.7,
+  "cuadros": 56
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.94,
+   "300-1000Hz": 42.0,
+   "1000-3000Hz": 35.1,
+   "3000-6000Hz": 29.57,
+   "6000-10000Hz": 21.49,
+   "10000-16000Hz": 7.58
+  },
+  "despues": {
+   "80-300Hz": 38.46,
+   "300-1000Hz": 41.5,
+   "1000-3000Hz": 34.52,
+   "3000-6000Hz": 28.94,
+   "6000-10000Hz": 21.02,
+   "10000-16000Hz": 5.16
+  },
+  "cambio_db": {
+   "80-300Hz": -0.48,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.58,
+   "3000-6000Hz": -0.63,
+   "6000-10000Hz": -0.47,
+   "10000-16000Hz": -2.42
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.2,
+  "correlacion_con_espectro_de_voz": 0.971
+ },
+ "whisper": {
+  "palabras_antes": 130,
+  "palabras_despues": 129,
+  "diferencia": 0.0116,
+  "antes": "En la luna, el cielo es negro, incluso de día. ¿Y por qué acá lo vemos celeste? La luz del sol parece blanca, pero trae todos los colores del arco iris. Al chocar con el aire, el azul rebota para todos lados. Porque viaja en ondas más cortas que el rojo. El azul se dispersa casi diez veces más que el rojo. Y el violeta, que rebota todavía más, tus ojos captan mejor el azul. Y el sol manda más azul",
+  "despues": "En la luna, el cielo es negro, incluso de día. ¿Y por qué acá lo vemos celeste? La luz del sol parece blanca, pero trae todos los colores del arcoíris. Al chocar con el aire, el azul rebota para todos lados, porque viaja en ondas más cortas que el rojo. El azul se dispersa casi diez veces más que el rojo. ¿Y el violeta, que rebota todavía más? Tus ojos captan mejor el azul. Y el sol manda más azul"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.4,
+  "final_lufs": -15.1,
+  "final_tp": -1.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 12,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 12,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 39.2,
+  "duracion_despues": 39.168,
+  "cuadros_antes": 1174,
+  "cuadros_despues": 1174,
+  "aac_kbps_antes": 94,
+  "aac_kbps_despues": 147,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

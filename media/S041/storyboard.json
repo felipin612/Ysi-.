@@ -26,7 +26,78 @@
    "escenario": "espacio",
    "fondo3d": "planeta",
    "narracion": "En la Luna, el cielo es *negro*. Incluso de día.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "la",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "Luna,",
+     "t0": 0.232,
+     "t1": 0.411
+    },
+    {
+     "w": "el",
+     "t0": 0.679,
+     "t1": 0.714
+    },
+    {
+     "w": "cielo",
+     "t0": 0.714,
+     "t1": 0.893
+    },
+    {
+     "w": "es",
+     "t0": 0.893,
+     "t1": 1.0
+    },
+    {
+     "w": "negro.",
+     "t0": 1.0,
+     "t1": 1.214
+    },
+    {
+     "w": "Incluso",
+     "t0": 1.429,
+     "t1": 1.643
+    },
+    {
+     "w": "de",
+     "t0": 1.643,
+     "t1": 1.857
+    },
+    {
+     "w": "día.",
+     "t0": 1.857,
+     "t1": 2.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en la luna el cielo es negro incluso de dia"
+   },
+   "audio": "media/S041/voz/s01.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S041/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -37,7 +108,53 @@
    ],
    "escenario": "campo",
    "narracion": "¿Y por qué acá lo vemos *celeste*?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "por",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "qué",
+     "t0": 0.268,
+     "t1": 0.375
+    },
+    {
+     "w": "acá",
+     "t0": 0.375,
+     "t1": 0.482
+    },
+    {
+     "w": "lo",
+     "t0": 0.482,
+     "t1": 0.625
+    },
+    {
+     "w": "vemos",
+     "t0": 0.625,
+     "t1": 0.768
+    },
+    {
+     "w": "celeste?",
+     "t0": 0.768,
+     "t1": 1.179
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y por que aca lo vemos celeste"
+   },
+   "audio": "media/S041/voz/s02.wav",
+   "dur": 2.5,
+   "acentos": []
   },
   {
    "tipo": "texto",
@@ -49,7 +166,97 @@
    "escenario": "campo",
    "fuente": "NASA Space Place",
    "narracion": "La luz del Sol parece blanca, pero trae *todos* los colores del arcoíris.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "luz",
+     "t0": 0.125,
+     "t1": 0.25
+    },
+    {
+     "w": "del",
+     "t0": 0.25,
+     "t1": 0.411
+    },
+    {
+     "w": "Sol",
+     "t0": 0.411,
+     "t1": 0.589
+    },
+    {
+     "w": "parece",
+     "t0": 0.589,
+     "t1": 0.839
+    },
+    {
+     "w": "blanca,",
+     "t0": 0.839,
+     "t1": 1.268
+    },
+    {
+     "w": "pero",
+     "t0": 1.393,
+     "t1": 1.5
+    },
+    {
+     "w": "trae",
+     "t0": 1.5,
+     "t1": 1.768
+    },
+    {
+     "w": "todos",
+     "t0": 1.768,
+     "t1": 1.911
+    },
+    {
+     "w": "los",
+     "t0": 1.911,
+     "t1": 2.161
+    },
+    {
+     "w": "colores",
+     "t0": 2.161,
+     "t1": 2.518
+    },
+    {
+     "w": "del",
+     "t0": 2.518,
+     "t1": 2.643
+    },
+    {
+     "w": "arcoíris.",
+     "t0": 2.643,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la luz del sol parece blanca pero trae todos los colores del arcoiris"
+   },
+   "audio": "media/S041/voz/s03.wav",
+   "dur": 3.73,
+   "stickers": [
+    {
+     "n": "rayo",
+     "en": "luz",
+     "a": 6
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "golpe",
+     "w": "todos"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -61,7 +268,79 @@
    "escenario": "laboratorio",
    "fuente": "NASA Space Place",
    "narracion": "Al chocar con el aire, el azul *rebota* para todos lados.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "chocar",
+     "t0": 0.143,
+     "t1": 0.375
+    },
+    {
+     "w": "con",
+     "t0": 0.375,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.5,
+     "t1": 0.607
+    },
+    {
+     "w": "aire,",
+     "t0": 0.607,
+     "t1": 0.768
+    },
+    {
+     "w": "el",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "azul",
+     "t0": 1.036,
+     "t1": 1.196
+    },
+    {
+     "w": "rebota",
+     "t0": 1.196,
+     "t1": 1.554
+    },
+    {
+     "w": "para",
+     "t0": 1.554,
+     "t1": 1.732
+    },
+    {
+     "w": "todos",
+     "t0": 1.732,
+     "t1": 1.929
+    },
+    {
+     "w": "lados.",
+     "t0": 1.929,
+     "t1": 2.161
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al chocar con el aire el azul rebota para todos lados"
+   },
+   "audio": "media/S041/voz/s04.wav",
+   "dur": 2.78,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "rebota"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -84,7 +363,68 @@
    },
    "fuente": "NASA Space Place",
    "narracion": "Porque viaja en ondas más *cortas* que el rojo.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "viaja",
+     "t0": 0.214,
+     "t1": 0.518
+    },
+    {
+     "w": "en",
+     "t0": 0.518,
+     "t1": 0.607
+    },
+    {
+     "w": "ondas",
+     "t0": 0.607,
+     "t1": 0.804
+    },
+    {
+     "w": "más",
+     "t0": 0.804,
+     "t1": 0.964
+    },
+    {
+     "w": "cortas",
+     "t0": 0.964,
+     "t1": 1.339
+    },
+    {
+     "w": "que",
+     "t0": 1.339,
+     "t1": 1.446
+    },
+    {
+     "w": "el",
+     "t0": 1.446,
+     "t1": 1.536
+    },
+    {
+     "w": "rojo.",
+     "t0": 1.536,
+     "t1": 1.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "porque viaja en ondas mas cortas que el rojo"
+   },
+   "audio": "media/S041/voz/s05.wav",
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -97,7 +437,79 @@
     "rayo"
    ],
    "narracion": "El azul se dispersa casi *diez* veces más que el rojo.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "azul",
+     "t0": 0.143,
+     "t1": 0.321
+    },
+    {
+     "w": "se",
+     "t0": 0.321,
+     "t1": 0.446
+    },
+    {
+     "w": "dispersa",
+     "t0": 0.446,
+     "t1": 0.929
+    },
+    {
+     "w": "casi",
+     "t0": 0.929,
+     "t1": 1.107
+    },
+    {
+     "w": "diez",
+     "t0": 1.107,
+     "t1": 1.375
+    },
+    {
+     "w": "veces",
+     "t0": 1.375,
+     "t1": 1.661
+    },
+    {
+     "w": "más",
+     "t0": 1.661,
+     "t1": 1.839
+    },
+    {
+     "w": "que",
+     "t0": 1.839,
+     "t1": 1.982
+    },
+    {
+     "w": "el",
+     "t0": 1.982,
+     "t1": 2.071
+    },
+    {
+     "w": "rojo.",
+     "t0": 2.071,
+     "t1": 2.304
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el azul se dispersa casi diez veces mas que el rojo"
+   },
+   "audio": "media/S041/voz/s06.wav",
+   "dur": 2.92,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "diez"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -108,7 +520,58 @@
    "escenario": "campo",
    "fuente": "Scientific American",
    "narracion": "¿Y el *violeta*, que rebota todavía más?",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.196
+    },
+    {
+     "w": "violeta,",
+     "t0": 0.196,
+     "t1": 0.554
+    },
+    {
+     "w": "que",
+     "t0": 0.643,
+     "t1": 0.696
+    },
+    {
+     "w": "rebota",
+     "t0": 0.696,
+     "t1": 1.018
+    },
+    {
+     "w": "todavía",
+     "t0": 1.018,
+     "t1": 1.232
+    },
+    {
+     "w": "más?",
+     "t0": 1.232,
+     "t1": 1.536
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el violeta que rebota todavia mas"
+   },
+   "audio": "media/S041/voz/s07.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -120,7 +583,107 @@
    "escenario": "campo",
    "fuente": "NWS Flagstaff · Scientific American",
    "narracion": "Tus ojos captan mejor el *azul*. Y el Sol manda más azul que violeta.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Tus",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ojos",
+     "t0": 0.143,
+     "t1": 0.357
+    },
+    {
+     "w": "captan",
+     "t0": 0.357,
+     "t1": 0.714
+    },
+    {
+     "w": "mejor",
+     "t0": 0.714,
+     "t1": 0.946
+    },
+    {
+     "w": "el",
+     "t0": 0.946,
+     "t1": 1.071
+    },
+    {
+     "w": "azul.",
+     "t0": 1.071,
+     "t1": 1.25
+    },
+    {
+     "w": "Y",
+     "t0": 1.25,
+     "t1": 1.804
+    },
+    {
+     "w": "el",
+     "t0": 1.804,
+     "t1": 1.911
+    },
+    {
+     "w": "Sol",
+     "t0": 1.911,
+     "t1": 2.054
+    },
+    {
+     "w": "manda",
+     "t0": 2.054,
+     "t1": 2.357
+    },
+    {
+     "w": "más",
+     "t0": 2.357,
+     "t1": 2.482
+    },
+    {
+     "w": "azul",
+     "t0": 2.482,
+     "t1": 2.714
+    },
+    {
+     "w": "que",
+     "t0": 2.714,
+     "t1": 2.857
+    },
+    {
+     "w": "violeta.",
+     "t0": 2.857,
+     "t1": 3.179
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tus ojos captan mejor el azul y el sol manda mas azul que violeta"
+   },
+   "audio": "media/S041/voz/s08.wav",
+   "dur": 3.8,
+   "stickers": [
+    {
+     "n": "ojo",
+     "en": "ojos",
+     "a": 6
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 36,
+     "tipo": "golpe",
+     "w": "azul"
+    },
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "azul"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -129,7 +692,74 @@
    "escenario": "campo",
    "fuente": "NASA Space Place",
    "narracion": "Al atardecer, la luz cruza mucha más *atmósfera* para llegarte.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "atardecer,",
+     "t0": 0.143,
+     "t1": 0.643
+    },
+    {
+     "w": "la",
+     "t0": 0.839,
+     "t1": 0.911
+    },
+    {
+     "w": "luz",
+     "t0": 0.911,
+     "t1": 1.054
+    },
+    {
+     "w": "cruza",
+     "t0": 1.054,
+     "t1": 1.393
+    },
+    {
+     "w": "mucha",
+     "t0": 1.393,
+     "t1": 1.554
+    },
+    {
+     "w": "más",
+     "t0": 1.554,
+     "t1": 1.75
+    },
+    {
+     "w": "atmósfera",
+     "t0": 1.75,
+     "t1": 2.214
+    },
+    {
+     "w": "para",
+     "t0": 2.214,
+     "t1": 2.375
+    },
+    {
+     "w": "llegarte.",
+     "t0": 2.375,
+     "t1": 2.696
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al atardecer la luz cruza mucha mas atmosfera para llegarte"
+   },
+   "audio": "media/S041/voz/s09.wav",
+   "dur": 3.31,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "atmósfera"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -137,13 +767,96 @@
    "stickers": [
     {
      "n": "nube",
-     "en": "camino"
+     "en": "camino",
+     "a": 28
     }
    ],
    "escenario": "campo",
    "fuente": "NASA Space Place · NWS",
    "narracion": "El azul se pierde en el camino. Llegan el *naranja* y el rojo.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "azul",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "se",
+     "t0": 0.304,
+     "t1": 0.446
+    },
+    {
+     "w": "pierde",
+     "t0": 0.446,
+     "t1": 0.732
+    },
+    {
+     "w": "en",
+     "t0": 0.732,
+     "t1": 0.821
+    },
+    {
+     "w": "el",
+     "t0": 0.821,
+     "t1": 0.893
+    },
+    {
+     "w": "camino.",
+     "t0": 0.893,
+     "t1": 1.161
+    },
+    {
+     "w": "Llegan",
+     "t0": 1.571,
+     "t1": 1.857
+    },
+    {
+     "w": "el",
+     "t0": 1.857,
+     "t1": 1.964
+    },
+    {
+     "w": "naranja",
+     "t0": 1.964,
+     "t1": 2.268
+    },
+    {
+     "w": "y",
+     "t0": 2.268,
+     "t1": 2.375
+    },
+    {
+     "w": "el",
+     "t0": 2.375,
+     "t1": 2.446
+    },
+    {
+     "w": "rojo.",
+     "t0": 2.446,
+     "t1": 2.661
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el azul se pierde en el camino llegan el naranja y el rojo"
+   },
+   "audio": "media/S041/voz/s10.wav",
+   "dur": 3.27,
+   "acentos": [
+    {
+     "f": 63,
+     "tipo": "golpe",
+     "w": "naranja"
+    }
+   ]
   },
   {
    "tipo": "escena3d",
@@ -151,13 +864,173 @@
    "fondo3d": "planeta",
    "fuente": "NASA Space Place · Royal Museums Greenwich",
    "narracion": "En *Marte* es al revés: el atardecer se ve azulado.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "Marte",
+     "t0": 0.143,
+     "t1": 0.464
+    },
+    {
+     "w": "es",
+     "t0": 0.464,
+     "t1": 0.571
+    },
+    {
+     "w": "al",
+     "t0": 0.571,
+     "t1": 0.679
+    },
+    {
+     "w": "revés:",
+     "t0": 0.679,
+     "t1": 1.0
+    },
+    {
+     "w": "el",
+     "t0": 1.357,
+     "t1": 1.482
+    },
+    {
+     "w": "atardecer",
+     "t0": 1.482,
+     "t1": 1.911
+    },
+    {
+     "w": "se",
+     "t0": 1.911,
+     "t1": 2.036
+    },
+    {
+     "w": "ve",
+     "t0": 2.036,
+     "t1": 2.143
+    },
+    {
+     "w": "azulado.",
+     "t0": 2.143,
+     "t1": 2.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en marte es al reves el atardecer se ve azulado"
+   },
+   "audio": "media/S041/voz/s11.wav",
+   "dur": 3.1,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S041/s11.mp4"
   },
   {
    "tipo": "cierre",
    "texto": "Sin aire, cielo *negro*",
    "narracion": "Y en la Luna, sin aire que disperse la luz, el cielo queda *negro*.",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "en",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "la",
+     "t0": 0.214,
+     "t1": 0.304
+    },
+    {
+     "w": "Luna,",
+     "t0": 0.304,
+     "t1": 0.571
+    },
+    {
+     "w": "sin",
+     "t0": 0.75,
+     "t1": 0.911
+    },
+    {
+     "w": "aire",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "que",
+     "t0": 1.107,
+     "t1": 1.25
+    },
+    {
+     "w": "disperse",
+     "t0": 1.25,
+     "t1": 1.696
+    },
+    {
+     "w": "la",
+     "t0": 1.696,
+     "t1": 1.768
+    },
+    {
+     "w": "luz,",
+     "t0": 1.768,
+     "t1": 1.964
+    },
+    {
+     "w": "el",
+     "t0": 2.286,
+     "t1": 2.375
+    },
+    {
+     "w": "cielo",
+     "t0": 2.375,
+     "t1": 2.589
+    },
+    {
+     "w": "queda",
+     "t0": 2.589,
+     "t1": 2.839
+    },
+    {
+     "w": "negro.",
+     "t0": 2.839,
+     "t1": 3.054
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en la luna sin aire que disperse la luz el cielo queda negro"
+   },
+   "audio": "media/S041/voz/s12.wav",
+   "dur": 3.68,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "negro"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 39.09,
+ "musica": "musica/pad_ambar.wav"
 }

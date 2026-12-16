@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S041",
+  "fecha": "2026-12-16T08:17:07-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S041_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S041_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.291,
+   "bordes": 0.068,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "versus",
+   "paleta": "sol",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'En la Luna el cielo es negro de día'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Cielo *negro*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'LUNA' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['cielo']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "versus (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'sol'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('versus', 'sol', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.291 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.068 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

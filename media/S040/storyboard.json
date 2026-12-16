@@ -26,7 +26,78 @@
    "escenario": "interior",
    "fondo3d": "cerebro",
    "narracion": "Estás por *bostezar*. Y la culpa la tiene este video.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Estás",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "por",
+     "t0": 0.339,
+     "t1": 0.5
+    },
+    {
+     "w": "bostezar.",
+     "t0": 0.5,
+     "t1": 0.964
+    },
+    {
+     "w": "Y",
+     "t0": 1.339,
+     "t1": 1.536
+    },
+    {
+     "w": "la",
+     "t0": 1.536,
+     "t1": 1.625
+    },
+    {
+     "w": "culpa",
+     "t0": 1.625,
+     "t1": 1.768
+    },
+    {
+     "w": "la",
+     "t0": 1.768,
+     "t1": 1.946
+    },
+    {
+     "w": "tiene",
+     "t0": 1.946,
+     "t1": 2.089
+    },
+    {
+     "w": "este",
+     "t0": 2.089,
+     "t1": 2.286
+    },
+    {
+     "w": "video.",
+     "t0": 2.286,
+     "t1": 2.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "estas por bostezar y la culpa la tiene este video"
+   },
+   "audio": "media/S040/voz/s01.wav",
+   "dur": 3.12,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S040/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -37,7 +108,51 @@
    ],
    "escenario": "interior",
    "narracion": "Pero ¿para qué *sirve* bostezar?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "¿para",
+     "t0": 0.196,
+     "t1": 0.446
+    },
+    {
+     "w": "qué",
+     "t0": 0.446,
+     "t1": 0.571
+    },
+    {
+     "w": "sirve",
+     "t0": 0.571,
+     "t1": 0.839
+    },
+    {
+     "w": "bostezar?",
+     "t0": 0.839,
+     "t1": 1.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero para que sirve bostezar"
+   },
+   "audio": "media/S040/voz/s02.wav",
+   "dur": 2.5,
+   "stickers": [
+    {
+     "n": "zzz",
+     "en": "bostezar",
+     "a": 26
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": []
   },
   {
    "tipo": "personaje",
@@ -47,7 +162,82 @@
    ],
    "escenario": "interior",
    "narracion": "Durante años se dijo que era por falta de *oxígeno*.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Durante",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "años",
+     "t0": 0.286,
+     "t1": 0.482
+    },
+    {
+     "w": "se",
+     "t0": 0.482,
+     "t1": 0.661
+    },
+    {
+     "w": "dijo",
+     "t0": 0.661,
+     "t1": 0.857
+    },
+    {
+     "w": "que",
+     "t0": 0.857,
+     "t1": 1.0
+    },
+    {
+     "w": "era",
+     "t0": 1.0,
+     "t1": 1.143
+    },
+    {
+     "w": "por",
+     "t0": 1.143,
+     "t1": 1.304
+    },
+    {
+     "w": "falta",
+     "t0": 1.304,
+     "t1": 1.518
+    },
+    {
+     "w": "de",
+     "t0": 1.518,
+     "t1": 1.661
+    },
+    {
+     "w": "oxígeno.",
+     "t0": 1.661,
+     "t1": 2.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "durante anos se dijo que era por falta de oxigeno"
+   },
+   "audio": "media/S040/voz/s03.wav",
+   "dur": 2.72,
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "oxígeno",
+     "a": 51
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "golpe",
+     "w": "oxígeno"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -60,7 +250,98 @@
    "escenario": "laboratorio",
    "fuente": "Provine et al. (1987), vía Frontiers for Young Minds",
    "narracion": "En mil novecientos ochenta y siete lo probaron: con oxígeno puro se bostezaba *igual*.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "mil",
+     "t0": 0.143,
+     "t1": 0.311
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.311,
+     "t1": 0.479
+    },
+    {
+     "w": "ochenta",
+     "t0": 0.479,
+     "t1": 0.646
+    },
+    {
+     "w": "y",
+     "t0": 0.646,
+     "t1": 0.814
+    },
+    {
+     "w": "siete",
+     "t0": 0.814,
+     "t1": 0.982
+    },
+    {
+     "w": "lo",
+     "t0": 0.982,
+     "t1": 1.446
+    },
+    {
+     "w": "probaron:",
+     "t0": 1.446,
+     "t1": 1.804
+    },
+    {
+     "w": "con",
+     "t0": 2.018,
+     "t1": 2.107
+    },
+    {
+     "w": "oxígeno",
+     "t0": 2.107,
+     "t1": 2.589
+    },
+    {
+     "w": "puro",
+     "t0": 2.589,
+     "t1": 2.786
+    },
+    {
+     "w": "se",
+     "t0": 2.786,
+     "t1": 2.929
+    },
+    {
+     "w": "bostezaba",
+     "t0": 2.929,
+     "t1": 3.411
+    },
+    {
+     "w": "igual.",
+     "t0": 3.411,
+     "t1": 3.571
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos ochenta y siete lo probaron con oxigeno puro se bostezaba igual"
+   },
+   "audio": "media/S040/voz/s04.wav",
+   "dur": 4.18,
+   "acentos": [
+    {
+     "f": 65,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 106,
+     "tipo": "golpe",
+     "w": "igual"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -72,7 +353,78 @@
    "escenario": "laboratorio",
    "fuente": "Frontiers for Young Minds · Cleveland Clinic",
    "narracion": "Una hipótesis actual: el bostezo ayuda a *enfriar* el cerebro.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Una",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "hipótesis",
+     "t0": 0.161,
+     "t1": 0.679
+    },
+    {
+     "w": "actual:",
+     "t0": 0.679,
+     "t1": 1.0
+    },
+    {
+     "w": "el",
+     "t0": 1.411,
+     "t1": 1.643
+    },
+    {
+     "w": "bostezo",
+     "t0": 1.643,
+     "t1": 2.054
+    },
+    {
+     "w": "ayuda",
+     "t0": 2.054,
+     "t1": 2.286
+    },
+    {
+     "w": "a",
+     "t0": 2.286,
+     "t1": 2.464
+    },
+    {
+     "w": "enfriar",
+     "t0": 2.464,
+     "t1": 2.839
+    },
+    {
+     "w": "el",
+     "t0": 2.839,
+     "t1": 2.946
+    },
+    {
+     "w": "cerebro.",
+     "t0": 2.946,
+     "t1": 3.304
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "una hipotesis actual el bostezo ayuda a enfriar el cerebro"
+   },
+   "audio": "media/S040/voz/s05.wav",
+   "dur": 3.92,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "enfriar"
+    }
+   ]
   },
   {
    "tipo": "barras",
@@ -91,7 +443,112 @@
    ],
    "fuente": "Gallup (2007), vía Smithsonian",
    "narracion": "Con una bolsa *caliente* en la frente, bostezaron el cuarenta y uno por ciento de las veces.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "una",
+     "t0": 0.143,
+     "t1": 0.286
+    },
+    {
+     "w": "bolsa",
+     "t0": 0.286,
+     "t1": 0.518
+    },
+    {
+     "w": "caliente",
+     "t0": 0.518,
+     "t1": 0.857
+    },
+    {
+     "w": "en",
+     "t0": 0.857,
+     "t1": 0.982
+    },
+    {
+     "w": "la",
+     "t0": 0.982,
+     "t1": 1.089
+    },
+    {
+     "w": "frente,",
+     "t0": 1.089,
+     "t1": 1.357
+    },
+    {
+     "w": "bostezaron",
+     "t0": 1.679,
+     "t1": 2.25
+    },
+    {
+     "w": "el",
+     "t0": 2.25,
+     "t1": 2.357
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.357,
+     "t1": 2.488
+    },
+    {
+     "w": "y",
+     "t0": 2.488,
+     "t1": 2.619
+    },
+    {
+     "w": "uno",
+     "t0": 2.619,
+     "t1": 2.75
+    },
+    {
+     "w": "por",
+     "t0": 2.75,
+     "t1": 2.973
+    },
+    {
+     "w": "ciento",
+     "t0": 2.973,
+     "t1": 3.196
+    },
+    {
+     "w": "de",
+     "t0": 3.196,
+     "t1": 3.518
+    },
+    {
+     "w": "las",
+     "t0": 3.518,
+     "t1": 3.643
+    },
+    {
+     "w": "veces.",
+     "t0": 3.643,
+     "t1": 3.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con una bolsa caliente en la frente bostezaron el cuarenta y uno por ciento de las veces"
+   },
+   "audio": "media/S040/voz/s06.wav",
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 113,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -99,13 +556,66 @@
    "stickers": [
     {
      "n": "hielo",
-     "en": "fría"
+     "en": "fría",
+     "a": 18
     }
    ],
    "escenario": "interior",
    "fuente": "Gallup (2007), vía Smithsonian",
    "narracion": "Con una bolsa fría, apenas el *nueve*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "una",
+     "t0": 0.161,
+     "t1": 0.286
+    },
+    {
+     "w": "bolsa",
+     "t0": 0.286,
+     "t1": 0.554
+    },
+    {
+     "w": "fría,",
+     "t0": 0.554,
+     "t1": 0.857
+    },
+    {
+     "w": "apenas",
+     "t0": 0.982,
+     "t1": 1.179
+    },
+    {
+     "w": "el",
+     "t0": 1.179,
+     "t1": 1.357
+    },
+    {
+     "w": "nueve.",
+     "t0": 1.357,
+     "t1": 1.464
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con una bolsa fria apenas el nueve"
+   },
+   "audio": "media/S040/voz/s07.wav",
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "nueve"
+    }
+   ]
   },
   {
    "tipo": "escena3d",
@@ -113,7 +623,80 @@
    "fondo3d": "cerebro",
    "fuente": "Gallup, Church y Pelegrino (2016); PBS NOVA",
    "narracion": "Y en mamíferos, los de cerebro más *pesado* bostezan más largo.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "en",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "mamíferos,",
+     "t0": 0.214,
+     "t1": 0.714
+    },
+    {
+     "w": "los",
+     "t0": 0.714,
+     "t1": 0.929
+    },
+    {
+     "w": "de",
+     "t0": 0.929,
+     "t1": 1.071
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.071,
+     "t1": 1.375
+    },
+    {
+     "w": "más",
+     "t0": 1.375,
+     "t1": 1.5
+    },
+    {
+     "w": "pesado",
+     "t0": 1.5,
+     "t1": 1.911
+    },
+    {
+     "w": "bostezan",
+     "t0": 1.911,
+     "t1": 2.339
+    },
+    {
+     "w": "más",
+     "t0": 2.339,
+     "t1": 2.429
+    },
+    {
+     "w": "largo.",
+     "t0": 2.429,
+     "t1": 2.661
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en mamiferos los de cerebro mas pesado bostezan mas largo"
+   },
+   "audio": "media/S040/voz/s08.wav",
+   "dur": 3.28,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "pesado"
+    }
+   ],
+   "fondo3d_src": "3d/S040/s08.mp4"
   },
   {
    "tipo": "texto",
@@ -125,7 +708,121 @@
    "escenario": "interior",
    "fuente": "Smithsonian",
    "narracion": "Además se *contagia*: le pasa a entre el sesenta y el setenta por ciento de la gente.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Además",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "se",
+     "t0": 0.286,
+     "t1": 0.464
+    },
+    {
+     "w": "contagia:",
+     "t0": 0.464,
+     "t1": 0.893
+    },
+    {
+     "w": "le",
+     "t0": 1.196,
+     "t1": 1.393
+    },
+    {
+     "w": "pasa",
+     "t0": 1.393,
+     "t1": 1.491
+    },
+    {
+     "w": "a",
+     "t0": 1.491,
+     "t1": 1.589
+    },
+    {
+     "w": "entre",
+     "t0": 1.589,
+     "t1": 1.875
+    },
+    {
+     "w": "el",
+     "t0": 1.875,
+     "t1": 2.018
+    },
+    {
+     "w": "sesenta",
+     "t0": 2.018,
+     "t1": 2.268
+    },
+    {
+     "w": "y",
+     "t0": 2.268,
+     "t1": 2.536
+    },
+    {
+     "w": "el",
+     "t0": 2.536,
+     "t1": 2.607
+    },
+    {
+     "w": "setenta",
+     "t0": 2.607,
+     "t1": 2.893
+    },
+    {
+     "w": "por",
+     "t0": 2.893,
+     "t1": 3.027
+    },
+    {
+     "w": "ciento",
+     "t0": 3.027,
+     "t1": 3.161
+    },
+    {
+     "w": "de",
+     "t0": 3.161,
+     "t1": 3.464
+    },
+    {
+     "w": "la",
+     "t0": 3.464,
+     "t1": 3.554
+    },
+    {
+     "w": "gente.",
+     "t0": 3.554,
+     "t1": 3.75
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "ademas se contagia le pasar entre el sesenta y el setenta por ciento de la gente"
+   },
+   "audio": "media/S040/voz/s09.wav",
+   "dur": 4.36,
+   "stickers": [
+    {
+     "n": "personas",
+     "en": "gente",
+     "a": 107
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "a"
+    },
+    {
+     "f": 108,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "dialogo",
@@ -142,7 +839,87 @@
    "escenario": "interior",
    "fuente": "Smithsonian",
    "narracion": "Alcanza con ver una foto, un video, o *leer* sobre bostezos.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Alcanza",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "con",
+     "t0": 0.429,
+     "t1": 0.571
+    },
+    {
+     "w": "ver",
+     "t0": 0.571,
+     "t1": 0.696
+    },
+    {
+     "w": "una",
+     "t0": 0.696,
+     "t1": 0.821
+    },
+    {
+     "w": "foto,",
+     "t0": 0.821,
+     "t1": 1.018
+    },
+    {
+     "w": "un",
+     "t0": 1.196,
+     "t1": 1.268
+    },
+    {
+     "w": "video,",
+     "t0": 1.268,
+     "t1": 1.5
+    },
+    {
+     "w": "o",
+     "t0": 1.5,
+     "t1": 1.804
+    },
+    {
+     "w": "leer",
+     "t0": 1.804,
+     "t1": 1.946
+    },
+    {
+     "w": "sobre",
+     "t0": 1.946,
+     "t1": 2.125
+    },
+    {
+     "w": "bostezos.",
+     "t0": 2.125,
+     "t1": 2.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "alcanza con ver una foto un video o leer sobre bostezos"
+   },
+   "audio": "media/S040/voz/s10.wav",
+   "dur": 3.24,
+   "stickers": [
+    {
+     "n": "camara",
+     "en": "foto",
+     "a": 26
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "golpe",
+     "w": "leer"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -150,13 +927,65 @@
    "stickers": [
     {
      "n": "huella",
-     "en": "chimpancés"
+     "en": "chimpancés",
+     "a": 32
     }
    ],
    "escenario": "campo",
    "fuente": "Smithsonian",
    "narracion": "También se contagia entre *chimpancés* y bonobos.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "También",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "se",
+     "t0": 0.286,
+     "t1": 0.446
+    },
+    {
+     "w": "contagia",
+     "t0": 0.446,
+     "t1": 0.875
+    },
+    {
+     "w": "entre",
+     "t0": 0.875,
+     "t1": 1.036
+    },
+    {
+     "w": "chimpancés",
+     "t0": 1.036,
+     "t1": 1.589
+    },
+    {
+     "w": "y",
+     "t0": 1.589,
+     "t1": 1.714
+    },
+    {
+     "w": "bonobos.",
+     "t0": 1.714,
+     "t1": 2.071
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tambien se contagia entre chimpances y bonobos"
+   },
+   "audio": "media/S040/voz/s11.wav",
+   "dur": 2.68,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -167,13 +996,148 @@
    "escenario": "interior",
    "fuente": "Frontiers for Young Minds · Smithsonian",
    "narracion": "Y los bebés ya bostezan en la *panza*, antes de respirar por primera vez.",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "los",
+     "t0": 0.107,
+     "t1": 0.214
+    },
+    {
+     "w": "bebés",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "ya",
+     "t0": 0.5,
+     "t1": 0.589
+    },
+    {
+     "w": "bostezan",
+     "t0": 0.589,
+     "t1": 1.036
+    },
+    {
+     "w": "en",
+     "t0": 1.036,
+     "t1": 1.125
+    },
+    {
+     "w": "la",
+     "t0": 1.125,
+     "t1": 1.214
+    },
+    {
+     "w": "panza,",
+     "t0": 1.214,
+     "t1": 1.554
+    },
+    {
+     "w": "antes",
+     "t0": 1.714,
+     "t1": 1.946
+    },
+    {
+     "w": "de",
+     "t0": 1.946,
+     "t1": 2.054
+    },
+    {
+     "w": "respirar",
+     "t0": 2.054,
+     "t1": 2.5
+    },
+    {
+     "w": "por",
+     "t0": 2.5,
+     "t1": 2.625
+    },
+    {
+     "w": "primera",
+     "t0": 2.625,
+     "t1": 2.857
+    },
+    {
+     "w": "vez.",
+     "t0": 2.857,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y los bebes ya bostezan en la panza antes de respirar por primera vez"
+   },
+   "audio": "media/S040/voz/s12.wav",
+   "dur": 3.72,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "panza"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "¿*Bostezaste*?",
    "narracion": "¿Ya *bostezaste*? Entonces el video funcionó.",
-   "id": "s13"
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "¿Ya",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "bostezaste?",
+     "t0": 0.143,
+     "t1": 0.625
+    },
+    {
+     "w": "Entonces",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "el",
+     "t0": 1.107,
+     "t1": 1.357
+    },
+    {
+     "w": "video",
+     "t0": 1.357,
+     "t1": 1.518
+    },
+    {
+     "w": "funcionó.",
+     "t0": 1.518,
+     "t1": 1.946
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ya bostezaste entonces el video funciono"
+   },
+   "audio": "media/S040/voz/s13.wav",
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 43.72,
+ "musica": "musica/pad_ambar.wav"
 }

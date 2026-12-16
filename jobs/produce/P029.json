@@ -4,9 +4,24 @@
   "S040",
   "S041"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-16T08:05:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del 22/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine: S040 bostezos (I069, cat. A, stickman, 22/12 12:30; Smithsonian, Frontiers for Young Minds, PBS NOVA, Cleveland Clinic), S041 cielo celeste y atardecer (I071, cat. D, ocaso, 22/12 19:30; NASA Space Place, Scientific American, NWS, Royal Museums Greenwich). Voces generadas con el conector de ElevenLabs (25 frases, 696 créditos; Marcos) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49780875808, 25/25 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS."
+ "nota": "Cortos del 22/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine: S040 bostezos (I069, cat. A, stickman, 22/12 12:30; Smithsonian, Frontiers for Young Minds, PBS NOVA, Cleveland Clinic), S041 cielo celeste y atardecer (I071, cat. D, ocaso, 22/12 19:30; NASA Space Place, Scientific American, NWS, Royal Museums Greenwich). Voces generadas con el conector de ElevenLabs (25 frases, 696 créditos; Marcos) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49780875808, 25/25 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS.",
+ "inicio": "2026-12-16T08:05:47-03:00",
+ "resultados": {
+  "S040": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S040.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S040_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S040/S040.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S040/S040_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S040/S040_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S040/S040_mini_movil.jpg",
+   "duracion": 43.72,
+   "formato": "9:16",
+   "segundos": 407
+  }
+ },
+ "error": "RuntimeError: GATE FAIL S041"
 }

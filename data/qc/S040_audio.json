@@ -1,0 +1,132 @@
+{
+ "pieza": "S040",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.468,
+  "BAK": 4.072,
+  "OVRL": 3.234,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.513,
+   "BAK": 4.154,
+   "OVRL": 3.314,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.3
+  },
+  "limite_30dB": {
+   "SIG": 3.52,
+   "BAK": 4.158,
+   "OVRL": 3.322,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.3
+  },
+  "doble_pasada": {
+   "SIG": 3.528,
+   "BAK": 4.163,
+   "OVRL": 3.33,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.498,
+   "BAK": 4.157,
+   "OVRL": 3.302,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.509,
+   "BAK": 4.171,
+   "OVRL": 3.318,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.9
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.508,
+   "BAK": 4.172,
+   "OVRL": 3.317,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.507,
+  "BAK": 4.168,
+  "OVRL": 3.313,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.2,
+  "despues": -11.1,
+  "reduccion_db": 7.9,
+  "cuadros": 66
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.03,
+   "300-1000Hz": 41.96,
+   "1000-3000Hz": 35.1,
+   "3000-6000Hz": 29.58,
+   "6000-10000Hz": 19.27,
+   "10000-16000Hz": 7.01
+  },
+  "despues": {
+   "80-300Hz": 38.58,
+   "300-1000Hz": 41.47,
+   "1000-3000Hz": 34.52,
+   "3000-6000Hz": 29.04,
+   "6000-10000Hz": 18.61,
+   "10000-16000Hz": 4.65
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.58,
+   "3000-6000Hz": -0.54,
+   "6000-10000Hz": -0.66,
+   "10000-16000Hz": -2.36
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.5,
+  "correlacion_con_espectro_de_voz": 0.977
+ },
+ "whisper": {
+  "palabras_antes": 131,
+  "palabras_despues": 129,
+  "diferencia": 0.0154,
+  "antes": "Esta es por bostezar. Y la culpa la tiene este vídeo. Pero ¿para qué sirve bostezar? Durante años se dijo que era por falta de oxígeno. En 1987 lo probaron. Con oxígeno puro se bostezaba igual. Una hipótesis actual. El bostezo ayuda a enfriar el cerebro. Con una bolsa caliente en la frente, bostezaron el 41% de las veces. Con una bolsa fría, apenas el 9%. Y en mamíferos, los de cerebro más pesado ",
+  "despues": "Esta es por bostezar, y la culpa la tiene este vídeo. Pero ¿para qué sirve bostezar? Durante años se dijo que era por falta de oxígeno. En 1987 lo probaron, con oxígeno puro se bostezaba igual. Una hipótesis actual. El bostezo ayuda a enfriar el cerebro. Con una bolsa caliente en la frente, bostezaron el 41% de las veces. Con una bolsa fría, apenas el 9%. Y en mamíferos los de cerebro más pesado b"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.5,
+  "final_lufs": -15.0,
+  "final_tp": -1.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 13,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 13,
+  "deriva_max_ms": 0.9,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.818,
+  "duracion_despues": 43.818,
+  "cuadros_antes": 1314,
+  "cuadros_despues": 1314,
+  "aac_kbps_antes": 102,
+  "aac_kbps_despues": 159,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

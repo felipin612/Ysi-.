@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:01:49-03:00",
+ "actualizado": "2026-12-16T08:17:14-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S039: 1 escenas 3D con Blender (3s)",
+   "tarea": "S041: 2 escenas 3D con Blender (6s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:12:13-03:00",
+   "ultima_actividad": "2026-12-16T08:14:07-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S039: aplicada",
+   "tarea": "Limpieza de audio S041: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:15:30-03:00",
+   "ultima_actividad": "2026-12-16T08:17:02-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S039",
+   "tarea": "Render S041",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:14:32-03:00",
+   "ultima_actividad": "2026-12-16T08:16:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S039 (primer cuadro del video)",
+   "tarea": "Portada S041 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:15:35-03:00",
+   "ultima_actividad": "2026-12-16T08:17:07-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,10 +130,10 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "S039: GATE PASS",
+   "estado": "con_errores",
+   "tarea": "S041: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T09:15:43-03:00",
+   "ultima_actividad": "2026-12-16T08:17:14-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",
@@ -166,6 +166,10 @@
     {
      "t": "2026-12-15T08:27:57-03:00",
      "error": "S038 no pasó el control (ver data/qc/S038.json)"
+    },
+    {
+     "t": "2026-12-16T08:17:14-03:00",
+     "error": "S041 no pasó el control (ver data/qc/S041.json)"
     }
    ],
    "pendientes": []
