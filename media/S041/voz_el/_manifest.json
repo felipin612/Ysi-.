@@ -1,0 +1,57 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-16",
+ "frases": {
+  "s01": {
+   "text": "En la Luna, el cielo es negro. Incluso de día.",
+   "generation_id": "AnJ92ZezGMM7AsEEcxRC"
+  },
+  "s02": {
+   "text": "¿Y por qué acá lo vemos celeste?",
+   "generation_id": "kVrNAat2XKIBspXpDY9D"
+  },
+  "s03": {
+   "text": "La luz del Sol parece blanca, pero trae todos los colores del arcoíris.",
+   "generation_id": "sG6FDCsjDu2dH5WXh16g"
+  },
+  "s04": {
+   "text": "Al chocar con el aire, el azul rebota para todos lados.",
+   "generation_id": "ErTkvX0MhWZN6YVd4ch9"
+  },
+  "s05": {
+   "text": "Porque viaja en ondas más cortas que el rojo.",
+   "generation_id": "e3bsTk7e2g2GiQDR4aOK"
+  },
+  "s06": {
+   "text": "El azul se dispersa casi diez veces más que el rojo.",
+   "generation_id": "MKivUDORlFJaogQVQsni"
+  },
+  "s07": {
+   "text": "¿Y el violeta, que rebota todavía más?",
+   "generation_id": "CSJftaOKQDGZVjfpu8zV"
+  },
+  "s08": {
+   "text": "Tus ojos captan mejor el azul. Y el Sol manda más azul que violeta.",
+   "generation_id": "EIfQf3C2cnNbjfdNZ6ej"
+  },
+  "s09": {
+   "text": "Al atardecer, la luz cruza mucha más atmósfera para llegarte.",
+   "generation_id": "YNw2nmGyZSnuJKWcvAVh"
+  },
+  "s10": {
+   "text": "El azul se pierde en el camino. Llegan el naranja y el rojo.",
+   "generation_id": "das93QEKHe9xXoYL40bh"
+  },
+  "s11": {
+   "text": "En Marte es al revés: el atardecer se ve azulado.",
+   "generation_id": "WFQBW2Su1kekRCNzdB7O"
+  },
+  "s12": {
+   "text": "Y en la Luna, sin aire que disperse la luz, el cielo queda negro.",
+   "generation_id": "ZoPF4kYiRmzGMNpNU2go"
+  }
+ }
+}

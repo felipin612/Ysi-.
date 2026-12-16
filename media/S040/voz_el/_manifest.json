@@ -1,0 +1,61 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART. Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "voice_id": "eEyWolF7iBpMA65GbtAm",
+ "creado": "2026-12-16",
+ "frases": {
+  "s01": {
+   "text": "Estás por bostezar. Y la culpa la tiene este video.",
+   "generation_id": "xS06B6saBHgTi9nv4SLQ"
+  },
+  "s02": {
+   "text": "Pero ¿para qué sirve bostezar?",
+   "generation_id": "5dr70f5KpUvhq5VVzHbi"
+  },
+  "s03": {
+   "text": "Durante años se dijo que era por falta de oxígeno.",
+   "generation_id": "VxVBm8pPhBa5R0j9crBk"
+  },
+  "s04": {
+   "text": "En mil novecientos ochenta y siete lo probaron: con oxígeno puro se bostezaba igual.",
+   "generation_id": "9uLike33OLFl0Bcp63PM"
+  },
+  "s05": {
+   "text": "Una hipótesis actual: el bostezo ayuda a enfriar el cerebro.",
+   "generation_id": "RGh2dkIH2UEi6eRWwnzE"
+  },
+  "s06": {
+   "text": "Con una bolsa caliente en la frente, bostezaron el cuarenta y uno por ciento de las veces.",
+   "generation_id": "3nC7qvJQBiIpk0ZzBJoi"
+  },
+  "s07": {
+   "text": "Con una bolsa fría, apenas el nueve.",
+   "generation_id": "gUX9hBKuAJ97mnmxP8RE"
+  },
+  "s08": {
+   "text": "Y en mamíferos, los de cerebro más pesado bostezan más largo.",
+   "generation_id": "A0tM0c6xDtEGUWCGnLAu"
+  },
+  "s09": {
+   "text": "Además se contagia: le pasa a entre el sesenta y el setenta por ciento de la gente.",
+   "generation_id": "dBB44X9E8vxsvgQm2WNc"
+  },
+  "s10": {
+   "text": "Alcanza con ver una foto, un video, o leer sobre bostezos.",
+   "generation_id": "ZCnfxfDXEJFWPhyIHhle"
+  },
+  "s11": {
+   "text": "También se contagia entre chimpancés y bonobos.",
+   "generation_id": "DItoDbqHMtBU8oFeywKF"
+  },
+  "s12": {
+   "text": "Y los bebés ya bostezan en la panza, antes de respirar por primera vez.",
+   "generation_id": "VfMg0hdmjqeAsor0gAjk"
+  },
+  "s13": {
+   "text": "¿Ya bostezaste? Entonces el video funcionó.",
+   "generation_id": "IcboFHuJB5ow0KgPLb68"
+  }
+ }
+}

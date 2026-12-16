@@ -1,0 +1,80 @@
+{
+ "id": "S041",
+ "formato": "9:16",
+ "out_dir": "media/S041/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En la Luna, el cielo es negro. Incluso de día.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Y por qué acá lo vemos celeste?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "La luz del Sol parece blanca, pero trae todos los colores del arcoíris.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Al chocar con el aire, el azul rebota para todos lados.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Porque viaja en ondas más cortas que el rojo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "El azul se dispersa casi diez veces más que el rojo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿Y el violeta, que rebota todavía más?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Tus ojos captan mejor el azul. Y el Sol manda más azul que violeta.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Al atardecer, la luz cruza mucha más atmósfera para llegarte.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "El azul se pierde en el camino. Llegan el naranja y el rojo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "En Marte es al revés: el atardecer se ve azulado.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Y en la Luna, sin aire que disperse la luz, el cielo queda negro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

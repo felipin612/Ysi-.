@@ -1,51 +1,51 @@
 {
- "actualizado": "2026-12-15T19:56:58-03:00",
+ "actualizado": "2026-12-16T08:01:49-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 15/12 enviado (asunto con error: 'DIARIA')",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-15T19:56:58-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 16/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-16T07:53:20-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t006 (14/12): formato ¿Por qué…? a producción, 5 ideas nuevas",
+   "tarea": "t007 (16/12): Shorts >> largos en YouTube, verano, 5 ideas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-14T07:59:34-03:00",
+   "ultima_actividad": "2026-12-16T08:01:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "P028: S036–S039 (20 y 21/12)",
+   "tarea": "P029: S040–S041 (22/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:08:51-03:00",
+   "ultima_actividad": "2026-12-16T08:01:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "P028: S036–S039 (20 y 21/12)",
+   "tarea": "P029: S040–S041 (22/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:08:52-03:00",
+   "ultima_actividad": "2026-12-16T08:01:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "P028: S036–S039 (20 y 21/12)",
+   "tarea": "P029: S040–S041 (22/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:08:52-03:00",
+   "ultima_actividad": "2026-12-16T08:01:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "P028: S036–S039 (20 y 21/12)",
+   "tarea": "P029: S040–S041 (22/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T08:08:52-03:00",
+   "ultima_actividad": "2026-12-16T08:01:49-03:00",
    "errores": [],
    "pendientes": []
   },

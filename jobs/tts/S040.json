@@ -1,0 +1,86 @@
+{
+ "id": "S040",
+ "formato": "9:16",
+ "out_dir": "media/S040/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Estás por bostezar. Y la culpa la tiene este video.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "Pero ¿para qué sirve bostezar?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Durante años se dijo que era por falta de oxígeno.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "En mil novecientos ochenta y siete lo probaron: con oxígeno puro se bostezaba igual.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Una hipótesis actual: el bostezo ayuda a enfriar el cerebro.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Con una bolsa caliente en la frente, bostezaron el cuarenta y uno por ciento de las veces.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Con una bolsa fría, apenas el nueve.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Y en mamíferos, los de cerebro más pesado bostezan más largo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Además se contagia: le pasa a entre el sesenta y el setenta por ciento de la gente.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Alcanza con ver una foto, un video, o leer sobre bostezos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "También se contagia entre chimpancés y bonobos.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Y los bebés ya bostezan en la panza, antes de respirar por primera vez.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "¿Ya bostezaste? Entonces el video funcionó.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

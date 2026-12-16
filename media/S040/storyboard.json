@@ -1,0 +1,179 @@
+{
+ "id": "S040",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I069",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-16",
+  "notas": "Fuentes abiertas el 16/12: Smithsonian (Marina Koren, 2013): hipótesis de termorregulación de Andrew Gallup (SUNY Oneonta); estudio de 2007: con bolsa caliente en la frente bostezaron el 41 % de las veces y con bolsa fría el 9 %; la idea del oxígeno 'es un mito' (Platek); el bostezo es contagioso en 'alrededor del 60 al 70 %' de las personas; ver fotos o videos o leer sobre bostezos lo dispara en la mayoría; contagio observado en chimpancés y bonobos; los bebés bostezan dentro del útero. Frontiers for Young Minds (Gallup y Eldakar, 2017): Provine et al. (1987) 'ni respirar oxígeno puro ni más dióxido de carbono cambiaron la frecuencia del bostezo'; se propuso que el bostezo enfría el cerebro; los humanos bostezan en el útero antes de respirar por primera vez; especies de cerebro más grande bostezan más largo (Gallup, Church y Pelegrino 2016, Biol. Lett.). PBS NOVA (07/10/2016): 24 tipos de mamíferos, las especies con bostezos más largos tenían cerebros más pesados. Cleveland Clinic (2023): el bostezo ayuda a termorregular el cerebro. No se usan cifras sin fuente (duración del bostezo, semana de gestación, bostezos por día: las fuentes no coinciden)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Vas a *bostezar*",
+   "etiqueta": "CUERPO",
+   "pose": "sorpresa",
+   "iconos": [
+    "ojo"
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "Estás por *bostezar*. Y la culpa la tiene este video.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Para qué *sirve*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Pero ¿para qué *sirve* bostezar?",
+   "id": "s02"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "narracion": "Durante años se dijo que era por falta de *oxígeno*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "1987:",
+    "oxígeno *descartado*"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "Provine et al. (1987), vía Frontiers for Young Minds",
+   "narracion": "En mil novecientos ochenta y siete lo probaron: con oxígeno puro se bostezaba *igual*.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "tema": "rayosx",
+   "pose": "explica",
+   "iconos": [
+    "cerebro"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Frontiers for Young Minds · Cleveland Clinic",
+   "narracion": "Una hipótesis actual: el bostezo ayuda a *enfriar* el cerebro.",
+   "id": "s05"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Veces que bostezaron",
+   "datos": [
+    {
+     "nombre": "Bolsa caliente",
+     "valor": 41,
+     "etiqueta_valor": "41 %"
+    },
+    {
+     "nombre": "Bolsa fría",
+     "valor": 9,
+     "etiqueta_valor": "9 %"
+    }
+   ],
+   "fuente": "Gallup (2007), vía Smithsonian",
+   "narracion": "Con una bolsa *caliente* en la frente, bostezaron el cuarenta y uno por ciento de las veces.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "hielo",
+     "en": "fría"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Gallup (2007), vía Smithsonian",
+   "narracion": "Con una bolsa fría, apenas el *nueve*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Cerebro *grande*",
+   "fondo3d": "cerebro",
+   "fuente": "Gallup, Church y Pelegrino (2016); PBS NOVA",
+   "narracion": "Y en mamíferos, los de cerebro más *pesado* bostezan más largo.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Se contagia:",
+    "*60 a 70 %*"
+   ],
+   "pose": "señala",
+   "escenario": "interior",
+   "fuente": "Smithsonian",
+   "narracion": "Además se *contagia*: le pasa a entre el sesenta y el setenta por ciento de la gente.",
+   "id": "s09"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "triste",
+    "ropa": 1
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 3
+   },
+   "habla": "a",
+   "globo": "¡Aaah!",
+   "escenario": "interior",
+   "fuente": "Smithsonian",
+   "narracion": "Alcanza con ver una foto, un video, o *leer* sobre bostezos.",
+   "id": "s10"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "stickers": [
+    {
+     "n": "huella",
+     "en": "chimpancés"
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "Smithsonian",
+   "narracion": "También se contagia entre *chimpancés* y bonobos.",
+   "id": "s11"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "corazon"
+   ],
+   "escenario": "interior",
+   "fuente": "Frontiers for Young Minds · Smithsonian",
+   "narracion": "Y los bebés ya bostezan en la *panza*, antes de respirar por primera vez.",
+   "id": "s12"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿*Bostezaste*?",
+   "narracion": "¿Ya *bostezaste*? Entonces el video funcionó.",
+   "id": "s13"
+  }
+ ]
+}

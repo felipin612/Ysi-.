@@ -1,0 +1,12 @@
+{
+ "id": "P029",
+ "piezas": [
+  "S040",
+  "S041"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-16T08:05:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 22/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine: S040 bostezos (I069, cat. A, stickman, 22/12 12:30; Smithsonian, Frontiers for Young Minds, PBS NOVA, Cleveland Clinic), S041 cielo celeste y atardecer (I071, cat. D, ocaso, 22/12 19:30; NASA Space Place, Scientific American, NWS, Royal Museums Greenwich). Voces generadas con el conector de ElevenLabs (25 frases, 696 créditos; Marcos) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49780875808, 25/25 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS."
+}

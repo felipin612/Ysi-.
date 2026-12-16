@@ -1506,12 +1506,14 @@
     "serie": 8
    },
    "puntaje_total": 70.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-14",
    "creada_por": "director/tendencias (t006)",
-   "nota": "t006: formato ¿Por qué…? cotidiano. Tema sugerido; ningún dato verificado todavía (hipótesis de enfriamiento cerebral vs. contagio social: separar lo probado de lo discutido).",
-   "piezas": []
+   "nota": "t006: formato ¿Por qué…? cotidiano. Tema sugerido; ningún dato verificado todavía (hipótesis de enfriamiento cerebral vs. contagio social: separar lo probado de lo discutido). | 16/12: S040 (pedido P029).",
+   "piezas": [
+    "S040"
+   ]
   },
   {
    "id": "I070",
@@ -1552,12 +1554,14 @@
     "serie": 8
    },
    "puntaje_total": 65.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-14",
    "creada_por": "director/tendencias (t006)",
-   "nota": "t006: pregunta cotidiana evergreen; dispersión de Rayleigh (NASA/física). Tema noche o neon. Verificar antes de producir.",
-   "piezas": []
+   "nota": "t006: pregunta cotidiana evergreen; dispersión de Rayleigh (NASA/física). Tema noche o neon. Verificar antes de producir. | 16/12: S041 (pedido P029), con gancho de la Luna (cielo negro).",
+   "piezas": [
+    "S041"
+   ]
   },
   {
    "id": "I072",
@@ -1604,6 +1608,116 @@
    "piezas": [
     "S036"
    ]
+  },
+  {
+   "id": "I074",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el ventilador no enfría el aire y aun así te refresca?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-16",
+   "creada_por": "director/tendencias (t007)",
+   "nota": "t007: verano en Argentina (ola de calor dic–ene). Evaporación y convección; verificar con fuente técnica (p. ej. Departamento de Energía de EE. UU. o universidad). Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I075",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué los mosquitos le pican más a algunas personas?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 71.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-16",
+   "creada_por": "director/tendencias (t007)",
+   "nota": "t007: verano. Estudios de olor de la piel y CO2 (p. ej. Rockefeller University 2022); separar lo probado de los mitos (sangre dulce, grupo sanguíneo). Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I076",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué explota el pochoclo?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 7,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 68.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-16",
+   "creada_por": "director/tendencias (t007)",
+   "nota": "t007: objetos/cocina cotidiana (r013). Vapor dentro del grano y temperatura de estallido; verificar con fuente científica. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I077",
+   "categoria": "C",
+   "titulo_provisional": "¿Es cierto que usamos solo el 10 % del cerebro?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 5,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 4,
+    "serie": 8
+   },
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-16",
+   "creada_por": "director/tendencias (t007)",
+   "nota": "t007: formato '¿Es cierto que…?' (mito). Los Shorts de cuerpo/cerebro rinden más que los de economía (datos propios t006/t007). Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I078",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué se te duerme la pierna (y qué son las 'hormigas')?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-16",
+   "creada_por": "director/tendencias (t007)",
+   "nota": "t007: cuerpo cotidiano. Parestesia por presión sobre el nervio; verificar con MedlinePlus/NHS. Ningún dato verificado todavía.",
+   "piezas": []
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

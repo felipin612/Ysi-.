@@ -1,0 +1,37 @@
+{
+ "id": "S040",
+ "idea": "I069",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué bostezamos y por qué se contagia?",
+ "descripcion": "Durante años se dijo que bostezamos por falta de oxígeno, pero en 1987 Robert Provine y su equipo lo probaron: ni respirar oxígeno puro ni más dióxido de carbono cambiaron cuánto se bostezaba. Una hipótesis actual, estudiada por Andrew Gallup, es que el bostezo ayuda a enfriar el cerebro: en un estudio de 2007, con una bolsa caliente en la frente se bostezó el 41 % de las veces y con una bolsa fría, el 9 %. En mamíferos, las especies de cerebro más pesado bostezan más largo (2016). Y es contagioso: le pasa a entre el 60 y el 70 % de las personas, también al ver una foto o leer sobre bostezos, y se vio en chimpancés y bonobos. Los bebés ya bostezan en el útero.\n\nFuentes:\n- Smithsonian Magazine (2013), Why Do We Yawn and Why Is It Contagious? https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/\n- Gallup y Eldakar (2017), Yawns Are Cool. Frontiers for Young Minds. https://kids.frontiersin.org/articles/10.3389/frym.2017.00052\n- PBS NOVA (2016), Big Yawns Are a Sign of a Big Brain. https://www.pbs.org/wgbh/nova/articles/big-yawns-are-a-sign-of-a-big-brain/\n- Cleveland Clinic (2023), Why Do You Yawn? https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #bostezo #cuerpohumano #cerebro #datoscuriosos",
+ "etiquetas": [
+  "bostezo",
+  "por qué bostezamos",
+  "bostezo contagioso",
+  "cerebro",
+  "cuerpo humano",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Bostezaste leyendo esto? No es por falta de oxígeno: qué dice la ciencia del bostezo y por qué se contagia. #bostezo #cuerpohumano #datoscuriosos",
+ "miniatura": {
+  "idea": "Solo con leer sobre bostezos vas a bostezar",
+  "texto": "Ya vas a *bostezar*",
+  "etiqueta": "CEREBRO",
+  "composicion": "flecha",
+  "protagonista": "cerebro",
+  "paleta": "misterio",
+  "lado": "izquierda",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "Estás por bostezar. Y la culpa la tiene este video.",
+  "alternativas": [
+   "Bostezar no es por falta de oxígeno.",
+   "Con una bolsa fría en la frente, casi no bostezás."
+  ],
+  "tipo": "promesa con giro"
+ },
+ "demo": false
+}

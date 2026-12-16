@@ -1,0 +1,41 @@
+{
+ "id": "S041",
+ "idea": "I071",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué el cielo es celeste y el atardecer naranja?",
+ "descripcion": "La luz del Sol parece blanca, pero trae todos los colores del arcoíris. Al chocar con las moléculas del aire, el azul se dispersa más porque viaja en ondas más cortas (dispersión de Rayleigh): casi 10 veces más que el rojo. El violeta se dispersa todavía más, pero nuestros ojos son más sensibles al azul y el Sol emite más azul que violeta. Al atardecer la luz cruza mucha más atmósfera, el azul se pierde en el camino y llegan el naranja y el rojo. En Marte pasa al revés: el atardecer se ve azulado. Y en la Luna, sin atmósfera, el cielo es negro.\n\nFuentes:\n- NASA Space Place, Why Is the Sky Blue? https://spaceplace.nasa.gov/blue-sky/\n- Scientific American (A. Del Genio, NASA GISS), Why is the sky blue? https://www.scientificamerican.com/article/why-is-the-sky-blue\n- National Weather Service (Flagstaff), Why is the sky blue? https://www.weather.gov/fgz/SkyBlue\n- Royal Museums Greenwich, Why is the sky blue? https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #ciencia #cielo #atardecer #datoscuriosos",
+ "etiquetas": [
+  "por qué el cielo es celeste",
+  "atardecer",
+  "dispersión de Rayleigh",
+  "luz",
+  "Marte",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "En la Luna el cielo es negro, incluso de día. ¿Por qué acá es celeste y el atardecer naranja? #ciencia #atardecer #datoscuriosos",
+ "miniatura": {
+  "idea": "En la Luna el cielo es negro de día",
+  "texto": "Cielo *negro*",
+  "etiqueta": "LUNA",
+  "composicion": "versus",
+  "protagonista": "sol",
+  "objeto_b": "luna",
+  "separador": "vs",
+  "paleta": "sol",
+  "paleta_b": "espacio",
+  "lado": "derecha",
+  "fondo": "liso"
+ },
+ "gancho": {
+  "elegido": "En la Luna, el cielo es negro. Incluso de día.",
+  "alternativas": [
+   "La luz del Sol no es amarilla: trae todos los colores.",
+   "En Marte el atardecer es azul."
+  ],
+  "tipo": "dato imposible"
+ },
+ "demo": false
+}
