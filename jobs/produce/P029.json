@@ -4,12 +4,12 @@
   "S040",
   "S041"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-16T08:05:00-03:00",
  "creado_por": "director",
  "nota": "Cortos del 22/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine: S040 bostezos (I069, cat. A, stickman, 22/12 12:30; Smithsonian, Frontiers for Young Minds, PBS NOVA, Cleveland Clinic), S041 cielo celeste y atardecer (I071, cat. D, ocaso, 22/12 19:30; NASA Space Place, Scientific American, NWS, Royal Museums Greenwich). Voces generadas con el conector de ElevenLabs (25 frases, 696 créditos; Marcos) y bajadas a media/<ID>/voz_el con voz_conector.yml (run 49780875808, 25/25 OK). No se programa sin data/qc/<ID>_audio.json aceptada y GATE PASS. | 16/12 08:20: intento 1 → reintentar: S040 GATE PASS (audio aceptado); S041 GATE FAIL R04 por silencio de 2,7 s en s05 (escena 'comparacion' de 4,5 s mínimos con voz de 1,8 s). Arreglo sin regenerar voz: s05 pasa a 'texto' (mínimo 2,5 s), misma frase y fuente. Reenviado (intento 2 de 2).",
- "inicio": "2026-12-16T08:05:47-03:00",
+ "inicio": "2026-12-16T08:21:50-03:00",
  "resultados": {
   "S040": {
    "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S040.mp4",
@@ -21,7 +21,19 @@
    "duracion": 43.72,
    "formato": "9:16",
    "segundos": 407
+  },
+  "S041": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S041.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S041_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_mini_movil.jpg",
+   "duracion": 37.09,
+   "formato": "9:16",
+   "segundos": 475
   }
  },
- "error": "RuntimeError: GATE FAIL S041"
+ "error": "RuntimeError: GATE FAIL S041",
+ "fin": "2026-12-16T08:29:45-03:00"
 }

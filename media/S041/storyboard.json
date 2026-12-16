@@ -242,6 +242,13 @@
    },
    "audio": "media/S041/voz/s03.wav",
    "dur": 3.73,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "golpe",
+     "w": "todos"
+    }
+   ],
    "stickers": [
     {
      "n": "rayo",
@@ -249,14 +256,7 @@
      "a": 6
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 57,
-     "tipo": "golpe",
-     "w": "todos"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",
@@ -402,7 +402,7 @@
     "oido": "porque viaja en ondas mas cortas que el rojo"
    },
    "audio": "media/S041/voz/s05.wav",
-   "dur": 4.5,
+   "dur": 2.5,
    "acentos": [
     {
      "f": 50,
@@ -414,7 +414,15 @@
     "Rojo: onda larga"
    ],
    "pose": "explica",
-   "escenario": "laboratorio"
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "avion",
+     "en": "viaja",
+     "a": 7
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -654,14 +662,6 @@
    },
    "audio": "media/S041/voz/s08.wav",
    "dur": 3.8,
-   "stickers": [
-    {
-     "n": "ojo",
-     "en": "ojos",
-     "a": 6
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 36,
@@ -673,7 +673,15 @@
      "tipo": "golpe",
      "w": "azul"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "ojo",
+     "en": "ojos",
+     "a": 6
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "escenario",
@@ -1021,6 +1029,6 @@
    ]
   }
  ],
- "duracion_total": 39.09,
+ "duracion_total": 37.09,
  "musica": "musica/pad_ambar.wav"
 }
