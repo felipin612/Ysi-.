@@ -3,9 +3,24 @@
  "piezas": [
   "S041"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-16T08:45:00-03:00",
  "creado_por": "director",
- "nota": "Corrección visual de S041 tras revisar la hoja de control de P029 (intento 2 con GATE PASS): en s11 la voz dice 'Marte' y el fondo 3D 'planeta' mostraba un globo azul y verde como la Tierra; pasa a escena 'texto' ('En Marte: atardecer azulado', escenario espacio). En s05 se quita el sticker automático de avión (salía por 'viaja', sin relación). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P029: es una versión corregida antes de programar."
+ "nota": "Corrección visual de S041 tras revisar la hoja de control de P029 (intento 2 con GATE PASS): en s11 la voz dice 'Marte' y el fondo 3D 'planeta' mostraba un globo azul y verde como la Tierra; pasa a escena 'texto' ('En Marte: atardecer azulado', escenario espacio). En s05 se quita el sticker automático de avión (salía por 'viaja', sin relación). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P029: es una versión corregida antes de programar.",
+ "inicio": "2026-12-16T08:33:35-03:00",
+ "resultados": {
+  "S041": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S041.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S041_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S041/S041_mini_movil.jpg",
+   "duracion": 37.09,
+   "formato": "9:16",
+   "segundos": 398
+  }
+ },
+ "fin": "2026-12-16T08:40:13-03:00"
 }

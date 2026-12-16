@@ -2,8 +2,8 @@
  "efectos": 16,
  "por_tipo": {
   "impacto": 1,
-  "pop": 4,
-  "ding": 8,
+  "pop": 3,
+  "ding": 9,
   "swish": 3
  },
  "por_minuto": 25.8,

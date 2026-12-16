@@ -5,3 +5,4 @@
 {"t": "2026-12-16T08:29:45-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P029 listo: S040, S041", "solucion": ""}
 {"t": "2026-12-16T08:30:37-03:00", "nivel": "aviso", "origen": "calidad", "mensaje": "Hoja de control S041 (P029): la escena de Marte mostraba un planeta azul y verde (fondo 3D 'planeta') y un sticker de avión sin relación", "solucion": "Pedido P030 rehace S041 con s11 como texto y s05 sin sticker; misma voz, sin créditos"}
 {"t": "2026-12-16T08:30:37-03:00", "nivel": "aviso", "origen": "calidad", "mensaje": "Hoja de control S040: la línea de fuente del gráfico de barras queda debajo del subtítulo un instante (texto chico, se lee la fuente en la descripción)", "solucion": "Especialista en animación: revisar posición de 'fuente' en barras 9:16 con estilo cine; no frena la pieza"}
+{"t": "2026-12-16T08:40:13-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P030 listo: S041", "solucion": ""}

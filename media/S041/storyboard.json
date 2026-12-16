@@ -916,8 +916,9 @@
    "dur": 3.1,
    "acentos": [
     {
-     "f": 61,
-     "tipo": "encuadre"
+     "f": 68,
+     "tipo": "golpe",
+     "w": "azulado"
     }
    ],
    "lineas": [
