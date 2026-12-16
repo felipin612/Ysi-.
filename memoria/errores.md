@@ -2,6 +2,22 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0112 · error · estadisticas · Exit 143: el comando superó el timeout de 2 min
+   qué: sleep 120 en Bash para esperar Windsor
+   falló: Exit 143: el comando superó el timeout de 2 min
+   causa: Espera mayor al timeout por defecto de Bash
+   solución: Usar esperas de 100 s o menos, o timeout explícito
+   la próxima: Con Bash, esperas ≤ 100 s; las tareas de Windsor igual llegan por notificación
+   fuente: ciclo estadísticas 16/12 19:27 ART · registrada 2026-12-16T19:31
+
+M0110 · error · estadisticas · Buffer lo tiene en estado error: límite diario de YouTube; no se publicó
+   qué: Informe 16/12: L007 (largo 18:00) figuraba 'programado' en state.json y no se verificó en Buffer
+   falló: Buffer lo tiene en estado error: límite diario de YouTube; no se publicó
+   causa: El estado se tomó del registro local sin consultar Buffer; el cupo diario de YouTube ya estaba usado (S028 12:30 rechazado)
+   solución: Verificado con Buffer get_post; registro corregido a error; alerta a Felipe; evento crítico
+   la próxima: Antes de reportar un post como programado o publicado, consultar Buffer (get_post) y no fiarse del estado local
+   fuente: ciclo estadísticas 16/12 19:30 ART · registrada 2026-12-16T19:31
+
 M0108 · error · publicacion · daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas
    qué: S028 YouTube 16/12 12:30 por Buffer
    falló: daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas

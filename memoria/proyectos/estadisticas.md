@@ -52,6 +52,20 @@ M0103 · error · estadisticas · Asunto mal tipeado en el correo diario
    solución: None
    la próxima: None
    fuente: ciclo informe 15/12 · registrada 2026-12-15T19:57
+M0110 · error · estadisticas · Buffer lo tiene en estado error: límite diario de YouTube; no se publicó
+   qué: Informe 16/12: L007 (largo 18:00) figuraba 'programado' en state.json y no se verificó en Buffer
+   falló: Buffer lo tiene en estado error: límite diario de YouTube; no se publicó
+   causa: El estado se tomó del registro local sin consultar Buffer; el cupo diario de YouTube ya estaba usado (S028 12:30 rechazado)
+   solución: Verificado con Buffer get_post; registro corregido a error; alerta a Felipe; evento crítico
+   la próxima: Antes de reportar un post como programado o publicado, consultar Buffer (get_post) y no fiarse del estado local
+   fuente: ciclo estadísticas 16/12 19:30 ART · registrada 2026-12-16T19:31
+M0112 · error · estadisticas · Exit 143: el comando superó el timeout de 2 min
+   qué: sleep 120 en Bash para esperar Windsor
+   falló: Exit 143: el comando superó el timeout de 2 min
+   causa: Espera mayor al timeout por defecto de Bash
+   solución: Usar esperas de 100 s o menos, o timeout explícito
+   la próxima: Con Bash, esperas ≤ 100 s; las tareas de Windsor igual llegan por notificación
+   fuente: ciclo estadísticas 16/12 19:27 ART · registrada 2026-12-16T19:31
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
@@ -60,4 +74,7 @@ M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar co
 M0093 · metodo · estadisticas · Windsor: 6 consultas en paralelo con get_data
    Lanzar youtube (canal y por video), tiktok_organic (diario y por video) e instagram (diario y por media) en un solo bloque con date_from 2026-12-01 y date_to 2026-12-14. Todas volvieron en segundo plano en 2 a 4 min y se leyeron con las notificaciones; ninguna repitió consulta. El canal de YouTube trajo 12/12 y no 13/12 ni 14/12.
    fuente: tarea programada 14/12 19:23 ART · registrada 2026-12-14T20:00
+M0111 · metodo · estadisticas · Windsor: 6 consultas en segundo plano, leer notificaciones
+   get_data con 6 pulls en un solo bloque (youtube canal y por video, tiktok_organic diario y por video, instagram diario y por media): todas volvieron en 1-3 min como task-notification. Los resultados llegan inline en la notificación, no en archivo.
+   fuente: ciclo estadísticas 16/12 19:25 ART · registrada 2026-12-16T19:31
 
