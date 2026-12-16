@@ -343,24 +343,8 @@
    ]
   },
   {
-   "tipo": "comparacion",
+   "tipo": "texto",
    "tema": "rayosx",
-   "a": {
-    "titulo": "Azul",
-    "puntos": [
-     "Onda corta",
-     "Se dispersa mucho"
-    ],
-    "icono": "gota"
-   },
-   "b": {
-    "titulo": "Rojo",
-    "puntos": [
-     "Onda larga",
-     "Pasa derecho"
-    ],
-    "icono": "fuego"
-   },
    "fuente": "NASA Space Place",
    "narracion": "Porque viaja en ondas más *cortas* que el rojo.",
    "id": "s05",
@@ -424,7 +408,13 @@
      "f": 50,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "lineas": [
+    "Azul: onda *corta*",
+    "Rojo: onda larga"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio"
   },
   {
    "tipo": "numero",

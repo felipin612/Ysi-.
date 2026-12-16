@@ -81,6 +81,9 @@ M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
 M0096 · metodo · voces · Conector ElevenLabs: usar media[].url para voz_conector
    En creative_get_flow_run_status, las URLs de media[].url no llevan response-content-disposition y su Signature es la que espera voz_conector.yml (download_url sí la lleva). Pedir el estado en tandas de ≤14-20 sesiones (la respuesta se guarda en archivo). Costo real: ~0,5 crédito por carácter (48 frases de Shorts = 1437 créditos ≈ 360 por Short).
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
+M0106 · metodo · voces · Conector ElevenLabs: 2 Shorts = 25 frases, 696 créditos
+   Flujo 16/12 sin fallas: create_flow, 25 creative_generate_speech (Marcos, multilingual_v2, 1 toma), 2 consultas de estado (≤13 sesiones), regex sobre media[].url sin response-content-disposition, voz_conector.yml 25/25. ~350 créditos por Short.
+   fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:01
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0017 [reemplazada → M0079] Narrador principal: Nahuel

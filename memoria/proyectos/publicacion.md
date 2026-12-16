@@ -35,4 +35,7 @@ M0101 · error · publicacion · YouTube rechaza Shorts con 1 subida en 24 h
 M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
    Con 10 programados por canal, S035 YouTube (19/12 19:30) se programa recién cuando sale S026 (15/12 13:00). 20/12 12:30 de YouTube lo ocupa S024: S036 debe ir a otro horario o por Windsor tras contar las subidas de 24 h.
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
+M0105 · metodo · publicacion [HIPÓTESIS] · YouTube: máx. 1 Short por día al programar
+   Tras 3 rechazos 'daily posting limit' (S018, S024, S026), se programa como máximo 1 Short de YouTube por día; IG y TikTok siguen 2/día. El backlog de YouTube se reparte en días libres (16/12: S035 YT al 23/12 12:30).
+   fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:01
 
