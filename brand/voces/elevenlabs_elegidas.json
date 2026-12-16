@@ -1,13 +1,77 @@
 {
  "nota": "Voces de la biblioteca de ElevenLabs que Felipe mandó el 13/12 ~16:17 ART (captura) para el plan Creator. IDs públicos de biblioteca (no son claves). Falta que Felipe diga cuál es el narrador y para qué se usa cada una; hasta entonces sigue Nahuel con Chatterbox.",
  "voces": [
-  {"n": 1, "nombre": "Marcos The Agent", "voice_id": "eEyWolF7iBpMA65GbtAm", "acento": "español peninsular", "edad": "media", "uso": "conversacional"},
-  {"n": 2, "nombre": "Mauricio - Heartwarming advertising", "voice_id": "jIgvw3W75cbd6IP0JYwL", "acento": "argentino", "edad": "media", "uso": "publicidad"},
-  {"n": 3, "nombre": "Juan - Warm Argentine Smooth", "voice_id": "o001ZPc9xjZq4LDUDfYx", "acento": "argentino", "edad": "media", "uso": "narración (Reels, Shorts, documentales)"},
-  {"n": 4, "nombre": "Antonio - Confident, Gentle and Clear", "voice_id": "htFfPSZGJwjBv1CL0aMD", "acento": "latinoamericano", "edad": "joven", "uso": "conversacional"},
-  {"n": 5, "nombre": "Fernando Martínez - Rapid, Persuasive", "voice_id": "dlGxemPxFMTY7iXagmOj", "acento": "latinoamericano", "edad": "media", "uso": "narración"},
-  {"n": 6, "nombre": "Mark - Warm, Calm Narrator", "voice_id": "5IVIDaJ9euE4sYMwKwGA", "acento": "latinoamericano", "edad": "media", "uso": "narración (documentales, educativos)"},
-  {"n": 7, "nombre": "Antony - Eloquent", "voice_id": "Z24scOsbSdEz1Gy9DVZB", "acento": "latinoamericano", "edad": "joven", "uso": "redes sociales"},
-  {"n": 8, "nombre": "Juanchi - Expressive, Warm", "voice_id": "CzkPDbeaChfMe9viILX7", "acento": "argentino", "edad": "media", "uso": "conversacional; es la misma voz que nuestro el_juanchi (hoy clonada con Chatterbox)"}
+  {
+   "n": 1,
+   "nombre": "Marcos The Agent",
+   "voice_id": "eEyWolF7iBpMA65GbtAm",
+   "acento": "español peninsular",
+   "edad": "media",
+   "uso": "conversacional"
+  },
+  {
+   "n": 2,
+   "nombre": "Mauricio - Heartwarming advertising",
+   "voice_id": "jIgvw3W75cbd6IP0JYwL",
+   "acento": "argentino",
+   "edad": "media",
+   "uso": "publicidad"
+  },
+  {
+   "n": 3,
+   "nombre": "Juan - Warm Argentine Smooth",
+   "voice_id": "o001ZPc9xjZq4LDUDfYx",
+   "acento": "argentino",
+   "edad": "media",
+   "uso": "narración (Reels, Shorts, documentales)"
+  },
+  {
+   "n": 4,
+   "nombre": "Antonio - Confident, Gentle and Clear",
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "acento": "latinoamericano",
+   "edad": "joven",
+   "uso": "conversacional"
+  },
+  {
+   "n": 5,
+   "nombre": "Fernando Martínez - Rapid, Persuasive",
+   "voice_id": "dlGxemPxFMTY7iXagmOj",
+   "acento": "latinoamericano",
+   "edad": "media",
+   "uso": "narración"
+  },
+  {
+   "n": 6,
+   "nombre": "Mark - Warm, Calm Narrator",
+   "voice_id": "5IVIDaJ9euE4sYMwKwGA",
+   "acento": "latinoamericano",
+   "edad": "media",
+   "uso": "narración (documentales, educativos)"
+  },
+  {
+   "n": 7,
+   "nombre": "Antony - Eloquent",
+   "voice_id": "Z24scOsbSdEz1Gy9DVZB",
+   "acento": "latinoamericano",
+   "edad": "joven",
+   "uso": "redes sociales"
+  },
+  {
+   "n": 8,
+   "nombre": "Juanchi - Expressive, Warm",
+   "voice_id": "CzkPDbeaChfMe9viILX7",
+   "acento": "argentino",
+   "edad": "media",
+   "uso": "conversacional; es la misma voz que nuestro el_juanchi (hoy clonada con Chatterbox)"
+  },
+  {
+   "n": 9,
+   "nombre": "Martin - Customer Service",
+   "voice_id": "9FG0AH71kXEuvM9IJg7u",
+   "acento": "argentino (Córdoba)",
+   "edad": "joven",
+   "uso": "NARRADOR de temas argentinos desde 16/12 (correo de Felipe 23:20)"
+  }
  ]
 }

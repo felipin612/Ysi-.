@@ -37,10 +37,19 @@ const Etiqueta = ({children, t, u, color}) => (
   <div style={{display: 'inline-block', background: color || t.accent, color: '#fff', fontFamily: FONT, fontWeight: 900, fontSize: 38 * u,
     padding: `${10 * u}px ${28 * u}px`, borderRadius: 100, border: `${4 * u}px solid ${t.ink}`, transform: 'rotate(-2deg)'}}>{children}</div>
 );
-const personajeProps = (s, t, i = 0) => ({
-  pose: s.pose || 'neutral', color: s.color || t.ropa[(s.ropa ?? i) % t.ropa.length], piel: s.piel || t.piel[(s.tono ?? 0) % t.piel.length],
-  pelo: s.pelo || t.pelo[(s.peinado ?? 0) % t.pelo.length], objeto: s.objeto, expresion: s.expresion, ink: t.ink, accent: t.accent,
-});
+// 16/12 (Felipe: "que el personaje vaya variando, no sea siempre el mismo"): sin ropa/tono/peinado/forma explícitos,
+// cada video elige su propio protagonista a partir de su id (s._semilla, que pone Video.jsx) y cada personaje secundario
+// (i > 0) sale distinto. `voz` (palabras + lead) hace que mueva la boca y gesticule mientras suena la narración;
+// "habla_personaje": false en la escena lo apaga.
+const personajeProps = (s, t, i = 0) => {
+  const k = (s._semilla || 0) + i * 7;
+  return {
+    pose: s.pose || 'neutral', color: s.color || t.ropa[(s.ropa ?? (k + i)) % t.ropa.length], piel: s.piel || t.piel[(s.tono ?? (k >> 1)) % t.piel.length],
+    pelo: s.pelo || t.pelo[(s.peinado ?? (k >> 2)) % t.pelo.length], forma: s.forma ?? ((k >> 3) % 6), anteojos: s.anteojos ?? ((k >> 4) % 4 === 1),
+    objeto: s.objeto, expresion: s.expresion, ink: t.ink, accent: t.accent,
+    voz: s.habla_personaje !== false && s.palabras ? {palabras: s.palabras, lead: s._lead || 0} : null,
+  };
+};
 
 // ---------- GANCHO (primeros 5 s) ----------
 // El primer cuadro ya está completo (sirve de miniatura: Buffer usa thumbnailOffset 0); después se mueve.
@@ -339,8 +348,9 @@ const Dialogo = ({s, t}) => {
   const {u, vertical} = useUnit();
   const bubble = useIn(6, 10);
   const habla = s.habla || 'a';
-  const A = {pose: habla === 'a' ? 'explica' : 'neutral', ropa: 0, ...(s.a || {})};
-  const B = {pose: habla === 'b' ? 'explica' : 'neutral', ropa: 3, tono: 1, peinado: 2, ...(s.b || {})};
+  const hablan = {palabras: s.palabras, _lead: s._lead, _semilla: s._semilla, habla_personaje: s.habla_personaje};
+  const A = {pose: habla === 'a' ? 'explica' : 'neutral', ...(s.a || {}), ...(habla === 'a' ? hablan : {_semilla: s._semilla})};
+  const B = {pose: habla === 'b' ? 'explica' : 'neutral', ...(s.b || {}), ...(habla === 'b' ? hablan : {_semilla: s._semilla})};
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: (vertical ? 360 : 110) * u}}>
       {s.globo && (

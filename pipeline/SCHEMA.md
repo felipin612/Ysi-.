@@ -1,5 +1,7 @@
 # Formato de guion (storyboard) y meta
 
+> **16/12 (correos de Felipe 20:16 y 20:20 ART), manda sobre lo que diga abajo:** narrador general MARCOS (`narrador`), temas argentinos MARTIN (`narrador_ar` = `el_martin`; `assemble.py` lo asigna con `categoria: "H"` o `"acento": "argentino"`), Juanchi y las demás elegidas como secundarias. Estándar de calidad: `research/r015_estandar_calidad.md` (miniaturas con referencias del nicho y variación, voz sin silencios artificiales, sin sonidito en cada recurso visual, personaje que habla con lip-sync y gesticula, protagonista distinto por video, control de calidad en `meta.control_calidad`). Campos nuevos opcionales: storyboard `semilla_personaje`, `pop_escena`, `sfx_stickers`, `swish`; escena `forma` (0 corto, 1 rulos, 2 largo, 3 pelado, 4 gorra, 5 rodete), `anteojos`, `habla_personaje`; `meta.miniatura.referencias`, `meta.control_calidad`.
+
 ## Estilo obligatorio (orden de Felipe, 03/12/2026)
 - **Flat motion / vector plano / stickman a color.** Temas: `flat` (día), `stickman` (pastel cálido), `noche` (azul profundo). Rotar (R03).
 - **Tema `neon` (13/12, referencia de estilo @proyecto_atom adaptada, ver `research/r013_proyecto_atom.md`):** ciudad nocturna violeta con acentos cian/magenta y cifras que brillan. Para Shorts de dinero, comparaciones y cifras. Rotación de Shorts: flat, stickman, noche, neon. Formato de referencia para Shorts: pregunta cotidiana "¿Por qué…?" / "¿Es cierto que…?" / "¿Qué pasaría si…?" (cuerpo, autos, hogar, objetos) con respuesta verificada, 30–60 s, gancho en el primer segundo.

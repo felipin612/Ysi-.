@@ -85,7 +85,8 @@ def elevenlabs_tts(p, texto, destino, formato="16:9"):
               f"({u.get(mes, 0)} caracteres usados en el mes): sigue con Chatterbox", flush=True)
         return False
     body = json.dumps({"text": texto, "model_id": EL.get("modelo", "eleven_multilingual_v2"),
-                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}}).encode()
+                       # 16/12 (Felipe: voz natural, con énfasis y variación de energía, ritmo dinámico sin acelerar todo)
+                       "voice_settings": EL.get("voice_settings", {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.04})}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128", data=body,
                                  headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"})
     try:
@@ -357,7 +358,7 @@ def main(job_path):
                 e["archivo"].unlink()
         ws = best["words"]
         ini = max(0.0, ws[0][1] - 0.06) if ws else 0.0
-        fin = (ws[-1][2] + 0.12) if ws else None
+        fin = (ws[-1][2] + 0.09) if ws else None   # 16/12: cola más corta (menos silencio entre frases)
         chain, tempo = post_chain(p, tempo_fmt)
         trim = f"atrim=start={ini:.3f}" + (f":end={fin:.3f}" if fin else "") + ",asetpts=PTS-STARTPTS,"
         fade = f"afade=t=out:st={max(0, (fin - ini) - 0.06):.3f}:d=0.06," if fin else ""

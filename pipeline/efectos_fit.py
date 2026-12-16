@@ -31,7 +31,8 @@ def eventos(sb, whoosh=None):
     for i, fr in enumerate(starts):
         if i > 0 and whoosh:
             ev.append(("whoosh", (fr - 7 + PORTADA) / FPS, 14 / FPS))
-        ev.append(("pop", (fr + 6 + PORTADA) / FPS, 10 / FPS))
+        if sb.get("pop_escena") is True:   # 16/12: el render ya no pone el pop de escena salvo con "pop_escena": true
+            ev.append(("pop", (fr + 6 + PORTADA) / FPS, 10 / FPS))
     return ev
 
 def estimar(mezcla, sb, sfx_dir, whoosh=None, tolerante=False):

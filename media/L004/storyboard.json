@@ -13172,5 +13172,6 @@
   }
  ],
  "duracion_total": 686.23,
- "musica": "musica/pad_ambar.wav"
+ "musica": "musica/pad_ambar.wav",
+ "pop_escena": true
 }

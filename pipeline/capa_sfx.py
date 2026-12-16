@@ -25,6 +25,7 @@ SR = 48000
 SFX = pathlib.Path(__file__).resolve().parents[1] / "render/public/sfx"
 PICO_DB = {"impacto": -15.0, "ding": -21.0, "pop": -21.0, "swish": -24.0}
 SEPARACION_POP = 0.25
+SEPARACION_DING = 6.0
 
 
 def cargar(f, ch=2):
@@ -47,10 +48,12 @@ def eventos(sb):
                 ev.append(("impacto", (PORTADA + start + a["f"]) / FPS))
             elif a["tipo"] == "golpe":
                 ev.append(("ding", (PORTADA + start + a["f"]) / FPS))
-        for st in s.get("stickers") or []:
+        # 16/12 (Felipe: "no quiero que cada vez que aparezcan los recursos visuales haya un sonidito que aturda"):
+        # los dibujos aparecen en silencio salvo con "sfx_stickers": true; el swish de barrido queda apagado salvo "swish": true.
+        for st in (s.get("stickers") or []) if sb.get("sfx_stickers") is True else []:
             if isinstance(st, dict) and st.get("a") is not None:
                 ev.append(("pop", (PORTADA + start + st["a"] + 2) / FPS))
-        if i > 0 and i % 3 == 0 and sb.get("swish", True) and (sb.get("transiciones") or "barrido") == "barrido":
+        if i > 0 and i % 3 == 0 and sb.get("swish") is True and (sb.get("transiciones") or "barrido") == "barrido":
             ev.append(("swish", (PORTADA + start - 5) / FPS))
         start += frames(s)
     ev.sort(key=lambda e: e[1])
@@ -58,6 +61,9 @@ def eventos(sb):
     out = []
     for e in ev:
         if e[0] == "pop" and any(abs(e[1] - o[1]) < SEPARACION_POP for o in out):
+            continue
+        # 16/12: un "ding" de palabra clave como máximo cada SEPARACION_DING s (antes uno por palabra clave).
+        if e[0] == "ding" and any(o[0] == "ding" and e[1] - o[1] < SEPARACION_DING for o in out):
             continue
         out.append(e)
     return out

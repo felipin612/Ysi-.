@@ -15,12 +15,12 @@ M0020 · regla · voces · Limpiar el audio de cada video antes de subirlo
 M0077 · regla · voces · Plan Creator de ElevenLabs autorizado
    Felipe autorizó Creator (22 USD/mes, 121k créditos). Él se suscribe; clave como secreto ELEVENLABS_API_KEY. Nunca pasar del cupo ni comprar extra sin orden escrita. Pendiente: Felipe define voces y cuánto se hace de cada cosa.
    fuente: chat 13/12 16:10 · registrada 2026-12-13T15:59
-M0079 · regla · voces · Narrador Marcos; temas argentinos Juanchi
-   Narrador principal = el_marcos (ElevenLabs). Temas argentinos (categoría H o acento argentino) = el_juanchi (automático en assemble.py). Otras voces elegidas solo si hay más personas: el_mauricio, el_juan, el_antonio, el_fernando, el_mark, el_antony.
-   fuente: chat 13/12 16:25 · registrada 2026-12-13T16:22
 M0088 · regla · voces · Voces con el conector de ElevenLabs
    Felipe: 'editá las voces y utilizá el CONECTOR DE ELEVENLABS'. La narración se genera con creative_generate_speech (una frase por llamada, eleven_multilingual_v2, generations_count 1, Marcos/Juanchi) antes de subir el pedido; voz_conector.yml baja los mp3 a media/<ID>/voz_el y tts.py los usa. No depende del secreto ELEVENLABS_API_KEY. Cupo: account_get_usage antes, créditos reales en data/elevenlabs_uso.json.
    fuente: correo 14/12 09:20 · registrada 2026-12-14T09:30
+M0113 · regla · voces · Narrador Marcos; temas argentinos Martin
+   Narrador general = el_marcos. Temas argentinos (categoría H o acento argentino) = el_martin (Martin - Customer Service, 9FG0AH71kXEuvM9IJg7u, cordobés; asignado por assemble.py vía narrador_ar). Juanchi pasa a secundaria. Otras elegidas solo con más personas. Pendiente: Felipe aclara si 'y etc' amplía el uso de Martin.
+   fuente: correo 16/12 20:20 · registrada 2026-12-16T20:48
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
@@ -86,4 +86,5 @@ M0106 · metodo · voces · Conector ElevenLabs: 2 Shorts = 25 frases, 696 créd
    fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:01
 
 ## Archivo (reemplazadas, archivadas, vencidas)
+- M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi
 - M0017 [reemplazada → M0079] Narrador principal: Nahuel

@@ -129,7 +129,12 @@ export const Miniatura = ({s, t}) => {
   const p = PALETAS[pal];
   const ink = t.ink || '#14112B';
   const prota = s.protagonista || s.objeto_grande || 'pregunta';
-  const pj = {pose: s.pose || 'sorpresa', color: s.color || p.acento, piel: t.piel?.[s.tono ?? 0] || '#F2C7A5', pelo: t.pelo?.[s.peinado ?? 0] || '#2B1E16', ink, accent: p.acento, quieto: true};
+  // 16/12 (Felipe: personajes que varían y expresiones que llaman la atención): sin tono/peinado/forma explícitos, el
+  // personaje de la portada sale distinto en cada pieza (semilla = idea/texto de la miniatura).
+  const sem = String(s.idea || s.texto || '').split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 0);
+  const pj = {pose: s.pose || 'sorpresa', color: s.color || p.acento, piel: t.piel?.[(s.tono ?? (sem >> 1)) % (t.piel?.length || 1)] || '#F2C7A5',
+    pelo: t.pelo?.[(s.peinado ?? (sem >> 2)) % (t.pelo?.length || 1)] || '#2B1E16', forma: s.forma ?? ((sem >> 3) % 6), anteojos: s.anteojos ?? ((sem >> 4) % 4 === 1),
+    expresion: s.expresion, ink, accent: p.acento, quieto: true};
   // Posición del protagonista (en % del cuadro) para el halo y la composición.
   const cx = V ? 50 : (izq ? 30 : 70), cy = V ? 64 : 52;
   const textW = V ? W * 0.9 : W * (comp === 'versus' ? 0.9 : 0.48);

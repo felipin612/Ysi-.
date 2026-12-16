@@ -247,7 +247,9 @@ export const Video = ({sb}) => {
   const t = THEMES[sb.tema] || THEMES.flat;
   const lead = Math.round((sb.respiro ?? 0.15) * FPS);
   let start = 0;
-  const seqs = sb.escenas.map((s, i) => { const d = sceneFrames(s); const from = start; start += d; return {s, from, d, i}; });
+  // 16/12: semilla del protagonista (varía por video) y lead para el lip-sync del personaje.
+  const semilla = String(sb.semilla_personaje ?? sb.id ?? '').split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 0);
+  const seqs = sb.escenas.map((s0, i) => { const s = {_semilla: semilla, _lead: lead, ...s0}; const d = sceneFrames(s); const from = start; start += d; return {s, from, d, i}; });
   return (
     <AbsoluteFill style={{background: t.bg}}>
       {seqs.map(({s, from, d, i}) => (
@@ -272,7 +274,8 @@ export const Video = ({sb}) => {
           {(sb.transiciones ?? (sb.estilo_visual === 'cine' ? 'corte' : 'barrido')) === 'barrido' && i % 3 === 0 && <Wipe t={t} />}
         </Sequence>
       ))}
-      {sb.sfx !== false && seqs.map(({from, i}) => (
+      {/* Pop de entrada de escena: APAGADO desde el 16/12 (Felipe: "que cada vez que aparezcan los recursos visuales no haya un sonidito que aturda"). Solo con "pop_escena": true (piezas viejas). */}
+      {sb.sfx !== false && sb.pop_escena === true && seqs.map(({from, i}) => (
         <Sequence key={`p${i}`} from={from + 6} durationInFrames={10}><Audio src={staticFile('sfx/pop.wav')} volume={0.22} /></Sequence>
       ))}
       {sb.musica && <Audio src={staticFile(sb.musica)} volume={sb.volumen_musica ?? 0.08} loop />}

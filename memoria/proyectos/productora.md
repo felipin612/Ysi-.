@@ -24,6 +24,9 @@ M0007 · regla · productora · No copiar a otros creadores
 M0081 · regla · productora · Prioridad Shorts; largos 1-2 por semana
    Shorts/Reels/TikTok 2 por día, prioridad del cupo ElevenLabs (reserva automática en tts.py). Largos 1-2 por semana desde 21/12: lunes 18:00 fijo, jueves 18:00 opcional. Reemplaza 3 largos semanales.
    fuente: chat 13/12 16:40 · registrada 2026-12-13T16:26
+M0114 · regla · productora · Estándar de calidad profesional (r015)
+   Para TODOS los videos: miniaturas = máxima prioridad (referencias del nicho en meta.miniatura.referencias, protagonista con emoción a un lado + texto enorme al otro, profundidad, variación constante); voz natural sin silencios artificiales (guion para el oído; respiro 0,10/pausa 0,22/máx 0,5 s mudo; voice_settings stability 0,40 style 0,35 speed 1,04); sin sonidito en cada recurso visual (pop de escena, pop de stickers y swish apagados); cada escena muestra lo narrado; personaje que varía por video, mueve la boca (lip-sync) y gesticula, poses distintas seguidas; control de calidad de 6 preguntas en meta.control_calidad antes de programar. Calidad antes que velocidad.
+   fuente: correo 16/12 20:16 · registrada 2026-12-16T20:48
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días

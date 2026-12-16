@@ -4,7 +4,27 @@ import {Icono} from './Iconos.jsx';
 
 // Personaje stickman a color, estilo flat vector (original de la marca). "Curio" es el protagonista:
 // cabeza grande, cuerpo de palito grueso con remera de color, expresiones y poses.
-// Props: pose, color (remera), piel, pelo, objeto (ícono en la mano), expresion, size, flip, quieto.
+// Props: pose, color (remera), piel, pelo, objeto (ícono en la mano), expresion, size, flip, quieto,
+// forma (peinado: 0 corto, 1 rulos, 2 largo, 3 pelado, 4 gorra, 5 rodete), anteojos, voz ({palabras, lead}).
+// 16/12 (Felipe): "que parezca que está hablando moviendo la boca, y que se vaya moviendo corporalmente (brazos, piernas)":
+// con `voz` la boca se abre y cierra mientras suena cada palabra (tiempos reales de Whisper) y los brazos gesticulan.
+
+// Apertura de la boca (0..1) en el cuadro f según los tiempos de las palabras (segundos desde que arranca el audio).
+const FPS_ST = 30;
+const apertura = (voz, f) => {
+  if (!voz || !voz.palabras || !voz.palabras.length) return {abre: 0, hablando: 0};
+  const t = (f - (voz.lead || 0)) / FPS_ST;
+  let abre = 0, hablando = 0;
+  for (const p of voz.palabras) {
+    if (t >= p.t0 - 0.03 && t <= p.t1 + 0.03) {
+      const k = (t - p.t0) / Math.max(0.08, p.t1 - p.t0);
+      const sil = Math.max(1, Math.round(String(p.w || '').length / 3));   // ~1 apertura por sílaba
+      abre = 0.25 + 0.75 * Math.abs(Math.sin(k * Math.PI * sil));
+    }
+    if (t >= p.t0 - 0.2 && t <= p.t1 + 0.35) hablando = 1;
+  }
+  return {abre, hablando};
+};
 const POSES = {
   neutral: {a: [[-38, 70], [38, 70]], l: [[-26, 118], [26, 118]]},
   piensa: {a: [[-38, 70], [22, 0]], l: [[-26, 118], [26, 118]]},
@@ -19,9 +39,10 @@ const POSES = {
 };
 
 export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5', pelo = '#2B1E16', objeto, expresion,
-  size = 420, flip = false, ink = '#1D1A2B', accent = '#FFB020', quieto = false}) => {
+  size = 420, flip = false, ink = '#1D1A2B', accent = '#FFB020', quieto = false, forma = 0, anteojos = false, voz = null}) => {
   const f0 = useCurrentFrame();
   const f = quieto ? 0 : f0;
+  const {abre, hablando} = quieto ? {abre: 0, hablando: 0} : apertura(voz, f0);
   const s = size / 400;
   const breathe = Math.sin(f / 12) * 3;
   const blink = f % 96 > 92 ? 0.12 : 1;
@@ -32,6 +53,12 @@ export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5',
     a = [[-40 * w * k, 66], [40 * w * k, 66]];
     l = [[-34 * w * k, 116], [34 * w * k, 116]];
   }
+  // Gestos al hablar: brazos que acompañan, peso que pasa de una pierna a la otra y cabeza que asiente.
+  if (hablando && pose !== 'camina' && pose !== 'corre') {
+    a = [[a[0][0] + Math.sin(f / 9) * 8, a[0][1] + Math.cos(f / 11) * 10], [a[1][0] + Math.sin(f / 6) * 16, a[1][1] - Math.abs(Math.sin(f / 7)) * 22]];
+    l = [[l[0][0] + Math.sin(f / 23) * 6, l[0][1]], [l[1][0] + Math.sin(f / 23) * 6, l[1][1]]];
+  }
+  const nod = hablando ? Math.sin(f / 8) * 3 : 0;
   const jump = pose === 'feliz' && !quieto ? Math.abs(Math.sin(f / 7)) * -18 : 0;
   const expr = expresion || ({sorpresa: 'sorpresa', triste: 'triste', feliz: 'feliz', piensa: 'piensa'}[pose] || 'sonrisa');
   const hand = a[1];
@@ -60,9 +87,15 @@ export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5',
         <circle cx={hand[0]} cy={hand[1] - 40} r="12" fill={piel} />
         {pose === 'piensa' && <path d={`M ${hand[0]} ${hand[1] - 40} L 14 -118`} stroke={piel} strokeWidth={W} strokeLinecap="round" />}
         {objeto && <g transform={`translate(${hand[0] - 40} ${hand[1] - 130})`}><Icono nombre={objeto} size={80} /></g>}
-        {/* cabeza */}
+        {/* cabeza (asiente al hablar) */}
+        <g transform={`rotate(${nod} 0 -100)`}>
+        {forma === 2 && <path d="M -74 -170 Q -92 -60 -60 -40 L -50 -120 Z M 74 -170 Q 92 -60 60 -40 L 50 -120 Z" fill={pelo} />}
         <circle cx="0" cy="-150" r="70" fill={piel} />
-        <path d="M -70 -160 Q -66 -232 0 -228 Q 66 -232 70 -160 Q 50 -196 0 -192 Q -50 -196 -70 -160Z" fill={pelo} />
+        {(forma === 0 || forma === 2) && <path d="M -70 -160 Q -66 -232 0 -228 Q 66 -232 70 -160 Q 50 -196 0 -192 Q -50 -196 -70 -160Z" fill={pelo} />}
+        {forma === 1 && <g fill={pelo}>{[-56, -34, -11, 12, 35, 56].map((x, k) => <circle key={k} cx={x} cy={-196 - (k % 2) * 10 + Math.abs(x) * 0.22} r="24" />)}</g>}
+        {forma === 3 && <path d="M -70 -150 Q -72 -176 -62 -184 L -58 -150 Z M 70 -150 Q 72 -176 62 -184 L 58 -150 Z" fill={pelo} />}
+        {forma === 4 && <g><path d="M -72 -168 Q -66 -236 0 -234 Q 66 -236 72 -168 Z" fill={accent} /><path d="M 40 -172 Q 110 -176 118 -160 L 56 -160 Z" fill={accent} /><path d="M -72 -168 L 72 -168" stroke={ink} strokeWidth="5" /></g>}
+        {forma === 5 && <g fill={pelo}><path d="M -70 -160 Q -66 -232 0 -228 Q 66 -232 70 -160 Q 50 -196 0 -192 Q -50 -196 -70 -160Z" /><circle cx="0" cy="-238" r="26" /></g>}
         <circle cx="-30" cy="-118" r="11" fill="#FF9AA2" opacity="0.6" />
         <circle cx="30" cy="-118" r="11" fill="#FF9AA2" opacity="0.6" />
         {/* ojos */}
@@ -73,12 +106,15 @@ export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5',
         {expr === 'triste' && <path d="M -36 -176 L -14 -168 M 36 -176 L 14 -168" stroke={ink} strokeWidth="6" />}
         {expr === 'piensa' && <path d="M -36 -172 L -14 -176 M 14 -180 L 36 -174" stroke={ink} strokeWidth="6" />}
         {expr === 'sorpresa' && <path d="M -36 -182 Q -24 -192 -12 -182 M 12 -182 Q 24 -192 36 -182" stroke={ink} strokeWidth="6" fill="none" />}
-        {/* boca */}
-        {expr === 'sonrisa' && <path d="M -20 -118 Q 0 -102 20 -118" stroke={ink} strokeWidth="6" fill="none" />}
-        {expr === 'feliz' && <path d="M -24 -122 Q 0 -90 24 -122 Z" fill={ink} />}
-        {expr === 'sorpresa' && <ellipse cx="0" cy="-112" rx="12" ry="15" fill={ink} />}
-        {expr === 'triste' && <path d="M -18 -108 Q 0 -122 18 -108" stroke={ink} strokeWidth="6" fill="none" />}
-        {expr === 'piensa' && <path d="M -14 -114 L 16 -118" stroke={ink} strokeWidth="6" />}
+        {/* boca: hablando se abre según la sílaba (lip-sync); si no, la expresión */}
+        {anteojos && <g stroke={ink} strokeWidth="5" fill="rgba(255,255,255,0.25)"><circle cx="-24" cy="-152" r="19" /><circle cx="24" cy="-152" r="19" /><path d="M -5 -152 L 5 -152" /></g>}
+        {abre > 0 && <g><ellipse cx="0" cy="-112" rx={13 + abre * 4} ry={3 + abre * 13} fill={ink} /><ellipse cx="0" cy={-106 + (1 - abre) * 4} rx={7 + abre * 2} ry={1 + abre * 4} fill="#FF7A8A" /></g>}
+        {!abre && expr === 'sonrisa' && <path d="M -20 -118 Q 0 -102 20 -118" stroke={ink} strokeWidth="6" fill="none" />}
+        {!abre && expr === 'feliz' && <path d="M -24 -122 Q 0 -90 24 -122 Z" fill={ink} />}
+        {!abre && expr === 'sorpresa' && <ellipse cx="0" cy="-112" rx="12" ry="15" fill={ink} />}
+        {!abre && expr === 'triste' && <path d="M -18 -108 Q 0 -122 18 -108" stroke={ink} strokeWidth="6" fill="none" />}
+        {!abre && expr === 'piensa' && <path d="M -14 -114 L 16 -118" stroke={ink} strokeWidth="6" />}
+        </g>
         {/* marca: ? en la remera */}
         <text x="0" y="22" fontSize="56" fontWeight="900" textAnchor="middle" fill={accent} fontFamily="Lexend" opacity="0.95">?</text>
       </g>

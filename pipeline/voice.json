@@ -195,7 +195,7 @@
    "estado": "aprobada"
   },
   "el_juanchi": {
-   "descripcion": "Juanchi - Expressive, Warm (biblioteca ElevenLabs). NARRADOR de temas argentinos (categoría H / acento argentino). Elegida por Felipe 13/12.",
+   "descripcion": "Juanchi - Expressive, Warm (biblioteca ElevenLabs). Voz SECUNDARIA argentina desde el 16/12 (antes narrador de temas argentinos, 13/12).",
    "referencia": "brand/voces/el_juanchi.wav",
    "exaggeration": 0.5,
    "cfg_weight": 0.5,
@@ -370,11 +370,26 @@
    "estado": "aprobada"
   },
   "narrador_ar": {
-   "descripcion": "Narrador de temas argentinos (categoría H o storyboard \"acento\": \"argentino\"): JUANCHI (orden de Felipe 13/12).",
-   "hereda": "el_juanchi",
+   "descripcion": "Narrador de temas argentinos (categoría H o storyboard \"acento\": \"argentino\"): MARTIN (orden de Felipe 16/12 23:20; antes Juanchi, 13/12).",
+   "hereda": "el_martin",
    "post": {
     "suave": true
    }
+  },
+  "el_martin": {
+   "descripcion": "Martin - Customer Service (biblioteca ElevenLabs, argentino de Córdoba, joven). NARRADOR de temas argentinos desde el 16/12 (correo de Felipe 23:20: 'la voz nueva que agregué a mis voces... en los videos de Argentina').",
+   "referencia": "brand/voces/el_martin_preview.mp3",
+   "elevenlabs": {
+    "voice_id": "9FG0AH71kXEuvM9IJg7u",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f9590bfc718348809e87f3fa22597916/voices/9FG0AH71kXEuvM9IJg7u/6JYAorXnwPUjjFXRftbk.mp3"
+   },
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "post": {
+    "suave": true
+   },
+   "estado": "aprobada"
   }
  },
  "credito_voces": "Voces adicionales generadas a partir de Piper 'sharvard' (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
@@ -388,6 +403,14 @@
   "nota": "Plan Creator autorizado por Felipe 13/12. Clave en el secreto ELEVENLABS_API_KEY (nunca en el repo). tts.py lleva la cuenta en data/elevenlabs_uso.json y, al llegar al tope, sigue con el clon Chatterbox de la misma voz. Máximo 1 regrabación por frase en ElevenLabs (cada toma cuesta créditos).",
   "shorts_por_dia": 2,
   "creditos_por_short": 950,
-  "prioridad": "Shorts primero (orden de Felipe 13/12): los largos usan ElevenLabs solo con lo que sobra después de reservar los Shorts del resto del mes; si no, Chatterbox con la misma voz."
+  "prioridad": "Shorts primero (orden de Felipe 13/12): los largos usan ElevenLabs solo con lo que sobra después de reservar los Shorts del resto del mes; si no, Chatterbox con la misma voz.",
+  "voice_settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.04
+  },
+  "nota_voice_settings": "16/12 (correo de Felipe 23:16): voz más natural y expresiva (stability 0,40, style 0,35) y ritmo apenas más ágil (speed 1,04) en vez de acelerar el audio. Mismos valores en el conector (model_parameters.voice_settings)."
  }
 }

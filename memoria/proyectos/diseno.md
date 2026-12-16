@@ -15,3 +15,8 @@ M0095 · preferencia · diseno · Método: estudiar videos de referencia sin gua
    estudio_estilo.yml baja videos al runner (yt-dlp o mp4 de la web), mide cortes/cámara/color/subtítulos/voz y guarda solo números; hojas de cuadros en release BORRADOR (los artefactos de Actions no se pueden bajar desde la nube: proxy). Instagram/TikTok/YouTube bloquean; la web de ATOM tiene 12 reels de ejemplo. Borrar borradores con estudio_limpiar.yml.
    fuente: ciclo correo 15/12 · registrada 2026-12-14T21:50
 
+## metodo
+M0115 · metodo · diseno · Lip-sync del stickman con tiempos de Whisper
+   Stickman.jsx prop voz={palabras,lead}: boca abierta por sílaba dentro de [t0,t1] de cada palabra, gestos de brazos/peso/cabeza mientras habla. Video.jsx inyecta _lead y _semilla (hash del id) en cada escena; personajeProps varía forma/piel/pelo/anteojos/ropa por semilla. Probado con stills de S040 (render local con npm ci en render/).
+   fuente: correo 16/12 20:16 · registrada 2026-12-16T20:48
+
