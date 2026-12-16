@@ -30,12 +30,21 @@ M0101 · error · publicacion · YouTube rechaza Shorts con 1 subida en 24 h
    solución: Reprogramado una vez al 22/12 12:30; alerta a Felipe
    la próxima: No programar más de 1 Short de YouTube por día además de los largos hasta tener datos; contar también los largos. La subida de Windsor de S025 (14/12) quedó sin hacer: el ciclo de las 19:30 debe ejecutarla o anotarla
    fuente: ciclo Vigilancia 15/12 tarde · registrada 2026-12-15T15:17
+M0108 · error · publicacion · daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas
+   qué: S028 YouTube 16/12 12:30 por Buffer
+   falló: daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas
+   causa: Límite de YouTube más estricto de lo previsto: 3 días seguidos falla el Short de la mañana (~17-19 h después de la subida anterior); los de 19:30 y los largos 18:00 (≥22 h después) salen
+   solución: Reprogramado una vez al 24/12 19:30; todos los Shorts de YouTube movidos a 19:30, 1 subida por día; sin Windsor extra en días de largo
+   la próxima: Espaciar subidas de YouTube ≥22 h; un solo video de YouTube por día, a la noche
+   fuente: ciclo Vigilancia 16/12 tarde · registrada 2026-12-16T15:17
 
 ## metodo
 M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
    Con 10 programados por canal, S035 YouTube (19/12 19:30) se programa recién cuando sale S026 (15/12 13:00). 20/12 12:30 de YouTube lo ocupa S024: S036 debe ir a otro horario o por Windsor tras contar las subidas de 24 h.
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
-M0105 · metodo · publicacion [HIPÓTESIS] · YouTube: máx. 1 Short por día al programar
-   Tras 3 rechazos 'daily posting limit' (S018, S024, S026), se programa como máximo 1 Short de YouTube por día; IG y TikTok siguen 2/día. El backlog de YouTube se reparte en días libres (16/12: S035 YT al 23/12 12:30).
-   fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:01
+M0109 · metodo · publicacion [HIPÓTESIS] · YouTube: 1 subida por día a la noche, ≥22 h entre subidas
+   Desde 16/12: cada día una sola subida a YouTube (largo 18:00 o Short 19:30); Shorts de YouTube a las 19:30, no 12:30/13:00; nada de Windsor extra en días de largo. Backlog de YouTube (S029, S033, S036–S041) después del 26/12. Reemplaza M0105 (máx. 1 Short por día, que no evitó el rechazo de S028).
+   fuente: ciclo Vigilancia 16/12 tarde · registrada 2026-12-16T15:17
 
+## Archivo (reemplazadas, archivadas, vencidas)
+- M0105 [reemplazada → M0109] YouTube: máx. 1 Short por día al programar

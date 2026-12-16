@@ -2,7 +2,7 @@
  "id": "S032",
  "plataforma": "youtube",
  "post_id": "6b1fdda89ed4ec8b39758cdc",
- "programado": "2026-12-18T12:30:00-03:00",
+ "programado": "2026-12-26T19:30:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-14T09:14:43-03:00",
@@ -21,5 +21,16 @@
    "sha256_anterior": "0e3348c0dadcf024f95ca630a64a5c53042ea45b3e4a8ed419613c74bf57809d"
   }
  ],
- "pedido": "P027"
+ "pedido": "P027",
+ "cambios": [
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "programado": "2026-12-26T19:30:00-03:00"
+  },
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028)."
+  }
+ ],
+ "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028)."
 }

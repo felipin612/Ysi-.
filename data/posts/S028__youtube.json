@@ -2,7 +2,7 @@
  "id": "S028",
  "plataforma": "youtube",
  "post_id": "6b1ee13374fb13340969dffc",
- "programado": "2026-12-16T12:30:00-03:00",
+ "programado": "2026-12-24T19:30:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-13T15:18:01-03:00",
@@ -13,5 +13,16 @@
  "idea": "I064",
  "titulo": "¿Por qué no podés hacerte cosquillas a vos mismo?",
  "duracion": 45.04,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "error": "16/12 12:30 rechazado por YouTube/Buffer: daily posting limit (1 sola subida previa en 24 h: S027 15/12 19:30). Reprogramado una vez (único reintento) al 24/12 19:30 ART.",
+ "cambios": [
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "error": "16/12 12:30 rechazado por YouTube/Buffer: daily posting limit (1 sola subida previa en 24 h: S027 15/12 19:30). Reprogramado una vez (único reintento) al 24/12 19:30 ART."
+  },
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "programado": "2026-12-24T19:30:00-03:00"
+  }
+ ]
 }

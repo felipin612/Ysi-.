@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b1ee133cc218f1d97bf461e",
  "programado": "2026-12-16T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7719938214571691316",
+ "estado": "publicado",
  "registrado": "2026-12-13T15:18:01-03:00",
  "sha256": "71445e6ced1f50f1353623cfa2e7622340b6a167431070225b9e608769183893",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I064",
  "titulo": "¿Por qué no podés hacerte cosquillas a vos mismo?",
  "duracion": 45.04,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7719938214571691316"
+  }
+ ]
 }

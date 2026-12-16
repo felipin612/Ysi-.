@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0108 · error · publicacion · daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas
+   qué: S028 YouTube 16/12 12:30 por Buffer
+   falló: daily posting limit con 1 sola subida (S027 15/12 19:30) en las 24 h previas
+   causa: Límite de YouTube más estricto de lo previsto: 3 días seguidos falla el Short de la mañana (~17-19 h después de la subida anterior); los de 19:30 y los largos 18:00 (≥22 h después) salen
+   solución: Reprogramado una vez al 24/12 19:30; todos los Shorts de YouTube movidos a 19:30, 1 subida por día; sin Windsor extra en días de largo
+   la próxima: Espaciar subidas de YouTube ≥22 h; un solo video de YouTube por día, a la noche
+   fuente: ciclo Vigilancia 16/12 tarde · registrada 2026-12-16T15:17
+
 M0107 · error · produccion · R04: silencio largo por escena con mínimo alto y voz corta
    qué: Producir S041 (P029)
    falló: GATE FAIL R04: silencio de 2,7 s

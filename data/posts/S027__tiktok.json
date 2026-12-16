@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b1d8f98e4127730e177df74",
  "programado": "2026-12-15T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7719685703126289670",
+ "estado": "publicado",
  "registrado": "2026-12-12T15:17:23-03:00",
  "sha256": "db5889a4afbf8365c5940e13d219750d4e5fb33dfb71cad17ca448984f185800",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I060",
  "titulo": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
  "duracion": 46.19,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-16T15:17:15-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7719685703126289670"
+  }
+ ]
 }

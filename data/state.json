@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:40:46-03:00",
+ "actualizado": "2026-12-16T15:17:34-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "con_errores",
-   "tarea": "S026 rechazado (límite diario), reprogramado 22/12 12:30; backlog de Shorts sin YouTube",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-15T15:17:04-03:00",
+   "tarea": "S028 rechazado 12:30 (límite diario) → 24/12 19:30; YouTube pasa a 1 subida por día a la noche (7 Shorts movidos); L007 hoy 18:00 programado",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-16T15:17:34-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S036 programado 20/12 13:00; S025/S026 publicados",
+   "tarea": "S027 y S028 publicados; S038 programado 21/12 13:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T15:17:04-03:00",
+   "ultima_actividad": "2026-12-16T15:17:34-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S036 programado 20/12 12:30; S025/S026 publicados",
+   "tarea": "S027 y S028 publicados; S038 programado 21/12 12:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T15:17:04-03:00",
+   "ultima_actividad": "2026-12-16T15:17:34-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 15/12 tarde: Actions OK, canales conectados, alerta YouTube enviada",
+   "tarea": "Vigilancia 16/12 tarde: Actions sin fallas (P029, P030, voz_conector, miniaturas OK); canales Buffer conectados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-15T15:17:04-03:00",
+   "ultima_actividad": "2026-12-16T15:17:34-03:00",
    "errores": [],
    "pendientes": []
   },
