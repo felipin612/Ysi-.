@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0107 · error · produccion · R04: silencio largo por escena con mínimo alto y voz corta
+   qué: Producir S041 (P029)
+   falló: GATE FAIL R04: silencio de 2,7 s
+   causa: Escena 'comparacion' (mínimo 4,5 s, MIN_DUR de assemble.py) con una frase de 1,8 s
+   solución: Cambiar la escena a 'texto' (mínimo 2,5 s) sin regenerar la voz
+   la próxima: En Shorts, escenas barras/linea/comparacion (4,5 s) o lista/iconos (4 s) necesitan narración de ≥ 3,5 s; si la frase es corta, usar texto/personaje/numero
+   fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:18
+
 M0103 · error · estadisticas · Asunto mal tipeado en el correo diario
    qué: None
    falló: None

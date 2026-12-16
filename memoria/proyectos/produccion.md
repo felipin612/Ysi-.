@@ -17,6 +17,13 @@ M0099 · error · produccion · R04: pico -0,9 dBFS en S038 tras capa SFX
    solución: Limitador bajado a -3 dBFS (0.71) en capa_sfx.py; rules.json sin tocar
    la próxima: Dejar ≥ 2 dB de margen entre el limitador y el tope de R04 cuando después se codifica en AAC
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:03
+M0107 · error · produccion · R04: silencio largo por escena con mínimo alto y voz corta
+   qué: Producir S041 (P029)
+   falló: GATE FAIL R04: silencio de 2,7 s
+   causa: Escena 'comparacion' (mínimo 4,5 s, MIN_DUR de assemble.py) con una frase de 1,8 s
+   solución: Cambiar la escena a 'texto' (mínimo 2,5 s) sin regenerar la voz
+   la próxima: En Shorts, escenas barras/linea/comparacion (4,5 s) o lista/iconos (4 s) necesitan narración de ≥ 3,5 s; si la frase es corta, usar texto/personaje/numero
+   fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:18
 
 ## metodo
 M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)

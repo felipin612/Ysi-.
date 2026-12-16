@@ -415,14 +415,7 @@
    ],
    "pose": "explica",
    "escenario": "laboratorio",
-   "stickers": [
-    {
-     "n": "avion",
-     "en": "viaja",
-     "a": 7
-    }
-   ],
-   "stickers_auto": true
+   "stickers": []
   },
   {
    "tipo": "numero",
@@ -857,9 +850,7 @@
    ]
   },
   {
-   "tipo": "escena3d",
-   "texto": "Marte: al *revés*",
-   "fondo3d": "planeta",
+   "tipo": "texto",
    "fuente": "NASA Space Place · Royal Museums Greenwich",
    "narracion": "En *Marte* es al revés: el atardecer se ve azulado.",
    "id": "s11",
@@ -929,7 +920,13 @@
      "tipo": "encuadre"
     }
    ],
-   "fondo3d_src": "3d/S041/s11.mp4"
+   "lineas": [
+    "En Marte:",
+    "atardecer *azulado*"
+   ],
+   "pose": "sorpresa",
+   "escenario": "espacio",
+   "stickers": []
   },
   {
    "tipo": "cierre",

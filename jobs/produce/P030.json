@@ -1,0 +1,11 @@
+{
+ "id": "P030",
+ "piezas": [
+  "S041"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-16T08:45:00-03:00",
+ "creado_por": "director",
+ "nota": "Corrección visual de S041 tras revisar la hoja de control de P029 (intento 2 con GATE PASS): en s11 la voz dice 'Marte' y el fondo 3D 'planeta' mostraba un globo azul y verde como la Tierra; pasa a escena 'texto' ('En Marte: atardecer azulado', escenario espacio). En s05 se quita el sticker automático de avión (salía por 'viaja', sin relación). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P029: es una versión corregida antes de programar."
+}
