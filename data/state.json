@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T08:39:24-03:00",
+ "actualizado": "2026-12-16T08:40:46-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 16/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-16T07:53:20-03:00",
+   "estado": "completado",
+   "tarea": "Producción 16/12: t007; S040–S041 (22/12) listos (P029/P030, GATE PASS); S037 IG/TT y S035 YT programados; L009 (21/12) pendiente para el 17/12; ElevenLabs dic: 3.426/124.532 créditos",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-16T08:40:46-03:00",
    "errores": [],
    "pendientes": []
   },
