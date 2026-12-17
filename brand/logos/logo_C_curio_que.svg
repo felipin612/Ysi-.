@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><defs><radialGradient id="gc" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#FF7A7E"/><stop offset="1" stop-color="#D93D4A"/></radialGradient><clipPath id="cc"><circle cx="400" cy="400" r="400"/></clipPath></defs><g clip-path="url(#cc)">
+<rect width="800" height="800" fill="url(#gc)"/>
+<ellipse cx="400" cy="640" rx="150" ry="20" fill="#000" opacity="0.18"/>
+<path d="M 385 545 L 360 630" stroke="#1D1A2B" stroke-width="26" stroke-linecap="round"/>
+<path d="M 415 545 L 440 630" stroke="#1D1A2B" stroke-width="26" stroke-linecap="round"/>
+<ellipse cx="348" cy="634" rx="30" ry="14" fill="#1D1A2B"/><ellipse cx="452" cy="634" rx="30" ry="14" fill="#1D1A2B"/>
+<path d="M 350 420 L 270 470 L 215 395" fill="none" stroke="#1D1A2B" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 350 420 L 270 470 L 215 395" fill="none" stroke="#F2C7A5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 450 420 L 530 470 L 585 395" fill="none" stroke="#1D1A2B" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 450 420 L 530 470 L 585 395" fill="none" stroke="#F2C7A5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="212" cy="388" rx="30" ry="15" fill="#F2C7A5" stroke="#1D1A2B" stroke-width="6" transform="rotate(28 212 388)"/>
+<ellipse cx="588" cy="388" rx="30" ry="15" fill="#F2C7A5" stroke="#1D1A2B" stroke-width="6" transform="rotate(-28 588 388)"/>
+<path d="M 340 405 Q 400 388 460 405 L 452 555 Q 400 566 348 555 Z" fill="#14112B" stroke="#1D1A2B" stroke-width="7" stroke-linejoin="round"/>
+<text x="400" y="515" font-family="L" font-weight="900" font-size="92" fill="#FFB020" text-anchor="middle" transform="rotate(0 400 515)">?</text>
+<circle cx="400" cy="300" r="92" fill="#F2C7A5" stroke="#1D1A2B" stroke-width="7.9"/>
+<path d="M 308.0 286.9 Q 313.3 192.2 400.0 197.5 Q 486.7 192.2 492.0 286.9 Q 465.7 239.5 400.0 244.8 Q 334.3 239.5 308.0 286.9 Z" fill="#2B1E16" stroke="#1D1A2B" stroke-width="7.9" stroke-linejoin="round"/>
+<circle cx="360.6" cy="342.1" r="14.5" fill="#FF9AA2" opacity="0.7"/>
+<circle cx="439.4" cy="342.1" r="14.5" fill="#FF9AA2" opacity="0.7"/>
+<ellipse cx="368.5" cy="297.4" rx="15.8" ry="19.7" fill="#fff"/>
+<circle cx="368.5" cy="292.1" r="9.9" fill="#1D1A2B"/>
+<ellipse cx="431.5" cy="297.4" rx="15.8" ry="19.7" fill="#fff"/>
+<circle cx="431.5" cy="292.1" r="9.9" fill="#1D1A2B"/>
+<path d="M 350.1 260.6 Q 367.1 247.4 384.2 259.3 M 415.8 259.3 Q 432.9 247.4 449.9 260.6" stroke="#1D1A2B" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="402.6" cy="349.9" rx="11.8" ry="14.5" fill="#1D1A2B"/>
+<text x="400" y="178" font-family="L" font-weight="900" font-size="150" fill="#F6F1E7" text-anchor="middle" stroke="#1D1A2B" stroke-width="10" paint-order="stroke" letter-spacing="40">¿ ?</text>
+<text x="400" y="728" font-family="L" font-weight="900" font-size="88" fill="#F6F1E7" text-anchor="middle" stroke="#1D1A2B" stroke-width="12" paint-order="stroke">¿Y SI...?</text>
+</g></svg>
