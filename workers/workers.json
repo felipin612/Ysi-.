@@ -26,6 +26,9 @@
    "objetivo": "Una investigación cada 2–5 días (nunca más de 5) basada en datos y fuentes.",
    "ciclos": [
     "investigación"
+   ],
+   "instrucciones": [
+    "Anota recursos de narración que funcionan (estructuras, tipos de humor) sin copiar textos (r016)."
    ]
   },
   {
@@ -39,6 +42,9 @@
    "objetivo": ">= 20 ideas en banco; >= 3 por nicho.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Puntúa también si la idea se puede contar con humor y comparaciones; anota en el banco una comparación o giro posible (r016)."
    ]
   },
   {
@@ -49,9 +55,12 @@
     "Claude",
     "pipeline/SCHEMA.md"
    ],
-   "objetivo": "Guiones sin relleno, con preguntas que se responden de a poco.",
+   "objetivo": "Guiones con entusiasmo que den ganas de ver el video: sin relleno, con preguntas que se responden de a poco, comparaciones, humor ligero, giro y remate (GUION OK).",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Desde 17/12 (orden de Felipe 16/12 22:11): guion dinámico y divertido con ≥ 5 de 7 herramientas, meta.guion_vivo y guion_check.py → GUION OK antes de entregar (research/r016)."
    ]
   },
   {
@@ -64,6 +73,9 @@
    "objetivo": "0 datos inventados; cada cifra con fuente.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Revisa que ningún chiste, comparación o exageración cambie un dato (r016)."
    ]
   },
   {
@@ -77,6 +89,9 @@
    "objetivo": "Variedad visual sin perder la marca (R03).",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Cada comparación y chiste tiene su imagen; el personaje reacciona en los momentos marcados de guion_vivo (r016)."
    ]
   },
   {
@@ -92,6 +107,9 @@
    "ciclos": [
     "producción",
     "mejora"
+   ],
+   "instrucciones": [
+    "Poses y expresiones de reacción (sorpresa, risa, '¿en serio?') y gags cortos sincronizados con el remate (r016)."
    ]
   },
   {
@@ -104,6 +122,9 @@
    "objetivo": "Gráficos claros y legibles en móvil.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Gags visuales cortos y texto del remate con énfasis (r016)."
    ]
   },
   {
@@ -117,6 +138,9 @@
    "objetivo": "Voz natural y constante; entonación según la historia.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Respeta la puntuación emotiva del guion (preguntas, exclamaciones, pausas del remate) (r016)."
    ]
   },
   {
@@ -130,6 +154,9 @@
    "objetivo": "Video final sin errores de sincronía.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "Deja respirar el remate (≤ 0,5 s) y pone el golpe en la palabra del remate (r016)."
    ]
   },
   {
@@ -196,6 +223,9 @@
    "ciclos": [
     "análisis",
     "informe"
+   ],
+   "instrucciones": [
+    "Compara retención y compartidos de las primeras ≥ 5 piezas con guion dinámico contra las 5 anteriores (r016)."
    ]
   },
   {
@@ -222,6 +252,9 @@
    "objetivo": "0 videos defectuosos publicados.",
    "ciclos": [
     "producción"
+   ],
+   "instrucciones": [
+    "7.ª pregunta en meta.control_calidad: ¿dan ganas de verlo hasta el final y de mandárselo a alguien? (r016)."
    ]
   }
  ],

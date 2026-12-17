@@ -9,6 +9,9 @@ M0015 · regla · guiones · Un Short sin largo relacionado no remite al canal
 M0058 · regla · guiones · Marcar 1-2 *palabras clave* por escena en la narración
    El Guionista pone *asteriscos* en 1-2 palabras clave de cada narracion (dato, cifra, sorpresa). tts.py los quita; ritmo.py hace golpe de zoom + ding + resaltador ahí.
    fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
+M0116 · regla · guiones · Guiones dinámicos y divertidos (r016)
+   Todo guion nuevo: voz de amigo curioso que no puede creer lo que cuenta; >=5 de 7 herramientas (segunda persona, comparación visual, escalada, humor ligero, reacción, giro, remate); curva gancho-pregunta-comparación-giro-remate; meta.guion_vivo y guion_check.py -> GUION OK antes de subir el pedido; 7.ª pregunta de control de calidad: ¿dan ganas de verlo y compartirlo? Humor en el tono, nunca en los datos.
+   fuente: correo 16/12 22:11 · registrada 2026-12-16T22:34
 
 ## preferencia
 M0014 · preferencia · guiones · Shorts = serie de datos curiosos

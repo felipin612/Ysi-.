@@ -1,0 +1,42 @@
+{
+ "id": "S041",
+ "fecha": "2026-12-16T22:33:54-03:00",
+ "ok": false,
+ "fallas": [
+  "falta meta.guion_vivo (ver research/r016_guiones_dinamicos.md)",
+  "usa 0 herramientas de 7 (mínimo 5)",
+  "casi no se le habla al espectador (segunda persona: 1, mínimo 2)",
+  "pocas preguntas/exclamaciones (2, mínimo 4 para 12 escenas)",
+  "2 tramos de 3 frases planas seguidas (mismo largo, sin pregunta ni exclamación)"
+ ],
+ "avisos": [
+  "pocos conectores de charla (0); usar 'y ahí…', 'pero ojo…', 'resulta que…'"
+ ],
+ "medidas": {
+  "escenas_con_voz": 12,
+  "frases": 15,
+  "herramientas": [],
+  "segunda_persona": 1,
+  "preguntas_exclamaciones": 2,
+  "conectores": 0,
+  "palabras_por_frase": [
+   7,
+   3,
+   7,
+   13,
+   11,
+   9,
+   11,
+   7,
+   6,
+   8,
+   10,
+   7,
+   6,
+   10,
+   14
+  ],
+  "tramos_planos": 2
+ },
+ "guia": "research/r016_guiones_dinamicos.md"
+}

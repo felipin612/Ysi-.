@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-16T22:16
-108 entradas vigentes de 115 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-16T22:34
+109 entradas vigentes de 116 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -29,6 +29,7 @@
 ## guiones
 - M0015 [regla] Un Short sin largo relacionado no remite al canal (2026-12-10)
 - M0058 [regla] Marcar 1-2 *palabras clave* por escena en la narración (2026-12-12)
+- M0116 [regla] Guiones dinámicos y divertidos (r016) (2026-12-16)
 - M0014 [preferencia] Shorts = serie de datos curiosos (2026-12-10)
 - M0016 [preferencia] Gancho al máximo (2026-12-10)
 
