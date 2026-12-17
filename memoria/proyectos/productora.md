@@ -33,6 +33,11 @@ M0031 · preferencia · productora · Investigación de tendencias cada 2–5 d�
    La hace el ciclo de Producción cuando pasaron 2 días o más; nunca más de 5.
    fuente: correo 03/12 · registrada 2026-12-10T18:54
 
+## puntual
+M0117 · puntual · productora · Logos nuevos del canal con Curio
+   Felipe pidió un par de logos nuevos para el canal: el personaje principal (Curio) preguntándose algo con mímica. Hecho 17/12: 3 propuestas en brand/logos (A pensando con mano en el mentón, B la cara de Curio es el punto del ?, C Curio encogiéndose de hombros con ¿Y SI...?), dibujo vectorial propio (brand/logos/logos.py). Pendiente: que elija; recién ahí se reemplaza brand/avatar.png y se cambia en las cuentas.
+   fuente: correo 16/12 22:36 · registrada 2026-12-16T23:04
+
 ## conocimiento
 M0104 · conocimiento · productora · Shorts rinden ~70x más que los largos en YouTube
    Al 13/12: 22 Shorts = 19.263 vistas (mediana 1.043, retención 48,7 %); 5 largos = 63 vistas (mediana 4, retención 29,5 %). Respalda la prioridad a los Shorts del 13/12.
