@@ -64,5 +64,14 @@
   "Diez por ciento no: tu cerebro trabaja a tiempo completo, y sin vacaciones.",
   "Si alguien te dice que usa el diez por ciento, pregúntale qué hace el otro noventa."
  ],
- "demo": false
+ "demo": false,
+ "control_calidad": {
+  "miniatura": "Sí: '¿Cerebro al 10 %?' grande sobre rojo de alerta con el stickman sorprendido; legible en la vista de celular.",
+  "voz": "Sí: 23 tomas del conector (Marcos), verificadas con Whisper; audio limpio aceptado.",
+  "visual_narracion": "Sí: cifra 20 % al decir las calorías, rejilla rayos X en la explicación, sepia en 1907 y cruz en Einstein.",
+  "recursos": "Sí: 12 escenas, número, texto, diálogo y 3D de cerebro en el gancho.",
+  "ritmo": "Sí: escenas de 2–6 s; la escena larga de 1907 se dividió en dos.",
+  "profesional": "Casi: en el gancho y en la pregunta el '%?' baja solo a la línea siguiente (salto entre la cifra y el signo). Se lee, pero queda pendiente para el Especialista en animación (espacio que no corte entre número y %).",
+  "ganas_de_compartir": "Sí: mito que casi todos escucharon, con remate 'mándale este video'."
+ }
 }

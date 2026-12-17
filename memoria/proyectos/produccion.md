@@ -24,6 +24,13 @@ M0107 · error · produccion · R04: silencio largo por escena con mínimo alto 
    solución: Cambiar la escena a 'texto' (mínimo 2,5 s) sin regenerar la voz
    la próxima: En Shorts, escenas barras/linea/comparacion (4,5 s) o lista/iconos (4 s) necesitan narración de ≥ 3,5 s; si la frase es corta, usar texto/personaje/numero
    fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:18
+M0122 · error · produccion · Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
+   qué: Producir S042 (P031)
+   falló: Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
+   causa: Frase de 24 palabras en una sola escena
+   solución: Dividir en 2 escenas y generar 2 tomas nuevas con el conector
+   la próxima: Antes de bajar las tomas, medir con ffprobe: toda toma de Short > 6,5 s se divide ANTES de subir el pedido (las de 6,1-6,6 s pasaron). Frases de Shorts ≤ 18 palabras.
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:15
 
 ## metodo
 M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)

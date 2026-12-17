@@ -64,5 +64,14 @@
   "¿Te quejás del calor de hoy? En el cincuenta y siete hizo cuarenta y tres.",
   "Cuarenta y uno coma dos en dos mil veintidós y ni así: el cincuenta y siete sigue arriba."
  ],
- "demo": false
+ "demo": false,
+ "control_calidad": {
+  "miniatura": "Sí: cifra 43,3° gigante con 'Récord de calor' y etiqueta 1957 en paleta cálida; legible en celular.",
+  "voz": "Sí: tomas del conector con Martin (acento argentino), verificadas con Whisper; audio limpio aceptado.",
+  "visual_narracion": "Sí: fecha y diarios en sepia (archivo), cifra 43,3 °C con la fuente, 41,2 °C de 2022 al nombrarlo.",
+  "recursos": "Sí: 14 escenas con 3D de ciudad en el gancho, número animado, textos de archivo y diálogo final.",
+  "ritmo": "Sí: escenas de 3–6 s; dos frases largas divididas.",
+  "profesional": "Sí: la cifra hace conteo hasta 43,3 (en la hoja aparece a mitad del conteo; cuadro final revisado).",
+  "ganas_de_compartir": "Sí: dato local de verano con remate 'mandale esto'."
+ }
 }

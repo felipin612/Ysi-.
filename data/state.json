@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17T08:33:05-03:00",
+ "actualizado": "2026-12-17T08:35:35-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 17/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-17T07:52:00-03:00",
+   "estado": "completado",
+   "tarea": "17/12: P031 listo (S042 mito 10 % cerebro, S043 43,3 °C en 1957; 23/12); L007 reprogramado lun 21/12 20:00; YouTube espaciado ≥ 24 h (S031 17:30, S026 27/12); S039 en IG/TikTok; L009 → 28/12. ElevenLabs: 4.571/124.532 créditos del mes",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:35:35-03:00",
    "errores": [],
    "pendientes": []
   },

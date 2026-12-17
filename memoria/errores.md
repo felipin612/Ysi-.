@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0122 · error · produccion · Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
+   qué: Producir S042 (P031)
+   falló: Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
+   causa: Frase de 24 palabras en una sola escena
+   solución: Dividir en 2 escenas y generar 2 tomas nuevas con el conector
+   la próxima: Antes de bajar las tomas, medir con ffprobe: toda toma de Short > 6,5 s se divide ANTES de subir el pedido (las de 6,1-6,6 s pasaron). Frases de Shorts ≤ 18 palabras.
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:15
+
 M0120 · correccion · productora · Récord de calor de Buenos Aires: 43,3 °C (1957)
    El banco (I051) decía 40,5 °C del 18/12/1995 como récord: falso. Récord = 43,3 °C el 29/01/1957 (Meteored con datos del SMN; Billiken 2025). 40,5 °C es un 2.º puesto compartido. Las fuentes no coinciden en el ranking 2.º/3.º (2022: 41,2 °C).
    fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07

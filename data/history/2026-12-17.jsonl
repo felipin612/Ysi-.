@@ -29,3 +29,4 @@
 {"t": "2026-12-17T08:32:53-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S043 (primer cuadro del video)"]}
 {"t": "2026-12-17T08:32:53-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S043", "50"]}
 {"t": "2026-12-17T08:33:06-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S043: GATE PASS"]}
+{"t": "2026-12-17T08:35:36-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "17/12: P031 listo (S042 mito 10 % cerebro, S043 43,3 °C en 1957; 23/12); L007 reprogramado lun 21/12 20:00; YouTube espaciado ≥ 24 h (S031 17:30, S026 27/12); S039 en IG/TikTok; L009 → 28/12. ElevenLabs: 4.571/124.532 créditos del mes", "100"]}
