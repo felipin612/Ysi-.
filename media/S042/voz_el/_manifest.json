@@ -1,0 +1,53 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-17",
+ "frases": {
+  "s01": {
+   "text": "¿Solo usas el diez por ciento de tu cerebro? Spoiler: no.",
+   "generation_id": "opKBwSAKV95sGO1JKvIR"
+  },
+  "s02": {
+   "text": "Porque si fuera cierto, ¿qué hace el otro noventa? ¿Está de vacaciones?",
+   "generation_id": "rUiIJGDZmwy6dD7BQtdJ"
+  },
+  "s03": {
+   "text": "Mira esto: tu cerebro pesa más o menos el dos por ciento de tu cuerpo, y se come el veinte por ciento de tus calorías.",
+   "generation_id": "dRniu0QuiUfR6smdJHd5"
+  },
+  "s04": {
+   "text": "Y ahí está la trampa: es como un auto chiquito que gasta como un camión.",
+   "generation_id": "DgnUwY1pV1SJj7srBhKS"
+  },
+  "s05": {
+   "text": "¿Pagar semejante cuenta de luz por un cerebro que está apagado? No cierra.",
+   "generation_id": "1kSbKclEhluF3fGBBjtc"
+  },
+  "s06": {
+   "text": "Un neurólogo de la Clínica Mayo lo dice clarito: a lo largo de un día, usas el cien por ciento.",
+   "generation_id": "FdkRx3T9lb0NsUaE2hG1"
+  },
+  "s07": {
+   "text": "¡Y hay más! Incluso dormido, tu cerebro sigue trabajando.",
+   "generation_id": "EPc1ABe87YFfQNrNhOHa"
+  },
+  "s08": {
+   "text": "¿Y de dónde salió el mito? Resulta que en mil novecientos siete, el psicólogo William James escribió que usamos una pequeña parte de nuestros recursos.",
+   "generation_id": "E7QkBMOTCJ2jPPi1qt2o"
+  },
+  "s09": {
+   "text": "Y a Einstein le atribuyen la frase, pero no hay ningún registro de que la haya dicho.",
+   "generation_id": "VDQ5gz3OuohgXn5qiRG6"
+  },
+  "s10": {
+   "text": "Así que la próxima vez que alguien te diga que usa el diez por ciento...",
+   "generation_id": "6zsbB8DxICZniVMUx5O0"
+  },
+  "s11": {
+   "text": "Respóndele: ¡es un mito al cien por ciento! Y mándale este video.",
+   "generation_id": "PBsgKKr0HHs8MpmW8yjt"
+  }
+ },
+ "voice_id": "eEyWolF7iBpMA65GbtAm"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "S043",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "acento": "argentino",
+ "idea": "I051",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-17",
+  "notas": "Fuentes abiertas el 17/12: Meteored Argentina (29/01/2019), con datos oficiales del SMN: el 29/01/1957 la Ciudad de Buenos Aires 'alcanzó el pico máximo de 43,3 °C cerca de las 16h'; mínima de esa mañana 26,6 °C; humedad de la tarde 20–25 % (aire seco); entre las 20 y las 21 'el viento rotó al sudeste' y bajó 'casi 5 °C'; los diarios de la época informaron '11 insolados muertos'; filmación del Archivo General de la Nación: gente en piletas, con mangueras y en las playas del río. Billiken (30/12/2025): 'el récord absoluto de temperatura máxima desde que se tienen registros oficiales'. El Cronista (15/01/2022): las estadísticas de la Ciudad comienzan en 1906; el 14/01/2022 se registraron 41,2 °C a las 16 (SMN), la más alta en 64 años. Descartado: el banco decía 40,5 °C del 18/12/1995 como récord (falso: según Billiken es un 2.º puesto compartido); no se usa el ranking de 2.º/3.º lugar porque las fuentes no coinciden; no se afirma que el récord siga vigente en 2026 (no hay fuente de 2026). Memo (2023) sugiere que 43,3 podría haber sido sensación térmica: no lo respalda con datos y Meteored lo da como máxima oficial del SMN."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "texto": "*43,3* grados",
+   "etiqueta": "1957",
+   "pose": "sorpresa",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "grados"
+    }
+   ],
+   "narracion": "Cuarenta y tres coma tres *grados*. En Buenos Aires. Posta."
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "texto": "¿*Cuándo* fue?",
+   "pose": "piensa",
+   "iconos": [
+    "calendario"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Te imaginás ese día? Pasó de verdad, hace casi *setenta* años."
+  },
+  {
+   "id": "s03",
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "29 de enero",
+    "de *1957*"
+   ],
+   "pose": "señala",
+   "escenario": "ciudad",
+   "fuente": "Meteored, con datos del SMN",
+   "narracion": "Fue el veintinueve de enero de mil novecientos cincuenta y *siete*, cerca de las cuatro de la tarde."
+  },
+  {
+   "id": "s04",
+   "tipo": "numero",
+   "valor": 43.3,
+   "decimales": 1,
+   "sufijo": " °C",
+   "etiqueta": "récord de la Ciudad",
+   "fuente": "SMN vía Meteored · Billiken",
+   "iconos": [
+    "fuego"
+   ],
+   "narracion": "Es el récord de la Ciudad desde que hay registros oficiales. ¡Y arrancan en mil novecientos *seis*!"
+  },
+  {
+   "id": "s05",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "mañana"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Meteored, con datos del SMN",
+   "narracion": "Y ojo, que a la *mañana* ya hacía más de veintiséis grados. ¡De mínima!"
+  },
+  {
+   "id": "s06",
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "auto"
+   ],
+   "escenario": "ciudad",
+   "forma": 1,
+   "narracion": "Imaginate subirte al colectivo esa tarde: un horno con *ruedas*."
+  },
+  {
+   "id": "s07",
+   "tipo": "texto",
+   "lineas": [
+    "Humedad:",
+    "*20 a 25 %*"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "fuente": "Meteored, con datos del SMN",
+   "narracion": "¿Lo más curioso? Era un calor *seco*: la humedad andaba entre el veinte y el veinticinco por ciento."
+  },
+  {
+   "id": "s08",
+   "tipo": "escenario",
+   "tema": "archivo",
+   "pose": "camina",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "campo",
+   "fuente": "Meteored (filmación del Archivo General de la Nación)",
+   "narracion": "La gente se tiraba a las piletas, se mojaba con *mangueras* y se iba a las playas del río."
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Diarios de la época:",
+    "*11* muertos"
+   ],
+   "personaje": false,
+   "escenario": "ciudad",
+   "fuente": "Meteored (diarios de la época)",
+   "narracion": "Pero no fue ningún chiste: los diarios de la época contaron *once* muertos por insolación."
+  },
+  {
+   "id": "s10",
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "nube"
+   ],
+   "escenario": "ciudad",
+   "fuente": "Meteored, con datos del SMN",
+   "narracion": "¿Y cómo terminó? A la noche el viento giró al sudeste, y en una hora bajó casi *cinco* grados."
+  },
+  {
+   "id": "s11",
+   "tipo": "texto",
+   "lineas": [
+    "Enero 2022:",
+    "*41,2 °C*"
+   ],
+   "pose": "señala",
+   "escenario": "ciudad",
+   "fuente": "El Cronista (SMN), 15/01/2022",
+   "narracion": "En enero de dos mil veintidós la Ciudad llegó a cuarenta y uno coma dos... y ni así lo *alcanzó*."
+  },
+  {
+   "id": "s12",
+   "tipo": "cierre",
+   "texto": "¿Lo *aguantarías*?",
+   "narracion": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo *cuarenta y tres*."
+  }
+ ]
+}

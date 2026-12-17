@@ -1,0 +1,80 @@
+{
+ "id": "S043",
+ "formato": "9:16",
+ "out_dir": "media/S043/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Cuarenta y tres coma tres grados. En Buenos Aires. Posta.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Te imaginás ese día? Pasó de verdad, hace casi setenta años.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Fue el veintinueve de enero de mil novecientos cincuenta y siete, cerca de las cuatro de la tarde.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Es el récord de la Ciudad desde que hay registros oficiales. ¡Y arrancan en mil novecientos seis!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Y ojo, que a la mañana ya hacía más de veintiséis grados. ¡De mínima!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Imaginate subirte al colectivo esa tarde: un horno con ruedas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿Lo más curioso? Era un calor seco: la humedad andaba entre el veinte y el veinticinco por ciento.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "La gente se tiraba a las piletas, se mojaba con mangueras y se iba a las playas del río.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Pero no fue ningún chiste: los diarios de la época contaron once muertos por insolación.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "¿Y cómo terminó? A la noche el viento giró al sudeste, y en una hora bajó casi cinco grados.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "En enero de dos mil veintidós la Ciudad llegó a cuarenta y uno coma dos... y ni así lo alcanzó.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

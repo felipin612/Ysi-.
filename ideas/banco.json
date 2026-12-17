@@ -1143,11 +1143,14 @@
     "serie": 7
    },
    "puntaje_total": 75.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-06",
    "creada_por": "tendencias (t002)",
-   "nota": "t002: oportuno 15-31/12. El récord (40,5 °C, 18/12/1995 según Meteored citando al SMN) debe verificarse en el SMN antes de producir."
+   "nota": "t002: oportuno 15-31/12. El récord (40,5 °C, 18/12/1995 según Meteored citando al SMN) debe verificarse en el SMN antes de producir. | 17/12: S043. CORRECCIÓN: el récord es 43,3 °C del 29/01/1957 (Meteored con datos del SMN; Billiken 2025), no 40,5 °C del 18/12/1995 (ese es un 2.º puesto compartido según Billiken).",
+   "piezas": [
+    "S043"
+   ]
   },
   {
    "id": "I052",
@@ -1690,12 +1693,14 @@
     "serie": 8
    },
    "puntaje_total": 70.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-16",
    "creada_por": "director/tendencias (t007)",
-   "nota": "t007: formato '¿Es cierto que…?' (mito). Los Shorts de cuerpo/cerebro rinden más que los de economía (datos propios t006/t007). Ningún dato verificado todavía.",
-   "piezas": []
+   "nota": "t007: formato '¿Es cierto que…?' (mito). Los Shorts de cuerpo/cerebro rinden más que los de economía (datos propios t006/t007). Ningún dato verificado todavía. | 17/12: S042 (verificado: MIT McGovern 2024, Scientific American).",
+   "piezas": [
+    "S042"
+   ]
   },
   {
    "id": "I078",

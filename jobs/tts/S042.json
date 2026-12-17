@@ -1,0 +1,74 @@
+{
+ "id": "S042",
+ "formato": "9:16",
+ "out_dir": "media/S042/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Solo usas el diez por ciento de tu cerebro? Spoiler: no.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Porque si fuera cierto, ¿qué hace el otro noventa? ¿Está de vacaciones?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Mira esto: tu cerebro pesa más o menos el dos por ciento de tu cuerpo, y se come el veinte por ciento de tus calorías.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Y ahí está la trampa: es como un auto chiquito que gasta como un camión.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "¿Pagar semejante cuenta de luz por un cerebro que está apagado? No cierra.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Un neurólogo de la Clínica Mayo lo dice clarito: a lo largo de un día, usas el cien por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "¡Y hay más! Incluso dormido, tu cerebro sigue trabajando.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "¿Y de dónde salió el mito? Resulta que en mil novecientos siete, el psicólogo William James escribió que usamos una pequeña parte de nuestros recursos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "Y a Einstein le atribuyen la frase, pero no hay ningún registro de que la haya dicho.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Así que la próxima vez que alguien te diga que usa el diez por ciento...",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "Respóndele: ¡es un mito al cien por ciento! Y mándale este video.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": false
+}

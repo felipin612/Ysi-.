@@ -1,0 +1,68 @@
+{
+ "id": "S043",
+ "idea": "I051",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "El día más caluroso de la historia de Buenos Aires: 43,3 °C",
+ "descripcion": "El 29 de enero de 1957, cerca de las 16, la Ciudad de Buenos Aires llegó a 43,3 °C según datos oficiales del Servicio Meteorológico Nacional: el récord absoluto de temperatura máxima desde que hay registros oficiales (las estadísticas de la Ciudad arrancan en 1906). Esa mañana la mínima ya había sido de 26,6 °C y a la tarde la humedad rondaba el 20–25 %: un calor seco. Los diarios de la época informaron 11 muertos por insolación. A la noche el viento rotó al sudeste y la temperatura bajó casi 5 °C en una hora. En enero de 2022 la Ciudad llegó a 41,2 °C, la marca más alta en 64 años, sin alcanzar aquel récord.\n\nFuentes:\n- Meteored Argentina (29/01/2019), Recordando el día más caluroso de la historia en Buenos Aires (datos oficiales del SMN). https://www.meteored.com.ar/noticias/actualidad/a-62-anos-del-dia-mas-caluroso-de-la-historia-en-buenos-aires.html\n- Billiken (30/12/2025), Calor extremo: los tres días más calurosos en la historia de la Ciudad de Buenos Aires. https://billiken.lat/mi-pais/calor-extremo-los-tres-dias-mas-calurosos-en-la-historia-de-la-ciudad-de-buenos-aires/\n- El Cronista (15/01/2022), La Ciudad de Buenos Aires registró la temperatura más alta en 64 años. https://www.cronista.com/informacion-gral/ola-de-calor-la-ciudad-de-buenos-aires-registro-la-temperatura-mas-alta-en-64-anos\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #calor #buenosaires #argentina #datoscuriosos",
+ "etiquetas": [
+  "calor",
+  "Buenos Aires",
+  "récord de temperatura",
+  "1957",
+  "ola de calor",
+  "Argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "43,3 °C en Buenos Aires. Pasó el 29 de enero de 1957 y todavía es el récord oficial de la Ciudad. #calor #buenosaires #datoscuriosos",
+ "miniatura": {
+  "idea": "Buenos Aires llegó a 43,3 grados en 1957",
+  "texto": "Récord de *calor*",
+  "etiqueta": "1957",
+  "composicion": "numero",
+  "numero": "43,3°",
+  "protagonista": "sol",
+  "paleta": "historia",
+  "lado": "derecha",
+  "fondo": "liso",
+  "referencias": [
+   "Notas de récords de calor en Argentina (Billiken, Meteored, Memo, Cronista; búsqueda 17/12) → lo que más se repite y se comparte es la cifra exacta '43,3' como titular: se toma el número gigante como protagonista",
+   "Miniaturas de 'historia del clima' del nicho → toque de archivo (sepia, año en etiqueta) contra un color cálido fuerte: se toma la paleta historia con el año 1957 como etiqueta, sin copiar diseño ni personajes"
+  ]
+ },
+ "gancho": {
+  "elegido": "Cuarenta y tres coma tres grados. En Buenos Aires. Posta.",
+  "alternativas": [
+   "El día más caluroso de Buenos Aires fue hace casi 70 años.",
+   "En 1957 hizo 43 grados en Buenos Aires… y a la mañana ya hacía 26."
+  ],
+  "tipo": "cifra imposible"
+ },
+ "guion_vivo": {
+  "tono": "amigo porteño que no puede creer el dato; asombro y respeto en la parte de las víctimas",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "colectivo esa tarde: un horno con ruedas"
+  ],
+  "chistes": [
+   "un horno con ruedas"
+  ],
+  "giro": "en enero de dos mil veintidós llegó a cuarenta y uno coma dos y ni así lo alcanzó",
+  "remate": "mandale esto: en el cincuenta y siete hizo cuarenta y tres",
+  "curva": "gancho (43,3 en Buenos Aires) → pregunta (¿cuándo fue?) → fecha y récord → escalada (26 de mínima, calor seco) → humor (colectivo horno) → dato serio (11 muertos) → giro (2022 no lo alcanzó) → remate (mandale esto)"
+ },
+ "remate_alternativas": [
+  "¿Te quejás del calor de hoy? En el cincuenta y siete hizo cuarenta y tres.",
+  "Cuarenta y uno coma dos en dos mil veintidós y ni así: el cincuenta y siete sigue arriba."
+ ],
+ "demo": false
+}

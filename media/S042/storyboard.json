@@ -1,0 +1,155 @@
+{
+ "id": "S042",
+ "formato": "9:16",
+ "tema": "neon",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "C",
+ "idea": "I077",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-17",
+  "notas": "Fuentes abiertas el 17/12: MIT McGovern Institute (26/01/2024, R. Veerakone, con Mila Halgren): el cerebro es 'only two percent of our body weight' y 'devours 20 percent of our calories'; 'Even while we sleep, our entire brain remains intensely active'; en 1907 William James escribió en The Energies of Men que 'we are making use of only a small part of our possible mental and physical resources'; sobre Einstein 'no such quote has been documented'. Scientific American (Robynne Boyd): John Henley, neurólogo de la Clínica Mayo: 'Evidence would show over a day you use 100 percent of the brain'; incluso en el sueño hay áreas activas; Barry Gordon (Johns Hopkins): el mito es 'so wrong it is almost laughable'. Nota: SciAm da 3 % del peso y MIT 2 %; se usa 'más o menos el dos por ciento' con la fuente MIT. No se dice que James habló o no de '10 %' (no verificado)."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "texto": "¿Solo el *10 %*?",
+   "etiqueta": "MITO",
+   "pose": "sorpresa",
+   "iconos": [
+    "cerebro"
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "¿Solo usas el *diez* por ciento de tu cerebro? Spoiler: no."
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "texto": "¿Y el otro *90 %*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Porque si fuera cierto, ¿qué hace el otro noventa? ¿Está de *vacaciones*?"
+  },
+  {
+   "id": "s03",
+   "tipo": "numero",
+   "valor": 20,
+   "sufijo": " %",
+   "etiqueta": "de tus calorías",
+   "fuente": "MIT McGovern Institute (2024)",
+   "iconos": [
+    "rayo"
+   ],
+   "narracion": "Mira esto: tu cerebro pesa más o menos el dos por ciento de tu cuerpo, y se come el *veinte* por ciento de tus calorías."
+  },
+  {
+   "id": "s04",
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "auto"
+   ],
+   "escenario": "ciudad",
+   "forma": 4,
+   "narracion": "Y ahí está la trampa: es como un auto *chiquito* que gasta como un camión."
+  },
+  {
+   "id": "s05",
+   "tipo": "personaje",
+   "tema": "rayosx",
+   "pose": "piensa",
+   "iconos": [
+    "dinero"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Pagar semejante cuenta de luz por un cerebro que está *apagado*? No cierra."
+  },
+  {
+   "id": "s06",
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "En un día:",
+    "*100 %* en uso"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "Scientific American (John Henley, Clínica Mayo)",
+   "narracion": "Un neurólogo de la Clínica Mayo lo dice clarito: a lo largo de un día, usas el *cien* por ciento."
+  },
+  {
+   "id": "s07",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "zzz",
+     "en": "dormido"
+    },
+    {
+     "n": "cama",
+     "en": "dormido"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "MIT McGovern Institute · Scientific American",
+   "narracion": "¡Y hay más! Incluso dormido, tu cerebro sigue *trabajando*."
+  },
+  {
+   "id": "s08",
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "1907:",
+    "William *James*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "MIT McGovern Institute (2024)",
+   "narracion": "¿Y de dónde salió el mito? Resulta que en mil novecientos siete, el psicólogo William James escribió que usamos una *pequeña* parte de nuestros recursos."
+  },
+  {
+   "id": "s09",
+   "tipo": "personaje",
+   "tema": "archivo",
+   "pose": "señala",
+   "iconos": [
+    "cruz"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "MIT McGovern Institute (2024)",
+   "narracion": "Y a Einstein le atribuyen la frase, pero no hay *ningún* registro de que la haya dicho."
+  },
+  {
+   "id": "s10",
+   "tipo": "dialogo",
+   "a": {
+    "pose": "feliz",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "piensa",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "¡Uso el 10 %!",
+   "escenario": "ciudad",
+   "narracion": "Así que la próxima vez que alguien te diga que usa el *diez* por ciento..."
+  },
+  {
+   "id": "s11",
+   "tipo": "cierre",
+   "texto": "*100 %* mito",
+   "narracion": "Respóndele: ¡es un mito al *cien* por ciento! Y mándale este video."
+  }
+ ]
+}

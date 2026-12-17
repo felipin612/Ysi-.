@@ -1,0 +1,12 @@
+{
+ "id": "P031",
+ "piezas": [
+  "S042",
+  "S043"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-17T08:45:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 23/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, primeros con guion dinámico (r016: GUION OK) y miniatura con referencias: S042 mito del 10 % del cerebro (I077, cat. C, neon, 23/12 12:30; MIT McGovern Institute, Scientific American), S043 43,3 °C en Buenos Aires el 29/01/1957 (I051, cat. H, flat + archivo, voz Martin, 23/12 19:30; Meteored con datos del SMN, Billiken, El Cronista). Voces con el conector de ElevenLabs (23 frases, 963 créditos reales, voice_settings 16/12) bajadas con voz_conector.yml (run 50038361190, 23/23 OK). No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas)."
+}

@@ -1,0 +1,57 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-17",
+ "frases": {
+  "s01": {
+   "text": "Cuarenta y tres coma tres grados. En Buenos Aires. Posta.",
+   "generation_id": "48fKz40qdm8yjC20x5IL"
+  },
+  "s02": {
+   "text": "¿Te imaginás ese día? Pasó de verdad, hace casi setenta años.",
+   "generation_id": "Ie9M8Nrlqf36JSBNPLQE"
+  },
+  "s03": {
+   "text": "Fue el veintinueve de enero de mil novecientos cincuenta y siete, cerca de las cuatro de la tarde.",
+   "generation_id": "UFAe5D3hss9mmjiXcwgq"
+  },
+  "s04": {
+   "text": "Es el récord de la Ciudad desde que hay registros oficiales. ¡Y arrancan en mil novecientos seis!",
+   "generation_id": "rk06TNtnAN9syGSOjEgD"
+  },
+  "s05": {
+   "text": "Y ojo, que a la mañana ya hacía más de veintiséis grados. ¡De mínima!",
+   "generation_id": "xMLcwXQ95zRqxYoLRt3e"
+  },
+  "s06": {
+   "text": "Imaginate subirte al colectivo esa tarde: un horno con ruedas.",
+   "generation_id": "82pvU0fbvY2mf7OR4eWk"
+  },
+  "s07": {
+   "text": "¿Lo más curioso? Era un calor seco: la humedad andaba entre el veinte y el veinticinco por ciento.",
+   "generation_id": "5Eat9msUCfYdVKyqZ8cp"
+  },
+  "s08": {
+   "text": "La gente se tiraba a las piletas, se mojaba con mangueras y se iba a las playas del río.",
+   "generation_id": "Tz0Epwb0Tbw2n2gUYXpN"
+  },
+  "s09": {
+   "text": "Pero no fue ningún chiste: los diarios de la época contaron once muertos por insolación.",
+   "generation_id": "VemA2qxQC0u27FZOnJ5P"
+  },
+  "s10": {
+   "text": "¿Y cómo terminó? A la noche el viento giró al sudeste, y en una hora bajó casi cinco grados.",
+   "generation_id": "JtMbO0xkrkqToqQquhkS"
+  },
+  "s11": {
+   "text": "En enero de dos mil veintidós la Ciudad llegó a cuarenta y uno coma dos... y ni así lo alcanzó.",
+   "generation_id": "k5NUL1fT9cOuk0lwBHzg"
+  },
+  "s12": {
+   "text": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
+   "generation_id": "2OpLff5xh0N34V6W70fy"
+  }
+ },
+ "voice_id": "9FG0AH71kXEuvM9IJg7u"
+}

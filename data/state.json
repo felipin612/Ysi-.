@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T22:34:26-03:00",
+ "actualizado": "2026-12-17T08:07:38-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 16/12 enviado 20:00; L007 alerta; reprogramar 17/12 08:00",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-16T20:00:26-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 17/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-17T07:52:00-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -18,34 +18,34 @@
    "pendientes": []
   },
   "temas": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:24-03:00",
+   "estado": "completado",
+   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:06:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
-   "estado": "en_espera",
-   "tarea": "Desde 17/12: guiones dinámicos y divertidos, meta.guion_vivo + guion_check.py → GUION OK (r016)",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:26-03:00",
+   "estado": "completado",
+   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:06:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:24-03:00",
+   "estado": "completado",
+   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:06:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:25-03:00",
+   "estado": "completado",
+   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:06:19-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:25-03:00",
+   "estado": "completado",
+   "tarea": "S042-S043: 23 frases del conector bajadas (run 50038361190)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T08:07:38-03:00",
    "errores": [],
    "pendientes": []
   },

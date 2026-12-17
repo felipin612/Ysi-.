@@ -1,0 +1,68 @@
+{
+ "id": "S042",
+ "idea": "I077",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "titulo": "¿Es cierto que usamos solo el 10 % del cerebro?",
+ "descripcion": "No: es un mito. El cerebro pesa más o menos el 2 % del cuerpo y consume cerca del 20 % de las calorías (MIT McGovern Institute). Un neurólogo de la Clínica Mayo, John Henley, explica en Scientific American que a lo largo de un día se usa el 100 % del cerebro, y que incluso durmiendo hay áreas activas. La idea suele vincularse con el psicólogo William James, que en 1907 escribió que usamos solo una pequeña parte de nuestros recursos mentales y físicos; y a Einstein se le atribuye la frase, pero no hay registro de que la haya dicho.\n\nFuentes:\n- MIT McGovern Institute (26/01/2024), Do we use only 10 percent of our brain? https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/\n- Scientific American, Do People Only Use 10 Percent of Their Brains? https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cerebro #mitos #neurociencia #datoscuriosos",
+ "etiquetas": [
+  "10 por ciento del cerebro",
+  "mito del cerebro",
+  "cerebro",
+  "neurociencia",
+  "mitos",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Solo usamos el 10 % del cerebro? Spoiler: no. Y quién tiene la culpa del mito. #cerebro #mitos #datoscuriosos",
+ "miniatura": {
+  "idea": "El mito del 10 % del cerebro es falso",
+  "texto": "¿Cerebro al *10 %*?",
+  "etiqueta": "MITO",
+  "composicion": "personaje",
+  "pose": "sorpresa",
+  "objeto": "cerebro",
+  "paleta": "alerta",
+  "lado": "izquierda",
+  "fondo": "liso",
+  "referencias": [
+   "Notas y videos en español sobre el mito (Semana, La República, Cronista, Psicología y Mente, búsqueda 17/12) → el ángulo que rinde es la pregunta '¿es cierto?' con la cifra 10 % gigante: se toma la cifra como texto grande y el signo de pregunta",
+   "Shorts de mitos del cuerpo del nicho → cara de sorpresa grande a un lado y texto enorme al otro, fondo rojo de alerta: se toma el contraste rojo/blanco y la emoción clara, con nuestro stickman propio"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Solo usas el diez por ciento de tu cerebro? Spoiler: no.",
+  "alternativas": [
+   "Tu cerebro pesa el 2 % de tu cuerpo y se come el 20 % de tus calorías.",
+   "Einstein nunca dijo lo del 10 %."
+  ],
+  "tipo": "mito + respuesta inmediata"
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que desarma un mito con datos y algo de humor",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "auto chiquito que gasta como un camión"
+  ],
+  "chistes": [
+   "¿Está de vacaciones?",
+   "cuenta de luz por un cerebro apagado"
+  ],
+  "giro": "a Einstein le atribuyen la frase pero no hay ningún registro",
+  "remate": "es un mito al cien por ciento y mándale este video",
+  "curva": "gancho (¿10 %? spoiler no) → pregunta (¿el otro 90 de vacaciones?) → comparación (auto chico que gasta como camión) → escalada (100 % en un día, también dormido) → giro (origen del mito y Einstein) → remate (respóndele: mito al 100 %)"
+ },
+ "remate_alternativas": [
+  "Diez por ciento no: tu cerebro trabaja a tiempo completo, y sin vacaciones.",
+  "Si alguien te dice que usa el diez por ciento, pregúntale qué hace el otro noventa."
+ ],
+ "demo": false
+}

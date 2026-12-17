@@ -1,0 +1,46 @@
+{
+ "id": "S042",
+ "fecha": "2026-12-17T08:03:56-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [
+  "1 frases de más de 22 palabras (cortar para el oído)"
+ ],
+ "medidas": {
+  "escenas_con_voz": 11,
+  "frases": 17,
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 7,
+  "preguntas_exclamaciones": 7,
+  "conectores": 3,
+  "palabras_por_frase": [
+   9,
+   2,
+   9,
+   3,
+   25,
+   15,
+   11,
+   2,
+   20,
+   3,
+   6,
+   6,
+   19,
+   17,
+   15,
+   8,
+   4
+  ],
+  "tramos_planos": 0
+ },
+ "guia": "research/r016_guiones_dinamicos.md"
+}
