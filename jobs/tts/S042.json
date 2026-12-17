@@ -76,5 +76,1065 @@
    "exaggeration": 0.65
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S042/voz/s01.wav",
+   "dur": 2.96,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "solo usas el diez por ciento de tu cerebro spoiler no"
+   },
+   "palabras": [
+    {
+     "w": "¿Solo",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "usas",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.5,
+     "t1": 0.571
+    },
+    {
+     "w": "diez",
+     "t0": 0.571,
+     "t1": 0.714
+    },
+    {
+     "w": "por",
+     "t0": 0.714,
+     "t1": 0.857
+    },
+    {
+     "w": "ciento",
+     "t0": 0.857,
+     "t1": 1.0
+    },
+    {
+     "w": "de",
+     "t0": 1.0,
+     "t1": 1.179
+    },
+    {
+     "w": "tu",
+     "t0": 1.179,
+     "t1": 1.268
+    },
+    {
+     "w": "cerebro?",
+     "t0": 1.268,
+     "t1": 1.607
+    },
+    {
+     "w": "Spoiler:",
+     "t0": 1.964,
+     "t1": 2.411
+    },
+    {
+     "w": "no.",
+     "t0": 2.696,
+     "t1": 2.893
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S042/voz/s02.wav",
+   "dur": 3.06,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "porque si fuera cierto que hace el otro noventa esta de vacaciones"
+   },
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "si",
+     "t0": 0.196,
+     "t1": 0.321
+    },
+    {
+     "w": "fuera",
+     "t0": 0.321,
+     "t1": 0.5
+    },
+    {
+     "w": "cierto,",
+     "t0": 0.5,
+     "t1": 0.75
+    },
+    {
+     "w": "¿qué",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "hace",
+     "t0": 1.036,
+     "t1": 1.232
+    },
+    {
+     "w": "el",
+     "t0": 1.232,
+     "t1": 1.375
+    },
+    {
+     "w": "otro",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "noventa?",
+     "t0": 1.464,
+     "t1": 1.839
+    },
+    {
+     "w": "¿Está",
+     "t0": 2.321,
+     "t1": 2.554
+    },
+    {
+     "w": "de",
+     "t0": 2.554,
+     "t1": 2.607
+    },
+    {
+     "w": "vacaciones?",
+     "t0": 2.607,
+     "t1": 2.982
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S042/voz/s03.wav",
+   "dur": 5.55,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mira esto tu cerebro pesa mas o menos el dos por ciento de tu cuerpo y se come el veinte por ciento de tus calorias"
+   },
+   "palabras": [
+    {
+     "w": "Mira",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "esto:",
+     "t0": 0.214,
+     "t1": 0.5
+    },
+    {
+     "w": "tu",
+     "t0": 0.929,
+     "t1": 1.054
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.054,
+     "t1": 1.375
+    },
+    {
+     "w": "pesa",
+     "t0": 1.375,
+     "t1": 1.643
+    },
+    {
+     "w": "más",
+     "t0": 1.643,
+     "t1": 1.768
+    },
+    {
+     "w": "o",
+     "t0": 1.768,
+     "t1": 1.929
+    },
+    {
+     "w": "menos",
+     "t0": 1.929,
+     "t1": 2.125
+    },
+    {
+     "w": "el",
+     "t0": 2.125,
+     "t1": 2.321
+    },
+    {
+     "w": "dos",
+     "t0": 2.321,
+     "t1": 2.482
+    },
+    {
+     "w": "por",
+     "t0": 2.482,
+     "t1": 2.616
+    },
+    {
+     "w": "ciento",
+     "t0": 2.616,
+     "t1": 2.75
+    },
+    {
+     "w": "de",
+     "t0": 2.75,
+     "t1": 2.982
+    },
+    {
+     "w": "tu",
+     "t0": 2.982,
+     "t1": 3.089
+    },
+    {
+     "w": "cuerpo,",
+     "t0": 3.089,
+     "t1": 3.339
+    },
+    {
+     "w": "y",
+     "t0": 3.339,
+     "t1": 3.786
+    },
+    {
+     "w": "se",
+     "t0": 3.786,
+     "t1": 3.893
+    },
+    {
+     "w": "come",
+     "t0": 3.893,
+     "t1": 4.071
+    },
+    {
+     "w": "el",
+     "t0": 4.071,
+     "t1": 4.25
+    },
+    {
+     "w": "veinte",
+     "t0": 4.25,
+     "t1": 4.429
+    },
+    {
+     "w": "por",
+     "t0": 4.429,
+     "t1": 4.562
+    },
+    {
+     "w": "ciento",
+     "t0": 4.562,
+     "t1": 4.696
+    },
+    {
+     "w": "de",
+     "t0": 4.696,
+     "t1": 4.964
+    },
+    {
+     "w": "tus",
+     "t0": 4.964,
+     "t1": 5.054
+    },
+    {
+     "w": "calorías.",
+     "t0": 5.054,
+     "t1": 5.464
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S042/voz/s04.wav",
+   "dur": 3.32,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.897,
+    "tomas": 1,
+    "oido": "y ahi esta la trampa es como un autochiquito que gasta como un camion"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "ahí",
+     "t0": 0.107,
+     "t1": 0.232
+    },
+    {
+     "w": "está",
+     "t0": 0.232,
+     "t1": 0.411
+    },
+    {
+     "w": "la",
+     "t0": 0.411,
+     "t1": 0.518
+    },
+    {
+     "w": "trampa:",
+     "t0": 0.518,
+     "t1": 0.804
+    },
+    {
+     "w": "es",
+     "t0": 1.214,
+     "t1": 1.321
+    },
+    {
+     "w": "como",
+     "t0": 1.321,
+     "t1": 1.5
+    },
+    {
+     "w": "un",
+     "t0": 1.5,
+     "t1": 1.661
+    },
+    {
+     "w": "auto",
+     "t0": 1.661,
+     "t1": 1.955
+    },
+    {
+     "w": "chiquito",
+     "t0": 1.955,
+     "t1": 2.25
+    },
+    {
+     "w": "que",
+     "t0": 2.25,
+     "t1": 2.357
+    },
+    {
+     "w": "gasta",
+     "t0": 2.357,
+     "t1": 2.589
+    },
+    {
+     "w": "como",
+     "t0": 2.589,
+     "t1": 2.786
+    },
+    {
+     "w": "un",
+     "t0": 2.786,
+     "t1": 2.929
+    },
+    {
+     "w": "camión.",
+     "t0": 2.929,
+     "t1": 3.232
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S042/voz/s05.wav",
+   "dur": 3.53,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pagar semejante cuenta de luz por un cerebro que esta apagado no cierra"
+   },
+   "palabras": [
+    {
+     "w": "¿Pagar",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "semejante",
+     "t0": 0.286,
+     "t1": 0.714
+    },
+    {
+     "w": "cuenta",
+     "t0": 0.714,
+     "t1": 0.911
+    },
+    {
+     "w": "de",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "luz",
+     "t0": 1.107,
+     "t1": 1.268
+    },
+    {
+     "w": "por",
+     "t0": 1.268,
+     "t1": 1.518
+    },
+    {
+     "w": "un",
+     "t0": 1.518,
+     "t1": 1.625
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.625,
+     "t1": 1.982
+    },
+    {
+     "w": "que",
+     "t0": 1.982,
+     "t1": 2.089
+    },
+    {
+     "w": "está",
+     "t0": 2.089,
+     "t1": 2.268
+    },
+    {
+     "w": "apagado?",
+     "t0": 2.268,
+     "t1": 2.768
+    },
+    {
+     "w": "No",
+     "t0": 2.964,
+     "t1": 3.161
+    },
+    {
+     "w": "cierra.",
+     "t0": 3.161,
+     "t1": 3.446
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S042/voz/s06.wav",
+   "dur": 4.91,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un neurologo de la clinica mayo lo dice clarito a lo largo de un dia usas el cien por ciento"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "neurólogo",
+     "t0": 0.143,
+     "t1": 0.589
+    },
+    {
+     "w": "de",
+     "t0": 0.589,
+     "t1": 0.714
+    },
+    {
+     "w": "la",
+     "t0": 0.714,
+     "t1": 0.786
+    },
+    {
+     "w": "Clínica",
+     "t0": 0.786,
+     "t1": 1.143
+    },
+    {
+     "w": "Mayo",
+     "t0": 1.143,
+     "t1": 1.375
+    },
+    {
+     "w": "lo",
+     "t0": 1.375,
+     "t1": 1.75
+    },
+    {
+     "w": "dice",
+     "t0": 1.75,
+     "t1": 1.929
+    },
+    {
+     "w": "clarito:",
+     "t0": 1.929,
+     "t1": 2.339
+    },
+    {
+     "w": "a",
+     "t0": 2.786,
+     "t1": 2.857
+    },
+    {
+     "w": "lo",
+     "t0": 2.857,
+     "t1": 2.929
+    },
+    {
+     "w": "largo",
+     "t0": 2.929,
+     "t1": 3.071
+    },
+    {
+     "w": "de",
+     "t0": 3.071,
+     "t1": 3.214
+    },
+    {
+     "w": "un",
+     "t0": 3.214,
+     "t1": 3.321
+    },
+    {
+     "w": "día,",
+     "t0": 3.321,
+     "t1": 3.518
+    },
+    {
+     "w": "usas",
+     "t0": 3.911,
+     "t1": 4.232
+    },
+    {
+     "w": "el",
+     "t0": 4.232,
+     "t1": 4.357
+    },
+    {
+     "w": "cien",
+     "t0": 4.357,
+     "t1": 4.512
+    },
+    {
+     "w": "por",
+     "t0": 4.512,
+     "t1": 4.667
+    },
+    {
+     "w": "ciento.",
+     "t0": 4.667,
+     "t1": 4.821
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S042/voz/s07.wav",
+   "dur": 2.57,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y hay mas incluso dormido tu cerebro sigue trabajando"
+   },
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "hay",
+     "t0": 0.107,
+     "t1": 0.214
+    },
+    {
+     "w": "más!",
+     "t0": 0.214,
+     "t1": 0.429
+    },
+    {
+     "w": "Incluso",
+     "t0": 0.804,
+     "t1": 1.214
+    },
+    {
+     "w": "dormido,",
+     "t0": 1.214,
+     "t1": 1.536
+    },
+    {
+     "w": "tu",
+     "t0": 1.536,
+     "t1": 1.643
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.643,
+     "t1": 1.929
+    },
+    {
+     "w": "sigue",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "trabajando.",
+     "t0": 2.107,
+     "t1": 2.482
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S042/voz/s08.wav",
+   "dur": 4.01,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.968,
+    "tomas": 1,
+    "oido": "y de donde salio el mito de un pacom psicologo william james en mil novecientos siete"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "de",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "dónde",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "salió",
+     "t0": 0.357,
+     "t1": 0.75
+    },
+    {
+     "w": "el",
+     "t0": 0.75,
+     "t1": 0.857
+    },
+    {
+     "w": "mito?",
+     "t0": 0.857,
+     "t1": 1.161
+    },
+    {
+     "w": "De",
+     "t0": 1.161,
+     "t1": 1.375
+    },
+    {
+     "w": "un",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "psicólogo,",
+     "t0": 1.732,
+     "t1": 2.107
+    },
+    {
+     "w": "William",
+     "t0": 2.107,
+     "t1": 2.321
+    },
+    {
+     "w": "James,",
+     "t0": 2.321,
+     "t1": 2.75
+    },
+    {
+     "w": "en",
+     "t0": 2.75,
+     "t1": 3.0
+    },
+    {
+     "w": "mil",
+     "t0": 3.0,
+     "t1": 3.31
+    },
+    {
+     "w": "novecientos",
+     "t0": 3.31,
+     "t1": 3.619
+    },
+    {
+     "w": "siete.",
+     "t0": 3.619,
+     "t1": 3.929
+    }
+   ]
+  },
+  {
+   "name": "s08b",
+   "file": "media/S042/voz/s08b.wav",
+   "dur": 2.67,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "escribio que usamos solo una pequena parte de nuestros recursos"
+   },
+   "palabras": [
+    {
+     "w": "Escribió",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "que",
+     "t0": 0.411,
+     "t1": 0.518
+    },
+    {
+     "w": "usamos",
+     "t0": 0.518,
+     "t1": 0.839
+    },
+    {
+     "w": "solo",
+     "t0": 0.839,
+     "t1": 1.089
+    },
+    {
+     "w": "una",
+     "t0": 1.089,
+     "t1": 1.304
+    },
+    {
+     "w": "pequeña",
+     "t0": 1.304,
+     "t1": 1.571
+    },
+    {
+     "w": "parte",
+     "t0": 1.571,
+     "t1": 1.821
+    },
+    {
+     "w": "de",
+     "t0": 1.821,
+     "t1": 2.0
+    },
+    {
+     "w": "nuestros",
+     "t0": 2.0,
+     "t1": 2.143
+    },
+    {
+     "w": "recursos.",
+     "t0": 2.143,
+     "t1": 2.589
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S042/voz/s09.wav",
+   "dur": 3.6,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.914,
+    "tomas": 1,
+    "oido": "y a einstein le atribuye en la frase pero no hay ningun registro de que la haya dicho"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "a",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "Einstein",
+     "t0": 0.214,
+     "t1": 0.571
+    },
+    {
+     "w": "le",
+     "t0": 0.571,
+     "t1": 1.054
+    },
+    {
+     "w": "atribuyen",
+     "t0": 1.054,
+     "t1": 1.5
+    },
+    {
+     "w": "la",
+     "t0": 1.5,
+     "t1": 1.571
+    },
+    {
+     "w": "frase,",
+     "t0": 1.571,
+     "t1": 1.786
+    },
+    {
+     "w": "pero",
+     "t0": 1.786,
+     "t1": 1.982
+    },
+    {
+     "w": "no",
+     "t0": 1.982,
+     "t1": 2.143
+    },
+    {
+     "w": "hay",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "ningún",
+     "t0": 2.232,
+     "t1": 2.429
+    },
+    {
+     "w": "registro",
+     "t0": 2.429,
+     "t1": 2.911
+    },
+    {
+     "w": "de",
+     "t0": 2.911,
+     "t1": 2.964
+    },
+    {
+     "w": "que",
+     "t0": 2.964,
+     "t1": 3.054
+    },
+    {
+     "w": "la",
+     "t0": 3.054,
+     "t1": 3.161
+    },
+    {
+     "w": "haya",
+     "t0": 3.161,
+     "t1": 3.304
+    },
+    {
+     "w": "dicho.",
+     "t0": 3.304,
+     "t1": 3.518
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S042/voz/s10.wav",
+   "dur": 2.66,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que la proxima vez que alguien te diga que usa el diez por ciento"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "que",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "la",
+     "t0": 0.304,
+     "t1": 0.429
+    },
+    {
+     "w": "próxima",
+     "t0": 0.429,
+     "t1": 0.625
+    },
+    {
+     "w": "vez",
+     "t0": 0.625,
+     "t1": 0.911
+    },
+    {
+     "w": "que",
+     "t0": 0.911,
+     "t1": 1.036
+    },
+    {
+     "w": "alguien",
+     "t0": 1.036,
+     "t1": 1.196
+    },
+    {
+     "w": "te",
+     "t0": 1.196,
+     "t1": 1.375
+    },
+    {
+     "w": "diga",
+     "t0": 1.375,
+     "t1": 1.661
+    },
+    {
+     "w": "que",
+     "t0": 1.661,
+     "t1": 1.732
+    },
+    {
+     "w": "usa",
+     "t0": 1.732,
+     "t1": 1.946
+    },
+    {
+     "w": "el",
+     "t0": 1.946,
+     "t1": 2.107
+    },
+    {
+     "w": "diez",
+     "t0": 2.107,
+     "t1": 2.304
+    },
+    {
+     "w": "por",
+     "t0": 2.304,
+     "t1": 2.437
+    },
+    {
+     "w": "ciento...",
+     "t0": 2.437,
+     "t1": 2.571
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S042/voz/s11.wav",
+   "dur": 3.3,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "respondele es un mito al cien por ciento y mandale este video"
+   },
+   "palabras": [
+    {
+     "w": "Respóndele:",
+     "t0": 0,
+     "t1": 0.607
+    },
+    {
+     "w": "¡es",
+     "t0": 0.982,
+     "t1": 1.143
+    },
+    {
+     "w": "un",
+     "t0": 1.143,
+     "t1": 1.321
+    },
+    {
+     "w": "mito",
+     "t0": 1.321,
+     "t1": 1.625
+    },
+    {
+     "w": "al",
+     "t0": 1.625,
+     "t1": 1.696
+    },
+    {
+     "w": "cien",
+     "t0": 1.696,
+     "t1": 1.857
+    },
+    {
+     "w": "por",
+     "t0": 1.857,
+     "t1": 1.973
+    },
+    {
+     "w": "ciento!",
+     "t0": 1.973,
+     "t1": 2.089
+    },
+    {
+     "w": "Y",
+     "t0": 2.089,
+     "t1": 2.554
+    },
+    {
+     "w": "mándale",
+     "t0": 2.554,
+     "t1": 2.839
+    },
+    {
+     "w": "este",
+     "t0": 2.839,
+     "t1": 3.0
+    },
+    {
+     "w": "video.",
+     "t0": 3.0,
+     "t1": 3.214
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-17T11:19:10+0000",
+ "seconds": 4
 }

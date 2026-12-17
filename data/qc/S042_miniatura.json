@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S042",
+  "fecha": "2026-12-17T08:25:02-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S042_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S042_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.206,
+   "bordes": 0.082,
+   "alto_letra_168px": 20.0
+  },
+  "diseno": {
+   "composicion": "personaje",
+   "paleta": "alerta",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El mito del 10 % del cerebro es falso'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en '¿Cerebro al *10 %*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'MITO' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['cerebro', '10', '%']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "personaje (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "personaje con pose 'sorpresa'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('personaje', 'alerta', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.206 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.082 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 20.0 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

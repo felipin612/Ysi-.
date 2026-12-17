@@ -4,13 +4,37 @@
   "S042",
   "S043"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-17T08:45:00-03:00",
  "creado_por": "director",
  "nota": "Cortos del 23/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, primeros con guion dinámico (r016: GUION OK) y miniatura con referencias: S042 mito del 10 % del cerebro (I077, cat. C, neon, 23/12 12:30; MIT McGovern Institute, Scientific American), S043 43,3 °C en Buenos Aires el 29/01/1957 (I051, cat. H, flat + archivo, voz Martin, 23/12 19:30; Meteored con datos del SMN, Billiken, El Cronista). Voces con el conector de ElevenLabs (23 frases, 963 créditos reales, voice_settings 16/12) bajadas con voz_conector.yml (run 50038361190, 23/23 OK). No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas). | 17/12 09:35: intento 1 falló por ritmo (S042 s08 de 8,6 s > 6 s). Se dividieron S042 s08 y S043 s07/s12 (frases de > 6,8 s) en dos escenas con 6 tomas nuevas del conector (182 créditos; run 50039785061, 6/6 OK). Intento 2 de 2.",
- "inicio": "2026-12-17T08:10:48-03:00",
- "resultados": {},
+ "inicio": "2026-12-17T08:18:59-03:00",
+ "resultados": {
+  "S042": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S042.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S042_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S042/S042.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S042/S042_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S042/S042_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S042/S042_mini_movil.jpg",
+   "duracion": 45.98,
+   "formato": "9:16",
+   "segundos": 418
+  },
+  "S043": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S043.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S043_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S043/S043.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S043/S043_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S043/S043_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S043/S043_mini_movil.jpg",
+   "duracion": 58.55,
+   "formato": "9:16",
+   "segundos": 444
+  }
+ },
  "error": null,
- "error_anterior": "RuntimeError: Ritmo S042: primera escena 3.28s (máx 5.5), escenas demasiado largas ['s08']. El Guionista debe acortar o dividir esas narraciones."
+ "error_anterior": "RuntimeError: Ritmo S042: primera escena 3.28s (máx 5.5), escenas demasiado largas ['s08']. El Guionista debe acortar o dividir esas narraciones.",
+ "fin": "2026-12-17T08:33:21-03:00"
 }

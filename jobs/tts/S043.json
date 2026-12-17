@@ -88,5 +88,1192 @@
    "exaggeration": 0.6
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S043/voz/s01.wav",
+   "dur": 2.7,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.947,
+    "tomas": 1,
+    "oido": "cuarenta y tres tres grados en buenos aires posta"
+   },
+   "palabras": [
+    {
+     "w": "Cuarenta",
+     "t0": 0,
+     "t1": 0.167
+    },
+    {
+     "w": "y",
+     "t0": 0.167,
+     "t1": 0.333
+    },
+    {
+     "w": "tres",
+     "t0": 0.333,
+     "t1": 0.5
+    },
+    {
+     "w": "coma",
+     "t0": 0.5,
+     "t1": 0.5
+    },
+    {
+     "w": "tres",
+     "t0": 0.5,
+     "t1": 0.982
+    },
+    {
+     "w": "grados.",
+     "t0": 0.982,
+     "t1": 1.464
+    },
+    {
+     "w": "En",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "Buenos",
+     "t0": 1.714,
+     "t1": 1.821
+    },
+    {
+     "w": "Aires.",
+     "t0": 1.821,
+     "t1": 2.125
+    },
+    {
+     "w": "Posta.",
+     "t0": 2.268,
+     "t1": 2.607
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S043/voz/s02.wav",
+   "dur": 3.52,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te imaginas ese dia paso de verdad hace casi setenta anos"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "imaginás",
+     "t0": 0.125,
+     "t1": 0.589
+    },
+    {
+     "w": "ese",
+     "t0": 0.589,
+     "t1": 0.75
+    },
+    {
+     "w": "día?",
+     "t0": 0.75,
+     "t1": 0.982
+    },
+    {
+     "w": "Pasó",
+     "t0": 1.571,
+     "t1": 1.893
+    },
+    {
+     "w": "de",
+     "t0": 1.893,
+     "t1": 1.946
+    },
+    {
+     "w": "verdad,",
+     "t0": 1.946,
+     "t1": 2.214
+    },
+    {
+     "w": "hace",
+     "t0": 2.214,
+     "t1": 2.536
+    },
+    {
+     "w": "casi",
+     "t0": 2.536,
+     "t1": 2.732
+    },
+    {
+     "w": "setenta",
+     "t0": 2.732,
+     "t1": 3.089
+    },
+    {
+     "w": "años.",
+     "t0": 3.089,
+     "t1": 3.446
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S043/voz/s03.wav",
+   "dur": 4.11,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "fue el veintinueve de enero de mil novecientos cincuenta y siete cerca de las cuatro de la tarde"
+   },
+   "palabras": [
+    {
+     "w": "Fue",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "el",
+     "t0": 0.179,
+     "t1": 0.286
+    },
+    {
+     "w": "veintinueve",
+     "t0": 0.286,
+     "t1": 0.625
+    },
+    {
+     "w": "de",
+     "t0": 0.625,
+     "t1": 0.821
+    },
+    {
+     "w": "enero",
+     "t0": 0.821,
+     "t1": 1.089
+    },
+    {
+     "w": "de",
+     "t0": 1.089,
+     "t1": 1.339
+    },
+    {
+     "w": "mil",
+     "t0": 1.339,
+     "t1": 1.579
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.579,
+     "t1": 1.818
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.818,
+     "t1": 2.057
+    },
+    {
+     "w": "y",
+     "t0": 2.057,
+     "t1": 2.296
+    },
+    {
+     "w": "siete,",
+     "t0": 2.296,
+     "t1": 2.536
+    },
+    {
+     "w": "cerca",
+     "t0": 2.839,
+     "t1": 3.089
+    },
+    {
+     "w": "de",
+     "t0": 3.089,
+     "t1": 3.268
+    },
+    {
+     "w": "las",
+     "t0": 3.268,
+     "t1": 3.339
+    },
+    {
+     "w": "cuatro",
+     "t0": 3.339,
+     "t1": 3.554
+    },
+    {
+     "w": "de",
+     "t0": 3.554,
+     "t1": 3.714
+    },
+    {
+     "w": "la",
+     "t0": 3.714,
+     "t1": 3.804
+    },
+    {
+     "w": "tarde.",
+     "t0": 3.804,
+     "t1": 4.018
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S043/voz/s04.wav",
+   "dur": 5.22,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es el record de la ciudad desde que hay registros oficiales y arrancan en mil novecientos seis"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "el",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "récord",
+     "t0": 0.25,
+     "t1": 0.554
+    },
+    {
+     "w": "de",
+     "t0": 0.554,
+     "t1": 0.696
+    },
+    {
+     "w": "la",
+     "t0": 0.696,
+     "t1": 0.768
+    },
+    {
+     "w": "Ciudad",
+     "t0": 0.768,
+     "t1": 1.089
+    },
+    {
+     "w": "desde",
+     "t0": 1.089,
+     "t1": 1.446
+    },
+    {
+     "w": "que",
+     "t0": 1.446,
+     "t1": 1.679
+    },
+    {
+     "w": "hay",
+     "t0": 1.679,
+     "t1": 1.804
+    },
+    {
+     "w": "registros",
+     "t0": 1.804,
+     "t1": 2.232
+    },
+    {
+     "w": "oficiales.",
+     "t0": 2.232,
+     "t1": 2.875
+    },
+    {
+     "w": "¡Y",
+     "t0": 2.875,
+     "t1": 3.393
+    },
+    {
+     "w": "arrancan",
+     "t0": 3.393,
+     "t1": 3.857
+    },
+    {
+     "w": "en",
+     "t0": 3.857,
+     "t1": 4.071
+    },
+    {
+     "w": "mil",
+     "t0": 4.071,
+     "t1": 4.429
+    },
+    {
+     "w": "novecientos",
+     "t0": 4.429,
+     "t1": 4.786
+    },
+    {
+     "w": "seis!",
+     "t0": 4.786,
+     "t1": 5.143
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S043/voz/s05.wav",
+   "dur": 4.17,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ojo que a la manana ya hacia mas de veintiseis grados de minima"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ojo,",
+     "t0": 0.125,
+     "t1": 0.536
+    },
+    {
+     "w": "que",
+     "t0": 0.911,
+     "t1": 0.964
+    },
+    {
+     "w": "a",
+     "t0": 0.964,
+     "t1": 1.036
+    },
+    {
+     "w": "la",
+     "t0": 1.036,
+     "t1": 1.107
+    },
+    {
+     "w": "mañana",
+     "t0": 1.107,
+     "t1": 1.375
+    },
+    {
+     "w": "ya",
+     "t0": 1.375,
+     "t1": 1.714
+    },
+    {
+     "w": "hacía",
+     "t0": 1.714,
+     "t1": 1.964
+    },
+    {
+     "w": "más",
+     "t0": 1.964,
+     "t1": 2.107
+    },
+    {
+     "w": "de",
+     "t0": 2.107,
+     "t1": 2.232
+    },
+    {
+     "w": "veintiséis",
+     "t0": 2.232,
+     "t1": 2.643
+    },
+    {
+     "w": "grados.",
+     "t0": 2.643,
+     "t1": 3.446
+    },
+    {
+     "w": "¡De",
+     "t0": 3.625,
+     "t1": 3.786
+    },
+    {
+     "w": "mínima!",
+     "t0": 3.786,
+     "t1": 4.089
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S043/voz/s06.wav",
+   "dur": 3.47,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "imaginate subirte al colectivo esa tarde un horno con ruedas"
+   },
+   "palabras": [
+    {
+     "w": "Imaginate",
+     "t0": 0,
+     "t1": 0.518
+    },
+    {
+     "w": "subirte",
+     "t0": 0.518,
+     "t1": 0.946
+    },
+    {
+     "w": "al",
+     "t0": 0.946,
+     "t1": 1.036
+    },
+    {
+     "w": "colectivo",
+     "t0": 1.036,
+     "t1": 1.518
+    },
+    {
+     "w": "esa",
+     "t0": 1.518,
+     "t1": 1.643
+    },
+    {
+     "w": "tarde:",
+     "t0": 1.643,
+     "t1": 1.946
+    },
+    {
+     "w": "un",
+     "t0": 2.393,
+     "t1": 2.536
+    },
+    {
+     "w": "horno",
+     "t0": 2.536,
+     "t1": 2.821
+    },
+    {
+     "w": "con",
+     "t0": 2.821,
+     "t1": 2.946
+    },
+    {
+     "w": "ruedas.",
+     "t0": 2.946,
+     "t1": 3.375
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S043/voz/s07.wav",
+   "dur": 2.32,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo mas curioso era un calor seco"
+   },
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "más",
+     "t0": 0.143,
+     "t1": 0.286
+    },
+    {
+     "w": "curioso?",
+     "t0": 0.286,
+     "t1": 0.893
+    },
+    {
+     "w": "Era",
+     "t0": 0.893,
+     "t1": 1.5
+    },
+    {
+     "w": "un",
+     "t0": 1.5,
+     "t1": 1.625
+    },
+    {
+     "w": "calor",
+     "t0": 1.625,
+     "t1": 1.804
+    },
+    {
+     "w": "seco.",
+     "t0": 1.804,
+     "t1": 2.232
+    }
+   ]
+  },
+  {
+   "name": "s07b",
+   "file": "media/S043/voz/s07b.wav",
+   "dur": 2.94,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la humedad andaba entre el veinte y el veinticinco por ciento"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "humedad",
+     "t0": 0.107,
+     "t1": 0.589
+    },
+    {
+     "w": "andaba",
+     "t0": 0.589,
+     "t1": 1.036
+    },
+    {
+     "w": "entre",
+     "t0": 1.036,
+     "t1": 1.304
+    },
+    {
+     "w": "el",
+     "t0": 1.304,
+     "t1": 1.446
+    },
+    {
+     "w": "veinte",
+     "t0": 1.446,
+     "t1": 1.696
+    },
+    {
+     "w": "y",
+     "t0": 1.696,
+     "t1": 2.089
+    },
+    {
+     "w": "el",
+     "t0": 2.089,
+     "t1": 2.179
+    },
+    {
+     "w": "veinticinco",
+     "t0": 2.179,
+     "t1": 2.405
+    },
+    {
+     "w": "por",
+     "t0": 2.405,
+     "t1": 2.631
+    },
+    {
+     "w": "ciento.",
+     "t0": 2.631,
+     "t1": 2.857
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S043/voz/s08.wav",
+   "dur": 4.23,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.973,
+    "tomas": 1,
+    "oido": "la gente se tiraba las piletas se mojaba con mangueras y se iba a las playas del rio"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "gente",
+     "t0": 0.143,
+     "t1": 0.339
+    },
+    {
+     "w": "se",
+     "t0": 0.339,
+     "t1": 0.518
+    },
+    {
+     "w": "tiraba",
+     "t0": 0.518,
+     "t1": 0.786
+    },
+    {
+     "w": "a",
+     "t0": 0.786,
+     "t1": 0.786
+    },
+    {
+     "w": "las",
+     "t0": 0.786,
+     "t1": 0.911
+    },
+    {
+     "w": "piletas,",
+     "t0": 0.911,
+     "t1": 1.375
+    },
+    {
+     "w": "se",
+     "t0": 1.661,
+     "t1": 1.75
+    },
+    {
+     "w": "mojaba",
+     "t0": 1.75,
+     "t1": 2.089
+    },
+    {
+     "w": "con",
+     "t0": 2.089,
+     "t1": 2.232
+    },
+    {
+     "w": "mangueras",
+     "t0": 2.232,
+     "t1": 2.679
+    },
+    {
+     "w": "y",
+     "t0": 2.679,
+     "t1": 2.982
+    },
+    {
+     "w": "se",
+     "t0": 2.982,
+     "t1": 3.107
+    },
+    {
+     "w": "iba",
+     "t0": 3.107,
+     "t1": 3.232
+    },
+    {
+     "w": "a",
+     "t0": 3.232,
+     "t1": 3.339
+    },
+    {
+     "w": "las",
+     "t0": 3.339,
+     "t1": 3.411
+    },
+    {
+     "w": "playas",
+     "t0": 3.411,
+     "t1": 3.732
+    },
+    {
+     "w": "del",
+     "t0": 3.732,
+     "t1": 3.857
+    },
+    {
+     "w": "río.",
+     "t0": 3.857,
+     "t1": 4.143
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S043/voz/s09.wav",
+   "dur": 4.58,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero no fue ningun chiste los diarios de la epoca contaron once muertos por insolacion"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "no",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "fue",
+     "t0": 0.339,
+     "t1": 0.5
+    },
+    {
+     "w": "ningún",
+     "t0": 0.5,
+     "t1": 0.75
+    },
+    {
+     "w": "chiste:",
+     "t0": 0.75,
+     "t1": 1.179
+    },
+    {
+     "w": "los",
+     "t0": 1.5,
+     "t1": 1.661
+    },
+    {
+     "w": "diarios",
+     "t0": 1.661,
+     "t1": 1.964
+    },
+    {
+     "w": "de",
+     "t0": 1.964,
+     "t1": 2.071
+    },
+    {
+     "w": "la",
+     "t0": 2.071,
+     "t1": 2.179
+    },
+    {
+     "w": "época",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "contaron",
+     "t0": 2.393,
+     "t1": 2.964
+    },
+    {
+     "w": "once",
+     "t0": 2.964,
+     "t1": 3.375
+    },
+    {
+     "w": "muertos",
+     "t0": 3.375,
+     "t1": 3.804
+    },
+    {
+     "w": "por",
+     "t0": 3.804,
+     "t1": 3.964
+    },
+    {
+     "w": "insolación.",
+     "t0": 3.964,
+     "t1": 4.5
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S043/voz/s10.wav",
+   "dur": 5.07,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y como termino a la noche el viento giro al sudeste y en una hora bajo casi cinco grados"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "cómo",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "terminó?",
+     "t0": 0.304,
+     "t1": 0.821
+    },
+    {
+     "w": "A",
+     "t0": 1.232,
+     "t1": 1.411
+    },
+    {
+     "w": "la",
+     "t0": 1.411,
+     "t1": 1.5
+    },
+    {
+     "w": "noche",
+     "t0": 1.5,
+     "t1": 1.732
+    },
+    {
+     "w": "el",
+     "t0": 1.732,
+     "t1": 1.964
+    },
+    {
+     "w": "viento",
+     "t0": 1.964,
+     "t1": 2.161
+    },
+    {
+     "w": "giró",
+     "t0": 2.161,
+     "t1": 2.446
+    },
+    {
+     "w": "al",
+     "t0": 2.446,
+     "t1": 2.518
+    },
+    {
+     "w": "sudeste,",
+     "t0": 2.518,
+     "t1": 2.929
+    },
+    {
+     "w": "y",
+     "t0": 2.929,
+     "t1": 3.196
+    },
+    {
+     "w": "en",
+     "t0": 3.196,
+     "t1": 3.286
+    },
+    {
+     "w": "una",
+     "t0": 3.286,
+     "t1": 3.464
+    },
+    {
+     "w": "hora",
+     "t0": 3.464,
+     "t1": 3.661
+    },
+    {
+     "w": "bajó",
+     "t0": 3.661,
+     "t1": 4.107
+    },
+    {
+     "w": "casi",
+     "t0": 4.107,
+     "t1": 4.25
+    },
+    {
+     "w": "cinco",
+     "t0": 4.25,
+     "t1": 4.589
+    },
+    {
+     "w": "grados.",
+     "t0": 4.589,
+     "t1": 4.982
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S043/voz/s11.wav",
+   "dur": 5.26,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.974,
+    "tomas": 1,
+    "oido": "en enero de dos mil veintidos la ciudad llego a cuarenta y uno dos y ni asi lo alcanzo"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "enero",
+     "t0": 0.143,
+     "t1": 0.446
+    },
+    {
+     "w": "de",
+     "t0": 0.446,
+     "t1": 0.536
+    },
+    {
+     "w": "dos",
+     "t0": 0.536,
+     "t1": 0.762
+    },
+    {
+     "w": "mil",
+     "t0": 0.762,
+     "t1": 0.988
+    },
+    {
+     "w": "veintidós",
+     "t0": 0.988,
+     "t1": 1.214
+    },
+    {
+     "w": "la",
+     "t0": 1.518,
+     "t1": 1.607
+    },
+    {
+     "w": "Ciudad",
+     "t0": 1.607,
+     "t1": 1.821
+    },
+    {
+     "w": "llegó",
+     "t0": 1.821,
+     "t1": 2.107
+    },
+    {
+     "w": "a",
+     "t0": 2.107,
+     "t1": 2.214
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.214,
+     "t1": 2.381
+    },
+    {
+     "w": "y",
+     "t0": 2.381,
+     "t1": 2.548
+    },
+    {
+     "w": "uno",
+     "t0": 2.548,
+     "t1": 2.714
+    },
+    {
+     "w": "coma",
+     "t0": 2.714,
+     "t1": 2.714
+    },
+    {
+     "w": "dos...",
+     "t0": 2.714,
+     "t1": 3.321
+    },
+    {
+     "w": "y",
+     "t0": 4.179,
+     "t1": 4.304
+    },
+    {
+     "w": "ni",
+     "t0": 4.304,
+     "t1": 4.411
+    },
+    {
+     "w": "así",
+     "t0": 4.411,
+     "t1": 4.589
+    },
+    {
+     "w": "lo",
+     "t0": 4.589,
+     "t1": 4.75
+    },
+    {
+     "w": "alcanzó.",
+     "t0": 4.75,
+     "t1": 5.179
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S043/voz/s12.wav",
+   "dur": 3.19,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la proxima vez que alguien te diga nunca hizo tanto calor"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "próxima",
+     "t0": 0.232,
+     "t1": 0.446
+    },
+    {
+     "w": "vez",
+     "t0": 0.446,
+     "t1": 0.804
+    },
+    {
+     "w": "que",
+     "t0": 0.804,
+     "t1": 1.036
+    },
+    {
+     "w": "alguien",
+     "t0": 1.036,
+     "t1": 1.232
+    },
+    {
+     "w": "te",
+     "t0": 1.232,
+     "t1": 1.429
+    },
+    {
+     "w": "diga:",
+     "t0": 1.429,
+     "t1": 1.982
+    },
+    {
+     "w": "'nunca",
+     "t0": 2.0,
+     "t1": 2.232
+    },
+    {
+     "w": "hizo",
+     "t0": 2.232,
+     "t1": 2.589
+    },
+    {
+     "w": "tanto",
+     "t0": 2.589,
+     "t1": 2.839
+    },
+    {
+     "w": "calor'...",
+     "t0": 2.839,
+     "t1": 3.107
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S043/voz/s13.wav",
+   "dur": 3.29,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mandale esto en el cincuenta y siete hizo cuarenta y tres"
+   },
+   "palabras": [
+    {
+     "w": "Mandale",
+     "t0": 0,
+     "t1": 0.464
+    },
+    {
+     "w": "esto:",
+     "t0": 0.464,
+     "t1": 0.786
+    },
+    {
+     "w": "en",
+     "t0": 1.321,
+     "t1": 1.411
+    },
+    {
+     "w": "el",
+     "t0": 1.411,
+     "t1": 1.518
+    },
+    {
+     "w": "cincuenta",
+     "t0": 1.518,
+     "t1": 1.72
+    },
+    {
+     "w": "y",
+     "t0": 1.72,
+     "t1": 1.923
+    },
+    {
+     "w": "siete",
+     "t0": 1.923,
+     "t1": 2.125
+    },
+    {
+     "w": "hizo",
+     "t0": 2.125,
+     "t1": 2.714
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.714,
+     "t1": 2.881
+    },
+    {
+     "w": "y",
+     "t0": 2.881,
+     "t1": 3.048
+    },
+    {
+     "w": "tres.",
+     "t0": 3.048,
+     "t1": 3.214
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s11"
+ ],
+ "finished": "2026-12-17T11:26:26+0000",
+ "seconds": 27
 }

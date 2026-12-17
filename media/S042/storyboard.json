@@ -92,7 +92,18 @@
    },
    "audio": "media/S042/voz/s01.wav",
    "pausa": 0.22,
-   "dur": 3.28
+   "dur": 3.28,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 62,
+     "tipo": "encuadre"
+    }
+   ],
+   "fondo3d_src": "3d/S042/s01.mp4"
   },
   {
    "id": "s02",
@@ -174,7 +185,18 @@
    },
    "audio": "media/S042/voz/s02.wav",
    "pausa": 0.22,
-   "dur": 3.38
+   "dur": 3.38,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 81,
+     "tipo": "golpe",
+     "w": "vacaciones"
+    }
+   ]
   },
   {
    "id": "s03",
@@ -322,7 +344,30 @@
    },
    "audio": "media/S042/voz/s03.wav",
    "pausa": 0.22,
-   "dur": 5.87
+   "dur": 5.87,
+   "stickers": [
+    {
+     "n": "cerebro",
+     "en": "cerebro",
+     "a": 32
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 117,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 131,
+     "tipo": "golpe",
+     "w": "veinte"
+    }
+   ]
   },
   {
    "id": "s04",
@@ -419,7 +464,14 @@
    },
    "audio": "media/S042/voz/s04.wav",
    "pausa": 0.22,
-   "dur": 3.64
+   "dur": 3.64,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "chiquito"
+    }
+   ]
   },
   {
    "id": "s05",
@@ -506,7 +558,22 @@
    },
    "audio": "media/S042/voz/s05.wav",
    "pausa": 0.22,
-   "dur": 3.85
+   "dur": 3.85,
+   "stickers": [
+    {
+     "n": "rayo",
+     "en": "luz",
+     "a": 33
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "golpe",
+     "w": "apagado"
+    }
+   ]
   },
   {
    "id": "s06",
@@ -630,7 +697,22 @@
    },
    "audio": "media/S042/voz/s06.wav",
    "pausa": 0.22,
-   "dur": 5.23
+   "dur": 5.23,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 120,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 134,
+     "tipo": "golpe",
+     "w": "cien"
+    }
+   ]
   },
   {
    "id": "s07",
@@ -639,11 +721,13 @@
    "stickers": [
     {
      "n": "zzz",
-     "en": "dormido"
+     "en": "dormido",
+     "a": 36
     },
     {
      "n": "cama",
-     "en": "dormido"
+     "en": "dormido",
+     "a": 36
     }
    ],
    "escenario": "interior",
@@ -704,7 +788,14 @@
    },
    "audio": "media/S042/voz/s07.wav",
    "pausa": 0.22,
-   "dur": 2.89
+   "dur": 2.89,
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "trabajando"
+    }
+   ]
   },
   {
    "id": "s08",
@@ -717,7 +808,104 @@
    "pose": "explica",
    "escenario": "laboratorio",
    "fuente": "MIT McGovern Institute (2024)",
-   "narracion": "¿Y de dónde salió el mito? De un psicólogo, William *James*, en mil novecientos siete."
+   "narracion": "¿Y de dónde salió el mito? De un psicólogo, William *James*, en mil novecientos siete.",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "de",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "dónde",
+     "t0": 0.25,
+     "t1": 0.357
+    },
+    {
+     "w": "salió",
+     "t0": 0.357,
+     "t1": 0.75
+    },
+    {
+     "w": "el",
+     "t0": 0.75,
+     "t1": 0.857
+    },
+    {
+     "w": "mito?",
+     "t0": 0.857,
+     "t1": 1.161
+    },
+    {
+     "w": "De",
+     "t0": 1.161,
+     "t1": 1.375
+    },
+    {
+     "w": "un",
+     "t0": 1.375,
+     "t1": 1.464
+    },
+    {
+     "w": "psicólogo,",
+     "t0": 1.732,
+     "t1": 2.107
+    },
+    {
+     "w": "William",
+     "t0": 2.107,
+     "t1": 2.321
+    },
+    {
+     "w": "James,",
+     "t0": 2.321,
+     "t1": 2.75
+    },
+    {
+     "w": "en",
+     "t0": 2.75,
+     "t1": 3.0
+    },
+    {
+     "w": "mil",
+     "t0": 3.0,
+     "t1": 3.31
+    },
+    {
+     "w": "novecientos",
+     "t0": 3.31,
+     "t1": 3.619
+    },
+    {
+     "w": "siete.",
+     "t0": 3.619,
+     "t1": 3.929
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.968,
+    "tomas": 1,
+    "oido": "y de donde salio el mito de un pacom psicologo william james en mil novecientos siete"
+   },
+   "audio": "media/S042/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 4.33,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 73,
+     "tipo": "golpe",
+     "w": "James"
+    }
+   ]
   },
   {
    "id": "s08b",
@@ -729,7 +917,83 @@
    ],
    "escenario": "laboratorio",
    "fuente": "MIT McGovern Institute (2024)",
-   "narracion": "Escribió que usamos solo una *pequeña* parte de nuestros recursos."
+   "narracion": "Escribió que usamos solo una *pequeña* parte de nuestros recursos.",
+   "palabras": [
+    {
+     "w": "Escribió",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "que",
+     "t0": 0.411,
+     "t1": 0.518
+    },
+    {
+     "w": "usamos",
+     "t0": 0.518,
+     "t1": 0.839
+    },
+    {
+     "w": "solo",
+     "t0": 0.839,
+     "t1": 1.089
+    },
+    {
+     "w": "una",
+     "t0": 1.089,
+     "t1": 1.304
+    },
+    {
+     "w": "pequeña",
+     "t0": 1.304,
+     "t1": 1.571
+    },
+    {
+     "w": "parte",
+     "t0": 1.571,
+     "t1": 1.821
+    },
+    {
+     "w": "de",
+     "t0": 1.821,
+     "t1": 2.0
+    },
+    {
+     "w": "nuestros",
+     "t0": 2.0,
+     "t1": 2.143
+    },
+    {
+     "w": "recursos.",
+     "t0": 2.143,
+     "t1": 2.589
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "escribio que usamos solo una pequena parte de nuestros recursos"
+   },
+   "audio": "media/S042/voz/s08b.wav",
+   "pausa": 0.22,
+   "dur": 2.99,
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "Escribió",
+     "a": 6
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "pequeña"
+    }
+   ]
   },
   {
    "id": "s09",
@@ -837,7 +1101,14 @@
    },
    "audio": "media/S042/voz/s09.wav",
    "pausa": 0.22,
-   "dur": 3.92
+   "dur": 3.92,
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "ningún"
+    }
+   ]
   },
   {
    "id": "s10",
@@ -939,7 +1210,14 @@
    },
    "audio": "media/S042/voz/s10.wav",
    "pausa": 0.22,
-   "dur": 2.98
+   "dur": 2.98,
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "diez"
+    }
+   ]
   },
   {
    "id": "s11",
@@ -1016,9 +1294,17 @@
    },
    "audio": "media/S042/voz/s11.wav",
    "pausa": 0.22,
-   "dur": 3.62
+   "dur": 3.62,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "mito"
+    }
+   ]
   }
  ],
  "respiro": 0.1,
- "duracion_total": 46.28
+ "duracion_total": 45.98,
+ "musica": "musica/pad_ambar.wav"
 }
