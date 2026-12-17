@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b1ee14e409ff95798873828",
  "programado": "2026-12-17T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7720305252615916818",
+ "estado": "publicado",
  "registrado": "2026-12-13T15:18:01-03:00",
  "sha256": "335d578f0a60d03f77da993c1804b70b4274d7a2fa9ab3a235b012a87e9bce28",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I056",
  "titulo": "En enero estamos más cerca del Sol: ¿por qué el norte tiene invierno?",
  "duracion": 42.94,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-17T15:14:54-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-17T15:14:54-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7720305252615916818"
+  }
+ ]
 }
