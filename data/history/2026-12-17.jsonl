@@ -5,3 +5,5 @@
 {"t": "2026-12-17T08:06:19-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12", "100"]}
 {"t": "2026-12-17T08:06:19-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Conector ElevenLabs: 23 frases S042-S043 (Marcos + Martin)", "60"]}
 {"t": "2026-12-17T08:07:39-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "S042-S043: 23 frases del conector bajadas (run 50038361190)", "100"]}
+{"t": "2026-12-17T08:10:48-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S042", "10"]}
+{"t": "2026-12-17T08:11:24-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S042"]}

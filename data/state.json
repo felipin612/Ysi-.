@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:07:38-03:00",
+ "actualizado": "2026-12-17T08:11:24-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "S042-S043: 23 frases del conector bajadas (run 50038361190)",
+   "tarea": "Narración S042",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:07:38-03:00",
+   "ultima_actividad": "2026-12-17T08:11:24-03:00",
    "errores": [],
    "pendientes": []
   },
