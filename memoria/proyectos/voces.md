@@ -84,6 +84,9 @@ M0096 · metodo · voces · Conector ElevenLabs: usar media[].url para voz_conec
 M0106 · metodo · voces · Conector ElevenLabs: 2 Shorts = 25 frases, 696 créditos
    Flujo 16/12 sin fallas: create_flow, 25 creative_generate_speech (Marcos, multilingual_v2, 1 toma), 2 consultas de estado (≤13 sesiones), regex sobre media[].url sin response-content-disposition, voz_conector.yml 25/25. ~350 créditos por Short.
    fuente: ciclo Producción 16/12 · registrada 2026-12-16T08:01
+M0119 · metodo · voces · Conector ElevenLabs acepta voice_settings
+   17/12: creative_generate_speech aceptó model_parameters.voice_settings (stability 0.4, similarity_boost 0.8, style 0.35, use_speaker_boost, speed 1.04) con eleven_multilingual_v2. 23 frases (S042 Marcos, S043 Martin) = 963 créditos reales; 2 consultas de estado, voz_conector 23/23.
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi

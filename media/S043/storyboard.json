@@ -99,6 +99,17 @@
   },
   {
    "id": "s07",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "ciudad",
+   "fuente": "Meteored, con datos del SMN",
+   "narracion": "¿Lo más curioso? Era un calor *seco*."
+  },
+  {
+   "id": "s07b",
    "tipo": "texto",
    "lineas": [
     "Humedad:",
@@ -107,7 +118,7 @@
    "pose": "explica",
    "escenario": "ciudad",
    "fuente": "Meteored, con datos del SMN",
-   "narracion": "¿Lo más curioso? Era un calor *seco*: la humedad andaba entre el veinte y el veinticinco por ciento."
+   "narracion": "La humedad andaba entre el veinte y el *veinticinco* por ciento."
   },
   {
    "id": "s08",
@@ -159,9 +170,25 @@
   },
   {
    "id": "s12",
+   "tipo": "dialogo",
+   "a": {
+    "pose": "triste",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "piensa",
+    "ropa": 5
+   },
+   "habla": "a",
+   "globo": "¡Nunca hizo tanto calor!",
+   "escenario": "ciudad",
+   "narracion": "La próxima vez que alguien te diga: 'nunca hizo tanto *calor*'..."
+  },
+  {
+   "id": "s13",
    "tipo": "cierre",
    "texto": "¿Lo *aguantarías*?",
-   "narracion": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo *cuarenta y tres*."
+   "narracion": "Mandale esto: en el cincuenta y siete hizo *cuarenta y tres*."
   }
  ]
 }

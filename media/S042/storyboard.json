@@ -717,143 +717,19 @@
    "pose": "explica",
    "escenario": "laboratorio",
    "fuente": "MIT McGovern Institute (2024)",
-   "narracion": "¿Y de dónde salió el mito? Resulta que en mil novecientos siete, el psicólogo William James escribió que usamos una *pequeña* parte de nuestros recursos.",
-   "palabras": [
-    {
-     "w": "¿Y",
-     "t0": 0,
-     "t1": 0.143
-    },
-    {
-     "w": "de",
-     "t0": 0.143,
-     "t1": 0.232
-    },
-    {
-     "w": "dónde",
-     "t0": 0.232,
-     "t1": 0.357
-    },
-    {
-     "w": "salió",
-     "t0": 0.357,
-     "t1": 0.696
-    },
-    {
-     "w": "el",
-     "t0": 0.696,
-     "t1": 0.786
-    },
-    {
-     "w": "mito?",
-     "t0": 0.786,
-     "t1": 1.071
-    },
-    {
-     "w": "Resulta",
-     "t0": 1.393,
-     "t1": 1.893
-    },
-    {
-     "w": "que",
-     "t0": 1.893,
-     "t1": 2.0
-    },
-    {
-     "w": "en",
-     "t0": 2.0,
-     "t1": 2.143
-    },
-    {
-     "w": "mil",
-     "t0": 2.143,
-     "t1": 2.423
-    },
-    {
-     "w": "novecientos",
-     "t0": 2.423,
-     "t1": 2.702
-    },
-    {
-     "w": "siete,",
-     "t0": 2.702,
-     "t1": 2.982
-    },
-    {
-     "w": "el",
-     "t0": 2.982,
-     "t1": 3.411
-    },
-    {
-     "w": "psicólogo",
-     "t0": 3.411,
-     "t1": 3.804
-    },
-    {
-     "w": "William",
-     "t0": 3.804,
-     "t1": 4.054
-    },
-    {
-     "w": "James",
-     "t0": 4.054,
-     "t1": 4.482
-    },
-    {
-     "w": "escribió",
-     "t0": 4.482,
-     "t1": 5.214
-    },
-    {
-     "w": "que",
-     "t0": 5.214,
-     "t1": 5.304
-    },
-    {
-     "w": "usamos",
-     "t0": 5.304,
-     "t1": 5.643
-    },
-    {
-     "w": "una",
-     "t0": 5.643,
-     "t1": 5.857
-    },
-    {
-     "w": "pequeña",
-     "t0": 5.857,
-     "t1": 6.125
-    },
-    {
-     "w": "parte",
-     "t0": 6.125,
-     "t1": 6.411
-    },
-    {
-     "w": "de",
-     "t0": 6.411,
-     "t1": 6.571
-    },
-    {
-     "w": "nuestros",
-     "t0": 6.571,
-     "t1": 6.714
-    },
-    {
-     "w": "recursos.",
-     "t0": 6.714,
-     "t1": 7.214
-    }
+   "narracion": "¿Y de dónde salió el mito? De un psicólogo, William *James*, en mil novecientos siete."
+  },
+  {
+   "id": "s08b",
+   "tipo": "personaje",
+   "tema": "archivo",
+   "pose": "piensa",
+   "iconos": [
+    "libro"
    ],
-   "verificacion_voz": {
-    "ok": true,
-    "score": 1.0,
-    "tomas": 1,
-    "oido": "y de donde salio el mito resulta que en mil novecientos siete el psicologo william james escribio que usamos una pequena parte de nuestros recursos"
-   },
-   "audio": "media/S042/voz/s08.wav",
-   "pausa": 0.22,
-   "dur": 7.62
+   "escenario": "laboratorio",
+   "fuente": "MIT McGovern Institute (2024)",
+   "narracion": "Escribió que usamos solo una *pequeña* parte de nuestros recursos."
   },
   {
    "id": "s09",

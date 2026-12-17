@@ -1,6 +1,6 @@
 {
  "motor": "elevenlabs-conector",
- "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide. 17/12 09:30: frases largas divididas (ritmo, máx. 6 s por escena): 3 tomas nuevas por pieza.",
  "modelo": "eleven_multilingual_v2",
  "creado": "2026-12-17",
  "frases": {
@@ -29,8 +29,8 @@
    "generation_id": "82pvU0fbvY2mf7OR4eWk"
   },
   "s07": {
-   "text": "¿Lo más curioso? Era un calor seco: la humedad andaba entre el veinte y el veinticinco por ciento.",
-   "generation_id": "5Eat9msUCfYdVKyqZ8cp"
+   "text": "¿Lo más curioso? Era un calor seco.",
+   "generation_id": "7hImthRaDmwPfx87MyBe"
   },
   "s08": {
    "text": "La gente se tiraba a las piletas, se mojaba con mangueras y se iba a las playas del río.",
@@ -49,8 +49,16 @@
    "generation_id": "k5NUL1fT9cOuk0lwBHzg"
   },
   "s12": {
-   "text": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
-   "generation_id": "2OpLff5xh0N34V6W70fy"
+   "text": "La próxima vez que alguien te diga: 'nunca hizo tanto calor'...",
+   "generation_id": "AoJ0htIbdj4ycgW89dL6"
+  },
+  "s07b": {
+   "text": "La humedad andaba entre el veinte y el veinticinco por ciento.",
+   "generation_id": "fYLXgO1wMWHjSGSqacMD"
+  },
+  "s13": {
+   "text": "Mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
+   "generation_id": "NbzkCS27fmsscLWsgW3y"
   }
  },
  "voice_id": "9FG0AH71kXEuvM9IJg7u"

@@ -41,7 +41,13 @@
   },
   {
    "name": "s07",
-   "text": "¿Lo más curioso? Era un calor seco: la humedad andaba entre el veinte y el veinticinco por ciento.",
+   "text": "¿Lo más curioso? Era un calor seco.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07b",
+   "text": "La humedad andaba entre el veinte y el veinticinco por ciento.",
    "voz": "narrador_ar",
    "exaggeration": 0.6
   },
@@ -71,7 +77,13 @@
   },
   {
    "name": "s12",
-   "text": "La próxima vez que alguien diga 'nunca hizo tanto calor', mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
+   "text": "La próxima vez que alguien te diga: 'nunca hizo tanto calor'...",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Mandale esto: en el cincuenta y siete hizo cuarenta y tres.",
    "voz": "narrador_ar",
    "exaggeration": 0.6
   }

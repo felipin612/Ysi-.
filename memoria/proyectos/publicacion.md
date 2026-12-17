@@ -14,6 +14,9 @@ M0029 · conocimiento · publicacion · Límite diario de YouTube en Buffer
 M0052 · conocimiento · publicacion [HIPÓTESIS] · Buffer create_post acepta video por URL
    assets: [{video: {url: <raw publicar>, metadata: {thumbnailOffset: 0}}}] funciona sin upload_asset (7 posts creados 12/12).
    fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
+M0118 · conocimiento · publicacion [HIPÓTESIS] · YouTube: 1 subida cada 24 h (desde 14/12)
+   Los 5 rechazos de YouTube desde el 14/12 (S024, S026, S028, L007 y antes) ocurrieron todos con una subida en las 24 h previas (17 a 22,5 h). Regla operativa: espaciar las subidas de YouTube al menos 24 h (+30 min de margen cuando se pueda). 17/12: S031 a 17:30, L007 al 21/12 20:00, S026 al 27/12 20:00. No verificado si exactamente 24 h alcanza.
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)

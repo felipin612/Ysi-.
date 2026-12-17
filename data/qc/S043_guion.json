@@ -1,12 +1,12 @@
 {
  "id": "S043",
- "fecha": "2026-12-17T08:03:57-03:00",
+ "fecha": "2026-12-17T08:13:24-03:00",
  "ok": true,
  "fallas": [],
  "avisos": [],
  "medidas": {
-  "escenas_con_voz": 12,
-  "frases": 20,
+  "escenas_con_voz": 14,
+  "frases": 22,
   "herramientas": [
    "segunda_persona",
    "comparacion",
@@ -16,7 +16,7 @@
    "giro",
    "remate"
   ],
-  "segunda_persona": 2,
+  "segunda_persona": 3,
   "preguntas_exclamaciones": 5,
   "conectores": 2,
   "palabras_por_frase": [
@@ -32,14 +32,16 @@
    2,
    10,
    3,
-   15,
+   4,
+   11,
    19,
    15,
    3,
    16,
    15,
    5,
-   21
+   11,
+   11
   ],
   "tramos_planos": 0
  },

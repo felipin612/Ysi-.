@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-17T08:07
-110 entradas vigentes de 117 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-17T08:15
+114 entradas vigentes de 121 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -52,6 +52,7 @@
 - M0007 [regla] No copiar a otros creadores (2026-12-10)
 - M0081 [regla] Prioridad Shorts; largos 1-2 por semana (2026-12-13)
 - M0114 [regla] Estándar de calidad profesional (r015) (2026-12-16)
+- M0120 [correccion] Récord de calor de Buenos Aires: 43,3 °C (1957) (2026-12-17)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 
 ## publicacion

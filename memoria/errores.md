@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0120 · correccion · productora · Récord de calor de Buenos Aires: 43,3 °C (1957)
+   El banco (I051) decía 40,5 °C del 18/12/1995 como récord: falso. Récord = 43,3 °C el 29/01/1957 (Meteored con datos del SMN; Billiken 2025). 40,5 °C es un 2.º puesto compartido. Las fuentes no coinciden en el ranking 2.º/3.º (2022: 41,2 °C).
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
+
 M0112 · error · estadisticas · Exit 143: el comando superó el timeout de 2 min
    qué: sleep 120 en Bash para esperar Windsor
    falló: Exit 143: el comando superó el timeout de 2 min

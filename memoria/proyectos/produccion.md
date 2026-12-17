@@ -29,4 +29,7 @@ M0107 · error · produccion · R04: silencio largo por escena con mínimo alto 
 M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)
    Con el limitador de capa_sfx en 0.71, S038 quedó en -1,7 dBFS y S039 en -2,8 dBFS, sonoridad -15,1 LUFS sin cambios. El reintento reutiliza las piezas que ya pasaron.
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T09:45
+M0121 · metodo · produccion · Escenarios válidos e íconos faltantes
+   escenario solo: ciudad, campo, espacio, interior, laboratorio, antiguo, abstracto (casa/playa no existen). No hay ícono ni sticker de mosquito, ventilador ni pochoclo: I075/I074/I076 necesitan dibujo nuevo (Especialista en animación) antes de producirse.
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
 

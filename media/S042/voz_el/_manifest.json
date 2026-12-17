@@ -1,6 +1,6 @@
 {
  "motor": "elevenlabs-conector",
- "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide. 17/12 09:30: frases largas divididas (ritmo, máx. 6 s por escena): 3 tomas nuevas por pieza.",
  "modelo": "eleven_multilingual_v2",
  "creado": "2026-12-17",
  "frases": {
@@ -33,8 +33,8 @@
    "generation_id": "EPc1ABe87YFfQNrNhOHa"
   },
   "s08": {
-   "text": "¿Y de dónde salió el mito? Resulta que en mil novecientos siete, el psicólogo William James escribió que usamos una pequeña parte de nuestros recursos.",
-   "generation_id": "E7QkBMOTCJ2jPPi1qt2o"
+   "text": "¿Y de dónde salió el mito? De un psicólogo, William James, en mil novecientos siete.",
+   "generation_id": "Uooh7mj5SRVvNf9XAaX3"
   },
   "s09": {
    "text": "Y a Einstein le atribuyen la frase, pero no hay ningún registro de que la haya dicho.",
@@ -47,6 +47,10 @@
   "s11": {
    "text": "Respóndele: ¡es un mito al cien por ciento! Y mándale este video.",
    "generation_id": "PBsgKKr0HHs8MpmW8yjt"
+  },
+  "s08b": {
+   "text": "Escribió que usamos solo una pequeña parte de nuestros recursos.",
+   "generation_id": "vU8eStzpjr1khyPs7PO0"
   }
  },
  "voice_id": "eEyWolF7iBpMA65GbtAm"

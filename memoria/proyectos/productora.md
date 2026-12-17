@@ -38,6 +38,11 @@ M0117 · puntual · productora · Logos nuevos del canal con Curio
    Felipe pidió un par de logos nuevos para el canal: el personaje principal (Curio) preguntándose algo con mímica. Hecho 17/12: 3 propuestas en brand/logos (A pensando con mano en el mentón, B la cara de Curio es el punto del ?, C Curio encogiéndose de hombros con ¿Y SI...?), dibujo vectorial propio (brand/logos/logos.py). Pendiente: que elija; recién ahí se reemplaza brand/avatar.png y se cambia en las cuentas.
    fuente: correo 16/12 22:36 · registrada 2026-12-16T23:04
 
+## correccion
+M0120 · correccion · productora · Récord de calor de Buenos Aires: 43,3 °C (1957)
+   El banco (I051) decía 40,5 °C del 18/12/1995 como récord: falso. Récord = 43,3 °C el 29/01/1957 (Meteored con datos del SMN; Billiken 2025). 40,5 °C es un 2.º puesto compartido. Las fuentes no coinciden en el ranking 2.º/3.º (2022: 41,2 °C).
+   fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
+
 ## conocimiento
 M0104 · conocimiento · productora · Shorts rinden ~70x más que los largos en YouTube
    Al 13/12: 22 Shorts = 19.263 vistas (mediana 1.043, retención 48,7 %); 5 largos = 63 vistas (mediana 4, retención 29,5 %). Respalda la prioridad a los Shorts del 13/12.
