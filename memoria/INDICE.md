@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-17T15:15
-115 entradas vigentes de 122 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-17T20:00
+116 entradas vigentes de 123 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -24,6 +24,7 @@
 
 ## estadisticas
 - M0102 [correccion] Asunto exacto del informe diario (2026-12-15)
+- M0123 [correccion] Envío de correo por Gmail: HTML inline (2026-12-17)
 - M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
 
 ## guiones

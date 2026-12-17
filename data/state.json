@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17T15:15:09-03:00",
+ "actualizado": "2026-12-17T20:00:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "17/12: P031 listo (S042 mito 10 % cerebro, S043 43,3 °C en 1957; 23/12); L007 reprogramado lun 21/12 20:00; YouTube espaciado ≥ 24 h (S031 17:30, S026 27/12); S039 en IG/TikTok; L009 → 28/12. ElevenLabs: 4.571/124.532 créditos del mes",
+   "tarea": "Informe diario 17/12 enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:35:35-03:00",
+   "ultima_actividad": "2026-12-17T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -114,10 +114,10 @@
    "pendientes": []
   },
   "analista": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:25-03:00",
+   "estado": "completado",
+   "tarea": "Estadisticas e informe diario 17/12 enviado 20:00 ART",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-17T20:00:31-03:00",
    "errores": [],
    "pendientes": []
   },

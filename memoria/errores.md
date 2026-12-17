@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0123 · correccion · estadisticas · Envío de correo por Gmail: HTML inline
+   
+   fuente: ciclo informe 17/12 · registrada 2026-12-17T20:00
+
 M0122 · error · produccion · Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
    qué: Producir S042 (P031)
    falló: Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)

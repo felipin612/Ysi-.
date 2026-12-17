@@ -11,6 +11,9 @@ M0030 · preferencia · estadisticas · Conclusiones con datos suficientes
 M0102 · correccion · estadisticas · Asunto exacto del informe diario
    El asunto es '¿Y SI...? | INFORME DIARIO DE LA PRODUCTORA'. El 15/12 se envió como 'INFORME DIARIA' (error de tipeo): copiar el asunto literal de CLAUDE.md antes de enviar.
    fuente: ciclo informe 15/12 · registrada 2026-12-15T19:57
+M0123 · correccion · estadisticas · Envío de correo por Gmail: HTML inline
+   
+   fuente: ciclo informe 17/12 · registrada 2026-12-17T20:00
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
