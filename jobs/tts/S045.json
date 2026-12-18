@@ -82,5 +82,1042 @@
    "exaggeration": 0.6
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S045/voz/s01.wav",
+   "dur": 2.11,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu pierna no esta dormida esta desconectada"
+   },
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "pierna",
+     "t0": 0.125,
+     "t1": 0.464
+    },
+    {
+     "w": "no",
+     "t0": 0.464,
+     "t1": 0.554
+    },
+    {
+     "w": "está",
+     "t0": 0.554,
+     "t1": 0.679
+    },
+    {
+     "w": "dormida.",
+     "t0": 0.679,
+     "t1": 1.036
+    },
+    {
+     "w": "Está",
+     "t0": 1.268,
+     "t1": 1.482
+    },
+    {
+     "w": "desconectada.",
+     "t0": 1.482,
+     "t1": 2.018
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S045/voz/s02.wav",
+   "dur": 3.11,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te paso te paras despues de un rato y la pierna no responde"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "pasó?",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "Te",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "parás",
+     "t0": 1.107,
+     "t1": 1.268
+    },
+    {
+     "w": "después",
+     "t0": 1.268,
+     "t1": 1.482
+    },
+    {
+     "w": "de",
+     "t0": 1.482,
+     "t1": 1.643
+    },
+    {
+     "w": "un",
+     "t0": 1.643,
+     "t1": 1.714
+    },
+    {
+     "w": "rato",
+     "t0": 1.714,
+     "t1": 1.946
+    },
+    {
+     "w": "y",
+     "t0": 1.946,
+     "t1": 2.054
+    },
+    {
+     "w": "la",
+     "t0": 2.054,
+     "t1": 2.161
+    },
+    {
+     "w": "pierna",
+     "t0": 2.161,
+     "t1": 2.446
+    },
+    {
+     "w": "no",
+     "t0": 2.446,
+     "t1": 2.554
+    },
+    {
+     "w": "responde.",
+     "t0": 2.554,
+     "t1": 3.018
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S045/voz/s03.wav",
+   "dur": 3.75,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todo empieza cuando te sentas encima de la pierna o la cruzaste un rato largo"
+   },
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "empieza",
+     "t0": 0.196,
+     "t1": 0.536
+    },
+    {
+     "w": "cuando",
+     "t0": 0.536,
+     "t1": 0.75
+    },
+    {
+     "w": "te",
+     "t0": 0.75,
+     "t1": 0.964
+    },
+    {
+     "w": "sentás",
+     "t0": 0.964,
+     "t1": 1.304
+    },
+    {
+     "w": "encima",
+     "t0": 1.304,
+     "t1": 1.589
+    },
+    {
+     "w": "de",
+     "t0": 1.589,
+     "t1": 1.732
+    },
+    {
+     "w": "la",
+     "t0": 1.732,
+     "t1": 1.821
+    },
+    {
+     "w": "pierna...",
+     "t0": 1.821,
+     "t1": 2.625
+    },
+    {
+     "w": "¿o",
+     "t0": 2.625,
+     "t1": 2.732
+    },
+    {
+     "w": "la",
+     "t0": 2.732,
+     "t1": 2.839
+    },
+    {
+     "w": "cruzaste",
+     "t0": 2.839,
+     "t1": 3.179
+    },
+    {
+     "w": "un",
+     "t0": 3.179,
+     "t1": 3.304
+    },
+    {
+     "w": "rato",
+     "t0": 3.304,
+     "t1": 3.518
+    },
+    {
+     "w": "largo?",
+     "t0": 3.518,
+     "t1": 3.661
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S045/voz/s04.wav",
+   "dur": 4.37,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi por dentro la presion aplasta los nervios son como cables que llevan mensajes"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.125,
+     "t1": 0.286
+    },
+    {
+     "w": "por",
+     "t0": 0.5,
+     "t1": 0.625
+    },
+    {
+     "w": "dentro,",
+     "t0": 0.625,
+     "t1": 0.875
+    },
+    {
+     "w": "la",
+     "t0": 1.161,
+     "t1": 1.232
+    },
+    {
+     "w": "presión",
+     "t0": 1.232,
+     "t1": 1.554
+    },
+    {
+     "w": "aplasta",
+     "t0": 1.554,
+     "t1": 1.946
+    },
+    {
+     "w": "los",
+     "t0": 1.946,
+     "t1": 2.071
+    },
+    {
+     "w": "nervios:",
+     "t0": 2.071,
+     "t1": 2.464
+    },
+    {
+     "w": "son",
+     "t0": 2.661,
+     "t1": 2.857
+    },
+    {
+     "w": "como",
+     "t0": 2.857,
+     "t1": 3.071
+    },
+    {
+     "w": "cables",
+     "t0": 3.071,
+     "t1": 3.393
+    },
+    {
+     "w": "que",
+     "t0": 3.393,
+     "t1": 3.607
+    },
+    {
+     "w": "llevan",
+     "t0": 3.607,
+     "t1": 3.839
+    },
+    {
+     "w": "mensajes.",
+     "t0": 3.839,
+     "t1": 4.286
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S045/voz/s05.wav",
+   "dur": 3.93,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con el cable apretado los mensajes al cerebro se cortan y la pierna queda muda"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "el",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "cable",
+     "t0": 0.268,
+     "t1": 0.446
+    },
+    {
+     "w": "apretado,",
+     "t0": 0.446,
+     "t1": 0.929
+    },
+    {
+     "w": "los",
+     "t0": 1.0,
+     "t1": 1.089
+    },
+    {
+     "w": "mensajes",
+     "t0": 1.089,
+     "t1": 1.5
+    },
+    {
+     "w": "al",
+     "t0": 1.5,
+     "t1": 1.679
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.679,
+     "t1": 2.018
+    },
+    {
+     "w": "se",
+     "t0": 2.018,
+     "t1": 2.125
+    },
+    {
+     "w": "cortan.",
+     "t0": 2.125,
+     "t1": 2.5
+    },
+    {
+     "w": "¡Y",
+     "t0": 2.5,
+     "t1": 2.929
+    },
+    {
+     "w": "la",
+     "t0": 2.929,
+     "t1": 3.036
+    },
+    {
+     "w": "pierna",
+     "t0": 3.036,
+     "t1": 3.357
+    },
+    {
+     "w": "queda",
+     "t0": 3.357,
+     "t1": 3.518
+    },
+    {
+     "w": "muda!",
+     "t0": 3.518,
+     "t1": 3.857
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S045/voz/s06.wav",
+   "dur": 3.4,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mucha gente cree que es solo la sangre pero el protagonista son los nervios"
+   },
+   "palabras": [
+    {
+     "w": "Mucha",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "gente",
+     "t0": 0.339,
+     "t1": 0.5
+    },
+    {
+     "w": "cree",
+     "t0": 0.5,
+     "t1": 0.768
+    },
+    {
+     "w": "que",
+     "t0": 0.768,
+     "t1": 0.893
+    },
+    {
+     "w": "es",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "solo",
+     "t0": 1.036,
+     "t1": 1.143
+    },
+    {
+     "w": "la",
+     "t0": 1.143,
+     "t1": 1.268
+    },
+    {
+     "w": "sangre.",
+     "t0": 1.268,
+     "t1": 1.518
+    },
+    {
+     "w": "¡Pero",
+     "t0": 1.804,
+     "t1": 2.036
+    },
+    {
+     "w": "el",
+     "t0": 2.036,
+     "t1": 2.125
+    },
+    {
+     "w": "protagonista",
+     "t0": 2.125,
+     "t1": 2.643
+    },
+    {
+     "w": "son",
+     "t0": 2.643,
+     "t1": 2.821
+    },
+    {
+     "w": "los",
+     "t0": 2.821,
+     "t1": 2.946
+    },
+    {
+     "w": "nervios!",
+     "t0": 2.946,
+     "t1": 3.304
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S045/voz/s07.wav",
+   "dur": 2.95,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.737,
+    "tomas": 1,
+    "oido": "el nombre medico parestesia suena sosana de chizo de mago"
+   },
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "nombre",
+     "t0": 0.143,
+     "t1": 0.321
+    },
+    {
+     "w": "médico?",
+     "t0": 0.321,
+     "t1": 0.625
+    },
+    {
+     "w": "Parestesia.",
+     "t0": 1.232,
+     "t1": 1.589
+    },
+    {
+     "w": "¡Suena",
+     "t0": 1.696,
+     "t1": 1.911
+    },
+    {
+     "w": "a",
+     "t0": 1.911,
+     "t1": 2.196
+    },
+    {
+     "w": "hechizo",
+     "t0": 2.196,
+     "t1": 2.482
+    },
+    {
+     "w": "de",
+     "t0": 2.482,
+     "t1": 2.589
+    },
+    {
+     "w": "mago!",
+     "t0": 2.589,
+     "t1": 2.857
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S045/voz/s08.wav",
+   "dur": 2.5,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y cuando te levantas viene lo peor las hormigas"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "cuando",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "te",
+     "t0": 0.268,
+     "t1": 0.429
+    },
+    {
+     "w": "levantás,",
+     "t0": 0.429,
+     "t1": 0.946
+    },
+    {
+     "w": "viene",
+     "t0": 0.946,
+     "t1": 1.25
+    },
+    {
+     "w": "lo",
+     "t0": 1.25,
+     "t1": 1.411
+    },
+    {
+     "w": "peor:",
+     "t0": 1.411,
+     "t1": 1.714
+    },
+    {
+     "w": "¡las",
+     "t0": 1.857,
+     "t1": 1.946
+    },
+    {
+     "w": "hormigas!",
+     "t0": 1.946,
+     "t1": 2.411
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S045/voz/s09.wav",
+   "dur": 3.17,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los nervios se despiertan y disparan senales todas juntas"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "nervios",
+     "t0": 0.161,
+     "t1": 0.536
+    },
+    {
+     "w": "se",
+     "t0": 0.536,
+     "t1": 0.643
+    },
+    {
+     "w": "despiertan...",
+     "t0": 0.643,
+     "t1": 1.143
+    },
+    {
+     "w": "¡y",
+     "t0": 1.143,
+     "t1": 1.536
+    },
+    {
+     "w": "disparan",
+     "t0": 1.536,
+     "t1": 1.964
+    },
+    {
+     "w": "señales",
+     "t0": 1.964,
+     "t1": 2.375
+    },
+    {
+     "w": "todas",
+     "t0": 2.375,
+     "t1": 2.607
+    },
+    {
+     "w": "juntas!",
+     "t0": 2.607,
+     "t1": 3.089
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S045/voz/s10.wav",
+   "dur": 2.94,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es como un grupo de chat que explota de mensajes a las tres de la manana"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "como",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "un",
+     "t0": 0.268,
+     "t1": 0.375
+    },
+    {
+     "w": "grupo",
+     "t0": 0.375,
+     "t1": 0.5
+    },
+    {
+     "w": "de",
+     "t0": 0.5,
+     "t1": 0.679
+    },
+    {
+     "w": "chat",
+     "t0": 0.679,
+     "t1": 0.893
+    },
+    {
+     "w": "que",
+     "t0": 0.893,
+     "t1": 1.071
+    },
+    {
+     "w": "explota",
+     "t0": 1.071,
+     "t1": 1.464
+    },
+    {
+     "w": "de",
+     "t0": 1.464,
+     "t1": 1.589
+    },
+    {
+     "w": "mensajes",
+     "t0": 1.589,
+     "t1": 2.0
+    },
+    {
+     "w": "a",
+     "t0": 2.0,
+     "t1": 2.161
+    },
+    {
+     "w": "las",
+     "t0": 2.161,
+     "t1": 2.268
+    },
+    {
+     "w": "tres",
+     "t0": 2.268,
+     "t1": 2.446
+    },
+    {
+     "w": "de",
+     "t0": 2.446,
+     "t1": 2.554
+    },
+    {
+     "w": "la",
+     "t0": 2.554,
+     "t1": 2.643
+    },
+    {
+     "w": "mañana.",
+     "t0": 2.643,
+     "t1": 2.857
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S045/voz/s11.wav",
+   "dur": 2.43,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la buena noticia en un par de minutos se te pasa solo"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "buena",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "noticia?",
+     "t0": 0.25,
+     "t1": 0.679
+    },
+    {
+     "w": "En",
+     "t0": 0.839,
+     "t1": 0.946
+    },
+    {
+     "w": "un",
+     "t0": 0.946,
+     "t1": 1.018
+    },
+    {
+     "w": "par",
+     "t0": 1.018,
+     "t1": 1.143
+    },
+    {
+     "w": "de",
+     "t0": 1.143,
+     "t1": 1.232
+    },
+    {
+     "w": "minutos,",
+     "t0": 1.232,
+     "t1": 1.5
+    },
+    {
+     "w": "se",
+     "t0": 1.5,
+     "t1": 1.839
+    },
+    {
+     "w": "te",
+     "t0": 1.839,
+     "t1": 1.929
+    },
+    {
+     "w": "pasa",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "solo.",
+     "t0": 2.107,
+     "t1": 2.339
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S045/voz/s12.wav",
+   "dur": 3.8,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "pero ojo si te pasas seguido sin motivo y no se va en minutos anda al medico"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.196,
+     "t1": 0.518
+    },
+    {
+     "w": "si",
+     "t0": 0.857,
+     "t1": 0.946
+    },
+    {
+     "w": "te",
+     "t0": 0.946,
+     "t1": 1.054
+    },
+    {
+     "w": "pasa",
+     "t0": 1.054,
+     "t1": 1.321
+    },
+    {
+     "w": "seguido,",
+     "t0": 1.321,
+     "t1": 1.607
+    },
+    {
+     "w": "sin",
+     "t0": 1.607,
+     "t1": 1.75
+    },
+    {
+     "w": "motivo",
+     "t0": 1.75,
+     "t1": 2.125
+    },
+    {
+     "w": "y",
+     "t0": 2.125,
+     "t1": 2.375
+    },
+    {
+     "w": "no",
+     "t0": 2.375,
+     "t1": 2.482
+    },
+    {
+     "w": "se",
+     "t0": 2.482,
+     "t1": 2.589
+    },
+    {
+     "w": "va",
+     "t0": 2.589,
+     "t1": 2.679
+    },
+    {
+     "w": "en",
+     "t0": 2.679,
+     "t1": 2.75
+    },
+    {
+     "w": "minutos,",
+     "t0": 2.75,
+     "t1": 3.036
+    },
+    {
+     "w": "andá",
+     "t0": 3.25,
+     "t1": 3.393
+    },
+    {
+     "w": "al",
+     "t0": 3.393,
+     "t1": 3.518
+    },
+    {
+     "w": "médico.",
+     "t0": 3.518,
+     "t1": 3.714
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S045/voz/s13.wav",
+   "dur": 2.72,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mandaselo al que se paro del sillon y casi se cae a vos te paso"
+   },
+   "palabras": [
+    {
+     "w": "Mandáselo",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "al",
+     "t0": 0.5,
+     "t1": 0.536
+    },
+    {
+     "w": "que",
+     "t0": 0.536,
+     "t1": 0.661
+    },
+    {
+     "w": "se",
+     "t0": 0.661,
+     "t1": 0.804
+    },
+    {
+     "w": "paró",
+     "t0": 0.804,
+     "t1": 1.018
+    },
+    {
+     "w": "del",
+     "t0": 1.018,
+     "t1": 1.089
+    },
+    {
+     "w": "sillón",
+     "t0": 1.089,
+     "t1": 1.429
+    },
+    {
+     "w": "y",
+     "t0": 1.429,
+     "t1": 1.5
+    },
+    {
+     "w": "casi",
+     "t0": 1.5,
+     "t1": 1.625
+    },
+    {
+     "w": "se",
+     "t0": 1.625,
+     "t1": 1.804
+    },
+    {
+     "w": "cae.",
+     "t0": 1.804,
+     "t1": 2.089
+    },
+    {
+     "w": "¿A",
+     "t0": 2.179,
+     "t1": 2.286
+    },
+    {
+     "w": "vos",
+     "t0": 2.286,
+     "t1": 2.375
+    },
+    {
+     "w": "te",
+     "t0": 2.375,
+     "t1": 2.464
+    },
+    {
+     "w": "pasó?",
+     "t0": 2.464,
+     "t1": 2.643
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s07"
+ ],
+ "finished": "2026-12-18T11:12:44+0000",
+ "seconds": 18
 }

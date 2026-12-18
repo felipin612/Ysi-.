@@ -1,0 +1,132 @@
+{
+ "pieza": "S045",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.414,
+  "BAK": 4.09,
+  "OVRL": 3.196,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.505,
+   "BAK": 4.17,
+   "OVRL": 3.311,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.3
+  },
+  "limite_30dB": {
+   "SIG": 3.504,
+   "BAK": 4.168,
+   "OVRL": 3.31,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.3
+  },
+  "doble_pasada": {
+   "SIG": 3.508,
+   "BAK": 4.189,
+   "OVRL": 3.322,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.9
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.494,
+   "BAK": 4.171,
+   "OVRL": 3.3,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.8
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.505,
+   "BAK": 4.193,
+   "OVRL": 3.319,
+   "tramos": 5,
+   "soplido_reduccion_db": 8.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.507,
+   "BAK": 4.191,
+   "OVRL": 3.319,
+   "tramos": 5,
+   "soplido_reduccion_db": 9.4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.497,
+  "BAK": 4.189,
+  "OVRL": 3.309,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.2,
+  "despues": -11.4,
+  "reduccion_db": 9.2,
+  "cuadros": 111
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.31,
+   "300-1000Hz": 42.11,
+   "1000-3000Hz": 35.12,
+   "3000-6000Hz": 29.3,
+   "6000-10000Hz": 19.77,
+   "10000-16000Hz": 7.41
+  },
+  "despues": {
+   "80-300Hz": 38.86,
+   "300-1000Hz": 41.61,
+   "1000-3000Hz": 34.54,
+   "3000-6000Hz": 28.73,
+   "6000-10000Hz": 19.13,
+   "10000-16000Hz": 5.06
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.58,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.64,
+   "10000-16000Hz": -2.35
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.3,
+  "correlacion_con_espectro_de_voz": 0.98
+ },
+ "whisper": {
+  "palabras_antes": 167,
+  "palabras_despues": 168,
+  "diferencia": 0.0209,
+  "antes": "Tu pierna no está dormida, está desconectada. ¿Te pasó? ¿Te parás después de un rato y la pierna no responde? Todo empieza cuando te sentás encima de la pierna o la cruzaste un rato largo y ahí, por dentro, la presión aplasta los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan y la pierna queda muda. Mucha gente cree que es solo la sangre, per",
+  "despues": "Tu pierna no está dormida, está desconectada. ¿Te pasó? Te parás después de un rato y la pierna no responde. Todo empieza cuando te sentás encima de la pierna o la cruzaste un rato largo. Y ahí, por dentro, la presión aplasta a los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan y la pierna queda muda. Mucha gente cree que es solo la sangre, p"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.7,
+  "final_lufs": -14.9,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.528,
+  "duracion_despues": 46.528,
+  "cuadros_antes": 1395,
+  "cuadros_despues": 1395,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 170,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

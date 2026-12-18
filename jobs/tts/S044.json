@@ -82,5 +82,1100 @@
    "exaggeration": 0.6
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S044/voz/s01.wav",
+   "dur": 2.66,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el pan dulce de tu mesa no nacio aca nacio en milan"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "pan",
+     "t0": 0.125,
+     "t1": 0.286
+    },
+    {
+     "w": "dulce",
+     "t0": 0.286,
+     "t1": 0.625
+    },
+    {
+     "w": "de",
+     "t0": 0.625,
+     "t1": 0.696
+    },
+    {
+     "w": "tu",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "mesa",
+     "t0": 0.804,
+     "t1": 1.071
+    },
+    {
+     "w": "no",
+     "t0": 1.071,
+     "t1": 1.339
+    },
+    {
+     "w": "nació",
+     "t0": 1.339,
+     "t1": 1.607
+    },
+    {
+     "w": "acá.",
+     "t0": 1.607,
+     "t1": 1.768
+    },
+    {
+     "w": "Nació",
+     "t0": 2.036,
+     "t1": 2.304
+    },
+    {
+     "w": "en",
+     "t0": 2.304,
+     "t1": 2.375
+    },
+    {
+     "w": "Milán.",
+     "t0": 2.375,
+     "t1": 2.571
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S044/voz/s02.wav",
+   "dur": 2.53,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "y como termino en tu noche buena con un calor de locos"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "cómo",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "terminó",
+     "t0": 0.268,
+     "t1": 0.732
+    },
+    {
+     "w": "en",
+     "t0": 0.732,
+     "t1": 0.857
+    },
+    {
+     "w": "tu",
+     "t0": 0.857,
+     "t1": 0.946
+    },
+    {
+     "w": "Nochebuena,",
+     "t0": 0.946,
+     "t1": 1.375
+    },
+    {
+     "w": "con",
+     "t0": 1.375,
+     "t1": 1.679
+    },
+    {
+     "w": "un",
+     "t0": 1.679,
+     "t1": 1.768
+    },
+    {
+     "w": "calor",
+     "t0": 1.768,
+     "t1": 1.982
+    },
+    {
+     "w": "de",
+     "t0": 1.982,
+     "t1": 2.107
+    },
+    {
+     "w": "locos?",
+     "t0": 2.107,
+     "t1": 2.446
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S044/voz/s03.wav",
+   "dur": 4.77,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a ver cuenta la leyenda que en la corte de milan a fines del mil cuatrocientos"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ver:",
+     "t0": 0.125,
+     "t1": 0.321
+    },
+    {
+     "w": "cuenta",
+     "t0": 0.75,
+     "t1": 1.036
+    },
+    {
+     "w": "la",
+     "t0": 1.036,
+     "t1": 1.161
+    },
+    {
+     "w": "leyenda",
+     "t0": 1.161,
+     "t1": 1.554
+    },
+    {
+     "w": "que",
+     "t0": 1.554,
+     "t1": 1.696
+    },
+    {
+     "w": "en",
+     "t0": 1.696,
+     "t1": 1.786
+    },
+    {
+     "w": "la",
+     "t0": 1.786,
+     "t1": 1.875
+    },
+    {
+     "w": "corte",
+     "t0": 1.875,
+     "t1": 2.143
+    },
+    {
+     "w": "de",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "Milán,",
+     "t0": 2.232,
+     "t1": 2.643
+    },
+    {
+     "w": "a",
+     "t0": 3.107,
+     "t1": 3.179
+    },
+    {
+     "w": "fines",
+     "t0": 3.179,
+     "t1": 3.375
+    },
+    {
+     "w": "del",
+     "t0": 3.375,
+     "t1": 3.589
+    },
+    {
+     "w": "mil",
+     "t0": 3.589,
+     "t1": 4.134
+    },
+    {
+     "w": "cuatrocientos...",
+     "t0": 4.134,
+     "t1": 4.679
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S044/voz/s04.wav",
+   "dur": 4.06,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "un ayudante llamado tony quemo el postre del banquete panico total"
+   },
+   "palabras": [
+    {
+     "w": "...un",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "ayudante",
+     "t0": 0.232,
+     "t1": 0.625
+    },
+    {
+     "w": "llamado",
+     "t0": 0.625,
+     "t1": 0.821
+    },
+    {
+     "w": "Toni",
+     "t0": 0.821,
+     "t1": 1.286
+    },
+    {
+     "w": "quemó",
+     "t0": 1.286,
+     "t1": 1.946
+    },
+    {
+     "w": "el",
+     "t0": 1.946,
+     "t1": 2.036
+    },
+    {
+     "w": "postre",
+     "t0": 2.036,
+     "t1": 2.393
+    },
+    {
+     "w": "del",
+     "t0": 2.393,
+     "t1": 2.518
+    },
+    {
+     "w": "banquete.",
+     "t0": 2.518,
+     "t1": 3.018
+    },
+    {
+     "w": "¡Pánico",
+     "t0": 3.286,
+     "t1": 3.732
+    },
+    {
+     "w": "total!",
+     "t0": 3.732,
+     "t1": 3.982
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S044/voz/s05.wav",
+   "dur": 5.25,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "los salvo con un pan improvisado el pan de tony lindo cuento pero no hay pruebas"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "salvó",
+     "t0": 0.143,
+     "t1": 0.482
+    },
+    {
+     "w": "con",
+     "t0": 0.482,
+     "t1": 0.589
+    },
+    {
+     "w": "un",
+     "t0": 0.589,
+     "t1": 0.696
+    },
+    {
+     "w": "pan",
+     "t0": 0.696,
+     "t1": 0.821
+    },
+    {
+     "w": "improvisado:",
+     "t0": 0.821,
+     "t1": 1.411
+    },
+    {
+     "w": "el",
+     "t0": 1.929,
+     "t1": 2.214
+    },
+    {
+     "w": "pan",
+     "t0": 2.214,
+     "t1": 2.429
+    },
+    {
+     "w": "de",
+     "t0": 2.429,
+     "t1": 2.554
+    },
+    {
+     "w": "Toni.",
+     "t0": 2.554,
+     "t1": 3.018
+    },
+    {
+     "w": "Lindo",
+     "t0": 3.018,
+     "t1": 3.25
+    },
+    {
+     "w": "cuento...",
+     "t0": 3.25,
+     "t1": 3.589
+    },
+    {
+     "w": "pero",
+     "t0": 4.232,
+     "t1": 4.571
+    },
+    {
+     "w": "no",
+     "t0": 4.571,
+     "t1": 4.714
+    },
+    {
+     "w": "hay",
+     "t0": 4.714,
+     "t1": 4.839
+    },
+    {
+     "w": "pruebas.",
+     "t0": 4.839,
+     "t1": 5.161
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S044/voz/s06.wav",
+   "dur": 3.76,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo primero seguro un colegio de pavia en mil quinientos noventa y nueve"
+   },
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "primero",
+     "t0": 0.125,
+     "t1": 0.375
+    },
+    {
+     "w": "seguro?",
+     "t0": 0.375,
+     "t1": 0.714
+    },
+    {
+     "w": "Un",
+     "t0": 1.411,
+     "t1": 1.5
+    },
+    {
+     "w": "colegio",
+     "t0": 1.5,
+     "t1": 1.857
+    },
+    {
+     "w": "de",
+     "t0": 1.857,
+     "t1": 1.929
+    },
+    {
+     "w": "Pavía,",
+     "t0": 1.929,
+     "t1": 2.321
+    },
+    {
+     "w": "en",
+     "t0": 2.321,
+     "t1": 2.821
+    },
+    {
+     "w": "mil",
+     "t0": 2.821,
+     "t1": 2.993
+    },
+    {
+     "w": "quinientos",
+     "t0": 2.993,
+     "t1": 3.164
+    },
+    {
+     "w": "noventa",
+     "t0": 3.164,
+     "t1": 3.336
+    },
+    {
+     "w": "y",
+     "t0": 3.336,
+     "t1": 3.507
+    },
+    {
+     "w": "nueve.",
+     "t0": 3.507,
+     "t1": 3.679
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S044/voz/s07.wav",
+   "dur": 4.89,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que anotaron manteca pasas y especias para trece panes para los estudiantes"
+   },
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "que",
+     "t0": 0.429,
+     "t1": 0.536
+    },
+    {
+     "w": "anotaron",
+     "t0": 0.536,
+     "t1": 0.857
+    },
+    {
+     "w": "manteca,",
+     "t0": 0.857,
+     "t1": 1.339
+    },
+    {
+     "w": "pasas",
+     "t0": 1.911,
+     "t1": 2.375
+    },
+    {
+     "w": "y",
+     "t0": 2.375,
+     "t1": 2.536
+    },
+    {
+     "w": "especias",
+     "t0": 2.536,
+     "t1": 2.893
+    },
+    {
+     "w": "para",
+     "t0": 2.893,
+     "t1": 3.054
+    },
+    {
+     "w": "trece",
+     "t0": 3.054,
+     "t1": 3.25
+    },
+    {
+     "w": "panes.",
+     "t0": 3.25,
+     "t1": 3.732
+    },
+    {
+     "w": "¡Para",
+     "t0": 4.036,
+     "t1": 4.214
+    },
+    {
+     "w": "los",
+     "t0": 4.214,
+     "t1": 4.339
+    },
+    {
+     "w": "estudiantes!",
+     "t0": 4.339,
+     "t1": 4.804
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S044/voz/s08.wav",
+   "dur": 4.33,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "y la forma alta como un hongo llego en mil novecientos diecinueve con angelo mota"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "la",
+     "t0": 0.125,
+     "t1": 0.196
+    },
+    {
+     "w": "forma",
+     "t0": 0.196,
+     "t1": 0.393
+    },
+    {
+     "w": "alta,",
+     "t0": 0.393,
+     "t1": 0.732
+    },
+    {
+     "w": "como",
+     "t0": 1.0,
+     "t1": 1.232
+    },
+    {
+     "w": "un",
+     "t0": 1.232,
+     "t1": 1.357
+    },
+    {
+     "w": "hongo?",
+     "t0": 1.357,
+     "t1": 1.661
+    },
+    {
+     "w": "Llegó",
+     "t0": 1.964,
+     "t1": 2.143
+    },
+    {
+     "w": "en",
+     "t0": 2.143,
+     "t1": 2.286
+    },
+    {
+     "w": "mil",
+     "t0": 2.286,
+     "t1": 2.5
+    },
+    {
+     "w": "novecientos",
+     "t0": 2.5,
+     "t1": 2.714
+    },
+    {
+     "w": "diecinueve,",
+     "t0": 2.714,
+     "t1": 2.929
+    },
+    {
+     "w": "con",
+     "t0": 2.929,
+     "t1": 3.679
+    },
+    {
+     "w": "Angelo",
+     "t0": 3.679,
+     "t1": 3.982
+    },
+    {
+     "w": "Motta.",
+     "t0": 3.982,
+     "t1": 4.232
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S044/voz/s09.wav",
+   "dur": 4.26,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.846,
+    "tomas": 1,
+    "oido": "dejaba llevar la masa tres veces durante casi veinte horas patiencia de abuela"
+   },
+   "palabras": [
+    {
+     "w": "Dejaba",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "levar",
+     "t0": 0.339,
+     "t1": 0.571
+    },
+    {
+     "w": "la",
+     "t0": 0.571,
+     "t1": 0.732
+    },
+    {
+     "w": "masa",
+     "t0": 0.732,
+     "t1": 0.911
+    },
+    {
+     "w": "tres",
+     "t0": 0.911,
+     "t1": 1.107
+    },
+    {
+     "w": "veces,",
+     "t0": 1.107,
+     "t1": 1.446
+    },
+    {
+     "w": "durante",
+     "t0": 1.446,
+     "t1": 1.875
+    },
+    {
+     "w": "casi",
+     "t0": 1.875,
+     "t1": 2.268
+    },
+    {
+     "w": "veinte",
+     "t0": 2.268,
+     "t1": 2.607
+    },
+    {
+     "w": "horas.",
+     "t0": 2.607,
+     "t1": 2.821
+    },
+    {
+     "w": "¡Paciencia",
+     "t0": 2.821,
+     "t1": 3.732
+    },
+    {
+     "w": "de",
+     "t0": 3.732,
+     "t1": 3.893
+    },
+    {
+     "w": "abuela!",
+     "t0": 3.893,
+     "t1": 4.161
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S044/voz/s10.wav",
+   "dur": 4.16,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi aparecen los inmigrantes italianos lo trajeron hace unos ciento cincuenta anos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "ahí",
+     "t0": 0.214,
+     "t1": 0.393
+    },
+    {
+     "w": "aparecen",
+     "t0": 0.393,
+     "t1": 0.964
+    },
+    {
+     "w": "los",
+     "t0": 0.964,
+     "t1": 1.107
+    },
+    {
+     "w": "inmigrantes",
+     "t0": 1.107,
+     "t1": 1.571
+    },
+    {
+     "w": "italianos:",
+     "t0": 1.571,
+     "t1": 2.107
+    },
+    {
+     "w": "lo",
+     "t0": 2.304,
+     "t1": 2.339
+    },
+    {
+     "w": "trajeron",
+     "t0": 2.339,
+     "t1": 2.804
+    },
+    {
+     "w": "hace",
+     "t0": 2.804,
+     "t1": 2.946
+    },
+    {
+     "w": "unos",
+     "t0": 2.946,
+     "t1": 3.071
+    },
+    {
+     "w": "ciento",
+     "t0": 3.071,
+     "t1": 3.366
+    },
+    {
+     "w": "cincuenta",
+     "t0": 3.366,
+     "t1": 3.661
+    },
+    {
+     "w": "años.",
+     "t0": 3.661,
+     "t1": 4.071
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S044/voz/s11.wav",
+   "dur": 4.67,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "alla la navidad cae en pleno invierno y aca en los meses mas calurosos"
+   },
+   "palabras": [
+    {
+     "w": "Allá",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "la",
+     "t0": 0.357,
+     "t1": 0.643
+    },
+    {
+     "w": "Navidad",
+     "t0": 0.643,
+     "t1": 1.107
+    },
+    {
+     "w": "cae",
+     "t0": 1.107,
+     "t1": 1.536
+    },
+    {
+     "w": "en",
+     "t0": 1.536,
+     "t1": 1.679
+    },
+    {
+     "w": "pleno",
+     "t0": 1.679,
+     "t1": 1.911
+    },
+    {
+     "w": "invierno.",
+     "t0": 1.911,
+     "t1": 2.25
+    },
+    {
+     "w": "¿Y",
+     "t0": 2.25,
+     "t1": 2.643
+    },
+    {
+     "w": "acá?",
+     "t0": 2.643,
+     "t1": 2.839
+    },
+    {
+     "w": "¡En",
+     "t0": 2.839,
+     "t1": 3.5
+    },
+    {
+     "w": "los",
+     "t0": 3.5,
+     "t1": 3.607
+    },
+    {
+     "w": "meses",
+     "t0": 3.607,
+     "t1": 3.821
+    },
+    {
+     "w": "más",
+     "t0": 3.821,
+     "t1": 4.054
+    },
+    {
+     "w": "calurosos!",
+     "t0": 4.054,
+     "t1": 4.589
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S044/voz/s12.wav",
+   "dur": 4.98,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero la tradicion le gano al clima y el nombre lo cambiamos pan dulce"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "la",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "tradición",
+     "t0": 0.304,
+     "t1": 0.75
+    },
+    {
+     "w": "le",
+     "t0": 0.75,
+     "t1": 0.857
+    },
+    {
+     "w": "ganó",
+     "t0": 0.857,
+     "t1": 1.071
+    },
+    {
+     "w": "al",
+     "t0": 1.071,
+     "t1": 1.196
+    },
+    {
+     "w": "clima.",
+     "t0": 1.196,
+     "t1": 1.589
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.589,
+     "t1": 2.321
+    },
+    {
+     "w": "el",
+     "t0": 2.321,
+     "t1": 2.429
+    },
+    {
+     "w": "nombre?",
+     "t0": 2.429,
+     "t1": 2.714
+    },
+    {
+     "w": "Lo",
+     "t0": 2.714,
+     "t1": 3.268
+    },
+    {
+     "w": "cambiamos:",
+     "t0": 3.268,
+     "t1": 3.821
+    },
+    {
+     "w": "pan",
+     "t0": 4.268,
+     "t1": 4.536
+    },
+    {
+     "w": "dulce.",
+     "t0": 4.536,
+     "t1": 4.893
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S044/voz/s13.wav",
+   "dur": 4.62,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.839,
+    "tomas": 1,
+    "oido": "mandaselo al que jura que el pan dulce es argentino y vos con los infrutas"
+   },
+   "palabras": [
+    {
+     "w": "Mandáselo",
+     "t0": 0,
+     "t1": 0.482
+    },
+    {
+     "w": "al",
+     "t0": 0.482,
+     "t1": 0.661
+    },
+    {
+     "w": "que",
+     "t0": 0.661,
+     "t1": 0.75
+    },
+    {
+     "w": "jura",
+     "t0": 0.75,
+     "t1": 1.054
+    },
+    {
+     "w": "que",
+     "t0": 1.054,
+     "t1": 1.179
+    },
+    {
+     "w": "el",
+     "t0": 1.179,
+     "t1": 1.286
+    },
+    {
+     "w": "pan",
+     "t0": 1.286,
+     "t1": 1.429
+    },
+    {
+     "w": "dulce",
+     "t0": 1.429,
+     "t1": 1.875
+    },
+    {
+     "w": "es",
+     "t0": 1.875,
+     "t1": 2.0
+    },
+    {
+     "w": "argentino.",
+     "t0": 2.0,
+     "t1": 2.536
+    },
+    {
+     "w": "¿Y",
+     "t0": 3.125,
+     "t1": 3.232
+    },
+    {
+     "w": "vos,",
+     "t0": 3.232,
+     "t1": 3.375
+    },
+    {
+     "w": "con",
+     "t0": 3.821,
+     "t1": 3.946
+    },
+    {
+     "w": "o",
+     "t0": 3.946,
+     "t1": 4.143
+    },
+    {
+     "w": "sin",
+     "t0": 4.143,
+     "t1": 4.339
+    },
+    {
+     "w": "frutas?",
+     "t0": 4.339,
+     "t1": 4.536
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s05",
+  "s06",
+  "s09",
+  "s13"
+ ],
+ "finished": "2026-12-18T11:06:09+0000",
+ "seconds": 18
 }

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S044",
+  "fecha": "2026-12-18T08:11:24-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S044_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S044_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.168,
+   "bordes": 0.072,
+   "alto_letra_168px": 17.8
+  },
+  "diseno": {
+   "composicion": "heroe",
+   "paleta": "argentina",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El pan dulce argentino nació en Milán'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Pasaporte *italiano*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'pan dulce' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "heroe (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'pan'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('heroe', 'argentina', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.168 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.072 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 17.8 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

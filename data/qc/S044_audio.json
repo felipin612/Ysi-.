@@ -1,0 +1,132 @@
+{
+ "pieza": "S044",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.295,
+  "BAK": 3.952,
+  "OVRL": 3.02,
+  "tramos": 6
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.392,
+   "BAK": 4.078,
+   "OVRL": 3.155,
+   "tramos": 6,
+   "soplido_reduccion_db": 2.8
+  },
+  "limite_30dB": {
+   "SIG": 3.391,
+   "BAK": 4.074,
+   "OVRL": 3.151,
+   "tramos": 6,
+   "soplido_reduccion_db": 2.8
+  },
+  "doble_pasada": {
+   "SIG": 3.4,
+   "BAK": 4.094,
+   "OVRL": 3.167,
+   "tramos": 6,
+   "soplido_reduccion_db": 3.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.378,
+   "BAK": 4.09,
+   "OVRL": 3.148,
+   "tramos": 6,
+   "soplido_reduccion_db": 3.8
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.385,
+   "BAK": 4.096,
+   "OVRL": 3.156,
+   "tramos": 6,
+   "soplido_reduccion_db": 4.1
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.385,
+   "BAK": 4.096,
+   "OVRL": 3.155,
+   "tramos": 6,
+   "soplido_reduccion_db": 4.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.381,
+  "BAK": 4.095,
+  "OVRL": 3.152,
+  "tramos": 6
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.4,
+  "despues": -4.6,
+  "reduccion_db": 4.2,
+  "cuadros": 203
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.12,
+   "300-1000Hz": 43.53,
+   "1000-3000Hz": 34.32,
+   "3000-6000Hz": 19.63,
+   "6000-10000Hz": 8.84,
+   "10000-16000Hz": 2.21
+  },
+  "despues": {
+   "80-300Hz": 38.78,
+   "300-1000Hz": 43.08,
+   "1000-3000Hz": 33.83,
+   "3000-6000Hz": 19.11,
+   "6000-10000Hz": 7.63,
+   "10000-16000Hz": -2.37
+  },
+  "cambio_db": {
+   "80-300Hz": -0.34,
+   "300-1000Hz": -0.45,
+   "1000-3000Hz": -0.49,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -1.21,
+   "10000-16000Hz": -4.58
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -25.8,
+  "correlacion_con_espectro_de_voz": 0.962
+ },
+ "whisper": {
+  "palabras_antes": 171,
+  "palabras_despues": 169,
+  "diferencia": 0.0353,
+  "antes": "El pan dulce de tu mesa no nació acá, nació en Milán. ¿Y cómo terminó en tu noche buena con un calor de locos? A ver, cuenta la leyenda que en la Corte de Milán, a fines del 1400, un ayudante llamado Tony quemó el postre del banquete, pánico total, lo salvó con un pan improvisado. El pan de Tony, lindo cuento, pero no hay pruebas. Lo primero seguro, un colegio de Pavia en 1590, resulta que anotaro",
+  "despues": "El pan dulce de tu mesa no nació acá, nació en Milán. ¿Y cómo terminó en tu noche buena con un calor de locos? A ver, cuenta la leyenda que en la Corte de Milán, a fines del 1400, un ayudante llamado Tony quemó el postre del banquete, pánico total, lo salvó con un pan improvisado. El pan de Tony, lindo cuento, pero no hay pruebas. Lo primero seguro, un colegio de pavía en 1590, resulta que anotaro"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.9,
+  "final_lufs": -14.9,
+  "final_tp": -1.9
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 59.2,
+  "duracion_despues": 59.2,
+  "cuadros_antes": 1775,
+  "cuadros_despues": 1775,
+  "aac_kbps_antes": 103,
+  "aac_kbps_despues": 158,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
