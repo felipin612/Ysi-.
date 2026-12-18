@@ -1,0 +1,86 @@
+{
+ "id": "S045",
+ "formato": "9:16",
+ "out_dir": "media/S045/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tu pierna no está dormida. Está desconectada.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Te pasó? Te parás después de un rato y la pierna no responde.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "Todo empieza cuando te sentás encima de la pierna... ¿o la cruzaste un rato largo?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "Y ahí, por dentro, la presión aplasta los nervios: son como cables que llevan mensajes.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Con el cable apretado, los mensajes al cerebro se cortan. ¡Y la pierna queda muda!",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "Mucha gente cree que es solo la sangre. ¡Pero el protagonista son los nervios!",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "¿El nombre médico? Parestesia. ¡Suena a hechizo de mago!",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "Y cuando te levantás, viene lo peor: ¡las hormigas!",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Los nervios se despiertan... ¡y disparan señales todas juntas!",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Es como un grupo de chat que explota de mensajes a las tres de la mañana.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "¿La buena noticia? En un par de minutos, se te pasa solo.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Pero ojo: si te pasa seguido, sin motivo y no se va en minutos, andá al médico.",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Mandáselo al que se paró del sillón y casi se cae. ¿A vos te pasó?",
+   "voz": "narrador",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

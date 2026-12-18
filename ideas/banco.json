@@ -1367,12 +1367,14 @@
    "serie": "datos",
    "puntajes": null,
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-12",
    "creada_por": "tendencias",
    "nota": "t005: estacional (18–23/12), complementa I039 (vitel toné) sin repetir la misma semana. Tema sugerido: ningún dato verificado todavía (origen del panettone, llegada con la inmigración italiana); verificar con fuentes históricas antes de producir.",
-   "piezas": null
+   "piezas": [
+    "S044"
+   ]
   },
   {
    "id": "I064",
@@ -1717,11 +1719,79 @@
     "serie": 8
    },
    "puntaje_total": 70.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-16",
    "creada_por": "director/tendencias (t007)",
    "nota": "t007: cuerpo cotidiano. Parestesia por presión sobre el nervio; verificar con MedlinePlus/NHS. Ningún dato verificado todavía.",
+   "piezas": [
+    "S045"
+   ]
+  },
+  {
+   "id": "I079",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué te duele la cabeza al tomar algo muy frío? (el 'brain freeze')",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 71.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-18",
+   "creada_por": "director/tendencias (t008)",
+   "nota": "t008: cuerpo cotidiano y verano. Verificar mecanismo con fuente médica. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I080",
+   "categoria": "H",
+   "titulo_provisional": "¿Por qué en Argentina se brinda con sidra en las fiestas?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 7,
+    "original": 7,
+    "narrativa": 6,
+    "facilidad": 7,
+    "competencia": 7,
+    "serie": 7
+   },
+   "puntaje_total": 69.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-18",
+   "creada_por": "director/tendencias (t008)",
+   "nota": "t008: estacional 24-31/12. Historia por verificar con fuentes. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I081",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué los fuegos artificiales tienen colores? (sales metálicas)",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-18",
+   "creada_por": "director/tendencias (t008)",
+   "nota": "t008: estacional 24/12-01/01. Química de cada color por verificar con fuente científica. Ningún dato verificado todavía.",
    "piezas": []
   }
  ],

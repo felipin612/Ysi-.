@@ -1,0 +1,53 @@
+{
+ "id": "S044",
+ "fecha": "2026-12-18T07:58:56-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [],
+ "medidas": {
+  "escenas_con_voz": 13,
+  "frases": 26,
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 3,
+  "preguntas_exclamaciones": 10,
+  "conectores": 3,
+  "palabras_por_frase": [
+   9,
+   3,
+   11,
+   16,
+   9,
+   2,
+   10,
+   2,
+   4,
+   3,
+   10,
+   10,
+   3,
+   7,
+   8,
+   10,
+   3,
+   13,
+   7,
+   2,
+   5,
+   7,
+   3,
+   4,
+   10,
+   6
+  ],
+  "tramos_planos": 0
+ },
+ "guia": "research/r016_guiones_dinamicos.md"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "S044",
+ "idea": "I063",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "titulo": "El pan dulce no es argentino: nació en Milán",
+ "descripcion": "El pan dulce de las fiestas tiene su antecedente en el panettone de Milán. La leyenda más contada lo ubica a fines del siglo XV en la corte de Ludovico Sforza: un ayudante de cocina, Toni, habría quemado el postre de un banquete y lo reemplazó con un pan improvisado, el 'pan de Toni'. Es una historia linda, pero no hay pruebas. Lo primero documentado con seguridad es del 23 de diciembre de 1599: las cuentas del Collegio Borromeo de Pavía anotan manteca, pasas y especias para 13 panes para los estudiantes. La forma alta llegó en 1919 con Angelo Motta, que dejaba levar la masa tres veces durante casi 20 horas. A la Argentina lo trajeron los inmigrantes italianos hace unos 150 años, conservaron la tradición aunque acá las fiestas caen en los meses más calurosos, y lo llamamos pan dulce.\n\nFuentes:\n- iProfesional, Por qué los argentinos comen pan dulce en Navidad pese al calor. https://www.iprofesional.com/actualidad/471685-por-que-los-argentinos-comen-pan-dulce-en-navidad-pese-al-calor\n- Italia.it (sitio oficial de turismo de Italia), Historia del pandoro y del panettone. https://www.italia.it/es/italia/que-hacer/historia-del-pandoro-y-del-panettone\n- Wikipedia, Panettone (Collegio Borromeo 1599; Angelo Motta 1919). https://en.wikipedia.org/wiki/Panettone\n- Diario UNO, El día que inmigrantes italianos adaptaron una receta. https://www.diariouno.com.ar/el-dia-que-inmigrantes-italianos-adaptaron-una-receta-y-se-convirtio-una-tradicion-argentina-n1560258\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #pandulce #navidad #argentina #datoscuriosos",
+ "etiquetas": [
+  "pan dulce",
+  "panettone",
+  "Navidad",
+  "Milán",
+  "Argentina",
+  "inmigración italiana",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "El pan dulce de tu mesa nació en Milán. La leyenda de Toni, el registro de 1599 y cómo llegó a nuestra Navidad con calor. #pandulce #navidad #argentina #datoscuriosos",
+ "miniatura": {
+  "idea": "El pan dulce argentino nació en Milán",
+  "texto": "Pasaporte *italiano*",
+  "etiqueta": "pan dulce",
+  "composicion": "heroe",
+  "protagonista": "pan",
+  "paleta": "argentina",
+  "lado": "izquierda",
+  "fondo": "liso",
+  "referencias": [
+   "Notas y videos del nicho sobre el origen del panettone (National Geographic, Grupo Animal, Artículo 14, Memo; búsqueda 18/12) → lo que más se repite es el giro 'nació en el banquete del duque de Milán': se toma el lugar de origen como texto corto y el pan como protagonista enorme",
+   "Portadas de gastronomía navideña → el producto gigante con halo sobre color fuerte, sin personas: se toma el pan grande a la izquierda con el texto al otro lado, sin copiar diseño ni marcas"
+  ]
+ },
+ "gancho": {
+  "elegido": "El pan dulce de tu mesa no nació acá. Nació en Milán.",
+  "alternativas": [
+   "El pan dulce nació, según la leyenda, de un postre quemado.",
+   "Comemos un pan de invierno con treinta grados. ¿Por qué?"
+  ],
+  "tipo": "contradicción"
+ },
+ "guion_vivo": {
+  "tono": "amigo argentino que descubre que su clásico de Navidad es importado y no lo puede creer",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "la forma alta, como un hongo",
+   "Navidad en invierno allá, con calor acá"
+  ],
+  "chistes": [
+   "paciencia de abuela",
+   "pánico total"
+  ],
+  "giro": "lindo cuento pero no hay pruebas",
+  "remate": "mandáselo al que jura que el pan dulce es argentino",
+  "curva": "gancho (nació en Milán) → pregunta (¿cómo llegó con este calor?) → leyenda de Toni → giro (no hay pruebas) → registro de 1599 → escalada (Motta, 20 horas de levado) → inmigrantes → comparación invierno/verano → remate (mandáselo)"
+ },
+ "remate_alternativas": [
+  "Este 24 brindá sabiendo que tu pan dulce tiene pasaporte italiano.",
+  "¿Pan dulce o panettone? Ya sabés de dónde viene."
+ ],
+ "demo": false
+}

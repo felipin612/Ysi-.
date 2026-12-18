@@ -1,0 +1,172 @@
+{
+ "id": "S045",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I078",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "doodle",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-18",
+  "notas": "Fuentes abiertas el 18/12: BayCare ('Why Do My Hands and Feet Fall Asleep?'): 'The medical term for this is paresthesia'; 'some of those nerves can get compressed and those signals back to your brain are cut off temporarily'; 'It's not cutting off blood circulation, like many of us were told as kids'; ver a un médico si el hormigueo 'happens often, for no apparent reason, and lasts for more than just a few minutes'. IFLScience (06/02/2018): 'it has more to do with the nerves'; tras la presión los nervios están 'firing off and panicking'; también puede pasar si se corta el flujo de sangre. Cleveland Clinic (02/06/2023): 'Also known as paresthesia', 'usually harmless and temporary'; al moverte 'the nerve signals start firing off all at once'; 'it gradually goes away after a couple of minutes'; menciona también la sangre bloqueada por la presión. WSU Ask Dr. Universe (02/10/2020): el mensaje llega a la corteza somatosensorial del cerebro, donde te das cuenta del hormigueo. Las fuentes no coinciden en si la sangre cuenta: el guion dice que el protagonista son los nervios (3 de 4 fuentes) sin negar la sangre. Descartado: nervio peroneo (ninguna fuente lo nombra), velocidad de las señales y '7 billones de nervios' (fuente infantil sin respaldo)."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "texto": "Pierna *desconectada*",
+   "pose": "sorpresa",
+   "iconos": [
+    "rayo"
+   ],
+   "escenario": "laboratorio",
+   "fondo3d": "cerebro",
+   "narracion": "Tu pierna no está dormida. Está *desconectada*."
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "texto": "¿Por qué se *duerme*?",
+   "pose": "piensa",
+   "escenario": "interior",
+   "narracion": "¿Te pasó? Te parás después de un rato y la pierna no *responde*."
+  },
+  {
+   "id": "s03",
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "interior",
+   "forma": 2,
+   "narracion": "Todo empieza cuando te sentás *encima* de la pierna... ¿o la cruzaste un rato largo?"
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Nervios",
+    "*aplastados*"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "BayCare · IFLScience",
+   "narracion": "Y ahí, por dentro, la presión aplasta los *nervios*: son como cables que llevan mensajes."
+  },
+  {
+   "id": "s05",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "cerebro",
+    "cruz"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "BayCare",
+   "narracion": "Con el cable apretado, los mensajes al *cerebro* se cortan. ¡Y la pierna queda muda!"
+  },
+  {
+   "id": "s06",
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Lo que creías",
+    "puntos": [
+     "solo la sangre"
+    ],
+    "icono": "gota"
+   },
+   "b": {
+    "titulo": "El protagonista",
+    "puntos": [
+     "los nervios"
+    ],
+    "icono": "rayo"
+   },
+   "fuente": "BayCare · IFLScience · Cleveland Clinic",
+   "narracion": "Mucha gente cree que es solo la sangre. ¡Pero el protagonista son los *nervios*!"
+  },
+  {
+   "id": "s07",
+   "tipo": "texto",
+   "lineas": [
+    "Nombre médico:",
+    "*parestesia*"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "fuente": "Cleveland Clinic · BayCare",
+   "narracion": "¿El nombre médico? *Parestesia*. ¡Suena a hechizo de mago!"
+  },
+  {
+   "id": "s08",
+   "tipo": "escenario",
+   "pose": "corre",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Y cuando te levantás, viene lo peor: ¡las *hormigas*!"
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Señales",
+    "*todas juntas*"
+   ],
+   "personaje": false,
+   "escenario": "laboratorio",
+   "fuente": "Cleveland Clinic · IFLScience",
+   "narracion": "Los nervios se despiertan... ¡y disparan señales *todas juntas*!"
+  },
+  {
+   "id": "s10",
+   "tipo": "personaje",
+   "pose": "sostiene",
+   "objeto": "telefono",
+   "escenario": "interior",
+   "forma": 3,
+   "narracion": "Es como un grupo de chat que explota de mensajes a las tres de la *mañana*."
+  },
+  {
+   "id": "s11",
+   "tipo": "texto",
+   "lineas": [
+    "Se pasa en",
+    "un par de *minutos*"
+   ],
+   "pose": "feliz",
+   "escenario": "interior",
+   "fuente": "Cleveland Clinic",
+   "narracion": "¿La buena noticia? En un par de *minutos*, se te pasa solo."
+  },
+  {
+   "id": "s12",
+   "tipo": "texto",
+   "lineas": [
+    "¿Seguido y sin motivo?",
+    "*Al médico*"
+   ],
+   "pose": "señala",
+   "iconos": [
+    "corazon"
+   ],
+   "escenario": "interior",
+   "fuente": "BayCare · Cleveland Clinic",
+   "narracion": "Pero ojo: si te pasa seguido, sin motivo y no se va en minutos, andá al *médico*."
+  },
+  {
+   "id": "s13",
+   "tipo": "cierre",
+   "texto": "¿Te *pasó*?",
+   "narracion": "Mandáselo al que se paró del sillón y casi se *cae*. ¿A vos te pasó?"
+  }
+ ]
+}

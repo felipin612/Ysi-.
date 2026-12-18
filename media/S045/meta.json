@@ -1,0 +1,69 @@
+{
+ "id": "S045",
+ "idea": "I078",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué se te duerme la pierna? No es lo que te dijeron",
+ "descripcion": "Cuando te sentás sobre una pierna o la cruzás mucho tiempo, la presión comprime los nervios, que son como cables que llevan mensajes entre el cuerpo y el cerebro, y esas señales se cortan por un rato. Muchas veces se dice que es solo falta de sangre, pero varias fuentes médicas señalan que lo principal son los nervios (la presión también puede afectar el flujo de sangre). El nombre médico es parestesia. Al liberar la presión, los nervios vuelven a disparar señales todas juntas y aparece el hormigueo, que suele irse en un par de minutos. Si te pasa seguido, sin motivo aparente y dura más que unos minutos, conviene consultar a un médico.\n\nFuentes:\n- BayCare, Why Do My Hands and Feet Fall Asleep? https://baycare.org/wellness-resources/healthy-living-tips/why-do-my-hands-and-feet-fall-asleep\n- Cleveland Clinic (02/06/2023), What That Pins-and-Needles Feeling Really Means. https://health.clevelandclinic.org/worry-pins-needles\n- IFLScience (06/02/2018), Why Do Our Limbs Sometimes 'Fall Asleep'? https://www.iflscience.com/health-and-medicine/why-do-our-limbs-sometimes-fall-asleep/\n- Washington State University, Ask Dr. Universe (02/10/2020). https://askdruniverse.wsu.edu/2020/10/02/why-do-we-get-pins-and-needles-when-we-dont-move-for-a-long-time/\n\nEste video es informativo y no reemplaza una consulta médica.\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #parestesia #ciencia #datoscuriosos",
+ "etiquetas": [
+  "pierna dormida",
+  "hormigueo",
+  "parestesia",
+  "nervios",
+  "cuerpo humano",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Tu pierna no está dormida: está desconectada. Qué pasa con tus nervios y de dónde salen las 'hormigas'. #cuerpohumano #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "Cuando se duerme la pierna, en realidad se desconectan los nervios",
+  "texto": "Pierna *desconectada*",
+  "etiqueta": "parestesia",
+  "composicion": "zoom",
+  "protagonista": "rayo",
+  "paleta": "cuerpo",
+  "lado": "derecha",
+  "fondo": "liso",
+  "referencias": [
+   "Notas del nicho sobre la pierna dormida (Billiken, Noticias RCN, El Tiempo, Maldita Ciencia; búsqueda 18/12) → la palabra que más se repite es 'hormigueo' y el ángulo 'qué pasa dentro de tu cuerpo': se toma la idea de 'por dentro' con una señal eléctrica enorme",
+   "Miniaturas de cuerpo humano del nicho → un solo símbolo gigante que se sale del cuadro sobre color fuerte: se toma la composición zoom con el rayo como nervio cortado, sin copiar diseño ni personajes"
+  ]
+ },
+ "gancho": {
+  "elegido": "Tu pierna no está dormida. Está desconectada.",
+  "alternativas": [
+   "Esas 'hormigas' en la pierna son tus nervios gritando.",
+   "Te dijeron que era la sangre. No es tan así."
+  ],
+  "tipo": "contradicción"
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que se ríe de la situación incómoda y explica lo que pasa por dentro",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "los nervios son como cables que llevan mensajes",
+   "un grupo de chat que explota de mensajes"
+  ],
+  "chistes": [
+   "suena a hechizo de mago",
+   "grupo de chat a las tres de la mañana"
+  ],
+  "giro": "mucha gente cree que es solo la sangre pero el protagonista son los nervios",
+  "remate": "mandáselo al que se paró del sillón y casi se cae",
+  "curva": "gancho (desconectada) → pregunta (¿por qué?) → presión → nervios aplastados → cerebro sin mensajes → giro (no es solo la sangre) → nombre (parestesia) → escalada (las hormigas) → comparación (chat) → cuándo ir al médico → remate"
+ },
+ "remate_alternativas": [
+  "La próxima vez que se te duerma, ya sabés: es un cable apretado.",
+  "¿Hormigas en la pierna? Son tus nervios volviendo."
+ ],
+ "demo": false
+}

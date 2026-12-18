@@ -1,0 +1,60 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-18",
+ "frases": {
+  "s01": {
+   "text": "Tu pierna no está dormida. Está desconectada.",
+   "generation_id": "Gfch3NxYdWunfESX5R3b"
+  },
+  "s02": {
+   "text": "¿Te pasó? Te parás después de un rato y la pierna no responde.",
+   "generation_id": "Yeq7gd4lVQkqmGztOVyQ"
+  },
+  "s03": {
+   "text": "Todo empieza cuando te sentás encima de la pierna... ¿o la cruzaste un rato largo?",
+   "generation_id": "2K8zIwUtQx0WQpdQmgDk"
+  },
+  "s04": {
+   "text": "Y ahí, por dentro, la presión aplasta los nervios: son como cables que llevan mensajes.",
+   "generation_id": "My2t4JcZklWGnnEO8cNL"
+  },
+  "s05": {
+   "text": "Con el cable apretado, los mensajes al cerebro se cortan. ¡Y la pierna queda muda!",
+   "generation_id": "s2kubQXtvXP16oT60SlY"
+  },
+  "s06": {
+   "text": "Mucha gente cree que es solo la sangre. ¡Pero el protagonista son los nervios!",
+   "generation_id": "S9SAJGno1yBfQrjlAAYI"
+  },
+  "s07": {
+   "text": "¿El nombre médico? Parestesia. ¡Suena a hechizo de mago!",
+   "generation_id": "yo4tw1Uq3hQzMYmDzYhM"
+  },
+  "s08": {
+   "text": "Y cuando te levantás, viene lo peor: ¡las hormigas!",
+   "generation_id": "CgbOqenA5o4sAokn2rwr"
+  },
+  "s09": {
+   "text": "Los nervios se despiertan... ¡y disparan señales todas juntas!",
+   "generation_id": "gbc0QeavapwYuBVHQaaV"
+  },
+  "s10": {
+   "text": "Es como un grupo de chat que explota de mensajes a las tres de la mañana.",
+   "generation_id": "UjtSbCjHPJHfdpjP3HLn"
+  },
+  "s11": {
+   "text": "¿La buena noticia? En un par de minutos, se te pasa solo.",
+   "generation_id": "DjLzIwuMYcjDDXZKWjKE"
+  },
+  "s12": {
+   "text": "Pero ojo: si te pasa seguido, sin motivo y no se va en minutos, andá al médico.",
+   "generation_id": "naGjtmyIMCa9wyX84hCu"
+  },
+  "s13": {
+   "text": "Mandáselo al que se paró del sillón y casi se cae. ¿A vos te pasó?",
+   "generation_id": "rgOKtvWwdSNLXtPulXsC"
+  }
+ }
+}

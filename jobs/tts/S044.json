@@ -1,0 +1,86 @@
+{
+ "id": "S044",
+ "formato": "9:16",
+ "out_dir": "media/S044/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El pan dulce de tu mesa no nació acá. Nació en Milán.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s02",
+   "text": "¿Y cómo terminó en tu Nochebuena, con un calor de locos?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s03",
+   "text": "A ver: cuenta la leyenda que en la corte de Milán, a fines del mil cuatrocientos...",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s04",
+   "text": "...un ayudante llamado Toni quemó el postre del banquete. ¡Pánico total!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s05",
+   "text": "Lo salvó con un pan improvisado: el pan de Toni. Lindo cuento... pero no hay pruebas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s06",
+   "text": "¿Lo primero seguro? Un colegio de Pavía, en mil quinientos noventa y nueve.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s07",
+   "text": "Resulta que anotaron manteca, pasas y especias para trece panes. ¡Para los estudiantes!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s08",
+   "text": "¿Y la forma alta, como un hongo? Llegó en mil novecientos diecinueve, con Angelo Motta.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s09",
+   "text": "Dejaba levar la masa tres veces, durante casi veinte horas. ¡Paciencia de abuela!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s10",
+   "text": "Y ahí aparecen los inmigrantes italianos: lo trajeron hace unos ciento cincuenta años.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s11",
+   "text": "Allá la Navidad cae en pleno invierno. ¿Y acá? ¡En los meses más calurosos!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s12",
+   "text": "Pero la tradición le ganó al clima. ¿Y el nombre? Lo cambiamos: pan dulce.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  },
+  {
+   "name": "s13",
+   "text": "Mandáselo al que jura que el pan dulce es argentino. ¿Y vos, con o sin frutas?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.6
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,188 @@
+{
+ "id": "S044",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "acento": "argentino",
+ "idea": "I063",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-18",
+  "notas": "Fuentes abiertas el 18/12: iProfesional ('Por qué los argentinos comen pan dulce en Navidad pese al calor'): 'El principal antecedente del pan dulce argentino es el panettone'; la leyenda se ubica 'a fines del siglo XV, durante el gobierno de Ludovico Sforza' con un ayudante de cocina, y 'no existen pruebas históricas concluyentes de esta historia'; la tradición 'llegó con los inmigrantes italianos hace 150 años'; en Europa las fiestas 'coinciden con el invierno', en la Argentina 'durante los meses más calurosos del año'; los inmigrantes 'conservaron muchas de sus recetas y tradiciones'. italia.it (Historia del pandoro y del panettone): leyenda de Toni en la corte de Ludovico il Moro, 'Toni habría quemado el dulce', 'una historia romántica, pero no necesariamente cierta'. Wikipedia (Panettone, copia 14/12/2026): 'the oldest and most certain attestation' = gastos del Collegio Borromeo de Pavía del 23/12/1599: manteca, pasas y especias para 13 panes para los estudiantes; en 1919 Angelo Motta empezó a producirlo y le dio la forma alta 'by letting the dough rise three times over almost 20 hours'; en Argentina se llama pan dulce. Diario UNO: 'Muchos creen que es un invento argentino... pero sí se adaptó al país'. Descartado: fechas de 1470/1549 (solo Memo, sin respaldo), diccionario de 1606 y collar de papel de Motta (sin fuente), confitería de 1875 (las fuentes no dicen con certeza qué vendía), cifras de consumo argentino (no hay fuente)."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "texto": "Nació en *Milán*",
+   "etiqueta": "pan dulce",
+   "pose": "sorpresa",
+   "objeto_grande": "pan",
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "El pan dulce de tu mesa no nació acá. Nació en *Milán*."
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "texto": "¿Cómo *llegó*?",
+   "pose": "piensa",
+   "iconos": [
+    "regalo"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Y cómo terminó en tu Nochebuena, con un calor de *locos*?"
+  },
+  {
+   "id": "s03",
+   "tipo": "escenario",
+   "tema": "archivo",
+   "pose": "camina",
+   "stickers": [
+    {
+     "n": "castillo",
+     "en": "corte"
+    }
+   ],
+   "escenario": "antiguo",
+   "fuente": "italia.it · iProfesional",
+   "narracion": "A ver: cuenta la *leyenda* que en la corte de Milán, a fines del mil cuatrocientos..."
+  },
+  {
+   "id": "s04",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "fuego"
+   ],
+   "escenario": "interior",
+   "forma": 1,
+   "narracion": "...un ayudante llamado Toni quemó el postre del banquete. ¡Pánico *total*!"
+  },
+  {
+   "id": "s05",
+   "tipo": "texto",
+   "lineas": [
+    "El pan de *Toni*",
+    "¿verdad o cuento?"
+   ],
+   "pose": "explica",
+   "escenario": "interior",
+   "fuente": "italia.it · iProfesional",
+   "narracion": "Lo salvó con un pan improvisado: el pan de Toni. Lindo cuento... pero no hay *pruebas*."
+  },
+  {
+   "id": "s06",
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "23 de diciembre",
+    "de *1599*"
+   ],
+   "pose": "señala",
+   "escenario": "antiguo",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "en": "registro"
+    }
+   ],
+   "fuente": "Wikipedia (Collegio Borromeo, Pavía)",
+   "narracion": "¿Lo primero seguro? Un colegio de Pavía, en mil quinientos noventa y *nueve*."
+  },
+  {
+   "id": "s07",
+   "tipo": "numero",
+   "valor": 13,
+   "sufijo": " panes",
+   "etiqueta": "con manteca, pasas y especias",
+   "fuente": "Wikipedia (Collegio Borromeo, 1599)",
+   "iconos": [
+    "pan"
+   ],
+   "narracion": "Resulta que anotaron manteca, pasas y especias para *trece* panes. ¡Para los estudiantes!"
+  },
+  {
+   "id": "s08",
+   "tipo": "personaje",
+   "pose": "explica",
+   "stickers": [
+    {
+     "n": "reloj_arena",
+     "en": "forma"
+    }
+   ],
+   "escenario": "ciudad",
+   "fuente": "Wikipedia (Panettone; Angelo Motta)",
+   "narracion": "¿Y la forma alta, como un hongo? Llegó en mil novecientos diecinueve, con Angelo *Motta*."
+  },
+  {
+   "id": "s09",
+   "tipo": "numero",
+   "valor": 20,
+   "prefijo": "casi ",
+   "sufijo": " horas",
+   "etiqueta": "de levado, en tres tandas",
+   "fuente": "Wikipedia (Panettone)",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "Dejaba levar la masa tres veces, durante casi *veinte* horas. ¡Paciencia de abuela!"
+  },
+  {
+   "id": "s10",
+   "tipo": "escenario",
+   "tema": "archivo",
+   "pose": "camina",
+   "stickers": [
+    {
+     "n": "barco",
+     "en": "inmigrantes"
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "iProfesional",
+   "narracion": "Y ahí aparecen los *inmigrantes* italianos: lo trajeron hace unos ciento cincuenta años."
+  },
+  {
+   "id": "s11",
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Europa",
+    "puntos": [
+     "Navidad en invierno"
+    ],
+    "icono": "hielo"
+   },
+   "b": {
+    "titulo": "Argentina",
+    "puntos": [
+     "Navidad con calor"
+    ],
+    "icono": "sol"
+   },
+   "fuente": "iProfesional",
+   "narracion": "Allá la Navidad cae en pleno invierno. ¿Y acá? ¡En los meses más *calurosos*!"
+  },
+  {
+   "id": "s12",
+   "tipo": "personaje",
+   "pose": "feliz",
+   "objeto": "pan",
+   "escenario": "interior",
+   "fuente": "iProfesional · Wikipedia",
+   "narracion": "Pero la tradición le ganó al clima. ¿Y el nombre? Lo cambiamos: *pan dulce*."
+  },
+  {
+   "id": "s13",
+   "tipo": "cierre",
+   "texto": "¿Con o sin *frutas*?",
+   "narracion": "Mandáselo al que jura que el pan dulce es *argentino*. ¿Y vos, con o sin frutas?"
+  }
+ ]
+}

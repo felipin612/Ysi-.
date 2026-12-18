@@ -1,0 +1,9 @@
+{
+ "id": "P032",
+ "piezas": ["S044", "S045"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-18T08:20:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 24/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, guion dinámico (GUION OK) y miniatura con referencias (MINIATURA OK): S044 el pan dulce nació en Milán (I063, cat. H, stickman + archivo, voz Martin, 24/12 12:30; iProfesional, italia.it, Wikipedia, Diario UNO), S045 ¿por qué se te duerme la pierna? (I078, cat. A, noche + rayosx, voz Marcos, 24/12 19:30; BayCare, Cleveland Clinic, IFLScience, WSU). Voces con el conector de ElevenLabs (26 frases, 929 créditos según el conector, voice_settings 16/12) bajadas con voz_conector.yml. No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas)."
+}

@@ -1,51 +1,51 @@
 {
- "actualizado": "2026-12-17T20:00:31-03:00",
+ "actualizado": "2026-12-18T08:02:07-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 17/12 enviado 20:00 ART",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-17T20:00:31-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 18/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-18T07:52:57-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "en_espera",
-   "tarea": "Nueva orden 16/12: guion dinámico y divertido (research/r016); ver mi tarea en workers.json",
-   "progreso": 0,
-   "ultima_actividad": "2026-12-16T22:34:26-03:00",
+   "estado": "completado",
+   "tarea": "t008 (18/12): etiqueta de IA en Instagram obligatoria; datos argentinos rinden más en TikTok/IG (hipótesis); 3 ideas nuevas",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-18T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "tarea": "I063 (S044) e I078 (S045) para el 24/12; banco con 41 ideas libres",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:06:19-03:00",
+   "ultima_actividad": "2026-12-18T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "tarea": "S044 pan dulce y S045 pierna dormida: GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:06:19-03:00",
+   "ultima_actividad": "2026-12-18T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "tarea": "S044 y S045 verificados (iProfesional, italia.it, Wikipedia; BayCare, Cleveland Clinic, IFLScience, WSU)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:06:19-03:00",
+   "ultima_actividad": "2026-12-18T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "17/12: S042 (mito 10 % cerebro) y S043 (43,3 °C en 1957) para el 23/12",
+   "tarea": "S044 stickman+archivo, S045 noche+rayosx; miniaturas heroe/argentina y zoom/cuerpo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T08:06:19-03:00",
+   "ultima_actividad": "2026-12-18T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
