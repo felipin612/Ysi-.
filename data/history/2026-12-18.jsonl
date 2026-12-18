@@ -38,3 +38,7 @@
 {"t": "2026-12-18T08:27:48-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S045", "50"]}
 {"t": "2026-12-18T08:27:58-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S045: GATE PASS"]}
 {"t": "2026-12-18T08:30:01-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 18/12: t008; S041 en IG/TikTok (22/12); P032/P033 listos (S044 pan dulce, S045 pierna dormida, 24/12; gancho de S045 corregido); S042–S045 esperan cupo de Buffer; ElevenLabs 5.500/124.532 del mes", "100"]}
+{"t": "2026-12-18T15:15:06-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 18/12 15:15: workflows de Producción OK (P032/P033 listos), sin fallos", "100"]}
+{"t": "2026-12-18T15:15:07-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S031 publicado (QXVNS_EGHO0); L008 programado hoy 18:00; S042 YouTube en backlog", "100"]}
+{"t": "2026-12-18T15:15:07-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S031 y S032 publicados; S042 programado 23/12 12:30; S043–S045 esperan cupo (10/10)", "100"]}
+{"t": "2026-12-18T15:15:07-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S031 y S032 publicados; S042 programado 23/12 13:00; S043–S045 esperan cupo (10/10)", "100"]}

@@ -20,6 +20,9 @@ M0118 · conocimiento · publicacion [HIPÓTESIS] · YouTube: 1 subida cada 24 h
 M0125 · conocimiento · publicacion · Instagram no recomienda IA realista sin etiqueta (desde 02/12)
    Contenido realista con IA (incluido audio) sin etiqueta deja de recomendarse a no seguidores; reincidir puede quitar la recomendación de toda la cuenta. Mantener isAiGenerated: true en todos los Reels.
    fuente: ciclo Producción 18/12 (t008; Cut.Pro, Stack Influence, Kontentino) · registrada 2026-12-18T08:03
+M0129 · conocimiento · publicacion [HIPÓTESIS] · YouTube vía Buffer: isAiGenerated quedó false en S031
+   S031 (publicado 17/12) figura en Buffer con youtube.isAiGenerated=false aunque el manual pide true. Al crear posts de YouTube, verificar con get_post que quede en true.
+   fuente: ciclo Vigilancia 18/12 15:15 · registrada 2026-12-18T15:15
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)
