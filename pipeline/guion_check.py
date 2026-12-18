@@ -8,6 +8,10 @@ Uso:
   python pipeline/guion_check.py storyboard media/<ID>/storyboard.json [media/<ID>/meta.json]
       Revisa la narración y meta.guion_vivo ANTES de subir el pedido. Escribe data/qc/<ID>_guion.json.
       Imprime GUION OK o GUION FALLA (sale 1). Los AVISOS no frenan, pero se cuentan en el informe.
+
+Desde el 18/12 (correo de Felipe del 18/12 00:55 ART, research/r017_estrategia_viral.md) también controla los
+6 principios: HOOK evaluado y optimizado (meta.gancho.evaluacion/mejora, en la 1.ª frase y corta),
+RETENCIÓN e INTERRUPCIÓN DE EXPECTATIVA (meta.retencion), LOOP (meta.loop) y COMPARTIBILIDAD (meta.compartible).
 """
 import json, pathlib, re, sys, unicodedata, datetime
 
@@ -120,6 +124,122 @@ def revisar(sb, meta):
     return fallas, avisos, medidas
 
 
+# ---- Estrategia viral (r017, correo de Felipe 18/12/2026 00:55 ART) ----
+CRITERIOS_GANCHO = ["frena", "curiosidad", "sorpresa", "necesidad"]  # 1–5 cada uno; la 5.ª pregunta es `mejora`
+MIN_CANDIDATOS = 4           # elegido + 3 alternativas como mínimo
+MIN_PUNTAJE_GANCHO = 16      # de 20
+GANCHOS_PREDECIBLES = ["sabias que", "alguna vez te preguntaste", "te has preguntado", "hoy te cuento",
+                       "te voy a contar", "dato curioso", "aqui va un dato", "seguro no sabias"]
+TIPOS_COMPARTIBLE = ["dato_sorprendente", "debate", "emocion", "util", "dificil_de_creer", "identificacion"]
+
+
+def revisar_estrategia(sb, meta):
+    fallas, avisos, medidas = [], [], {}
+    esc = [e for e in sb.get("escenas", []) if e.get("narracion")]
+    if not esc:
+        return ["sin narración"], avisos, medidas
+    t_all = norm(" ".join(e["narracion"] for e in esc))
+
+    def aparece(s, texto=t_all, minimo=2):
+        pal = [p for p in re.findall(r"[a-z0-9ñ]+", norm(s)) if len(p) > 3]
+        return not pal or sum(p in texto for p in pal) >= min(minimo, len(pal))
+
+    # 1) HOOK
+    g = meta.get("gancho") if isinstance(meta.get("gancho"), dict) else {}
+    elegido = g.get("elegido", "")
+    cands = [elegido] + [a for a in g.get("alternativas", []) if a]
+    medidas["gancho_candidatos"] = len([c for c in cands if c])
+    if len([c for c in cands if c]) < MIN_CANDIDATOS:
+        fallas.append(f"HOOK: solo {len([c for c in cands if c])} ganchos candidatos (mínimo {MIN_CANDIDATOS}: elegido + 3)")
+    ev = g.get("evaluacion") or []
+    if not ev:
+        fallas.append("HOOK: falta meta.gancho.evaluacion (puntaje 1–5 en frena/curiosidad/sorpresa/necesidad por candidato)")
+    else:
+        tot = {}
+        for e in ev:
+            try:
+                tot[e.get("texto", "")] = sum(int(e.get(c, 0)) for c in CRITERIOS_GANCHO)
+            except (TypeError, ValueError):
+                fallas.append("HOOK: puntaje no numérico en la evaluación")
+        if len(ev) < len([c for c in cands if c]):
+            fallas.append("HOOK: hay candidatos sin evaluar")
+        if elegido not in tot:
+            fallas.append("HOOK: el gancho elegido no está en la evaluación")
+        else:
+            medidas["gancho_puntaje"] = tot[elegido]
+            if tot[elegido] < max(tot.values()):
+                fallas.append("HOOK: se eligió un gancho que no es el de mayor puntaje")
+            if tot[elegido] < MIN_PUNTAJE_GANCHO:
+                fallas.append(f"HOOK: el mejor gancho saca {tot[elegido]}/20 (mínimo {MIN_PUNTAJE_GANCHO}); buscar uno más fuerte")
+    if not g.get("mejora"):
+        fallas.append("HOOK: falta meta.gancho.mejora (5.ª pregunta: cómo se hizo todavía más impactante)")
+    primera = frases(esc[0]["narracion"])[0] if frases(esc[0]["narracion"]) else ""
+    np = len(primera.replace("*", "").split())
+    medidas["gancho_palabras_1a_frase"] = np
+    if elegido and not aparece(elegido, norm(esc[0]["narracion"])):
+        fallas.append("HOOK: el gancho elegido no es lo primero que se dice (1.ª escena)")
+    if np > 14:
+        fallas.append(f"HOOK: la 1.ª frase tiene {np} palabras (máx. 14; el gancho va en los primeros 1–2 s)")
+    elif np > 10:
+        avisos.append(f"HOOK: 1.ª frase de {np} palabras; ideal ≤ 10 para que entre en 1–2 s")
+    pred = [p for p in GANCHOS_PREDECIBLES if norm(primera).startswith(("¿" + p, p)) or p in norm(primera)[:40]]
+    if pred:
+        fallas.append(f"HOOK: arranque predecible/genérico {pred}")
+    if "*" not in esc[0]["narracion"]:
+        avisos.append("HOOK: la 1.ª escena no marca palabra *clave* (subtítulo y golpe de zoom refuerzan el gancho)")
+
+    # 2) RETENCIÓN y 3) INTERRUPCIÓN DE EXPECTATIVA
+    r = meta.get("retencion") if isinstance(meta.get("retencion"), dict) else None
+    if not r:
+        fallas.append("RETENCIÓN: falta meta.retencion (estructura, preguntas_abiertas, revelaciones, dato_mas_fuerte_escena, interrupcion)")
+    else:
+        for k in ("estructura", "interrupcion"):
+            if not r.get(k):
+                fallas.append(f"RETENCIÓN: meta.retencion.{k} vacío")
+        pa, rv = r.get("preguntas_abiertas") or [], r.get("revelaciones") or []
+        if len(pa) < 2:
+            fallas.append(f"RETENCIÓN: {len(pa)} preguntas abiertas (mínimo 2)")
+        if len(rv) < 2:
+            fallas.append(f"RETENCIÓN: {len(rv)} revelaciones progresivas (mínimo 2)")
+        for s_ in pa + rv:
+            if not aparece(s_):
+                fallas.append(f"RETENCIÓN: declarado y no está en la narración: '{s_[:50]}'")
+        try:
+            dme = int(r.get("dato_mas_fuerte_escena"))
+            medidas["dato_mas_fuerte_pos"] = round(dme / len(sb.get("escenas", [])), 2)
+            if dme < len(sb.get("escenas", [])) * 0.5:
+                fallas.append("INTERRUPCIÓN: el dato más fuerte se revela antes de la mitad (va después)")
+        except (TypeError, ValueError):
+            fallas.append("INTERRUPCIÓN: falta meta.retencion.dato_mas_fuerte_escena (número de escena, 1 = primera)")
+
+    # 4) LOOP
+    lp = meta.get("loop") if isinstance(meta.get("loop"), dict) else None
+    if lp is None:
+        fallas.append("LOOP: falta meta.loop ({aplica, como} o {aplica: false, motivo})")
+    elif lp.get("aplica"):
+        ini = set(p for p in re.findall(r"[a-z0-9ñ]+", norm(esc[0]["narracion"])) if len(p) > 3)
+        fin = set(p for p in re.findall(r"[a-z0-9ñ]+", norm(esc[-1]["narracion"])) if len(p) > 3)
+        medidas["loop_palabras_compartidas"] = sorted(ini & fin)
+        if not lp.get("como"):
+            fallas.append("LOOP: meta.loop.como vacío")
+        if not (ini & fin):
+            fallas.append("LOOP: declarado pero la última frase no retoma nada del principio")
+    elif not lp.get("motivo"):
+        fallas.append("LOOP: si no aplica, decir por qué en meta.loop.motivo")
+
+    # 5) COMPARTIBILIDAD
+    c = meta.get("compartible") if isinstance(meta.get("compartible"), dict) else None
+    if not c:
+        fallas.append("COMPARTIBLE: falta meta.compartible (tipo, motivo, a_quien)")
+    else:
+        if c.get("tipo") not in TIPOS_COMPARTIBLE:
+            fallas.append(f"COMPARTIBLE: tipo debe ser uno de {TIPOS_COMPARTIBLE}")
+        for k in ("motivo", "a_quien"):
+            if not c.get(k):
+                fallas.append(f"COMPARTIBLE: meta.compartible.{k} vacío")
+    return fallas, avisos, medidas
+
+
 def main(argv):
     if len(argv) < 2 or argv[0] != "storyboard":
         print(__doc__)
@@ -130,8 +250,12 @@ def main(argv):
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
     pid = meta.get("id") or sb.get("id") or sb_path.parent.name
     fallas, avisos, medidas = revisar(sb, meta)
+    f2, a2, m2 = revisar_estrategia(sb, meta)
+    fallas += f2
+    avisos += a2
+    medidas["estrategia"] = m2
     inf = {"id": pid, "fecha": NOW(), "ok": not fallas, "fallas": fallas, "avisos": avisos, "medidas": medidas,
-           "guia": "research/r016_guiones_dinamicos.md"}
+           "guia": ["research/r016_guiones_dinamicos.md", "research/r017_estrategia_viral.md"]}
     out = ROOT / "data" / "qc" / f"{pid}_guion.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(inf, ensure_ascii=False, indent=1))

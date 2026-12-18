@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-18T08:02
-116 entradas vigentes de 123 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-18T08:06
+119 entradas vigentes de 126 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -23,6 +23,7 @@
 - M0059 [preferencia, hipótesis] Swish suave solo en barridos (a confirmar) (2026-12-12)
 
 ## estadisticas
+- M0125 [regla] Memoria de aprendizaje: aprendizaje.py en el ciclo 19:30 (2026-12-18)
 - M0102 [correccion] Asunto exacto del informe diario (2026-12-15)
 - M0123 [correccion] Envío de correo por Gmail: HTML inline (2026-12-17)
 - M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
@@ -31,8 +32,10 @@
 - M0015 [regla] Un Short sin largo relacionado no remite al canal (2026-12-10)
 - M0058 [regla] Marcar 1-2 *palabras clave* por escena en la narración (2026-12-12)
 - M0116 [regla] Guiones dinámicos y divertidos (r016) (2026-12-16)
+- M0124 [regla] Estrategia viral de 6 principios (r017): hook optimizado primero (2026-12-18)
 - M0014 [preferencia] Shorts = serie de datos curiosos (2026-12-10)
 - M0016 [preferencia] Gancho al máximo (2026-12-10)
+- M0126 [preferencia, hipótesis] TikTok: ganchos de contradicción retienen menos (dato débil) (2026-12-18)
 
 ## jarvis
 - M0009 [regla] Honestidad en el informe (2026-12-10)

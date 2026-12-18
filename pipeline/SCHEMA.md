@@ -37,6 +37,23 @@ Guía completa con ejemplos y antes/después: `research/r016_guiones_dinamicos.m
 - **Control:** `python pipeline/guion_check.py storyboard media/<ID>/storyboard.json media/<ID>/meta.json` → `GUION OK` antes de subir el pedido (informe `data/qc/<ID>_guion.json`). Si falla, se reescribe; nunca se "rellena" `guion_vivo` con algo que no está en la narración (el control lo detecta).
 - **Control de calidad:** `meta.control_calidad` suma la 7.ª pregunta: "¿Dan ganas de verlo hasta el final y de mandárselo a alguien?".
 
+## Estrategia viral: 6 principios (orden de Felipe, correo 18/12/2026 00:55 ART; guía: research/r017_estrategia_viral.md)
+"El hook es lo más importante de todo el video": NINGÚN guion está terminado sin gancho optimizado. Campos nuevos en meta (los controla `guion_check.py`):
+```json
+"gancho": {"elegido": "…", "alternativas": ["…", "…", "…"], "tipo": "pregunta|contradicción|dato inesperado|situación difícil de creer|cifra|promesa con giro|afirmación sorprendente",
+           "evaluacion": [{"texto": "<cada candidato, incluido el elegido>", "frena": 1-5, "curiosidad": 1-5, "sorpresa": 1-5, "necesidad": 1-5}],
+           "mejora": "qué se cambió para hacerlo todavía más impactante"},
+"retencion": {"estructura": "respuesta parcial + pregunta nueva | mito → verdad | …", "preguntas_abiertas": ["textual", "textual"],
+              "revelaciones": ["textual", "textual"], "dato_mas_fuerte_escena": 9, "interrupcion": "dónde se rompe lo previsible"},
+"loop": {"aplica": true, "como": "la última frase vuelve a …"}  /  {"aplica": false, "motivo": "…"},
+"compartible": {"tipo": "dato_sorprendente|debate|emocion|util|dificil_de_creer|identificacion", "motivo": "…", "a_quien": "…"}
+```
+- ≥ 4 candidatos de gancho de tipos distintos; el elegido = mayor puntaje y ≥ 16/20. Es la 1.ª frase dicha (≤ 14 palabras, ideal ≤ 10), con *clave*, sin "¿Sabías que…?" ni arranques genéricos.
+- Dato más fuerte en la 2.ª mitad; responder a medias y abrir otra pregunta; romper lo previsible al menos una vez.
+- Loop cuando el tema lo permite (no forzarlo); duración = la que pide el contenido, sin segundos de relleno.
+- Variar: no convertir los 6 principios en plantilla; al menos 1 de cada 4 Shorts prueba un gancho o estructura poco usado.
+- Medición: `python pipeline/aprendizaje.py` (ciclo 19:30) → `data/aprendizaje/<fecha>.md`; conclusiones solo con ≥ 5 piezas por grupo.
+
 ## Edición dinámica (orden de Felipe, 12/12/2026 20:56 ART: "ritmo x1000 más rápido", retención al máximo)
 Objetivo: un cambio visual cada 2–3 s, textos que siguen la voz, SFX sincronizados y un gancho visual fuerte en los primeros 3 s, sin saturar. Investigación y fuentes: `research/r012_edicion_dinamica.md`.
 - **Cómo funciona (automático en `produce.py`):** después de las ilustraciones, `pipeline/ritmo.py` lee los tiempos reales de cada palabra (`palabras`) y escribe `acentos` en cada escena: `impacto` (cuadro 0 del gancho), `golpe` (palabra clave) y `encuadre` (si pasan más de 2,4 s en Shorts o 3 s en largos sin cambio). También fija el cuadro de aparición de cada sticker (`a`). `render/src/Video.jsx` usa esos acentos para la cámara y `pipeline/capa_sfx.py` para el sonido: imagen y sonido caen en el mismo cuadro.
