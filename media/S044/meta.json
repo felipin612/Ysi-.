@@ -119,5 +119,14 @@
   "tipo": "debate",
   "motivo": "desarma la idea de que el pan dulce es argentino y pregunta 'con o sin frutas', debate clásico de las fiestas",
   "a_quien": "familia y amigos el 24/12"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: pan gigante con halo y 'PASAPORTE ITALIANO' enorme, etiqueta 'pan dulce'; legible en la vista de celular (P032).",
+  "voz": "Sí: tomas del conector con Martin (acento argentino), verificadas con Whisper (score 0,84–1,0); audio limpio aceptado.",
+  "visual_narracion": "Sí: corte de Milán en archivo, tarjeta 'El pan de Toni ¿verdad o cuento?', fecha 1599 con pergamino, 13 panes, casi 20 horas, barco de inmigrantes, Europa vs. Argentina.",
+  "recursos": "Sí: 13 escenas con 3D de ciudad en el gancho, números animados, comparación y stickers por palabra.",
+  "ritmo": "Sí: escenas de 3–6 s, 59 s en total; sin escenas largas (GATE PASS de ritmo).",
+  "profesional": "Sí: hoja de control sin textos cortados ni superpuestos.",
+  "ganas_de_compartir": "Sí: desarma 'el pan dulce es argentino' el 24/12 y cierra con el debate 'con o sin frutas'."
  }
 }
