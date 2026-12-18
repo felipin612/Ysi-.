@@ -2,6 +2,26 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0132 · correccion · youtube · L007 con error de límite diario en Buffer
+   Buffer muestra L007 (21/12 20:00) como scheduled con el error de límite diario todavía en el post. Revisar antes de la producción del 19/12.
+   fuente: Buffer get_post 18/12 19:40 ART · registrada 2026-12-18T19:29
+
+M0131 · error · estadisticas · L001 y L002 fuera de Windsor
+   qué: Windsor no devuelve L001 ni L002 en la consulta por video
+   falló: Consulta youtube por video 02/12-17/12: solo 4 largos (L003 a L006); L001 y L002 ausentes
+   causa: No verificada (conector o ventana). El informe del 17/12 les asignaba cifras que no se pueden confirmar
+   solución: Se anota en el informe como sin datos; se reconsulta en el próximo ciclo
+   la próxima: No reusar cifras de un informe anterior si la consulta de hoy no las trae
+   fuente: ciclo estadísticas 18/12 19:30 · registrada 2026-12-18T19:29
+
+M0130 · error · estadisticas · Snapshot sin claves de aprendizaje
+   qué: Snapshot de estadísticas sin cruce con las técnicas
+   falló: aprendizaje.py cruzó 0 publicaciones con el snapshot del 18/12 (primera versión)
+   causa: El script lee claves youtube.por_video (tipo 'short') y tiktok_organic.publicaciones (video_id); el snapshot tenía otras claves
+   solución: Se agregaron esas claves al snapshot con los mismos datos; Instagram queda fuera del cruce por no tener hora de publicación
+   la próxima: Antes de correr aprendizaje.py, revisar que el snapshot tenga por_video y publicaciones con video_id
+   fuente: ciclo estadísticas 18/12 19:30 · registrada 2026-12-18T19:29
+
 M0127 · error · produccion · Texto de gancho largo se corta en 9:16
    qué: Gancho de S045 'Pierna *desconectada*'
    falló: En la hoja de control salía 'PIERNA DESCONECTAD' (cortado en el borde derecho) aunque pasó GATE PASS

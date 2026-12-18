@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-18T15:15:07-03:00",
+ "actualizado": "2026-12-18T19:29:31-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 18/12: t008; S041 en IG/TikTok (22/12); P032/P033 listos (S044 pan dulce, S045 pierna dormida, 24/12; gancho de S045 corregido); S042–S045 esperan cupo de Buffer; ElevenLabs 5.500/124.532 del mes",
+   "tarea": "Informe diario 18/12 generado; correo a las 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:30:01-03:00",
+   "ultima_actividad": "2026-12-18T19:29:31-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadisticas e informe diario 17/12 enviado 20:00 ART",
+   "tarea": "Estadísticas 18/12: Windsor YT/TikTok/IG, aprendizaje (33 publicaciones), informe y correo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-17T20:00:31-03:00",
+   "ultima_actividad": "2026-12-18T19:29:31-03:00",
    "errores": [],
    "pendientes": []
   },

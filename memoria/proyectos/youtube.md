@@ -11,6 +11,9 @@ M0013 · regla · youtube · Duración de los largos
 M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema
    Instagram y TikTok tienen cortos de datos (delfines 08-09/12, tiburón 11-12/12) con 'Video completo en YouTube' sin largo publicado del mismo tema. Se detectó en la revisión de estadísticas del 12/12. Corrección: revisar la leyenda antes de programar cada corto (R15).
    fuente: estadísticas 12/12 19:20 ART · registrada 2026-12-12T19:27
+M0132 · correccion · youtube · L007 con error de límite diario en Buffer
+   Buffer muestra L007 (21/12 20:00) como scheduled con el error de límite diario todavía en el post. Revisar antes de la producción del 19/12.
+   fuente: Buffer get_post 18/12 19:40 ART · registrada 2026-12-18T19:29
 
 ## conocimiento
 M0046 · conocimiento · youtube · Buffer: máximo 2 posts de YouTube programados por día

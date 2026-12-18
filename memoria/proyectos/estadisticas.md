@@ -69,6 +69,20 @@ M0112 · error · estadisticas · Exit 143: el comando superó el timeout de 2 m
    solución: Usar esperas de 100 s o menos, o timeout explícito
    la próxima: Con Bash, esperas ≤ 100 s; las tareas de Windsor igual llegan por notificación
    fuente: ciclo estadísticas 16/12 19:27 ART · registrada 2026-12-16T19:31
+M0130 · error · estadisticas · Snapshot sin claves de aprendizaje
+   qué: Snapshot de estadísticas sin cruce con las técnicas
+   falló: aprendizaje.py cruzó 0 publicaciones con el snapshot del 18/12 (primera versión)
+   causa: El script lee claves youtube.por_video (tipo 'short') y tiktok_organic.publicaciones (video_id); el snapshot tenía otras claves
+   solución: Se agregaron esas claves al snapshot con los mismos datos; Instagram queda fuera del cruce por no tener hora de publicación
+   la próxima: Antes de correr aprendizaje.py, revisar que el snapshot tenga por_video y publicaciones con video_id
+   fuente: ciclo estadísticas 18/12 19:30 · registrada 2026-12-18T19:29
+M0131 · error · estadisticas · L001 y L002 fuera de Windsor
+   qué: Windsor no devuelve L001 ni L002 en la consulta por video
+   falló: Consulta youtube por video 02/12-17/12: solo 4 largos (L003 a L006); L001 y L002 ausentes
+   causa: No verificada (conector o ventana). El informe del 17/12 les asignaba cifras que no se pueden confirmar
+   solución: Se anota en el informe como sin datos; se reconsulta en el próximo ciclo
+   la próxima: No reusar cifras de un informe anterior si la consulta de hoy no las trae
+   fuente: ciclo estadísticas 18/12 19:30 · registrada 2026-12-18T19:29
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
@@ -80,4 +94,7 @@ M0093 · metodo · estadisticas · Windsor: 6 consultas en paralelo con get_data
 M0111 · metodo · estadisticas · Windsor: 6 consultas en segundo plano, leer notificaciones
    get_data con 6 pulls en un solo bloque (youtube canal y por video, tiktok_organic diario y por video, instagram diario y por media): todas volvieron en 1-3 min como task-notification. Los resultados llegan inline en la notificación, no en archivo.
    fuente: ciclo estadísticas 16/12 19:25 ART · registrada 2026-12-16T19:31
+M0133 · metodo · estadisticas · Umbral de aprendizaje por tema
+   Con 5 contra 5 publicaciones el aprendizaje ya saca conclusiones preliminares, pero siguen siendo pistas para la estrategia (regla de mejora continua: 5 publicaciones o 14 días). No cambiar estrategia con esa muestra.
+   fuente: CLAUDE.md mejora continua; ciclo estadísticas 18/12 · registrada 2026-12-18T19:29
 
