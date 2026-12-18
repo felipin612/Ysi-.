@@ -686,6 +686,13 @@
    "audio": "media/S045/voz/s07.wav",
    "pausa": 0.22,
    "dur": 3.27,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "Parestesia"
+    }
+   ],
    "stickers": [
     {
      "n": "pildora",
@@ -693,14 +700,7 @@
      "a": 10
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 40,
-     "tipo": "golpe",
-     "w": "Parestesia"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "id": "s08",
@@ -1048,6 +1048,13 @@
    "audio": "media/S045/voz/s11.wav",
    "pausa": 0.22,
    "dur": 2.75,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "minutos"
+    }
+   ],
    "stickers": [
     {
      "n": "reloj",
@@ -1055,14 +1062,7 @@
      "a": 37
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 40,
-     "tipo": "golpe",
-     "w": "minutos"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "id": "s12",

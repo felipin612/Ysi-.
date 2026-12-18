@@ -67,5 +67,74 @@
     "detalle": "alto de letra a 168 px ≈ 13.3 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S045",
+  "fecha": "2026-12-18T08:27:47-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S045_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S045_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.205,
+   "bordes": 0.061,
+   "alto_letra_168px": 13.3
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "cuerpo",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Cuando se duerme la pierna, en realidad se desconectan los nervios'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Pierna *desconectada*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'parestesia' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['pierna']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'rayo'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'cuerpo', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.205 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.061 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 13.3 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

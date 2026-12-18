@@ -1,9 +1,26 @@
 {
  "id": "P033",
- "piezas": ["S045"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S045"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-18T08:40:00-03:00",
  "creado_por": "director",
- "nota": "Corrección visual de S045 tras revisar la hoja de control de P032 (GATE PASS): el texto del gancho 'PIERNA DESCONECTADA' se cortaba en el borde derecho ('DESCONECTAD'). Pasa a 'Pierna *apagada*' (más corto; la voz sigue diciendo 'desconectada'). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P032: es una versión corregida antes de programar."
+ "nota": "Corrección visual de S045 tras revisar la hoja de control de P032 (GATE PASS): el texto del gancho 'PIERNA DESCONECTADA' se cortaba en el borde derecho ('DESCONECTAD'). Pasa a 'Pierna *apagada*' (más corto; la voz sigue diciendo 'desconectada'). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P032: es una versión corregida antes de programar.",
+ "inicio": "2026-12-18T08:21:32-03:00",
+ "resultados": {
+  "S045": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S045.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S045_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S045/S045.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S045/S045_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S045/S045_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S045/S045_mini_movil.jpg",
+   "duracion": 46.34,
+   "formato": "9:16",
+   "segundos": 447
+  }
+ },
+ "fin": "2026-12-18T08:28:59-03:00"
 }

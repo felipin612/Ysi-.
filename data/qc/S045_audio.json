@@ -52,15 +52,15 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.497,
-  "BAK": 4.189,
-  "OVRL": 3.309,
+  "SIG": 3.49,
+  "BAK": 4.187,
+  "OVRL": 3.302,
   "tramos": 5
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
   "antes": -2.2,
-  "despues": -11.4,
-  "reduccion_db": 9.2,
+  "despues": -11.5,
+  "reduccion_db": 9.3,
   "cuadros": 111
  },
  "voz_por_banda_dbfs": {
@@ -75,30 +75,30 @@
   "despues": {
    "80-300Hz": 38.86,
    "300-1000Hz": 41.61,
-   "1000-3000Hz": 34.54,
+   "1000-3000Hz": 34.55,
    "3000-6000Hz": 28.73,
-   "6000-10000Hz": 19.13,
-   "10000-16000Hz": 5.06
+   "6000-10000Hz": 19.14,
+   "10000-16000Hz": 5.07
   },
   "cambio_db": {
    "80-300Hz": -0.45,
    "300-1000Hz": -0.5,
-   "1000-3000Hz": -0.58,
+   "1000-3000Hz": -0.57,
    "3000-6000Hz": -0.57,
-   "6000-10000Hz": -0.64,
-   "10000-16000Hz": -2.35
+   "6000-10000Hz": -0.63,
+   "10000-16000Hz": -2.34
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.3,
+  "nivel_relativo_a_voz_db": -23.4,
   "correlacion_con_espectro_de_voz": 0.98
  },
  "whisper": {
   "palabras_antes": 167,
-  "palabras_despues": 168,
-  "diferencia": 0.0209,
-  "antes": "Tu pierna no está dormida, está desconectada. ¿Te pasó? ¿Te parás después de un rato y la pierna no responde? Todo empieza cuando te sentás encima de la pierna o la cruzaste un rato largo y ahí, por dentro, la presión aplasta los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan y la pierna queda muda. Mucha gente cree que es solo la sangre, per",
-  "despues": "Tu pierna no está dormida, está desconectada. ¿Te pasó? Te parás después de un rato y la pierna no responde. Todo empieza cuando te sentás encima de la pierna o la cruzaste un rato largo. Y ahí, por dentro, la presión aplasta a los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan y la pierna queda muda. Mucha gente cree que es solo la sangre, p"
+  "palabras_despues": 167,
+  "diferencia": 0.006,
+  "antes": "Tu pierna no está dormida, está desconectada. ¿Te pasó? Te parás después de un rato y la pierna no responde. Todo empieza cuando te sentás encima de la pierna o la cruzaste un rato largo. Y ahí, por dentro, la presión aplasta los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan y la pierna queda muda. Mucha gente cree que es solo la sangre, per",
+  "despues": "Tu pierna no está dormida, está desconectada. ¿Te pasó? Te parás después de un rato y la pierna no responde. Todo empieza cuando te sentás encima de la pierna, o la cruzaste un rato largo, y ahí, por dentro, la presión aplasta a los nervios. Son como cables que llevan mensajes. Con el cable apretado, los mensajes al cerebro se cortan, y la pierna queda muda. Mucha gente cree que es solo la sangre,"
  },
  "sonoridad": {
   "original_lufs": -14.9,

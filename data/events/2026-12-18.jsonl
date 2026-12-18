@@ -2,3 +2,4 @@
 {"t": "2026-12-18T08:02:33-03:00", "nivel": "info", "origen": "publicacion", "mensaje": "S041 programado en Buffer: IG 22/12 19:30 y TikTok 22/12 21:00", "solucion": "S042/S043 esperan cupo (IG/TikTok 10/10)"}
 {"t": "2026-12-18T08:16:48-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P032 listo: S044, S045", "solucion": ""}
 {"t": "2026-12-18T08:18:48-03:00", "nivel": "aviso", "origen": "calidad", "mensaje": "Hoja de control P032: el gancho de S045 ('PIERNA DESCONECTADA') salía cortado en el borde", "solucion": "Texto del gancho cambiado a 'Pierna apagada'; P033 re-renderiza S045 con la misma voz (0 créditos)"}
+{"t": "2026-12-18T08:28:59-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P033 listo: S045", "solucion": ""}
