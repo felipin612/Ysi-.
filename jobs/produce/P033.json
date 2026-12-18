@@ -1,0 +1,9 @@
+{
+ "id": "P033",
+ "piezas": ["S045"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-18T08:40:00-03:00",
+ "creado_por": "director",
+ "nota": "Corrección visual de S045 tras revisar la hoja de control de P032 (GATE PASS): el texto del gancho 'PIERNA DESCONECTADA' se cortaba en el borde derecho ('DESCONECTAD'). Pasa a 'Pierna *apagada*' (más corto; la voz sigue diciendo 'desconectada'). Misma voz del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P032: es una versión corregida antes de programar."
+}

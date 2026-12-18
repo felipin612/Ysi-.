@@ -47,6 +47,9 @@ M0120 · correccion · productora · Récord de calor de Buenos Aires: 43,3 °C 
 M0104 · conocimiento · productora · Shorts rinden ~70x más que los largos en YouTube
    Al 13/12: 22 Shorts = 19.263 vistas (mediana 1.043, retención 48,7 %); 5 largos = 63 vistas (mediana 4, retención 29,5 %). Respalda la prioridad a los Shorts del 13/12.
    fuente: ciclo Producción 16/12 (t007) · registrada 2026-12-16T08:01
+M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más en TikTok e Instagram
+   Al 17/12: en TikTok (23 piezas, mediana 375) las 3 más vistas son H (Vucetich 732, birome 631, yerba 581); en IG Vucetich 1.263 vs mediana 127. Solo 3 piezas H: hipótesis; no cambia el reparto H ≈ 1/5.
+   fuente: ciclo Producción 18/12 (t008) · registrada 2026-12-18T08:03
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal

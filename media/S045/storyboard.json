@@ -18,7 +18,7 @@
   {
    "id": "s01",
    "tipo": "gancho",
-   "texto": "Pierna *desconectada*",
+   "texto": "Pierna *apagada*",
    "pose": "sorpresa",
    "iconos": [
     "rayo"

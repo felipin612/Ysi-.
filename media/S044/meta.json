@@ -34,9 +34,41 @@
   "elegido": "El pan dulce de tu mesa no nació acá. Nació en Milán.",
   "alternativas": [
    "El pan dulce nació, según la leyenda, de un postre quemado.",
-   "Comemos un pan de invierno con treinta grados. ¿Por qué?"
+   "Comemos un pan de invierno con treinta grados. ¿Por qué?",
+   "Tu pan dulce tiene pasaporte italiano."
   ],
-  "tipo": "contradicción"
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "El pan dulce de tu mesa no nació acá. Nació en Milán.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "El pan dulce nació, según la leyenda, de un postre quemado.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Comemos un pan de invierno con treinta grados. ¿Por qué?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu pan dulce tiene pasaporte italiano.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Se pasó de 'el pan dulce viene del panettone' a una contradicción en segunda persona ('de tu mesa no nació acá') con la ciudad como golpe final. Evaluación hecha el 18/12 después de producir (la orden llegó con el pedido ya en Actions)."
  },
  "guion_vivo": {
   "tono": "amigo argentino que descubre que su clásico de Navidad es importado y no lo puede creer",
@@ -65,5 +97,27 @@
   "Este 24 brindá sabiendo que tu pan dulce tiene pasaporte italiano.",
   "¿Pan dulce o panettone? Ya sabés de dónde viene."
  ],
- "demo": false
+ "demo": false,
+ "retencion": {
+  "estructura": "respuesta parcial (Milán) + pregunta nueva (¿cómo llegó con este calor?) → leyenda → mito vs. verdad",
+  "preguntas_abiertas": [
+   "¿Y cómo terminó en tu Nochebuena, con un calor de locos?",
+   "¿Y la forma alta, como un hongo?"
+  ],
+  "revelaciones": [
+   "Lindo cuento... pero no hay pruebas.",
+   "Lo trajeron los inmigrantes italianos hace unos ciento cincuenta años."
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s05: la leyenda que se venía contando como verdad se cae ('no hay pruebas')"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "Cierra con pregunta al espectador (con o sin frutas); forzar la vuelta a Milán sonaría repetido."
+ },
+ "compartible": {
+  "tipo": "debate",
+  "motivo": "desarma la idea de que el pan dulce es argentino y pregunta 'con o sin frutas', debate clásico de las fiestas",
+  "a_quien": "familia y amigos el 24/12"
+ }
 }

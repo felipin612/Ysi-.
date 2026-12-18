@@ -2,11 +2,6 @@
 
 # Memoria · estadisticas
 
-## regla
-M0125 · regla · estadisticas · Memoria de aprendizaje: aprendizaje.py en el ciclo 19:30
-   Tras el snapshot de Windsor correr python pipeline/aprendizaje.py (técnica x métrica por plataforma, data/aprendizaje/<fecha>.md); conclusiones solo con >=5 por grupo, se registran como preferencia en guiones y se resumen en el informe. Línea de base y objetivos en research/r017.
-   fuente: correo 18/12 00:55 · registrada 2026-12-18T08:06
-
 ## preferencia
 M0030 · preferencia · estadisticas · Conclusiones con datos suficientes
    No cambiar estrategia por un solo video: >= 5 publicaciones comparables o >= 14 días; cambios en research/ con datos.

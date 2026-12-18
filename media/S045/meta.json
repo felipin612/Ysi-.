@@ -34,9 +34,41 @@
   "elegido": "Tu pierna no está dormida. Está desconectada.",
   "alternativas": [
    "Esas 'hormigas' en la pierna son tus nervios gritando.",
-   "Te dijeron que era la sangre. No es tan así."
+   "Te dijeron que era la sangre. No es tan así.",
+   "Tus piernas tienen cables... y vos los aplastás."
   ],
-  "tipo": "contradicción"
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "Tu pierna no está dormida. Está desconectada.",
+    "frena": 5,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Esas 'hormigas' en la pierna son tus nervios gritando.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Te dijeron que era la sangre. No es tan así.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tus piernas tienen cables... y vos los aplastás.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Contradicción corta de 7 palabras con la palabra clave al final ('desconectada'). Evaluación hecha el 18/12 después de producir (la orden llegó con el pedido ya en Actions)."
  },
  "guion_vivo": {
   "tono": "amigo curioso que se ríe de la situación incómoda y explica lo que pasa por dentro",
@@ -65,5 +97,27 @@
   "La próxima vez que se te duerma, ya sabés: es un cable apretado.",
   "¿Hormigas en la pierna? Son tus nervios volviendo."
  ],
- "demo": false
+ "demo": false,
+ "retencion": {
+  "estructura": "mito → verdad con revelaciones progresivas (presión → nervios → cerebro → hormigas)",
+  "preguntas_abiertas": [
+   "¿Te pasó?",
+   "¿El nombre médico?"
+  ],
+  "revelaciones": [
+   "¡Pero el protagonista son los nervios!",
+   "¡y disparan señales todas juntas!"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s06: lo que todos creen (la sangre) se da vuelta"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "Cierra con pregunta de identificación; el gancho no encaja como continuación natural."
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "a todos les pasó y el cierre pide mandárselo al que casi se cae",
+  "a_quien": "amigos y familia"
+ }
 }

@@ -12,9 +12,6 @@ M0058 · regla · guiones · Marcar 1-2 *palabras clave* por escena en la narrac
 M0116 · regla · guiones · Guiones dinámicos y divertidos (r016)
    Todo guion nuevo: voz de amigo curioso que no puede creer lo que cuenta; >=5 de 7 herramientas (segunda persona, comparación visual, escalada, humor ligero, reacción, giro, remate); curva gancho-pregunta-comparación-giro-remate; meta.guion_vivo y guion_check.py -> GUION OK antes de subir el pedido; 7.ª pregunta de control de calidad: ¿dan ganas de verlo y compartirlo? Humor en el tono, nunca en los datos.
    fuente: correo 16/12 22:11 · registrada 2026-12-16T22:34
-M0124 · regla · guiones · Estrategia viral de 6 principios (r017): hook optimizado primero
-   Todo guion nuevo: >=4 ganchos de tipos distintos evaluados 1-5 (frena, curiosidad, sorpresa, necesidad) + mejora; elegido = mayor puntaje y >=16/20, 1.a frase <=14 palabras; meta.retencion (preguntas abiertas, revelaciones, dato fuerte en 2.a mitad, interrupción), meta.loop, meta.compartible; guion_check.py -> GUION OK. Sin plantilla: 1 de cada 4 Shorts prueba algo poco usado.
-   fuente: correo 18/12 00:55 · registrada 2026-12-18T08:06
 
 ## preferencia
 M0014 · preferencia · guiones · Shorts = serie de datos curiosos
@@ -23,9 +20,6 @@ M0014 · preferencia · guiones · Shorts = serie de datos curiosos
 M0016 · preferencia · guiones · Gancho al máximo
    Gancho de 5 s, 3 ganchos por pieza en meta.gancho, cero introducción, bucle abierto, interrupción de patrón cada 3–4 s en Shorts, re-gancho cada 60–90 s en largos, cierre en bucle.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
-M0126 · preferencia · guiones [HIPÓTESIS] · TikTok: ganchos de contradicción retienen menos (dato débil)
-   Snapshot 17/12: contradicción 2,9 % llega al final vs 8,3 % resto (n=5 vs 5, justo en el mínimo). Preferir pregunta/dato inesperado/promesa con giro y volver a medir; no prohibir.
-   fuente: aprendizaje 17/12 · registrada 2026-12-18T08:06
 
 ## conocimiento
 M0086 · conocimiento · guiones · Verificación: fuentes que se citan entre sí no cuentan doble
