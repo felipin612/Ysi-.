@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-18T08:27:58-03:00",
+ "actualizado": "2026-12-18T08:30:01-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 18/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-18T07:52:57-03:00",
+   "estado": "completado",
+   "tarea": "Producción 18/12: t008; S041 en IG/TikTok (22/12); P032/P033 listos (S044 pan dulce, S045 pierna dormida, 24/12; gancho de S045 corregido); S042–S045 esperan cupo de Buffer; ElevenLabs 5.500/124.532 del mes",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-18T08:30:01-03:00",
    "errores": [],
    "pendientes": []
   },

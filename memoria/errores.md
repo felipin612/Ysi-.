@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0127 · error · produccion · Texto de gancho largo se corta en 9:16
+   qué: Gancho de S045 'Pierna *desconectada*'
+   falló: En la hoja de control salía 'PIERNA DESCONECTAD' (cortado en el borde derecho) aunque pasó GATE PASS
+   causa: Palabra de 12 letras en el tamaño gigante del gancho no entra en el ancho 9:16
+   solución: Texto cambiado a 'Pierna *apagada*' y re-render P033 con la misma voz (0 créditos)
+   la próxima: En ganchos 9:16 evitar palabras de más de ~10 letras en el texto gigante; mirar siempre la hoja de control aunque haya GATE PASS
+   fuente: ciclo Producción 18/12 · registrada 2026-12-18T08:30
+
 M0123 · correccion · estadisticas · Envío de correo por Gmail: HTML inline
    
    fuente: ciclo informe 17/12 · registrada 2026-12-17T20:00

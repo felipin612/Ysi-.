@@ -31,6 +31,13 @@ M0122 · error · produccion · Ritmo: escena s08 de 8,6 s (máx. 6 s en Shorts)
    solución: Dividir en 2 escenas y generar 2 tomas nuevas con el conector
    la próxima: Antes de bajar las tomas, medir con ffprobe: toda toma de Short > 6,5 s se divide ANTES de subir el pedido (las de 6,1-6,6 s pasaron). Frases de Shorts ≤ 18 palabras.
    fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:15
+M0127 · error · produccion · Texto de gancho largo se corta en 9:16
+   qué: Gancho de S045 'Pierna *desconectada*'
+   falló: En la hoja de control salía 'PIERNA DESCONECTAD' (cortado en el borde derecho) aunque pasó GATE PASS
+   causa: Palabra de 12 letras en el tamaño gigante del gancho no entra en el ancho 9:16
+   solución: Texto cambiado a 'Pierna *apagada*' y re-render P033 con la misma voz (0 créditos)
+   la próxima: En ganchos 9:16 evitar palabras de más de ~10 letras en el texto gigante; mirar siempre la hoja de control aunque haya GATE PASS
+   fuente: ciclo Producción 18/12 · registrada 2026-12-18T08:30
 
 ## metodo
 M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)

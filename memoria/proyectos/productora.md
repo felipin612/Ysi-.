@@ -55,4 +55,7 @@ M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
    Al 14/12 había 9 posts de YouTube y 8 de IG/TikTok programados hasta el 18/12; P026 entra justo para el 18/12 y lo del 19/12 se programa cuando salgan los del 14-15/12. Contar programados por canal antes de agregar.
    fuente: ciclo Producción 14/12 · registrada 2026-12-14T08:00
+M0128 · metodo · productora · Orden 18/12 estrategia viral llegó con P032 en curso
+   S044/S045 se escribieron antes de leer la orden del 18/12 00:55 (r017; commit 11:06 UTC). No se rehicieron (la orden lo dice); se agregaron gancho.evaluacion/mejora, retencion, loop y compartible en su meta (GUION OK). Desde el 19/12 todo guion sigue r017 desde el principio.
+   fuente: ciclo Producción 18/12 · registrada 2026-12-18T08:30
 

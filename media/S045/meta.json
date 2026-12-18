@@ -119,5 +119,14 @@
   "tipo": "identificacion",
   "motivo": "a todos les pasó y el cierre pide mandárselo al que casi se cae",
   "a_quien": "amigos y familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: rayo gigante que se sale del cuadro (zoom) con 'PIERNA DESCONECTADA' y etiqueta 'parestesia'; legible en la vista de celular.",
+  "voz": "Sí: tomas del conector con Marcos, verificadas con Whisper; audio limpio aceptado.",
+  "visual_narracion": "Sí: nervios aplastados en rayos X, cerebro con cruz al cortarse los mensajes, comparación sangre vs. nervios, señales todas juntas, cartel 'al médico'.",
+  "recursos": "Sí: 13 escenas con 3D de cerebro en el gancho, 2 escenas rayosx, comparación y textos con fuente.",
+  "ritmo": "Sí: escenas de 2–5 s, 46 s en total.",
+  "profesional": "Sí, tras la corrección: en P032 el gancho 'PIERNA DESCONECTADA' salía cortado; P033 lo cambió a 'PIERNA APAGADA' y la hoja nueva no tiene textos cortados.",
+  "ganas_de_compartir": "Sí: situación que le pasó a todos y remate 'mandáselo al que se paró del sillón y casi se cae'."
  }
 }
