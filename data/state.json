@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-19T02:26:28-03:00",
+ "actualizado": "2026-12-19T08:02:18-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 18/12 generado; correo a las 20:00 ART",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-18T19:29:31-03:00",
+   "estado": "trabajando",
+   "tarea": "P034 (S046, S047) subido; esperando producción",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-19T08:02:18-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,33 +19,33 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I063 (S044) e I078 (S045) para el 24/12; banco con 41 ideas libres",
+   "tarea": "I081 (S046) e I079 (S047) para el 25/12; 3 ideas nuevas (I082–I084); banco con 42 ideas libres",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:02:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S044 pan dulce y S045 pierna dormida: GUION OK",
+   "tarea": "S046 fuegos artificiales y S047 cerebro congelado: GUION OK (r016 + r017)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:02:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S044 y S045 verificados (iProfesional, italia.it, Wikipedia; BayCare, Cleveland Clinic, IFLScience, WSU)",
+   "tarea": "S046 (The Conversation, PBS NOVA, Northeastern) y S047 (Cleveland Clinic, Johns Hopkins, Houston Methodist, ScienceDaily/EurekAlert) verificados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:02:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S044 stickman+archivo, S045 noche+rayosx; miniaturas heroe/argentina y zoom/cuerpo",
+   "tarea": "S046 neon+archivo/rayosx, S047 ocaso+rayosx; miniaturas flecha/espacio y personaje/cuerpo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:02:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:17-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,9 +67,9 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S045: aplicada",
+   "tarea": "S046–S047: 27 frases con el conector de ElevenLabs (886 créditos), voz_conector 27/27",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:27:39-03:00",
+   "ultima_actividad": "2026-12-19T08:02:17-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "L008 publicado (8HMc_wCXxco): miniatura y etiquetas puestas; orden 19/12 publicar sin permiso",
+   "tarea": "S034 en error por límite diario → reprogramado 22/12 19:30 (día libre, ≥22 h tras L007)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T02:26:28-03:00",
+   "ultima_actividad": "2026-12-19T08:02:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S031 y S032 publicados; S042 programado 23/12 13:00; S043–S045 esperan cupo (10/10)",
+   "tarea": "S034 salió 19/12 02:17; S043 (23/12 21:00) y S044 (24/12 13:00) programados; S045 espera cupo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T15:15:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S031 y S032 publicados; S042 programado 23/12 12:30; S043–S045 esperan cupo (10/10)",
+   "tarea": "S034 salió 19/12 02:17; S043 (23/12 19:30) y S044 (24/12 12:30) programados; S045 espera cupo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T15:15:07-03:00",
+   "ultima_actividad": "2026-12-19T08:02:18-03:00",
    "errores": [],
    "pendientes": []
   },

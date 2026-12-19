@@ -1,0 +1,9 @@
+{
+ "id": "P034",
+ "piezas": ["S046", "S047"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-19T08:30:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 25/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, guion dinámico y estrategia viral r017 desde el principio (GUION OK) y miniatura con referencias (MINIATURA OK): S046 ¿por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, voz Marcos, 25/12 12:30; The Conversation, PBS NOVA, Northeastern), S047 ¿por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, voz Marcos, 25/12 19:30; Cleveland Clinic, Johns Hopkins, Houston Methodist, ScienceDaily/EurekAlert 2012). Voces con el conector de ElevenLabs (27 frases, 886 créditos según el conector, voice_settings 16/12) bajadas con voz_conector.yml. No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas)."
+}

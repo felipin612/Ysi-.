@@ -1,0 +1,186 @@
+{
+ "id": "S047",
+ "formato": "9:16",
+ "tema": "ocaso",
+ "estilo_visual": "cine",
+ "escenario": "campo",
+ "categoria": "A",
+ "idea": "I079",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-19",
+  "notas": "Fuentes abiertas el 19/12: Cleveland Clinic (revisado 15/02/2021): 'The scientific term is sphenopalatine ganglioneuralgia'; frío repentino en boca o garganta; 'usually lasts only a few seconds to two minutes'; 'You don't need medical attention for a brain freeze'; remedios: tomar algo tibio o a temperatura ambiente, 'Press your tongue or thumb against the roof of your mouth'; más común en personas con migraña. Johns Hopkins Medicine (revisado por Wojtek Mydlarz, oct. 2026): frío en el techo de la boca; los vasos se contraen y después 'quickly open-up' (rebound dilation); la señal va por el nervio trigémino, cuya rama superior llega a la frente; 'referred pain'. Houston Methodist (Katie McCallum, 09/07/2020): vasos que se contraen y se relajan, aumento rápido del flujo y dolor referido en frente y sienes. ScienceDaily / EurekAlert (APS, 22-23/04/2012): Jorge Serrador (Harvard Medical School y VA New Jersey) con National University of Ireland Galway, Experimental Biology 2012: 13 adultos sanos, agua helada con pajita contra el paladar, Doppler transcraneal; la arteria cerebral anterior 'dilated rapidly' con el dolor y se contrajo al irse; Serrador: la vasodilatación 'might be moving warm blood inside tissue to make sure the brain stays warm' (hipótesis: el guion dice 'la sospecha'). Descartado: '40 % de la gente' (una sola fuente sin estudio citado) y la cifra exacta de duración en segundos más allá de 'segundos a dos minutos'."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Cerebro *congelado*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "hielo",
+    "cerebro"
+   ],
+   "escenario": "campo",
+   "fondo3d": "cerebro",
+   "narracion": "El helado no te congela el cerebro. Te engaña la *frente*.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *duele*?",
+   "pose": "triste",
+   "objeto": "hielo",
+   "escenario": "campo",
+   "narracion": "¿Te pasó? Un trago de algo helado y ¡pum!, *pinchazo* en la frente.",
+   "id": "s02"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "forma": 5,
+   "narracion": "Resulta que el frío toca el *paladar*: el techo de tu boca.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Se cierran…",
+    "¡y se *abren*!"
+   ],
+   "personaje": false,
+   "escenario": "laboratorio",
+   "fuente": "Johns Hopkins · Houston Methodist",
+   "narracion": "Y ahí los vasos se *cierran* con el frío… y de golpe se abren.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sostiene",
+   "objeto": "gota",
+   "escenario": "campo",
+   "forma": 0,
+   "narracion": "Como una manguera que apretás y soltás: ¡sale todo *junto*!",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Nervio",
+    "*trigémino*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "Johns Hopkins",
+   "narracion": "Ese aviso viaja por el nervio *trigémino*, que también llega a la frente.",
+   "id": "s06"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Dónde lo sentís",
+    "puntos": [
+     "la frente"
+    ],
+    "icono": "cerebro"
+   },
+   "b": {
+    "titulo": "Dónde empieza",
+    "puntos": [
+     "el paladar"
+    ],
+    "icono": "hielo"
+   },
+   "fuente": "Johns Hopkins · Houston Methodist",
+   "narracion": "Por eso te duele la frente… ¡aunque todo empieza en la *boca*!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Dolor",
+    "*referido*"
+   ],
+   "pose": "piensa",
+   "escenario": "interior",
+   "fuente": "Johns Hopkins · Houston Methodist",
+   "narracion": "Se llama dolor *referido*. Tu cerebro se equivoca de dirección.",
+   "id": "s08"
+  },
+  {
+   "tipo": "numero",
+   "valor": 13,
+   "sufijo": "",
+   "etiqueta": "voluntarios con agua helada y pajita (2012)",
+   "fuente": "Serrador et al., Experimental Biology 2012 (ScienceDaily)",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "Harvard"
+    }
+   ],
+   "narracion": "En dos mil doce, trece voluntarios tomaron agua *helada* para un estudio de Harvard.",
+   "id": "s09"
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Arteria que se *infla*",
+   "fondo3d": "cerebro",
+   "escenario": "laboratorio",
+   "fuente": "ScienceDaily · EurekAlert (APS, 2012)",
+   "narracion": "¡Y vieron una arteria del cerebro que se *inflaba* justo con el dolor!",
+   "id": "s10"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "termometro"
+   ],
+   "escenario": "interior",
+   "forma": 2,
+   "fuente": "ScienceDaily (Serrador, 2012)",
+   "narracion": "¿La sospecha? Mandar sangre *tibia* para que el cerebro no se enfríe.",
+   "id": "s11"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lengua al paladar",
+    "o algo *tibio*"
+   ],
+   "pose": "feliz",
+   "escenario": "campo",
+   "fuente": "Cleveland Clinic · Johns Hopkins",
+   "narracion": "¿El truco? Apretá la *lengua* contra el paladar, o tomá algo tibio.",
+   "id": "s12"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "No es peligroso:",
+    "se va en *segundos*"
+   ],
+   "pose": "explica",
+   "escenario": "campo",
+   "fuente": "Cleveland Clinic",
+   "narracion": "Tranqui: no es peligroso y se va en segundos, o un par de *minutos*.",
+   "id": "s13"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Te *pasa*?",
+   "narracion": "Mandáselo al que se come el helado a mordiscones. ¿Vos sos de *esos*?",
+   "id": "s14"
+  }
+ ]
+}

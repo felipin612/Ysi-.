@@ -1,0 +1,92 @@
+{
+ "id": "S047",
+ "formato": "9:16",
+ "out_dir": "media/S047/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El helado no te congela el cerebro. Te engaña la frente.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Resulta que el frío toca el paladar: el techo de tu boca.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Y ahí los vasos se cierran con el frío… y de golpe se abren.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Como una manguera que apretás y soltás: ¡sale todo junto!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Ese aviso viaja por el nervio trigémino, que también llega a la frente.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Por eso te duele la frente… ¡aunque todo empieza en la boca!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "Se llama dolor referido. Tu cerebro se equivoca de dirección.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "En dos mil doce, trece voluntarios tomaron agua helada para un estudio de Harvard.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "¡Y vieron una arteria del cerebro que se inflaba justo con el dolor!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "¿La sospecha? Mandar sangre tibia para que el cerebro no se enfríe.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "¿El truco? Apretá la lengua contra el paladar, o tomá algo tibio.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s13",
+   "text": "Tranqui: no es peligroso y se va en segundos, o un par de minutos.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s14",
+   "text": "Mandáselo al que se come el helado a mordiscones. ¿Vos sos de esos?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": false
+}

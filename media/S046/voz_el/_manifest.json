@@ -1,0 +1,60 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-19",
+ "frases": {
+  "s01": {
+   "text": "Ese rojo del cielo en Navidad es un metal.",
+   "generation_id": "r4cFw3GpgnkIziPNwaZ8"
+  },
+  "s02": {
+   "text": "¿Y el verde que ves? ¿Y el azul? ¡Cada color tiene su ingrediente!",
+   "generation_id": "xjJrHU4glGkDCWo7TJSB"
+  },
+  "s03": {
+   "text": "Todo arrancó en China: alquimistas armaron los primeros cerca del año ochocientos.",
+   "generation_id": "ldpN88vQRmRkF8lOo3HO"
+  },
+  "s04": {
+   "text": "¿La receta? Pólvora negra: tres cuartos de salitre, y el resto carbón y azufre.",
+   "generation_id": "XVVewwVjBrZROUy3e75f"
+  },
+  "s05": {
+   "text": "Resulta que en los años mil ochocientos treinta, pirotécnicos italianos cambiaron la receta.",
+   "generation_id": "ZLBBi3NOhzjn9AqFoyV0"
+  },
+  "s06": {
+   "text": "¡Y la llama pasó de mil setecientos a dos mil grados!",
+   "generation_id": "fIGkUMKnapQfVMoei7UE"
+  },
+  "s07": {
+   "text": "Y ahí, con ese calor, los electrones del metal saltan… y al volver, largan luz.",
+   "generation_id": "FN81JHNCnavIyefPcmnB"
+  },
+  "s08": {
+   "text": "Y cada metal tiene su color: estroncio rojo, sodio amarillo, bario verde.",
+   "generation_id": "Ga6j9nwvajqISUx9EQsm"
+  },
+  "s09": {
+   "text": "Es como una firma: cada átomo deja su color y no lo puede falsificar.",
+   "generation_id": "X6m7ZbjZ4aaGFKWKBhPb"
+  },
+  "s10": {
+   "text": "¿Y el azul? Ah, el azul es la pesadilla de los pirotécnicos.",
+   "generation_id": "nCZTrC6qlVJ4X0WdxQUb"
+  },
+  "s11": {
+   "text": "Sale del cobre, pero con calor de más se lava y queda blanco.",
+   "generation_id": "glysdYNJR28tNVTepcXJ"
+  },
+  "s12": {
+   "text": "Y encima, el cielo de noche ya es azul oscuro: ¡se camufla!",
+   "generation_id": "KklgnxxQNAulJDsTxRyh"
+  },
+  "s13": {
+   "text": "En Año Nuevo, buscá el azul… y mandáselo a quien mire el cielo con vos.",
+   "generation_id": "hxdOmLyEzv8zcPSwDCTE"
+  }
+ }
+}

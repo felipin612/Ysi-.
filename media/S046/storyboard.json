@@ -1,0 +1,170 @@
+{
+ "id": "S046",
+ "formato": "9:16",
+ "tema": "neon",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "D",
+ "idea": "I081",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "brillo",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-19",
+  "notas": "Fuentes abiertas el 19/12: The Conversation (Paul E. Smith, Purdue, 02/07/2019): 'Adding the element strontium to a color pyrotechnic mix produces a red flame; copper, blue; barium, green; and sodium for yellow'; 'blue is the most difficult color to produce'; el cielo de noche es azul y 'most blues do not show up as well'; fuegos artificiales de alquimistas chinos hacia el 800 d. C. PBS NOVA (Alissa Greenberg, 02/07/2022): rojo estroncio (y litio), amarillo sodio, verde bario, azul cobre; electrones excitados que vuelven y liberan luz; pólvora negra 'three quarters potassium nitrate and the rest charcoal and sulfur'; receta 'devised by Chinese alchemists around 800 CE'; en la década de 1830 pirotécnicos italianos usaron clorato de potasio y la combustión pasó 'from 1,700 to 2,000 C'; el azul se 'lava' a blanco si se recalienta. Northeastern (Molly Callahan, 03/07/2017): el calor excita los átomos, al relajarse emiten colores 'characteristic of specific atoms'; la sal de cobre necesita temperatura precisa, si no el azul se lava. Discrepancia: Northeastern dice 'copper burns green' y 'sodium burns orange' en una frase; el guion sigue a The Conversation y PBS (dos fuentes coinciden). Descartado: violeta/dorado/plateado (ninguna fuente lo atribuye a un elemento) y temperatura exacta del azul (no la dan)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Rojo = *metal*",
+   "pose": "sorpresa",
+   "iconos": [
+    "estrella",
+    "fuego"
+   ],
+   "escenario": "ciudad",
+   "fondo3d": "ciudad",
+   "narracion": "Ese rojo del cielo en Navidad es un *metal*.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿De dónde sale el *color*?",
+   "pose": "piensa",
+   "escenario": "ciudad",
+   "narracion": "¿Y el verde que ves? ¿Y el azul? ¡Cada color tiene su *ingrediente*!",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "China,",
+    "cerca del año *800*"
+   ],
+   "pose": "explica",
+   "objeto": "pergamino",
+   "escenario": "antiguo",
+   "fuente": "PBS NOVA · The Conversation",
+   "narracion": "Todo arrancó en *China*: alquimistas armaron los primeros cerca del año ochocientos.",
+   "id": "s03"
+  },
+  {
+   "tipo": "numero",
+   "tema": "archivo",
+   "valor": 75,
+   "sufijo": " %",
+   "etiqueta": "nitrato de potasio en la pólvora negra",
+   "fuente": "PBS NOVA",
+   "escenario": "antiguo",
+   "narracion": "¿La receta? Pólvora negra: tres cuartos de *salitre*, y el resto carbón y azufre.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "iconos": [
+    "fuego"
+   ],
+   "escenario": "antiguo",
+   "forma": 4,
+   "fuente": "PBS NOVA",
+   "narracion": "Resulta que en los años mil ochocientos treinta, pirotécnicos *italianos* cambiaron la receta.",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 2000,
+   "sufijo": " °C",
+   "etiqueta": "antes: 1.700 °C (clorato de potasio, década de 1830)",
+   "fuente": "PBS NOVA",
+   "escenario": "laboratorio",
+   "narracion": "¡Y la llama pasó de mil setecientos a dos mil *grados*!",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "El electrón salta",
+    "y al volver: *luz*"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "stickers": [
+    {
+     "n": "atomo",
+     "en": "electrones"
+    }
+   ],
+   "fuente": "PBS NOVA · Northeastern",
+   "narracion": "Y ahí, con ese calor, los *electrones* del metal saltan… y al volver, largan luz.",
+   "id": "s07"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Cada metal, su color",
+   "items": [
+    "Estroncio → rojo",
+    "Sodio → amarillo",
+    "Bario → verde",
+    "Cobre → azul"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "The Conversation · PBS NOVA",
+   "narracion": "Y cada metal tiene su color: *estroncio* rojo, sodio amarillo, bario verde.",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "lupa"
+   ],
+   "escenario": "ciudad",
+   "forma": 1,
+   "narracion": "Es como una firma: cada átomo deja su color y no lo puede *falsificar*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y el *azul*?",
+   "pose": "sorpresa",
+   "escenario": "ciudad",
+   "narracion": "¿Y el azul? Ah, el azul es la *pesadilla* de los pirotécnicos.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Cobre muy caliente:",
+    "azul → *blanco*"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "PBS NOVA · Northeastern",
+   "narracion": "Sale del cobre, pero con calor de más se *lava* y queda blanco.",
+   "id": "s11"
+  },
+  {
+   "tipo": "escenario",
+   "pose": "piensa",
+   "iconos": [
+    "luna",
+    "estrella"
+   ],
+   "escenario": "ciudad",
+   "fuente": "The Conversation",
+   "narracion": "Y encima, el cielo de noche ya es azul oscuro: ¡se *camufla*!",
+   "id": "s12"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Buscá el *azul*",
+   "narracion": "En Año Nuevo, buscá el *azul*… y mandáselo a quien mire el cielo con vos.",
+   "id": "s13"
+  }
+ ]
+}

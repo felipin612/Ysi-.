@@ -1,0 +1,64 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-19",
+ "frases": {
+  "s01": {
+   "text": "El helado no te congela el cerebro. Te engaña la frente.",
+   "generation_id": "N0Z1Uxrrp0lW49PGvoDt"
+  },
+  "s02": {
+   "text": "¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente.",
+   "generation_id": "R5OuJXRQ6jjQvIcM62q8"
+  },
+  "s03": {
+   "text": "Resulta que el frío toca el paladar: el techo de tu boca.",
+   "generation_id": "fADWvrfXCNrj0xCHW1Un"
+  },
+  "s04": {
+   "text": "Y ahí los vasos se cierran con el frío… y de golpe se abren.",
+   "generation_id": "CiNnwpu93PrN5aZLD4jY"
+  },
+  "s05": {
+   "text": "Como una manguera que apretás y soltás: ¡sale todo junto!",
+   "generation_id": "GuDDLXSiHGYfHxa3LVZ9"
+  },
+  "s06": {
+   "text": "Ese aviso viaja por el nervio trigémino, que también llega a la frente.",
+   "generation_id": "W1gVKxq6uzYefrmHLonI"
+  },
+  "s07": {
+   "text": "Por eso te duele la frente… ¡aunque todo empieza en la boca!",
+   "generation_id": "fT2hAvooE5VzAI80Bahf"
+  },
+  "s08": {
+   "text": "Se llama dolor referido. Tu cerebro se equivoca de dirección.",
+   "generation_id": "Z72tHcBLScV29iJFdstA"
+  },
+  "s09": {
+   "text": "En dos mil doce, trece voluntarios tomaron agua helada para un estudio de Harvard.",
+   "generation_id": "s5oXHFbUhGL5oSC6U5Pi"
+  },
+  "s10": {
+   "text": "¡Y vieron una arteria del cerebro que se inflaba justo con el dolor!",
+   "generation_id": "aeXYPaoKWBHtImDxNUa4"
+  },
+  "s11": {
+   "text": "¿La sospecha? Mandar sangre tibia para que el cerebro no se enfríe.",
+   "generation_id": "2sei4GdaGaqvNCCXPa6V"
+  },
+  "s12": {
+   "text": "¿El truco? Apretá la lengua contra el paladar, o tomá algo tibio.",
+   "generation_id": "nJWaH4cEPoW22SYxMYoc"
+  },
+  "s13": {
+   "text": "Tranqui: no es peligroso y se va en segundos, o un par de minutos.",
+   "generation_id": "7xttAQLSZwS7TUmoU4tE"
+  },
+  "s14": {
+   "text": "Mandáselo al que se come el helado a mordiscones. ¿Vos sos de esos?",
+   "generation_id": "L7K5E8TF9yTs2g59qtN7"
+  }
+ }
+}

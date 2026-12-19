@@ -1,0 +1,124 @@
+{
+ "id": "S047",
+ "idea": "I079",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué duele la cabeza al tomar algo muy frío? No es el cerebro",
+ "descripcion": "El 'cerebro congelado' tiene nombre científico: ganglioneuralgia esfenopalatina (también 'dolor de cabeza por helado'). Pasa cuando algo muy frío toca el paladar, el techo de la boca: los vasos sanguíneos se contraen por el frío y enseguida se vuelven a abrir de golpe. Esa señal viaja por el nervio trigémino, que también llega a la frente, y por eso el dolor se siente ahí aunque empiece en la boca (dolor referido). En 2012, un equipo liderado por Jorge Serrador (Harvard Medical School) probó con 13 voluntarios que tomaron agua helada con pajita contra el paladar y vio que una arteria del cerebro, la cerebral anterior, se dilataba rápido junto con el dolor y se contraía cuando se iba; su hipótesis es que así llega sangre tibia para mantener caliente el cerebro. No es peligroso: dura de unos segundos a un par de minutos. Para aliviarlo: apretar la lengua o el pulgar contra el paladar, o tomar algo tibio o a temperatura ambiente.\n\nFuentes:\n- Cleveland Clinic, Brain Freeze (Sphenopalatine Ganglioneuralgia). https://my.clevelandclinic.org/health/diseases/21478-brain-freeze\n- Johns Hopkins Medicine, How to Ease Brain Freeze. https://www.hopkinsmedicine.org/health/articles-and-answers/wellbeing/how-to-ease-brain-freeze\n- Houston Methodist (09/07/2020), What's Happening During a Brain Freeze? https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/\n- ScienceDaily (23/04/2012), 'Brain freeze' provides clue to migraine cause and therapy. https://www.sciencedaily.com/releases/2012/04/120422231742.htm\n- EurekAlert / American Physiological Society (22/04/2012). https://www.eurekalert.org/news-releases/816505\n\nEste video es informativo y no reemplaza una consulta médica.\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #helado #ciencia #datoscuriosos",
+ "etiquetas": [
+  "cerebro congelado",
+  "brain freeze",
+  "dolor de cabeza helado",
+  "nervio trigémino",
+  "cuerpo humano",
+  "verano",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "El helado no te congela el cerebro: te engaña la frente. Qué pasa en tu paladar y el truco para que se vaya. #cuerpohumano #helado #datoscuriosos",
+ "miniatura": {
+  "idea": "El dolor del helado se siente en la frente pero empieza en la boca",
+  "texto": "Te engaña la *frente*",
+  "etiqueta": "verano",
+  "composicion": "personaje",
+  "pose": "sorpresa",
+  "protagonista": "hielo",
+  "paleta": "cuerpo",
+  "lado": "derecha",
+  "fondo": "liso",
+  "referencias": [
+   "Notas del nicho sobre el 'cerebro congelado' (Chequeado, BBC Mundo vía El Comercio, Univision, El Observador; búsqueda 19/12) → el ángulo que más se repite es 'no se congela el cerebro' y 'cómo evitarlo': se toma la contradicción en 4 palabras",
+   "Miniaturas de cuerpo humano del nicho → cara grande con gesto de dolor/sorpresa y un solo objeto frío al lado sobre color cálido: se toma la composición personaje con el stickman sorprendido y un cubo de hielo, sin copiar diseño, personajes ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "El helado no te congela el cerebro. Te engaña la frente.",
+  "alternativas": [
+   "¿Por qué un helado te da dolor de cabeza?",
+   "Ese pinchazo del helado tiene nombre: ganglioneuralgia esfenopalatina.",
+   "Tu paladar tiene una alarma de frío… y suena en tu frente."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "El helado no te congela el cerebro. Te engaña la frente.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué un helado te da dolor de cabeza?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 3
+   },
+   {
+    "texto": "Ese pinchazo del helado tiene nombre: ganglioneuralgia esfenopalatina.",
+    "frena": 3,
+    "curiosidad": 3,
+    "sorpresa": 4,
+    "necesidad": 2
+   },
+   {
+    "texto": "Tu paladar tiene una alarma de frío… y suena en tu frente.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Contradicción en dos golpes: primero niega lo que todos creen ('cerebro congelado') y después la palabra sorpresa 'frente', que abre la pregunta de cómo te engaña; 7 + 4 palabras. Se descartó el nombre médico en el gancho porque frena menos y va mejor como dato en el medio."
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que se ríe del pinchazo del helado y te explica el engaño del cuerpo",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como una manguera que apretás y soltás"
+  ],
+  "chistes": [
+   "tu cerebro se equivoca de dirección",
+   "al que se come el helado a mordiscones"
+  ],
+  "giro": "te duele la frente aunque todo empieza en la boca",
+  "remate": "mandáselo al que se come el helado a mordiscones",
+  "curva": "gancho (no es el cerebro, es la frente) → pregunta (¿te pasó?) → paladar → vasos que se cierran y se abren → comparación (manguera) → nervio trigémino → giro (duele la frente, empieza en la boca) → dolor referido → escalada (estudio de 2012: arteria que se infla) → sospecha (sangre tibia) → truco → tranquilidad → remate"
+ },
+ "remate_alternativas": [
+  "La próxima vez que te duela, lengua al paladar y listo.",
+  "¿Helado de un bocado? Ya sabés lo que viene."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "mito → verdad con revelaciones progresivas (paladar → vasos → nervio → arteria en el cerebro)",
+  "preguntas_abiertas": [
+   "¿Te pasó? Un trago de algo helado",
+   "¿La sospecha? Mandar sangre tibia"
+  ],
+  "revelaciones": [
+   "aunque todo empieza en la boca",
+   "vieron una arteria del cerebro que se inflaba justo con el dolor"
+  ],
+  "dato_mas_fuerte_escena": 10,
+  "interrupcion": "s07: el dolor que sentís en la frente en realidad empieza en la boca"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "Cierra con pregunta de identificación; el gancho no encaja como continuación natural."
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "a todos les pasó en verano y el cierre pide mandárselo al que come helado a mordiscones",
+  "a_quien": "amigos y familia"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "S046",
+ "idea": "I081",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué los fuegos artificiales tienen colores? Es química",
+ "descripcion": "Los colores de los fuegos artificiales salen de metales mezclados en la pólvora. El calor de la explosión excita los electrones de cada átomo; cuando vuelven a su estado normal, liberan luz de un color propio de ese elemento: estroncio da rojo, sodio amarillo, bario verde y cobre azul. Los primeros fuegos artificiales los armaron alquimistas chinos cerca del año 800, con pólvora negra (tres cuartos de nitrato de potasio, el resto carbón y azufre). En la década de 1830, pirotécnicos italianos usaron clorato de potasio y la temperatura de combustión pasó de unos 1.700 a 2.000 °C. El azul es el color más difícil: el compuesto de cobre necesita una temperatura justa (si se calienta de más, el color se lava hacia el blanco) y además el cielo de noche es azul, así que se nota menos.\n\nFuentes:\n- The Conversation (Paul E. Smith, Purdue University, 02/07/2019), Red, white but rarely blue: the science of fireworks colors, explained. https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284\n- PBS NOVA (Alissa Greenberg, 02/07/2022), The science of fireworks. https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors\n- Northeastern Global News (03/07/2017), The science behind fireworks. https://news.northeastern.edu/2017/07/03/the-science-behind-fireworks\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #fuegosartificiales #quimica #ciencia #datoscuriosos",
+ "etiquetas": [
+  "fuegos artificiales",
+  "colores",
+  "química",
+  "pirotecnia",
+  "estroncio",
+  "cobre",
+  "ciencia",
+  "datos curiosos",
+  "navidad",
+  "año nuevo"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Ese rojo del cielo en las fiestas es un metal. Por qué cada color tiene su ingrediente y por qué el azul es el más difícil. #fuegosartificiales #quimica #datoscuriosos",
+ "miniatura": {
+  "idea": "Cada color de los fuegos artificiales sale de un metal distinto",
+  "texto": "Colores de *metal*",
+  "etiqueta": "química",
+  "composicion": "flecha",
+  "protagonista": "cohete",
+  "paleta": "espacio",
+  "lado": "izquierda",
+  "fondo": "liso",
+  "referencias": [
+   "Notas del nicho sobre el color de los fuegos artificiales (Billiken, BBC Mundo vía La Prensa, Meteored, Muy Interesante; búsqueda 19/12) → el ángulo que más se repite es 'la química detrás del espectáculo' y 'por qué el azul es tan difícil': se toma la idea del ingrediente oculto con texto de 3 palabras",
+   "Miniaturas de ciencia cotidiana del nicho → un objeto grande con una flecha que señala el detalle sobre fondo oscuro saturado: se toma la composición flecha con un cohete enorme, sin copiar diseño, personajes ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "Ese rojo del cielo en Navidad es un metal.",
+  "alternativas": [
+   "¿Por qué casi nunca ves fuegos artificiales azules?",
+   "Cada color del cielo en las fiestas tiene su ingrediente secreto.",
+   "Los primeros fuegos artificiales los inventaron alquimistas hace más de mil años."
+  ],
+  "tipo": "dato inesperado",
+  "evaluacion": [
+   {
+    "texto": "Ese rojo del cielo en Navidad es un metal.",
+    "frena": 5,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué casi nunca ves fuegos artificiales azules?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Cada color del cielo en las fiestas tiene su ingrediente secreto.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 3
+   },
+   {
+    "texto": "Los primeros fuegos artificiales los inventaron alquimistas hace más de mil años.",
+    "frena": 3,
+    "curiosidad": 3,
+    "sorpresa": 3,
+    "necesidad": 2
+   }
+  ],
+  "mejora": "Se pasó de 'los colores salen de metales' (abstracto) a un color concreto que el espectador acaba de ver en Navidad, con la palabra sorpresa 'metal' al final; 9 palabras, sin '¿sabías que?'. La pregunta del azul se guarda para la segunda mitad."
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que mira los fuegos con vos y te cuenta el truco químico de cada color",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "es como una firma: cada átomo deja su color"
+  ],
+  "chistes": [
+   "el azul es la pesadilla de los pirotécnicos",
+   "se camufla en el cielo"
+  ],
+  "giro": "el azul sale del cobre pero con calor de más se lava y queda blanco",
+  "remate": "buscá el azul y mandáselo a quien mire el cielo con vos",
+  "curva": "gancho (rojo = metal) → pregunta (¿y el verde, el azul?) → origen chino y pólvora → italianos suben el calor → electrones que saltan y largan luz → tabla de colores → comparación (firma) → giro (el azul, la pesadilla) → cobre que se lava → escalada (se camufla) → remate"
+ },
+ "remate_alternativas": [
+  "La próxima vez que veas rojo en el cielo, ya sabés: es estroncio.",
+  "¿Viste algún azul de verdad? Contame en qué ciudad."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "respuesta parcial + pregunta nueva (el rojo se explica rápido; el azul queda abierto hasta el final)",
+  "preguntas_abiertas": [
+   "¿Y el verde que ves? ¿Y el azul?",
+   "¿Y el azul? Ah, el azul es la pesadilla"
+  ],
+  "revelaciones": [
+   "los electrones de cada metal saltan y al volver largan luz",
+   "con calor de más se lava y queda blanco"
+  ],
+  "dato_mas_fuerte_escena": 11,
+  "interrupcion": "s10: después de la tabla de colores, el azul aparece como el problema y no como un color más"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "El cierre manda a buscar el azul en Año Nuevo; el gancho habla del rojo y no encaja como continuación natural."
+ },
+ "compartible": {
+  "tipo": "dato_sorprendente",
+  "motivo": "fecha de fiestas: se manda para mirar el cielo juntos y buscar el azul",
+  "a_quien": "familia y amigos con los que se ven los fuegos"
+ }
+}

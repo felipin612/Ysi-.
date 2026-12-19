@@ -1743,12 +1743,14 @@
     "serie": 8
    },
    "puntaje_total": 71.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-18",
    "creada_por": "director/tendencias (t008)",
-   "nota": "t008: cuerpo cotidiano y verano. Verificar mecanismo con fuente médica. Ningún dato verificado todavía.",
-   "piezas": []
+   "nota": "t008: cuerpo cotidiano y verano. Verificar mecanismo con fuente médica. Ningún dato verificado todavía. | 19/12: guion S047 verificado (pedido P034, 25/12).",
+   "piezas": [
+    "S047"
+   ]
   },
   {
    "id": "I080",
@@ -1787,11 +1789,79 @@
     "serie": 8
    },
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-18",
    "creada_por": "director/tendencias (t008)",
-   "nota": "t008: estacional 24/12-01/01. Química de cada color por verificar con fuente científica. Ningún dato verificado todavía.",
+   "nota": "t008: estacional 24/12-01/01. Química de cada color por verificar con fuente científica. Ningún dato verificado todavía. | 19/12: guion S046 verificado (pedido P034, 25/12).",
+   "piezas": [
+    "S046"
+   ]
+  },
+  {
+   "id": "I082",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué se te pone la piel de gallina?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 74.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-19",
+   "creada_por": "director (ciclo Producción 19/12)",
+   "nota": "Cuerpo cotidiano (formato '¿Por qué…?', r013). Mecanismo (músculo erector del pelo, reflejo heredado) por verificar con fuente médica. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I083",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el agua del mar es salada y la de los ríos no?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 7,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 71.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-19",
+   "creada_por": "director (ciclo Producción 19/12)",
+   "nota": "Verano/costa. Origen de las sales (erosión de rocas, ríos, respiraderos) por verificar con fuente científica (p. ej. NOAA, USGS). Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I084",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el auto se calienta tanto al sol aunque afuera no haga tanto calor?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 7,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-19",
+   "creada_por": "director (ciclo Producción 19/12)",
+   "nota": "Autos y verano (r013). Efecto invernadero dentro del habitáculo y cifras de temperatura por verificar con estudio o fuente técnica. Ningún dato verificado todavía.",
    "piezas": []
   }
  ],

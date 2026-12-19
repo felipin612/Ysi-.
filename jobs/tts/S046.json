@@ -1,0 +1,86 @@
+{
+ "id": "S046",
+ "formato": "9:16",
+ "out_dir": "media/S046/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Ese rojo del cielo en Navidad es un metal.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Y el verde que ves? ¿Y el azul? ¡Cada color tiene su ingrediente!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Todo arrancó en China: alquimistas armaron los primeros cerca del año ochocientos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "¿La receta? Pólvora negra: tres cuartos de salitre, y el resto carbón y azufre.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Resulta que en los años mil ochocientos treinta, pirotécnicos italianos cambiaron la receta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¡Y la llama pasó de mil setecientos a dos mil grados!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Y ahí, con ese calor, los electrones del metal saltan… y al volver, largan luz.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Y cada metal tiene su color: estroncio rojo, sodio amarillo, bario verde.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Es como una firma: cada átomo deja su color y no lo puede falsificar.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿Y el azul? Ah, el azul es la pesadilla de los pirotécnicos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Sale del cobre, pero con calor de más se lava y queda blanco.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "Y encima, el cielo de noche ya es azul oscuro: ¡se camufla!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s13",
+   "text": "En Año Nuevo, buscá el azul… y mandáselo a quien mire el cielo con vos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

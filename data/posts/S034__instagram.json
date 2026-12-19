@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b2032c0328c08138e4991c5",
  "programado": "2026-12-19T12:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/DhHjoG3TQA4/",
+ "estado": "publicado",
  "registrado": "2026-12-14T15:17:43-03:00",
  "sha256": "0b8dc0b782c39f164ef6f10c87e18b8876c4f988ccb6bc9173ef2c6b680ac18a",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I068",
  "titulo": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
  "duracion": 38.27,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-19T07:53:40-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-19T07:53:40-03:00",
+   "url": "https://www.instagram.com/reel/DhHjoG3TQA4/"
+  },
+  {
+   "t": "2026-12-19T07:53:40-03:00",
+   "nota": "Publicado 19/12 02:17 ART (envío inmediato desde la sesión de madrugada), no a la hora del calendario."
+  }
+ ],
+ "nota": "Publicado 19/12 02:17 ART (envío inmediato desde la sesión de madrugada), no a la hora del calendario."
 }
