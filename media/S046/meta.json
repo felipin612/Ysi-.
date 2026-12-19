@@ -121,5 +121,14 @@
   "tipo": "dato_sorprendente",
   "motivo": "fecha de fiestas: se manda para mirar el cielo juntos y buscar el azul",
   "a_quien": "familia y amigos con los que se ven los fuegos"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: cohete enorme con anillo y flecha (composición flecha, paleta espacio) y 'COLORES DE METAL' con etiqueta 'química'; legible en la vista de celular y distinta de las 3 anteriores.",
+  "voz": "Sí: 13 tomas del conector con Marcos (voice_settings 16/12), Whisper score 1.0, audio limpio aceptado.",
+  "visual_narracion": "Sí: ciudad 3D nocturna en el gancho, archivo sepia para China y la pólvora, 2.000 °C con termómetro, electrón en rayos X, tabla metal → color, cobre que se lava a blanco en rayos X. En P035 se sacó un volcán automático que no tenía relación ('se lava').",
+  "recursos": "Sí: 13 escenas, 1 escena 3D, 2 escenas rayosx, 2 archivo, 2 cifras con fuente y lista de colores.",
+  "ritmo": "Sí: escenas de 2–5 s, 46 s en total.",
+  "profesional": "Sí: hoja de control sin textos cortados ni superpuestos (P035).",
+  "ganas_de_compartir": "Sí: fecha de fiestas y remate 'buscá el azul y mandáselo a quien mire el cielo con vos'."
  }
 }

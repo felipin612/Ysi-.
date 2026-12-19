@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-19T08:39:31-03:00",
+ "actualizado": "2026-12-19T08:42:23-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "P034 (S046, S047) subido; esperando producción",
-   "progreso": 70,
-   "ultima_actividad": "2026-12-19T08:02:18-03:00",
+   "estado": "completado",
+   "tarea": "Producción 19/12: P034/P035 listos (S046 fuegos artificiales, S047 cerebro congelado, 25/12); S043/S044 IG+TikTok programados; S034 YouTube reprogramado 22/12; ElevenLabs del mes 6.386/124.532 (+886 hoy)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-19T08:42:23-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S047: GATE PASS",
+   "tarea": "S046 y S047 (P035): GATE PASS, audio aceptado, hoja de control y vista en celular revisadas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:39:31-03:00",
+   "ultima_actividad": "2026-12-19T08:42:17-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

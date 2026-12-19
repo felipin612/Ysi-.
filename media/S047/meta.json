@@ -120,5 +120,14 @@
   "tipo": "identificacion",
   "motivo": "a todos les pasó en verano y el cierre pide mandárselo al que come helado a mordiscones",
   "a_quien": "amigos y familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: personaje sorprendida grande con copo de hielo y 'TE ENGAÑA LA FRENTE' con etiqueta 'verano' sobre fondo rosa fuerte; legible en celular y distinta de las 3 anteriores.",
+  "voz": "Sí: 14 tomas del conector con Marcos, Whisper score 1.0, audio limpio aceptado.",
+  "visual_narracion": "Sí: cerebro 3D en el gancho, vasos que se cierran y abren en rayos X, nervio trigémino, comparación frente vs. paladar, 13 voluntarios con fuente, arteria con cerebro 3D, truco y aviso. En P035 se sacó un avión automático que no tenía relación ('viaja').",
+  "recursos": "Sí: 14 escenas, 2 con 3D de Blender, 2 rayosx, comparación, cifra con fuente y textos con fuente.",
+  "ritmo": "Sí: escenas de 2–5 s, 46 s en total.",
+  "profesional": "Sí: hoja de control sin textos cortados ni superpuestos (P035).",
+  "ganas_de_compartir": "Sí: situación de verano que le pasó a todos; remate 'mandáselo al que se come el helado a mordiscones'."
  }
 }

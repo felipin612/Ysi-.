@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0140 · error · produccion · Stickers automáticos fuera de contexto
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:42
+
 M0132 · correccion · youtube · L007 con error de límite diario en Buffer
    Buffer muestra L007 (21/12 20:00) como scheduled con el error de límite diario todavía en el post. Revisar antes de la producción del 19/12.
    fuente: Buffer get_post 18/12 19:40 ART · registrada 2026-12-18T19:29

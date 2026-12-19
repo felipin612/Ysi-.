@@ -43,6 +43,13 @@ M0127 · error · produccion · Texto de gancho largo se corta en 9:16
    solución: Texto cambiado a 'Pierna *apagada*' y re-render P033 con la misma voz (0 créditos)
    la próxima: En ganchos 9:16 evitar palabras de más de ~10 letras en el texto gigante; mirar siempre la hoja de control aunque haya GATE PASS
    fuente: ciclo Producción 18/12 · registrada 2026-12-18T08:30
+M0140 · error · produccion · Stickers automáticos fuera de contexto
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:42
 
 ## metodo
 M0100 · metodo · produccion · Limitador -3 dBFS resolvió R04 (P028)

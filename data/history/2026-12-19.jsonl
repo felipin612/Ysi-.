@@ -54,3 +54,5 @@
 {"t": "2026-12-19T08:39:21-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S047 (primer cuadro del video)"]}
 {"t": "2026-12-19T08:39:21-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S047", "50"]}
 {"t": "2026-12-19T08:39:32-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S047: GATE PASS"]}
+{"t": "2026-12-19T08:42:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S046 y S047 (P035): GATE PASS, audio aceptado, hoja de control y vista en celular revisadas", "100"]}
+{"t": "2026-12-19T08:42:23-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 19/12: P034/P035 listos (S046 fuegos artificiales, S047 cerebro congelado, 25/12); S043/S044 IG+TikTok programados; S034 YouTube reprogramado 22/12; ElevenLabs del mes 6.386/124.532 (+886 hoy)", "100"]}
