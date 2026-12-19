@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:29:31-03:00",
+ "actualizado": "2026-12-19T02:26:28-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S031 publicado (QXVNS_EGHO0); L008 programado hoy 18:00; S042 YouTube en backlog",
+   "tarea": "L008 publicado (8HMc_wCXxco): miniatura y etiquetas puestas; orden 19/12 publicar sin permiso",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T15:15:07-03:00",
+   "ultima_actividad": "2026-12-19T02:26:28-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1d8fac6424bceeb2304dc0",
  "programado": "2026-12-18T18:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/watch?v=8HMc_wCXxco",
+ "estado": "publicado",
  "registrado": "2026-12-12T15:17:23-03:00",
  "sha256": "17b2e83f3db4ef357ebf2a03ea2645ef4728f2fd88831f8f75f5029cadce12f6",
  "formato": "16:9",
@@ -13,5 +13,30 @@
  "idea": "I026",
  "titulo": "¿Y si Nokia hubiera dicho que sí? La decisión que hundió a un gigante",
  "duracion": 683.34,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-19T02:26:28-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-19T02:26:28-03:00",
+   "url": "https://www.youtube.com/watch?v=8HMc_wCXxco"
+  },
+  {
+   "t": "2026-12-19T02:26:28-03:00",
+   "video_id": "8HMc_wCXxco"
+  },
+  {
+   "t": "2026-12-19T02:26:28-03:00",
+   "miniatura": "ok (Windsor 19/12 02:35; Composio sin cupo)"
+  },
+  {
+   "t": "2026-12-19T02:26:28-03:00",
+   "etiquetas": "ok (Windsor 19/12 02:35)"
+  }
+ ],
+ "video_id": "8HMc_wCXxco",
+ "miniatura": "ok (Windsor 19/12 02:35; Composio sin cupo)",
+ "etiquetas": "ok (Windsor 19/12 02:35)"
 }

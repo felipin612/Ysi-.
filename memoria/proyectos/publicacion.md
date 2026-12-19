@@ -2,6 +2,11 @@
 
 # Memoria · publicacion
 
+## regla
+M0134 · regla · publicacion · Publicar sin pedir permiso, con descripción, miniatura y etiquetas
+   Felipe: 'NO pidas permiso en nada. utiliza buffer y composio para publicar con la descripcion, miniatura y todo eso'. Buffer publica/programa; al salir el video de YouTube, miniatura <ID>_mini.jpg y meta.etiquetas por Composio (respaldo Windsor 133864 si hay quotaExceeded). Siguen las reglas que nunca se rompen.
+   fuente: chat 19/12 02:30 · registrada 2026-12-19T02:26
+
 ## preferencia
 M0028 · preferencia · publicacion · Ritmo de cortos
    2 cortos por día: YouTube Shorts + Reels 12:30 y 19:30; TikTok 13:00 y 21:00. Jarvis programa todo él mismo en Buffer.
@@ -23,6 +28,9 @@ M0125 · conocimiento · publicacion · Instagram no recomienda IA realista sin 
 M0129 · conocimiento · publicacion [HIPÓTESIS] · YouTube vía Buffer: isAiGenerated quedó false en S031
    S031 (publicado 17/12) figura en Buffer con youtube.isAiGenerated=false aunque el manual pide true. Al crear posts de YouTube, verificar con get_post que quede en true.
    fuente: ciclo Vigilancia 18/12 15:15 · registrada 2026-12-18T15:15
+M0135 · conocimiento · publicacion · Composio YouTube: cupo compartido agotado; Analytics sí funciona
+   19/12 02:20 ART: YouTube Data API por Composio respondió 403 quotaExceeded (canal, videos, comentarios, miniatura); YouTube Analytics (QUERY_ANALYTICS) funciona. Herramientas de subida/edición de Composio no aceptan publishAt. Windsor update_video_thumbnail funcionó (canal acepta miniaturas personalizadas).
+   fuente: auditoría 19/12 · registrada 2026-12-19T02:26
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)

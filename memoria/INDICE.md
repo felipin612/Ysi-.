@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-18T19:29
-126 entradas vigentes de 133 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-19T02:26
+128 entradas vigentes de 135 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -57,6 +57,7 @@
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 
 ## publicacion
+- M0134 [regla] Publicar sin pedir permiso, con descripción, miniatura y etiquetas (2026-12-19)
 - M0028 [preferencia] Ritmo de cortos (2026-12-10)
 
 ## voces
