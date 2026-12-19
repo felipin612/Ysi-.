@@ -1,0 +1,533 @@
+{
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19T19:29:24-03:00",
+ "snapshot": "data/stats/2026-12-19.json",
+ "piezas_cruzadas": 24,
+ "publicaciones_cruzadas": 24,
+ "minimo_por_grupo": 5,
+ "tecnicas": {
+  "S001": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 4,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "B",
+   "estilo_visual": "clasico",
+   "duracion": "<30 s"
+  },
+  "S002": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "sí",
+   "gancho_palabras": 6,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "sin_dato"
+  },
+  "S003": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 5,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "B",
+   "estilo_visual": "clasico",
+   "duracion": "sin_dato"
+  },
+  "S004": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "sí",
+   "gancho_palabras": 5,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "C",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S005": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 5,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "sin_dato"
+  },
+  "S006": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 3,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "C",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S007": {
+   "gancho_tipo": "sin_dato",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 7,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S008": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 8,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "C",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S009": {
+   "gancho_tipo": "cifra",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 12,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "H",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S011": {
+   "gancho_tipo": "promesa_giro",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 10,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S012": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 7,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S013": {
+   "gancho_tipo": "pregunta",
+   "gancho_empieza_con_pregunta": "sí",
+   "gancho_palabras": 9,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S014": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 3,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S015": {
+   "gancho_tipo": "contradiccion",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 7,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S016": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 10,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "H",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S017": {
+   "gancho_tipo": "pregunta",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 7,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "C",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S018": {
+   "gancho_tipo": "contradiccion",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 6,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "D",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S019": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 9,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S020": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 4,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "A",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S021": {
+   "gancho_tipo": "contradiccion",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 11,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "D",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S022": {
+   "gancho_tipo": "promesa_giro",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 13,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "H",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S023": {
+   "gancho_tipo": "cifra",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 12,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "D",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  },
+  "S027": {
+   "gancho_tipo": "contradiccion",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 12,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "45-60 s"
+  },
+  "S031": {
+   "gancho_tipo": "dato_imposible",
+   "gancho_empieza_con_pregunta": "no",
+   "gancho_palabras": 10,
+   "loop": "sin_dato",
+   "estructura": "sin_dato",
+   "compartible": "sin_dato",
+   "guion_dinamico_r016": "no",
+   "categoria": "E",
+   "estilo_visual": "clasico",
+   "duracion": "30-45 s"
+  }
+ },
+ "metricas": {
+  "S001|youtube": {
+   "vistas": 218,
+   "pct_visto_medio": 40.41
+  },
+  "S005|youtube": {
+   "vistas": 170,
+   "pct_visto_medio": 36.25
+  },
+  "S002|youtube": {
+   "vistas": 120,
+   "pct_visto_medio": 37.5
+  },
+  "S004|youtube": {
+   "vistas": 946,
+   "pct_visto_medio": 58.82
+  },
+  "S007|youtube": {
+   "vistas": 1018,
+   "pct_visto_medio": 77.12
+  },
+  "S006|youtube": {
+   "vistas": 1399,
+   "pct_visto_medio": 42.36
+  },
+  "S003|youtube": {
+   "vistas": 351,
+   "pct_visto_medio": 40.86
+  },
+  "S008|youtube": {
+   "vistas": 1183,
+   "pct_visto_medio": 37.86
+  },
+  "S009|youtube": {
+   "vistas": 1074,
+   "pct_visto_medio": 33.66
+  },
+  "S011|youtube": {
+   "vistas": 1372,
+   "pct_visto_medio": 49.27
+  },
+  "S012|youtube": {
+   "vistas": 1534,
+   "pct_visto_medio": 44.08
+  },
+  "S013|youtube": {
+   "vistas": 1111,
+   "pct_visto_medio": 55.99
+  },
+  "S014|youtube": {
+   "vistas": 276,
+   "pct_visto_medio": 44.95
+  },
+  "S016|youtube": {
+   "vistas": 885,
+   "pct_visto_medio": 50.32
+  },
+  "S017|youtube": {
+   "vistas": 1026,
+   "pct_visto_medio": 52.17
+  },
+  "S015|youtube": {
+   "vistas": 9,
+   "pct_visto_medio": 44.37
+  },
+  "S019|youtube": {
+   "vistas": 1214,
+   "pct_visto_medio": 77.16
+  },
+  "S018|youtube": {
+   "vistas": 890,
+   "pct_visto_medio": 48.59
+  },
+  "S020|youtube": {
+   "vistas": 1048,
+   "pct_visto_medio": 43.77
+  },
+  "S021|youtube": {
+   "vistas": 1229,
+   "pct_visto_medio": 63.85
+  },
+  "S023|youtube": {
+   "vistas": 1063,
+   "pct_visto_medio": 44.79
+  },
+  "S022|youtube": {
+   "vistas": 1221,
+   "pct_visto_medio": 46.37
+  },
+  "S027|youtube": {
+   "vistas": 1063,
+   "pct_visto_medio": 46.66
+  },
+  "S031|youtube": {
+   "vistas": 983,
+   "pct_visto_medio": 59.74
+  }
+ },
+ "hallazgos": [
+  {
+   "dimension": "categoria",
+   "valor": "E",
+   "plataforma": "youtube",
+   "metrica": "vistas",
+   "etiqueta": "vistas",
+   "mediana": 576.5,
+   "mediana_resto": 1055.5,
+   "dif_pct": -45.4,
+   "n": 6,
+   "n_resto": 18,
+   "mejor": false,
+   "mediana_todas": 1037.0,
+   "nivel": "conclusion"
+  },
+  {
+   "dimension": "duracion",
+   "valor": "<30 s",
+   "plataforma": "youtube",
+   "metrica": "vistas",
+   "etiqueta": "vistas",
+   "mediana": 218,
+   "mediana_resto": 1063.0,
+   "dif_pct": -79.5,
+   "n": 1,
+   "n_resto": 20,
+   "mejor": false,
+   "mediana_todas": 1063,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "categoria",
+   "valor": "B",
+   "plataforma": "youtube",
+   "metrica": "vistas",
+   "etiqueta": "vistas",
+   "mediana": 284.5,
+   "mediana_resto": 1055.5,
+   "dif_pct": -73.0,
+   "n": 2,
+   "n_resto": 22,
+   "mejor": false,
+   "mediana_todas": 1037.0,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "gancho_empieza_con_pregunta",
+   "valor": "sí",
+   "plataforma": "youtube",
+   "metrica": "pct_visto_medio",
+   "etiqueta": "% visto medio",
+   "mediana": 55.99,
+   "mediana_resto": 44.95,
+   "dif_pct": 24.6,
+   "n": 3,
+   "n_resto": 21,
+   "mejor": true,
+   "mediana_todas": 45.66,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "gancho_tipo",
+   "valor": "promesa_giro",
+   "plataforma": "youtube",
+   "metrica": "vistas",
+   "etiqueta": "vistas",
+   "mediana": 1296.5,
+   "mediana_resto": 1063,
+   "dif_pct": 22.0,
+   "n": 2,
+   "n_resto": 15,
+   "mejor": true,
+   "mediana_todas": 1063,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "gancho_empieza_con_pregunta",
+   "valor": "no",
+   "plataforma": "youtube",
+   "metrica": "pct_visto_medio",
+   "etiqueta": "% visto medio",
+   "mediana": 44.95,
+   "mediana_resto": 55.99,
+   "dif_pct": -19.7,
+   "n": 21,
+   "n_resto": 3,
+   "mejor": false,
+   "mediana_todas": 45.66,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "gancho_tipo",
+   "valor": "cifra",
+   "plataforma": "youtube",
+   "metrica": "pct_visto_medio",
+   "etiqueta": "% visto medio",
+   "mediana": 39.22,
+   "mediana_resto": 48.59,
+   "dif_pct": -19.3,
+   "n": 2,
+   "n_resto": 15,
+   "mejor": false,
+   "mediana_todas": 46.66,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "gancho_tipo",
+   "valor": "pregunta",
+   "plataforma": "youtube",
+   "metrica": "pct_visto_medio",
+   "etiqueta": "% visto medio",
+   "mediana": 54.08,
+   "mediana_resto": 46.37,
+   "dif_pct": 16.6,
+   "n": 2,
+   "n_resto": 15,
+   "mejor": true,
+   "mediana_todas": 46.66,
+   "nivel": "pista"
+  },
+  {
+   "dimension": "duracion",
+   "valor": "<30 s",
+   "plataforma": "youtube",
+   "metrica": "pct_visto_medio",
+   "etiqueta": "% visto medio",
+   "mediana": 40.41,
+   "mediana_resto": 47.62,
+   "dif_pct": -15.1,
+   "n": 1,
+   "n_resto": 20,
+   "mejor": false,
+   "mediana_todas": 46.66,
+   "nivel": "pista"
+  }
+ ]
+}

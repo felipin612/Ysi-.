@@ -83,6 +83,13 @@ M0131 · error · estadisticas · L001 y L002 fuera de Windsor
    solución: Se anota en el informe como sin datos; se reconsulta en el próximo ciclo
    la próxima: No reusar cifras de un informe anterior si la consulta de hoy no las trae
    fuente: ciclo estadísticas 18/12 19:30 · registrada 2026-12-18T19:29
+M0142 · error · estadisticas · El análisis salió vacío pese a tener datos de YouTube
+   qué: aprendizaje.py cruzó 0 de 24 Shorts en el informe del 19/12
+   falló: El análisis salió vacío pese a tener datos de YouTube
+   causa: El snapshot tenía los videos en youtube.videos y no en youtube.por_video, que es la clave que lee el script
+   solución: Se agregó youtube.por_video (video_id, tipo, vistas, pct_visto_medio) al snapshot y se reejecutó
+   la próxima: Todo snapshot de data/stats debe traer youtube.por_video, tiktok_organic.publicaciones con video_id y publicado, e instagram.publicaciones con publicado_art y saltado_3s_pct (ver pipeline/aprendizaje.py)
+   fuente: ciclo estadísticas 19/12 · registrada 2026-12-19T19:30
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
