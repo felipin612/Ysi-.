@@ -30,7 +30,17 @@
   {
    "t": "2026-12-18T15:14:34-03:00",
    "video_id": "QXVNS_EGHO0"
+  },
+  {
+   "t": "2026-12-19T15:16:19-03:00",
+   "miniatura": "ok (Windsor 19/12 15:20; Composio quotaExceeded)"
+  },
+  {
+   "t": "2026-12-19T15:16:19-03:00",
+   "etiquetas": "ok (Windsor 19/12 15:20)"
   }
  ],
- "video_id": "QXVNS_EGHO0"
+ "video_id": "QXVNS_EGHO0",
+ "miniatura": "ok (Windsor 19/12 15:20; Composio quotaExceeded)",
+ "etiquetas": "ok (Windsor 19/12 15:20)"
 }

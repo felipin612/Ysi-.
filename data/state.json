@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:42:23-03:00",
+ "actualizado": "2026-12-19T15:16:20-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S034 en error por límite diario → reprogramado 22/12 19:30 (día libre, ≥22 h tras L007)",
+   "tarea": "Miniatura+etiquetas S031 y S027 (Windsor); backlog de YouTube sin cambios",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:18-03:00",
+   "ultima_actividad": "2026-12-19T15:16:20-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
-   "estado": "completado",
-   "tarea": "S034 salió 19/12 02:17; S043 (23/12 21:00) y S044 (24/12 13:00) programados; S045 espera cupo",
+   "estado": "en_espera",
+   "tarea": "S045–S047 esperan cupo de Buffer (10/10); S033 publicado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:18-03:00",
+   "ultima_actividad": "2026-12-19T15:16:20-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "completado",
-   "tarea": "S034 salió 19/12 02:17; S043 (23/12 19:30) y S044 (24/12 12:30) programados; S045 espera cupo",
+   "estado": "en_espera",
+   "tarea": "S045–S047 esperan cupo de Buffer (10/10); S033 publicado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:18-03:00",
+   "ultima_actividad": "2026-12-19T15:16:20-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 18/12 15:15: workflows de Producción OK (P032/P033 listos), sin fallos",
+   "tarea": "Vigilancia 19/12 tarde: workflows OK, sin pedidos fallidos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T15:15:06-03:00",
+   "ultima_actividad": "2026-12-19T15:16:20-03:00",
    "errores": [],
    "pendientes": []
   },

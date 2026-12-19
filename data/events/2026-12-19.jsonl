@@ -1,3 +1,5 @@
 {"t": "2026-12-19T07:53:25-03:00", "nivel": "aviso", "origen": "youtube", "mensaje": "S034 YouTube en error por límite diario (L008 se subió 19/12 de madrugada)", "solucion": "Reprogramado al 22/12 19:30, día libre en YouTube, ≥22 h tras L007"}
 {"t": "2026-12-19T08:18:17-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P034 listo: S046, S047", "solucion": ""}
 {"t": "2026-12-19T08:39:44-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P035 listo: S046, S047", "solucion": ""}
+{"t": "2026-12-19T15:16:19-03:00", "nivel": "info", "origen": "youtube", "mensaje": "Miniatura y etiquetas puestas a S031 y S027 (YouTube, publicados 17/12 y 15/12)", "solucion": "Composio volvió a dar quotaExceeded (cupo compartido); se usó Windsor update_video_thumbnail/update_video_details"}
+{"t": "2026-12-19T15:16:19-03:00", "nivel": "info", "origen": "buffer", "mensaje": "S033 IG/TikTok publicados (18/12) registrados; canales conectados; sin fallos nuevos", "solucion": "S045, S046 y S047 siguen sin programar en IG/TikTok: Buffer 10/10 por canal; se liberan con S035 (19:30 y 21:00 de hoy)"}
