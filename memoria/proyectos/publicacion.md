@@ -34,6 +34,9 @@ M0135 · conocimiento · publicacion · Composio YouTube: cupo compartido agotad
 M0137 · conocimiento · publicacion · Envío inmediato de madrugada choca con el límite de YouTube
    19/12 02:17 ART S034 salió 'ahora' en IG y TikTok, pero su post de YouTube quedó en error (límite diario: L008 se había subido esa madrugada). Reprogramado al 22/12 19:30 (día libre). Antes de un envío inmediato a YouTube, contar subidas de las 22–24 h previas.
    fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
+M0141 · conocimiento · publicacion · Composio YouTube sin cupo también a la tarde
+   Composio YouTube Data API seguía en quotaExceeded el 19/12 15:15 ART (después de la renovación de las 05:00): el cupo compartido se agota en el día. Windsor update_video_thumbnail/update_video_details funcionan como respaldo (S031, S027).
+   fuente: ciclo Vigilancia 19/12 tarde · registrada 2026-12-19T15:16
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)
