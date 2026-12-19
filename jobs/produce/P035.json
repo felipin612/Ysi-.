@@ -1,9 +1,38 @@
 {
  "id": "P035",
- "piezas": ["S046", "S047"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S046",
+  "S047"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-19T08:25:00-03:00",
  "creado_por": "director",
- "nota": "Corrección visual tras revisar las hojas de control de P034 (GATE PASS): los stickers automáticos ponían un volcán en S046 s11 (por 'se lava') y un avión en S047 s06 (por 'viaja'), dibujos sin relación con lo que se dice (orden 16/12, recursos visuales con razón de ser). Se apagan en esas dos escenas (\"stickers\": []). Mismas voces del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P034: es una versión corregida antes de programar."
+ "nota": "Corrección visual tras revisar las hojas de control de P034 (GATE PASS): los stickers automáticos ponían un volcán en S046 s11 (por 'se lava') y un avión en S047 s06 (por 'viaja'), dibujos sin relación con lo que se dice (orden 16/12, recursos visuales con razón de ser). Se apagan en esas dos escenas (\"stickers\": []). Mismas voces del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P034: es una versión corregida antes de programar.",
+ "inicio": "2026-12-19T08:24:43-03:00",
+ "resultados": {
+  "S046": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S046.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S046_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_mini_movil.jpg",
+   "duracion": 46.18,
+   "formato": "9:16",
+   "segundos": 466
+  },
+  "S047": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S047.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S047_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_mini_movil.jpg",
+   "duracion": 46.48,
+   "formato": "9:16",
+   "segundos": 434
+  }
+ },
+ "fin": "2026-12-19T08:39:44-03:00"
 }

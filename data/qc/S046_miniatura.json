@@ -67,5 +67,74 @@
     "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S046",
+  "fecha": "2026-12-19T08:31:38-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S046_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S046_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.265,
+   "bordes": 0.092,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "flecha",
+   "paleta": "espacio",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Cada color de los fuegos artificiales sale de un metal distinto'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Colores de *metal*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'química' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['colores']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "flecha (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'cohete'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('flecha', 'espacio', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.265 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.092 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

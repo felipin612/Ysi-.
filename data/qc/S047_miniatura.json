@@ -67,5 +67,74 @@
     "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S047",
+  "fecha": "2026-12-19T08:39:21-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S047_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S047_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.244,
+   "bordes": 0.101,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "personaje",
+   "paleta": "cuerpo",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El dolor del helado se siente en la frente pero empieza en la boca'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'Te engaña la *frente*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'verano' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "personaje (válidas: heroe, personaje, numero, versus, flecha, zoom)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "personaje con pose 'sorpresa'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('personaje', 'cuerpo', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.244 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.101 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

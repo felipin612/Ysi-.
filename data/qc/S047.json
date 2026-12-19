@@ -79,5 +79,86 @@
   ],
   "duracion": 46.63,
   "lufs": -15.1
+ },
+ {
+  "id": "S047",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/S047.mp4",
+  "sha256": "b3bf09bfe96deb2c74fd9f658f2193bd21f765bb5af6407213f9797270e99328",
+  "fecha": "2026-12-19T08:39:31-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1080x1920 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "46.6s (permitido 20-59.5)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "no aplica a verticales"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.1 LUFS, pico -2.7 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.0s, 11 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 3.89s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/S047/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 65 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 46.63s vs escenas 46.50s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "b3bf09bfe96deb2c"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "remisiones al largo sin largo_relacionado: []"
+   },
+   {
+    "regla": "R13",
+    "ok": true,
+    "detalle": "idea única, 2–3 palabras, protagonista, variedad y vista en celular OK"
+   }
+  ],
+  "duracion": 46.63,
+  "lufs": -15.1
  }
 ]

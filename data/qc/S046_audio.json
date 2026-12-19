@@ -52,9 +52,9 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.473,
-  "BAK": 4.168,
-  "OVRL": 3.285,
+  "SIG": 3.474,
+  "BAK": 4.17,
+  "OVRL": 3.286,
   "tramos": 5
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
@@ -76,29 +76,29 @@
    "80-300Hz": 38.21,
    "300-1000Hz": 41.63,
    "1000-3000Hz": 34.43,
-   "3000-6000Hz": 29.2,
+   "3000-6000Hz": 29.19,
    "6000-10000Hz": 17.6,
-   "10000-16000Hz": 3.7
+   "10000-16000Hz": 3.67
   },
   "cambio_db": {
    "80-300Hz": -0.46,
    "300-1000Hz": -0.5,
    "1000-3000Hz": -0.59,
-   "3000-6000Hz": -0.57,
+   "3000-6000Hz": -0.58,
    "6000-10000Hz": -0.8,
-   "10000-16000Hz": -2.95
+   "10000-16000Hz": -2.98
   }
  },
  "quitado": {
   "nivel_relativo_a_voz_db": -23.5,
-  "correlacion_con_espectro_de_voz": 0.982
+  "correlacion_con_espectro_de_voz": 0.983
  },
  "whisper": {
   "palabras_antes": 162,
-  "palabras_despues": 163,
-  "diferencia": 0.0092,
-  "antes": "Ese rojo del cielo en Navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en China alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del",
-  "despues": "Ese rojo del cielo en Navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en China alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del"
+  "palabras_despues": 161,
+  "diferencia": 0.0217,
+  "antes": "ese rojo del cielo en navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en china alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del",
+  "despues": "ese rojo del cielo en navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en china alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del"
  },
  "sonoridad": {
   "original_lufs": -15.1,
@@ -124,7 +124,7 @@
   "cuadros_antes": 1388,
   "cuadros_despues": 1388,
   "aac_kbps_antes": 109,
-  "aac_kbps_despues": 169,
+  "aac_kbps_despues": 168,
   "video_md5_igual": true
  },
  "aceptada": true,

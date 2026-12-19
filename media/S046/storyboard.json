@@ -369,6 +369,13 @@
    "audio": "media/S046/voz/s04.wav",
    "pausa": 0.22,
    "dur": 4.14,
+   "acentos": [
+    {
+     "f": 65,
+     "tipo": "golpe",
+     "w": "salitre"
+    }
+   ],
    "stickers": [
     {
      "n": "canon",
@@ -376,14 +383,7 @@
      "a": 15
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 65,
-     "tipo": "golpe",
-     "w": "salitre"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",
@@ -559,6 +559,13 @@
    "audio": "media/S046/voz/s06.wav",
    "pausa": 0.22,
    "dur": 2.8,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "golpe",
+     "w": "mil"
+    }
+   ],
    "stickers": [
     {
      "n": "termometro",
@@ -566,14 +573,7 @@
      "a": 57
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 57,
-     "tipo": "golpe",
-     "w": "mil"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",

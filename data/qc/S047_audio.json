@@ -52,9 +52,9 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.492,
-  "BAK": 4.143,
-  "OVRL": 3.285,
+  "SIG": 3.49,
+  "BAK": 4.146,
+  "OVRL": 3.284,
   "tramos": 5
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
@@ -76,29 +76,29 @@
    "80-300Hz": 38.17,
    "300-1000Hz": 41.57,
    "1000-3000Hz": 34.79,
-   "3000-6000Hz": 29.2,
+   "3000-6000Hz": 29.19,
    "6000-10000Hz": 20.42,
-   "10000-16000Hz": 6.56
+   "10000-16000Hz": 6.58
   },
   "cambio_db": {
    "80-300Hz": -0.47,
    "300-1000Hz": -0.5,
    "1000-3000Hz": -0.55,
-   "3000-6000Hz": -0.56,
+   "3000-6000Hz": -0.57,
    "6000-10000Hz": -0.52,
-   "10000-16000Hz": -1.76
+   "10000-16000Hz": -1.74
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.6,
+  "nivel_relativo_a_voz_db": -23.7,
   "correlacion_con_espectro_de_voz": 0.982
  },
  "whisper": {
   "palabras_antes": 171,
-  "palabras_despues": 170,
-  "diferencia": 0.0147,
-  "antes": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca. Y ahí los vasos se cierran con el frío y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, au",
-  "despues": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca y ahí los vasos se cierran con el frío y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, aun"
+  "palabras_despues": 171,
+  "diferencia": 0.0058,
+  "antes": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum! Pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca. Y ahí los vasos se cierran con el frío. Y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, au",
+  "despues": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca. Y ahí los vasos se cierran con el frío, y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, a"
  },
  "sonoridad": {
   "original_lufs": -15.0,
@@ -124,7 +124,7 @@
   "cuadros_antes": 1398,
   "cuadros_despues": 1398,
   "aac_kbps_antes": 108,
-  "aac_kbps_despues": 167,
+  "aac_kbps_despues": 168,
   "video_md5_igual": true
  },
  "aceptada": true,
