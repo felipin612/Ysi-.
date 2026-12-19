@@ -31,6 +31,9 @@ M0129 · conocimiento · publicacion [HIPÓTESIS] · YouTube vía Buffer: isAiGe
 M0135 · conocimiento · publicacion · Composio YouTube: cupo compartido agotado; Analytics sí funciona
    19/12 02:20 ART: YouTube Data API por Composio respondió 403 quotaExceeded (canal, videos, comentarios, miniatura); YouTube Analytics (QUERY_ANALYTICS) funciona. Herramientas de subida/edición de Composio no aceptan publishAt. Windsor update_video_thumbnail funcionó (canal acepta miniaturas personalizadas).
    fuente: auditoría 19/12 · registrada 2026-12-19T02:26
+M0137 · conocimiento · publicacion · Envío inmediato de madrugada choca con el límite de YouTube
+   19/12 02:17 ART S034 salió 'ahora' en IG y TikTok, pero su post de YouTube quedó en error (límite diario: L008 se había subido esa madrugada). Reprogramado al 22/12 19:30 (día libre). Antes de un envío inmediato a YouTube, contar subidas de las 22–24 h previas.
+   fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
 
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)
@@ -62,6 +65,9 @@ M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
 M0109 · metodo · publicacion [HIPÓTESIS] · YouTube: 1 subida por día a la noche, ≥22 h entre subidas
    Desde 16/12: cada día una sola subida a YouTube (largo 18:00 o Short 19:30); Shorts de YouTube a las 19:30, no 12:30/13:00; nada de Windsor extra en días de largo. Backlog de YouTube (S029, S033, S036–S041) después del 26/12. Reemplaza M0105 (máx. 1 Short por día, que no evitó el rechazo de S028).
    fuente: ciclo Vigilancia 16/12 tarde · registrada 2026-12-16T15:17
+M0138 · metodo · publicacion · Cupo de Buffer liberado: programar en cuanto salen los anteriores
+   19/12: con S034 IG/TikTok enviados quedaron 8/10 por canal y entraron S043 y S044 (subir con upload_asset desde la rama publicar y create_post con el id). S045 IG/TikTok queda esperando cupo (sale 19/12 S035).
+   fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0105 [reemplazada → M0109] YouTube: máx. 1 Short por día al programar

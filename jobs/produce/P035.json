@@ -1,0 +1,9 @@
+{
+ "id": "P035",
+ "piezas": ["S046", "S047"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-19T08:25:00-03:00",
+ "creado_por": "director",
+ "nota": "Corrección visual tras revisar las hojas de control de P034 (GATE PASS): los stickers automáticos ponían un volcán en S046 s11 (por 'se lava') y un avión en S047 s06 (por 'viaja'), dibujos sin relación con lo que se dice (orden 16/12, recursos visuales con razón de ser). Se apagan en esas dos escenas (\"stickers\": []). Mismas voces del conector (sin créditos nuevos), mismos datos y fuentes. No es un reintento de P034: es una versión corregida antes de programar."
+}

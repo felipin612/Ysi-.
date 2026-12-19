@@ -1070,14 +1070,7 @@
    "audio": "media/S046/voz/s11.wav",
    "pausa": 0.22,
    "dur": 2.76,
-   "stickers": [
-    {
-     "n": "volcan",
-     "en": "lava",
-     "a": 48
-    }
-   ],
-   "stickers_auto": true,
+   "stickers": [],
    "acentos": [
     {
      "f": 51,

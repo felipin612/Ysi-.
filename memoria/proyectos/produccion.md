@@ -2,6 +2,11 @@
 
 # Memoria · produccion
 
+## conocimiento
+M0139 · conocimiento · produccion · Fuegos artificiales: fuentes discrepan en cobre y sodio
+   Northeastern (2017) dice 'copper burns green' y 'sodium burns orange'; The Conversation (2019) y PBS NOVA (2022) dicen cobre azul y sodio amarillo (bario verde). Se usó la versión de dos fuentes (S046).
+   fuente: verificación S046 19/12 · registrada 2026-12-19T08:05
+
 ## error
 M0047 · error · produccion · gancho 5,06 s y 15 palabras (máx. 5,5 s y 14)
    qué: Pedido P023 (L008, largo 18/12) con GATE FAIL R06

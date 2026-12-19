@@ -569,14 +569,7 @@
    "audio": "media/S047/voz/s06.wav",
    "pausa": 0.22,
    "dur": 3.26,
-   "stickers": [
-    {
-     "n": "avion",
-     "en": "viaja",
-     "a": 14
-    }
-   ],
-   "stickers_auto": true,
+   "stickers": [],
    "acentos": [
     {
      "f": 44,
