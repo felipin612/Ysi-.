@@ -1,9 +1,38 @@
 {
  "id": "P034",
- "piezas": ["S046", "S047"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S046",
+  "S047"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-19T08:30:00-03:00",
  "creado_por": "director",
- "nota": "Cortos del 25/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, guion dinámico y estrategia viral r017 desde el principio (GUION OK) y miniatura con referencias (MINIATURA OK): S046 ¿por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, voz Marcos, 25/12 12:30; The Conversation, PBS NOVA, Northeastern), S047 ¿por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, voz Marcos, 25/12 19:30; Cleveland Clinic, Johns Hopkins, Houston Methodist, ScienceDaily/EurekAlert 2012). Voces con el conector de ElevenLabs (27 frases, 886 créditos según el conector, voice_settings 16/12) bajadas con voz_conector.yml. No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas)."
+ "nota": "Cortos del 25/12 (serie datos curiosos, sin remisión al largo, R15), estilo cine, guion dinámico y estrategia viral r017 desde el principio (GUION OK) y miniatura con referencias (MINIATURA OK): S046 ¿por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, voz Marcos, 25/12 12:30; The Conversation, PBS NOVA, Northeastern), S047 ¿por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, voz Marcos, 25/12 19:30; Cleveland Clinic, Johns Hopkins, Houston Methodist, ScienceDaily/EurekAlert 2012). Voces con el conector de ElevenLabs (27 frases, 886 créditos según el conector, voice_settings 16/12) bajadas con voz_conector.yml. No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas).",
+ "inicio": "2026-12-19T08:05:09-03:00",
+ "resultados": {
+  "S046": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S046.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S046_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S046/S046_mini_movil.jpg",
+   "duracion": 46.18,
+   "formato": "9:16",
+   "segundos": 403
+  },
+  "S047": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S047.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S047_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S047/S047_mini_movil.jpg",
+   "duracion": 46.48,
+   "formato": "9:16",
+   "segundos": 385
+  }
+ },
+ "fin": "2026-12-19T08:18:17-03:00"
 }

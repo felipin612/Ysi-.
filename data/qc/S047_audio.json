@@ -1,0 +1,132 @@
+{
+ "pieza": "S047",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.411,
+  "BAK": 4.029,
+  "OVRL": 3.166,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.477,
+   "BAK": 4.118,
+   "OVRL": 3.262,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.0
+  },
+  "limite_30dB": {
+   "SIG": 3.477,
+   "BAK": 4.117,
+   "OVRL": 3.261,
+   "tramos": 5,
+   "soplido_reduccion_db": 0.9
+  },
+  "doble_pasada": {
+   "SIG": 3.503,
+   "BAK": 4.141,
+   "OVRL": 3.294,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.467,
+   "BAK": 4.119,
+   "OVRL": 3.253,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.8
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.487,
+   "BAK": 4.141,
+   "OVRL": 3.279,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.485,
+   "BAK": 4.14,
+   "OVRL": 3.278,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.492,
+  "BAK": 4.143,
+  "OVRL": 3.285,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.5,
+  "despues": -8.6,
+  "reduccion_db": 5.1,
+  "cuadros": 63
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.64,
+   "300-1000Hz": 42.07,
+   "1000-3000Hz": 35.34,
+   "3000-6000Hz": 29.76,
+   "6000-10000Hz": 20.94,
+   "10000-16000Hz": 8.32
+  },
+  "despues": {
+   "80-300Hz": 38.17,
+   "300-1000Hz": 41.57,
+   "1000-3000Hz": 34.79,
+   "3000-6000Hz": 29.2,
+   "6000-10000Hz": 20.42,
+   "10000-16000Hz": 6.56
+  },
+  "cambio_db": {
+   "80-300Hz": -0.47,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.56,
+   "6000-10000Hz": -0.52,
+   "10000-16000Hz": -1.76
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.982
+ },
+ "whisper": {
+  "palabras_antes": 171,
+  "palabras_despues": 170,
+  "diferencia": 0.0147,
+  "antes": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca. Y ahí los vasos se cierran con el frío y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, au",
+  "despues": "El helado no te congela el cerebro, te engaña la frente. ¿Te pasó? Un trago de algo helado y ¡pum!, pinchazo en la frente. Resulta que el frío toca el paladar, el techo de tu boca y ahí los vasos se cierran con el frío y de golpe se abren. Como una manguera que apretas y soltas, sale todo junto. Ese aviso viaja por el nervio trigémino, que también llega a la frente. Por eso te duele la frente, aun"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.2,
+  "final_lufs": -15.0,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.7,
+  "duracion_despues": 46.634,
+  "cuadros_antes": 1398,
+  "cuadros_despues": 1398,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 167,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

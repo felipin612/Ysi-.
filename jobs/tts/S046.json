@@ -82,5 +82,1038 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S046/voz/s01.wav",
+   "dur": 1.78,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese rojo del cielo en navidad es un metal"
+   },
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "rojo",
+     "t0": 0.196,
+     "t1": 0.482
+    },
+    {
+     "w": "del",
+     "t0": 0.482,
+     "t1": 0.571
+    },
+    {
+     "w": "cielo",
+     "t0": 0.571,
+     "t1": 0.821
+    },
+    {
+     "w": "en",
+     "t0": 0.821,
+     "t1": 0.964
+    },
+    {
+     "w": "Navidad",
+     "t0": 0.964,
+     "t1": 1.304
+    },
+    {
+     "w": "es",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "un",
+     "t0": 1.411,
+     "t1": 1.5
+    },
+    {
+     "w": "metal.",
+     "t0": 1.5,
+     "t1": 1.696
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S046/voz/s02.wav",
+   "dur": 3.2,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el verde que ves y el azul cada color tiene su ingrediente"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "el",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "verde",
+     "t0": 0.25,
+     "t1": 0.411
+    },
+    {
+     "w": "que",
+     "t0": 0.411,
+     "t1": 0.589
+    },
+    {
+     "w": "ves?",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "¿Y",
+     "t0": 0.768,
+     "t1": 1.321
+    },
+    {
+     "w": "el",
+     "t0": 1.321,
+     "t1": 1.429
+    },
+    {
+     "w": "azul?",
+     "t0": 1.429,
+     "t1": 1.625
+    },
+    {
+     "w": "¡Cada",
+     "t0": 1.946,
+     "t1": 2.161
+    },
+    {
+     "w": "color",
+     "t0": 2.161,
+     "t1": 2.357
+    },
+    {
+     "w": "tiene",
+     "t0": 2.357,
+     "t1": 2.536
+    },
+    {
+     "w": "su",
+     "t0": 2.536,
+     "t1": 2.679
+    },
+    {
+     "w": "ingrediente!",
+     "t0": 2.679,
+     "t1": 3.107
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S046/voz/s03.wav",
+   "dur": 3.2,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todo arranco en china alquimistas armaron los primeros cerca del ano ochocientos"
+   },
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "arrancó",
+     "t0": 0.179,
+     "t1": 0.554
+    },
+    {
+     "w": "en",
+     "t0": 0.554,
+     "t1": 0.625
+    },
+    {
+     "w": "China:",
+     "t0": 0.625,
+     "t1": 0.857
+    },
+    {
+     "w": "alquimistas",
+     "t0": 1.071,
+     "t1": 1.482
+    },
+    {
+     "w": "armaron",
+     "t0": 1.482,
+     "t1": 1.839
+    },
+    {
+     "w": "los",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "primeros",
+     "t0": 1.964,
+     "t1": 2.339
+    },
+    {
+     "w": "cerca",
+     "t0": 2.339,
+     "t1": 2.482
+    },
+    {
+     "w": "del",
+     "t0": 2.482,
+     "t1": 2.732
+    },
+    {
+     "w": "año",
+     "t0": 2.732,
+     "t1": 2.893
+    },
+    {
+     "w": "ochocientos.",
+     "t0": 2.893,
+     "t1": 3.107
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S046/voz/s04.wav",
+   "dur": 3.82,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.897,
+    "tomas": 1,
+    "oido": "la receta polvor a negra tres cuartos de salitre y el resto carbon y azufre"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "receta?",
+     "t0": 0.161,
+     "t1": 0.5
+    },
+    {
+     "w": "Pólvora",
+     "t0": 0.5,
+     "t1": 1.268
+    },
+    {
+     "w": "negra:",
+     "t0": 1.268,
+     "t1": 1.482
+    },
+    {
+     "w": "tres",
+     "t0": 1.554,
+     "t1": 1.643
+    },
+    {
+     "w": "cuartos",
+     "t0": 1.643,
+     "t1": 2.0
+    },
+    {
+     "w": "de",
+     "t0": 2.0,
+     "t1": 2.054
+    },
+    {
+     "w": "salitre,",
+     "t0": 2.054,
+     "t1": 2.482
+    },
+    {
+     "w": "y",
+     "t0": 2.482,
+     "t1": 2.696
+    },
+    {
+     "w": "el",
+     "t0": 2.696,
+     "t1": 2.804
+    },
+    {
+     "w": "resto",
+     "t0": 2.804,
+     "t1": 2.982
+    },
+    {
+     "w": "carbón",
+     "t0": 3.107,
+     "t1": 3.357
+    },
+    {
+     "w": "y",
+     "t0": 3.357,
+     "t1": 3.429
+    },
+    {
+     "w": "azufre.",
+     "t0": 3.429,
+     "t1": 3.732
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S046/voz/s05.wav",
+   "dur": 4.18,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que en los anos mil ochocientos treinta pirotecnicos italianos cambiaron la receta"
+   },
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "que",
+     "t0": 0.393,
+     "t1": 0.482
+    },
+    {
+     "w": "en",
+     "t0": 0.482,
+     "t1": 0.589
+    },
+    {
+     "w": "los",
+     "t0": 0.589,
+     "t1": 0.679
+    },
+    {
+     "w": "años",
+     "t0": 0.679,
+     "t1": 0.857
+    },
+    {
+     "w": "mil",
+     "t0": 0.857,
+     "t1": 1.179
+    },
+    {
+     "w": "ochocientos",
+     "t0": 1.179,
+     "t1": 1.5
+    },
+    {
+     "w": "treinta,",
+     "t0": 1.5,
+     "t1": 1.821
+    },
+    {
+     "w": "pirotécnicos",
+     "t0": 1.821,
+     "t1": 2.804
+    },
+    {
+     "w": "italianos",
+     "t0": 2.804,
+     "t1": 3.286
+    },
+    {
+     "w": "cambiaron",
+     "t0": 3.286,
+     "t1": 3.643
+    },
+    {
+     "w": "la",
+     "t0": 3.643,
+     "t1": 3.732
+    },
+    {
+     "w": "receta.",
+     "t0": 3.732,
+     "t1": 4.089
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S046/voz/s06.wav",
+   "dur": 2.39,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.818,
+    "tomas": 1,
+    "oido": "y la llama paso de uno setecientos a dos cero grados"
+   },
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "la",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "llama",
+     "t0": 0.214,
+     "t1": 0.375
+    },
+    {
+     "w": "pasó",
+     "t0": 0.375,
+     "t1": 0.643
+    },
+    {
+     "w": "de",
+     "t0": 0.643,
+     "t1": 0.821
+    },
+    {
+     "w": "mil",
+     "t0": 0.821,
+     "t1": 0.929
+    },
+    {
+     "w": "setecientos",
+     "t0": 0.929,
+     "t1": 1.357
+    },
+    {
+     "w": "a",
+     "t0": 1.357,
+     "t1": 1.643
+    },
+    {
+     "w": "dos",
+     "t0": 1.643,
+     "t1": 1.786
+    },
+    {
+     "w": "mil",
+     "t0": 1.786,
+     "t1": 1.911
+    },
+    {
+     "w": "grados!",
+     "t0": 1.911,
+     "t1": 2.304
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S046/voz/s07.wav",
+   "dur": 4.08,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.903,
+    "tomas": 1,
+    "oido": "y ahi con ese calor los electrones del metal saltan y al volver larga en luz"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "con",
+     "t0": 0.25,
+     "t1": 0.429
+    },
+    {
+     "w": "ese",
+     "t0": 0.429,
+     "t1": 0.571
+    },
+    {
+     "w": "calor,",
+     "t0": 0.571,
+     "t1": 0.821
+    },
+    {
+     "w": "los",
+     "t0": 0.821,
+     "t1": 1.321
+    },
+    {
+     "w": "electrones",
+     "t0": 1.321,
+     "t1": 1.786
+    },
+    {
+     "w": "del",
+     "t0": 1.786,
+     "t1": 1.839
+    },
+    {
+     "w": "metal",
+     "t0": 1.839,
+     "t1": 2.089
+    },
+    {
+     "w": "saltan…",
+     "t0": 2.089,
+     "t1": 2.607
+    },
+    {
+     "w": "y",
+     "t0": 2.607,
+     "t1": 3.25
+    },
+    {
+     "w": "al",
+     "t0": 3.25,
+     "t1": 3.321
+    },
+    {
+     "w": "volver,",
+     "t0": 3.321,
+     "t1": 3.536
+    },
+    {
+     "w": "largan",
+     "t0": 3.536,
+     "t1": 3.839
+    },
+    {
+     "w": "luz.",
+     "t0": 3.839,
+     "t1": 3.982
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S046/voz/s08.wav",
+   "dur": 3.92,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.667,
+    "tomas": 1,
+    "oido": "y cada metal tiene su color estroncios rojos odio amarillo vario verde"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "cada",
+     "t0": 0.107,
+     "t1": 0.268
+    },
+    {
+     "w": "metal",
+     "t0": 0.268,
+     "t1": 0.536
+    },
+    {
+     "w": "tiene",
+     "t0": 0.536,
+     "t1": 0.768
+    },
+    {
+     "w": "su",
+     "t0": 0.768,
+     "t1": 0.946
+    },
+    {
+     "w": "color:",
+     "t0": 0.946,
+     "t1": 1.179
+    },
+    {
+     "w": "estroncio",
+     "t0": 1.179,
+     "t1": 1.661
+    },
+    {
+     "w": "rojo,",
+     "t0": 1.661,
+     "t1": 2.143
+    },
+    {
+     "w": "sodio",
+     "t0": 2.143,
+     "t1": 2.625
+    },
+    {
+     "w": "amarillo,",
+     "t0": 2.625,
+     "t1": 3.018
+    },
+    {
+     "w": "bario",
+     "t0": 3.018,
+     "t1": 3.357
+    },
+    {
+     "w": "verde.",
+     "t0": 3.357,
+     "t1": 3.821
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S046/voz/s09.wav",
+   "dur": 3.42,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es como una firma cada atomo deja su color y no lo puede falsificar"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "como",
+     "t0": 0.179,
+     "t1": 0.321
+    },
+    {
+     "w": "una",
+     "t0": 0.321,
+     "t1": 0.446
+    },
+    {
+     "w": "firma:",
+     "t0": 0.446,
+     "t1": 0.768
+    },
+    {
+     "w": "cada",
+     "t0": 1.125,
+     "t1": 1.286
+    },
+    {
+     "w": "átomo",
+     "t0": 1.286,
+     "t1": 1.589
+    },
+    {
+     "w": "deja",
+     "t0": 1.589,
+     "t1": 1.786
+    },
+    {
+     "w": "su",
+     "t0": 1.786,
+     "t1": 1.946
+    },
+    {
+     "w": "color",
+     "t0": 1.946,
+     "t1": 2.196
+    },
+    {
+     "w": "y",
+     "t0": 2.196,
+     "t1": 2.429
+    },
+    {
+     "w": "no",
+     "t0": 2.429,
+     "t1": 2.536
+    },
+    {
+     "w": "lo",
+     "t0": 2.536,
+     "t1": 2.625
+    },
+    {
+     "w": "puede",
+     "t0": 2.625,
+     "t1": 2.804
+    },
+    {
+     "w": "falsificar.",
+     "t0": 2.804,
+     "t1": 3.339
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S046/voz/s10.wav",
+   "dur": 2.59,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "y el azul agel azul es la pesadilla de los pirotecnicos"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "azul?",
+     "t0": 0.214,
+     "t1": 0.411
+    },
+    {
+     "w": "Ah,",
+     "t0": 0.411,
+     "t1": 0.652
+    },
+    {
+     "w": "el",
+     "t0": 0.652,
+     "t1": 0.893
+    },
+    {
+     "w": "azul",
+     "t0": 0.893,
+     "t1": 1.089
+    },
+    {
+     "w": "es",
+     "t0": 1.089,
+     "t1": 1.232
+    },
+    {
+     "w": "la",
+     "t0": 1.232,
+     "t1": 1.339
+    },
+    {
+     "w": "pesadilla",
+     "t0": 1.339,
+     "t1": 1.768
+    },
+    {
+     "w": "de",
+     "t0": 1.768,
+     "t1": 1.875
+    },
+    {
+     "w": "los",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "pirotécnicos.",
+     "t0": 1.964,
+     "t1": 2.5
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S046/voz/s11.wav",
+   "dur": 2.44,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sale del cobre pero con calor de mas se lava y queda blanco"
+   },
+   "palabras": [
+    {
+     "w": "Sale",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "del",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "cobre,",
+     "t0": 0.304,
+     "t1": 0.589
+    },
+    {
+     "w": "pero",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "con",
+     "t0": 0.768,
+     "t1": 0.964
+    },
+    {
+     "w": "calor",
+     "t0": 0.964,
+     "t1": 1.179
+    },
+    {
+     "w": "de",
+     "t0": 1.179,
+     "t1": 1.286
+    },
+    {
+     "w": "más",
+     "t0": 1.286,
+     "t1": 1.446
+    },
+    {
+     "w": "se",
+     "t0": 1.446,
+     "t1": 1.589
+    },
+    {
+     "w": "lava",
+     "t0": 1.589,
+     "t1": 1.732
+    },
+    {
+     "w": "y",
+     "t0": 1.732,
+     "t1": 1.875
+    },
+    {
+     "w": "queda",
+     "t0": 1.875,
+     "t1": 2.071
+    },
+    {
+     "w": "blanco.",
+     "t0": 2.071,
+     "t1": 2.357
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S046/voz/s12.wav",
+   "dur": 2.91,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y encima el cielo de noche ya es azul oscuro se camufla"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "encima,",
+     "t0": 0.107,
+     "t1": 0.393
+    },
+    {
+     "w": "el",
+     "t0": 0.393,
+     "t1": 0.554
+    },
+    {
+     "w": "cielo",
+     "t0": 0.554,
+     "t1": 0.732
+    },
+    {
+     "w": "de",
+     "t0": 0.732,
+     "t1": 0.875
+    },
+    {
+     "w": "noche",
+     "t0": 0.875,
+     "t1": 1.071
+    },
+    {
+     "w": "ya",
+     "t0": 1.071,
+     "t1": 1.286
+    },
+    {
+     "w": "es",
+     "t0": 1.286,
+     "t1": 1.411
+    },
+    {
+     "w": "azul",
+     "t0": 1.411,
+     "t1": 1.625
+    },
+    {
+     "w": "oscuro:",
+     "t0": 1.625,
+     "t1": 2.0
+    },
+    {
+     "w": "¡se",
+     "t0": 2.232,
+     "t1": 2.357
+    },
+    {
+     "w": "camufla!",
+     "t0": 2.357,
+     "t1": 2.821
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S046/voz/s13.wav",
+   "dur": 3.5,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en ano nuevo busca el azul y mandaselo a quien mire el cielo con vos"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "Año",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "Nuevo,",
+     "t0": 0.268,
+     "t1": 0.482
+    },
+    {
+     "w": "buscá",
+     "t0": 0.482,
+     "t1": 0.964
+    },
+    {
+     "w": "el",
+     "t0": 0.964,
+     "t1": 1.143
+    },
+    {
+     "w": "azul…",
+     "t0": 1.143,
+     "t1": 1.357
+    },
+    {
+     "w": "y",
+     "t0": 1.357,
+     "t1": 1.964
+    },
+    {
+     "w": "mandáselo",
+     "t0": 1.964,
+     "t1": 2.393
+    },
+    {
+     "w": "a",
+     "t0": 2.393,
+     "t1": 2.446
+    },
+    {
+     "w": "quien",
+     "t0": 2.446,
+     "t1": 2.536
+    },
+    {
+     "w": "mire",
+     "t0": 2.536,
+     "t1": 2.804
+    },
+    {
+     "w": "el",
+     "t0": 2.804,
+     "t1": 2.911
+    },
+    {
+     "w": "cielo",
+     "t0": 2.911,
+     "t1": 3.089
+    },
+    {
+     "w": "con",
+     "t0": 3.089,
+     "t1": 3.286
+    },
+    {
+     "w": "vos.",
+     "t0": 3.286,
+     "t1": 3.411
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s06",
+  "s08"
+ ],
+ "finished": "2026-12-19T11:05:40+0000",
+ "seconds": 25
 }

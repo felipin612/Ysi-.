@@ -1,0 +1,132 @@
+{
+ "pieza": "S046",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.405,
+  "BAK": 4.061,
+  "OVRL": 3.181,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.465,
+   "BAK": 4.132,
+   "OVRL": 3.262,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.7
+  },
+  "limite_30dB": {
+   "SIG": 3.461,
+   "BAK": 4.13,
+   "OVRL": 3.256,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.6
+  },
+  "doble_pasada": {
+   "SIG": 3.483,
+   "BAK": 4.16,
+   "OVRL": 3.29,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.461,
+   "BAK": 4.146,
+   "OVRL": 3.265,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.479,
+   "BAK": 4.171,
+   "OVRL": 3.292,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.479,
+   "BAK": 4.173,
+   "OVRL": 3.293,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.473,
+  "BAK": 4.168,
+  "OVRL": 3.285,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.2,
+  "despues": -12.4,
+  "reduccion_db": 7.2,
+  "cuadros": 89
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.67,
+   "300-1000Hz": 42.13,
+   "1000-3000Hz": 35.02,
+   "3000-6000Hz": 29.77,
+   "6000-10000Hz": 18.4,
+   "10000-16000Hz": 6.65
+  },
+  "despues": {
+   "80-300Hz": 38.21,
+   "300-1000Hz": 41.63,
+   "1000-3000Hz": 34.43,
+   "3000-6000Hz": 29.2,
+   "6000-10000Hz": 17.6,
+   "10000-16000Hz": 3.7
+  },
+  "cambio_db": {
+   "80-300Hz": -0.46,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.59,
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.8,
+   "10000-16000Hz": -2.95
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.5,
+  "correlacion_con_espectro_de_voz": 0.982
+ },
+ "whisper": {
+  "palabras_antes": 162,
+  "palabras_despues": 163,
+  "diferencia": 0.0092,
+  "antes": "Ese rojo del cielo en Navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en China alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del",
+  "despues": "Ese rojo del cielo en Navidad es un metal y el verde que ves y el azul cada color tiene su ingrediente todo arrancó en China alquimistas armaron los primeros cerca del año 8 la receta polvor a negra tres cuartos de salitre y el resto carbón y azufre resulta que en los años 1830 pirotécnicos italianos cambiaron la receta y la llama pasó de 1.700 a 2.000 grados y ahí con ese calor los electrones del"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.1,
+  "final_lufs": -15.1,
+  "final_tp": -2.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.293,
+  "duracion_despues": 46.293,
+  "cuadros_antes": 1388,
+  "cuadros_despues": 1388,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:02:18-03:00",
+ "actualizado": "2026-12-19T08:18:07-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S045: 1 escenas 3D con Blender (3s)",
+   "tarea": "S047: 2 escenas 3D con Blender (6s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:22:30-03:00",
+   "ultima_actividad": "2026-12-19T08:13:48-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "S046–S047: 27 frases con el conector de ElevenLabs (886 créditos), voz_conector 27/27",
+   "tarea": "Limpieza de audio S047: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:17-03:00",
+   "ultima_actividad": "2026-12-19T08:17:52-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S045",
+   "tarea": "Render S047",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:25:40-03:00",
+   "ultima_actividad": "2026-12-19T08:16:29-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S045 (primer cuadro del video)",
+   "tarea": "Portada S047 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:27:47-03:00",
+   "ultima_actividad": "2026-12-19T08:17:58-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S045: GATE PASS",
+   "tarea": "S047: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:27:58-03:00",
+   "ultima_actividad": "2026-12-19T08:18:07-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

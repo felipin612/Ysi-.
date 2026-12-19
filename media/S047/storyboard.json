@@ -26,7 +26,85 @@
    "escenario": "campo",
    "fondo3d": "cerebro",
    "narracion": "El helado no te congela el cerebro. Te engaña la *frente*.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "helado",
+     "t0": 0.143,
+     "t1": 0.411
+    },
+    {
+     "w": "no",
+     "t0": 0.411,
+     "t1": 0.554
+    },
+    {
+     "w": "te",
+     "t0": 0.554,
+     "t1": 0.661
+    },
+    {
+     "w": "congela",
+     "t0": 0.661,
+     "t1": 1.036
+    },
+    {
+     "w": "el",
+     "t0": 1.036,
+     "t1": 1.143
+    },
+    {
+     "w": "cerebro.",
+     "t0": 1.143,
+     "t1": 1.5
+    },
+    {
+     "w": "Te",
+     "t0": 1.661,
+     "t1": 1.732
+    },
+    {
+     "w": "engaña",
+     "t0": 1.732,
+     "t1": 2.018
+    },
+    {
+     "w": "la",
+     "t0": 2.018,
+     "t1": 2.107
+    },
+    {
+     "w": "frente.",
+     "t0": 2.107,
+     "t1": 2.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el helado no te congela el cerebro te engana la frente"
+   },
+   "audio": "media/S047/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "frente"
+    }
+   ],
+   "fondo3d_src": "3d/S047/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -35,7 +113,94 @@
    "objeto": "hielo",
    "escenario": "campo",
    "narracion": "¿Te pasó? Un trago de algo helado y ¡pum!, *pinchazo* en la frente.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "pasó?",
+     "t0": 0.143,
+     "t1": 0.375
+    },
+    {
+     "w": "Un",
+     "t0": 0.893,
+     "t1": 1.054
+    },
+    {
+     "w": "trago",
+     "t0": 1.054,
+     "t1": 1.304
+    },
+    {
+     "w": "de",
+     "t0": 1.304,
+     "t1": 1.393
+    },
+    {
+     "w": "algo",
+     "t0": 1.393,
+     "t1": 1.536
+    },
+    {
+     "w": "helado",
+     "t0": 1.536,
+     "t1": 1.839
+    },
+    {
+     "w": "y",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "¡pum!,",
+     "t0": 2.018,
+     "t1": 2.375
+    },
+    {
+     "w": "pinchazo",
+     "t0": 2.696,
+     "t1": 3.107
+    },
+    {
+     "w": "en",
+     "t0": 3.107,
+     "t1": 3.214
+    },
+    {
+     "w": "la",
+     "t0": 3.214,
+     "t1": 3.304
+    },
+    {
+     "w": "frente.",
+     "t0": 3.304,
+     "t1": 3.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te paso un trago de algo helado y pum pinchazo en la frente"
+   },
+   "audio": "media/S047/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.89,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 84,
+     "tipo": "golpe",
+     "w": "pinchazo"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -46,7 +211,93 @@
    "escenario": "interior",
    "forma": 5,
    "narracion": "Resulta que el frío toca el *paladar*: el techo de tu boca.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.446
+    },
+    {
+     "w": "que",
+     "t0": 0.446,
+     "t1": 0.536
+    },
+    {
+     "w": "el",
+     "t0": 0.536,
+     "t1": 0.643
+    },
+    {
+     "w": "frío",
+     "t0": 0.643,
+     "t1": 0.857
+    },
+    {
+     "w": "toca",
+     "t0": 0.857,
+     "t1": 1.107
+    },
+    {
+     "w": "el",
+     "t0": 1.107,
+     "t1": 1.214
+    },
+    {
+     "w": "paladar:",
+     "t0": 1.214,
+     "t1": 1.589
+    },
+    {
+     "w": "el",
+     "t0": 1.821,
+     "t1": 1.893
+    },
+    {
+     "w": "techo",
+     "t0": 1.893,
+     "t1": 2.143
+    },
+    {
+     "w": "de",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "tu",
+     "t0": 2.232,
+     "t1": 2.339
+    },
+    {
+     "w": "boca.",
+     "t0": 2.339,
+     "t1": 2.518
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que el frio toca el paladar el techo de tu boca"
+   },
+   "audio": "media/S047/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 2.92,
+   "stickers": [
+    {
+     "n": "hielo",
+     "en": "frío",
+     "a": 19
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 39,
+     "tipo": "golpe",
+     "w": "paladar"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -59,7 +310,99 @@
    "escenario": "laboratorio",
    "fuente": "Johns Hopkins · Houston Methodist",
    "narracion": "Y ahí los vasos se *cierran* con el frío… y de golpe se abren.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "los",
+     "t0": 0.214,
+     "t1": 0.357
+    },
+    {
+     "w": "vasos",
+     "t0": 0.357,
+     "t1": 0.661
+    },
+    {
+     "w": "se",
+     "t0": 0.661,
+     "t1": 0.786
+    },
+    {
+     "w": "cierran",
+     "t0": 0.786,
+     "t1": 1.107
+    },
+    {
+     "w": "con",
+     "t0": 1.107,
+     "t1": 1.232
+    },
+    {
+     "w": "el",
+     "t0": 1.232,
+     "t1": 1.375
+    },
+    {
+     "w": "frío…",
+     "t0": 1.375,
+     "t1": 1.661
+    },
+    {
+     "w": "y",
+     "t0": 1.661,
+     "t1": 2.036
+    },
+    {
+     "w": "de",
+     "t0": 2.036,
+     "t1": 2.125
+    },
+    {
+     "w": "golpe",
+     "t0": 2.125,
+     "t1": 2.25
+    },
+    {
+     "w": "se",
+     "t0": 2.25,
+     "t1": 2.464
+    },
+    {
+     "w": "abren.",
+     "t0": 2.464,
+     "t1": 2.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi los vasos se cierran con el frio y de golpe se abren"
+   },
+   "audio": "media/S047/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.07,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 77,
+     "tipo": "golpe",
+     "w": "abren"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -68,7 +411,75 @@
    "escenario": "campo",
    "forma": 0,
    "narracion": "Como una manguera que apretás y soltás: ¡sale todo *junto*!",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Como",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "una",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "manguera",
+     "t0": 0.339,
+     "t1": 0.679
+    },
+    {
+     "w": "que",
+     "t0": 0.679,
+     "t1": 0.768
+    },
+    {
+     "w": "apretás",
+     "t0": 0.768,
+     "t1": 1.089
+    },
+    {
+     "w": "y",
+     "t0": 1.089,
+     "t1": 1.161
+    },
+    {
+     "w": "soltás:",
+     "t0": 1.161,
+     "t1": 1.536
+    },
+    {
+     "w": "¡sale",
+     "t0": 1.714,
+     "t1": 1.929
+    },
+    {
+     "w": "todo",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "junto!",
+     "t0": 2.107,
+     "t1": 2.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como una manguera que apretas y soltas sale todo junto"
+   },
+   "audio": "media/S047/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 2.72,
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "junto"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -81,7 +492,98 @@
    "escenario": "laboratorio",
    "fuente": "Johns Hopkins",
    "narracion": "Ese aviso viaja por el nervio *trigémino*, que también llega a la frente.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "aviso",
+     "t0": 0.161,
+     "t1": 0.464
+    },
+    {
+     "w": "viaja",
+     "t0": 0.464,
+     "t1": 0.893
+    },
+    {
+     "w": "por",
+     "t0": 0.893,
+     "t1": 1.036
+    },
+    {
+     "w": "el",
+     "t0": 1.036,
+     "t1": 1.125
+    },
+    {
+     "w": "nervio",
+     "t0": 1.125,
+     "t1": 1.375
+    },
+    {
+     "w": "trigémino,",
+     "t0": 1.375,
+     "t1": 1.929
+    },
+    {
+     "w": "que",
+     "t0": 2.018,
+     "t1": 2.054
+    },
+    {
+     "w": "también",
+     "t0": 2.054,
+     "t1": 2.286
+    },
+    {
+     "w": "llega",
+     "t0": 2.286,
+     "t1": 2.5
+    },
+    {
+     "w": "a",
+     "t0": 2.5,
+     "t1": 2.625
+    },
+    {
+     "w": "la",
+     "t0": 2.625,
+     "t1": 2.661
+    },
+    {
+     "w": "frente.",
+     "t0": 2.661,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese aviso viaja por el nervio trigemino que tambien llega a la frente"
+   },
+   "audio": "media/S047/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.26,
+   "stickers": [
+    {
+     "n": "avion",
+     "en": "viaja",
+     "a": 14
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 44,
+     "tipo": "golpe",
+     "w": "trigémino"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -101,7 +603,89 @@
    },
    "fuente": "Johns Hopkins · Houston Methodist",
    "narracion": "Por eso te duele la frente… ¡aunque todo empieza en la *boca*!",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "eso",
+     "t0": 0.161,
+     "t1": 0.321
+    },
+    {
+     "w": "te",
+     "t0": 0.321,
+     "t1": 0.446
+    },
+    {
+     "w": "duele",
+     "t0": 0.446,
+     "t1": 0.679
+    },
+    {
+     "w": "la",
+     "t0": 0.679,
+     "t1": 0.768
+    },
+    {
+     "w": "frente…",
+     "t0": 0.768,
+     "t1": 1.0
+    },
+    {
+     "w": "¡aunque",
+     "t0": 1.321,
+     "t1": 1.571
+    },
+    {
+     "w": "todo",
+     "t0": 1.571,
+     "t1": 1.821
+    },
+    {
+     "w": "empieza",
+     "t0": 1.821,
+     "t1": 2.161
+    },
+    {
+     "w": "en",
+     "t0": 2.161,
+     "t1": 2.304
+    },
+    {
+     "w": "la",
+     "t0": 2.304,
+     "t1": 2.393
+    },
+    {
+     "w": "boca!",
+     "t0": 2.393,
+     "t1": 2.589
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso te duele la frente aunque todo empieza en la boca"
+   },
+   "audio": "media/S047/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 3.5,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 75,
+     "tipo": "golpe",
+     "w": "boca"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -113,7 +697,82 @@
    "escenario": "interior",
    "fuente": "Johns Hopkins · Houston Methodist",
    "narracion": "Se llama dolor *referido*. Tu cerebro se equivoca de dirección.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Se",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "llama",
+     "t0": 0.143,
+     "t1": 0.304
+    },
+    {
+     "w": "dolor",
+     "t0": 0.304,
+     "t1": 0.589
+    },
+    {
+     "w": "referido.",
+     "t0": 0.589,
+     "t1": 1.089
+    },
+    {
+     "w": "Tu",
+     "t0": 1.232,
+     "t1": 1.321
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.321,
+     "t1": 1.643
+    },
+    {
+     "w": "se",
+     "t0": 1.643,
+     "t1": 1.75
+    },
+    {
+     "w": "equivoca",
+     "t0": 1.75,
+     "t1": 2.143
+    },
+    {
+     "w": "de",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "dirección.",
+     "t0": 2.232,
+     "t1": 2.589
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se llama dolor referido tu cerebro se equivoca de direccion"
+   },
+   "audio": "media/S047/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "stickers": [
+    {
+     "n": "cerebro",
+     "en": "cerebro",
+     "a": 40
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -125,11 +784,100 @@
    "stickers": [
     {
      "n": "microscopio",
-     "en": "Harvard"
+     "en": "Harvard",
+     "a": 88
     }
    ],
    "narracion": "En dos mil doce, trece voluntarios tomaron agua *helada* para un estudio de Harvard.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "dos",
+     "t0": 0.143,
+     "t1": 0.315
+    },
+    {
+     "w": "mil",
+     "t0": 0.315,
+     "t1": 0.488
+    },
+    {
+     "w": "doce,",
+     "t0": 0.488,
+     "t1": 0.661
+    },
+    {
+     "w": "trece",
+     "t0": 0.911,
+     "t1": 1.054
+    },
+    {
+     "w": "voluntarios",
+     "t0": 1.054,
+     "t1": 1.554
+    },
+    {
+     "w": "tomaron",
+     "t0": 1.554,
+     "t1": 1.929
+    },
+    {
+     "w": "agua",
+     "t0": 1.929,
+     "t1": 2.107
+    },
+    {
+     "w": "helada",
+     "t0": 2.107,
+     "t1": 2.429
+    },
+    {
+     "w": "para",
+     "t0": 2.429,
+     "t1": 2.607
+    },
+    {
+     "w": "un",
+     "t0": 2.607,
+     "t1": 2.732
+    },
+    {
+     "w": "estudio",
+     "t0": 2.732,
+     "t1": 2.982
+    },
+    {
+     "w": "de",
+     "t0": 2.982,
+     "t1": 3.143
+    },
+    {
+     "w": "Harvard.",
+     "t0": 3.143,
+     "t1": 3.321
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil doce trece voluntarios tomaron agua helada para un estudio de harvard"
+   },
+   "audio": "media/S047/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.72,
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "golpe",
+     "w": "helada"
+    }
+   ]
   },
   {
    "tipo": "escena3d",
@@ -138,7 +886,91 @@
    "escenario": "laboratorio",
    "fuente": "ScienceDaily · EurekAlert (APS, 2012)",
    "narracion": "¡Y vieron una arteria del cerebro que se *inflaba* justo con el dolor!",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "vieron",
+     "t0": 0.161,
+     "t1": 0.375
+    },
+    {
+     "w": "una",
+     "t0": 0.375,
+     "t1": 0.518
+    },
+    {
+     "w": "arteria",
+     "t0": 0.518,
+     "t1": 0.875
+    },
+    {
+     "w": "del",
+     "t0": 0.875,
+     "t1": 0.982
+    },
+    {
+     "w": "cerebro",
+     "t0": 0.982,
+     "t1": 1.411
+    },
+    {
+     "w": "que",
+     "t0": 1.411,
+     "t1": 1.5
+    },
+    {
+     "w": "se",
+     "t0": 1.5,
+     "t1": 1.607
+    },
+    {
+     "w": "inflaba",
+     "t0": 1.607,
+     "t1": 1.982
+    },
+    {
+     "w": "justo",
+     "t0": 1.982,
+     "t1": 2.25
+    },
+    {
+     "w": "con",
+     "t0": 2.25,
+     "t1": 2.5
+    },
+    {
+     "w": "el",
+     "t0": 2.5,
+     "t1": 2.589
+    },
+    {
+     "w": "dolor!",
+     "t0": 2.589,
+     "t1": 2.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y vieron una arteria del cerebro que se inflaba justo con el dolor"
+   },
+   "audio": "media/S047/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.18,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "inflaba"
+    }
+   ],
+   "fondo3d_src": "3d/S047/s10.mp4"
   },
   {
    "tipo": "personaje",
@@ -150,7 +982,93 @@
    "forma": 2,
    "fuente": "ScienceDaily (Serrador, 2012)",
    "narracion": "¿La sospecha? Mandar sangre *tibia* para que el cerebro no se enfríe.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "sospecha?",
+     "t0": 0.143,
+     "t1": 0.589
+    },
+    {
+     "w": "Mandar",
+     "t0": 1.0,
+     "t1": 1.339
+    },
+    {
+     "w": "sangre",
+     "t0": 1.339,
+     "t1": 1.518
+    },
+    {
+     "w": "tibia",
+     "t0": 1.518,
+     "t1": 1.911
+    },
+    {
+     "w": "para",
+     "t0": 1.911,
+     "t1": 2.071
+    },
+    {
+     "w": "que",
+     "t0": 2.071,
+     "t1": 2.196
+    },
+    {
+     "w": "el",
+     "t0": 2.196,
+     "t1": 2.286
+    },
+    {
+     "w": "cerebro",
+     "t0": 2.286,
+     "t1": 2.571
+    },
+    {
+     "w": "no",
+     "t0": 2.571,
+     "t1": 2.661
+    },
+    {
+     "w": "se",
+     "t0": 2.661,
+     "t1": 2.786
+    },
+    {
+     "w": "enfríe.",
+     "t0": 2.786,
+     "t1": 3.143
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la sospecha mandar sangre tibia para que el cerebro no se enfrie"
+   },
+   "audio": "media/S047/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.55,
+   "stickers": [
+    {
+     "n": "corazon",
+     "en": "sangre",
+     "a": 40
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "tibia"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -162,7 +1080,90 @@
    "escenario": "campo",
    "fuente": "Cleveland Clinic · Johns Hopkins",
    "narracion": "¿El truco? Apretá la *lengua* contra el paladar, o tomá algo tibio.",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "truco?",
+     "t0": 0.161,
+     "t1": 0.464
+    },
+    {
+     "w": "Apretá",
+     "t0": 0.464,
+     "t1": 1.268
+    },
+    {
+     "w": "la",
+     "t0": 1.268,
+     "t1": 1.339
+    },
+    {
+     "w": "lengua",
+     "t0": 1.339,
+     "t1": 1.589
+    },
+    {
+     "w": "contra",
+     "t0": 1.589,
+     "t1": 1.857
+    },
+    {
+     "w": "el",
+     "t0": 1.857,
+     "t1": 1.982
+    },
+    {
+     "w": "paladar,",
+     "t0": 1.982,
+     "t1": 2.411
+    },
+    {
+     "w": "o",
+     "t0": 2.411,
+     "t1": 2.625
+    },
+    {
+     "w": "tomá",
+     "t0": 2.625,
+     "t1": 2.821
+    },
+    {
+     "w": "algo",
+     "t0": 2.821,
+     "t1": 3.036
+    },
+    {
+     "w": "tibio.",
+     "t0": 3.036,
+     "t1": 3.357
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.833,
+    "tomas": 1,
+    "oido": "el truco apretar la lengua contra el paladar o tomar algo tibio"
+   },
+   "audio": "media/S047/voz/s12.wav",
+   "pausa": 0.22,
+   "dur": 3.77,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "lengua"
+    },
+    {
+     "f": 94,
+     "tipo": "golpe",
+     "w": "tibio"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -174,13 +1175,199 @@
    "escenario": "campo",
    "fuente": "Cleveland Clinic",
    "narracion": "Tranqui: no es peligroso y se va en segundos, o un par de *minutos*.",
-   "id": "s13"
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "Tranqui:",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "no",
+     "t0": 0.786,
+     "t1": 0.946
+    },
+    {
+     "w": "es",
+     "t0": 0.946,
+     "t1": 1.054
+    },
+    {
+     "w": "peligroso",
+     "t0": 1.054,
+     "t1": 1.5
+    },
+    {
+     "w": "y",
+     "t0": 1.5,
+     "t1": 1.607
+    },
+    {
+     "w": "se",
+     "t0": 1.607,
+     "t1": 1.714
+    },
+    {
+     "w": "va",
+     "t0": 1.714,
+     "t1": 1.821
+    },
+    {
+     "w": "en",
+     "t0": 1.821,
+     "t1": 1.911
+    },
+    {
+     "w": "segundos,",
+     "t0": 1.911,
+     "t1": 2.232
+    },
+    {
+     "w": "o",
+     "t0": 2.232,
+     "t1": 2.571
+    },
+    {
+     "w": "un",
+     "t0": 2.571,
+     "t1": 2.679
+    },
+    {
+     "w": "par",
+     "t0": 2.679,
+     "t1": 2.804
+    },
+    {
+     "w": "de",
+     "t0": 2.804,
+     "t1": 2.893
+    },
+    {
+     "w": "minutos.",
+     "t0": 2.893,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tranqui no es peligroso y se va en segundos o un par de minutos"
+   },
+   "audio": "media/S047/voz/s13.wav",
+   "pausa": 0.22,
+   "dur": 3.51,
+   "stickers": [
+    {
+     "n": "exclamacion",
+     "en": "peligroso",
+     "a": 32
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "golpe",
+     "w": "segundos"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "¿Te *pasa*?",
    "narracion": "Mandáselo al que se come el helado a mordiscones. ¿Vos sos de *esos*?",
-   "id": "s14"
+   "id": "s14",
+   "palabras": [
+    {
+     "w": "Mandáselo",
+     "t0": 0,
+     "t1": 0.536
+    },
+    {
+     "w": "al",
+     "t0": 0.536,
+     "t1": 0.625
+    },
+    {
+     "w": "que",
+     "t0": 0.625,
+     "t1": 0.714
+    },
+    {
+     "w": "se",
+     "t0": 0.714,
+     "t1": 0.821
+    },
+    {
+     "w": "come",
+     "t0": 0.821,
+     "t1": 1.018
+    },
+    {
+     "w": "el",
+     "t0": 1.018,
+     "t1": 1.179
+    },
+    {
+     "w": "helado",
+     "t0": 1.179,
+     "t1": 1.429
+    },
+    {
+     "w": "a",
+     "t0": 1.429,
+     "t1": 1.571
+    },
+    {
+     "w": "mordiscones.",
+     "t0": 1.571,
+     "t1": 2.071
+    },
+    {
+     "w": "¿Vos",
+     "t0": 2.375,
+     "t1": 2.625
+    },
+    {
+     "w": "sos",
+     "t0": 2.625,
+     "t1": 2.75
+    },
+    {
+     "w": "de",
+     "t0": 2.75,
+     "t1": 2.857
+    },
+    {
+     "w": "esos?",
+     "t0": 2.857,
+     "t1": 2.982
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mandaselo al que se come el helado a mordiscones vos sos de esos"
+   },
+   "audio": "media/S047/voz/s14.wav",
+   "pausa": 0.22,
+   "dur": 3.39,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "esos"
+    }
+   ]
   }
- ]
+ ],
+ "respiro": 0.1,
+ "duracion_total": 46.48,
+ "musica": "musica/pad_ambar.wav"
 }

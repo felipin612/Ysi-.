@@ -26,7 +26,75 @@
    "escenario": "ciudad",
    "fondo3d": "ciudad",
    "narracion": "Ese rojo del cielo en Navidad es un *metal*.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "rojo",
+     "t0": 0.196,
+     "t1": 0.482
+    },
+    {
+     "w": "del",
+     "t0": 0.482,
+     "t1": 0.571
+    },
+    {
+     "w": "cielo",
+     "t0": 0.571,
+     "t1": 0.821
+    },
+    {
+     "w": "en",
+     "t0": 0.821,
+     "t1": 0.964
+    },
+    {
+     "w": "Navidad",
+     "t0": 0.964,
+     "t1": 1.304
+    },
+    {
+     "w": "es",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "un",
+     "t0": 1.411,
+     "t1": 1.5
+    },
+    {
+     "w": "metal.",
+     "t0": 1.5,
+     "t1": 1.696
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese rojo del cielo en navidad es un metal"
+   },
+   "audio": "media/S046/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 2.6,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 48,
+     "tipo": "golpe",
+     "w": "metal"
+    }
+   ],
+   "fondo3d_src": "3d/S046/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -34,7 +102,90 @@
    "pose": "piensa",
    "escenario": "ciudad",
    "narracion": "¿Y el verde que ves? ¿Y el azul? ¡Cada color tiene su *ingrediente*!",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "el",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "verde",
+     "t0": 0.25,
+     "t1": 0.411
+    },
+    {
+     "w": "que",
+     "t0": 0.411,
+     "t1": 0.589
+    },
+    {
+     "w": "ves?",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "¿Y",
+     "t0": 0.768,
+     "t1": 1.321
+    },
+    {
+     "w": "el",
+     "t0": 1.321,
+     "t1": 1.429
+    },
+    {
+     "w": "azul?",
+     "t0": 1.429,
+     "t1": 1.625
+    },
+    {
+     "w": "¡Cada",
+     "t0": 1.946,
+     "t1": 2.161
+    },
+    {
+     "w": "color",
+     "t0": 2.161,
+     "t1": 2.357
+    },
+    {
+     "w": "tiene",
+     "t0": 2.357,
+     "t1": 2.536
+    },
+    {
+     "w": "su",
+     "t0": 2.536,
+     "t1": 2.679
+    },
+    {
+     "w": "ingrediente!",
+     "t0": 2.679,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el verde que ves y el azul cada color tiene su ingrediente"
+   },
+   "audio": "media/S046/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.52,
+   "acentos": [
+    {
+     "f": 68,
+     "tipo": "golpe",
+     "w": "color"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -48,7 +199,84 @@
    "escenario": "antiguo",
    "fuente": "PBS NOVA · The Conversation",
    "narracion": "Todo arrancó en *China*: alquimistas armaron los primeros cerca del año ochocientos.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "arrancó",
+     "t0": 0.179,
+     "t1": 0.554
+    },
+    {
+     "w": "en",
+     "t0": 0.554,
+     "t1": 0.625
+    },
+    {
+     "w": "China:",
+     "t0": 0.625,
+     "t1": 0.857
+    },
+    {
+     "w": "alquimistas",
+     "t0": 1.071,
+     "t1": 1.482
+    },
+    {
+     "w": "armaron",
+     "t0": 1.482,
+     "t1": 1.839
+    },
+    {
+     "w": "los",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "primeros",
+     "t0": 1.964,
+     "t1": 2.339
+    },
+    {
+     "w": "cerca",
+     "t0": 2.339,
+     "t1": 2.482
+    },
+    {
+     "w": "del",
+     "t0": 2.482,
+     "t1": 2.732
+    },
+    {
+     "w": "año",
+     "t0": 2.732,
+     "t1": 2.893
+    },
+    {
+     "w": "ochocientos.",
+     "t0": 2.893,
+     "t1": 3.107
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todo arranco en china alquimistas armaron los primeros cerca del ano ochocientos"
+   },
+   "audio": "media/S046/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.52,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -59,7 +287,103 @@
    "fuente": "PBS NOVA",
    "escenario": "antiguo",
    "narracion": "¿La receta? Pólvora negra: tres cuartos de *salitre*, y el resto carbón y azufre.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "receta?",
+     "t0": 0.161,
+     "t1": 0.5
+    },
+    {
+     "w": "Pólvora",
+     "t0": 0.5,
+     "t1": 1.268
+    },
+    {
+     "w": "negra:",
+     "t0": 1.268,
+     "t1": 1.482
+    },
+    {
+     "w": "tres",
+     "t0": 1.554,
+     "t1": 1.643
+    },
+    {
+     "w": "cuartos",
+     "t0": 1.643,
+     "t1": 2.0
+    },
+    {
+     "w": "de",
+     "t0": 2.0,
+     "t1": 2.054
+    },
+    {
+     "w": "salitre,",
+     "t0": 2.054,
+     "t1": 2.482
+    },
+    {
+     "w": "y",
+     "t0": 2.482,
+     "t1": 2.696
+    },
+    {
+     "w": "el",
+     "t0": 2.696,
+     "t1": 2.804
+    },
+    {
+     "w": "resto",
+     "t0": 2.804,
+     "t1": 2.982
+    },
+    {
+     "w": "carbón",
+     "t0": 3.107,
+     "t1": 3.357
+    },
+    {
+     "w": "y",
+     "t0": 3.357,
+     "t1": 3.429
+    },
+    {
+     "w": "azufre.",
+     "t0": 3.429,
+     "t1": 3.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.897,
+    "tomas": 1,
+    "oido": "la receta polvor a negra tres cuartos de salitre y el resto carbon y azufre"
+   },
+   "audio": "media/S046/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.14,
+   "stickers": [
+    {
+     "n": "canon",
+     "en": "Pólvora",
+     "a": 15
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 65,
+     "tipo": "golpe",
+     "w": "salitre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -71,7 +395,94 @@
    "forma": 4,
    "fuente": "PBS NOVA",
    "narracion": "Resulta que en los años mil ochocientos treinta, pirotécnicos *italianos* cambiaron la receta.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.393
+    },
+    {
+     "w": "que",
+     "t0": 0.393,
+     "t1": 0.482
+    },
+    {
+     "w": "en",
+     "t0": 0.482,
+     "t1": 0.589
+    },
+    {
+     "w": "los",
+     "t0": 0.589,
+     "t1": 0.679
+    },
+    {
+     "w": "años",
+     "t0": 0.679,
+     "t1": 0.857
+    },
+    {
+     "w": "mil",
+     "t0": 0.857,
+     "t1": 1.179
+    },
+    {
+     "w": "ochocientos",
+     "t0": 1.179,
+     "t1": 1.5
+    },
+    {
+     "w": "treinta,",
+     "t0": 1.5,
+     "t1": 1.821
+    },
+    {
+     "w": "pirotécnicos",
+     "t0": 1.821,
+     "t1": 2.804
+    },
+    {
+     "w": "italianos",
+     "t0": 2.804,
+     "t1": 3.286
+    },
+    {
+     "w": "cambiaron",
+     "t0": 3.286,
+     "t1": 3.643
+    },
+    {
+     "w": "la",
+     "t0": 3.643,
+     "t1": 3.732
+    },
+    {
+     "w": "receta.",
+     "t0": 3.732,
+     "t1": 4.089
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que en los anos mil ochocientos treinta pirotecnicos italianos cambiaron la receta"
+   },
+   "audio": "media/S046/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 87,
+     "tipo": "golpe",
+     "w": "italianos"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -81,7 +492,88 @@
    "fuente": "PBS NOVA",
    "escenario": "laboratorio",
    "narracion": "¡Y la llama pasó de mil setecientos a dos mil *grados*!",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "la",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "llama",
+     "t0": 0.214,
+     "t1": 0.375
+    },
+    {
+     "w": "pasó",
+     "t0": 0.375,
+     "t1": 0.643
+    },
+    {
+     "w": "de",
+     "t0": 0.643,
+     "t1": 0.821
+    },
+    {
+     "w": "mil",
+     "t0": 0.821,
+     "t1": 0.929
+    },
+    {
+     "w": "setecientos",
+     "t0": 0.929,
+     "t1": 1.357
+    },
+    {
+     "w": "a",
+     "t0": 1.357,
+     "t1": 1.643
+    },
+    {
+     "w": "dos",
+     "t0": 1.643,
+     "t1": 1.786
+    },
+    {
+     "w": "mil",
+     "t0": 1.786,
+     "t1": 1.911
+    },
+    {
+     "w": "grados!",
+     "t0": 1.911,
+     "t1": 2.304
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.818,
+    "tomas": 1,
+    "oido": "y la llama paso de uno setecientos a dos cero grados"
+   },
+   "audio": "media/S046/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 2.8,
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "grados",
+     "a": 57
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "golpe",
+     "w": "mil"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -95,12 +587,115 @@
    "stickers": [
     {
      "n": "atomo",
-     "en": "electrones"
+     "en": "electrones",
+     "a": 40
     }
    ],
    "fuente": "PBS NOVA · Northeastern",
    "narracion": "Y ahí, con ese calor, los *electrones* del metal saltan… y al volver, largan luz.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "con",
+     "t0": 0.25,
+     "t1": 0.429
+    },
+    {
+     "w": "ese",
+     "t0": 0.429,
+     "t1": 0.571
+    },
+    {
+     "w": "calor,",
+     "t0": 0.571,
+     "t1": 0.821
+    },
+    {
+     "w": "los",
+     "t0": 0.821,
+     "t1": 1.321
+    },
+    {
+     "w": "electrones",
+     "t0": 1.321,
+     "t1": 1.786
+    },
+    {
+     "w": "del",
+     "t0": 1.786,
+     "t1": 1.839
+    },
+    {
+     "w": "metal",
+     "t0": 1.839,
+     "t1": 2.089
+    },
+    {
+     "w": "saltan…",
+     "t0": 2.089,
+     "t1": 2.607
+    },
+    {
+     "w": "y",
+     "t0": 2.607,
+     "t1": 3.25
+    },
+    {
+     "w": "al",
+     "t0": 3.25,
+     "t1": 3.321
+    },
+    {
+     "w": "volver,",
+     "t0": 3.321,
+     "t1": 3.536
+    },
+    {
+     "w": "largan",
+     "t0": 3.536,
+     "t1": 3.839
+    },
+    {
+     "w": "luz.",
+     "t0": 3.839,
+     "t1": 3.982
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.903,
+    "tomas": 1,
+    "oido": "y ahi con ese calor los electrones del metal saltan y al volver larga en luz"
+   },
+   "audio": "media/S046/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.4,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "electrones"
+    },
+    {
+     "f": 101,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 118,
+     "tipo": "golpe",
+     "w": "luz"
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -114,7 +709,89 @@
    "escenario": "laboratorio",
    "fuente": "The Conversation · PBS NOVA",
    "narracion": "Y cada metal tiene su color: *estroncio* rojo, sodio amarillo, bario verde.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "cada",
+     "t0": 0.107,
+     "t1": 0.268
+    },
+    {
+     "w": "metal",
+     "t0": 0.268,
+     "t1": 0.536
+    },
+    {
+     "w": "tiene",
+     "t0": 0.536,
+     "t1": 0.768
+    },
+    {
+     "w": "su",
+     "t0": 0.768,
+     "t1": 0.946
+    },
+    {
+     "w": "color:",
+     "t0": 0.946,
+     "t1": 1.179
+    },
+    {
+     "w": "estroncio",
+     "t0": 1.179,
+     "t1": 1.661
+    },
+    {
+     "w": "rojo,",
+     "t0": 1.661,
+     "t1": 2.143
+    },
+    {
+     "w": "sodio",
+     "t0": 2.143,
+     "t1": 2.625
+    },
+    {
+     "w": "amarillo,",
+     "t0": 2.625,
+     "t1": 3.018
+    },
+    {
+     "w": "bario",
+     "t0": 3.018,
+     "t1": 3.357
+    },
+    {
+     "w": "verde.",
+     "t0": 3.357,
+     "t1": 3.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.667,
+    "tomas": 1,
+    "oido": "y cada metal tiene su color estroncios rojos odio amarillo vario verde"
+   },
+   "audio": "media/S046/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 4.24,
+   "acentos": [
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "estroncio"
+    },
+    {
+     "f": 94,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -125,7 +802,99 @@
    "escenario": "ciudad",
    "forma": 1,
    "narracion": "Es como una firma: cada átomo deja su color y no lo puede *falsificar*.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "como",
+     "t0": 0.179,
+     "t1": 0.321
+    },
+    {
+     "w": "una",
+     "t0": 0.321,
+     "t1": 0.446
+    },
+    {
+     "w": "firma:",
+     "t0": 0.446,
+     "t1": 0.768
+    },
+    {
+     "w": "cada",
+     "t0": 1.125,
+     "t1": 1.286
+    },
+    {
+     "w": "átomo",
+     "t0": 1.286,
+     "t1": 1.589
+    },
+    {
+     "w": "deja",
+     "t0": 1.589,
+     "t1": 1.786
+    },
+    {
+     "w": "su",
+     "t0": 1.786,
+     "t1": 1.946
+    },
+    {
+     "w": "color",
+     "t0": 1.946,
+     "t1": 2.196
+    },
+    {
+     "w": "y",
+     "t0": 2.196,
+     "t1": 2.429
+    },
+    {
+     "w": "no",
+     "t0": 2.429,
+     "t1": 2.536
+    },
+    {
+     "w": "lo",
+     "t0": 2.536,
+     "t1": 2.625
+    },
+    {
+     "w": "puede",
+     "t0": 2.625,
+     "t1": 2.804
+    },
+    {
+     "w": "falsificar.",
+     "t0": 2.804,
+     "t1": 3.339
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es como una firma cada atomo deja su color y no lo puede falsificar"
+   },
+   "audio": "media/S046/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.74,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 87,
+     "tipo": "golpe",
+     "w": "falsificar"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -133,7 +902,85 @@
    "pose": "sorpresa",
    "escenario": "ciudad",
    "narracion": "¿Y el azul? Ah, el azul es la *pesadilla* de los pirotécnicos.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.214
+    },
+    {
+     "w": "azul?",
+     "t0": 0.214,
+     "t1": 0.411
+    },
+    {
+     "w": "Ah,",
+     "t0": 0.411,
+     "t1": 0.652
+    },
+    {
+     "w": "el",
+     "t0": 0.652,
+     "t1": 0.893
+    },
+    {
+     "w": "azul",
+     "t0": 0.893,
+     "t1": 1.089
+    },
+    {
+     "w": "es",
+     "t0": 1.089,
+     "t1": 1.232
+    },
+    {
+     "w": "la",
+     "t0": 1.232,
+     "t1": 1.339
+    },
+    {
+     "w": "pesadilla",
+     "t0": 1.339,
+     "t1": 1.768
+    },
+    {
+     "w": "de",
+     "t0": 1.768,
+     "t1": 1.875
+    },
+    {
+     "w": "los",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "pirotécnicos.",
+     "t0": 1.964,
+     "t1": 2.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "y el azul agel azul es la pesadilla de los pirotecnicos"
+   },
+   "audio": "media/S046/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 2.91,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "pesadilla"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -146,7 +993,98 @@
    "escenario": "laboratorio",
    "fuente": "PBS NOVA · Northeastern",
    "narracion": "Sale del cobre, pero con calor de más se *lava* y queda blanco.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Sale",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "del",
+     "t0": 0.179,
+     "t1": 0.304
+    },
+    {
+     "w": "cobre,",
+     "t0": 0.304,
+     "t1": 0.589
+    },
+    {
+     "w": "pero",
+     "t0": 0.589,
+     "t1": 0.768
+    },
+    {
+     "w": "con",
+     "t0": 0.768,
+     "t1": 0.964
+    },
+    {
+     "w": "calor",
+     "t0": 0.964,
+     "t1": 1.179
+    },
+    {
+     "w": "de",
+     "t0": 1.179,
+     "t1": 1.286
+    },
+    {
+     "w": "más",
+     "t0": 1.286,
+     "t1": 1.446
+    },
+    {
+     "w": "se",
+     "t0": 1.446,
+     "t1": 1.589
+    },
+    {
+     "w": "lava",
+     "t0": 1.589,
+     "t1": 1.732
+    },
+    {
+     "w": "y",
+     "t0": 1.732,
+     "t1": 1.875
+    },
+    {
+     "w": "queda",
+     "t0": 1.875,
+     "t1": 2.071
+    },
+    {
+     "w": "blanco.",
+     "t0": 2.071,
+     "t1": 2.357
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sale del cobre pero con calor de mas se lava y queda blanco"
+   },
+   "audio": "media/S046/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 2.76,
+   "stickers": [
+    {
+     "n": "volcan",
+     "en": "lava",
+     "a": 48
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "lava"
+    }
+   ]
   },
   {
    "tipo": "escenario",
@@ -158,13 +1096,195 @@
    "escenario": "ciudad",
    "fuente": "The Conversation",
    "narracion": "Y encima, el cielo de noche ya es azul oscuro: ¡se *camufla*!",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "encima,",
+     "t0": 0.107,
+     "t1": 0.393
+    },
+    {
+     "w": "el",
+     "t0": 0.393,
+     "t1": 0.554
+    },
+    {
+     "w": "cielo",
+     "t0": 0.554,
+     "t1": 0.732
+    },
+    {
+     "w": "de",
+     "t0": 0.732,
+     "t1": 0.875
+    },
+    {
+     "w": "noche",
+     "t0": 0.875,
+     "t1": 1.071
+    },
+    {
+     "w": "ya",
+     "t0": 1.071,
+     "t1": 1.286
+    },
+    {
+     "w": "es",
+     "t0": 1.286,
+     "t1": 1.411
+    },
+    {
+     "w": "azul",
+     "t0": 1.411,
+     "t1": 1.625
+    },
+    {
+     "w": "oscuro:",
+     "t0": 1.625,
+     "t1": 2.0
+    },
+    {
+     "w": "¡se",
+     "t0": 2.232,
+     "t1": 2.357
+    },
+    {
+     "w": "camufla!",
+     "t0": 2.357,
+     "t1": 2.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y encima el cielo de noche ya es azul oscuro se camufla"
+   },
+   "audio": "media/S046/voz/s12.wav",
+   "pausa": 0.22,
+   "dur": 3.23,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 74,
+     "tipo": "golpe",
+     "w": "camufla"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "Buscá el *azul*",
    "narracion": "En Año Nuevo, buscá el *azul*… y mandáselo a quien mire el cielo con vos.",
-   "id": "s13"
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "Año",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "Nuevo,",
+     "t0": 0.268,
+     "t1": 0.482
+    },
+    {
+     "w": "buscá",
+     "t0": 0.482,
+     "t1": 0.964
+    },
+    {
+     "w": "el",
+     "t0": 0.964,
+     "t1": 1.143
+    },
+    {
+     "w": "azul…",
+     "t0": 1.143,
+     "t1": 1.357
+    },
+    {
+     "w": "y",
+     "t0": 1.357,
+     "t1": 1.964
+    },
+    {
+     "w": "mandáselo",
+     "t0": 1.964,
+     "t1": 2.393
+    },
+    {
+     "w": "a",
+     "t0": 2.393,
+     "t1": 2.446
+    },
+    {
+     "w": "quien",
+     "t0": 2.446,
+     "t1": 2.536
+    },
+    {
+     "w": "mire",
+     "t0": 2.536,
+     "t1": 2.804
+    },
+    {
+     "w": "el",
+     "t0": 2.804,
+     "t1": 2.911
+    },
+    {
+     "w": "cielo",
+     "t0": 2.911,
+     "t1": 3.089
+    },
+    {
+     "w": "con",
+     "t0": 3.089,
+     "t1": 3.286
+    },
+    {
+     "w": "vos.",
+     "t0": 3.286,
+     "t1": 3.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en ano nuevo busca el azul y mandaselo a quien mire el cielo con vos"
+   },
+   "audio": "media/S046/voz/s13.wav",
+   "pausa": 0.22,
+   "dur": 3.82,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "azul…"
+    },
+    {
+     "f": 96,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "respiro": 0.1,
+ "duracion_total": 46.18,
+ "musica": "musica/pad_ambar.wav"
 }
