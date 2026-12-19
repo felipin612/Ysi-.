@@ -11,6 +11,9 @@ M0134 · regla · publicacion · Publicar sin pedir permiso, con descripción, m
 M0028 · preferencia · publicacion · Ritmo de cortos
    2 cortos por día: YouTube Shorts + Reels 12:30 y 19:30; TikTok 13:00 y 21:00. Jarvis programa todo él mismo en Buffer.
    fuente: aprobado 02/12 + recordatorio 06/12 · registrada 2026-12-10T18:54
+M0143 · preferencia · publicacion · Publicaciones manuales de Felipe en Buffer no son alerta
+   Felipe a veces publica videos a mano desde Buffer. No tratarlo como falla ni alerta, no duplicar.
+   fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 
 ## conocimiento
 M0029 · conocimiento · publicacion · Límite diario de YouTube en Buffer

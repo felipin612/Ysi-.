@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0144 · error · miniaturas · Largos L003–L006 sin miniatura propia en YouTube
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
+
 M0140 · error · produccion · Stickers automáticos fuera de contexto
    qué: None
    falló: None

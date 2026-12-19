@@ -6,6 +6,9 @@
 M0026 · regla · miniaturas · Estándar obligatorio de miniaturas (3 reglas)
    Una sola idea (meta.miniatura.idea tras leer el guion), 2–3 palabras que complementan el título, un protagonista grande que destaca con contraste fuerte y fondo simple; sin plantilla (composición+paleta+pose varían); revisar la vista en celular. R13 automático + pipeline/miniatura_check.py. Detalle research/r010_miniaturas.md.
    fuente: correo 10/12 18:00 · registrada 2026-12-10T18:54
+M0142 · regla · miniaturas · Miniaturas variadas, nada repetitivo (monetización)
+   Feed de YouTube repetitivo pone en riesgo la monetización. Cada miniatura con composición distinta de las 2 anteriores (11 composiciones: nuevas titular, centro, reaccion, diagonal, archivo), paleta distinta de la anterior, máx. 2 de 4 con esquema texto a un lado + protagonista al otro; patrón de fondo variable. Todo largo publicado lleva miniatura propia (nunca cuadro automático). L007 al salir: media/miniaturas_yt/L007_mini_v2.jpg.
+   fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 
 ## preferencia
 M0027 · preferencia · miniaturas · Portada = primer cuadro
@@ -20,9 +23,19 @@ M0039 · error · miniaturas · Miniaturas con plantilla única y texto copiado 
    solución: Miniatura.jsx con 6 composiciones y 10 paletas + miniatura_check.py + R13 automático
    la próxima: Escribir miniatura.idea tras leer el guion y pasar 'miniatura_check.py meta' antes de subir el pedido
    fuente: correo 10/12 18:00 · registrada 2026-12-10T18:54
+M0144 · error · miniaturas · Largos L003–L006 sin miniatura propia en YouTube
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 
 ## metodo
 M0040 · metodo · miniaturas · Probar diseños de miniatura en la nube sin Actions
    cd render && npm ci; CHROME_BIN=<chrome-headless-shell de Playwright> node render.mjs <sb.json> x --still=<png>@0; luego miniatura_check.py imagen. Probado el 10/12 con 8 diseños.
    fuente: ciclo Correo 10/12 (implementación) · registrada 2026-12-10T18:55
+M0145 · metodo · miniaturas · Render de miniaturas en la nube sin Actions
+   npm ci en render/ + CHROME_BIN=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node render.mjs <sb> x --still=out.png@1 funciona en la tarea en la nube; las imágenes se suben a main y se usan por raw.githubusercontent.com para Composio/Windsor.
+   fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 

@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-19T15:16
-134 entradas vigentes de 141 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-19T19:39
+138 entradas vigentes de 145 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -42,6 +42,7 @@
 
 ## miniaturas
 - M0026 [regla] Estándar obligatorio de miniaturas (3 reglas) (2026-12-10)
+- M0142 [regla] Miniaturas variadas, nada repetitivo (monetización) (2026-12-19)
 - M0027 [preferencia] Portada = primer cuadro (2026-12-10)
 
 ## productora
@@ -59,6 +60,7 @@
 ## publicacion
 - M0134 [regla] Publicar sin pedir permiso, con descripción, miniatura y etiquetas (2026-12-19)
 - M0028 [preferencia] Ritmo de cortos (2026-12-10)
+- M0143 [preferencia] Publicaciones manuales de Felipe en Buffer no son alerta (2026-12-19)
 
 ## voces
 - M0018 [regla] Voces prohibidas (2026-12-10)

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:16:20-03:00",
+ "actualizado": "2026-12-19T19:38:49-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -83,9 +83,9 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S047 (primer cuadro del video)",
+   "tarea": "Miniaturas variadas: L003–L006 nuevas en YouTube; L007 lista",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:39:21-03:00",
+   "ultima_actividad": "2026-12-19T19:38:49-03:00",
    "errores": [],
    "pendientes": []
   },

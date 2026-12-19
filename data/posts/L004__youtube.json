@@ -16,5 +16,12 @@
  "largo_relacionado": null,
  "publicado_en": "2026-12-09T18:02:43-03:00",
  "verificado_buffer": "2026-12-09T19:27-03:00: Buffer status sent (dueAt 21:00Z, sentAt 21:02:43Z)",
- "video_id": "Hb84iCpmfjI"
+ "video_id": "Hb84iCpmfjI",
+ "miniatura": "ok v2 variada (19/12 19:4x ART)",
+ "cambios": [
+  {
+   "t": "2026-12-19T19:38:30-03:00",
+   "miniatura": "ok v2 variada (19/12 19:4x ART)"
+  }
+ ]
 }
