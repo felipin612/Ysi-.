@@ -1,0 +1,76 @@
+[
+ {
+  "id": "L007",
+  "fecha": "2026-12-19T19:37:18-03:00",
+  "imagen": "out/L007_mini.png",
+  "vista_movil": "/home/claude/ysi-./out/L007_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.238,
+   "bordes": 0.134,
+   "alto_letra_168px": 13.2
+  },
+  "diseno": {
+   "composicion": "diagonal",
+   "paleta": "alerta",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La fábrica sin gente: qué trabajos podría hacer la IA según los datos'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¿Sin *trabajo*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'LOS DATOS' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "diagonal (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'fabrica'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('diagonal', 'alerta', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'diagonal' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.238 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.134 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 13.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

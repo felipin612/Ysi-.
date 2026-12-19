@@ -1,0 +1,140 @@
+[
+ {
+  "id": "L004",
+  "fecha": "2026-12-19T19:37:18-03:00",
+  "imagen": "out/L004_mini.png",
+  "vista_movil": "/home/claude/ysi-./out/L004_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.213,
+   "bordes": 0.151,
+   "alto_letra_168px": 10.2
+  },
+  "diseno": {
+   "composicion": "archivo",
+   "paleta": "historia",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Documento de archivo de 1521: la caída de Tenochtitlan pudo terminar al revés'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en '¿Y si *ganaban*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "archivo (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'casco'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('archivo', 'historia', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'archivo' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.213 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.151 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 10.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ },
+ {
+  "id": "L004",
+  "fecha": "2026-12-19T19:37:36-03:00",
+  "imagen": "out/L004_mini.png",
+  "vista_movil": "/home/claude/ysi-./out/L004_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.213,
+   "bordes": 0.151,
+   "alto_letra_168px": 10.2
+  },
+  "diseno": {
+   "composicion": "archivo",
+   "paleta": "historia",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Documento de archivo de 1521: la caída de Tenochtitlan pudo terminar al revés'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en '¿Y si *ganaban*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "archivo (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'casco'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('archivo', 'historia', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'archivo' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.213 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.151 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 10.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

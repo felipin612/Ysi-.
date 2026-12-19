@@ -17,7 +17,12 @@ import json, pathlib, re, sys, unicodedata, datetime
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 NOW = lambda: datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat(timespec="seconds")
 
-COMPOSICIONES = ["heroe", "personaje", "numero", "versus", "flecha", "zoom"]
+COMPOSICIONES = ["heroe", "personaje", "numero", "versus", "flecha", "zoom", "titular", "centro", "reaccion", "diagonal", "archivo"]
+# 19/12 (correo de Felipe "MINIATURAS": el feed de YouTube se ve repetitivo, riesgo para la monetización): composiciones nuevas sin
+# "texto a un lado + persona al otro". Copia de CAJA en render/src/Miniatura.jsx: ancho del titular (fracción) y tope de letra.
+CAJA_TEXTO = {"versus": (0.9, 230), "titular": (0.92, 300), "reaccion": (0.92, 250), "centro": (0.86, 210), "diagonal": (0.66, 210), "archivo": (0.46, 220)}
+# Composiciones con el esquema clásico "texto a un lado, protagonista/personaje al otro".
+CLASICAS = {"heroe", "personaje", "flecha", "zoom", "numero"}
 PALETAS = ["espacio", "historia", "dinero", "naturaleza", "cuerpo", "tecnologia", "argentina", "misterio", "alerta", "sol"]
 # Copia de PAL_DE en render/src/Miniatura.jsx (paleta automática según el protagonista). Si se cambia uno, cambiar el otro.
 PAL_DE = {
@@ -150,9 +155,16 @@ def revisar_meta(meta, pieza=None):
         mia = firma(m)
         igual = [i for i, mm in prev[:3] if firma(mm) == mia]
         add("FAIL" if igual else "ok", "variedad", f"diseño {mia} igual al de {igual}" if igual else f"diseño {mia} distinto de las 3 anteriores")
-        seguidas = [i for i, mm in prev[:2] if composicion(mm) == comp]
-        if len(seguidas) == 2:
-            add("aviso", "variedad", f"tercera composición '{comp}' seguida ({seguidas}): cambiarla")
+        # 19/12 (Felipe): nada de feed repetitivo. La composición no puede repetir la de las 2 piezas anteriores, la paleta no puede
+        # repetir la de la anterior y como máximo 2 de cada 4 usan el esquema clásico texto a un lado + protagonista al otro.
+        rep_comp = [i for i, mm in prev[:2] if composicion(mm) == comp]
+        add("FAIL" if rep_comp else "ok", "variedad_composicion",
+            f"composición '{comp}' repetida de {rep_comp}: elegir otra" if rep_comp else f"composición '{comp}' distinta de las 2 anteriores")
+        if prev and paleta(prev[0][1]) == paleta(m):
+            add("FAIL", "variedad_paleta", f"paleta '{paleta(m)}' igual a la de {prev[0][0]}")
+        clasicas = [i for i, mm in prev[:3] if composicion(mm) in CLASICAS] + ([pieza] if comp in CLASICAS else [])
+        if len(clasicas) > 2:
+            add("FAIL", "variedad_esquema", f"{len(clasicas)} de 4 con el esquema texto a un lado + protagonista al otro ({clasicas}): usar titular, centro, reaccion, diagonal, archivo o versus")
     return r
 
 
@@ -191,8 +203,9 @@ def cmd_imagen(pieza, png, meta_path=None):
     ws = plain.split() or [""]
     per = max(max(len(x) for x in ws), -(-len(plain) // max(1, min(3, len(ws)))))
     canvasW = 1080 if vertical else 1920
-    boxW = canvasW * (0.9 if vertical or composicion(m) == "versus" else 0.48)
-    fs = min(210 if vertical else 230, boxW / (max(per, 1) * 0.68))
+    caja = CAJA_TEXTO.get(composicion(m), (0.48, 230))
+    boxW = canvasW * (0.9 if vertical else caja[0])
+    fs = min(210 if vertical else caja[1], boxW / (max(per, 1) * 0.68))
     cap = fs * 0.72 * (168 / canvasW)
     medidas = {"contraste": round(contraste, 3), "bordes": round(bordes, 3), "alto_letra_168px": round(cap, 1)}
     res = revisar_meta(meta, pieza)

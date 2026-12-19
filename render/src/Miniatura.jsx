@@ -10,7 +10,8 @@ import {Icono} from './Iconos.jsx';
 //           (2) POCAS PALABRAS: 2–3 palabras enormes, gruesas, que complementan el título (no lo repiten).
 //           (3) ELEMENTO QUE DESTACA: protagonista grande, contraste fuerte con un fondo simple, color estratégico.
 // Sin plantilla única: 6 composiciones × 10 paletas × tema del video. El diseño sale de meta.miniatura:
-//   composicion: heroe | personaje | numero | versus | flecha | zoom
+//   composicion: heroe | personaje | numero | versus | flecha | zoom | titular | centro | reaccion | diagonal | archivo (19/12)
+//   patron (fondo): rayos | puntos | cuadricula | ondas | liso (por semilla si falta) · giro (titular) · sello (archivo: texto del sello rojo)
 //   protagonista (o objeto_grande): ícono principal · objeto_b: 2.º ícono (solo versus) · numero: cifra (composición numero)
 //   paleta: espacio | historia | dinero | naturaleza | cuerpo | tecnologia | argentina | misterio | alerta | sol
 //   fondo: "liso" (por defecto, degradé simple con halo detrás del protagonista) | "escenario" (deja ver el escenario del tema, atenuado)
@@ -64,19 +65,22 @@ export const tamTexto = (texto, boxW, max) => {
   return Math.min(max, boxW / (perLine * 0.68));
 };
 
-const Titular = ({s, p, ink, w, max, align}) => {
+const Titular = ({s, p, ink, w, max, align, color = '#fff', acento}) => {
   const fs = tamTexto(s.texto, w, max);
   return (
     <div style={{width: w, textAlign: align}}>
       {s.etiqueta && <div style={{display: 'inline-block', marginBottom: fs * 0.18, background: p.acento, color: ink, fontFamily: FONT, fontWeight: 900,
         fontSize: Math.max(44, fs * 0.3), padding: `${fs * 0.05}px ${fs * 0.2}px`, borderRadius: 14, border: `6px solid ${ink}`, transform: 'rotate(-2deg)'}}>{s.etiqueta}</div>}
-      <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: '#fff', textTransform: 'uppercase', letterSpacing: -1,
+      <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color, textTransform: 'uppercase', letterSpacing: -1,
         WebkitTextStroke: `${Math.max(12, fs * 0.09)}px ${ink}`, paintOrder: 'stroke fill', textShadow: `0 ${fs * 0.07}px 0 ${ink}`}}>
-        <Rich text={s.texto} accent={p.acento} />
+        <Rich text={s.texto} accent={acento || p.acento} />
       </div>
     </div>
   );
 };
+
+// Ancho y tope de letra del titular por composición (16:9). miniatura_check.py usa la misma tabla (CAJA_TEXTO).
+export const CAJA = {versus: [0.9, 230], titular: [0.92, 300], reaccion: [0.92, 250], centro: [0.86, 210], diagonal: [0.66, 210], archivo: [0.46, 220]};
 
 // Protagonista: ícono enorme con contorno blanco y sombra dura (se despega del fondo).
 const Prota = ({nombre, size, rot = 0, ink}) => (
@@ -86,20 +90,37 @@ const Prota = ({nombre, size, rot = 0, ink}) => (
   </div>
 );
 
-const Fondo = ({p, cx, cy, escenario, split}) => (
+// 19/12 (correo de Felipe "MINIATURAS": el feed se ve repetitivo): el fondo ya no es siempre rayos. patron: rayos | puntos | cuadricula |
+// ondas | liso | papel (archivo, sepia). Sin patrón explícito se elige por semilla, así dos piezas seguidas casi nunca coinciden.
+export const PATRONES = ['rayos', 'puntos', 'cuadricula', 'ondas', 'liso'];
+const Patron = ({tipo, cx, cy}) => {
+  if (tipo === 'liso') return null;
+  if (tipo === 'puntos') return <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.16}}>
+    <defs><pattern id="pt" width="64" height="64" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="9" fill="#fff" /><circle cx="48" cy="48" r="9" fill="#fff" /></pattern></defs>
+    <rect width="100%" height="100%" fill="url(#pt)" /></svg>;
+  if (tipo === 'cuadricula') return <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.12}}>
+    <defs><pattern id="cg" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0 L0 0 0 90" fill="none" stroke="#fff" strokeWidth="4" /></pattern></defs>
+    <rect width="100%" height="100%" fill="url(#cg)" /></svg>;
+  if (tipo === 'ondas') return <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" style={{position: 'absolute', inset: 0, opacity: 0.14}}>
+    {Array.from({length: 9}).map((_, i) => <path key={i} d={`M-5 ${i * 13} Q 25 ${i * 13 - 8} 50 ${i * 13} T 105 ${i * 13}`} stroke="#fff" strokeWidth="2.2" fill="none" />)}</svg>;
+  if (tipo === 'papel') return <AbsoluteFill style={{background: 'repeating-linear-gradient(0deg, rgba(90,60,20,0.07) 0 3px, transparent 3px 46px)'}} />;
+  return <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.13}} viewBox="0 0 100 100" preserveAspectRatio="none">
+    {Array.from({length: 12}).map((_, i) => {
+      const a1 = (i * 30) * Math.PI / 180, a2 = (i * 30 + 12) * Math.PI / 180;
+      return <path key={i} d={`M${cx} ${cy} L${cx + Math.cos(a1) * 160} ${cy + Math.sin(a1) * 160} L${cx + Math.cos(a2) * 160} ${cy + Math.sin(a2) * 160} Z`} fill="#fff" />;
+    })}
+  </svg>;
+};
+
+const Fondo = ({p, cx, cy, escenario, split, patron = 'rayos', solido}) => (
   <AbsoluteFill>
     {split
       ? <AbsoluteFill style={{background: `linear-gradient(105deg, ${p.bg} 0 50%, ${PALETAS[split].bg} 50% 100%)`}} />
+      : solido ? <AbsoluteFill style={{background: solido}} />
       : <AbsoluteFill style={{background: escenario
           ? `radial-gradient(circle at ${cx}% ${cy}%, ${p.halo}cc 0%, ${p.bg2}88 30%, ${p.bg}dd 75%)`
           : `radial-gradient(circle at ${cx}% ${cy}%, ${p.halo} 0%, ${p.bg2} 26%, ${p.bg} 72%)`}} />}
-    {/* rayos suaves detrás del protagonista: dirigen la mirada sin agregar elementos */}
-    {!split && <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.13}} viewBox="0 0 100 100" preserveAspectRatio="none">
-      {Array.from({length: 12}).map((_, i) => {
-        const a1 = (i * 30) * Math.PI / 180, a2 = (i * 30 + 12) * Math.PI / 180;
-        return <path key={i} d={`M${cx} ${cy} L${cx + Math.cos(a1) * 160} ${cy + Math.sin(a1) * 160} L${cx + Math.cos(a2) * 160} ${cy + Math.sin(a2) * 160} Z`} fill="#fff" />;
-      })}
-    </svg>}
+    {!split && <Patron tipo={patron} cx={cx} cy={cy} />}
     {/* viñeta: oscurece bordes para que el centro de interés destaque */}
     <AbsoluteFill style={{boxShadow: 'inset 0 0 220px 40px rgba(0,0,0,0.35)'}} />
   </AbsoluteFill>
@@ -137,16 +158,82 @@ export const Miniatura = ({s, t}) => {
     expresion: s.expresion, ink, accent: p.acento, quieto: true};
   // Posición del protagonista (en % del cuadro) para el halo y la composición.
   const cx = V ? 50 : (izq ? 30 : 70), cy = V ? 64 : 52;
-  const textW = V ? W * 0.9 : W * (comp === 'versus' ? 0.9 : 0.48);
-  const textMax = V ? 210 : 230;
+  const caja = CAJA[comp] || [0.48, 230];
+  const textW = V ? W * 0.9 : W * caja[0];
+  const textMax = V ? 210 : caja[1];
+  // Patrón de fondo: explícito o por semilla (cambia de una pieza a otra).
+  const patron = s.patron || (comp === 'archivo' ? 'papel' : PATRONES[(sem >> 5) % PATRONES.length]);
+  let textoPropio = false; // true cuando la composición dibuja su propio titular (cinta, banda)
+  let textoArriba = false;
   const textPos = V
     ? {left: W * 0.05, top: H * 0.07}
-    : comp === 'versus' ? {left: W * 0.05, top: H * 0.05} : {left: izq ? W * 0.49 : W * 0.04, top: H * 0.5, transform: 'translateY(-50%)'};
+    : comp === 'versus' || comp === 'titular' || comp === 'reaccion' ? {left: W * (1 - caja[0]) / 2, top: H * 0.04}
+    : comp === 'archivo' ? {left: izq ? W * 0.04 : W * 0.5, top: H * 0.5, transform: 'translateY(-50%)'}
+    : {left: izq ? W * 0.49 : W * 0.04, top: H * 0.5, transform: 'translateY(-50%)'};
   const base = V ? W : H; // lado corto: escala de los elementos
   const capa = (style, children) => <div style={{position: 'absolute', ...style}}>{children}</div>;
   let cuerpo = null;
 
-  if (comp === 'versus') {
+  if (comp === 'titular') {
+    // Texto gigante arriba a todo el ancho; el protagonista asoma enorme desde abajo, centrado. Sin personaje.
+    textoArriba = true;
+    const sz = V ? W * 0.9 : H * 0.8;
+    cuerpo = capa({left: (W - sz) / 2, top: V ? H * 0.55 : H * 0.52}, <Prota nombre={prota} size={sz} rot={s.giro ?? 0} ink={ink} />);
+  } else if (comp === 'centro') {
+    // Protagonista en el centro con halo; el titular va en una cinta inclinada que cruza el cuadro abajo.
+    textoPropio = true;
+    const sz = V ? W * 0.85 : H * 0.7;
+    const fs = tamTexto(s.texto, (V ? W * 0.9 : W * caja[0]), V ? 170 : caja[1]);
+    cuerpo = <>
+      {capa({left: (W - sz) / 2, top: V ? H * 0.22 : H * 0.03}, <Prota nombre={prota} size={sz} rot={0} ink={ink} />)}
+      {capa({left: -W * 0.05, right: -W * 0.05, top: V ? H * 0.66 : H * 0.68, transform: `rotate(${izq ? 3 : -3}deg)`, background: p.acento,
+        borderTop: `12px solid ${ink}`, borderBottom: `12px solid ${ink}`, padding: `${fs * 0.12}px 0`, textAlign: 'center'},
+        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: ink, textTransform: 'uppercase', letterSpacing: -1}}>
+          <Rich text={s.texto} accent="#fff" /></div>)}
+      {s.etiqueta && capa({left: W * 0.04, top: H * 0.05, transform: 'rotate(-4deg)', background: '#fff', color: ink, fontFamily: FONT, fontWeight: 900,
+        fontSize: base * 0.07, padding: `${base * 0.01}px ${base * 0.03}px`, borderRadius: 16, border: `8px solid ${ink}`}, s.etiqueta)}
+    </>;
+  } else if (comp === 'reaccion') {
+    // Primer plano: la cara del personaje enorme abajo al centro reacciona; el texto arriba a todo el ancho.
+    textoArriba = true;
+    const S = V ? W * 1.9 : H * 1.75, k = S / 400;
+    const hx = V ? W * 0.5 : W * (izq ? 0.36 : 0.5), hy = V ? H * 0.74 : H * 0.8;
+    cuerpo = <>
+      {capa({left: hx - S / 2, top: hy - 120 * k}, <div style={{filter: `drop-shadow(0 0 12px #fff) drop-shadow(16px 20px 0 ${ink}88)`}}>
+        <Stickman {...pj} size={S} flip={izq} /></div>)}
+      {(s.protagonista || s.objeto_grande) && capa(V ? {right: W * 0.03, top: H * 0.4} : {[izq ? 'left' : 'right']: W * 0.08, top: H * 0.5},
+        <Prota nombre={prota} size={base * 0.4} rot={izq ? 10 : -10} ink={ink} />)}
+    </>;
+  } else if (comp === 'diagonal') {
+    // Banda diagonal de color que parte el cuadro; el titular va sobre la banda y el protagonista enorme detrás, en una esquina.
+    textoPropio = true;
+    const sz = V ? W * 0.95 : H * 0.95;
+    const fs = tamTexto(s.texto, (V ? W * 0.86 : W * caja[0]), V ? 170 : caja[1]);
+    cuerpo = <>
+      {capa(V ? {left: W * 0.02, top: H * 0.04} : {[izq ? 'right' : 'left']: -H * 0.12, top: -H * 0.12}, <Prota nombre={prota} size={sz} rot={izq ? 12 : -12} ink={ink} />)}
+      {capa({left: '50%', top: V ? '68%' : '66%', width: W * 1.4, transform: `translate(-50%,-50%) rotate(${izq ? 9 : -9}deg)`, background: ink,
+        padding: `${fs * 0.16}px 0`, textAlign: 'center', boxShadow: `0 0 0 14px ${p.acento}`},
+        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: '#fff', textTransform: 'uppercase', letterSpacing: -1}}>
+          <Rich text={s.texto} accent={p.acento} /></div>)}
+      {s.etiqueta && capa({[izq ? 'left' : 'right']: W * 0.04, bottom: H * 0.05, background: p.acento, color: ink, fontFamily: FONT, fontWeight: 900,
+        fontSize: base * 0.07, padding: `${base * 0.008}px ${base * 0.03}px`, borderRadius: 14, border: `8px solid ${ink}`, transform: 'rotate(-3deg)'}, s.etiqueta)}
+    </>;
+  } else if (comp === 'archivo') {
+    // Documento de archivo: papel sepia, foto tipo polaroid inclinada con el protagonista y sello rojo. Para historia.
+    const fw = V ? W * 0.8 : H * 0.78;
+    const tinta = '#3B2412';
+    cuerpo = <>
+      {capa(V ? {left: (W - fw) / 2, top: H * 0.42} : {[izq ? 'right' : 'left']: W * 0.05, top: H * 0.1},
+        <div style={{width: fw, padding: fw * 0.05, paddingBottom: fw * 0.16, background: '#FBF7EE', transform: `rotate(${izq ? 4 : -4}deg)`,
+          boxShadow: `18px 22px 0 rgba(59,36,18,0.35)`, border: `4px solid ${tinta}`}}>
+          <div style={{width: '100%', height: fw * 0.9, background: `radial-gradient(circle, ${p.halo} 0%, ${p.bg2} 45%, ${p.bg} 100%)`, display: 'flex',
+            alignItems: 'center', justifyContent: 'center', filter: 'sepia(0.35) contrast(1.1)'}}><Prota nombre={prota} size={fw * 0.78} ink={ink} /></div>
+        </div>)}
+      {s.sello && capa(V ? {right: W * 0.05, top: H * 0.38} : {[izq ? 'right' : 'left']: W * (0.05 + 0) + fw * 0.7, top: H * 0.66},
+        <div style={{border: `10px solid #C0392B`, color: '#C0392B', borderRadius: 18, fontFamily: FONT, fontWeight: 900, fontSize: base * 0.075,
+          padding: `${base * 0.005}px ${base * 0.025}px`, transform: 'rotate(-14deg)', opacity: 0.9, textTransform: 'uppercase', background: 'rgba(251,247,238,0.6)'}}>{s.sello}</div>)}
+    </>;
+  } else if (comp === 'versus') {
     const b = s.objeto_b || 'pregunta';
     const sz = V ? W * 0.62 : H * 0.62;
     const y = V ? null : H * 0.33;
@@ -206,9 +293,12 @@ export const Miniatura = ({s, t}) => {
 
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <Fondo p={p} cx={cx} cy={cy} escenario={s.fondo === 'escenario'} split={comp === 'versus' ? (s.paleta_b && PALETAS[s.paleta_b] ? s.paleta_b : (pal === 'misterio' ? 'alerta' : 'misterio')) : null} />
+      <Fondo p={p} cx={comp === 'titular' || comp === 'centro' || comp === 'reaccion' ? 50 : cx} cy={comp === 'titular' || comp === 'reaccion' ? 90 : cy}
+        escenario={s.fondo === 'escenario'} patron={patron} solido={comp === 'archivo' ? 'radial-gradient(circle at 50% 45%, #F3E6C8 0%, #E2CC9E 70%, #C9AE7A 100%)' : null}
+        split={comp === 'versus' ? (s.paleta_b && PALETAS[s.paleta_b] ? s.paleta_b : (pal === 'misterio' ? 'alerta' : 'misterio')) : null} />
       {cuerpo}
-      {capa(textPos, <Titular s={s} p={p} ink={ink} w={textW} max={textMax} align={V || comp === 'versus' ? 'center' : 'left'} />)}
+      {!textoPropio && capa(textPos, <Titular s={s} p={p} ink={comp === 'archivo' ? '#3B2412' : ink} w={textW} max={textMax}
+        align={V || comp === 'versus' || textoArriba ? 'center' : 'left'} color={comp === 'archivo' ? '#FBF7EE' : '#fff'} acento={comp === 'archivo' ? '#E2483A' : null} />)}
     </AbsoluteFill>
   );
 };

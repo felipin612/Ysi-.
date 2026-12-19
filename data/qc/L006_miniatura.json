@@ -1,0 +1,76 @@
+[
+ {
+  "id": "L006",
+  "fecha": "2026-12-19T19:37:18-03:00",
+  "imagen": "out/L006_mini.png",
+  "vista_movil": "/home/claude/ysi-./out/L006_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.265,
+   "bordes": 0.109,
+   "alto_letra_168px": 13.2
+  },
+  "diseno": {
+   "composicion": "centro",
+   "paleta": "misterio",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Un cerebro en el centro, como si se pudiera leer: 24 horas oyendo lo que piensan los demás'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Leo tu *mente*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta '24 HORAS' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "centro (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'cerebro'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('centro', 'misterio', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'centro' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.265 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.109 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 13.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

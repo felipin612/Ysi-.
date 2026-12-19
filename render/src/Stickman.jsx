@@ -102,6 +102,8 @@ export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5',
         <ellipse cx="-24" cy="-152" rx="8" ry={11 * blink} fill={ink} />
         <ellipse cx="24" cy="-152" rx="8" ry={11 * blink} fill={ink} />
         {expr === 'sorpresa' && <><ellipse cx="-24" cy="-152" rx="12" ry={15 * blink} fill="#fff" /><circle cx="-24" cy="-150" r="7" fill={ink} /><ellipse cx="24" cy="-152" rx="12" ry={15 * blink} fill="#fff" /><circle cx="24" cy="-150" r="7" fill={ink} /></>}
+        {expr === 'cansado' && <g><path d="M -36 -160 L -12 -160 L -12 -150 Q -24 -146 -36 -150 Z M 12 -160 L 36 -160 L 36 -150 Q 24 -146 12 -150 Z" fill={piel} />
+          <path d="M -36 -158 L -12 -158 M 12 -158 L 36 -158" stroke={ink} strokeWidth="5" /><path d="M -34 -136 Q -24 -130 -14 -136 M 14 -136 Q 24 -130 34 -136" stroke="#8A6BB5" strokeWidth="5" fill="none" opacity="0.8" /></g>}
         {/* cejas */}
         {expr === 'triste' && <path d="M -36 -176 L -14 -168 M 36 -176 L 14 -168" stroke={ink} strokeWidth="6" />}
         {expr === 'piensa' && <path d="M -36 -172 L -14 -176 M 14 -180 L 36 -174" stroke={ink} strokeWidth="6" />}
@@ -114,6 +116,7 @@ export const Stickman = ({pose = 'neutral', color = '#3D8BFF', piel = '#F2C7A5',
         {!abre && expr === 'sorpresa' && <ellipse cx="0" cy="-112" rx="12" ry="15" fill={ink} />}
         {!abre && expr === 'triste' && <path d="M -18 -108 Q 0 -122 18 -108" stroke={ink} strokeWidth="6" fill="none" />}
         {!abre && expr === 'piensa' && <path d="M -14 -114 L 16 -118" stroke={ink} strokeWidth="6" />}
+        {!abre && expr === 'cansado' && <path d="M -16 -112 Q 0 -118 16 -110" stroke={ink} strokeWidth="6" fill="none" />}
         </g>
         {/* marca: ? en la remera */}
         <text x="0" y="22" fontSize="56" fontWeight="900" textAnchor="middle" fill={accent} fontFamily="Lexend" opacity="0.95">?</text>

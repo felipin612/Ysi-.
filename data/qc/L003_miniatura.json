@@ -1,0 +1,76 @@
+[
+ {
+  "id": "L003",
+  "fecha": "2026-12-19T19:37:18-03:00",
+  "imagen": "out/L003_mini.png",
+  "vista_movil": "/home/claude/ysi-./out/L003_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.235,
+   "bordes": 0.165,
+   "alto_letra_168px": 15.7
+  },
+  "diseno": {
+   "composicion": "reaccion",
+   "paleta": "espacio",
+   "pose": "triste"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Tu cerebro empieza a fallar a los pocos días sin dormir: la cara de alguien que no durmió '"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¿Sin *dormir*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'DÍA POR DÍA' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['dormir']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "reaccion (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'zzz'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('reaccion', 'espacio', 'triste') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'reaccion' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.235 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.165 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 15.7 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]
