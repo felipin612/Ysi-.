@@ -1,0 +1,9 @@
+{
+ "id": "P036",
+ "piezas": ["S048", "S049"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-20T08:15:00-03:00",
+ "creado_por": "director",
+ "nota": "Cortos del 21/12 12:30 y 24/12 19:30 (huecos que dejó el envío manual del 19/12; serie datos curiosos, sin remisión al largo, R15), estilo cine, guion dinámico + estrategia viral r017 (GUION OK) y miniatura con referencias y composición no clásica (MINIATURA OK): S048 ¿por qué se te pone la piel de gallina? (I082, cat. A, flat + rayosx/archivo, voz Marcos, 21/12 12:30; NIH, Harvard HSCRB, Univ. de Melbourne), S049 ¿por qué el mar es salado y los ríos no? (I083, cat. D, stickman + rayosx, voz Marcos, 24/12 19:30; USGS, NOAA, WHOI). Voces con el conector de ElevenLabs (28 frases, 1.041 créditos según el conector, voice_settings 16/12) bajadas con voz_conector.yml. No se programa sin data/qc/<ID>_audio.json aceptada, GATE PASS y control_calidad (7 preguntas)."
+}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T07:57:09-03:00",
+ "actualizado": "2026-12-20T08:09:27-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -19,33 +19,33 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I081 (S046) e I079 (S047) para el 25/12; 3 ideas nuevas (I082–I084); banco con 42 ideas libres",
+   "tarea": "I082 (S048) e I083 (S049); 2 ideas nuevas (I085, I086); banco con 42 ideas libres",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:17-03:00",
+   "ultima_actividad": "2026-12-20T08:09:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S046 fuegos artificiales y S047 cerebro congelado: GUION OK (r016 + r017)",
+   "tarea": "S048 piel de gallina y S049 mar salado: GUION OK (r016 + r017)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:17-03:00",
+   "ultima_actividad": "2026-12-20T08:09:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S046 (The Conversation, PBS NOVA, Northeastern) y S047 (Cleveland Clinic, Johns Hopkins, Houston Methodist, ScienceDaily/EurekAlert) verificados",
+   "tarea": "S048 (NIH, Harvard HSCRB, Univ. Melbourne) y S049 (USGS, NOAA, WHOI) verificados; descartados 85 % de iones y ejemplos de animales sin fuente",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:17-03:00",
+   "ultima_actividad": "2026-12-20T08:09:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S046 neon+archivo/rayosx, S047 ocaso+rayosx; miniaturas flecha/espacio y personaje/cuerpo",
+   "tarea": "S048 flat+rayosx/archivo, miniatura reaccion/misterio; S049 stickman+rayosx, miniatura titular/naturaleza",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:02:17-03:00",
+   "ultima_actividad": "2026-12-20T08:09:27-03:00",
    "errores": [],
    "pendientes": []
   },
