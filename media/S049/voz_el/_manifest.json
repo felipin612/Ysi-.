@@ -1,0 +1,64 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-20",
+ "frases": {
+  "s01": {
+   "text": "¿El mar salado? La culpa es de la lluvia. Sí, de la lluvia.",
+   "generation_id": "DtsbZWU8g9cDXjg6ph4c"
+  },
+  "s02": {
+   "text": "Pero esperá: si llueve en todos lados, ¿por qué los ríos no son salados?",
+   "generation_id": "ARXarDwWVh7lWRaxOzgO"
+  },
+  "s03": {
+   "text": "Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas ácida.",
+   "generation_id": "2pOS5GdeWbtDV01XLQSP"
+  },
+  "s04": {
+   "text": "¿Y qué hace? Gota a gota, va gastando las rocas y les arranca minerales.",
+   "generation_id": "NcbA3hXHkfdIL2MoMdaD"
+  },
+  "s05": {
+   "text": "Y ahí los ríos se llevan esos minerales sin parar… ¡directo a tu mar!",
+   "generation_id": "TBFWTQW8JVvEYN2Dw4kK"
+  },
+  "s06": {
+   "text": "¿Cuánto? Unas cuatro mil millones de toneladas de sales por año, según NOAA.",
+   "generation_id": "Xi2jANciTJJUmjHdJ88E"
+  },
+  "s07": {
+   "text": "¿Y el río? No se sala porque la lluvia lo renueva todo el tiempo con agua dulce.",
+   "generation_id": "Ej6C0qtS5c8xk4vWQxll"
+  },
+  "s08": {
+   "text": "Pero ojo: en el mar, el sol evapora el agua… ¡y la sal se queda!",
+   "generation_id": "Njzm3CdSMlHIjAgZaXsv"
+  },
+  "s09": {
+   "text": "Como una sopa que hierve sin tapa: el agua se va y la sal se junta.",
+   "generation_id": "SU0V1vdUYmiz9HKG9ZPI"
+  },
+  "s10": {
+   "text": "Y desde abajo suman más: volcanes y chimeneas hidrotermales del fondo del mar.",
+   "generation_id": "OC6GyHPzLC4fud6NwnGJ"
+  },
+  "s11": {
+   "text": "¿Resultado? El agua donde nadás tiene, en promedio, un tres y medio por ciento de sal.",
+   "generation_id": "8aCaOjSTAMTRGvTVZkto"
+  },
+  "s12": {
+   "text": "Y más del noventa por ciento es sodio y cloro: lo mismo que la sal de mesa.",
+   "generation_id": "OQ2w0xmaV20prMfGfPOj"
+  },
+  "s13": {
+   "text": "¿Y si sacaras toda esa sal y la repartieras sobre la tierra firme? ¡Una capa de más de ciento sesenta y seis metros!",
+   "generation_id": "K5cPIOAuuEui7cgbG762"
+  },
+  "s14": {
+   "text": "Mandáselo al que tragó agua de mar este verano. ¿Fuiste vos?",
+   "generation_id": "vH3HI8j8R0XXeQ5GeSzh"
+  }
+ }
+}

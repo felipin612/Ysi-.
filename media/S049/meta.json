@@ -1,0 +1,123 @@
+{
+ "id": "S049",
+ "idea": "I083",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué el mar es salado y los ríos no? La culpa es de la lluvia",
+ "descripcion": "La lluvia toma dióxido de carbono del aire y queda apenas ácida (ácido carbónico). Al caer, desgasta las rocas y les arranca minerales, que los ríos llevan al mar: según NOAA, unas cuatro mil millones de toneladas de sales disueltas por año. Los ríos no son salados porque la lluvia los renueva todo el tiempo con agua dulce. En el mar, el agua se evapora pero las sales quedan, y con el tiempo se fueron acumulando; además, las chimeneas hidrotermales y los volcanes del fondo del mar aportan más minerales (hoy, según NOAA, lo que entra y lo que sale probablemente está equilibrado). El agua de mar tiene en promedio un 3,5 % de sal (unas 35 partes por mil) y más del 90 % de los iones disueltos son cloruro y sodio. Según algunas estimaciones, si se sacara toda la sal del océano y se repartiera sobre la tierra firme, formaría una capa de más de 166 metros de espesor.\n\nFuentes:\n- USGS, Why is the ocean salty? https://www.usgs.gov/faqs/why-ocean-salty\n- USGS Water Science School (2019), Why is the ocean salty? https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty\n- NOAA Ocean Service, Why are rivers not salty? https://oceanservice.noaa.gov/facts/riversnotsalty.html\n- Woods Hole Oceanographic Institution, What makes the ocean salty? https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #mar #verano #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué el mar es salado",
+  "agua de mar",
+  "ríos",
+  "sal",
+  "verano",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "¿El mar salado? La culpa es de la lluvia. Por qué los ríos no se salan y cuánta sal hay en el mar. #mar #verano #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "El mar es salado por culpa de la lluvia",
+  "texto": "Culpa de la *lluvia*",
+  "etiqueta": "verano",
+  "composicion": "titular",
+  "protagonista": "gota",
+  "paleta": "naturaleza",
+  "patron": "ondas",
+  "giro": -3,
+  "referencias": [
+   "Videos y notas del nicho sobre '¿por qué el mar es salado?' (USGS, NOAA, divulgación en español; búsqueda 20/12) → casi todos titulan con la pregunta: se toma lo contrario, la respuesta sorpresa ('culpa de la lluvia') como texto",
+   "Miniaturas de ciencia con texto gigante arriba y un objeto asomando abajo → titular a todo el ancho y gota enorme asomando, fondo de ondas: se toma la composición 'titular', sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿El mar salado? La culpa es de la lluvia. Sí, de la lluvia.",
+  "alternativas": [
+   "¿Por qué el mar es salado y los ríos no?",
+   "Los ríos le llevan sal al mar todos los días… y no son salados.",
+   "Si sacaras la sal del mar, taparía los continentes."
+  ],
+  "tipo": "pregunta_giro",
+  "evaluacion": [
+   {
+    "texto": "¿El mar salado? La culpa es de la lluvia. Sí, de la lluvia.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "¿Por qué el mar es salado y los ríos no?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 3
+   },
+   {
+    "texto": "Los ríos le llevan sal al mar todos los días… y no son salados.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 2
+   },
+   {
+    "texto": "Si sacaras la sal del mar, taparía los continentes.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 2
+   }
+  ],
+  "mejora": "Pregunta corta + respuesta imposible ('la lluvia', que es agua dulce) y la repetición 'sí, de la lluvia' como reacción del narrador; 12 palabras. El dato de la capa de sal se guarda para la 2.ª mitad."
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que no puede creer que la lluvia sea la culpable de la sal del mar",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "una sopa que hierve sin tapa",
+   "los ríos como un camión de minerales"
+  ],
+  "chistes": [
+   "al que tragó agua de mar este verano"
+  ],
+  "giro": "la culpable es la lluvia, que es agua dulce; el río no se sala porque la lluvia lo renueva",
+  "remate": "mandáselo al que tragó agua de mar este verano",
+  "curva": "gancho (culpa de la lluvia) → pregunta (¿y los ríos?) → lluvia ácida → rocas → ríos al mar → cifra (4 mil millones de toneladas) → giro (el río se renueva) → evaporación → comparación (sopa sin tapa) → chimeneas hidrotermales → 3,5 % → sodio y cloro → escalada (capa de 166 m) → remate"
+ },
+ "remate_alternativas": [
+  "La próxima vez que tragues agua de mar, acordate de la lluvia.",
+  "¿Sabías que la culpa era de la lluvia?"
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "respuesta sorpresa → pregunta → mecanismo con revelaciones progresivas → cifra final más fuerte",
+  "preguntas_abiertas": [
+   "¿por qué los ríos no son salados?",
+   "¿Cuánto?",
+   "¿Y si sacaras toda esa sal…?"
+  ],
+  "revelaciones": [
+   "la sal se queda",
+   "una capa de más de 166 metros"
+  ],
+  "dato_mas_fuerte_escena": 13,
+  "interrupcion": "s07: el río no se sala porque la lluvia lo renueva"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "Cierra con pregunta de identificación (¿fuiste vos?)."
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "en verano todos tragaron agua de mar alguna vez; el cierre pide mandárselo",
+  "a_quien": "amigos y familia"
+ }
+}

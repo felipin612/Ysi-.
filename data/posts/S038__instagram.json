@@ -4,7 +4,7 @@
  "post_id": "6b22d59cc10ee80c22dc0a1b",
  "programado": "2026-12-21T12:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-16T15:17:15-03:00",
  "sha256": "8587c248e7de03697864a476b55acdd6448f1acb1cff9bb14d4d1dfcdf9ddaca",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I061",
  "titulo": "La lluvia de estrellas de Navidad que desde Argentina no se ve",
  "duracion": 38.65,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "publicado": "2026-12-19T19:18:34-03:00"
+  }
+ ],
+ "publicado": "2026-12-19T19:18:34-03:00"
 }

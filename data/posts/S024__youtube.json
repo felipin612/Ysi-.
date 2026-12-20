@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1d27ef6424bceeb21005a9",
  "programado": "2026-12-20T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/6Ze-RyVKxdA",
+ "estado": "publicado",
  "registrado": "2026-12-12T07:54:55-03:00",
  "sha256": "37fea05ecb73f4f04591c76d635d629f3be9bd8b3eee455e4aca58a865bb9593",
  "formato": "9:16",
@@ -30,7 +30,35 @@
   {
    "t": "2026-12-16T15:17:15-03:00",
    "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028)."
+  },
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "publicado": "2026-12-19T19:15:21-03:00"
+  },
+  {
+   "t": "2026-12-20T07:55:23-03:00",
+   "video_id": "6Ze-RyVKxdA"
+  },
+  {
+   "t": "2026-12-20T07:55:23-03:00",
+   "url": "https://www.youtube.com/shorts/6Ze-RyVKxdA"
+  },
+  {
+   "t": "2026-12-20T07:55:23-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-20T07:55:23-03:00",
+   "etiquetas": "ok"
   }
  ],
- "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028)."
+ "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028).",
+ "publicado": "2026-12-19T19:15:21-03:00",
+ "video_id": "6Ze-RyVKxdA",
+ "miniatura": "ok",
+ "etiquetas": "ok"
 }

@@ -4,7 +4,7 @@
  "post_id": "6b211c81e773efa2260d9f4b",
  "programado": "2026-12-19T19:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-15T07:55:00-03:00",
  "sha256": "478931d523b24c7ce497722c34f7d2e94f88e3ae163910151c2a4cddc3b4b0da",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I039",
  "titulo": "El vitel toné es piamontés y en Italia no es plato de Navidad",
  "duracion": 34.07,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-20T07:54:56-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-20T07:54:56-03:00",
+   "publicado": "2026-12-19T19:14:45-03:00"
+  }
+ ],
+ "publicado": "2026-12-19T19:14:45-03:00"
 }

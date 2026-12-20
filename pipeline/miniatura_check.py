@@ -163,7 +163,9 @@ def revisar_meta(meta, pieza=None):
         if prev and paleta(prev[0][1]) == paleta(m):
             add("FAIL", "variedad_paleta", f"paleta '{paleta(m)}' igual a la de {prev[0][0]}")
         clasicas = [i for i, mm in prev[:3] if composicion(mm) in CLASICAS] + ([pieza] if comp in CLASICAS else [])
-        if len(clasicas) > 2:
+        # 20/12: solo falla si la pieza nueva también usa el esquema clásico. Si las 3 anteriores ya eran clásicas (hechas antes
+        # de la orden del 19/12), una composición nueva no clásica es justamente la corrección y no puede fallar por ellas.
+        if len(clasicas) > 2 and comp in CLASICAS:
             add("FAIL", "variedad_esquema", f"{len(clasicas)} de 4 con el esquema texto a un lado + protagonista al otro ({clasicas}): usar titular, centro, reaccion, diagonal, archivo o versus")
     return r
 

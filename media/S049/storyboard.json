@@ -1,0 +1,204 @@
+{
+ "id": "S049",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "campo",
+ "categoria": "D",
+ "idea": "I083",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-20",
+  "notas": "Fuentes abiertas el 20/12: USGS FAQ 'Why is the ocean salty?' (actualizada 08/12/2026): 'This causes the rainwater to be slightly acidic due to carbonic acid'; 'The rain physically erodes the rock and the acids chemically break down the rocks'; 'The ions in the runoff are carried to the streams and rivers and then to the ocean'; cloruro y sodio 'make up over 90% of all dissolved ions in seawater'; salinidad 'about 35 parts per thousand'; 'By some estimates, if the salt in the ocean could be removed and spread evenly over the Earth's land surface it would form a layer more than 500 feet (166 meters) thick'. USGS Water Science School (23/05/2019): fuentes hidrotermales en las dorsales y vulcanismo submarino aportan sales. NOAA Ocean Service (actualizada 23/09/2026): 'Rain replenishes freshwater in rivers and streams, so they don't taste salty'; 'rivers carry an estimated four billion tons of dissolved salts to the ocean annually'; el océano hoy 'probably has a balanced salt input and output' (por eso el guion no dice que el mar se sigue salando cada año). WHOI: la lluvia con dióxido de carbono forma ácido carbónico; las sales quedan cuando el agua se evapora y 'levels of salt in the ocean have built up over time'; 'More salts and minerals are added from seafloor vents'; 'about 3.5 percent salt'. Descartado: '85 % de los iones' (ninguna fuente; se usa 'más del 90 %'), comparaciones de la capa de sal con edificios."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Culpa de la *lluvia*",
+   "pose": "sorpresa",
+   "iconos": [
+    "gota"
+   ],
+   "stickers": [
+    {
+     "n": "nube",
+     "en": "lluvia"
+    }
+   ],
+   "escenario": "campo",
+   "fondo3d": "planeta",
+   "narracion": "¿El mar salado? La culpa es de la *lluvia*. Sí, de la lluvia.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y los *ríos*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "campo",
+   "narracion": "Pero esperá: si llueve en todos lados, ¿por qué los ríos no son *salados*?",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lluvia apenas",
+    "*ácida*"
+   ],
+   "pose": "explica",
+   "stickers": [
+    {
+     "n": "nube",
+     "en": "aire"
+    }
+   ],
+   "escenario": "ciudad",
+   "fuente": "USGS · WHOI",
+   "narracion": "Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas *ácida*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "campo",
+   "forma": 3,
+   "fuente": "USGS",
+   "narracion": "¿Y qué hace? Gota a gota, va gastando las *rocas* y les arranca minerales.",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Ríos:",
+    "*camión* de minerales"
+   ],
+   "pose": "camina",
+   "escenario": "campo",
+   "fuente": "USGS",
+   "narracion": "Y ahí los ríos se llevan esos minerales sin parar… ¡directo a tu *mar*!",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 4,
+   "sufijo": " mil millones",
+   "etiqueta": "de toneladas de sales por año (estimación)",
+   "fuente": "NOAA",
+   "escenario": "abstracto",
+   "narracion": "¿Cuánto? Unas cuatro mil millones de *toneladas* de sales por año, según NOAA.",
+   "id": "s06"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Río",
+    "puntos": [
+     "la lluvia lo renueva"
+    ],
+    "icono": "gota"
+   },
+   "b": {
+    "titulo": "Mar",
+    "puntos": [
+     "el agua se evapora",
+     "la sal se queda"
+    ],
+    "icono": "sol"
+   },
+   "fuente": "NOAA · WHOI",
+   "narracion": "¿Y el río? No se sala porque la lluvia lo *renueva* todo el tiempo con agua dulce.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El agua se va…",
+    "la sal se *queda*"
+   ],
+   "pose": "sorpresa",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "campo",
+   "fuente": "WHOI",
+   "narracion": "Pero ojo: en el mar, el sol evapora el agua… ¡y la sal se *queda*!",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "fuego"
+   ],
+   "escenario": "interior",
+   "forma": 0,
+   "fuente": "WHOI",
+   "narracion": "Como una sopa que hierve sin tapa: el agua se va y la sal se *junta*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Chimeneas",
+    "*hidrotermales*"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "volcan",
+     "en": "volcanes"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "USGS · WHOI",
+   "narracion": "Y desde abajo suman más: volcanes y chimeneas *hidrotermales* del fondo del mar.",
+   "id": "s10"
+  },
+  {
+   "tipo": "numero",
+   "valor": 3.5,
+   "sufijo": " %",
+   "etiqueta": "de sal en el agua de mar (promedio)",
+   "fuente": "USGS · WHOI",
+   "escenario": "abstracto",
+   "narracion": "¿Resultado? El agua donde nadás tiene, en promedio, un tres y medio por ciento de *sal*.",
+   "id": "s11"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sodio + cloro:",
+    "más del *90 %*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "USGS",
+   "narracion": "Y más del noventa por ciento es sodio y cloro: lo mismo que la sal de *mesa*.",
+   "id": "s12"
+  },
+  {
+   "tipo": "escena3d",
+   "texto": "Capa de *166 m*",
+   "fondo3d": "planeta",
+   "escenario": "espacio",
+   "fuente": "USGS (estimación)",
+   "narracion": "¿Y si sacaras toda esa sal y la repartieras sobre la tierra firme? ¡Una capa de más de ciento sesenta y seis *metros*!",
+   "id": "s13"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Fuiste *vos*?",
+   "narracion": "Mandáselo al que tragó agua de mar este *verano*. ¿Fuiste vos?",
+   "id": "s14"
+  }
+ ]
+}

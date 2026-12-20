@@ -1,0 +1,64 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-20",
+ "frases": {
+  "s01": {
+   "text": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste.",
+   "generation_id": "FvjfWT2oO1EvM4TMqde7"
+  },
+  "s02": {
+   "text": "¿Te pasó? Frío, un susto o ese estribillo… y se te para cada pelito.",
+   "generation_id": "D7TQMzmAT8asMTClaqko"
+  },
+  "s03": {
+   "text": "Resulta que cada pelo tiene pegado un músculo diminuto: el erector del pelo.",
+   "generation_id": "QGQ58qm7AvOLdzKyQe1G"
+  },
+  "s04": {
+   "text": "Cuando se contrae, tira del pelo y lo pone de pie. ¡Firmes, soldados!",
+   "generation_id": "Hxgj34aopGQt4HvNvO7m"
+  },
+  "s05": {
+   "text": "Y ahí la orden la da el nervio simpático, el piloto automático de tu cuerpo.",
+   "generation_id": "OmTEY7DS0Lae5gkcmTkE"
+  },
+  "s06": {
+   "text": "¿Y para qué sirve? Un animal peludo asustado se eriza y parece más grande.",
+   "generation_id": "K3Lhenu6QWwpp1H5OObe"
+  },
+  "s07": {
+   "text": "Y con frío, ese pelo parado atrapa una capa de aire tibio: un abrigo instantáneo.",
+   "generation_id": "hT6aYRLMGJj0SYeDnnUg"
+  },
+  "s08": {
+   "text": "Pero vos casi no tenés pelo… así que el abrigo te sale vacío.",
+   "generation_id": "mpShebtcOI5TQ8ZdN5bt"
+  },
+  "s09": {
+   "text": "¿Y la canción? Una emoción fuerte suelta adrenalina… y aprieta el mismo botón.",
+   "generation_id": "1LmeGrVQ46UyIRYXbNPG"
+  },
+  "s10": {
+   "text": "Pero en dos mil veinte, en Harvard, encontraron que hace algo más.",
+   "generation_id": "i7pTRZRWf9eNxBIcwUEf"
+  },
+  "s11": {
+   "text": "En ratones, ese músculo conecta el nervio con las células madre que fabrican pelo.",
+   "generation_id": "F2bTlKPdwQqoMfisI4t5"
+  },
+  "s12": {
+   "text": "¡Y con frío que dura, en menos de dos semanas los ratones ya hacían pelo nuevo!",
+   "generation_id": "tslRu8hNhhtqg5QnpMQ8"
+  },
+  "s13": {
+   "text": "O sea: rápido, piel de gallina; a la larga, más abrigo. Ojo, eso es en ratones.",
+   "generation_id": "p4vubKR6CvEXnMQONCfr"
+  },
+  "s14": {
+   "text": "Mandáselo a quien se le eriza la piel con cada canción. ¿Cuál es la tuya?",
+   "generation_id": "CQEOLnxBWkNMCZ9CfS8b"
+  }
+ }
+}

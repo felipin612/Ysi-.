@@ -4,7 +4,7 @@
  "post_id": "6b226df052fdc184d009115d",
  "programado": "2026-12-20T21:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-16T07:54:43-03:00",
  "sha256": "dbcfb433190c2f432a880114025c7d63aa479997d3fb95e441988b884e9a535f",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I042",
  "titulo": "Truco: el juego de cartas donde mentir y hacer señas vale",
  "duracion": 44.11,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-20T07:54:57-03:00",
+   "publicado": "2026-12-19T19:15:45-03:00"
+  }
+ ],
+ "publicado": "2026-12-19T19:15:45-03:00"
 }

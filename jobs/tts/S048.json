@@ -1,0 +1,92 @@
+{
+ "id": "S048",
+ "formato": "9:16",
+ "out_dir": "media/S048/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "¿Te pasó? Frío, un susto o ese estribillo… y se te para cada pelito.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Resulta que cada pelo tiene pegado un músculo diminuto: el erector del pelo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "Cuando se contrae, tira del pelo y lo pone de pie. ¡Firmes, soldados!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Y ahí la orden la da el nervio simpático, el piloto automático de tu cuerpo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "¿Y para qué sirve? Un animal peludo asustado se eriza y parece más grande.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Y con frío, ese pelo parado atrapa una capa de aire tibio: un abrigo instantáneo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "Pero vos casi no tenés pelo… así que el abrigo te sale vacío.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "¿Y la canción? Una emoción fuerte suelta adrenalina… y aprieta el mismo botón.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Pero en dos mil veinte, en Harvard, encontraron que hace algo más.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "En ratones, ese músculo conecta el nervio con las células madre que fabrican pelo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "¡Y con frío que dura, en menos de dos semanas los ratones ya hacían pelo nuevo!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s13",
+   "text": "O sea: rápido, piel de gallina; a la larga, más abrigo. Ojo, eso es en ratones.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s14",
+   "text": "Mandáselo a quien se le eriza la piel con cada canción. ¿Cuál es la tuya?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": false
+}

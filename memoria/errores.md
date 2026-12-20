@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0146 · error · estadisticas · El análisis salió vacío pese a tener datos de YouTube
+   qué: aprendizaje.py cruzó 0 de 24 Shorts en el informe del 19/12
+   falló: El análisis salió vacío pese a tener datos de YouTube
+   causa: El snapshot tenía los videos en youtube.videos y no en youtube.por_video, que es la clave que lee el script
+   solución: Se agregó youtube.por_video (video_id, tipo, vistas, pct_visto_medio) al snapshot y se reejecutó
+   la próxima: Todo snapshot de data/stats debe traer youtube.por_video, tiktok_organic.publicaciones con video_id y publicado, e instagram.publicaciones con publicado_art y saltado_3s_pct (ver pipeline/aprendizaje.py)
+   fuente: ciclo estadísticas 19/12 · registrada 2026-12-19T19:30
+
 M0144 · error · miniaturas · Largos L003–L006 sin miniatura propia en YouTube
    qué: None
    falló: None

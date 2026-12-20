@@ -1,0 +1,209 @@
+{
+ "id": "S048",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I082",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-20",
+  "notas": "Fuentes abiertas el 20/12: NIH Research Matters (28/07/2020): 'tiny muscles in our skin's hair follicles, called arrector pili muscles, pull hair upright'; 'Even though humans have evolved to have relatively little body hair, we still produce goosebumps when cold'; estudio publicado el 15/07/2020 en Cell; los músculos 'cause hair to rise in the short term and trigger more hair growth by the stem cells in the long term'; 'Mice exposed to the cold started to produce new hairs from their stem cells in less than two weeks'. Harvard HSCRB (20/07/2020, Ya-Chieh Hsu): 'the cold triggers sympathetic neurons to send a nerve signal'; el músculo hace de puente entre el nervio simpático y las células madre del folículo; 'we humans don't seem to benefit from the reaction much'; resultado en ratones. Pursuit, Universidad de Melbourne (23/12/2016): 'creating an air pocket that seals warm air around the follicle'; 'For fluffy creatures, hairs standing on end makes them appear bigger'; adrenalina ante una amenaza; 'goosebumps in response to music we love'. Descartado: ejemplos concretos de animales (puercoespín, gato) atribuidos a fuentes; 'involuntario' como cita (se dice 'el piloto automático del cuerpo' para el sistema simpático, que regula la homeostasis según HSCRB); Harvard Health no se pudo abrir."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Abrigo *perdido*",
+   "pose": "sorpresa",
+   "iconos": [
+    "corazon"
+   ],
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "canción"
+    }
+   ],
+   "escenario": "interior",
+   "fondo3d": "cerebro",
+   "narracion": "¿Piel de gallina con tu *canción* favorita? Es un abrigo que perdiste.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué se *eriza*?",
+   "pose": "feliz",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Te pasó? Frío, un susto o ese *estribillo*… y se te para cada pelito.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Músculo",
+    "*erector* del pelo"
+   ],
+   "personaje": false,
+   "escenario": "laboratorio",
+   "fuente": "NIH (2020)",
+   "narracion": "Resulta que cada pelo tiene pegado un músculo diminuto: el *erector* del pelo.",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "rayo"
+   ],
+   "escenario": "interior",
+   "forma": 1,
+   "narracion": "Cuando se contrae, tira del pelo y lo pone de *pie*. ¡Firmes, soldados!",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nervio",
+    "*simpático*"
+   ],
+   "pose": "señala",
+   "escenario": "laboratorio",
+   "fuente": "Harvard (HSCRB, 2020)",
+   "narracion": "Y ahí la orden la da el nervio *simpático*, el piloto automático de tu cuerpo.",
+   "id": "s05"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "stickers": [
+    {
+     "n": "gato",
+     "en": "peludo"
+    }
+   ],
+   "escenario": "campo",
+   "forma": 4,
+   "fuente": "Univ. de Melbourne",
+   "narracion": "¿Y para qué sirve? Un animal peludo asustado se eriza y parece más *grande*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Con pelaje",
+    "puntos": [
+     "atrapa aire tibio"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "Sin pelaje",
+    "puntos": [
+     "casi no sirve"
+    ],
+    "icono": "pregunta"
+   },
+   "fuente": "Univ. de Melbourne · Harvard",
+   "narracion": "Y con frío, ese pelo parado atrapa una capa de aire *tibio*: un abrigo instantáneo.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Abrigo",
+    "*vacío*"
+   ],
+   "pose": "feliz",
+   "escenario": "ciudad",
+   "fuente": "NIH · Harvard",
+   "narracion": "Pero vos casi no tenés pelo… así que el abrigo te sale *vacío*.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Emoción fuerte =",
+    "*adrenalina*"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "en": "canción"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Univ. de Melbourne",
+   "narracion": "¿Y la canción? Una emoción fuerte suelta *adrenalina*… y aprieta el mismo botón.",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Harvard,",
+    "*2020*"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "fuente": "Cell, 15/07/2020",
+   "narracion": "Pero en dos mil veinte, en Harvard, encontraron que hace algo *más*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Nervio + músculo",
+    "+ *células madre*"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "ratones"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Hsu et al., Cell 2020",
+   "narracion": "En ratones, ese músculo conecta el nervio con las *células madre* que fabrican pelo.",
+   "id": "s11"
+  },
+  {
+   "tipo": "numero",
+   "valor": 2,
+   "sufijo": " sem.",
+   "etiqueta": "o menos: ratones al frío con pelo nuevo",
+   "fuente": "NIH · Cell 2020",
+   "escenario": "laboratorio",
+   "narracion": "¡Y con frío que dura, en menos de dos semanas los ratones ya hacían pelo *nuevo*!",
+   "id": "s12"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "check"
+   ],
+   "escenario": "interior",
+   "forma": 2,
+   "fuente": "Harvard (HSCRB)",
+   "narracion": "O sea: rápido, piel de gallina; a la larga, más *abrigo*. Ojo, eso es en ratones.",
+   "id": "s13"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuál es la *tuya*?",
+   "narracion": "Mandáselo a quien se le eriza la piel con cada canción. ¿Cuál es la *tuya*?",
+   "id": "s14"
+  }
+ ]
+}

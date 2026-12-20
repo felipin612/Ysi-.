@@ -1,0 +1,92 @@
+{
+ "id": "S049",
+ "formato": "9:16",
+ "out_dir": "media/S049/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿El mar salado? La culpa es de la lluvia. Sí, de la lluvia.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Pero esperá: si llueve en todos lados, ¿por qué los ríos no son salados?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas ácida.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "¿Y qué hace? Gota a gota, va gastando las rocas y les arranca minerales.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "Y ahí los ríos se llevan esos minerales sin parar… ¡directo a tu mar!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "¿Cuánto? Unas cuatro mil millones de toneladas de sales por año, según NOAA.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "¿Y el río? No se sala porque la lluvia lo renueva todo el tiempo con agua dulce.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "Pero ojo: en el mar, el sol evapora el agua… ¡y la sal se queda!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "Como una sopa que hierve sin tapa: el agua se va y la sal se junta.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Y desde abajo suman más: volcanes y chimeneas hidrotermales del fondo del mar.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "¿Resultado? El agua donde nadás tiene, en promedio, un tres y medio por ciento de sal.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s12",
+   "text": "Y más del noventa por ciento es sodio y cloro: lo mismo que la sal de mesa.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s13",
+   "text": "¿Y si sacaras toda esa sal y la repartieras sobre la tierra firme? ¡Una capa de más de ciento sesenta y seis metros!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s14",
+   "text": "Mandáselo al que tragó agua de mar este verano. ¿Fuiste vos?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": false
+}

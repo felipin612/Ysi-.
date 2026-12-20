@@ -1,0 +1,124 @@
+{
+ "id": "S048",
+ "idea": "I082",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "titulo": "¿Por qué se te pone la piel de gallina? Es un abrigo que perdiste",
+ "descripcion": "La piel de gallina la hacen unos músculos diminutos pegados a cada pelo, los músculos erectores del pelo (arrector pili): cuando se contraen, el pelo se levanta. La orden llega por el nervio simpático, que se activa con el frío; también la dispara la adrenalina ante un susto o una emoción fuerte, por eso pasa con una canción que te encanta. En los mamíferos con pelaje, el pelo parado atrapa una capa de aire tibio y además hace que el animal parezca más grande. Los humanos tenemos poco pelo, así que casi no nos sirve. En 2020, un equipo de Harvard liderado por Ya-Chieh Hsu publicó en la revista Cell que, en ratones, ese músculo también conecta el nervio con las células madre del folículo: con frío breve, piel de gallina; con frío prolongado, el nervio activa las células madre y en menos de dos semanas los ratones empezaban a hacer pelo nuevo. Es un resultado en ratones.\n\nFuentes:\n- NIH Research Matters (28/07/2020), What goosebumps are for. https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are\n- Harvard Department of Stem Cell and Regenerative Biology (20/07/2020), The real reason behind goosebumps. https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps\n- Pursuit, Universidad de Melbourne, Goosebumps can give us more than the shivers. https://pursuit.unimelb.edu.au/articles/goosebumps-can-give-us-more-than-the-shivers\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #ciencia #datoscuriosos",
+ "etiquetas": [
+  "piel de gallina",
+  "por qué se eriza la piel",
+  "escalofríos con música",
+  "músculo erector del pelo",
+  "cuerpo humano",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste. Qué pasa en tu piel y qué descubrió Harvard. #cuerpohumano #ciencia #datoscuriosos",
+ "miniatura": {
+  "idea": "La piel de gallina es un abrigo de pelo que los humanos ya no tenemos",
+  "texto": "Abrigo *perdido*",
+  "etiqueta": "cuerpo",
+  "composicion": "reaccion",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "protagonista": "nota_musical",
+  "paleta": "misterio",
+  "patron": "puntos",
+  "referencias": [
+   "Notas y videos del nicho sobre la piel de gallina (NIH, Harvard, divulgación en español; búsqueda 20/12) → el ángulo más repetido es 'para qué sirve si no tenemos pelo': se toma la contradicción en 2 palabras ('abrigo perdido')",
+   "Miniaturas de cuerpo humano con reacción en primer plano → cara enorme con sorpresa y texto arriba a todo el ancho, fondo con puntos: se toma la composición 'reaccion', sin copiar diseño, personajes ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste.",
+  "alternativas": [
+   "Cada pelo de tu brazo tiene un músculo propio.",
+   "¿Por qué se te pone la piel de gallina?",
+   "Tu piel de gallina no sirve para nada… o eso creíamos."
+  ],
+  "tipo": "pregunta_giro",
+  "evaluacion": [
+   {
+    "texto": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Cada pelo de tu brazo tiene un músculo propio.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 2
+   },
+   {
+    "texto": "¿Por qué se te pone la piel de gallina?",
+    "frena": 3,
+    "curiosidad": 3,
+    "sorpresa": 2,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu piel de gallina no sirve para nada… o eso creíamos.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Empieza con pregunta (pista de aprendizaje 19/12: los ganchos con pregunta retienen más) y una situación que todos vivieron (la canción), y cierra con el giro 'abrigo que perdiste' que abre la pregunta de qué abrigo; 12 palabras. Se descartó el gancho de cifra."
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que no puede creer que cada pelo tenga su propio músculo",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "un abrigo instantáneo de aire tibio",
+   "pelos firmes como soldados"
+  ],
+  "chistes": [
+   "¡Firmes, soldados!",
+   "el abrigo te sale vacío"
+  ],
+  "giro": "el abrigo existe pero vos ya no tenés pelo; y en ratones además hace crecer pelo nuevo",
+  "remate": "mandáselo a quien se le eriza la piel con cada canción",
+  "curva": "gancho (canción → abrigo perdido) → pregunta (frío, susto, estribillo) → músculo erector → nervio simpático → para qué sirve (animal peludo) → comparación (aire tibio) → giro (abrigo vacío) → adrenalina (la canción) → escalada (Harvard 2020: células madre, pelo nuevo en menos de 2 semanas) → aclaración (ratones) → remate"
+ },
+ "remate_alternativas": [
+  "La próxima vez que se te erice la piel, acordate: es tu abrigo fantasma.",
+  "¿Qué canción te pone la piel de gallina?"
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "pregunta cotidiana → mecanismo con revelaciones progresivas (músculo → nervio → abrigo → células madre)",
+  "preguntas_abiertas": [
+   "¿Y para qué sirve?",
+   "¿Y la canción?"
+  ],
+  "revelaciones": [
+   "el abrigo te sale vacío",
+   "encontraron que hace algo más"
+  ],
+  "dato_mas_fuerte_escena": 12,
+  "interrupcion": "s08: el abrigo existe… pero te sale vacío"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "Cierra con una pregunta para comentar (¿cuál es tu canción?); el gancho no encaja como continuación natural."
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "a todos se les eriza la piel con alguna canción y el cierre pide mandárselo a esa persona",
+  "a_quien": "amigos y familia"
+ }
+}

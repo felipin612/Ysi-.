@@ -1813,12 +1813,14 @@
     "serie": 8
    },
    "puntaje_total": 74.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-19",
    "creada_por": "director (ciclo Producción 19/12)",
    "nota": "Cuerpo cotidiano (formato '¿Por qué…?', r013). Mecanismo (músculo erector del pelo, reflejo heredado) por verificar con fuente médica. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S048"
+   ]
   },
   {
    "id": "I083",
@@ -1835,12 +1837,14 @@
     "serie": 8
    },
    "puntaje_total": 71.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-19",
    "creada_por": "director (ciclo Producción 19/12)",
    "nota": "Verano/costa. Origen de las sales (erosión de rocas, ríos, respiraderos) por verificar con fuente científica (p. ej. NOAA, USGS). Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S049"
+   ]
   },
   {
    "id": "I084",
@@ -1862,6 +1866,50 @@
    "creada": "2026-12-19",
    "creada_por": "director (ciclo Producción 19/12)",
    "nota": "Autos y verano (r013). Efecto invernadero dentro del habitáculo y cifras de temperatura por verificar con estudio o fuente técnica. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I085",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué transpiramos y por qué el sudor huele recién después?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 73.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-20",
+   "creada_por": "director (ciclo Producción 20/12, t009)",
+   "nota": "t009: verano y cuerpo cotidiano (r013). Glándulas ecrinas/apocrinas y bacterias de la piel por verificar con fuente médica. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I086",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué la arena y el asfalto queman los pies y el agua no?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 6,
+    "facilidad": 7,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 71.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-20",
+   "creada_por": "director (ciclo Producción 20/12, t009)",
+   "nota": "t009: verano/playa. Calor específico y conductividad; cifras por verificar con fuente científica. Ningún dato verificado todavía.",
    "piezas": []
   }
  ],

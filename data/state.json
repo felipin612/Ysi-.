@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-19T20:00:58-03:00",
+ "actualizado": "2026-12-20T07:57:09-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe 19/12 enviado 20:00; S046/S047 listos (P035); estado de cupos Buffer y R15 reportados",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-19T20:00:58-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 20/12: tendencias, pedidos para el 26/12, programación en Buffer",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-20T07:53:43-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t008 (18/12): etiqueta de IA en Instagram obligatoria; datos argentinos rinden más en TikTok/IG (hipótesis); 3 ideas nuevas",
+   "tarea": "t009 (20/12): Shorts ~16 s de vista media (Metricool); gancho pregunta/creencia falsa; E rinde -45% en YouTube; 2 ideas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-18T08:02:07-03:00",
+   "ultima_actividad": "2026-12-20T07:57:09-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "Miniatura+etiquetas S031 y S027 (Windsor); backlog de YouTube sin cambios",
+   "tarea": "S024 publicado 19/12 (envío manual de Felipe): miniatura+etiquetas por Composio; S036 programado 20/12 19:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T15:16:20-03:00",
+   "ultima_actividad": "2026-12-20T07:55:23-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
-   "estado": "en_espera",
-   "tarea": "S045–S047 esperan cupo de Buffer (10/10); S033 publicado",
+   "estado": "completado",
+   "tarea": "S045 20/12 13:00 y S047 20/12 21:00 programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T15:16:20-03:00",
+   "ultima_actividad": "2026-12-20T07:55:23-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
-   "estado": "en_espera",
-   "tarea": "S045–S047 esperan cupo de Buffer (10/10); S033 publicado",
+   "estado": "completado",
+   "tarea": "S045 20/12 12:30 y S047 20/12 19:30 programados (huecos que dejó el envío manual del 19/12)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T15:16:20-03:00",
+   "ultima_actividad": "2026-12-20T07:55:23-03:00",
    "errores": [],
    "pendientes": []
   },
