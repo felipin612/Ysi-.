@@ -44,6 +44,11 @@ M0150 · conocimiento · publicacion · Envío manual de Felipe deja huecos en e
    19/12 19:13–19:18 ART Felipe publicó desde Buffer S035–S039 (IG/TikTok) y S024 (YouTube), que estaban programados para 20–23/12. No es alerta (orden 19/12), pero el ciclo siguiente debe revisar list_posts (sent) y rellenar los horarios vacíos con piezas listas (20/12: S045 y S047 a IG/TikTok, S036 a YouTube) y reacomodar el calendario.
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
 
+## decision
+M0153 · decision · publicacion · Reservar cupo de YouTube en Buffer para el largo
+   Con YouTube 9/10 en Buffer se deja 1 cupo libre para el largo de la semana (L009 28/12) antes de sumar Shorts del backlog; S037/S038 ya no están en la rama publicar (se usa el siguiente con archivo o el asset ya subido a Buffer).
+   fuente: ciclo vigilancia 20/12 15:15 · registrada 2026-12-20T15:17
+
 ## error
 M0037 · error · publicacion · Buffer rechazó el 3.er post de YouTube del día (S015)
    qué: Programar S015 en un día con largo
