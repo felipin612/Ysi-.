@@ -119,5 +119,14 @@
   "tipo": "identificacion",
   "motivo": "en verano todos tragaron agua de mar alguna vez; el cierre pide mandárselo",
   "a_quien": "amigos y familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: composición 'titular' ('CULPA DE LA LLUVIA' gigante arriba + gota enorme asomando), paleta naturaleza con ondas; distinta de las anteriores y legible en celular.",
+  "voz": "Sí: 14 tomas del conector con Marcos, GATE PASS y audio limpio aceptado.",
+  "visual_narracion": "Sí: planeta 3D en el gancho y en la capa de 166 m, lluvia ácida, ríos, comparación río vs. mar, chimeneas hidrotermales en rayos X con volcán, cifras 4 mil millones t y 3,5 % con fuente.",
+  "recursos": "Sí: 14 escenas, 2 con 3D de Blender, 1 rayosx, comparación, 2 cifras con fuente, stickers (nube, volcán).",
+  "ritmo": "Sí: escenas de 3–5 s, 54 s en total.",
+  "profesional": "Sí: hoja de control y cuadros a mitad de escena sin textos cortados ni superpuestos.",
+  "ganas_de_compartir": "Sí: verano y agua de mar; remate 'mandáselo al que tragó agua de mar este verano'."
  }
 }

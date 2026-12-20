@@ -93,6 +93,9 @@ M0126 · metodo · voces · Conector ElevenLabs 18/12: 26 frases, 929 créditos
 M0136 · metodo · voces · Conector ElevenLabs 19/12: 27 frases, 886 créditos
    create_flow + 27 creative_generate_speech (Marcos, multilingual_v2, voice_settings 16/12, 1 toma) + 2 consultas de estado (13 y 14 sesiones); media[].url → voz_conector.yml 27/27. ~443 créditos por Short; total del mes 6386 de 124532.
    fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
+M0149 · metodo · voces · voz_conector: usar media[].url del estado del flow
+   En creative_get_flow_run_status, generation_links[].download_url y generations[].content_url traen response-content-disposition dentro de la firma; la URL limpia (Expires/KeyName/Signature) está en media[].url. De ahí salen sesión/generación/firma para voz_conector.yml. 20/12: 28 frases bajadas sin fallas.
+   fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi

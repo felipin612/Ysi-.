@@ -1,1 +1,3 @@
 {"t": "2026-12-20T08:26:48-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P036 listo: S048, S049", "solucion": ""}
+{"t": "2026-12-20T08:29:51-03:00", "nivel": "info", "origen": "buffer", "mensaje": "Felipe publicó a mano el 19/12 19:13 (S035–S039 IG/TikTok, S024 YouTube); quedaron huecos 20–21/12", "solucion": "Huecos cubiertos: S045/S047 hoy, S048 (P036) 21/12 12:30, S036 a YouTube hoy 19:30; S024 con miniatura y etiquetas (Composio)"}
+{"t": "2026-12-20T08:29:51-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P036 listo: S048, S049 (GATE PASS, audio aceptado)", "solucion": "Programados en IG/TikTok 21/12 y 24/12"}

@@ -55,6 +55,9 @@ M0050 · metodo · youtube · Subida por Windsor después de 24 h de la anterior
 M0051 · metodo · youtube · ID de video de YouTube desde Buffer
    get_post de un post enviado trae externalLink (https://www.youtube.com/watch?v=ID o /shorts/ID): sirve para registrar video_id sin esperar a Windsor (su caché de get_data tarda en mostrar videos nuevos; el campo es 'video', no 'video_id').
    fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
+M0151 · metodo · youtube · Miniatura y etiquetas a Shorts publicados a mano
+   Cuando Felipe publica un Short a mano desde Buffer, el externalLink del post da el video_id; Composio YOUTUBE_UPDATE_THUMBNAIL (<ID>_mini.jpg de publicar) + YOUTUBE_UPDATE_VIDEO con tags funcionó a las 08:00 ART (cupo renovado). S024 = 6Ze-RyVKxdA.
+   fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0012 [reemplazada → M0081] 3 largos por semana con 48 h de anticipación

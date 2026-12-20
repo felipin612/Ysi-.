@@ -51,6 +51,11 @@ M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más
    Al 17/12: en TikTok (23 piezas, mediana 375) las 3 más vistas son H (Vucetich 732, birome 631, yerba 581); en IG Vucetich 1.263 vs mediana 127. Solo 3 piezas H: hipótesis; no cambia el reparto H ≈ 1/5.
    fuente: ciclo Producción 18/12 (t008) · registrada 2026-12-18T08:03
 
+## decision
+M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
+   20/12 (t009): Metricool 2026 da vista media de Shorts ~16 s. Guiones nuevos: gancho con pregunta o creencia falsa (no cifra), dato fuerte antes del segundo 15 además del remate en la 2.ª mitad, 30–45 s. Categoría E rinde -45 % en YouTube (n=6): menos Shorts de E.
+   fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:30
+
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
    Al 14/12 había 9 posts de YouTube y 8 de IG/TikTok programados hasta el 18/12; P026 entra justo para el 18/12 y lo del 19/12 se programa cuando salgan los del 14-15/12. Contar programados por canal antes de agregar.

@@ -30,6 +30,13 @@ M0144 · error · miniaturas · Largos L003–L006 sin miniatura propia en YouTu
    solución: None
    la próxima: None
    fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
+M0148 · error · miniaturas · variedad_esquema imposible de cumplir tras 3 clásicas
+   qué: miniatura_check.py meta media/S048/meta.json (composición reaccion)
+   falló: FAIL variedad_esquema '3 de 4' aunque S048 no era clásica
+   causa: S045–S047 (anteriores a la orden del 19/12) ya eran clásicas: cualquier composición fallaba y R13 del GATE habría frenado la pieza
+   solución: miniatura_check.py solo falla variedad_esquema si la pieza nueva también es clásica (la regla de Felipe sigue: máx. 2 de 4 cuando se elige)
+   la próxima: Una regla de ventana tiene que poder cumplirse eligiendo bien la pieza nueva; si no, es un error del control, no de la pieza
+   fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
 
 ## metodo
 M0040 · metodo · miniaturas · Probar diseños de miniatura en la nube sin Actions

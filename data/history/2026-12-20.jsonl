@@ -29,3 +29,7 @@
 {"t": "2026-12-20T08:26:29-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S049 (primer cuadro del video)"]}
 {"t": "2026-12-20T08:26:29-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S049", "50"]}
 {"t": "2026-12-20T08:26:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S049: GATE PASS"]}
+{"t": "2026-12-20T08:29:29-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S048 y S049 (P036): GATE PASS, audio aceptado, hoja de control, cuadros y vista en celular revisados", "100"]}
+{"t": "2026-12-20T08:29:51-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Programados: S045 20/12 12:30, S047 20/12 19:30, S048 21/12 12:30, S049 24/12 19:30 (cupo 9/10)", "100"]}
+{"t": "2026-12-20T08:29:51-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Programados: S045 20/12 13:00, S047 20/12 21:00, S048 21/12 13:00, S049 24/12 21:00 (cupo 10/10)", "100"]}
+{"t": "2026-12-20T08:30:11-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "20/12: huecos del envío manual de Felipe cubiertos (S045/S047 IG-TikTok hoy, S036 YouTube 19:30, S024 miniatura+etiquetas), t009, P036 listo (S048 21/12, S049 24/12) y programado; ElevenLabs dic.: 7.422 de 124.532 (6 %); falta pieza para 25/12 19:30 y 26/12", "100"]}

@@ -26,6 +26,13 @@ M0074 · error · jarvis · mcp Gmail reply y label_thread: 'missing a permissio
    solución: Aviso a Felipe por notificación para que reconecte Gmail; el texto sigue en data/correo/pendiente_2026-12-13_atom.md
    la próxima: Si Gmail rechaza enviar, no rehacer el trabajo: enviar el pendiente guardado apenas vuelva el permiso y avisar por notificación
    fuente: ciclo correo 13/12 15:43 · registrada 2026-12-13T15:43
+M0147 · error · jarvis · Marcas de conflicto de git en memoria/registro.jsonl
+   qué: memoria.py contexto al empezar el ciclo
+   falló: JSONDecodeError: el registro tenía líneas <<<<<<< ======= >>>>>>> y dos M0142
+   causa: El commit del informe 19/12 (3ea8707) se rebaseó con conflicto y se subió con las marcas
+   solución: Se quitaron las marcas, se conservaron ambas entradas y la del informe pasó a M0146
+   la próxima: Antes de commitear registro.jsonl, correr memoria.py contexto (o grep '^<<<<<<<'); en conflictos de .jsonl quedarse con las dos líneas y renumerar la nueva
+   fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
 
 ## metodo
 M0072 · metodo · jarvis · Gmail: si pide re-login, reintentar por nombre de herramienta

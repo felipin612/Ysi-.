@@ -120,5 +120,14 @@
   "tipo": "identificacion",
   "motivo": "a todos se les eriza la piel con alguna canción y el cierre pide mandárselo a esa persona",
   "a_quien": "amigos y familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: composición 'reaccion' (primer plano con sorpresa + 'ABRIGO PERDIDO' arriba, nota musical), paleta misterio con puntos; distinta de las anteriores y legible en la vista en celular.",
+  "voz": "Sí: 14 tomas del conector con Marcos (voice_settings 16/12), GATE PASS y audio limpio aceptado.",
+  "visual_narracion": "Sí: canción/abrigo en el gancho con cerebro 3D, músculo erector y células madre en rayos X, Harvard 2020 en archivo, comparación con/sin pelaje, cifra de 2 semanas con fuente.",
+  "recursos": "Sí: 14 escenas, 1 con 3D de Blender, 2 rayosx, 1 archivo, comparación, cifra con fuente y stickers (nota musical, gato, microscopio).",
+  "ritmo": "Sí: escenas de 3–5 s, 54 s en total (más largo que lo previsto, dentro de 30–60 s).",
+  "profesional": "Sí: hoja de control y cuadros a mitad de escena revisados (el '0 sem.' de la hoja es el conteo animado; a mitad de escena muestra '2 sem.' con su tarjeta).",
+  "ganas_de_compartir": "Sí: a todos se les eriza la piel con alguna canción; remate 'mandáselo a quien…' y pregunta '¿cuál es la tuya?'."
  }
 }
