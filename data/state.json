@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T08:09:27-03:00",
+ "actualizado": "2026-12-20T08:26:37-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S047: 2 escenas 3D con Blender (6s)",
+   "tarea": "S049: 2 escenas 3D con Blender (8s)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:34:22-03:00",
+   "ultima_actividad": "2026-12-20T08:22:37-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S047: aplicada",
+   "tarea": "Limpieza de audio S049: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:39:12-03:00",
+   "ultima_actividad": "2026-12-20T08:26:23-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S047",
+   "tarea": "Render S049",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:37:25-03:00",
+   "ultima_actividad": "2026-12-20T08:25:08-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Miniaturas variadas: L003–L006 nuevas en YouTube; L007 lista",
+   "tarea": "Portada S049 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T19:38:49-03:00",
+   "ultima_actividad": "2026-12-20T08:26:29-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S046 y S047 (P035): GATE PASS, audio aceptado, hoja de control y vista en celular revisadas",
+   "tarea": "S049: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T08:42:17-03:00",
+   "ultima_actividad": "2026-12-20T08:26:37-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

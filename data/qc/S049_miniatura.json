@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S049",
+  "fecha": "2026-12-20T08:26:29-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S049_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S049_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.198,
+   "bordes": 0.075,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "titular",
+   "paleta": "naturaleza",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El mar es salado por culpa de la lluvia'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en 'Culpa de la *lluvia*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'verano' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['culpa', 'lluvia']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "titular (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'gota'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('titular', 'naturaleza', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'titular' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.198 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.075 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

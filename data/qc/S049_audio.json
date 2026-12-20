@@ -1,0 +1,132 @@
+{
+ "pieza": "S049",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.471,
+  "BAK": 4.141,
+  "OVRL": 3.268,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.501,
+   "BAK": 4.192,
+   "OVRL": 3.322,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.502,
+   "BAK": 4.193,
+   "OVRL": 3.324,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.514,
+   "BAK": 4.215,
+   "OVRL": 3.342,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.495,
+   "BAK": 4.195,
+   "OVRL": 3.319,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.509,
+   "BAK": 4.213,
+   "OVRL": 3.337,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.6
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.51,
+   "BAK": 4.214,
+   "OVRL": 3.338,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.512,
+  "BAK": 4.214,
+  "OVRL": 3.338,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.2,
+  "despues": -12.7,
+  "reduccion_db": 7.5,
+  "cuadros": 114
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.72,
+   "300-1000Hz": 42.13,
+   "1000-3000Hz": 35.35,
+   "3000-6000Hz": 29.61,
+   "6000-10000Hz": 16.25,
+   "10000-16000Hz": 5.78
+  },
+  "despues": {
+   "80-300Hz": 38.27,
+   "300-1000Hz": 41.62,
+   "1000-3000Hz": 34.76,
+   "3000-6000Hz": 29.02,
+   "6000-10000Hz": 15.29,
+   "10000-16000Hz": 2.49
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.51,
+   "1000-3000Hz": -0.59,
+   "3000-6000Hz": -0.59,
+   "6000-10000Hz": -0.96,
+   "10000-16000Hz": -3.29
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.2,
+  "correlacion_con_espectro_de_voz": 0.991
+ },
+ "whisper": {
+  "palabras_antes": 202,
+  "palabras_despues": 202,
+  "diferencia": 0.005,
+  "antes": "El mar salado la culpa es de la lluvia. Sí, de la lluvia. Pero espera. Si llueve en todos lados, ¿por qué los ríos no son salados? Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas ácida. ¿Y qué hace? Gota a magota. Va gastando las rocas y les arranca minerales. ¿Y ahí los ríos se llevan esos minerales sin parar? ¡Directo a tu mar! ¿Cuánto? Unas 4.000 millones de toneladas de",
+  "despues": "El mar salado la culpa es de la lluvia, sí de la lluvia. Pero espera, si llueve en todos lados ¿por qué los ríos no son salados? Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas ácida. ¿Y qué hace? Gota a magota, va gastando las rocas y les arranca minerales. ¿Y ahí los ríos se llevan esos minerales sin parar? Directo a tu mar. ¿Cuánto? Unas 4.000 millones de toneladas de sa"
+ },
+ "sonoridad": {
+  "original_lufs": -14.9,
+  "original_tp": -1.8,
+  "final_lufs": -14.9,
+  "final_tp": -1.8
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 54.336,
+  "duracion_despues": 54.336,
+  "cuadros_antes": 1629,
+  "cuadros_despues": 1629,
+  "aac_kbps_antes": 113,
+  "aac_kbps_despues": 173,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S048",
+  "fecha": "2026-12-20T08:19:56-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S048_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S048_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.259,
+   "bordes": 0.104,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "reaccion",
+   "paleta": "misterio",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La piel de gallina es un abrigo de pelo que los humanos ya no tenemos'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Abrigo *perdido*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'cuerpo' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['abrigo']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "reaccion (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'nota_musical'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('reaccion', 'misterio', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'reaccion' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.259 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.104 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

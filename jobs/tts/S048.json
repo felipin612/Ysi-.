@@ -88,5 +88,1200 @@
    "exaggeration": 0.65
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S048/voz/s01.wav",
+   "dur": 2.84,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "piel de gallina con tu cancion favorita es un abrigo que perdiste"
+   },
+   "palabras": [
+    {
+     "w": "¿Piel",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "de",
+     "t0": 0.232,
+     "t1": 0.304
+    },
+    {
+     "w": "gallina",
+     "t0": 0.304,
+     "t1": 0.643
+    },
+    {
+     "w": "con",
+     "t0": 0.643,
+     "t1": 0.839
+    },
+    {
+     "w": "tu",
+     "t0": 0.839,
+     "t1": 0.964
+    },
+    {
+     "w": "canción",
+     "t0": 0.964,
+     "t1": 1.214
+    },
+    {
+     "w": "favorita?",
+     "t0": 1.214,
+     "t1": 1.786
+    },
+    {
+     "w": "Es",
+     "t0": 1.786,
+     "t1": 2.0
+    },
+    {
+     "w": "un",
+     "t0": 2.0,
+     "t1": 2.107
+    },
+    {
+     "w": "abrigo",
+     "t0": 2.107,
+     "t1": 2.375
+    },
+    {
+     "w": "que",
+     "t0": 2.375,
+     "t1": 2.411
+    },
+    {
+     "w": "perdiste.",
+     "t0": 2.411,
+     "t1": 2.768
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S048/voz/s02.wav",
+   "dur": 4.22,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te paso frio un susto o ese estribillo y se te para cada pelito"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "pasó?",
+     "t0": 0.125,
+     "t1": 0.304
+    },
+    {
+     "w": "Frío,",
+     "t0": 0.929,
+     "t1": 1.232
+    },
+    {
+     "w": "un",
+     "t0": 1.571,
+     "t1": 1.75
+    },
+    {
+     "w": "susto",
+     "t0": 1.75,
+     "t1": 2.161
+    },
+    {
+     "w": "o",
+     "t0": 2.161,
+     "t1": 2.286
+    },
+    {
+     "w": "ese",
+     "t0": 2.286,
+     "t1": 2.429
+    },
+    {
+     "w": "estribillo…",
+     "t0": 2.429,
+     "t1": 2.821
+    },
+    {
+     "w": "y",
+     "t0": 3.25,
+     "t1": 3.321
+    },
+    {
+     "w": "se",
+     "t0": 3.321,
+     "t1": 3.411
+    },
+    {
+     "w": "te",
+     "t0": 3.411,
+     "t1": 3.5
+    },
+    {
+     "w": "para",
+     "t0": 3.5,
+     "t1": 3.661
+    },
+    {
+     "w": "cada",
+     "t0": 3.661,
+     "t1": 3.821
+    },
+    {
+     "w": "pelito.",
+     "t0": 3.821,
+     "t1": 4.143
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S048/voz/s03.wav",
+   "dur": 3.37,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que cada pelo tiene pegado un musculo diminuto el erector del pelo"
+   },
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.464
+    },
+    {
+     "w": "que",
+     "t0": 0.464,
+     "t1": 0.554
+    },
+    {
+     "w": "cada",
+     "t0": 0.554,
+     "t1": 0.696
+    },
+    {
+     "w": "pelo",
+     "t0": 0.696,
+     "t1": 0.893
+    },
+    {
+     "w": "tiene",
+     "t0": 0.893,
+     "t1": 1.107
+    },
+    {
+     "w": "pegado",
+     "t0": 1.107,
+     "t1": 1.464
+    },
+    {
+     "w": "un",
+     "t0": 1.464,
+     "t1": 1.589
+    },
+    {
+     "w": "músculo",
+     "t0": 1.589,
+     "t1": 1.929
+    },
+    {
+     "w": "diminuto:",
+     "t0": 1.929,
+     "t1": 2.393
+    },
+    {
+     "w": "el",
+     "t0": 2.571,
+     "t1": 2.661
+    },
+    {
+     "w": "erector",
+     "t0": 2.661,
+     "t1": 2.982
+    },
+    {
+     "w": "del",
+     "t0": 2.982,
+     "t1": 3.089
+    },
+    {
+     "w": "pelo.",
+     "t0": 3.089,
+     "t1": 3.286
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S048/voz/s04.wav",
+   "dur": 3.56,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuando se contrae tira del pelo y lo pone de pie firmes soldados"
+   },
+   "palabras": [
+    {
+     "w": "Cuando",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "se",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "contrae,",
+     "t0": 0.411,
+     "t1": 0.946
+    },
+    {
+     "w": "tira",
+     "t0": 1.071,
+     "t1": 1.304
+    },
+    {
+     "w": "del",
+     "t0": 1.304,
+     "t1": 1.411
+    },
+    {
+     "w": "pelo",
+     "t0": 1.411,
+     "t1": 1.607
+    },
+    {
+     "w": "y",
+     "t0": 1.607,
+     "t1": 1.75
+    },
+    {
+     "w": "lo",
+     "t0": 1.75,
+     "t1": 1.839
+    },
+    {
+     "w": "pone",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "de",
+     "t0": 2.018,
+     "t1": 2.143
+    },
+    {
+     "w": "pie.",
+     "t0": 2.143,
+     "t1": 2.321
+    },
+    {
+     "w": "¡Firmes,",
+     "t0": 2.661,
+     "t1": 3.054
+    },
+    {
+     "w": "soldados!",
+     "t0": 3.143,
+     "t1": 3.464
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S048/voz/s05.wav",
+   "dur": 3.42,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi la orden la da el nervio simpatico el piloto automatico de tu cuerpo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "la",
+     "t0": 0.232,
+     "t1": 0.357
+    },
+    {
+     "w": "orden",
+     "t0": 0.357,
+     "t1": 0.589
+    },
+    {
+     "w": "la",
+     "t0": 0.589,
+     "t1": 0.732
+    },
+    {
+     "w": "da",
+     "t0": 0.732,
+     "t1": 0.839
+    },
+    {
+     "w": "el",
+     "t0": 0.839,
+     "t1": 0.929
+    },
+    {
+     "w": "nervio",
+     "t0": 0.929,
+     "t1": 1.196
+    },
+    {
+     "w": "simpático,",
+     "t0": 1.196,
+     "t1": 1.696
+    },
+    {
+     "w": "el",
+     "t0": 1.946,
+     "t1": 2.054
+    },
+    {
+     "w": "piloto",
+     "t0": 2.054,
+     "t1": 2.375
+    },
+    {
+     "w": "automático",
+     "t0": 2.375,
+     "t1": 2.893
+    },
+    {
+     "w": "de",
+     "t0": 2.893,
+     "t1": 3.018
+    },
+    {
+     "w": "tu",
+     "t0": 3.018,
+     "t1": 3.125
+    },
+    {
+     "w": "cuerpo.",
+     "t0": 3.125,
+     "t1": 3.339
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S048/voz/s06.wav",
+   "dur": 3.69,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y para que sirve un animal peludo asustado se eriza y parece mas grande"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "para",
+     "t0": 0.143,
+     "t1": 0.286
+    },
+    {
+     "w": "qué",
+     "t0": 0.286,
+     "t1": 0.411
+    },
+    {
+     "w": "sirve?",
+     "t0": 0.411,
+     "t1": 0.696
+    },
+    {
+     "w": "Un",
+     "t0": 1.089,
+     "t1": 1.268
+    },
+    {
+     "w": "animal",
+     "t0": 1.268,
+     "t1": 1.446
+    },
+    {
+     "w": "peludo",
+     "t0": 1.446,
+     "t1": 1.821
+    },
+    {
+     "w": "asustado",
+     "t0": 1.821,
+     "t1": 2.25
+    },
+    {
+     "w": "se",
+     "t0": 2.25,
+     "t1": 2.411
+    },
+    {
+     "w": "eriza",
+     "t0": 2.411,
+     "t1": 2.75
+    },
+    {
+     "w": "y",
+     "t0": 2.75,
+     "t1": 2.911
+    },
+    {
+     "w": "parece",
+     "t0": 2.911,
+     "t1": 3.143
+    },
+    {
+     "w": "más",
+     "t0": 3.143,
+     "t1": 3.357
+    },
+    {
+     "w": "grande.",
+     "t0": 3.357,
+     "t1": 3.607
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S048/voz/s07.wav",
+   "dur": 4.06,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y con frio ese pelo parado atrapa una capa de aire tibio un abrigo instantaneo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "con",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "frío,",
+     "t0": 0.268,
+     "t1": 0.554
+    },
+    {
+     "w": "ese",
+     "t0": 0.893,
+     "t1": 1.071
+    },
+    {
+     "w": "pelo",
+     "t0": 1.071,
+     "t1": 1.25
+    },
+    {
+     "w": "parado",
+     "t0": 1.25,
+     "t1": 1.536
+    },
+    {
+     "w": "atrapa",
+     "t0": 1.536,
+     "t1": 1.821
+    },
+    {
+     "w": "una",
+     "t0": 1.821,
+     "t1": 1.946
+    },
+    {
+     "w": "capa",
+     "t0": 1.946,
+     "t1": 2.286
+    },
+    {
+     "w": "de",
+     "t0": 2.286,
+     "t1": 2.357
+    },
+    {
+     "w": "aire",
+     "t0": 2.357,
+     "t1": 2.5
+    },
+    {
+     "w": "tibio:",
+     "t0": 2.5,
+     "t1": 2.929
+    },
+    {
+     "w": "un",
+     "t0": 3.054,
+     "t1": 3.143
+    },
+    {
+     "w": "abrigo",
+     "t0": 3.143,
+     "t1": 3.446
+    },
+    {
+     "w": "instantáneo.",
+     "t0": 3.446,
+     "t1": 3.982
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S048/voz/s08.wav",
+   "dur": 2.9,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "pero vos casi no tenes pelo no asi que el abrigo te sale vacio"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "vos",
+     "t0": 0.196,
+     "t1": 0.375
+    },
+    {
+     "w": "casi",
+     "t0": 0.375,
+     "t1": 0.518
+    },
+    {
+     "w": "no",
+     "t0": 0.518,
+     "t1": 0.714
+    },
+    {
+     "w": "tenés",
+     "t0": 0.714,
+     "t1": 0.982
+    },
+    {
+     "w": "pelo…",
+     "t0": 0.982,
+     "t1": 1.179
+    },
+    {
+     "w": "así",
+     "t0": 1.589,
+     "t1": 1.75
+    },
+    {
+     "w": "que",
+     "t0": 1.75,
+     "t1": 1.893
+    },
+    {
+     "w": "el",
+     "t0": 1.893,
+     "t1": 1.982
+    },
+    {
+     "w": "abrigo",
+     "t0": 1.982,
+     "t1": 2.232
+    },
+    {
+     "w": "te",
+     "t0": 2.232,
+     "t1": 2.286
+    },
+    {
+     "w": "sale",
+     "t0": 2.286,
+     "t1": 2.429
+    },
+    {
+     "w": "vacío.",
+     "t0": 2.429,
+     "t1": 2.821
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S048/voz/s09.wav",
+   "dur": 4.49,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.963,
+    "tomas": 1,
+    "oido": "y la cancion una emocion fuerte suelta a adrenalina y aprieta el mismo boton"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "la",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "canción?",
+     "t0": 0.214,
+     "t1": 0.518
+    },
+    {
+     "w": "Una",
+     "t0": 0.518,
+     "t1": 1.196
+    },
+    {
+     "w": "emoción",
+     "t0": 1.196,
+     "t1": 1.625
+    },
+    {
+     "w": "fuerte",
+     "t0": 1.625,
+     "t1": 1.911
+    },
+    {
+     "w": "suelta",
+     "t0": 1.911,
+     "t1": 2.375
+    },
+    {
+     "w": "adrenalina…",
+     "t0": 2.446,
+     "t1": 2.875
+    },
+    {
+     "w": "y",
+     "t0": 2.875,
+     "t1": 3.393
+    },
+    {
+     "w": "aprieta",
+     "t0": 3.393,
+     "t1": 3.75
+    },
+    {
+     "w": "el",
+     "t0": 3.75,
+     "t1": 3.875
+    },
+    {
+     "w": "mismo",
+     "t0": 3.875,
+     "t1": 4.036
+    },
+    {
+     "w": "botón.",
+     "t0": 4.036,
+     "t1": 4.411
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S048/voz/s10.wav",
+   "dur": 2.85,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero en dos mil veinte en harvard encontraron que hace algo mas"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "en",
+     "t0": 0.196,
+     "t1": 0.339
+    },
+    {
+     "w": "dos",
+     "t0": 0.339,
+     "t1": 0.5
+    },
+    {
+     "w": "mil",
+     "t0": 0.5,
+     "t1": 0.661
+    },
+    {
+     "w": "veinte,",
+     "t0": 0.661,
+     "t1": 0.821
+    },
+    {
+     "w": "en",
+     "t0": 1.089,
+     "t1": 1.179
+    },
+    {
+     "w": "Harvard,",
+     "t0": 1.179,
+     "t1": 1.464
+    },
+    {
+     "w": "encontraron",
+     "t0": 1.714,
+     "t1": 2.214
+    },
+    {
+     "w": "que",
+     "t0": 2.214,
+     "t1": 2.321
+    },
+    {
+     "w": "hace",
+     "t0": 2.321,
+     "t1": 2.464
+    },
+    {
+     "w": "algo",
+     "t0": 2.464,
+     "t1": 2.607
+    },
+    {
+     "w": "más.",
+     "t0": 2.607,
+     "t1": 2.768
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S048/voz/s11.wav",
+   "dur": 3.89,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en ratones ese musculo conecta el nervio con las celulas madre que fabrican pelo"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "ratones,",
+     "t0": 0.143,
+     "t1": 0.571
+    },
+    {
+     "w": "ese",
+     "t0": 0.571,
+     "t1": 1.143
+    },
+    {
+     "w": "músculo",
+     "t0": 1.143,
+     "t1": 1.536
+    },
+    {
+     "w": "conecta",
+     "t0": 1.536,
+     "t1": 1.929
+    },
+    {
+     "w": "el",
+     "t0": 1.929,
+     "t1": 2.0
+    },
+    {
+     "w": "nervio",
+     "t0": 2.0,
+     "t1": 2.25
+    },
+    {
+     "w": "con",
+     "t0": 2.25,
+     "t1": 2.357
+    },
+    {
+     "w": "las",
+     "t0": 2.357,
+     "t1": 2.518
+    },
+    {
+     "w": "células",
+     "t0": 2.518,
+     "t1": 2.696
+    },
+    {
+     "w": "madre",
+     "t0": 2.696,
+     "t1": 3.036
+    },
+    {
+     "w": "que",
+     "t0": 3.036,
+     "t1": 3.214
+    },
+    {
+     "w": "fabrican",
+     "t0": 3.214,
+     "t1": 3.643
+    },
+    {
+     "w": "pelo.",
+     "t0": 3.643,
+     "t1": 3.804
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S048/voz/s12.wav",
+   "dur": 3.32,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y con frio que dura en menos de dos semanas los ratones ya hacian pelo nuevo"
+   },
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "con",
+     "t0": 0.125,
+     "t1": 0.268
+    },
+    {
+     "w": "frío",
+     "t0": 0.268,
+     "t1": 0.5
+    },
+    {
+     "w": "que",
+     "t0": 0.5,
+     "t1": 0.607
+    },
+    {
+     "w": "dura,",
+     "t0": 0.607,
+     "t1": 0.804
+    },
+    {
+     "w": "en",
+     "t0": 0.982,
+     "t1": 1.143
+    },
+    {
+     "w": "menos",
+     "t0": 1.143,
+     "t1": 1.286
+    },
+    {
+     "w": "de",
+     "t0": 1.286,
+     "t1": 1.411
+    },
+    {
+     "w": "dos",
+     "t0": 1.411,
+     "t1": 1.536
+    },
+    {
+     "w": "semanas",
+     "t0": 1.536,
+     "t1": 1.786
+    },
+    {
+     "w": "los",
+     "t0": 1.786,
+     "t1": 1.964
+    },
+    {
+     "w": "ratones",
+     "t0": 1.964,
+     "t1": 2.357
+    },
+    {
+     "w": "ya",
+     "t0": 2.357,
+     "t1": 2.5
+    },
+    {
+     "w": "hacían",
+     "t0": 2.5,
+     "t1": 2.839
+    },
+    {
+     "w": "pelo",
+     "t0": 2.839,
+     "t1": 3.018
+    },
+    {
+     "w": "nuevo!",
+     "t0": 3.018,
+     "t1": 3.232
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S048/voz/s13.wav",
+   "dur": 4.17,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea rapido piel de gallina a la larga mas abrigo ojo eso es en ratones"
+   },
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "sea:",
+     "t0": 0.125,
+     "t1": 0.321
+    },
+    {
+     "w": "rápido,",
+     "t0": 0.536,
+     "t1": 0.821
+    },
+    {
+     "w": "piel",
+     "t0": 0.982,
+     "t1": 1.107
+    },
+    {
+     "w": "de",
+     "t0": 1.107,
+     "t1": 1.232
+    },
+    {
+     "w": "gallina;",
+     "t0": 1.232,
+     "t1": 1.571
+    },
+    {
+     "w": "a",
+     "t0": 1.732,
+     "t1": 1.857
+    },
+    {
+     "w": "la",
+     "t0": 1.857,
+     "t1": 1.911
+    },
+    {
+     "w": "larga,",
+     "t0": 1.911,
+     "t1": 2.179
+    },
+    {
+     "w": "más",
+     "t0": 2.179,
+     "t1": 2.339
+    },
+    {
+     "w": "abrigo.",
+     "t0": 2.339,
+     "t1": 2.75
+    },
+    {
+     "w": "Ojo,",
+     "t0": 2.911,
+     "t1": 3.125
+    },
+    {
+     "w": "eso",
+     "t0": 3.375,
+     "t1": 3.518
+    },
+    {
+     "w": "es",
+     "t0": 3.518,
+     "t1": 3.661
+    },
+    {
+     "w": "en",
+     "t0": 3.661,
+     "t1": 3.75
+    },
+    {
+     "w": "ratones.",
+     "t0": 3.75,
+     "t1": 4.071
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "file": "media/S048/voz/s14.wav",
+   "dur": 3.0,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "mandarselo a quien se le eriza la piel con cada cancion cual es la tuya"
+   },
+   "palabras": [
+    {
+     "w": "Mandáselo",
+     "t0": 0,
+     "t1": 0.536
+    },
+    {
+     "w": "a",
+     "t0": 0.536,
+     "t1": 0.554
+    },
+    {
+     "w": "quien",
+     "t0": 0.554,
+     "t1": 0.661
+    },
+    {
+     "w": "se",
+     "t0": 0.661,
+     "t1": 0.804
+    },
+    {
+     "w": "le",
+     "t0": 0.804,
+     "t1": 0.911
+    },
+    {
+     "w": "eriza",
+     "t0": 0.911,
+     "t1": 1.161
+    },
+    {
+     "w": "la",
+     "t0": 1.161,
+     "t1": 1.25
+    },
+    {
+     "w": "piel",
+     "t0": 1.25,
+     "t1": 1.393
+    },
+    {
+     "w": "con",
+     "t0": 1.393,
+     "t1": 1.571
+    },
+    {
+     "w": "cada",
+     "t0": 1.571,
+     "t1": 1.714
+    },
+    {
+     "w": "canción.",
+     "t0": 1.714,
+     "t1": 2.054
+    },
+    {
+     "w": "¿Cuál",
+     "t0": 2.357,
+     "t1": 2.536
+    },
+    {
+     "w": "es",
+     "t0": 2.536,
+     "t1": 2.607
+    },
+    {
+     "w": "la",
+     "t0": 2.607,
+     "t1": 2.679
+    },
+    {
+     "w": "tuya?",
+     "t0": 2.679,
+     "t1": 2.911
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-20T11:14:56+0000",
+ "seconds": 23
 }

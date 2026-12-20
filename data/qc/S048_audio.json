@@ -1,0 +1,132 @@
+{
+ "pieza": "S048",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.353,
+  "BAK": 4.037,
+  "OVRL": 3.12,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.41,
+   "BAK": 4.139,
+   "OVRL": 3.217,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.413,
+   "BAK": 4.138,
+   "OVRL": 3.218,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.426,
+   "BAK": 4.174,
+   "OVRL": 3.246,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.425,
+   "BAK": 4.158,
+   "OVRL": 3.238,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.0
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.435,
+   "BAK": 4.184,
+   "OVRL": 3.259,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.3
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.439,
+   "BAK": 4.188,
+   "OVRL": 3.264,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.411,
+  "BAK": 4.179,
+  "OVRL": 3.238,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.3,
+  "despues": -11.3,
+  "reduccion_db": 6.0,
+  "cuadros": 111
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.22,
+   "300-1000Hz": 41.97,
+   "1000-3000Hz": 35.06,
+   "3000-6000Hz": 29.23,
+   "6000-10000Hz": 18.32,
+   "10000-16000Hz": 6.27
+  },
+  "despues": {
+   "80-300Hz": 38.77,
+   "300-1000Hz": 41.47,
+   "1000-3000Hz": 34.46,
+   "3000-6000Hz": 28.63,
+   "6000-10000Hz": 17.51,
+   "10000-16000Hz": 3.14
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.6,
+   "3000-6000Hz": -0.6,
+   "6000-10000Hz": -0.81,
+   "10000-16000Hz": -3.13
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.2,
+  "correlacion_con_espectro_de_voz": 0.978
+ },
+ "whisper": {
+  "palabras_antes": 194,
+  "palabras_despues": 193,
+  "diferencia": 0.0026,
+  "antes": "¿Piel de gallina con tu canción favorita? Es un abrigo que perdiste. ¿Te pasó? ¿Frio? Un susto o ese estribillo. ¿Y se te para cada pelito? Resulta que cada pelo tiene pegado un músculo diminuto, el erector del pelo. Cuando se contrae, tira del pelo y lo pone de pie. Firmes, soldados. Y ahí la orden la da el nervio simpático, el piloto automático de tu cuerpo. ¿Y para qué sirve? Un animal peludo a",
+  "despues": "¿Piel de gallina con tu canción favorita es un abrigo que perdiste? ¿Te pasó? ¿Frio? ¿Un susto o ese estribillo? ¿Y se te para cada pelito? Resulta que cada pelo tiene pegado un músculo diminuto, el erector del pelo. Cuando se contrae, tira del pelo y lo pone de pie. Firmes, soldados. Y ahí la orden la da el nervio simpático, el piloto automático de tu cuerpo. ¿Y para qué sirve? Un animal peludo a"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.0,
+  "final_lufs": -15.0,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 54.464,
+  "duracion_despues": 54.464,
+  "cuadros_antes": 1633,
+  "cuadros_despues": 1633,
+  "aac_kbps_antes": 112,
+  "aac_kbps_despues": 176,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

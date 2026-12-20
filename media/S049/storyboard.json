@@ -25,13 +25,102 @@
    "stickers": [
     {
      "n": "nube",
-     "en": "lluvia"
+     "en": "lluvia",
+     "a": 41
     }
    ],
    "escenario": "campo",
    "fondo3d": "planeta",
    "narracion": "¿El mar salado? La culpa es de la *lluvia*. Sí, de la lluvia.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "mar",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "salado?",
+     "t0": 0.339,
+     "t1": 0.679
+    },
+    {
+     "w": "La",
+     "t0": 0.679,
+     "t1": 0.804
+    },
+    {
+     "w": "culpa",
+     "t0": 0.804,
+     "t1": 1.018
+    },
+    {
+     "w": "es",
+     "t0": 1.018,
+     "t1": 1.196
+    },
+    {
+     "w": "de",
+     "t0": 1.196,
+     "t1": 1.268
+    },
+    {
+     "w": "la",
+     "t0": 1.268,
+     "t1": 1.357
+    },
+    {
+     "w": "lluvia.",
+     "t0": 1.357,
+     "t1": 1.679
+    },
+    {
+     "w": "Sí,",
+     "t0": 1.821,
+     "t1": 1.911
+    },
+    {
+     "w": "de",
+     "t0": 2.018,
+     "t1": 2.036
+    },
+    {
+     "w": "la",
+     "t0": 2.036,
+     "t1": 2.125
+    },
+    {
+     "w": "lluvia.",
+     "t0": 2.125,
+     "t1": 2.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el mar salado la culpa es de la lluvia si de la lluvia"
+   },
+   "audio": "media/S049/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 44,
+     "tipo": "golpe",
+     "w": "lluvia"
+    }
+   ],
+   "fondo3d_src": "3d/S049/s01.mp4"
   },
   {
    "tipo": "pregunta",
@@ -42,7 +131,107 @@
    ],
    "escenario": "campo",
    "narracion": "Pero esperá: si llueve en todos lados, ¿por qué los ríos no son *salados*?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "esperá:",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "si",
+     "t0": 0.875,
+     "t1": 1.036
+    },
+    {
+     "w": "llueve",
+     "t0": 1.036,
+     "t1": 1.161
+    },
+    {
+     "w": "en",
+     "t0": 1.161,
+     "t1": 1.286
+    },
+    {
+     "w": "todos",
+     "t0": 1.286,
+     "t1": 1.464
+    },
+    {
+     "w": "lados,",
+     "t0": 1.464,
+     "t1": 1.714
+    },
+    {
+     "w": "¿por",
+     "t0": 1.714,
+     "t1": 2.0
+    },
+    {
+     "w": "qué",
+     "t0": 2.0,
+     "t1": 2.304
+    },
+    {
+     "w": "los",
+     "t0": 2.304,
+     "t1": 2.411
+    },
+    {
+     "w": "ríos",
+     "t0": 2.411,
+     "t1": 2.679
+    },
+    {
+     "w": "no",
+     "t0": 2.679,
+     "t1": 2.786
+    },
+    {
+     "w": "son",
+     "t0": 2.786,
+     "t1": 2.946
+    },
+    {
+     "w": "salados?",
+     "t0": 2.946,
+     "t1": 3.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 1,
+    "oido": "pero espera si yo ven todos lados por que los rios no son salados"
+   },
+   "audio": "media/S049/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.69,
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "ríos",
+     "a": 72
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 75,
+     "tipo": "golpe",
+     "w": "ríos"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -54,13 +243,106 @@
    "stickers": [
     {
      "n": "nube",
-     "en": "aire"
+     "en": "aire",
+     "a": 59
     }
    ],
    "escenario": "ciudad",
    "fuente": "USGS · WHOI",
    "narracion": "Resulta que la lluvia atrapa dióxido de carbono del aire y queda apenas *ácida*.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "que",
+     "t0": 0.357,
+     "t1": 0.429
+    },
+    {
+     "w": "la",
+     "t0": 0.429,
+     "t1": 0.518
+    },
+    {
+     "w": "lluvia",
+     "t0": 0.518,
+     "t1": 0.804
+    },
+    {
+     "w": "atrapa",
+     "t0": 0.804,
+     "t1": 1.125
+    },
+    {
+     "w": "dióxido",
+     "t0": 1.125,
+     "t1": 1.446
+    },
+    {
+     "w": "de",
+     "t0": 1.446,
+     "t1": 1.554
+    },
+    {
+     "w": "carbono",
+     "t0": 1.554,
+     "t1": 1.804
+    },
+    {
+     "w": "del",
+     "t0": 1.804,
+     "t1": 1.982
+    },
+    {
+     "w": "aire",
+     "t0": 1.982,
+     "t1": 2.179
+    },
+    {
+     "w": "y",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "queda",
+     "t0": 2.393,
+     "t1": 2.589
+    },
+    {
+     "w": "apenas",
+     "t0": 2.589,
+     "t1": 2.857
+    },
+    {
+     "w": "ácida.",
+     "t0": 2.857,
+     "t1": 3.25
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que la lluvia atrapa dioxido de carbono del aire y queda apenas acida"
+   },
+   "audio": "media/S049/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.66,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "ácida"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -72,7 +354,95 @@
    "forma": 3,
    "fuente": "USGS",
    "narracion": "¿Y qué hace? Gota a gota, va gastando las *rocas* y les arranca minerales.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "qué",
+     "t0": 0.143,
+     "t1": 0.25
+    },
+    {
+     "w": "hace?",
+     "t0": 0.25,
+     "t1": 0.446
+    },
+    {
+     "w": "Gota",
+     "t0": 0.643,
+     "t1": 0.911
+    },
+    {
+     "w": "a",
+     "t0": 0.911,
+     "t1": 0.964
+    },
+    {
+     "w": "gota,",
+     "t0": 0.964,
+     "t1": 1.321
+    },
+    {
+     "w": "va",
+     "t0": 1.321,
+     "t1": 1.375
+    },
+    {
+     "w": "gastando",
+     "t0": 1.375,
+     "t1": 1.679
+    },
+    {
+     "w": "las",
+     "t0": 1.679,
+     "t1": 1.786
+    },
+    {
+     "w": "rocas",
+     "t0": 1.786,
+     "t1": 2.036
+    },
+    {
+     "w": "y",
+     "t0": 2.036,
+     "t1": 2.161
+    },
+    {
+     "w": "les",
+     "t0": 2.161,
+     "t1": 2.268
+    },
+    {
+     "w": "arranca",
+     "t0": 2.268,
+     "t1": 2.571
+    },
+    {
+     "w": "minerales.",
+     "t0": 2.571,
+     "t1": 3.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "y que hace gota a magota va gastando las rocas y les arranca minerales"
+   },
+   "audio": "media/S049/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.41,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "golpe",
+     "w": "rocas"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -84,7 +454,107 @@
    "escenario": "campo",
    "fuente": "USGS",
    "narracion": "Y ahí los ríos se llevan esos minerales sin parar… ¡directo a tu *mar*!",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "los",
+     "t0": 0.232,
+     "t1": 0.393
+    },
+    {
+     "w": "ríos",
+     "t0": 0.393,
+     "t1": 0.679
+    },
+    {
+     "w": "se",
+     "t0": 0.679,
+     "t1": 0.821
+    },
+    {
+     "w": "llevan",
+     "t0": 0.821,
+     "t1": 1.071
+    },
+    {
+     "w": "esos",
+     "t0": 1.071,
+     "t1": 1.196
+    },
+    {
+     "w": "minerales",
+     "t0": 1.196,
+     "t1": 1.768
+    },
+    {
+     "w": "sin",
+     "t0": 1.768,
+     "t1": 1.893
+    },
+    {
+     "w": "parar…",
+     "t0": 1.893,
+     "t1": 2.179
+    },
+    {
+     "w": "¡directo",
+     "t0": 2.179,
+     "t1": 3.036
+    },
+    {
+     "w": "a",
+     "t0": 3.036,
+     "t1": 3.125
+    },
+    {
+     "w": "tu",
+     "t0": 3.125,
+     "t1": 3.214
+    },
+    {
+     "w": "mar!",
+     "t0": 3.214,
+     "t1": 3.339
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi los rios se llevan esos minerales sin parar directo a tu mar"
+   },
+   "audio": "media/S049/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 3.75,
+   "stickers": [
+    {
+     "n": "barco",
+     "en": "mar",
+     "a": 88
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 99,
+     "tipo": "golpe",
+     "w": "mar"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -94,7 +564,94 @@
    "fuente": "NOAA",
    "escenario": "abstracto",
    "narracion": "¿Cuánto? Unas cuatro mil millones de *toneladas* de sales por año, según NOAA.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¿Cuánto?",
+     "t0": 0,
+     "t1": 0.339
+    },
+    {
+     "w": "Unas",
+     "t0": 0.804,
+     "t1": 1.089
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.089,
+     "t1": 1.214
+    },
+    {
+     "w": "mil",
+     "t0": 1.214,
+     "t1": 1.446
+    },
+    {
+     "w": "millones",
+     "t0": 1.446,
+     "t1": 1.696
+    },
+    {
+     "w": "de",
+     "t0": 1.696,
+     "t1": 1.857
+    },
+    {
+     "w": "toneladas",
+     "t0": 1.857,
+     "t1": 2.196
+    },
+    {
+     "w": "de",
+     "t0": 2.196,
+     "t1": 2.339
+    },
+    {
+     "w": "sales",
+     "t0": 2.339,
+     "t1": 2.518
+    },
+    {
+     "w": "por",
+     "t0": 2.518,
+     "t1": 2.732
+    },
+    {
+     "w": "año,",
+     "t0": 2.732,
+     "t1": 2.911
+    },
+    {
+     "w": "según",
+     "t0": 2.982,
+     "t1": 3.125
+    },
+    {
+     "w": "NOAA.",
+     "t0": 3.125,
+     "t1": 3.482
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "cuanto unas cuatro cero millones de toneladas de sales por ano segun noaa"
+   },
+   "audio": "media/S049/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.86,
+   "acentos": [
+    {
+     "f": 39,
+     "tipo": "golpe",
+     "w": "mil"
+    },
+    {
+     "f": 97,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -115,7 +672,110 @@
    },
    "fuente": "NOAA · WHOI",
    "narracion": "¿Y el río? No se sala porque la lluvia lo *renueva* todo el tiempo con agua dulce.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "río?",
+     "t0": 0.232,
+     "t1": 0.5
+    },
+    {
+     "w": "No",
+     "t0": 0.5,
+     "t1": 1.071
+    },
+    {
+     "w": "se",
+     "t0": 1.071,
+     "t1": 1.179
+    },
+    {
+     "w": "sala",
+     "t0": 1.179,
+     "t1": 1.357
+    },
+    {
+     "w": "porque",
+     "t0": 1.357,
+     "t1": 1.554
+    },
+    {
+     "w": "la",
+     "t0": 1.554,
+     "t1": 1.714
+    },
+    {
+     "w": "lluvia",
+     "t0": 1.714,
+     "t1": 1.911
+    },
+    {
+     "w": "lo",
+     "t0": 1.911,
+     "t1": 2.0
+    },
+    {
+     "w": "renueva",
+     "t0": 2.0,
+     "t1": 2.357
+    },
+    {
+     "w": "todo",
+     "t0": 2.357,
+     "t1": 2.482
+    },
+    {
+     "w": "el",
+     "t0": 2.482,
+     "t1": 2.661
+    },
+    {
+     "w": "tiempo",
+     "t0": 2.661,
+     "t1": 2.875
+    },
+    {
+     "w": "con",
+     "t0": 2.875,
+     "t1": 3.089
+    },
+    {
+     "w": "agua",
+     "t0": 3.089,
+     "t1": 3.232
+    },
+    {
+     "w": "dulce.",
+     "t0": 3.232,
+     "t1": 3.571
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el rio no se sala porque la lluvia lo renueva todo el tiempo con agua dulce"
+   },
+   "audio": "media/S049/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.48,
+   "acentos": [
+    {
+     "f": 63,
+     "tipo": "golpe",
+     "w": "renueva"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -130,7 +790,104 @@
    "escenario": "campo",
    "fuente": "WHOI",
    "narracion": "Pero ojo: en el mar, el sol evapora el agua… ¡y la sal se *queda*!",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.179,
+     "t1": 0.5
+    },
+    {
+     "w": "en",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "el",
+     "t0": 0.804,
+     "t1": 0.893
+    },
+    {
+     "w": "mar,",
+     "t0": 0.893,
+     "t1": 1.071
+    },
+    {
+     "w": "el",
+     "t0": 1.071,
+     "t1": 1.536
+    },
+    {
+     "w": "sol",
+     "t0": 1.536,
+     "t1": 1.679
+    },
+    {
+     "w": "evapora",
+     "t0": 1.679,
+     "t1": 2.018
+    },
+    {
+     "w": "el",
+     "t0": 2.018,
+     "t1": 2.125
+    },
+    {
+     "w": "agua…",
+     "t0": 2.125,
+     "t1": 2.339
+    },
+    {
+     "w": "¡y",
+     "t0": 2.339,
+     "t1": 2.821
+    },
+    {
+     "w": "la",
+     "t0": 2.821,
+     "t1": 2.929
+    },
+    {
+     "w": "sal",
+     "t0": 2.929,
+     "t1": 3.071
+    },
+    {
+     "w": "se",
+     "t0": 3.071,
+     "t1": 3.196
+    },
+    {
+     "w": "queda!",
+     "t0": 3.196,
+     "t1": 3.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo en el mar el sol evapora el agua y la sal se queda"
+   },
+   "audio": "media/S049/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 3.78,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 99,
+     "tipo": "golpe",
+     "w": "queda"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -142,7 +899,109 @@
    "forma": 0,
    "fuente": "WHOI",
    "narracion": "Como una sopa que hierve sin tapa: el agua se va y la sal se *junta*.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Como",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "una",
+     "t0": 0.214,
+     "t1": 0.393
+    },
+    {
+     "w": "sopa",
+     "t0": 0.393,
+     "t1": 0.696
+    },
+    {
+     "w": "que",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "hierve",
+     "t0": 0.804,
+     "t1": 1.054
+    },
+    {
+     "w": "sin",
+     "t0": 1.054,
+     "t1": 1.161
+    },
+    {
+     "w": "tapa:",
+     "t0": 1.161,
+     "t1": 1.446
+    },
+    {
+     "w": "el",
+     "t0": 1.661,
+     "t1": 1.75
+    },
+    {
+     "w": "agua",
+     "t0": 1.75,
+     "t1": 1.929
+    },
+    {
+     "w": "se",
+     "t0": 1.929,
+     "t1": 2.089
+    },
+    {
+     "w": "va",
+     "t0": 2.089,
+     "t1": 2.25
+    },
+    {
+     "w": "y",
+     "t0": 2.25,
+     "t1": 2.518
+    },
+    {
+     "w": "la",
+     "t0": 2.518,
+     "t1": 2.625
+    },
+    {
+     "w": "sal",
+     "t0": 2.625,
+     "t1": 2.786
+    },
+    {
+     "w": "se",
+     "t0": 2.786,
+     "t1": 2.911
+    },
+    {
+     "w": "junta.",
+     "t0": 2.911,
+     "t1": 3.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como una sopa que hierve sin tapa el agua se va y la sal se junta"
+   },
+   "audio": "media/S049/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.62,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 90,
+     "tipo": "golpe",
+     "w": "junta"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -155,13 +1014,101 @@
    "stickers": [
     {
      "n": "volcan",
-     "en": "volcanes"
+     "en": "volcanes",
+     "a": 40
     }
    ],
    "escenario": "laboratorio",
    "fuente": "USGS · WHOI",
    "narracion": "Y desde abajo suman más: volcanes y chimeneas *hidrotermales* del fondo del mar.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "desde",
+     "t0": 0.125,
+     "t1": 0.25
+    },
+    {
+     "w": "abajo",
+     "t0": 0.25,
+     "t1": 0.5
+    },
+    {
+     "w": "suman",
+     "t0": 0.5,
+     "t1": 0.875
+    },
+    {
+     "w": "más:",
+     "t0": 0.875,
+     "t1": 1.054
+    },
+    {
+     "w": "volcanes",
+     "t0": 1.339,
+     "t1": 1.875
+    },
+    {
+     "w": "y",
+     "t0": 1.875,
+     "t1": 1.946
+    },
+    {
+     "w": "chimeneas",
+     "t0": 1.946,
+     "t1": 2.393
+    },
+    {
+     "w": "hidrotermales",
+     "t0": 2.393,
+     "t1": 2.946
+    },
+    {
+     "w": "del",
+     "t0": 2.946,
+     "t1": 3.107
+    },
+    {
+     "w": "fondo",
+     "t0": 3.107,
+     "t1": 3.304
+    },
+    {
+     "w": "del",
+     "t0": 3.304,
+     "t1": 3.482
+    },
+    {
+     "w": "mar.",
+     "t0": 3.482,
+     "t1": 3.607
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y desde abajo suman mas volcanes y chimeneas hidrotermales del fondo del mar"
+   },
+   "audio": "media/S049/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 4.02,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 75,
+     "tipo": "golpe",
+     "w": "hidrotermales"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -171,7 +1118,113 @@
    "fuente": "USGS · WHOI",
    "escenario": "abstracto",
    "narracion": "¿Resultado? El agua donde nadás tiene, en promedio, un tres y medio por ciento de *sal*.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Resultado?",
+     "t0": 0,
+     "t1": 0.464
+    },
+    {
+     "w": "El",
+     "t0": 0.911,
+     "t1": 1.018
+    },
+    {
+     "w": "agua",
+     "t0": 1.018,
+     "t1": 1.161
+    },
+    {
+     "w": "donde",
+     "t0": 1.161,
+     "t1": 1.375
+    },
+    {
+     "w": "nadás",
+     "t0": 1.375,
+     "t1": 1.696
+    },
+    {
+     "w": "tiene,",
+     "t0": 1.696,
+     "t1": 2.018
+    },
+    {
+     "w": "en",
+     "t0": 2.286,
+     "t1": 2.375
+    },
+    {
+     "w": "promedio,",
+     "t0": 2.375,
+     "t1": 2.839
+    },
+    {
+     "w": "un",
+     "t0": 3.036,
+     "t1": 3.143
+    },
+    {
+     "w": "tres",
+     "t0": 3.143,
+     "t1": 3.393
+    },
+    {
+     "w": "y",
+     "t0": 3.393,
+     "t1": 3.518
+    },
+    {
+     "w": "medio",
+     "t0": 3.518,
+     "t1": 3.643
+    },
+    {
+     "w": "por",
+     "t0": 3.643,
+     "t1": 3.839
+    },
+    {
+     "w": "ciento",
+     "t0": 3.839,
+     "t1": 4.036
+    },
+    {
+     "w": "de",
+     "t0": 4.036,
+     "t1": 4.268
+    },
+    {
+     "w": "sal.",
+     "t0": 4.268,
+     "t1": 4.429
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.903,
+    "tomas": 1,
+    "oido": "resultado el agua donde nadas tiene en promedio un tres cinco por ciento de sal"
+   },
+   "audio": "media/S049/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 4.84,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 112,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 131,
+     "tipo": "golpe",
+     "w": "sal"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -183,7 +1236,114 @@
    "escenario": "laboratorio",
    "fuente": "USGS",
    "narracion": "Y más del noventa por ciento es sodio y cloro: lo mismo que la sal de *mesa*.",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "más",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "del",
+     "t0": 0.232,
+     "t1": 0.339
+    },
+    {
+     "w": "noventa",
+     "t0": 0.339,
+     "t1": 0.589
+    },
+    {
+     "w": "por",
+     "t0": 0.589,
+     "t1": 0.759
+    },
+    {
+     "w": "ciento",
+     "t0": 0.759,
+     "t1": 0.929
+    },
+    {
+     "w": "es",
+     "t0": 0.929,
+     "t1": 1.304
+    },
+    {
+     "w": "sodio",
+     "t0": 1.304,
+     "t1": 1.643
+    },
+    {
+     "w": "y",
+     "t0": 1.643,
+     "t1": 1.732
+    },
+    {
+     "w": "cloro:",
+     "t0": 1.732,
+     "t1": 2.036
+    },
+    {
+     "w": "lo",
+     "t0": 2.268,
+     "t1": 2.518
+    },
+    {
+     "w": "mismo",
+     "t0": 2.518,
+     "t1": 2.696
+    },
+    {
+     "w": "que",
+     "t0": 2.696,
+     "t1": 2.857
+    },
+    {
+     "w": "la",
+     "t0": 2.857,
+     "t1": 2.946
+    },
+    {
+     "w": "sal",
+     "t0": 2.946,
+     "t1": 3.089
+    },
+    {
+     "w": "de",
+     "t0": 3.089,
+     "t1": 3.214
+    },
+    {
+     "w": "mesa.",
+     "t0": 3.214,
+     "t1": 3.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y mas del noventa por ciento es sodio y cloro lo mismo que la sal de mesa"
+   },
+   "audio": "media/S049/voz/s12.wav",
+   "pausa": 0.22,
+   "dur": 3.79,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 99,
+     "tipo": "golpe",
+     "w": "mesa"
+    }
+   ]
   },
   {
    "tipo": "escena3d",
@@ -192,13 +1352,231 @@
    "escenario": "espacio",
    "fuente": "USGS (estimación)",
    "narracion": "¿Y si sacaras toda esa sal y la repartieras sobre la tierra firme? ¡Una capa de más de ciento sesenta y seis *metros*!",
-   "id": "s13"
+   "id": "s13",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "si",
+     "t0": 0.161,
+     "t1": 0.232
+    },
+    {
+     "w": "sacaras",
+     "t0": 0.232,
+     "t1": 0.589
+    },
+    {
+     "w": "toda",
+     "t0": 0.589,
+     "t1": 0.732
+    },
+    {
+     "w": "esa",
+     "t0": 0.732,
+     "t1": 0.929
+    },
+    {
+     "w": "sal",
+     "t0": 0.929,
+     "t1": 1.161
+    },
+    {
+     "w": "y",
+     "t0": 1.161,
+     "t1": 1.25
+    },
+    {
+     "w": "la",
+     "t0": 1.25,
+     "t1": 1.339
+    },
+    {
+     "w": "repartieras",
+     "t0": 1.339,
+     "t1": 1.839
+    },
+    {
+     "w": "sobre",
+     "t0": 1.839,
+     "t1": 2.018
+    },
+    {
+     "w": "la",
+     "t0": 2.018,
+     "t1": 2.125
+    },
+    {
+     "w": "tierra",
+     "t0": 2.125,
+     "t1": 2.321
+    },
+    {
+     "w": "firme?",
+     "t0": 2.321,
+     "t1": 2.679
+    },
+    {
+     "w": "¡Una",
+     "t0": 2.946,
+     "t1": 3.196
+    },
+    {
+     "w": "capa",
+     "t0": 3.196,
+     "t1": 3.536
+    },
+    {
+     "w": "de",
+     "t0": 3.536,
+     "t1": 3.607
+    },
+    {
+     "w": "más",
+     "t0": 3.607,
+     "t1": 3.714
+    },
+    {
+     "w": "de",
+     "t0": 3.714,
+     "t1": 3.857
+    },
+    {
+     "w": "ciento",
+     "t0": 4.304,
+     "t1": 4.402
+    },
+    {
+     "w": "sesenta",
+     "t0": 4.402,
+     "t1": 4.5
+    },
+    {
+     "w": "y",
+     "t0": 4.5,
+     "t1": 4.598
+    },
+    {
+     "w": "seis",
+     "t0": 4.598,
+     "t1": 4.696
+    },
+    {
+     "w": "metros!",
+     "t0": 4.696,
+     "t1": 4.911
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si sacaras toda esa sal y la repartieras sobre la tierra firme una capa de mas de ciento sesenta y seis metros"
+   },
+   "audio": "media/S049/voz/s13.wav",
+   "pausa": 0.22,
+   "dur": 5.31,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 114,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 144,
+     "tipo": "golpe",
+     "w": "metros"
+    }
+   ],
+   "fondo3d_src": "3d/S049/s13.mp4"
   },
   {
    "tipo": "cierre",
    "texto": "¿Fuiste *vos*?",
    "narracion": "Mandáselo al que tragó agua de mar este *verano*. ¿Fuiste vos?",
-   "id": "s14"
+   "id": "s14",
+   "palabras": [
+    {
+     "w": "Mandáselo",
+     "t0": 0,
+     "t1": 0.554
+    },
+    {
+     "w": "al",
+     "t0": 0.554,
+     "t1": 0.625
+    },
+    {
+     "w": "que",
+     "t0": 0.625,
+     "t1": 0.714
+    },
+    {
+     "w": "tragó",
+     "t0": 0.714,
+     "t1": 1.018
+    },
+    {
+     "w": "agua",
+     "t0": 1.018,
+     "t1": 1.179
+    },
+    {
+     "w": "de",
+     "t0": 1.179,
+     "t1": 1.339
+    },
+    {
+     "w": "mar",
+     "t0": 1.339,
+     "t1": 1.464
+    },
+    {
+     "w": "este",
+     "t0": 1.464,
+     "t1": 1.661
+    },
+    {
+     "w": "verano.",
+     "t0": 1.661,
+     "t1": 1.982
+    },
+    {
+     "w": "¿Fuiste",
+     "t0": 2.071,
+     "t1": 2.268
+    },
+    {
+     "w": "vos?",
+     "t0": 2.268,
+     "t1": 2.411
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mandaselo al que trago agua de mar este verano fuiste vos"
+   },
+   "audio": "media/S049/voz/s14.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "verano"
+    }
+   ]
   }
- ]
+ ],
+ "respiro": 0.1,
+ "duracion_total": 54.21,
+ "musica": "musica/pad_ambar.wav"
 }
