@@ -33,3 +33,7 @@
 {"t": "2026-12-20T08:29:51-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Programados: S045 20/12 12:30, S047 20/12 19:30, S048 21/12 12:30, S049 24/12 19:30 (cupo 9/10)", "100"]}
 {"t": "2026-12-20T08:29:51-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Programados: S045 20/12 13:00, S047 20/12 21:00, S048 21/12 13:00, S049 24/12 21:00 (cupo 10/10)", "100"]}
 {"t": "2026-12-20T08:30:11-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "20/12: huecos del envío manual de Felipe cubiertos (S045/S047 IG-TikTok hoy, S036 YouTube 19:30, S024 miniatura+etiquetas), t009, P036 listo (S048 21/12, S049 24/12) y programado; ElevenLabs dic.: 7.422 de 124.532 (6 %); falta pieza para 25/12 19:30 y 26/12", "100"]}
+{"t": "2026-12-20T15:16:55-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 20/12: Actions sin fallos (Producción y Miniaturas OK)", "100"]}
+{"t": "2026-12-20T15:16:55-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S039 programado 29/12 19:30; S036 sale hoy 19:30 (miniatura/etiquetas en el próximo ciclo)", "100"]}
+{"t": "2026-12-20T15:16:55-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S046 programado 25/12 12:30; S045 publicado", "100"]}
+{"t": "2026-12-20T15:16:56-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S046 programado 25/12 13:00; S045 publicado", "100"]}

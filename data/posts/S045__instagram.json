@@ -4,7 +4,7 @@
  "post_id": "6b27b3f6544619e160ffc44b",
  "programado": "2026-12-20T12:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-20T07:54:56-03:00",
  "sha256": "560f19e189e535c955bd75ff904d6d9591ae12735155f1ed25400f916a91f815",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I078",
  "titulo": "¿Por qué se te duerme la pierna? No es lo que te dijeron",
  "duracion": 46.34,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-20T15:16:55-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-20T15:16:55-03:00",
+   "publicado": "2026-12-20T12:31:30-03:00"
+  }
+ ],
+ "publicado": "2026-12-20T12:31:30-03:00"
 }

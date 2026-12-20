@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T08:30:10-03:00",
+ "actualizado": "2026-12-20T15:16:55-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S024 publicado 19/12 (envío manual de Felipe): miniatura+etiquetas por Composio; S036 programado 20/12 19:30",
+   "tarea": "S039 programado 29/12 19:30; S036 sale hoy 19:30 (miniatura/etiquetas en el próximo ciclo)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T07:55:23-03:00",
+   "ultima_actividad": "2026-12-20T15:16:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "Programados: S045 20/12 13:00, S047 20/12 21:00, S048 21/12 13:00, S049 24/12 21:00 (cupo 10/10)",
+   "tarea": "S046 programado 25/12 13:00; S045 publicado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:29:51-03:00",
+   "ultima_actividad": "2026-12-20T15:16:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "Programados: S045 20/12 12:30, S047 20/12 19:30, S048 21/12 12:30, S049 24/12 19:30 (cupo 9/10)",
+   "tarea": "S046 programado 25/12 12:30; S045 publicado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:29:51-03:00",
+   "ultima_actividad": "2026-12-20T15:16:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 19/12 tarde: workflows OK, sin pedidos fallidos",
+   "tarea": "Vigilancia 20/12: Actions sin fallos (Producción y Miniaturas OK)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T15:16:20-03:00",
+   "ultima_actividad": "2026-12-20T15:16:55-03:00",
    "errores": [],
    "pendientes": []
   },
