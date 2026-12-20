@@ -28,6 +28,12 @@ M0069 · conocimiento · youtube [HIPÓTESIS] · isAiGenerated de YouTube en Buf
 M0090 · conocimiento · youtube [HIPÓTESIS] · YouTube rechazó un Short con solo 2 subidas en las 24 h previas
    14/12 12:30 ART S024 rechazado ('daily posting limit') con S022 (13/12 13:03) y S023 (13/12 19:30) en las 24 h previas. El 12/12 S021 salió con 2 previas. El límite real puede ser 2 subidas por 24 h en algunos casos: evitar 3 subidas en 24 h (largo + 2 Shorts) y dejar margen.
    fuente: ciclo Vigilancia 14/12 tarde · registrada 2026-12-14T15:17
+M0155 · conocimiento · youtube · Categoría E rinde menos en YouTube (20/12)
+   YouTube, Shorts: categoría E 580 vistas medianas-promedio contra 1.062 del resto (-45 %; n=6 contra 18). Conclusión con muestra mínima; no se cambia la estrategia sola, se revisa en el próximo análisis.
+   fuente: estadísticas 20/12 19:30 ART · registrada 2026-12-20T19:28
+M0156 · conocimiento · youtube [HIPÓTESIS] · Pistas de gancho en Shorts de YouTube (20/12, n<=3)
+   Pistas, no reglas: gancho con pregunta 56 % visto medio contra 45 % (n=3 vs 21); promesa y giro más vistas (n=2); cifra retiene menos (n=2).
+   fuente: estadísticas 20/12 19:30 ART · registrada 2026-12-20T19:28
 
 ## error
 M0045 · error · youtube · Límite de YouTube: ventana móvil de 24 h cuenta subidas de Windsor
