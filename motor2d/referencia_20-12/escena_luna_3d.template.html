@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Y SI la Luna desapareciera? · escena 3D</title>
+<meta name="claude:search" content="Escena 3D animada estilo cartoon para un Short vertical: un personaje stickman con bufanda roja, parado sobre la Tierra, ve cómo la Luna se agrieta y explota en pedazos. Título grande con la palabra Luna resaltada en amarillo y botón para repetir la animación. Hecha con Three.js en estilo toon con contornos negros.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#0a0f2e;overflow:hidden;font-family:'Anton',Impact,sans-serif}
+  #stage{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%}
+  .titulo{position:absolute;left:0;right:0;top:6%;text-align:center;color:#fff;line-height:.95;
+    font-size:min(11vw,9.5vh);letter-spacing:.01em;text-transform:uppercase;
+    -webkit-text-stroke:min(.9vw,.75vh) #111;paint-order:stroke fill;
+    transform-origin:50% 50%;pointer-events:none}
+  .titulo .resalta{background:#ffd43b;color:#111;-webkit-text-stroke:0;padding:0 .12em;border-radius:.08em;
+    display:inline-block;transform:rotate(-2deg)}
+  .marca{position:absolute;bottom:3.5%;left:0;right:0;text-align:center;color:#fff;font-size:min(6vw,4.4vh);
+    -webkit-text-stroke:min(.5vw,.4vh) #111;paint-order:stroke fill;pointer-events:none;opacity:.95}
+  .boom{position:absolute;left:58%;top:30%;font-size:min(20vw,15vh);color:#ff3b3b;-webkit-text-stroke:min(1vw,.8vh) #111;
+    paint-order:stroke fill;pointer-events:none;opacity:0}
+  #replay{position:absolute;right:16px;bottom:16px;font:500 14px system-ui,sans-serif;padding:8px 14px;border-radius:8px;
+    border:0;background:#ffd43b;color:#111;cursor:pointer}
+  body.film #replay{display:none}
+</style>
+<script type="importmap">{"imports":{"three":"__THREE_URL__"}}</script>
+</head>
+<body>
+<div id="stage"></div>
+<div class="titulo" id="titulo">¿Y si la <span class="resalta">Luna</span><br>desapareciera?</div>
+<div class="boom" id="boom">¡!</div>
+<div class="marca">¿Y SI...?</div>
+<button id="replay">Repetir</button>
+<script type="module">
+import * as THREE from 'three';
+
+const DUR = 6.0;
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+
+// --- fondo degradé espacial ---
+const bgc = document.createElement('canvas'); bgc.width = 2; bgc.height = 256;
+const g = bgc.getContext('2d'); const gr = g.createLinearGradient(0,0,0,256);
+gr.addColorStop(0,'#0a0f2e'); gr.addColorStop(1,'#3b1c63'); g.fillStyle = gr; g.fillRect(0,0,2,256);
+const bgt = new THREE.CanvasTexture(bgc); bgt.colorSpace = THREE.SRGBColorSpace; scene.background = bgt;
+
+const cam = new THREE.PerspectiveCamera(42, 9/16, 0.1, 200);
+
+// --- material toon (3 tonos) + contorno ---
+const gm = new THREE.DataTexture(new Uint8Array([90,90,90,255, 170,170,170,255, 255,255,255,255]), 3, 1);
+gm.minFilter = gm.magFilter = THREE.NearestFilter; gm.needsUpdate = true;
+const toon = (c, extra={}) => new THREE.MeshToonMaterial({color:c, gradientMap:gm, ...extra});
+const OUT = new THREE.MeshBasicMaterial({color:0x111111, side:THREE.BackSide});
+function outlined(mesh, w=0.035){
+  const o = new THREE.Mesh(mesh.geometry, OUT);
+  const s = mesh.geometry.boundingSphere || (mesh.geometry.computeBoundingSphere(), mesh.geometry.boundingSphere);
+  const k = 1 + w / Math.max(s.radius, 0.05);
+  o.scale.setScalar(k); mesh.add(o); return mesh;
+}
+function rng(seed){ return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
+const rand = rng(7);
+
+// --- luces ---
+scene.add(new THREE.HemisphereLight(0x9fb8ff, 0x3b1c63, 1.1));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4); sun.position.set(-4, -6, 6); scene.add(sun);
+
+// --- estrellas ---
+const sg = new THREE.BufferGeometry(); const sp = [];
+for (let i=0;i<500;i++){ const v = new THREE.Vector3(rand()*2-1, rand()*0.7+0.3, rand()*1.4-0.3).normalize().multiplyScalar(60); sp.push(v.x,v.y,v.z); }
+sg.setAttribute('position', new THREE.Float32BufferAttribute(sp,3));
+const stars = new THREE.Points(sg, new THREE.PointsMaterial({color:0xfff6d0, size:0.35, sizeAttenuation:true}));
+scene.add(stars);
+
+// --- planeta ---
+const PR = 3.4;
+const planet = new THREE.Group(); planet.position.set(0,0,-PR); scene.add(planet);
+planet.add(outlined(new THREE.Mesh(new THREE.SphereGeometry(PR, 64, 48), toon(0x2b7de9)), 0.06));
+for (let i=0;i<9;i++){
+  const land = new THREE.Mesh(new THREE.SphereGeometry(0.9+rand()*0.9, 24, 16), toon(0x46c35b));
+  const d = new THREE.Vector3(rand()*2-1, rand()*2-1, rand()*2-1).normalize();
+  land.position.copy(d.multiplyScalar(PR-0.55)); land.scale.set(1,1,0.55); land.lookAt(0,0,0);
+  planet.add(land);
+}
+
+// --- personaje ---
+const INK = toon(0x151515), HEAD = toon(0xfff6e6), RED = toon(0xff3b3b);
+const hero = new THREE.Group(); scene.add(hero);
+function bone(a, b, r=0.075, mat=INK){
+  a = new THREE.Vector3(...a); b = new THREE.Vector3(...b);
+  const len = a.distanceTo(b);
+  const m = new THREE.Mesh(new THREE.CapsuleGeometry(r, len, 6, 16), mat);
+  m.position.copy(a).add(b).multiplyScalar(0.5);
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0), b.clone().sub(a).normalize());
+  return outlined(m, 0.03);
+}
+function limb(parent, pts){ const grp = new THREE.Group(); for (let i=0;i<pts.length-1;i++) grp.add(bone(pts[i], pts[i+1])); parent.add(grp); return grp; }
+const body = new THREE.Group(); hero.add(body);
+body.add(bone([0,0,0.82],[0,0,1.48],0.08));
+const legL = limb(body, [[0,0,0.82],[-0.2,0.02,0.42],[-0.34,-0.06,0.06]]);
+const legR = limb(body, [[0,0,0.82],[0.2,0,0.44],[0.36,-0.04,0.06]]);
+// brazos articulados desde el hombro para poder animarlos
+function arm(side){
+  const sh = new THREE.Group(); sh.position.set(0,0,1.4); body.add(sh);
+  const upper = bone([0,0,0],[0.42*side,-0.05,0.0]); sh.add(upper);
+  const el = new THREE.Group(); el.position.set(0.42*side,-0.05,0); sh.add(el);
+  el.add(bone([0,0,0],[0.42*side,0,0])); const hand = outlined(new THREE.Mesh(new THREE.SphereGeometry(0.11,16,12), INK),0.03);
+  hand.position.set(0.42*side,0,0); el.add(hand);
+  return {sh, el};
+}
+const armR = arm(1), armL = arm(-1);
+const headG = new THREE.Group(); headG.position.set(0,0,1.98); body.add(headG);
+headG.add(outlined(new THREE.Mesh(new THREE.SphereGeometry(0.46, 40, 30), HEAD), 0.04));
+const face = new THREE.Group(); headG.add(face);
+const eyeMat = new THREE.MeshBasicMaterial({color:0x0c0c0c}), white = new THREE.MeshBasicMaterial({color:0xffffff});
+const eyes = [];
+for (const s of [-1,1]){
+  const e = new THREE.Mesh(new THREE.SphereGeometry(0.085,16,12), eyeMat); e.scale.set(1,0.6,1.35);
+  e.position.set(0.16*s,-0.41,0.06); face.add(e); eyes.push(e);
+  const hl = new THREE.Mesh(new THREE.SphereGeometry(0.026,8,6), white); hl.position.set(0.16*s+0.03,-0.49,0.11); face.add(hl);
+  const ck = new THREE.Mesh(new THREE.SphereGeometry(0.06,12,8), new THREE.MeshBasicMaterial({color:0xff8f8f}));
+  ck.scale.set(1,0.4,0.6); ck.position.set(0.27*s,-0.38,-0.08); face.add(ck);
+}
+const mouth = new THREE.Mesh(new THREE.SphereGeometry(0.07,16,12), new THREE.MeshBasicMaterial({color:0x5a1020}));
+mouth.scale.set(1,0.5,0.6); mouth.position.set(0,-0.43,-0.13); face.add(mouth);
+const scarf = outlined(new THREE.Mesh(new THREE.CylinderGeometry(0.19,0.2,0.13,32), RED),0.03);
+scarf.rotation.x = Math.PI/2; scarf.position.set(0,0,1.5); body.add(scarf);
+const tail = new THREE.Group(); tail.position.set(-0.12,0.1,1.5); body.add(tail);
+tail.add(bone([0,0,0],[-0.45,0.22,-0.1],0.06,RED)); const tail2 = new THREE.Group(); tail2.position.set(-0.45,0.22,-0.1); tail.add(tail2);
+tail2.add(bone([0,0,0],[-0.3,0.1,0.1],0.05,RED));
+
+// --- Luna fracturable ---
+const MOON_C = new THREE.Vector3(2.4, 2.8, 4.9), MR = 1.25;
+const moon = new THREE.Group(); moon.position.copy(MOON_C); scene.add(moon);
+const core = new THREE.Mesh(new THREE.SphereGeometry(MR*0.7, 32, 24), new THREE.MeshBasicMaterial({color:0xff7a1a}));
+moon.add(core);
+const moonLight = new THREE.PointLight(0xff8a3a, 0, 30, 1.2); moon.add(moonLight);
+const ico = new THREE.IcosahedronGeometry(MR, 5).toNonIndexed();
+const pos = ico.attributes.position;
+const seeds = Array.from({length:10}, () => new THREE.Vector3(rand()*2-1, rand()*2-1, rand()*2-1).normalize());
+const buckets = seeds.map(() => []);
+const tmp = new THREE.Vector3(), c = new THREE.Vector3();
+for (let i=0;i<pos.count;i+=3){
+  c.set(0,0,0); for (let j=0;j<3;j++) c.add(tmp.fromBufferAttribute(pos, i+j)); c.normalize();
+  let best=0, bd=-2; seeds.forEach((s,k)=>{ const d=c.dot(s); if(d>bd){bd=d;best=k;} });
+  for (let j=0;j<3;j++){ tmp.fromBufferAttribute(pos,i+j); buckets[best].push(tmp.x,tmp.y,tmp.z); }
+}
+const MOONM = toon(0xefe6c8), INSIDE = new THREE.MeshBasicMaterial({color:0xff6a00, side:THREE.BackSide});
+const pieces = buckets.map((arr,k) => {
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(arr,3)); geo.computeVertexNormals();
+  const grp = new THREE.Group();
+  grp.add(new THREE.Mesh(geo, MOONM));
+  grp.add(new THREE.Mesh(geo, INSIDE));
+  const o = new THREE.Mesh(geo, OUT); o.scale.setScalar(1.03); grp.add(o);
+  moon.add(grp);
+  const spin = new THREE.Vector3(rand()-0.5, rand()-0.5, rand()-0.5).multiplyScalar(2.2);
+  return {grp, dir: seeds[k], dist: (1.4 + rand()*3.4) * (seeds[k].y < -0.25 ? 0.4 : 1), spin};
+});
+// cráteres
+for (let i=0;i<7;i++){
+  const d = new THREE.Vector3(rand()*2-1, rand()*2-1, rand()*2-1).normalize();
+  let best=0, bd=-2; seeds.forEach((s,k)=>{ const v=d.dot(s); if(v>bd){bd=v;best=k;} });
+  const cr = new THREE.Mesh(new THREE.CircleGeometry(0.12+rand()*0.16, 20), toon(0xc9c0a2, {side:THREE.DoubleSide}));
+  cr.position.copy(d.clone().multiplyScalar(MR*1.002)); cr.lookAt(d.clone().multiplyScalar(5));
+  pieces[best].grp.add(cr);
+}
+// rocas
+const rocks = Array.from({length:40}, () => {
+  const r = new THREE.Mesh(new THREE.DodecahedronGeometry(0.08+rand()*0.18, 0), toon(0xd9cfae, {flatShading:true}));
+  outlined(r, 0.02); moon.add(r);
+  return {m:r, dir:new THREE.Vector3(rand()*2-1, rand()*1.6-0.4, rand()*2-1).normalize(), dist:1.4+rand()*4.5, spin:rand()*6};
+});
+
+// --- utilidades de animación ---
+const clamp = (x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease = x => 1-Math.pow(1-clamp(x),3);
+const easeIO = x => (x=clamp(x), x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2);
+const back = x => { x=clamp(x); const c1=1.9, c3=c1+1; return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2); };
+const titulo = document.getElementById('titulo'), boom = document.getElementById('boom');
+const BREAK = 1.9;
+
+function renderAt(t){
+  const w = stage.clientWidth, h = stage.clientHeight;
+  if (renderer.domElement.width !== Math.floor(w*renderer.getPixelRatio())) { renderer.setSize(w,h,false); }
+  cam.aspect = w/h; cam.fov = w/h < 1 ? 42 : 34; cam.updateProjectionMatrix();
+
+  // cámara: push-in lento + temblor en la ruptura
+  const shake = Math.max(0, 1 - Math.abs(t-BREAK)*2.2) * 0.12;
+  const push = easeIO(t/DUR);
+  const vert = w/h < 1;
+  const base = vert ? new THREE.Vector3(-0.1, -11.2+1.1*push, 1.35+0.15*push) : new THREE.Vector3(-0.6, -10.6+1.0*push, 2.2);
+  cam.position.copy(base).add(new THREE.Vector3(Math.sin(t*73)*shake, 0, Math.cos(t*61)*shake));
+  cam.up.set(0,0,1);
+  cam.lookAt(vert ? new THREE.Vector3(0.85, 0, 2.55) : new THREE.Vector3(1.6, 0, 2.6));
+
+  // Luna: tiembla, se agrieta, explota
+  const crack = clamp((t-1.0)/(BREAK-1.0));
+  const ex = ease((t-BREAK)/2.6);
+  moon.rotation.set(0.2*t*0.15, 0, 0.25*t*0.15);
+  const quake = (t<BREAK ? crack : 0) * 0.05;
+  moon.position.copy(MOON_C).add(new THREE.Vector3(Math.sin(t*90)*quake, 0, Math.cos(t*77)*quake));
+  for (const p of pieces){
+    const d = 0.04*crack + p.dist*ex;
+    p.grp.position.copy(p.dir).multiplyScalar(d);
+    p.grp.rotation.set(p.spin.x*ex, p.spin.y*ex, p.spin.z*ex);
+  }
+  for (const r of rocks){
+    r.m.visible = t > BREAK;
+    r.m.position.copy(r.dir).multiplyScalar(MR*0.8 + r.dist*ex);
+    r.m.rotation.set(r.spin*ex, r.spin*0.7*ex, 0);
+  }
+  core.scale.setScalar(Math.max(0.001, (1 + 0.15*Math.sin(t*12)*crack + 0.2*ex) * (1 - ease((t-BREAK-0.25)/1.1))));
+  core.material.color.setHSL(0.07, 1, 0.52);
+  moonLight.intensity = 6*crack + 30*Math.max(0, 1-Math.abs(t-BREAK-0.2)*1.5) + 10*ex;
+  core.visible = t > 1.0;
+
+  // personaje: idle -> señala -> salta de susto
+  const scared = back((t-BREAK)/0.5);
+  const idle = Math.sin(t*3)*0.03;
+  hero.position.set(-0.25, 0, Math.max(0, Math.sin(clamp((t-BREAK)/0.6)*Math.PI))*0.45 + idle*0.3);
+  body.rotation.y = -0.12*scared;
+  armR.sh.rotation.set(0, -0.55 + 0.2*idle - 0.3*scared, -0.5);     // señalando hacia arriba
+  armR.el.rotation.set(0, -0.55 + 0.1*scared, 0);
+  armL.sh.rotation.set(0, 0.2 + 0.45*scared, 0.5);                 // mano a la cabeza
+  armL.el.rotation.set(0, 0.5 + 0.2*scared, 0);
+  legL.rotation.y = -0.15*scared; legR.rotation.y = 0.15*scared;
+  headG.rotation.set(0.25 + 0.1*Math.sin(t*2), 0.35, -0.15*scared);
+  const eyeK = 1 + 0.28*scared; eyes.forEach(e => e.scale.set(eyeK, 0.6, 1.35*eyeK));
+  mouth.scale.set(1+0.9*scared, 0.5, 0.6+0.9*scared);
+  tail.rotation.set(0, 0.2*Math.sin(t*9), 0.15*Math.sin(t*7)); tail2.rotation.z = 0.3*Math.sin(t*9+1);
+
+  planet.rotation.z = t*0.04;
+  stars.rotation.z = t*0.01;
+
+  // capa 2D: título y "¡!"
+  const tIn = back(t/0.55);
+  const pulse = 1 + Math.max(0, 1-Math.abs(t-BREAK)*4)*0.08;
+  titulo.style.transform = `scale(${(0.6+0.4*tIn)*pulse}) rotate(${-2+2*clamp(t/0.55)}deg)`;
+  titulo.style.opacity = clamp(t/0.25);
+  const bk = clamp((t-BREAK)/0.25);
+  boom.style.opacity = t>BREAK && t<BREAK+1.6 ? 1 : 0;
+  boom.style.transform = `scale(${back(bk)}) rotate(${12-10*bk}deg)`;
+
+  renderer.render(scene, cam);
+}
+window.renderAt = renderAt;
+window.DURACION = DUR;
+
+const FILM = new URLSearchParams(location.search).has('film');
+if (FILM) document.body.classList.add('film');
+if (!FILM){
+  let start = performance.now();
+  document.getElementById('replay').onclick = () => start = performance.now();
+  const loop = now => { renderAt(Math.min(((now-start)/1000), DUR + 1.5) % (DUR + 1.5)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+window.ESCENA_LISTA = true;
+</script>
+</body>
+</html>

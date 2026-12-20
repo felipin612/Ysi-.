@@ -6,6 +6,9 @@
 M0057 · regla · edicion · Edición dinámica: retención al máximo
    Cambio visual cada 2-3 s (ritmo.py: encuadre si pasan >2,4 s Shorts / 3 s largos), zooms/golpes en palabras clave, subtítulos que aparecen con la voz y palabra clave con resaltador, SFX sincronizados sutiles (capa_sfx.py), gancho visual fuerte en 0-3 s, recursos visuales con propósito (no decorativos). Investigar tendencias y usarlas como guía, nunca copiar. Detalle: SCHEMA 'Edición dinámica' y research/r012.
    fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
+M0154 · regla · edicion · Videos en 2D con motor propio Blender + Three.js + Node.js
+   Desde el 20/12 la imagen de cada video se hace EN 2D (no 3D) con motor2d/: Blender = arte 2D ortográfico y plano por capas; Three.js = escenas 2D con cámara ortográfica, stickman 2D con esqueleto, efectos y cámara viva; Node.js = filmación cuadro a cuadro con Chrome sin pantalla + ffmpeg. Todo lo demás del flujo sigue igual. Prohibido perspectiva/3D y bancos de imágenes. Reemplaza escenas 3D del 05/12. Fases y criterios en research/r019_motor_2d.md; Remotion de respaldo.
+   fuente: chat 20/12 ~16:10 · registrada 2026-12-20T16:11
 
 ## preferencia
 M0023 · preferencia · edicion · Estilo visual flat/stickman/noche
@@ -14,9 +17,6 @@ M0023 · preferencia · edicion · Estilo visual flat/stickman/noche
 M0024 · preferencia · edicion · Ilustraciones y stickers temáticos
    Dibujos/íconos/stickers 2D que acompañan lo que se dice según el tema, sin repetir siempre los mismos, sin saturar, con animación de aparición.
    fuente: correo 07/12 01:03 · registrada 2026-12-10T18:54
-M0025 · preferencia · edicion · Blender como herramienta principal
-   Escenas 3D con Blender (bpy en Actions): mínimo el gancho de cada Short y 6 escenas por largo.
-   fuente: correo 05/12 01:20 · registrada 2026-12-10T18:54
 M0059 · preferencia · edicion [HIPÓTESIS] · Swish suave solo en barridos (a confirmar)
    Felipe pidió whooshes para transiciones y movimientos (12/12), contradiciendo el 06/12. Se usa swish nuevo de 0,22 s a -24 dBFS solo en barridos (1 de cada 3 cortes); se le preguntó si lo quiere. Si dice que no: swish:false por defecto en capa_sfx.py.
    fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
@@ -54,3 +54,4 @@ M0061 · metodo · edicion · Cámara con paralaje para no cortar textos
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0022 [reemplazada → M0059] Sin whoosh de transición
+- M0025 [reemplazada → M0154] Blender como herramienta principal
