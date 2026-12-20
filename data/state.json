@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-20T15:16:55-03:00",
+ "actualizado": "2026-12-20T20:00:44-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "20/12: huecos del envío manual de Felipe cubiertos (S045/S047 IG-TikTok hoy, S036 YouTube 19:30, S024 miniatura+etiquetas), t009, P036 listo (S048 21/12, S049 24/12) y programado; ElevenLabs dic.: 7.422 de 124.532 (6 %); falta pieza para 25/12 19:30 y 26/12",
+   "tarea": "Informe diario 20/12 enviado; sin cambios de producción",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:30:10-03:00",
+   "ultima_actividad": "2026-12-20T20:00:44-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 19/12: Windsor YT/TikTok/IG, aprendizaje (24 Shorts), informe y correo 20:00",
+   "tarea": "Estadísticas 20/12 y informe diario enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-19T20:00:58-03:00",
+   "ultima_actividad": "2026-12-20T20:00:44-03:00",
    "errores": [],
    "pendientes": []
   },

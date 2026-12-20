@@ -1,0 +1,2070 @@
+{
+ "fecha": "2026-12-20",
+ "actualizado": "2026-12-20 (consultas Windsor lanzadas ~19:28 ART; resultados recibidos antes de las 19:40 ART)",
+ "fuente": "Windsor.ai get_data: youtube (cuenta 133864, por video 01/12–20/12; canal diario 10–18/12), tiktok_organic (por publicación 06/12–20/12; cuenta diaria 10–19/12), instagram (por reel 05/12–20/12; cuenta diaria 10–19/12; 20/12 parcial)",
+ "nota": "Cada plataforma va separada. No se suman métricas distintas. Métricas no disponibles se marcan en no_disponible/nota. Windsor entrega con retraso: YouTube canal diario llega solo hasta 18/12; cuenta diaria de TikTok e Instagram hasta 19/12.",
+ "youtube": {
+  "por_tipo": {
+   "shorts": {
+    "n": 24,
+    "vistas": 21453,
+    "mediana": 1044.0,
+    "promedio": 893.9,
+    "pct_visto_medio_simple": 49.05,
+    "minutos": 4681,
+    "subs_g": 23,
+    "subs_l": 0
+   },
+   "largos": {
+    "n": 7,
+    "vistas": 71,
+    "mediana": 4,
+    "promedio": 10.1,
+    "pct_visto_medio_simple": 33.62,
+    "minutos": 118,
+    "subs_g": 0,
+    "subs_l": 0
+   }
+  },
+  "canal_diario": [
+   {
+    "fecha": "2026-12-10",
+    "vistas": 1755,
+    "minutos": 372,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-11",
+    "vistas": 1512,
+    "minutos": 643,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 1
+   },
+   {
+    "fecha": "2026-12-12",
+    "vistas": 2858,
+    "minutos": 789,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-13",
+    "vistas": 2585,
+    "minutos": 557,
+    "suscriptores_ganados": 5,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": 74,
+    "minutos": 25,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": 964,
+    "minutos": 214,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-16",
+    "vistas": 146,
+    "minutos": 22,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-17",
+    "vistas": 995,
+    "minutos": 279,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "fecha": "2026-12-18",
+    "vistas": 20,
+    "minutos": 26,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   }
+  ],
+  "por_video": [
+   {
+    "video_id": "0A-4RIYacG4",
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "publicado": "2026-12-02",
+    "tipo": "largo",
+    "vistas": 9,
+    "pct_visto_medio": 75.78,
+    "minutos": 21,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "publicado": "2026-12-02",
+    "tipo": "short",
+    "vistas": 218,
+    "pct_visto_medio": 40.41,
+    "minutos": 12,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "publicado": "2026-12-04",
+    "tipo": "short",
+    "vistas": 170,
+    "pct_visto_medio": 36.25,
+    "minutos": 13,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "publicado": "2026-12-03",
+    "tipo": "short",
+    "vistas": 947,
+    "pct_visto_medio": 58.74,
+    "minutos": 224,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "publicado": "2026-12-03",
+    "tipo": "short",
+    "vistas": 120,
+    "pct_visto_medio": 37.5,
+    "minutos": 4,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "PrilYCGpiv0",
+    "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
+    "publicado": "2026-12-04",
+    "tipo": "largo",
+    "vistas": 45,
+    "pct_visto_medio": 30.54,
+    "minutos": 48,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 1019,
+    "pct_visto_medio": 77.12,
+    "minutos": 249,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 1398,
+    "pct_visto_medio": 42.31,
+    "minutos": 198,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 352,
+    "pct_visto_medio": 40.86,
+    "minutos": 16,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "publicado": "2026-12-06",
+    "tipo": "short",
+    "vistas": 1182,
+    "pct_visto_medio": 37.81,
+    "minutos": 151,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "publicado": "2026-12-06",
+    "tipo": "short",
+    "vistas": 1071,
+    "pct_visto_medio": 33.67,
+    "minutos": 129,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "WZ3_Cw7ztqE",
+    "titulo": "¿Y si dejaras de dormir?",
+    "publicado": "2026-12-07",
+    "tipo": "largo",
+    "vistas": 3,
+    "pct_visto_medio": 24.83,
+    "minutos": 8,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas",
+    "publicado": "2026-12-07",
+    "tipo": "short",
+    "vistas": 1372,
+    "pct_visto_medio": 49.27,
+    "minutos": 252,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "publicado": "2026-12-08",
+    "tipo": "short",
+    "vistas": 1538,
+    "pct_visto_medio": 44.04,
+    "minutos": 292,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "DhpYrCVrnnY",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "publicado": "2026-12-08",
+    "tipo": "short",
+    "vistas": 1112,
+    "pct_visto_medio": 55.9,
+    "minutos": 245,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "Hb84iCpmfjI",
+    "titulo": "¿Y si los aztecas hubieran derrotado a Cortés?",
+    "publicado": "2026-12-09",
+    "tipo": "largo",
+    "vistas": 4,
+    "pct_visto_medio": 14.07,
+    "minutos": 6,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "vk9ruvMFPb4",
+    "titulo": "El pulpo tiene tres corazones",
+    "publicado": "2026-12-09",
+    "tipo": "short",
+    "vistas": 276,
+    "pct_visto_medio": 44.95,
+    "minutos": 47,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "v566DruehhU",
+    "titulo": "¿De dónde salió el aguinaldo?",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 891,
+    "pct_visto_medio": 50.4,
+    "minutos": 152,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "np4HH6G_alo",
+    "titulo": "¿Por qué bostezamos y por qué se contagia?",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 1033,
+    "pct_visto_medio": 52.59,
+    "minutos": 270,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "9MU4TUptA5c",
+    "titulo": "Cortés no conquistó solo a los aztecas",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 9,
+    "pct_visto_medio": 44.37,
+    "minutos": 0,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "bxC1kr19LKo",
+    "titulo": "El tiburón que podría tener 400 años",
+    "publicado": "2026-12-11",
+    "tipo": "short",
+    "vistas": 1219,
+    "pct_visto_medio": 76.95,
+    "minutos": 574,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "kNeqe7ctR50",
+    "titulo": "¿Y si pudieras vivir 500 años?",
+    "publicado": "2026-12-11",
+    "tipo": "largo",
+    "vistas": 1,
+    "pct_visto_medio": 3.08,
+    "minutos": 0,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "Qp1pZVqwY7c",
+    "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 893,
+    "pct_visto_medio": 48.93,
+    "minutos": 308,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "Q2aBMY0dsRk",
+    "titulo": "¿Por qué los flamencos son rosados? Nacen grises",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 1055,
+    "pct_visto_medio": 43.86,
+    "minutos": 209,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "4kqi9sg4338",
+    "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 1235,
+    "pct_visto_medio": 63.82,
+    "minutos": 351,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "nTbTHZJXodg",
+    "titulo": "¿Por qué los aviones vuelan tan alto?",
+    "publicado": "2026-12-13",
+    "tipo": "short",
+    "vistas": 1069,
+    "pct_visto_medio": 44.73,
+    "minutos": 200,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "Xr8xw6bdAbU",
+    "titulo": "El primer crimen resuelto con huellas fue en Argentina",
+    "publicado": "2026-12-13",
+    "tipo": "short",
+    "vistas": 1223,
+    "pct_visto_medio": 46.37,
+    "minutos": 280,
+    "suscriptores_ganados": 4,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "6YOFVQ18tZU",
+    "titulo": "¿Y si pudieras leer las mentes durante un día?",
+    "publicado": "2026-12-14",
+    "tipo": "largo",
+    "vistas": 6,
+    "pct_visto_medio": 19.66,
+    "minutos": 12,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "ysC1PWzit9Q",
+    "titulo": "La medialuna no nació en Viena en 1683",
+    "publicado": "2026-12-15",
+    "tipo": "short",
+    "vistas": 1060,
+    "pct_visto_medio": 46.83,
+    "minutos": 229,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "QXVNS_EGHO0",
+    "titulo": "Tsutomu Yamaguchi: el hombre que sobrevivió a Hiroshima y Nagasaki",
+    "publicado": "2026-12-17",
+    "tipo": "short",
+    "vistas": 991,
+    "pct_visto_medio": 59.6,
+    "minutos": 276,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "video_id": "8HMc_wCXxco",
+    "titulo": "¿Y si Nokia hubiera dicho que sí?",
+    "publicado": "2026-12-18",
+    "tipo": "largo",
+    "vistas": 3,
+    "pct_visto_medio": 67.4,
+    "minutos": 23,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   }
+  ],
+  "videos": [
+   {
+    "id": "0A-4RIYacG4",
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "publicado": "2026-12-02",
+    "tipo": "long",
+    "vistas": 9,
+    "pct_visto_medio": 75.78,
+    "minutos": 21,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "publicado": "2026-12-02",
+    "tipo": "short",
+    "vistas": 218,
+    "pct_visto_medio": 40.41,
+    "minutos": 12,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "publicado": "2026-12-04",
+    "tipo": "short",
+    "vistas": 170,
+    "pct_visto_medio": 36.25,
+    "minutos": 13,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "publicado": "2026-12-03",
+    "tipo": "short",
+    "vistas": 947,
+    "pct_visto_medio": 58.74,
+    "minutos": 224,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "publicado": "2026-12-03",
+    "tipo": "short",
+    "vistas": 120,
+    "pct_visto_medio": 37.5,
+    "minutos": 4,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "PrilYCGpiv0",
+    "titulo": "¿Y si no pudieras sentir miedo? La mujer que nadie pudo asustar",
+    "publicado": "2026-12-04",
+    "tipo": "long",
+    "vistas": 45,
+    "pct_visto_medio": 30.54,
+    "minutos": 48,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 1019,
+    "pct_visto_medio": 77.12,
+    "minutos": 249,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 1398,
+    "pct_visto_medio": 42.31,
+    "minutos": 198,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "publicado": "2026-12-05",
+    "tipo": "short",
+    "vistas": 352,
+    "pct_visto_medio": 40.86,
+    "minutos": 16,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces",
+    "publicado": "2026-12-06",
+    "tipo": "short",
+    "vistas": 1182,
+    "pct_visto_medio": 37.81,
+    "minutos": 151,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "publicado": "2026-12-06",
+    "tipo": "short",
+    "vistas": 1071,
+    "pct_visto_medio": 33.67,
+    "minutos": 129,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "WZ3_Cw7ztqE",
+    "titulo": "¿Y si dejaras de dormir?",
+    "publicado": "2026-12-07",
+    "tipo": "long",
+    "vistas": 3,
+    "pct_visto_medio": 24.83,
+    "minutos": 8,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas",
+    "publicado": "2026-12-07",
+    "tipo": "short",
+    "vistas": 1372,
+    "pct_visto_medio": 49.27,
+    "minutos": 252,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "publicado": "2026-12-08",
+    "tipo": "short",
+    "vistas": 1538,
+    "pct_visto_medio": 44.04,
+    "minutos": 292,
+    "suscriptores_ganados": 3,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "DhpYrCVrnnY",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "publicado": "2026-12-08",
+    "tipo": "short",
+    "vistas": 1112,
+    "pct_visto_medio": 55.9,
+    "minutos": 245,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "Hb84iCpmfjI",
+    "titulo": "¿Y si los aztecas hubieran derrotado a Cortés?",
+    "publicado": "2026-12-09",
+    "tipo": "long",
+    "vistas": 4,
+    "pct_visto_medio": 14.07,
+    "minutos": 6,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "vk9ruvMFPb4",
+    "titulo": "El pulpo tiene tres corazones",
+    "publicado": "2026-12-09",
+    "tipo": "short",
+    "vistas": 276,
+    "pct_visto_medio": 44.95,
+    "minutos": 47,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "v566DruehhU",
+    "titulo": "¿De dónde salió el aguinaldo?",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 891,
+    "pct_visto_medio": 50.4,
+    "minutos": 152,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "np4HH6G_alo",
+    "titulo": "¿Por qué bostezamos y por qué se contagia?",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 1033,
+    "pct_visto_medio": 52.59,
+    "minutos": 270,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "9MU4TUptA5c",
+    "titulo": "Cortés no conquistó solo a los aztecas",
+    "publicado": "2026-12-10",
+    "tipo": "short",
+    "vistas": 9,
+    "pct_visto_medio": 44.37,
+    "minutos": 0,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "bxC1kr19LKo",
+    "titulo": "El tiburón que podría tener 400 años",
+    "publicado": "2026-12-11",
+    "tipo": "short",
+    "vistas": 1219,
+    "pct_visto_medio": 76.95,
+    "minutos": 574,
+    "suscriptores_ganados": 2,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "kNeqe7ctR50",
+    "titulo": "¿Y si pudieras vivir 500 años?",
+    "publicado": "2026-12-11",
+    "tipo": "long",
+    "vistas": 1,
+    "pct_visto_medio": 3.08,
+    "minutos": 0,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "Qp1pZVqwY7c",
+    "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 893,
+    "pct_visto_medio": 48.93,
+    "minutos": 308,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "Q2aBMY0dsRk",
+    "titulo": "¿Por qué los flamencos son rosados? Nacen grises",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 1055,
+    "pct_visto_medio": 43.86,
+    "minutos": 209,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "4kqi9sg4338",
+    "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
+    "publicado": "2026-12-12",
+    "tipo": "short",
+    "vistas": 1235,
+    "pct_visto_medio": 63.82,
+    "minutos": 351,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "nTbTHZJXodg",
+    "titulo": "¿Por qué los aviones vuelan tan alto?",
+    "publicado": "2026-12-13",
+    "tipo": "short",
+    "vistas": 1069,
+    "pct_visto_medio": 44.73,
+    "minutos": 200,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "Xr8xw6bdAbU",
+    "titulo": "El primer crimen resuelto con huellas fue en Argentina",
+    "publicado": "2026-12-13",
+    "tipo": "short",
+    "vistas": 1223,
+    "pct_visto_medio": 46.37,
+    "minutos": 280,
+    "suscriptores_ganados": 4,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "6YOFVQ18tZU",
+    "titulo": "¿Y si pudieras leer las mentes durante un día?",
+    "publicado": "2026-12-14",
+    "tipo": "long",
+    "vistas": 6,
+    "pct_visto_medio": 19.66,
+    "minutos": 12,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "ysC1PWzit9Q",
+    "titulo": "La medialuna no nació en Viena en 1683",
+    "publicado": "2026-12-15",
+    "tipo": "short",
+    "vistas": 1060,
+    "pct_visto_medio": 46.83,
+    "minutos": 229,
+    "suscriptores_ganados": 1,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "QXVNS_EGHO0",
+    "titulo": "Tsutomu Yamaguchi: el hombre que sobrevivió a Hiroshima y Nagasaki",
+    "publicado": "2026-12-17",
+    "tipo": "short",
+    "vistas": 991,
+    "pct_visto_medio": 59.6,
+    "minutos": 276,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   },
+   {
+    "id": "8HMc_wCXxco",
+    "titulo": "¿Y si Nokia hubiera dicho que sí?",
+    "publicado": "2026-12-18",
+    "tipo": "long",
+    "vistas": 3,
+    "pct_visto_medio": 67.4,
+    "minutos": 23,
+    "suscriptores_ganados": 0,
+    "suscriptores_perdidos": 0
+   }
+  ],
+  "no_disponible": "Canal diario 19 y 20/12: sin filas en Windsor (retraso del conector). CTR de miniatura: no lo entrega el conector. Retención por segundo: no consultada en esta corrida."
+ },
+ "tiktok_organic": {
+  "publicaciones": [
+   {
+    "fecha": "2026-12-06",
+    "caption": "Pidió tocar una serpiente 15 veces",
+    "vistas": 508,
+    "likes": 36,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 6.61,
+    "visto_completo_pct": 8.37
+   },
+   {
+    "fecha": "2026-12-06",
+    "caption": "267 millones de kilos de yerba",
+    "vistas": 582,
+    "likes": 33,
+    "comentarios": 3,
+    "compartidos": 4,
+    "tiempo_medio_visto_s": 5.99,
+    "visto_completo_pct": 2.78
+   },
+   {
+    "fecha": "2026-12-07",
+    "caption": "Sobrevivió a Hiroshima y a Nagasaki",
+    "vistas": 476,
+    "likes": 24,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 6.41,
+    "visto_completo_pct": 7.18
+   },
+   {
+    "fecha": "2026-12-08",
+    "caption": "¿Por qué tu teclado no está en orden alfabético?",
+    "vistas": 331,
+    "likes": 5,
+    "comentarios": 1,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 7.37,
+    "visto_completo_pct": 10.45
+   },
+   {
+    "fecha": "2026-12-08",
+    "caption": "¿Duermes 6 horas? Tras 14 días...",
+    "vistas": 373,
+    "likes": 25,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 5.89,
+    "visto_completo_pct": 4.08
+   },
+   {
+    "fecha": "2026-12-09",
+    "caption": "El pulpo tiene tres corazones",
+    "vistas": 103,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 4.29,
+    "visto_completo_pct": 4.29
+   },
+   {
+    "fecha": "2026-12-09",
+    "caption": "Los delfines duermen con medio cerebro",
+    "vistas": 103,
+    "likes": 11,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 4.4,
+    "visto_completo_pct": 3.55
+   },
+   {
+    "fecha": "2026-12-10",
+    "caption": "El sueldo extra de diciembre (aguinaldo)",
+    "vistas": 341,
+    "likes": 19,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 7.06,
+    "visto_completo_pct": 8.71
+   },
+   {
+    "fecha": "2026-12-10",
+    "caption": "Te contaron que Cortés conquistó a los aztecas",
+    "vistas": 235,
+    "likes": 13,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 3.06,
+    "visto_completo_pct": 0.87
+   },
+   {
+    "fecha": "2026-12-11",
+    "caption": "En Marte el atardecer es azul",
+    "vistas": 367,
+    "likes": 18,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 5.41,
+    "visto_completo_pct": 2.79
+   },
+   {
+    "fecha": "2026-12-11",
+    "caption": "Leer sobre bostezos te puede hacer bostezar",
+    "vistas": 459,
+    "likes": 35,
+    "comentarios": 1,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 7.55,
+    "visto_completo_pct": 9.38
+   },
+   {
+    "fecha": "2026-12-12",
+    "caption": "Los flamencos nacen grises",
+    "vistas": 375,
+    "likes": 19,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 4.54,
+    "visto_completo_pct": 3.56
+   },
+   {
+    "fecha": "2026-12-12",
+    "caption": "Este tiburón podría tener unos 400 años",
+    "vistas": 369,
+    "likes": 23,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 5.49,
+    "visto_completo_pct": 4.63
+   },
+   {
+    "fecha": "2026-12-13",
+    "caption": "1892, Necochea: huella con sangre (Vucetich)",
+    "vistas": 737,
+    "likes": 39,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 10.58,
+    "visto_completo_pct": 8.22
+   },
+   {
+    "fecha": "2026-12-13",
+    "caption": "La lluvia de estrellas de mañana viene de una roca",
+    "vistas": 560,
+    "likes": 21,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 4.88,
+    "visto_completo_pct": 2.75
+   },
+   {
+    "fecha": "2026-12-14",
+    "caption": "El 21 de diciembre, en Ushuaia, el cielo no se pone negro",
+    "vistas": 574,
+    "likes": 34,
+    "comentarios": 0,
+    "compartidos": 2,
+    "tiempo_medio_visto_s": 8.88,
+    "visto_completo_pct": 6.01
+   },
+   {
+    "fecha": "2026-12-14",
+    "caption": "Afuera de tu avión hace unos 55 grados bajo cero",
+    "vistas": 447,
+    "likes": 23,
+    "comentarios": 1,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 9.92,
+    "visto_completo_pct": 5.52
+   },
+   {
+    "fecha": "2026-12-15",
+    "caption": "El Niño lleva el nombre del Niño Jesús",
+    "vistas": 568,
+    "likes": 12,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 7.94,
+    "visto_completo_pct": 4.67
+   },
+   {
+    "fecha": "2026-12-15",
+    "caption": "La centolla de Ushuaia desciende de un cangrejo ermitaño",
+    "vistas": 549,
+    "likes": 32,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 7.21,
+    "visto_completo_pct": 2.41
+   },
+   {
+    "fecha": "2026-12-16",
+    "caption": "Intentá hacerte cosquillas... no funciona",
+    "vistas": 253,
+    "likes": 15,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 12.55,
+    "visto_completo_pct": 7.3
+   },
+   {
+    "fecha": "2026-12-16",
+    "caption": "La medialuna no nació para festejar una batalla en Viena",
+    "vistas": 242,
+    "likes": 6,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 9.89,
+    "visto_completo_pct": 3.93
+   },
+   {
+    "fecha": "2026-12-17",
+    "caption": "En enero la Tierra está más cerca del Sol",
+    "vistas": 618,
+    "likes": 13,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 8.88,
+    "visto_completo_pct": 5.08
+   },
+   {
+    "fecha": "2026-12-17",
+    "caption": "¿Por qué le decimos birome?",
+    "vistas": 635,
+    "likes": 52,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 10.43,
+    "visto_completo_pct": 8.01
+   },
+   {
+    "fecha": "2026-12-18",
+    "caption": "¿Por qué la cebolla te hace llorar?",
+    "vistas": 608,
+    "likes": 45,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 8.38,
+    "visto_completo_pct": 6.25
+   },
+   {
+    "fecha": "2026-12-18",
+    "caption": "Sobrevivió a Hiroshima y, tres días después, a Nagasaki",
+    "vistas": 590,
+    "likes": 40,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 8.58,
+    "visto_completo_pct": 8.62
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "Mañana hay lluvia de estrellas... pero desde Argentina no se ve",
+    "vistas": 307,
+    "likes": 16,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 6.43,
+    "visto_completo_pct": 3.71
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "El truco: el juego donde hacer señas está permitido",
+    "vistas": 478,
+    "likes": 28,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 11.41,
+    "visto_completo_pct": 10.63
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "¿Hay que esperar una hora para meterse al agua después de comer?",
+    "vistas": 408,
+    "likes": 17,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 10.88,
+    "visto_completo_pct": 9.27
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "El vitel toné es piamontés",
+    "vistas": 430,
+    "likes": 26,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 8.63,
+    "visto_completo_pct": 8.29
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "Tus dedos no se arrugan por el agua",
+    "vistas": 334,
+    "likes": 15,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 15.25,
+    "visto_completo_pct": 7.19
+   },
+   {
+    "fecha": "2026-12-19",
+    "caption": "¿Por qué todo cuesta 2,99 y no 3?",
+    "vistas": 347,
+    "likes": 13,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 10.28,
+    "visto_completo_pct": 8.92
+   },
+   {
+    "fecha": "2026-12-20",
+    "caption": "El helado no te congela el cerebro",
+    "vistas": 1,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_s": 0,
+    "visto_completo_pct": 0
+   },
+   {
+    "fecha": "2026-12-20",
+    "caption": "Tu pierna no está dormida: está desconectada",
+    "vistas": 303,
+    "likes": 12,
+    "comentarios": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_s": 8.92,
+    "visto_completo_pct": 4.44
+   }
+  ],
+  "cuenta_diaria": [
+   {
+    "fecha": "2026-12-10",
+    "total_seguidores": 2,
+    "nuevos_netos": 0,
+    "vistas_video": 777,
+    "likes": 34,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-11",
+    "total_seguidores": 2,
+    "nuevos_netos": 0,
+    "vistas_video": 1310,
+    "likes": 60,
+    "comentarios": 2,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-12",
+    "total_seguidores": 2,
+    "nuevos_netos": 0,
+    "vistas_video": 1053,
+    "likes": 58,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-13",
+    "total_seguidores": 2,
+    "nuevos_netos": 0,
+    "vistas_video": 1840,
+    "likes": 69,
+    "comentarios": 0,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-14",
+    "total_seguidores": 2,
+    "nuevos_netos": 0,
+    "vistas_video": 1306,
+    "likes": 56,
+    "comentarios": 3,
+    "compartidos": 1
+   },
+   {
+    "fecha": "2026-12-15",
+    "total_seguidores": 3,
+    "nuevos_netos": 0,
+    "vistas_video": 1256,
+    "likes": 51,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-16",
+    "total_seguidores": 3,
+    "nuevos_netos": 0,
+    "vistas_video": 1202,
+    "likes": 57,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-17",
+    "total_seguidores": 3,
+    "nuevos_netos": 0,
+    "vistas_video": 1510,
+    "likes": 68,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-18",
+    "total_seguidores": 3,
+    "nuevos_netos": 0,
+    "vistas_video": 2189,
+    "likes": 113,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   {
+    "fecha": "2026-12-19",
+    "total_seguidores": 3,
+    "nuevos_netos": 0,
+    "vistas_video": 1680,
+    "likes": 74,
+    "comentarios": 1,
+    "compartidos": 2
+   }
+  ],
+  "nota": "daily_total_followers_count = total del día (2 hasta 14/12, 3 desde 15/12). followers_count = crecimiento neto diario: 0 los días 10–19/12. 20/12 sin datos todavía. Vistas por publicación se cuentan por fecha de creación; la cuenta diaria es por fecha de visualización: no son comparables entre sí."
+ },
+ "instagram": {
+  "reels": [
+   {
+    "fecha": "2026-12-05",
+    "publicado_art": "2026-12-05T19:31-03:00",
+    "caption": "11 días sin dormir (Randy Gardner)",
+    "vistas": 122,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7654,
+    "saltos_3s_pct": 0.398
+   },
+   {
+    "fecha": "2026-12-05",
+    "publicado_art": "2026-12-05T12:32-03:00",
+    "caption": "Nada la asustaba (mujer sin miedo)",
+    "vistas": 136,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10010,
+    "saltos_3s_pct": 0.347
+   },
+   {
+    "fecha": "2026-12-06",
+    "publicado_art": "2026-12-06T16:47-03:00",
+    "caption": "Pidió tocar una serpiente 15 veces",
+    "vistas": 149,
+    "alcance": 128,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8017,
+    "saltos_3s_pct": 0.354
+   },
+   {
+    "fecha": "2026-12-06",
+    "publicado_art": "2026-12-06T12:32-03:00",
+    "caption": "267 millones de kilos de yerba",
+    "vistas": 124,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8940,
+    "saltos_3s_pct": 0.319
+   },
+   {
+    "fecha": "2026-12-07",
+    "publicado_art": "2026-12-07T19:32-03:00",
+    "caption": "¿Duermes 6 horas? Tras 14 días",
+    "vistas": 115,
+    "alcance": 107,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 6205,
+    "saltos_3s_pct": 0.425
+   },
+   {
+    "fecha": "2026-12-07",
+    "publicado_art": "2026-12-07T12:57-03:00",
+    "caption": "Sobrevivió a Hiroshima... Tsutomu Yamaguchi",
+    "vistas": 136,
+    "alcance": 119,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8762,
+    "saltos_3s_pct": 0.462
+   },
+   {
+    "fecha": "2026-12-08",
+    "publicado_art": "2026-12-08T19:31-03:00",
+    "caption": "Los delfines duermen con medio cerebro",
+    "vistas": 134,
+    "alcance": 122,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8337,
+    "saltos_3s_pct": 0.397
+   },
+   {
+    "fecha": "2026-12-08",
+    "publicado_art": "2026-12-08T12:33-03:00",
+    "caption": "¿Por qué tu teclado no está en orden alfabético?",
+    "vistas": 127,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11535,
+    "saltos_3s_pct": 0.454
+   },
+   {
+    "fecha": "2026-12-09",
+    "publicado_art": "2026-12-09T19:32-03:00",
+    "caption": "Te contaron que Cortés conquistó a los aztecas",
+    "vistas": 117,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8153,
+    "saltos_3s_pct": 0.473
+   },
+   {
+    "fecha": "2026-12-09",
+    "publicado_art": "2026-12-09T12:32-03:00",
+    "caption": "El pulpo tiene TRES corazones",
+    "vistas": 120,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7281,
+    "saltos_3s_pct": 0.45
+   },
+   {
+    "fecha": "2026-12-10",
+    "publicado_art": "2026-12-10T19:32-03:00",
+    "caption": "Leer sobre bostezos te puede hacer bostezar",
+    "vistas": 135,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 2,
+    "tiempo_medio_visto_ms": 11841,
+    "saltos_3s_pct": 0.504
+   },
+   {
+    "fecha": "2026-12-10",
+    "publicado_art": "2026-12-10T12:33-03:00",
+    "caption": "El sueldo extra de diciembre (aguinaldo)",
+    "vistas": 122,
+    "alcance": 101,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8777,
+    "saltos_3s_pct": 0.515
+   },
+   {
+    "fecha": "2026-12-11",
+    "publicado_art": "2026-12-11T19:32-03:00",
+    "caption": "Este tiburón podría tener unos 400 años",
+    "vistas": 133,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9521,
+    "saltos_3s_pct": 0.421
+   },
+   {
+    "fecha": "2026-12-11",
+    "publicado_art": "2026-12-11T12:33-03:00",
+    "caption": "En Marte el atardecer es azul",
+    "vistas": 130,
+    "alcance": 115,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10325,
+    "saltos_3s_pct": 0.426
+   },
+   {
+    "fecha": "2026-12-12",
+    "publicado_art": "2026-12-12T19:31-03:00",
+    "caption": "La lluvia de estrellas viene de una roca (Gemínidas)",
+    "vistas": 123,
+    "alcance": 102,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7697,
+    "saltos_3s_pct": 0.544
+   },
+   {
+    "fecha": "2026-12-12",
+    "publicado_art": "2026-12-12T12:33-03:00",
+    "caption": "Los flamencos nacen grises",
+    "vistas": 130,
+    "alcance": 115,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8377,
+    "saltos_3s_pct": 0.563
+   },
+   {
+    "fecha": "2026-12-13",
+    "publicado_art": "2026-12-13T19:31-03:00",
+    "caption": "Afuera de tu avión hace 55 grados bajo cero",
+    "vistas": 139,
+    "alcance": 119,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11500,
+    "saltos_3s_pct": 0.431
+   },
+   {
+    "fecha": "2026-12-13",
+    "publicado_art": "2026-12-13T12:32-03:00",
+    "caption": "1892, Necochea: huella con sangre (Vucetich)",
+    "vistas": 1263,
+    "alcance": 1031,
+    "guardados": 45,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 16470,
+    "saltos_3s_pct": 0.313
+   },
+   {
+    "fecha": "2026-12-14",
+    "publicado_art": "2026-12-14T19:32-03:00",
+    "caption": "La centolla de Ushuaia",
+    "vistas": 124,
+    "alcance": 111,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8707,
+    "saltos_3s_pct": 0.514
+   },
+   {
+    "fecha": "2026-12-14",
+    "publicado_art": "2026-12-14T12:32-03:00",
+    "caption": "El 21 de diciembre, en Ushuaia",
+    "vistas": 126,
+    "alcance": 107,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10579,
+    "saltos_3s_pct": 0.411
+   },
+   {
+    "fecha": "2026-12-15",
+    "publicado_art": "2026-12-15T19:32-03:00",
+    "caption": "La medialuna no nació en Viena en 1683",
+    "vistas": 124,
+    "alcance": 108,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9748,
+    "saltos_3s_pct": 0.368
+   },
+   {
+    "fecha": "2026-12-15",
+    "publicado_art": "2026-12-15T12:33-03:00",
+    "caption": "El Niño y el verano (+2,3 °C)",
+    "vistas": 118,
+    "alcance": 105,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9550,
+    "saltos_3s_pct": 0.449
+   },
+   {
+    "fecha": "2026-12-16",
+    "publicado_art": "2026-12-16T19:32-03:00",
+    "caption": "¿Por qué le decimos birome?",
+    "vistas": 125,
+    "alcance": 108,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11202,
+    "saltos_3s_pct": 0.321
+   },
+   {
+    "fecha": "2026-12-16",
+    "publicado_art": "2026-12-16T12:35-03:00",
+    "caption": "Intentá hacerte cosquillas",
+    "vistas": 128,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 13612,
+    "saltos_3s_pct": 0.473
+   },
+   {
+    "fecha": "2026-12-17",
+    "publicado_art": "2026-12-17T19:32-03:00",
+    "caption": "Sobrevivió a Hiroshima y, tres días después, a Nagasaki",
+    "vistas": 125,
+    "alcance": 111,
+    "guardados": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 11251,
+    "saltos_3s_pct": 0.441
+   },
+   {
+    "fecha": "2026-12-17",
+    "publicado_art": "2026-12-17T12:33-03:00",
+    "caption": "En enero la Tierra está más cerca del Sol",
+    "vistas": 149,
+    "alcance": 129,
+    "guardados": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 9959,
+    "saltos_3s_pct": 0.341
+   },
+   {
+    "fecha": "2026-12-18",
+    "publicado_art": "2026-12-18T19:31-03:00",
+    "caption": "¿Por qué todo cuesta 2,99 y no 3?",
+    "vistas": 174,
+    "alcance": 141,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 16865,
+    "saltos_3s_pct": 0.341
+   },
+   {
+    "fecha": "2026-12-18",
+    "publicado_art": "2026-12-18T12:34-03:00",
+    "caption": "¿Por qué la cebolla te hace llorar?",
+    "vistas": 135,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8539,
+    "saltos_3s_pct": 0.42
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:18-03:00",
+    "caption": "Mañana hay lluvia de estrellas... desde Argentina no se ve",
+    "vistas": 339,
+    "alcance": 290,
+    "guardados": 0,
+    "compartidos": 3,
+    "tiempo_medio_visto_ms": 9616,
+    "saltos_3s_pct": 0.502
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:17-03:00",
+    "caption": "¿Hay que esperar una hora para meterse al agua después de comer?",
+    "vistas": 699,
+    "alcance": 563,
+    "guardados": 0,
+    "compartidos": 5,
+    "tiempo_medio_visto_ms": 13718,
+    "saltos_3s_pct": 0.315
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:17-03:00",
+    "caption": "Un hombre tuvo hipo 68 años seguidos",
+    "vistas": 128,
+    "alcance": 112,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7406,
+    "saltos_3s_pct": 0.554
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:15-03:00",
+    "caption": "El truco: el juego donde hacer señas está permitido",
+    "vistas": 1324,
+    "alcance": 1036,
+    "guardados": 5,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 16298,
+    "saltos_3s_pct": 0.334
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:14-03:00",
+    "caption": "El vitel toné es piamontés",
+    "vistas": 298,
+    "alcance": 241,
+    "guardados": 1,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 13692,
+    "saltos_3s_pct": 0.379
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T02:17-03:00",
+    "caption": "Tus dedos no se arrugan por el agua",
+    "vistas": 146,
+    "alcance": 130,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7938,
+    "saltos_3s_pct": 0.489
+   },
+   {
+    "fecha": "2026-12-20",
+    "publicado_art": "2026-12-20T19:22-03:00",
+    "caption": "El helado no te congela el cerebro (publicado hoy, sin datos todavía)",
+    "vistas": 0,
+    "alcance": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 0,
+    "saltos_3s_pct": 0
+   },
+   {
+    "fecha": "2026-12-20",
+    "publicado_art": "2026-12-20T12:31-03:00",
+    "caption": "Tu pierna no está dormida: está desconectada",
+    "vistas": 140,
+    "alcance": 127,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 5961,
+    "saltos_3s_pct": 0.552
+   }
+  ],
+  "publicaciones": [
+   {
+    "fecha": "2026-12-05",
+    "publicado_art": "2026-12-05T19:31-03:00",
+    "caption": "11 días sin dormir (Randy Gardner)",
+    "vistas": 122,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7654,
+    "saltos_3s_pct": 0.398
+   },
+   {
+    "fecha": "2026-12-05",
+    "publicado_art": "2026-12-05T12:32-03:00",
+    "caption": "Nada la asustaba (mujer sin miedo)",
+    "vistas": 136,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10010,
+    "saltos_3s_pct": 0.347
+   },
+   {
+    "fecha": "2026-12-06",
+    "publicado_art": "2026-12-06T16:47-03:00",
+    "caption": "Pidió tocar una serpiente 15 veces",
+    "vistas": 149,
+    "alcance": 128,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8017,
+    "saltos_3s_pct": 0.354
+   },
+   {
+    "fecha": "2026-12-06",
+    "publicado_art": "2026-12-06T12:32-03:00",
+    "caption": "267 millones de kilos de yerba",
+    "vistas": 124,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8940,
+    "saltos_3s_pct": 0.319
+   },
+   {
+    "fecha": "2026-12-07",
+    "publicado_art": "2026-12-07T19:32-03:00",
+    "caption": "¿Duermes 6 horas? Tras 14 días",
+    "vistas": 115,
+    "alcance": 107,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 6205,
+    "saltos_3s_pct": 0.425
+   },
+   {
+    "fecha": "2026-12-07",
+    "publicado_art": "2026-12-07T12:57-03:00",
+    "caption": "Sobrevivió a Hiroshima... Tsutomu Yamaguchi",
+    "vistas": 136,
+    "alcance": 119,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8762,
+    "saltos_3s_pct": 0.462
+   },
+   {
+    "fecha": "2026-12-08",
+    "publicado_art": "2026-12-08T19:31-03:00",
+    "caption": "Los delfines duermen con medio cerebro",
+    "vistas": 134,
+    "alcance": 122,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8337,
+    "saltos_3s_pct": 0.397
+   },
+   {
+    "fecha": "2026-12-08",
+    "publicado_art": "2026-12-08T12:33-03:00",
+    "caption": "¿Por qué tu teclado no está en orden alfabético?",
+    "vistas": 127,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11535,
+    "saltos_3s_pct": 0.454
+   },
+   {
+    "fecha": "2026-12-09",
+    "publicado_art": "2026-12-09T19:32-03:00",
+    "caption": "Te contaron que Cortés conquistó a los aztecas",
+    "vistas": 117,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8153,
+    "saltos_3s_pct": 0.473
+   },
+   {
+    "fecha": "2026-12-09",
+    "publicado_art": "2026-12-09T12:32-03:00",
+    "caption": "El pulpo tiene TRES corazones",
+    "vistas": 120,
+    "alcance": 110,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7281,
+    "saltos_3s_pct": 0.45
+   },
+   {
+    "fecha": "2026-12-10",
+    "publicado_art": "2026-12-10T19:32-03:00",
+    "caption": "Leer sobre bostezos te puede hacer bostezar",
+    "vistas": 135,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 2,
+    "tiempo_medio_visto_ms": 11841,
+    "saltos_3s_pct": 0.504
+   },
+   {
+    "fecha": "2026-12-10",
+    "publicado_art": "2026-12-10T12:33-03:00",
+    "caption": "El sueldo extra de diciembre (aguinaldo)",
+    "vistas": 122,
+    "alcance": 101,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8777,
+    "saltos_3s_pct": 0.515
+   },
+   {
+    "fecha": "2026-12-11",
+    "publicado_art": "2026-12-11T19:32-03:00",
+    "caption": "Este tiburón podría tener unos 400 años",
+    "vistas": 133,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9521,
+    "saltos_3s_pct": 0.421
+   },
+   {
+    "fecha": "2026-12-11",
+    "publicado_art": "2026-12-11T12:33-03:00",
+    "caption": "En Marte el atardecer es azul",
+    "vistas": 130,
+    "alcance": 115,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10325,
+    "saltos_3s_pct": 0.426
+   },
+   {
+    "fecha": "2026-12-12",
+    "publicado_art": "2026-12-12T19:31-03:00",
+    "caption": "La lluvia de estrellas viene de una roca (Gemínidas)",
+    "vistas": 123,
+    "alcance": 102,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7697,
+    "saltos_3s_pct": 0.544
+   },
+   {
+    "fecha": "2026-12-12",
+    "publicado_art": "2026-12-12T12:33-03:00",
+    "caption": "Los flamencos nacen grises",
+    "vistas": 130,
+    "alcance": 115,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8377,
+    "saltos_3s_pct": 0.563
+   },
+   {
+    "fecha": "2026-12-13",
+    "publicado_art": "2026-12-13T19:31-03:00",
+    "caption": "Afuera de tu avión hace 55 grados bajo cero",
+    "vistas": 139,
+    "alcance": 119,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11500,
+    "saltos_3s_pct": 0.431
+   },
+   {
+    "fecha": "2026-12-13",
+    "publicado_art": "2026-12-13T12:32-03:00",
+    "caption": "1892, Necochea: huella con sangre (Vucetich)",
+    "vistas": 1263,
+    "alcance": 1031,
+    "guardados": 45,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 16470,
+    "saltos_3s_pct": 0.313
+   },
+   {
+    "fecha": "2026-12-14",
+    "publicado_art": "2026-12-14T19:32-03:00",
+    "caption": "La centolla de Ushuaia",
+    "vistas": 124,
+    "alcance": 111,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8707,
+    "saltos_3s_pct": 0.514
+   },
+   {
+    "fecha": "2026-12-14",
+    "publicado_art": "2026-12-14T12:32-03:00",
+    "caption": "El 21 de diciembre, en Ushuaia",
+    "vistas": 126,
+    "alcance": 107,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 10579,
+    "saltos_3s_pct": 0.411
+   },
+   {
+    "fecha": "2026-12-15",
+    "publicado_art": "2026-12-15T19:32-03:00",
+    "caption": "La medialuna no nació en Viena en 1683",
+    "vistas": 124,
+    "alcance": 108,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9748,
+    "saltos_3s_pct": 0.368
+   },
+   {
+    "fecha": "2026-12-15",
+    "publicado_art": "2026-12-15T12:33-03:00",
+    "caption": "El Niño y el verano (+2,3 °C)",
+    "vistas": 118,
+    "alcance": 105,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 9550,
+    "saltos_3s_pct": 0.449
+   },
+   {
+    "fecha": "2026-12-16",
+    "publicado_art": "2026-12-16T19:32-03:00",
+    "caption": "¿Por qué le decimos birome?",
+    "vistas": 125,
+    "alcance": 108,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 11202,
+    "saltos_3s_pct": 0.321
+   },
+   {
+    "fecha": "2026-12-16",
+    "publicado_art": "2026-12-16T12:35-03:00",
+    "caption": "Intentá hacerte cosquillas",
+    "vistas": 128,
+    "alcance": 116,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 13612,
+    "saltos_3s_pct": 0.473
+   },
+   {
+    "fecha": "2026-12-17",
+    "publicado_art": "2026-12-17T19:32-03:00",
+    "caption": "Sobrevivió a Hiroshima y, tres días después, a Nagasaki",
+    "vistas": 125,
+    "alcance": 111,
+    "guardados": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 11251,
+    "saltos_3s_pct": 0.441
+   },
+   {
+    "fecha": "2026-12-17",
+    "publicado_art": "2026-12-17T12:33-03:00",
+    "caption": "En enero la Tierra está más cerca del Sol",
+    "vistas": 149,
+    "alcance": 129,
+    "guardados": 0,
+    "compartidos": 1,
+    "tiempo_medio_visto_ms": 9959,
+    "saltos_3s_pct": 0.341
+   },
+   {
+    "fecha": "2026-12-18",
+    "publicado_art": "2026-12-18T19:31-03:00",
+    "caption": "¿Por qué todo cuesta 2,99 y no 3?",
+    "vistas": 174,
+    "alcance": 141,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 16865,
+    "saltos_3s_pct": 0.341
+   },
+   {
+    "fecha": "2026-12-18",
+    "publicado_art": "2026-12-18T12:34-03:00",
+    "caption": "¿Por qué la cebolla te hace llorar?",
+    "vistas": 135,
+    "alcance": 118,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 8539,
+    "saltos_3s_pct": 0.42
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:18-03:00",
+    "caption": "Mañana hay lluvia de estrellas... desde Argentina no se ve",
+    "vistas": 339,
+    "alcance": 290,
+    "guardados": 0,
+    "compartidos": 3,
+    "tiempo_medio_visto_ms": 9616,
+    "saltos_3s_pct": 0.502
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:17-03:00",
+    "caption": "¿Hay que esperar una hora para meterse al agua después de comer?",
+    "vistas": 699,
+    "alcance": 563,
+    "guardados": 0,
+    "compartidos": 5,
+    "tiempo_medio_visto_ms": 13718,
+    "saltos_3s_pct": 0.315
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:17-03:00",
+    "caption": "Un hombre tuvo hipo 68 años seguidos",
+    "vistas": 128,
+    "alcance": 112,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7406,
+    "saltos_3s_pct": 0.554
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:15-03:00",
+    "caption": "El truco: el juego donde hacer señas está permitido",
+    "vistas": 1324,
+    "alcance": 1036,
+    "guardados": 5,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 16298,
+    "saltos_3s_pct": 0.334
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T19:14-03:00",
+    "caption": "El vitel toné es piamontés",
+    "vistas": 298,
+    "alcance": 241,
+    "guardados": 1,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 13692,
+    "saltos_3s_pct": 0.379
+   },
+   {
+    "fecha": "2026-12-19",
+    "publicado_art": "2026-12-19T02:17-03:00",
+    "caption": "Tus dedos no se arrugan por el agua",
+    "vistas": 146,
+    "alcance": 130,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 7938,
+    "saltos_3s_pct": 0.489
+   },
+   {
+    "fecha": "2026-12-20",
+    "publicado_art": "2026-12-20T19:22-03:00",
+    "caption": "El helado no te congela el cerebro (publicado hoy, sin datos todavía)",
+    "vistas": 0,
+    "alcance": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 0,
+    "saltos_3s_pct": 0
+   },
+   {
+    "fecha": "2026-12-20",
+    "publicado_art": "2026-12-20T12:31-03:00",
+    "caption": "Tu pierna no está dormida: está desconectada",
+    "vistas": 140,
+    "alcance": 127,
+    "guardados": 0,
+    "compartidos": 0,
+    "tiempo_medio_visto_ms": 5961,
+    "saltos_3s_pct": 0.552
+   }
+  ],
+  "cuenta_diaria": [
+   {
+    "fecha": "2026-12-10",
+    "vistas": 254,
+    "alcance": 218,
+    "interacciones": 7
+   },
+   {
+    "fecha": "2026-12-11",
+    "vistas": 260,
+    "alcance": 231,
+    "interacciones": 2
+   },
+   {
+    "fecha": "2026-12-12",
+    "vistas": 245,
+    "alcance": 217,
+    "interacciones": 9
+   },
+   {
+    "fecha": "2026-12-13",
+    "vistas": 1359,
+    "alcance": 1134,
+    "interacciones": 49
+   },
+   {
+    "fecha": "2026-12-14",
+    "vistas": 265,
+    "alcance": 234,
+    "interacciones": 8
+   },
+   {
+    "fecha": "2026-12-15",
+    "vistas": 250,
+    "alcance": 217,
+    "interacciones": 1
+   },
+   {
+    "fecha": "2026-12-16",
+    "vistas": 250,
+    "alcance": 223,
+    "interacciones": 3
+   },
+   {
+    "fecha": "2026-12-17",
+    "vistas": 271,
+    "alcance": 238,
+    "interacciones": 4
+   },
+   {
+    "fecha": "2026-12-18",
+    "vistas": 455,
+    "alcance": 396,
+    "interacciones": 6
+   },
+   {
+    "fecha": "2026-12-19",
+    "vistas": 2260,
+    "alcance": 1787,
+    "interacciones": 86
+   }
+  ],
+  "no_disponible": "Seguidores diarios: follower_count_1d vacío en Windsor. followers_count devuelve 1 el 20/12 (dato no coherente, no se usa). Interacciones por publicación: Windsor no entrega likes por reel en esta consulta."
+ }
+}

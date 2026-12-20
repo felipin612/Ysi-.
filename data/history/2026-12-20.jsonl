@@ -37,3 +37,7 @@
 {"t": "2026-12-20T15:16:55-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S039 programado 29/12 19:30; S036 sale hoy 19:30 (miniatura/etiquetas en el próximo ciclo)", "100"]}
 {"t": "2026-12-20T15:16:55-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S046 programado 25/12 12:30; S045 publicado", "100"]}
 {"t": "2026-12-20T15:16:56-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S046 programado 25/12 13:00; S045 publicado", "100"]}
+{"t": "2026-12-20T19:25:17-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 20/12: consultas Windsor YouTube/TikTok/Instagram e informe diario", "10"]}
+{"t": "2026-12-20T19:25:17-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 20/12: resumen de producción y envío a las 20:00", "50"]}
+{"t": "2026-12-20T20:00:44-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 20/12 y informe diario enviado 20:00 ART", "100"]}
+{"t": "2026-12-20T20:00:45-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 20/12 enviado; sin cambios de producción", "100"]}
