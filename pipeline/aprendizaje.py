@@ -90,6 +90,9 @@ def tecnicas(pid):
         "guion_dinamico_r016": "sí" if meta.get("guion_vivo") else "no",
         "categoria": meta.get("categoria") or "sin_dato",
         "estilo_visual": sb.get("estilo_visual") or "clasico",
+        # sistema viral (r020, orden 21/12): pieza hecha con las 6 fases y tipo de la pregunta elegida
+        "sistema_viral": "sí" if meta.get("viral") else "no",
+        "pregunta_tipo": ((meta.get("viral") or {}).get("fase1") or {}).get("tipo") or "sin_dato",
     }
 
 
@@ -194,7 +197,7 @@ def main(argv):
             tec[i]["duracion"] = tramo_duracion(dur.get(i))
 
     dimensiones = ["gancho_tipo", "gancho_empieza_con_pregunta", "loop", "estructura", "compartible",
-                   "duracion", "guion_dinamico_r016", "estilo_visual", "categoria"]
+                   "duracion", "guion_dinamico_r016", "estilo_visual", "categoria", "sistema_viral", "pregunta_tipo"]
     hallazgos = []
     for dim in dimensiones:
         for plat, met, mejor_alto, etiqueta in METRICAS:

@@ -1,1918 +1,1939 @@
 {
- "pesos": {
-  "viral": 0.2,
-  "interes": 0.2,
-  "original": 0.15,
-  "narrativa": 0.15,
-  "facilidad": 0.1,
-  "competencia": 0.1,
-  "serie": 0.1
- },
- "escala": "1-10 por criterio; 'competencia' 10 = poca competencia; total sobre 100",
- "ideas": [
-  {
-   "id": "I011",
-   "categoria": "B",
-   "titulo_provisional": "¿Y si todos fuéramos millonarios mañana? La inflación explicada con un experimento mental",
-   "serie": "hipoteticos-dinero",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 82.5,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
-   "piezas": [
-    "L001",
-    "S001",
-    "S002",
-    "S003"
-   ]
-  },
-  {
-   "id": "I021",
-   "categoria": "E",
-   "titulo_provisional": "¿Y si los aztecas hubieran derrotado a Cortés?",
-   "serie": "historia-alternativa",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 8,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 7,
-    "serie": 9
-   },
-   "puntaje_total": 81.5,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 06/12: elegida para L004 (miércoles 09/12, tema flat); datos verificados en media/L004.",
-   "piezas": [
-    "L004",
-    "S015"
-   ]
-  },
-  {
-   "id": "I030",
-   "categoria": "C",
-   "titulo_provisional": "¿Y si no pudieras sentir miedo? La mujer que no lo siente (paciente S.M.)",
-   "serie": "cerebro",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 7
-   },
-   "puntaje_total": 79.5,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Largo L002 (vie 04/12) y Short S004 (jue 03/12) verificados.",
-   "pruebas_short": [
-    "S004"
-   ],
-   "piezas": [
-    "L002",
-    "S004",
-    "S008"
-   ]
-  },
-  {
-   "id": "I003",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si pudieras vivir 500 años? Lo que le pasaría a tu dinero, tu cerebro y la sociedad",
-   "serie": "hipoteticos-vos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 79.0,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
-   "piezas": [
-    "L005"
-   ]
-  },
-  {
-   "id": "I008",
-   "categoria": "C",
-   "titulo_provisional": "¿Y si pudieras leer las mentes durante un día?",
-   "serie": "hipoteticos-vos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 79.0,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
-   "piezas": [
-    "L006"
-   ]
-  },
-  {
-   "id": "I005",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si dejaras de dormir? Día por día",
-   "serie": "hipoteticos-vos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 9,
-    "original": 5,
-    "narrativa": 9,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 78.0,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003. | 06/12: S012, tráiler de L003 (delfines y fragatas).",
-   "piezas": [
-    "S011",
-    "S012"
-   ]
-  },
-  {
-   "id": "I019",
-   "categoria": "E",
-   "titulo_provisional": "¿Y si Roma nunca hubiera caído?",
-   "serie": "historia-alternativa",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 7,
-    "serie": 9
-   },
-   "puntaje_total": 78.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I026",
-   "categoria": "G",
-   "titulo_provisional": "¿Y si Nokia hubiera dicho que sí al touch? La decisión que mató a un gigante",
-   "serie": "decisiones-que-cambiaron",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 9
-   },
-   "puntaje_total": 76.5,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
-   "pieza": "L008"
-  },
-  {
-   "id": "I001",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si la Tierra dejara de girar por un segundo?",
-   "serie": "hipoteticos-tierra",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 9
-   },
-   "puntaje_total": 76.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I012",
-   "categoria": "B",
-   "titulo_provisional": "¿Qué pasaría si dejaras de usar dinero un año?",
-   "serie": "hipoteticos-dinero",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 8,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 7
-   },
-   "puntaje_total": 76.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I006",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué tu cerebro odia perder más de lo que ama ganar? (aversión a la pérdida)",
-   "serie": "sesgos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 9
-   },
-   "puntaje_total": 75.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I009",
-   "categoria": "C",
-   "titulo_provisional": "Por qué recordás mal cosas que estás seguro de recordar bien (memorias falsas)",
-   "serie": "cerebro",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 75.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I014",
-   "categoria": "B",
-   "titulo_provisional": "¿Por qué un país no imprime dinero para pagar sus deudas?",
-   "serie": "economia-explicada",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 75.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I017",
-   "categoria": "D",
-   "titulo_provisional": "¿Y si la IA hiciera todos los trabajos? Lo que dicen los economistas",
-   "serie": "futuro",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 75.0,
-   "estado": "en_produccion",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 09/12: L007 (16/12 18:00), pedido P020; nicho D sin largos hasta ahora."
-  },
-  {
-   "id": "I007",
-   "categoria": "C",
-   "titulo_provisional": "El experimento que demostró que obedecerías una orden terrible (Milgram, contado bien)",
-   "serie": "experimentos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 74.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I020",
-   "categoria": "E",
-   "titulo_provisional": "El hombre que sobrevivió a las dos bombas atómicas",
-   "serie": "historias-reales",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 74.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Probada en Short S005 (verificado); si rinde, pasa a largo. | 05/12: S010 (Short independiente, verificado: Wikipedia, Guinness, Japan Times). Si se hace el largo, el Short funciona como adelanto.",
-   "pruebas_short": [
-    "S005"
-   ],
-   "piezas": [
-    "S010"
-   ]
-  },
-  {
-   "id": "I002",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si todos los humanos desaparecieran mañana? Qué pasa en 1 día, 1 año y 1000 años",
-   "serie": "hipoteticos-tierra",
-   "puntajes": {
-    "viral": 9,
-    "interes": 9,
-    "original": 4,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 73.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I015",
-   "categoria": "D",
-   "titulo_provisional": "¿Y si un asteroide como el de los dinosaurios cayera hoy?",
-   "serie": "hipoteticos-espacio",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 73.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I004",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si no existiera la Luna?",
-   "serie": "hipoteticos-tierra",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 9
-   },
-   "puntaje_total": 72.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I013",
-   "categoria": "B",
-   "titulo_provisional": "Cómo funciona realmente el interés compuesto (y por qué Einstein probablemente nunca dijo esa frase)",
-   "serie": "dinero-mitos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 72.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I029",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si los océanos se secaran?",
-   "serie": "hipoteticos-tierra",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 72.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I010",
-   "categoria": "C",
-   "titulo_provisional": "Los 5 sesgos que te hacen tomar malas decisiones de dinero",
-   "serie": "sesgos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 9
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I023",
-   "categoria": "F",
-   "titulo_provisional": "¿Y si vivieras en una simulación? Cómo podríamos saberlo",
-   "serie": "paradojas",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I027",
-   "categoria": "G",
-   "titulo_provisional": "¿Por qué McDonald's es en realidad una empresa inmobiliaria?",
-   "serie": "negocios-ocultos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I028",
-   "categoria": "G",
-   "titulo_provisional": "Blockbuster pudo comprar Netflix: la reunión que cambió todo",
-   "serie": "decisiones-que-cambiaron",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 4,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 4,
-    "serie": 9
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I024",
-   "categoria": "F",
-   "titulo_provisional": "El barco de Teseo: ¿seguís siendo vos después de 7 años?",
-   "serie": "paradojas",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 71.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I025",
-   "categoria": "F",
-   "titulo_provisional": "El dilema del tranvía, pero cada vez más difícil",
-   "serie": "dilemas",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 7
-   },
-   "puntaje_total": 71.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I016",
-   "categoria": "D",
-   "titulo_provisional": "¿Y si cayeras en un agujero negro? Segundo a segundo",
-   "serie": "hipoteticos-espacio",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 4,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 3,
-    "serie": 8
-   },
-   "puntaje_total": 70.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I018",
-   "categoria": "D",
-   "titulo_provisional": "¿Qué pasaría si el Sol se apagara? Los 8 minutos y después",
-   "serie": "hipoteticos-espacio",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 4,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 70.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I022",
-   "categoria": "E",
-   "titulo_provisional": "La ciudad que desapareció en una noche: el misterio de Roanoke",
-   "serie": "misterios",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 5,
-    "narrativa": 9,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 69.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-02",
-   "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
-  },
-  {
-   "id": "I031",
-   "categoria": "H",
-   "titulo_provisional": "¿Por qué el asado argentino es mucho más que comida? Historia y ciencia de la parrilla",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 78.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I032",
-   "categoria": "H",
-   "titulo_provisional": "¿Cómo cambió la economía argentina desde 1900? Qué se sabe, con datos y fuentes",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 8,
-    "narrativa": 9,
-    "facilidad": 6,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 81.5,
-   "estado": "banco",
-   "formato": "explicativo",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I033",
-   "categoria": "H",
-   "titulo_provisional": "¿Cómo nació el dulce de leche? Las historias que se cuentan y lo que sí se sabe",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 8,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 77.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I034",
-   "categoria": "H",
-   "titulo_provisional": "¿Por qué en Argentina los precios cambian tan rápido? La inflación explicada con ejemplos reales",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 9,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 6,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 79.5,
-   "estado": "banco",
-   "formato": "explicativo",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I035",
-   "categoria": "H",
-   "titulo_provisional": "El mate: de bebida guaraní a símbolo del país, ¿cuánto se toma de verdad?",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 8,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 75.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion.",
-   "piezas": [
-    "S009"
-   ]
-  },
-  {
-   "id": "I036",
-   "categoria": "H",
-   "titulo_provisional": "Los récords de Argentina que casi nadie conoce (geografía, ciencia y deporte)",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 75.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I037",
-   "categoria": "A",
-   "titulo_provisional": "¿Cómo funciona de verdad el dinero? El video explicativo completo, de la moneda al banco central",
-   "serie": "explicativos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 6,
-    "competencia": 6,
-    "serie": 9
-   },
-   "puntaje_total": 77.5,
-   "estado": "banco",
-   "formato": "explicativo",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I038",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué estudiar así no funciona? La ciencia del aprendizaje explicada a fondo",
-   "serie": "explicativos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 9,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 6,
-    "competencia": 6,
-    "serie": 9
-   },
-   "puntaje_total": 77.5,
-   "estado": "banco",
-   "formato": "explicativo",
-   "creada": "2026-12-04",
-   "creada_por": "jarvis (orden de Felipe 04/12)",
-   "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
-  },
-  {
-   "id": "I039",
-   "categoria": "H",
-   "titulo_provisional": "¿Por qué en Navidad comemos vitel toné con 30 grados? El origen de la mesa fría argentina",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 77.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-04",
-   "creada_por": "tendencias (t001)",
-   "nota": "Oportuno: publicar 18-23/12 (búsquedas de 'vitel toné receta' crecieron 4.400 % el 31/12/2025 según El Cronista/Google Trends). Origen piemontés por verificar. | 14/12: S035 (19/12 19:30). Verificado: Wikipedia, El Cronista, El Observador; sin Artusi ni la cifra de búsquedas (no verificables con 2 fuentes).",
-   "piezas": [
-    "S035"
-   ]
-  },
-  {
-   "id": "I040",
-   "categoria": "H",
-   "titulo_provisional": "¿De dónde salió el aguinaldo? La historia del sueldo extra de diciembre",
-   "serie": "datos-argentinos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 75.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-04",
-   "creada_por": "tendencias (t001)",
-   "nota": "Oportuno en diciembre (segunda cuota del SAC). Fechas y normas por verificar en fuentes oficiales.",
-   "piezas": [
-    "S016"
-   ]
-  },
-  {
-   "id": "I041",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si dejaras el celular un mes? Lo que dicen los estudios (con un giro)",
-   "serie": "hipoteticos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 76.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-04",
-   "creada_por": "tendencias (t001)",
-   "nota": "Formato hipotético 'día por día' como L003; datos por verificar (estudios controlados, no encuestas)."
-  },
-  {
-   "id": "I042",
-   "categoria": "H",
-   "titulo_provisional": "El truco: el juego de cartas donde mentir es parte de las reglas",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 79.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Origen (naipes españoles, juegos de envite), señas, por qué se miente. Datos por verificar con fuentes históricas; no inventar fechas de origen. Todo dato se verifica antes de producir. | 15/12: S037 (pedido P028).",
-   "piezas": [
-    "S037"
-   ]
-  },
-  {
-   "id": "I043",
-   "categoria": "H",
-   "titulo_provisional": "La birome: el invento que se perfeccionó en Buenos Aires",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 7,
-    "serie": 7
-   },
-   "puntaje_total": 76.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "László Bíró y la patente argentina; verificar fechas y patente con fuentes primarias. Todo dato se verifica antes de producir.",
-   "piezas": [
-    "S029"
-   ]
-  },
-  {
-   "id": "I044",
-   "categoria": "H",
-   "titulo_provisional": "Las huellas digitales como prueba: el método que salió de La Plata (Vucetich)",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 8,
-    "facilidad": 7,
-    "competencia": 8,
-    "serie": 7
-   },
-   "puntaje_total": 78.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Juan Vucetich, dactiloscopia, caso Rojas; verificar fechas y detalles con fuentes reconocidas. Todo dato se verifica antes de producir.",
-   "piezas": [
-    "S022"
-   ]
-  },
-  {
-   "id": "I045",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el cielo es azul pero el atardecer es rojo? Explicado en 60 segundos",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 7,
-    "facilidad": 9,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 72.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Dispersión de Rayleigh; serie 'datos del mundo'. Fuente: divulgación de NASA u otra institución científica. Todo dato se verifica antes de producir. | 09/12: S018 (11/12 12:30), pedido P019."
-  },
-  {
-   "id": "I046",
-   "categoria": "A",
-   "titulo_provisional": "El pulpo tiene tres corazones y sangre azul: ¿para qué le sirven?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 77.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Serie 'datos del mundo'; verificar con fuentes de biología marina. Todo dato se verifica antes de producir. | 07/12: S014 (miércoles 09/12 12:30), verificado con Smithsonian, Live Science, Scientific American e IPM.",
-   "piezas": [
-    "S014"
-   ]
-  },
-  {
-   "id": "I047",
-   "categoria": "E",
-   "titulo_provisional": "¿Por qué el teclado no está en orden alfabético? La historia del QWERTY",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 75.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Máquina de escribir de Sholes; hay mitos (que se diseñó para 'escribir lento'): separar lo comprobado de lo que se cuenta. Todo dato se verifica antes de producir. | 06/12: S013 (martes 08/12 12:30), verificado con Smithsonian, OUP y UW-Madison.",
-   "piezas": [
-    "S013"
-   ]
-  },
-  {
-   "id": "I048",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué los flamencos son rosados? No nacen así",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 9,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 72.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Pigmentos de la dieta (carotenoides); serie 'datos del mundo'; verificar con fuentes de zoología. Todo dato se verifica antes de producir.",
-   "piezas": [
-    "S020"
-   ]
-  },
-  {
-   "id": "I049",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué los aviones vuelan tan alto? Lo que pasa a 10.000 metros",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 72.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Altitud de crucero, aire menos denso, consumo; verificar cifras con fuentes aeronáuticas. Todo dato se verifica antes de producir.",
-   "piezas": [
-    "S023"
-   ]
-  },
-  {
-   "id": "I050",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 9,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 73.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-05",
-   "creada_por": "director (correo de Felipe 05/12)",
-   "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir.",
-   "piezas": [
-    "S017"
-   ]
-  },
-  {
-   "id": "I051",
-   "categoria": "H",
-   "titulo_provisional": "El día más caluroso en la historia de Buenos Aires (y qué le hace ese calor al cuerpo)",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 7,
-    "serie": 7
-   },
-   "puntaje_total": 75.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-06",
-   "creada_por": "tendencias (t002)",
-   "nota": "t002: oportuno 15-31/12. El récord (40,5 °C, 18/12/1995 según Meteored citando al SMN) debe verificarse en el SMN antes de producir. | 17/12: S043. CORRECCIÓN: el récord es 43,3 °C del 29/01/1957 (Meteored con datos del SMN; Billiken 2025), no 40,5 °C del 18/12/1995 (ese es un 2.º puesto compartido según Billiken).",
-   "piezas": [
-    "S043"
-   ]
-  },
-  {
-   "id": "I052",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué gastamos de más en diciembre? La psicología de las compras de fin de año",
-   "serie": "explicativos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-06",
-   "creada_por": "tendencias (t002)",
-   "nota": "t002: oportuno hasta el 24/12. Cifras de TikTok (iProfesional 03/12/2026) son datos de la propia empresa: aclararlo en pantalla. Estudios de comportamiento por verificar."
-  },
-  {
-   "id": "I053",
-   "categoria": "A",
-   "titulo_provisional": "¿Y si Navidad cayera en invierno en el sur? Por qué comemos comida fría con 30 grados",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 7,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 7,
-    "serie": 7
-   },
-   "puntaje_total": 71.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-06",
-   "creada_por": "tendencias (t002)",
-   "nota": "t002: se complementa con I039 (vitel toné); no producir las dos la misma semana. Datos por verificar."
-  },
-  {
-   "id": "I054",
-   "categoria": "D",
-   "titulo_provisional": "Gemínidas: la lluvia de estrellas que viene de una roca, no de un cometa",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 77.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-08",
-   "creada_por": "tendencias (t003)",
-   "nota": "t003: publicar 12 o 13/12 (pico la noche del 13 al 14/12, Luna creciente fina). Verificar con NASA/AMS antes: asteroide 3200 Faetón, tasa por hora.",
-   "piezas": [
-    "S021"
-   ]
-  },
-  {
-   "id": "I055",
-   "categoria": "A",
-   "titulo_provisional": "El día en que Ushuaia casi no tiene noche: el solsticio del 21 de diciembre",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 8,
-    "serie": 7
-   },
-   "puntaje_total": 77.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-08",
-   "creada_por": "tendencias (t003)",
-   "nota": "t003: publicar 19-21/12. Solsticio 21/12/2026 20:50 UTC; 17 h 20 min de luz en Ushuaia (Star Walk): verificar con fuente oficial (SHN/Observatorio) antes.",
-   "pieza": "S024"
-  },
-  {
-   "id": "I056",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué en diciembre hace calor aquí y frío en el norte? (no es la distancia al Sol)",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 9,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 71.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-08",
-   "creada_por": "tendencias (t003)",
-   "nota": "t003: estacional; sirve para todo el público hispano. Verificar con NASA (inclinación del eje; perihelio en enero). No producir la misma semana que I053.",
-   "piezas": [
-    "S030"
-   ]
-  },
-  {
-   "id": "I057",
-   "categoria": "D",
-   "titulo_provisional": "¿Y si la Luna estuviera siempre en el perigeo? Mareas, eclipses y noches más brillantes",
-   "serie": "hipoteticos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 8,
-    "narrativa": 7,
-    "facilidad": 6,
-    "competencia": 8,
-    "serie": 8
-   },
-   "puntaje_total": 74.5,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-08",
-   "creada_por": "tendencias (t003)",
-   "nota": "t003: gancho con la superluna del 23/12. Verificar con NASA las mareas de perigeo y el tamaño aparente (~14 %)."
-  },
-  {
-   "id": "I058",
-   "categoria": "D",
-   "titulo_provisional": "¿Qué es El Niño y por qué este verano te importa?",
-   "serie": "datos",
-   "puntajes": null,
-   "puntaje_total": 77.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-10",
-   "creada_por": "tendencias",
-   "nota": "t004: 4.º más buscado en Google Argentina 2026 (Rosario3, 09/12); SMN 27/11 y NOAA >79 % de evento fuerte hasta ene-mar 2027. Fecha ideal 14–18/12, sin chocar con I056. Verificar en fuente oficial (SMN, NOAA CPC, OMM) antes de producir.",
-   "piezas": [
-    "S026"
-   ]
-  },
-  {
-   "id": "I059",
-   "categoria": "A",
-   "titulo_provisional": "La centolla antes era un cangrejo ermitaño",
-   "serie": "datos",
-   "puntajes": null,
-   "puntaje_total": 76.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-10",
-   "creada_por": "tendencias",
-   "nota": "t004: carcinización (Cunningham et al. 1992, Nature); centolla, 3.ª receta más buscada de 2026. Fecha ideal 22–24/12. Gancho con la transformación, no con el nombre del animal. Verificar en fuente oficial (paper, Lithodidae, CADIC/CONICET) antes de producir.",
-   "piezas": null,
-   "pieza": "S025"
-  },
-  {
-   "id": "I060",
-   "categoria": "E",
-   "titulo_provisional": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
-   "serie": "datos",
-   "puntajes": null,
-   "puntaje_total": 75.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-10",
-   "creada_por": "tendencias",
-   "nota": "t004: medialunas de manteca, receta n.º 1 de Google Argentina 2026; Smithsonian: kipferl ya en 1227, August Zang en París en 1838. Sin fecha fija. Verificar en fuentes históricas o académicas antes de producir.",
-   "piezas": [
-    "S027"
-   ]
-  },
-  {
-   "id": "I061",
-   "categoria": "D",
-   "titulo_provisional": "La lluvia de estrellas de Navidad que desde Argentina nunca vas a ver",
-   "serie": "datos",
-   "puntajes": null,
-   "puntaje_total": 68.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-10",
-   "creada_por": "tendencias",
-   "nota": "t004: Úrsidas, pico 22/12, cometa 8P/Tuttle; al sur de ~14° S el radiante no sale. Reserva para 21–22/12, sin chocar con I055. Verificar en fuente oficial (IMO, NASA) antes de producir. | 15/12: S038 (pedido P028).",
-   "piezas": null
-  },
-  {
-   "id": "I062",
-   "categoria": "G",
-   "titulo_provisional": "¿Y si El Niño no terminara nunca?",
-   "serie": null,
-   "puntajes": null,
-   "puntaje_total": 73.0,
-   "estado": "banco",
-   "formato": "largo",
-   "creada": "2026-12-10",
-   "creada_por": "tendencias",
-   "nota": "t004: El Niño fuerte en curso (pico dic–ene según la OMM, vía Perfil 03/12). Producible dic 2026–mar 2027; controlar que no repita nicho con largos vecinos. Verificar en fuente oficial (NOAA, OMM, SMN, papers) antes de producir.",
-   "piezas": null
-  },
-  {
-   "id": "I063",
-   "categoria": "H",
-   "titulo_provisional": "El pan dulce argentino viene del panettone de Milán: cómo llegó a la mesa de Navidad",
-   "serie": "datos",
-   "puntajes": null,
-   "puntaje_total": 72.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-12",
-   "creada_por": "tendencias",
-   "nota": "t005: estacional (18–23/12), complementa I039 (vitel toné) sin repetir la misma semana. Tema sugerido: ningún dato verificado todavía (origen del panettone, llegada con la inmigración italiana); verificar con fuentes históricas antes de producir.",
-   "piezas": [
-    "S044"
-   ]
-  },
-  {
-   "id": "I064",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué no podés hacerte cosquillas a vos mismo? (y las ratas sí se 'ríen')",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 8,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 76.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-13",
-   "creada_por": "director (datos propios t005: ganchos de cuerpo rinden más)",
-   "nota": "Verificado 13/12: Blakemore et al. 1998/1999, Ishiyama y Brecht 2016.",
-   "piezas": [
-    "S028"
-   ]
-  },
-  {
-   "id": "I065",
-   "categoria": "E",
-   "titulo_provisional": "Tsutomu Yamaguchi: sobrevivió a Hiroshima y a Nagasaki",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 9,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 9,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 7
-   },
-   "puntaje_total": 75.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-13",
-   "creada_por": "director (datos propios t005: ganchos de persona rinden más)",
-   "nota": "Verificado 13/12: Guinness, History.com, Japan Times, RTÉ, Hiroshima Peace Media. Tono respetuoso.",
-   "piezas": [
-    "S031"
-   ]
-  },
-  {
-   "id": "I066",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué la cebolla te hace llorar? La química del gas",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 9,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 72.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "Formato ¿Por qué…? cotidiano (r013/t006). Verificado 14/12: RSC Education, Scientific American (Ig Nobel 2013), Nature 2002.",
-   "piezas": [
-    "S032"
-   ]
-  },
-  {
-   "id": "I067",
-   "categoria": "C",
-   "titulo_provisional": "¿Por qué casi todo cuesta 2,99 y no 3? El efecto del primer número",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 72.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "Tema neon (cifras/dinero) con ángulo de psicología, no de inflación (economía rinde poco en nuestros Shorts). Verificado 14/12: Thomas y Morwitz 2005, Anderson y Simester 2003.",
-   "piezas": [
-    "S033"
-   ]
-  },
-  {
-   "id": "I068",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 8,
-    "facilidad": 9,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 74.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "Cuerpo/persona rinde mejor en nuestros datos (t005). Verificado 14/12: Newcastle University 2013, Nature News, Scientific American.",
-   "piezas": [
-    "S034"
-   ]
-  },
-  {
-   "id": "I069",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 70.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "t006: formato ¿Por qué…? cotidiano. Tema sugerido; ningún dato verificado todavía (hipótesis de enfriamiento cerebral vs. contagio social: separar lo probado de lo discutido). | 16/12: S040 (pedido P029).",
-   "piezas": [
-    "S040"
-   ]
-  },
-  {
-   "id": "I070",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué te da hipo? Y por qué los remedios caseros casi no tienen prueba",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 70.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "t006: ¿Es cierto que…? Tema sugerido; verificar en fuentes médicas (NHS, Mayo Clinic) antes de producir. | 15/12: S039 (pedido P028).",
-   "piezas": [
-    "S039"
-   ]
-  },
-  {
-   "id": "I071",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el cielo es celeste y el atardecer naranja?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 4,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 3,
-    "serie": 8
-   },
-   "puntaje_total": 65.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "t006: pregunta cotidiana evergreen; dispersión de Rayleigh (NASA/física). Tema noche o neon. Verificar antes de producir. | 16/12: S041 (pedido P029), con gancho de la Luna (cielo negro).",
-   "piezas": [
-    "S041"
-   ]
-  },
-  {
-   "id": "I072",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el auto se empaña por dentro y cómo sacarlo más rápido?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 7
-   },
-   "puntaje_total": 67.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "t006: autos (r013). Punto de rocío y aire acondicionado; verificar con fuente técnica antes de producir.",
-   "piezas": []
-  },
-  {
-   "id": "I073",
-   "categoria": "A",
-   "titulo_provisional": "¿Es cierto que hay que esperar para meterse al agua después de comer?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 72.5,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-14",
-   "creada_por": "director/tendencias (t006)",
-   "nota": "t006: verano y vacaciones (oportuno dic–ene). Mito: verificar con Cruz Roja / fuentes médicas antes de producir. | 15/12: S036 (pedido P028).",
-   "piezas": [
-    "S036"
-   ]
-  },
-  {
-   "id": "I074",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el ventilador no enfría el aire y aun así te refresca?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 70.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-16",
-   "creada_por": "director/tendencias (t007)",
-   "nota": "t007: verano en Argentina (ola de calor dic–ene). Evaporación y convección; verificar con fuente técnica (p. ej. Departamento de Energía de EE. UU. o universidad). Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I075",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué los mosquitos le pican más a algunas personas?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 5,
-    "serie": 8
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-16",
-   "creada_por": "director/tendencias (t007)",
-   "nota": "t007: verano. Estudios de olor de la piel y CO2 (p. ej. Rockefeller University 2022); separar lo probado de los mitos (sangre dulce, grupo sanguíneo). Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I076",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué explota el pochoclo?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 68.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-16",
-   "creada_por": "director/tendencias (t007)",
-   "nota": "t007: objetos/cocina cotidiana (r013). Vapor dentro del grano y temperatura de estallido; verificar con fuente científica. Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I077",
-   "categoria": "C",
-   "titulo_provisional": "¿Es cierto que usamos solo el 10 % del cerebro?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 5,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 4,
-    "serie": 8
-   },
-   "puntaje_total": 70.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-16",
-   "creada_por": "director/tendencias (t007)",
-   "nota": "t007: formato '¿Es cierto que…?' (mito). Los Shorts de cuerpo/cerebro rinden más que los de economía (datos propios t006/t007). Ningún dato verificado todavía. | 17/12: S042 (verificado: MIT McGovern 2024, Scientific American).",
-   "piezas": [
-    "S042"
-   ]
-  },
-  {
-   "id": "I078",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué se te duerme la pierna (y qué son las 'hormigas')?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 70.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-16",
-   "creada_por": "director/tendencias (t007)",
-   "nota": "t007: cuerpo cotidiano. Parestesia por presión sobre el nervio; verificar con MedlinePlus/NHS. Ningún dato verificado todavía.",
-   "piezas": [
-    "S045"
-   ]
-  },
-  {
-   "id": "I079",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué te duele la cabeza al tomar algo muy frío? (el 'brain freeze')",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 71.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-18",
-   "creada_por": "director/tendencias (t008)",
-   "nota": "t008: cuerpo cotidiano y verano. Verificar mecanismo con fuente médica. Ningún dato verificado todavía. | 19/12: guion S047 verificado (pedido P034, 25/12).",
-   "piezas": [
-    "S047"
-   ]
-  },
-  {
-   "id": "I080",
-   "categoria": "H",
-   "titulo_provisional": "¿Por qué en Argentina se brinda con sidra en las fiestas?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 7,
-    "original": 7,
-    "narrativa": 6,
-    "facilidad": 7,
-    "competencia": 7,
-    "serie": 7
-   },
-   "puntaje_total": 69.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-18",
-   "creada_por": "director/tendencias (t008)",
-   "nota": "t008: estacional 24-31/12. Historia por verificar con fuentes. Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I081",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué los fuegos artificiales tienen colores? (sales metálicas)",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 72.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-18",
-   "creada_por": "director/tendencias (t008)",
-   "nota": "t008: estacional 24/12-01/01. Química de cada color por verificar con fuente científica. Ningún dato verificado todavía. | 19/12: guion S046 verificado (pedido P034, 25/12).",
-   "piezas": [
-    "S046"
-   ]
-  },
-  {
-   "id": "I082",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué se te pone la piel de gallina?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 74.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-19",
-   "creada_por": "director (ciclo Producción 19/12)",
-   "nota": "Cuerpo cotidiano (formato '¿Por qué…?', r013). Mecanismo (músculo erector del pelo, reflejo heredado) por verificar con fuente médica. Ningún dato verificado todavía.",
-   "piezas": [
-    "S048"
-   ]
-  },
-  {
-   "id": "I083",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el agua del mar es salada y la de los ríos no?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 7,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 71.0,
-   "estado": "en_produccion",
-   "formato": "corto",
-   "creada": "2026-12-19",
-   "creada_por": "director (ciclo Producción 19/12)",
-   "nota": "Verano/costa. Origen de las sales (erosión de rocas, ríos, respiraderos) por verificar con fuente científica (p. ej. NOAA, USGS). Ningún dato verificado todavía.",
-   "piezas": [
-    "S049"
-   ]
-  },
-  {
-   "id": "I084",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué el auto se calienta tanto al sol aunque afuera no haga tanto calor?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 6,
-    "facilidad": 7,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 70.0,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-19",
-   "creada_por": "director (ciclo Producción 19/12)",
-   "nota": "Autos y verano (r013). Efecto invernadero dentro del habitáculo y cifras de temperatura por verificar con estudio o fuente técnica. Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I085",
-   "categoria": "A",
-   "titulo_provisional": "¿Por qué transpiramos y por qué el sudor huele recién después?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 8,
-    "interes": 8,
-    "original": 6,
-    "narrativa": 7,
-    "facilidad": 8,
-    "competencia": 6,
-    "serie": 8
-   },
-   "puntaje_total": 73.5,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-20",
-   "creada_por": "director (ciclo Producción 20/12, t009)",
-   "nota": "t009: verano y cuerpo cotidiano (r013). Glándulas ecrinas/apocrinas y bacterias de la piel por verificar con fuente médica. Ningún dato verificado todavía.",
-   "piezas": []
-  },
-  {
-   "id": "I086",
-   "categoria": "D",
-   "titulo_provisional": "¿Por qué la arena y el asfalto queman los pies y el agua no?",
-   "serie": "datos",
-   "puntajes": {
-    "viral": 7,
-    "interes": 8,
-    "original": 7,
-    "narrativa": 6,
-    "facilidad": 7,
-    "competencia": 7,
-    "serie": 8
-   },
-   "puntaje_total": 71.5,
-   "estado": "banco",
-   "formato": "corto",
-   "creada": "2026-12-20",
-   "creada_por": "director (ciclo Producción 20/12, t009)",
-   "nota": "t009: verano/playa. Calor específico y conductividad; cifras por verificar con fuente científica. Ningún dato verificado todavía.",
-   "piezas": []
-  }
- ],
- "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",
- "nota_datos_05_12": "Orden de Felipe 05/12: se pueden sumar más datos argentinos (truco, etc.), pero también datos de otros temas, no solo de Argentina. Serie 'datos' (cortos de curiosidades) mezcla H con A-G; H sigue en aprox. 1 de cada 5 piezas."
+  "pesos": {
+    "viral": 0.2,
+    "interes": 0.2,
+    "original": 0.15,
+    "narrativa": 0.15,
+    "facilidad": 0.1,
+    "competencia": 0.1,
+    "serie": 0.1
+  },
+  "escala": "1-10 por criterio; 'competencia' 10 = poca competencia; total sobre 100",
+  "ideas": [
+    {
+      "id": "I011",
+      "categoria": "B",
+      "titulo_provisional": "¿Y si todos fuéramos millonarios mañana? La inflación explicada con un experimento mental",
+      "serie": "hipoteticos-dinero",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 82.5,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+      "piezas": [
+        "L001",
+        "S001",
+        "S002",
+        "S003"
+      ]
+    },
+    {
+      "id": "I021",
+      "categoria": "E",
+      "titulo_provisional": "¿Y si los aztecas hubieran derrotado a Cortés?",
+      "serie": "historia-alternativa",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 8,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 7,
+        "serie": 9
+      },
+      "puntaje_total": 81.5,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 06/12: elegida para L004 (miércoles 09/12, tema flat); datos verificados en media/L004.",
+      "piezas": [
+        "L004",
+        "S015"
+      ]
+    },
+    {
+      "id": "I030",
+      "categoria": "C",
+      "titulo_provisional": "¿Y si no pudieras sentir miedo? La mujer que no lo siente (paciente S.M.)",
+      "serie": "cerebro",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 79.5,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Largo L002 (vie 04/12) y Short S004 (jue 03/12) verificados.",
+      "pruebas_short": [
+        "S004"
+      ],
+      "piezas": [
+        "L002",
+        "S004",
+        "S008"
+      ]
+    },
+    {
+      "id": "I003",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si pudieras vivir 500 años? Lo que le pasaría a tu dinero, tu cerebro y la sociedad",
+      "serie": "hipoteticos-vos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 79.0,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+      "piezas": [
+        "L005"
+      ]
+    },
+    {
+      "id": "I008",
+      "categoria": "C",
+      "titulo_provisional": "¿Y si pudieras leer las mentes durante un día?",
+      "serie": "hipoteticos-vos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 79.0,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+      "piezas": [
+        "L006"
+      ]
+    },
+    {
+      "id": "I005",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si dejaras de dormir? Día por día",
+      "serie": "hipoteticos-vos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 9,
+        "original": 5,
+        "narrativa": 9,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 78.0,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 03/12: elegida para L003 (lunes 07/12) y S007; datos verificados en media/L003. | 06/12: S012, tráiler de L003 (delfines y fragatas).",
+      "piezas": [
+        "S011",
+        "S012"
+      ]
+    },
+    {
+      "id": "I019",
+      "categoria": "E",
+      "titulo_provisional": "¿Y si Roma nunca hubiera caído?",
+      "serie": "historia-alternativa",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 7,
+        "serie": 9
+      },
+      "puntaje_total": 78.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I026",
+      "categoria": "G",
+      "titulo_provisional": "¿Y si Nokia hubiera dicho que sí al touch? La decisión que mató a un gigante",
+      "serie": "decisiones-que-cambiaron",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 9
+      },
+      "puntaje_total": 76.5,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+      "pieza": "L008"
+    },
+    {
+      "id": "I001",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si la Tierra dejara de girar por un segundo?",
+      "serie": "hipoteticos-tierra",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 9
+      },
+      "puntaje_total": 76.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I012",
+      "categoria": "B",
+      "titulo_provisional": "¿Qué pasaría si dejaras de usar dinero un año?",
+      "serie": "hipoteticos-dinero",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 76.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I006",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué tu cerebro odia perder más de lo que ama ganar? (aversión a la pérdida)",
+      "serie": "sesgos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 9
+      },
+      "puntaje_total": 75.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I009",
+      "categoria": "C",
+      "titulo_provisional": "Por qué recordás mal cosas que estás seguro de recordar bien (memorias falsas)",
+      "serie": "cerebro",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 75.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I014",
+      "categoria": "B",
+      "titulo_provisional": "¿Por qué un país no imprime dinero para pagar sus deudas?",
+      "serie": "economia-explicada",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 75.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I017",
+      "categoria": "D",
+      "titulo_provisional": "¿Y si la IA hiciera todos los trabajos? Lo que dicen los economistas",
+      "serie": "futuro",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 75.0,
+      "estado": "en_produccion",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion. | 09/12: L007 (16/12 18:00), pedido P020; nicho D sin largos hasta ahora."
+    },
+    {
+      "id": "I007",
+      "categoria": "C",
+      "titulo_provisional": "El experimento que demostró que obedecerías una orden terrible (Milgram, contado bien)",
+      "serie": "experimentos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 74.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I020",
+      "categoria": "E",
+      "titulo_provisional": "El hombre que sobrevivió a las dos bombas atómicas",
+      "serie": "historias-reales",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 74.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Probada en Short S005 (verificado); si rinde, pasa a largo. | 05/12: S010 (Short independiente, verificado: Wikipedia, Guinness, Japan Times). Si se hace el largo, el Short funciona como adelanto.",
+      "pruebas_short": [
+        "S005"
+      ],
+      "piezas": [
+        "S010"
+      ]
+    },
+    {
+      "id": "I002",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si todos los humanos desaparecieran mañana? Qué pasa en 1 día, 1 año y 1000 años",
+      "serie": "hipoteticos-tierra",
+      "puntajes": {
+        "viral": 9,
+        "interes": 9,
+        "original": 4,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 73.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I015",
+      "categoria": "D",
+      "titulo_provisional": "¿Y si un asteroide como el de los dinosaurios cayera hoy?",
+      "serie": "hipoteticos-espacio",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 73.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I004",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si no existiera la Luna?",
+      "serie": "hipoteticos-tierra",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 9
+      },
+      "puntaje_total": 72.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I013",
+      "categoria": "B",
+      "titulo_provisional": "Cómo funciona realmente el interés compuesto (y por qué Einstein probablemente nunca dijo esa frase)",
+      "serie": "dinero-mitos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 72.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I029",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si los océanos se secaran?",
+      "serie": "hipoteticos-tierra",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 72.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I010",
+      "categoria": "C",
+      "titulo_provisional": "Los 5 sesgos que te hacen tomar malas decisiones de dinero",
+      "serie": "sesgos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 9
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I023",
+      "categoria": "F",
+      "titulo_provisional": "¿Y si vivieras en una simulación? Cómo podríamos saberlo",
+      "serie": "paradojas",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I027",
+      "categoria": "G",
+      "titulo_provisional": "¿Por qué McDonald's es en realidad una empresa inmobiliaria?",
+      "serie": "negocios-ocultos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I028",
+      "categoria": "G",
+      "titulo_provisional": "Blockbuster pudo comprar Netflix: la reunión que cambió todo",
+      "serie": "decisiones-que-cambiaron",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 4,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 4,
+        "serie": 9
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I024",
+      "categoria": "F",
+      "titulo_provisional": "El barco de Teseo: ¿seguís siendo vos después de 7 años?",
+      "serie": "paradojas",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 71.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I025",
+      "categoria": "F",
+      "titulo_provisional": "El dilema del tranvía, pero cada vez más difícil",
+      "serie": "dilemas",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 7
+      },
+      "puntaje_total": 71.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I016",
+      "categoria": "D",
+      "titulo_provisional": "¿Y si cayeras en un agujero negro? Segundo a segundo",
+      "serie": "hipoteticos-espacio",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 4,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 3,
+        "serie": 8
+      },
+      "puntaje_total": 70.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I018",
+      "categoria": "D",
+      "titulo_provisional": "¿Qué pasaría si el Sol se apagara? Los 8 minutos y después",
+      "serie": "hipoteticos-espacio",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 4,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 70.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I022",
+      "categoria": "E",
+      "titulo_provisional": "La ciudad que desapareció en una noche: el misterio de Roanoke",
+      "serie": "misterios",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 5,
+        "narrativa": 9,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 69.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-02",
+      "creada_por": "investigador-temas",
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+    },
+    {
+      "id": "I031",
+      "categoria": "H",
+      "titulo_provisional": "¿Por qué el asado argentino es mucho más que comida? Historia y ciencia de la parrilla",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 78.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I032",
+      "categoria": "H",
+      "titulo_provisional": "¿Cómo cambió la economía argentina desde 1900? Qué se sabe, con datos y fuentes",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 8,
+        "narrativa": 9,
+        "facilidad": 6,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 81.5,
+      "estado": "banco",
+      "formato": "explicativo",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I033",
+      "categoria": "H",
+      "titulo_provisional": "¿Cómo nació el dulce de leche? Las historias que se cuentan y lo que sí se sabe",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 77.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I034",
+      "categoria": "H",
+      "titulo_provisional": "¿Por qué en Argentina los precios cambian tan rápido? La inflación explicada con ejemplos reales",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 9,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 6,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 79.5,
+      "estado": "banco",
+      "formato": "explicativo",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I035",
+      "categoria": "H",
+      "titulo_provisional": "El mate: de bebida guaraní a símbolo del país, ¿cuánto se toma de verdad?",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 75.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion.",
+      "piezas": [
+        "S009"
+      ]
+    },
+    {
+      "id": "I036",
+      "categoria": "H",
+      "titulo_provisional": "Los récords de Argentina que casi nadie conoce (geografía, ciencia y deporte)",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 75.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I037",
+      "categoria": "A",
+      "titulo_provisional": "¿Cómo funciona de verdad el dinero? El video explicativo completo, de la moneda al banco central",
+      "serie": "explicativos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 6,
+        "competencia": 6,
+        "serie": 9
+      },
+      "puntaje_total": 77.5,
+      "estado": "banco",
+      "formato": "explicativo",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I038",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué estudiar así no funciona? La ciencia del aprendizaje explicada a fondo",
+      "serie": "explicativos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 9,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 6,
+        "competencia": 6,
+        "serie": 9
+      },
+      "puntaje_total": 77.5,
+      "estado": "banco",
+      "formato": "explicativo",
+      "creada": "2026-12-04",
+      "creada_por": "jarvis (orden de Felipe 04/12)",
+      "nota": "Tema sugerido; ningún dato está verificado todavía: el Verificador busca cada cifra con fuente en la etapa de guion."
+    },
+    {
+      "id": "I039",
+      "categoria": "H",
+      "titulo_provisional": "¿Por qué en Navidad comemos vitel toné con 30 grados? El origen de la mesa fría argentina",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 77.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-04",
+      "creada_por": "tendencias (t001)",
+      "nota": "Oportuno: publicar 18-23/12 (búsquedas de 'vitel toné receta' crecieron 4.400 % el 31/12/2025 según El Cronista/Google Trends). Origen piemontés por verificar. | 14/12: S035 (19/12 19:30). Verificado: Wikipedia, El Cronista, El Observador; sin Artusi ni la cifra de búsquedas (no verificables con 2 fuentes).",
+      "piezas": [
+        "S035"
+      ]
+    },
+    {
+      "id": "I040",
+      "categoria": "H",
+      "titulo_provisional": "¿De dónde salió el aguinaldo? La historia del sueldo extra de diciembre",
+      "serie": "datos-argentinos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 75.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-04",
+      "creada_por": "tendencias (t001)",
+      "nota": "Oportuno en diciembre (segunda cuota del SAC). Fechas y normas por verificar en fuentes oficiales.",
+      "piezas": [
+        "S016"
+      ]
+    },
+    {
+      "id": "I041",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si dejaras el celular un mes? Lo que dicen los estudios (con un giro)",
+      "serie": "hipoteticos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 76.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-04",
+      "creada_por": "tendencias (t001)",
+      "nota": "Formato hipotético 'día por día' como L003; datos por verificar (estudios controlados, no encuestas)."
+    },
+    {
+      "id": "I042",
+      "categoria": "H",
+      "titulo_provisional": "El truco: el juego de cartas donde mentir es parte de las reglas",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 79.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Origen (naipes españoles, juegos de envite), señas, por qué se miente. Datos por verificar con fuentes históricas; no inventar fechas de origen. Todo dato se verifica antes de producir. | 15/12: S037 (pedido P028).",
+      "piezas": [
+        "S037"
+      ]
+    },
+    {
+      "id": "I043",
+      "categoria": "H",
+      "titulo_provisional": "La birome: el invento que se perfeccionó en Buenos Aires",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 7
+      },
+      "puntaje_total": 76.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "László Bíró y la patente argentina; verificar fechas y patente con fuentes primarias. Todo dato se verifica antes de producir.",
+      "piezas": [
+        "S029"
+      ]
+    },
+    {
+      "id": "I044",
+      "categoria": "H",
+      "titulo_provisional": "Las huellas digitales como prueba: el método que salió de La Plata (Vucetich)",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 78.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Juan Vucetich, dactiloscopia, caso Rojas; verificar fechas y detalles con fuentes reconocidas. Todo dato se verifica antes de producir.",
+      "piezas": [
+        "S022"
+      ]
+    },
+    {
+      "id": "I045",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el cielo es azul pero el atardecer es rojo? Explicado en 60 segundos",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 7,
+        "facilidad": 9,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 72.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Dispersión de Rayleigh; serie 'datos del mundo'. Fuente: divulgación de NASA u otra institución científica. Todo dato se verifica antes de producir. | 09/12: S018 (11/12 12:30), pedido P019."
+    },
+    {
+      "id": "I046",
+      "categoria": "A",
+      "titulo_provisional": "El pulpo tiene tres corazones y sangre azul: ¿para qué le sirven?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 77.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Serie 'datos del mundo'; verificar con fuentes de biología marina. Todo dato se verifica antes de producir. | 07/12: S014 (miércoles 09/12 12:30), verificado con Smithsonian, Live Science, Scientific American e IPM.",
+      "piezas": [
+        "S014"
+      ]
+    },
+    {
+      "id": "I047",
+      "categoria": "E",
+      "titulo_provisional": "¿Por qué el teclado no está en orden alfabético? La historia del QWERTY",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 75.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Máquina de escribir de Sholes; hay mitos (que se diseñó para 'escribir lento'): separar lo comprobado de lo que se cuenta. Todo dato se verifica antes de producir. | 06/12: S013 (martes 08/12 12:30), verificado con Smithsonian, OUP y UW-Madison.",
+      "piezas": [
+        "S013"
+      ]
+    },
+    {
+      "id": "I048",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué los flamencos son rosados? No nacen así",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 9,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 72.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Pigmentos de la dieta (carotenoides); serie 'datos del mundo'; verificar con fuentes de zoología. Todo dato se verifica antes de producir.",
+      "piezas": [
+        "S020"
+      ]
+    },
+    {
+      "id": "I049",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué los aviones vuelan tan alto? Lo que pasa a 10.000 metros",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 72.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Altitud de crucero, aire menos denso, consumo; verificar cifras con fuentes aeronáuticas. Todo dato se verifica antes de producir.",
+      "piezas": [
+        "S023"
+      ]
+    },
+    {
+      "id": "I050",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 9,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 73.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-05",
+      "creada_por": "director (correo de Felipe 05/12)",
+      "nota": "Hipótesis científicas (termorregulación, empatía); dejar claro qué no está resuelto. Verificar estudios. Todo dato se verifica antes de producir.",
+      "piezas": [
+        "S017"
+      ]
+    },
+    {
+      "id": "I051",
+      "categoria": "H",
+      "titulo_provisional": "El día más caluroso en la historia de Buenos Aires (y qué le hace ese calor al cuerpo)",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 7
+      },
+      "puntaje_total": 75.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-06",
+      "creada_por": "tendencias (t002)",
+      "nota": "t002: oportuno 15-31/12. El récord (40,5 °C, 18/12/1995 según Meteored citando al SMN) debe verificarse en el SMN antes de producir. | 17/12: S043. CORRECCIÓN: el récord es 43,3 °C del 29/01/1957 (Meteored con datos del SMN; Billiken 2025), no 40,5 °C del 18/12/1995 (ese es un 2.º puesto compartido según Billiken).",
+      "piezas": [
+        "S043"
+      ]
+    },
+    {
+      "id": "I052",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué gastamos de más en diciembre? La psicología de las compras de fin de año",
+      "serie": "explicativos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-06",
+      "creada_por": "tendencias (t002)",
+      "nota": "t002: oportuno hasta el 24/12. Cifras de TikTok (iProfesional 03/12/2026) son datos de la propia empresa: aclararlo en pantalla. Estudios de comportamiento por verificar."
+    },
+    {
+      "id": "I053",
+      "categoria": "A",
+      "titulo_provisional": "¿Y si Navidad cayera en invierno en el sur? Por qué comemos comida fría con 30 grados",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 7
+      },
+      "puntaje_total": 71.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-06",
+      "creada_por": "tendencias (t002)",
+      "nota": "t002: se complementa con I039 (vitel toné); no producir las dos la misma semana. Datos por verificar."
+    },
+    {
+      "id": "I054",
+      "categoria": "D",
+      "titulo_provisional": "Gemínidas: la lluvia de estrellas que viene de una roca, no de un cometa",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 77.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-08",
+      "creada_por": "tendencias (t003)",
+      "nota": "t003: publicar 12 o 13/12 (pico la noche del 13 al 14/12, Luna creciente fina). Verificar con NASA/AMS antes: asteroide 3200 Faetón, tasa por hora.",
+      "piezas": [
+        "S021"
+      ]
+    },
+    {
+      "id": "I055",
+      "categoria": "A",
+      "titulo_provisional": "El día en que Ushuaia casi no tiene noche: el solsticio del 21 de diciembre",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 77.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-08",
+      "creada_por": "tendencias (t003)",
+      "nota": "t003: publicar 19-21/12. Solsticio 21/12/2026 20:50 UTC; 17 h 20 min de luz en Ushuaia (Star Walk): verificar con fuente oficial (SHN/Observatorio) antes.",
+      "pieza": "S024"
+    },
+    {
+      "id": "I056",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué en diciembre hace calor aquí y frío en el norte? (no es la distancia al Sol)",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 9,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 71.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-08",
+      "creada_por": "tendencias (t003)",
+      "nota": "t003: estacional; sirve para todo el público hispano. Verificar con NASA (inclinación del eje; perihelio en enero). No producir la misma semana que I053.",
+      "piezas": [
+        "S030"
+      ]
+    },
+    {
+      "id": "I057",
+      "categoria": "D",
+      "titulo_provisional": "¿Y si la Luna estuviera siempre en el perigeo? Mareas, eclipses y noches más brillantes",
+      "serie": "hipoteticos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 6,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 74.5,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-08",
+      "creada_por": "tendencias (t003)",
+      "nota": "t003: gancho con la superluna del 23/12. Verificar con NASA las mareas de perigeo y el tamaño aparente (~14 %)."
+    },
+    {
+      "id": "I058",
+      "categoria": "D",
+      "titulo_provisional": "¿Qué es El Niño y por qué este verano te importa?",
+      "serie": "datos",
+      "puntajes": null,
+      "puntaje_total": 77.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-10",
+      "creada_por": "tendencias",
+      "nota": "t004: 4.º más buscado en Google Argentina 2026 (Rosario3, 09/12); SMN 27/11 y NOAA >79 % de evento fuerte hasta ene-mar 2027. Fecha ideal 14–18/12, sin chocar con I056. Verificar en fuente oficial (SMN, NOAA CPC, OMM) antes de producir.",
+      "piezas": [
+        "S026"
+      ]
+    },
+    {
+      "id": "I059",
+      "categoria": "A",
+      "titulo_provisional": "La centolla antes era un cangrejo ermitaño",
+      "serie": "datos",
+      "puntajes": null,
+      "puntaje_total": 76.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-10",
+      "creada_por": "tendencias",
+      "nota": "t004: carcinización (Cunningham et al. 1992, Nature); centolla, 3.ª receta más buscada de 2026. Fecha ideal 22–24/12. Gancho con la transformación, no con el nombre del animal. Verificar en fuente oficial (paper, Lithodidae, CADIC/CONICET) antes de producir.",
+      "piezas": null,
+      "pieza": "S025"
+    },
+    {
+      "id": "I060",
+      "categoria": "E",
+      "titulo_provisional": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
+      "serie": "datos",
+      "puntajes": null,
+      "puntaje_total": 75.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-10",
+      "creada_por": "tendencias",
+      "nota": "t004: medialunas de manteca, receta n.º 1 de Google Argentina 2026; Smithsonian: kipferl ya en 1227, August Zang en París en 1838. Sin fecha fija. Verificar en fuentes históricas o académicas antes de producir.",
+      "piezas": [
+        "S027"
+      ]
+    },
+    {
+      "id": "I061",
+      "categoria": "D",
+      "titulo_provisional": "La lluvia de estrellas de Navidad que desde Argentina nunca vas a ver",
+      "serie": "datos",
+      "puntajes": null,
+      "puntaje_total": 68.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-10",
+      "creada_por": "tendencias",
+      "nota": "t004: Úrsidas, pico 22/12, cometa 8P/Tuttle; al sur de ~14° S el radiante no sale. Reserva para 21–22/12, sin chocar con I055. Verificar en fuente oficial (IMO, NASA) antes de producir. | 15/12: S038 (pedido P028).",
+      "piezas": null
+    },
+    {
+      "id": "I062",
+      "categoria": "G",
+      "titulo_provisional": "¿Y si El Niño no terminara nunca?",
+      "serie": null,
+      "puntajes": null,
+      "puntaje_total": 73.0,
+      "estado": "banco",
+      "formato": "largo",
+      "creada": "2026-12-10",
+      "creada_por": "tendencias",
+      "nota": "t004: El Niño fuerte en curso (pico dic–ene según la OMM, vía Perfil 03/12). Producible dic 2026–mar 2027; controlar que no repita nicho con largos vecinos. Verificar en fuente oficial (NOAA, OMM, SMN, papers) antes de producir.",
+      "piezas": null
+    },
+    {
+      "id": "I063",
+      "categoria": "H",
+      "titulo_provisional": "El pan dulce argentino viene del panettone de Milán: cómo llegó a la mesa de Navidad",
+      "serie": "datos",
+      "puntajes": null,
+      "puntaje_total": 72.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-12",
+      "creada_por": "tendencias",
+      "nota": "t005: estacional (18–23/12), complementa I039 (vitel toné) sin repetir la misma semana. Tema sugerido: ningún dato verificado todavía (origen del panettone, llegada con la inmigración italiana); verificar con fuentes históricas antes de producir.",
+      "piezas": [
+        "S044"
+      ]
+    },
+    {
+      "id": "I064",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué no podés hacerte cosquillas a vos mismo? (y las ratas sí se 'ríen')",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 76.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-13",
+      "creada_por": "director (datos propios t005: ganchos de cuerpo rinden más)",
+      "nota": "Verificado 13/12: Blakemore et al. 1998/1999, Ishiyama y Brecht 2016.",
+      "piezas": [
+        "S028"
+      ]
+    },
+    {
+      "id": "I065",
+      "categoria": "E",
+      "titulo_provisional": "Tsutomu Yamaguchi: sobrevivió a Hiroshima y a Nagasaki",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 9,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 9,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 7
+      },
+      "puntaje_total": 75.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-13",
+      "creada_por": "director (datos propios t005: ganchos de persona rinden más)",
+      "nota": "Verificado 13/12: Guinness, History.com, Japan Times, RTÉ, Hiroshima Peace Media. Tono respetuoso.",
+      "piezas": [
+        "S031"
+      ]
+    },
+    {
+      "id": "I066",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué la cebolla te hace llorar? La química del gas",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 9,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 72.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "Formato ¿Por qué…? cotidiano (r013/t006). Verificado 14/12: RSC Education, Scientific American (Ig Nobel 2013), Nature 2002.",
+      "piezas": [
+        "S032"
+      ]
+    },
+    {
+      "id": "I067",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué casi todo cuesta 2,99 y no 3? El efecto del primer número",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 72.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "Tema neon (cifras/dinero) con ángulo de psicología, no de inflación (economía rinde poco en nuestros Shorts). Verificado 14/12: Thomas y Morwitz 2005, Anderson y Simester 2003.",
+      "piezas": [
+        "S033"
+      ]
+    },
+    {
+      "id": "I068",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 8,
+        "facilidad": 9,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 74.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "Cuerpo/persona rinde mejor en nuestros datos (t005). Verificado 14/12: Newcastle University 2013, Nature News, Scientific American.",
+      "piezas": [
+        "S034"
+      ]
+    },
+    {
+      "id": "I069",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué bostezamos y por qué se contagia?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 70.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "t006: formato ¿Por qué…? cotidiano. Tema sugerido; ningún dato verificado todavía (hipótesis de enfriamiento cerebral vs. contagio social: separar lo probado de lo discutido). | 16/12: S040 (pedido P029).",
+      "piezas": [
+        "S040"
+      ]
+    },
+    {
+      "id": "I070",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué te da hipo? Y por qué los remedios caseros casi no tienen prueba",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 70.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "t006: ¿Es cierto que…? Tema sugerido; verificar en fuentes médicas (NHS, Mayo Clinic) antes de producir. | 15/12: S039 (pedido P028).",
+      "piezas": [
+        "S039"
+      ]
+    },
+    {
+      "id": "I071",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el cielo es celeste y el atardecer naranja?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 4,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 3,
+        "serie": 8
+      },
+      "puntaje_total": 65.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "t006: pregunta cotidiana evergreen; dispersión de Rayleigh (NASA/física). Tema noche o neon. Verificar antes de producir. | 16/12: S041 (pedido P029), con gancho de la Luna (cielo negro).",
+      "piezas": [
+        "S041"
+      ]
+    },
+    {
+      "id": "I072",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el auto se empaña por dentro y cómo sacarlo más rápido?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 67.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "t006: autos (r013). Punto de rocío y aire acondicionado; verificar con fuente técnica antes de producir.",
+      "piezas": []
+    },
+    {
+      "id": "I073",
+      "categoria": "A",
+      "titulo_provisional": "¿Es cierto que hay que esperar para meterse al agua después de comer?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 72.5,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-14",
+      "creada_por": "director/tendencias (t006)",
+      "nota": "t006: verano y vacaciones (oportuno dic–ene). Mito: verificar con Cruz Roja / fuentes médicas antes de producir. | 15/12: S036 (pedido P028).",
+      "piezas": [
+        "S036"
+      ]
+    },
+    {
+      "id": "I074",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el ventilador no enfría el aire y aun así te refresca?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 70.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-16",
+      "creada_por": "director/tendencias (t007)",
+      "nota": "t007: verano en Argentina (ola de calor dic–ene). Evaporación y convección; verificar con fuente técnica (p. ej. Departamento de Energía de EE. UU. o universidad). Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I075",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué los mosquitos le pican más a algunas personas?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-16",
+      "creada_por": "director/tendencias (t007)",
+      "nota": "t007: verano. Estudios de olor de la piel y CO2 (p. ej. Rockefeller University 2022); separar lo probado de los mitos (sangre dulce, grupo sanguíneo). Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I076",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué explota el pochoclo?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 68.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-16",
+      "creada_por": "director/tendencias (t007)",
+      "nota": "t007: objetos/cocina cotidiana (r013). Vapor dentro del grano y temperatura de estallido; verificar con fuente científica. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I077",
+      "categoria": "C",
+      "titulo_provisional": "¿Es cierto que usamos solo el 10 % del cerebro?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 4,
+        "serie": 8
+      },
+      "puntaje_total": 70.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-16",
+      "creada_por": "director/tendencias (t007)",
+      "nota": "t007: formato '¿Es cierto que…?' (mito). Los Shorts de cuerpo/cerebro rinden más que los de economía (datos propios t006/t007). Ningún dato verificado todavía. | 17/12: S042 (verificado: MIT McGovern 2024, Scientific American).",
+      "piezas": [
+        "S042"
+      ]
+    },
+    {
+      "id": "I078",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué se te duerme la pierna (y qué son las 'hormigas')?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 70.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-16",
+      "creada_por": "director/tendencias (t007)",
+      "nota": "t007: cuerpo cotidiano. Parestesia por presión sobre el nervio; verificar con MedlinePlus/NHS. Ningún dato verificado todavía.",
+      "piezas": [
+        "S045"
+      ]
+    },
+    {
+      "id": "I079",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué te duele la cabeza al tomar algo muy frío? (el 'brain freeze')",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 71.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-18",
+      "creada_por": "director/tendencias (t008)",
+      "nota": "t008: cuerpo cotidiano y verano. Verificar mecanismo con fuente médica. Ningún dato verificado todavía. | 19/12: guion S047 verificado (pedido P034, 25/12).",
+      "piezas": [
+        "S047"
+      ]
+    },
+    {
+      "id": "I080",
+      "categoria": "H",
+      "titulo_provisional": "¿Por qué en Argentina se brinda con sidra en las fiestas?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 7,
+        "narrativa": 6,
+        "facilidad": 7,
+        "competencia": 7,
+        "serie": 7
+      },
+      "puntaje_total": 69.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-18",
+      "creada_por": "director/tendencias (t008)",
+      "nota": "t008: estacional 24-31/12. Historia por verificar con fuentes. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I081",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué los fuegos artificiales tienen colores? (sales metálicas)",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 72.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-18",
+      "creada_por": "director/tendencias (t008)",
+      "nota": "t008: estacional 24/12-01/01. Química de cada color por verificar con fuente científica. Ningún dato verificado todavía. | 19/12: guion S046 verificado (pedido P034, 25/12).",
+      "piezas": [
+        "S046"
+      ]
+    },
+    {
+      "id": "I082",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué se te pone la piel de gallina?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 74.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-19",
+      "creada_por": "director (ciclo Producción 19/12)",
+      "nota": "Cuerpo cotidiano (formato '¿Por qué…?', r013). Mecanismo (músculo erector del pelo, reflejo heredado) por verificar con fuente médica. Ningún dato verificado todavía.",
+      "piezas": [
+        "S048"
+      ]
+    },
+    {
+      "id": "I083",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el agua del mar es salada y la de los ríos no?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 71.0,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-19",
+      "creada_por": "director (ciclo Producción 19/12)",
+      "nota": "Verano/costa. Origen de las sales (erosión de rocas, ríos, respiraderos) por verificar con fuente científica (p. ej. NOAA, USGS). Ningún dato verificado todavía.",
+      "piezas": [
+        "S049"
+      ]
+    },
+    {
+      "id": "I084",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué el auto se calienta tanto al sol aunque afuera no haga tanto calor?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 6,
+        "facilidad": 7,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 70.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-19",
+      "creada_por": "director (ciclo Producción 19/12)",
+      "nota": "Autos y verano (r013). Efecto invernadero dentro del habitáculo y cifras de temperatura por verificar con estudio o fuente técnica. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I085",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué transpiramos y por qué el sudor huele recién después?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 6,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 6,
+        "serie": 8
+      },
+      "puntaje_total": 73.5,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-20",
+      "creada_por": "director (ciclo Producción 20/12, t009)",
+      "nota": "t009: verano y cuerpo cotidiano (r013). Glándulas ecrinas/apocrinas y bacterias de la piel por verificar con fuente médica. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I086",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué la arena y el asfalto queman los pies y el agua no?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 6,
+        "facilidad": 7,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 71.5,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-20",
+      "creada_por": "director (ciclo Producción 20/12, t009)",
+      "nota": "t009: verano/playa. Calor específico y conductividad; cifras por verificar con fuente científica. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I087",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué te despertás justo un minuto antes de que suene la alarma?",
+      "serie": "viral",
+      "puntajes": {
+        "curiosidad": 5,
+        "atencion": 5,
+        "interes_general": 5,
+        "comentarios_compartidos": 5,
+        "historia": 3
+      },
+      "puntaje_total": 23,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-21",
+      "creada_por": "sistema viral (viral.py, orden 21/12)",
+      "prioridad": "viral",
+      "nota": "Elegida automáticamente entre 10 (2026-12-21_descubrimiento.json). Tema: cuerpo/sueño. Datos SIN verificar: el Verificador los busca antes del guion.",
+      "piezas": []
+    }
+  ],
+  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",
+  "nota_datos_05_12": "Orden de Felipe 05/12: se pueden sumar más datos argentinos (truco, etc.), pero también datos de otros temas, no solo de Argentina. Serie 'datos' (cortos de curiosidades) mezcla H con A-G; H sigue en aprox. 1 de cada 5 piezas."
 }

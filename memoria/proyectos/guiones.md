@@ -12,6 +12,9 @@ M0058 · regla · guiones · Marcar 1-2 *palabras clave* por escena en la narrac
 M0116 · regla · guiones · Guiones dinámicos y divertidos (r016)
    Todo guion nuevo: voz de amigo curioso que no puede creer lo que cuenta; >=5 de 7 herramientas (segunda persona, comparación visual, escalada, humor ligero, reacción, giro, remate); curva gancho-pregunta-comparación-giro-remate; meta.guion_vivo y guion_check.py -> GUION OK antes de subir el pedido; 7.ª pregunta de control de calidad: ¿dan ganas de verlo y compartirlo? Humor en el tono, nunca en los datos.
    fuente: correo 16/12 22:11 · registrada 2026-12-16T22:34
+M0157 · regla · guiones · Sistema viral autónomo de 6 fases (r020)
+   Jarvis investiga, elige (puntaje automático entre 10 preguntas), guioniza ~30 s (enganche+sencillo+pregunta final), investiga y USA referencias visuales, produce, controla con 7 preguntas y aprende (aprendizaje.py: sistema_viral, pregunta_tipo). Felipe no elige nada. meta.viral + viral.py check -> VIRAL OK antes de subir el pedido. Datos verificados con fuente igual (regla 1).
+   fuente: correo 21/12 01:00 · registrada 2026-12-21T08:03
 
 ## preferencia
 M0014 · preferencia · guiones · Shorts = serie de datos curiosos

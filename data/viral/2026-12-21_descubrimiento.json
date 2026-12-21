@@ -1,0 +1,221 @@
+{
+ "fecha": "2026-12-21",
+ "ejecucion": "primera corrida del sistema viral (viral.py), ciclo Correo 21/12",
+ "investigacion": {
+  "analisis_propio": "data/aprendizaje/2026-12-20.md (53 publicaciones, 35 Shorts): categoría E rinde -45 % en YouTube (n 6 vs 18, conclusión); ganchos con pregunta +24 % de % visto (pista, n=3); gancho 'cifra' -20 % (pista); Shorts <30 s peor (n=1). Banco: 86 ideas, A/D/C son las categorías de cuerpo, ciencia y psicología que ya funcionan. Se evitaron temas ya en producción o producidos (S048 piel de gallina, S049 mar salado, bostezo, hipo, cebolla, cielo celeste).",
+  "fuentes": [
+   "research/t009_2026-12-20.md (tendencias de hace 1 día: vista media de Shorts ~16 s, gancho en 1-3 s, temas de verano vigentes; fuentes Metricool, mean.ceo, CapCut, Perfil/SMN citadas allí)",
+   "data/aprendizaje/2026-12-20.md",
+   "data/stats/2026-12-20.json"
+  ],
+  "limitacion": "Las tendencias salen de t009 (20/12, dentro de la ventana de 2-5 días); no hubo búsqueda nueva en esta corrida. Las preguntas son TEMAS candidatos: ningún dato está verificado todavía (lo hace el Verificador en la fase 2)."
+ },
+ "criterios": [
+  "curiosidad",
+  "atencion",
+  "interes_general",
+  "comentarios_compartidos",
+  "historia"
+ ],
+ "candidatas": [
+  {
+   "pregunta": "¿Por qué te despertás justo un minuto antes de que suene la alarma?",
+   "tema": "cuerpo/sueño",
+   "tipo": "situacion",
+   "categoria": "A",
+   "por_que": "Situación cotidiana universal; nuestras mejores piezas son preguntas del cuerpo (A) y los ganchos con pregunta rinden más % visto (aprendizaje 20/12, pista n=3).",
+   "puntajes": {
+    "curiosidad": 5,
+    "atencion": 5,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 23
+  },
+  {
+   "pregunta": "¿Por qué el último bocado de comida de las fiestas siempre te parece el mejor?",
+   "tema": "psicología/fiestas",
+   "tipo": "situacion",
+   "categoria": "C",
+   "por_que": "Tema de temporada (24 y 31/12) y pregunta que cada uno responde distinto: genera comentarios.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 4,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 21
+  },
+  {
+   "pregunta": "¿Por qué los chicos se levantan a las 6 en Navidad y nunca para ir a la escuela?",
+   "tema": "psicología/niños",
+   "tipo": "contradiccion",
+   "categoria": "C",
+   "por_que": "Contradicción reconocible; temporada de Navidad; muy compartible entre familias.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 5,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 22
+  },
+  {
+   "pregunta": "¿Por qué una canción pegajosa no se te sale de la cabeza?",
+   "tema": "cerebro/música",
+   "tipo": "problema",
+   "categoria": "A",
+   "por_que": "Experiencia universal (gusano de oído); categoría A, la que mejor funciona; permite pregunta final de comentarios ('¿cuál tenés vos?').",
+   "puntajes": {
+    "curiosidad": 5,
+    "atencion": 4,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 22
+  },
+  {
+   "pregunta": "¿Por qué sentís que las vacaciones pasan más rápido que el trabajo?",
+   "tema": "psicología/tiempo",
+   "tipo": "contradiccion",
+   "categoria": "C",
+   "por_que": "Arranque de las vacaciones de verano en Argentina; contradicción que todos sintieron.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 4,
+    "interes_general": 5,
+    "comentarios_compartidos": 4,
+    "historia": 4
+   },
+   "total": 21
+  },
+  {
+   "pregunta": "¿Por qué el hielo flota si casi todo lo sólido se hunde en su líquido?",
+   "tema": "física/agua",
+   "tipo": "contradiccion",
+   "categoria": "D",
+   "por_que": "Contradicción clara con respuesta sorprendente; verano (hielo, pileta); ya se resolvió con gancho de mito en D.",
+   "puntajes": {
+    "curiosidad": 5,
+    "atencion": 4,
+    "interes_general": 4,
+    "comentarios_compartidos": 3,
+    "historia": 4
+   },
+   "total": 20
+  },
+  {
+   "pregunta": "¿Por qué el pan dulce divide a la familia: con frutas o sin frutas?",
+   "tema": "Argentina/fiestas",
+   "tipo": "pregunta",
+   "categoria": "H",
+   "por_que": "H es fuerte en TikTok (pista 17/12); debate nacional que dispara comentarios; temporada.",
+   "puntajes": {
+    "curiosidad": 3,
+    "atencion": 4,
+    "interes_general": 4,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 19
+  },
+  {
+   "pregunta": "¿Por qué las olas siempre llegan en grupos y no de a una?",
+   "tema": "física/mar",
+   "tipo": "curiosidad",
+   "categoria": "D",
+   "por_que": "Verano/playa (t009); curiosidad visual que se puede animar en 2D; buen loop.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 3,
+    "interes_general": 4,
+    "comentarios_compartidos": 3,
+    "historia": 4
+   },
+   "total": 18
+  },
+  {
+   "pregunta": "¿Por qué ves una cara en las nubes, en un enchufe o en una tostada?",
+   "tema": "cerebro/percepción",
+   "tipo": "curiosidad",
+   "categoria": "A",
+   "por_que": "Se puede probar al instante en pantalla (participación); es una curiosidad compartible; categoría A.",
+   "puntajes": {
+    "curiosidad": 5,
+    "atencion": 5,
+    "interes_general": 4,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 22
+  },
+  {
+   "pregunta": "¿Por qué la tormenta de verano huele a tierra mojada antes de llover?",
+   "tema": "química/clima",
+   "tipo": "curiosidad",
+   "categoria": "D",
+   "por_que": "Verano argentino de tormentas; olor conocido por todos; respuesta con giro (ozono y petricor).",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 4,
+    "interes_general": 4,
+    "comentarios_compartidos": 3,
+    "historia": 4
+   },
+   "total": 19
+  }
+ ],
+ "seleccion": {
+  "pregunta": "¿Por qué te despertás justo un minuto antes de que suene la alarma?",
+  "total": 23,
+  "de": 25,
+  "elegida_por": "automático (mayor puntaje)",
+  "ranking": [
+   [
+    23,
+    "¿Por qué te despertás justo un minuto antes de que suene la alarma?"
+   ],
+   [
+    22,
+    "¿Por qué ves una cara en las nubes, en un enchufe o en una tostada?"
+   ],
+   [
+    22,
+    "¿Por qué una canción pegajosa no se te sale de la cabeza?"
+   ],
+   [
+    22,
+    "¿Por qué los chicos se levantan a las 6 en Navidad y nunca para ir a la escuela?"
+   ],
+   [
+    21,
+    "¿Por qué el último bocado de comida de las fiestas siempre te parece el mejor?"
+   ],
+   [
+    21,
+    "¿Por qué sentís que las vacaciones pasan más rápido que el trabajo?"
+   ],
+   [
+    20,
+    "¿Por qué el hielo flota si casi todo lo sólido se hunde en su líquido?"
+   ],
+   [
+    19,
+    "¿Por qué la tormenta de verano huele a tierra mojada antes de llover?"
+   ],
+   [
+    19,
+    "¿Por qué el pan dulce divide a la familia: con frutas o sin frutas?"
+   ],
+   [
+    18,
+    "¿Por qué las olas siempre llegan en grupos y no de a una?"
+   ]
+  ],
+  "fecha": "2026-12-21T08:03:11-03:00"
+ }
+}

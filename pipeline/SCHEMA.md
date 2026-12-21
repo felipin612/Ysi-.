@@ -168,3 +168,7 @@ Cualquier escena acepta además `stickers` (ver "Ilustraciones y stickers temát
 ```
 `demo: true` = pieza de muestra: se produce pero NUNCA se publica.
 Categorías de YouTube: 27 Educación, 28 Ciencia y tecnología, 22 Personas y blogs, 24 Entretenimiento.
+
+## Sistema viral de 6 fases (orden 21/12/2026; guía y formato completo: research/r020_sistema_viral.md)
+`meta.viral` = `{fase1:{descubrimiento,pregunta,tipo}, fase2:{enganche,sencillo,pregunta,pregunta_final}, fase3:{investigacion:[{referencia,fuente,se_toma}],uso:[{escena,recurso,herramienta}]}, fase5:{respuestas:{7 preguntas:true},ciclos,ajustes}, hipotesis_aprendizaje}`.
+Control: `python pipeline/viral.py check media/<ID>/meta.json` → `VIRAL OK` (informe `data/qc/<ID>_viral.json`). Fase 1: `viral.py descubrir` sobre `data/viral/<fecha>_descubrimiento.json` (10 candidatas, 5 criterios 1–5).
