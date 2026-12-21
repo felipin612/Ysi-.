@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-20T20:00:44-03:00",
+ "actualizado": "2026-12-21T07:53:19-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 20/12 enviado; sin cambios de producción",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-20T20:00:44-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 21/12: revisión, calendario y motor 2D fase 0",
+   "progreso": 10,
+   "ultima_actividad": "2026-12-21T07:53:19-03:00",
    "errores": [],
    "pendientes": []
   },

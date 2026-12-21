@@ -1,0 +1,55 @@
+# ¿Y SI...? · motor 2D (r019, fase 0): renderiza un storyboard de motor2d/pruebas/ con el motor propio
+# (Blender = arte 2D, Three.js = escena ortográfica, Node.js = filmación cuadro a cuadro + ffmpeg)
+# y lo sube al release "motor2d-prueba" (MP4 + 6 fotogramas + hoja). Solo manual.
+name: motor2d_prueba
+on:
+  workflow_dispatch:
+    inputs:
+      storyboard: {description: 'Storyboard de prueba', default: 'motor2d/pruebas/luna_2d.json'}
+      arte: {description: 'Regenerar el arte 2D con Blender antes de filmar', type: boolean, default: false}
+permissions: {contents: write}
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.arte }}
+        with: {python-version: '3.11'}
+      - name: Caché de Blender (bpy)
+        if: ${{ inputs.arte }}
+        uses: actions/cache@v4
+        with: {path: ~/bpy, key: bpy-4.5.0-py311-v1}
+      - name: Arte 2D con Blender
+        if: ${{ inputs.arte }}
+        run: |
+          [ -x ~/bpy/bin/python ] || python -m venv ~/bpy
+          ~/bpy/bin/python -c "import bpy" 2>/dev/null || ~/bpy/bin/pip install -q bpy==4.5.0
+          ~/bpy/bin/python motor2d/blender/arte2d.py --luna
+      - name: Dependencias del motor (three, playwright-core; usa el Chrome del runner)
+        run: cd motor2d && npm ci --no-audit --no-fund
+      - name: Filmar
+        env: {CHROME_BIN: /usr/bin/google-chrome, MOTOR2D_PAGINAS: '2'}
+        run: |
+          mkdir -p out/motor2d
+          SECONDS=0
+          node motor2d/render.mjs "${{ inputs.storyboard }}" out/motor2d/prueba.mp4
+          echo "Tiempo de filmación: ${SECONDS} s" | tee out/motor2d/tiempo.txt
+      - name: Fotogramas y hoja
+        run: |
+          cd out/motor2d
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 prueba.mp4)
+          for i in 1 2 3 4 5 6; do
+            T=$(python3 -c "print(round($D*($i-0.5)/6,2))")
+            ffmpeg -v error -y -ss $T -i prueba.mp4 -frames:v 1 fotograma_$i.jpg
+          done
+          ffmpeg -v error -y -i fotograma_1.jpg -i fotograma_2.jpg -i fotograma_3.jpg -i fotograma_4.jpg -i fotograma_5.jpg -i fotograma_6.jpg -filter_complex "[0][1][2][3][4][5]hstack=6,scale=2160:-2" hoja.jpg
+          ls -la
+      - name: Release motor2d-prueba
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release view motor2d-prueba >/dev/null 2>&1 || gh release create motor2d-prueba --title "Motor 2D · prueba" --notes "Prueba del motor 2D propio (r019). No se publica."
+          gh release upload motor2d-prueba out/motor2d/prueba.mp4 out/motor2d/fotograma_*.jpg out/motor2d/hoja.jpg out/motor2d/tiempo.txt --clobber

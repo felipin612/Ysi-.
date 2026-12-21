@@ -1,0 +1,10 @@
+{
+  "name": "ysi-motor2d",
+  "private": true,
+  "type": "module",
+  "description": "Motor 2D propio de ¿Y SI...? (Blender + Three.js + Node.js). Ver research/r019_motor_2d.md",
+  "dependencies": {
+    "playwright-core": "1.49.1",
+    "three": "0.170.0"
+  }
+}
