@@ -29,8 +29,10 @@ jobs:
           [ -x ~/bpy/bin/python ] || python -m venv ~/bpy
           ~/bpy/bin/python -c "import bpy" 2>/dev/null || ~/bpy/bin/pip install -q bpy==4.5.0
           ~/bpy/bin/python motor2d/blender/arte2d.py --luna
-      - name: Dependencias del motor (three, playwright-core; usa el Chrome del runner)
-        run: cd motor2d && npm ci --no-audit --no-fund
+      - name: Dependencias del motor (ffmpeg, three, playwright-core; usa el Chrome del runner)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          cd motor2d && npm ci --no-audit --no-fund
       - name: Filmar
         env: {CHROME_BIN: /usr/bin/google-chrome, MOTOR2D_PAGINAS: '2'}
         run: |
