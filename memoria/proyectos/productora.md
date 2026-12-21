@@ -55,6 +55,9 @@ M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más
 M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
    20/12 (t009): Metricool 2026 da vista media de Shorts ~16 s. Guiones nuevos: gancho con pregunta o creencia falsa (no cifra), dato fuerte antes del segundo 15 además del remate en la 2.ª mitad, 30–45 s. Categoría E rinde -45 % en YouTube (n=6): menos Shorts de E.
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:30
+M0160 · decision · productora · Motor 2D: fase 0 cumplida el 21/12; sigue fase 1
+   21/12: prueba Luna 2D filmada en Actions y revisada; correo enviado a Felipe. Próximo: fase 1 = tipos de escena de Shorts (numero, barras, comparacion, lista, iconos, mapa), stickers de ilustraciones.py como SVG, 2 escenarios por tema con arte2d.py, conexión en produce.py (motor=motor2d, respaldo Remotion) y Short piloto con los dos motores. Hueco 25/12 19:30 sin pieza: candidata I087 (sistema viral 21/12).
+   fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:11
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -63,4 +66,7 @@ M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
 M0128 · metodo · productora · Orden 18/12 estrategia viral llegó con P032 en curso
    S044/S045 se escribieron antes de leer la orden del 18/12 00:55 (r017; commit 11:06 UTC). No se rehicieron (la orden lo dice); se agregaron gancho.evaluacion/mejora, retencion, loop y compartible en su meta (GUION OK). Desde el 19/12 todo guion sigue r017 desde el principio.
    fuente: ciclo Producción 18/12 · registrada 2026-12-18T08:30
+M0158 · metodo · productora · Motor 2D: cómo filmar y fabricar arte
+   motor2d/render.mjs (misma interfaz que render/render.mjs) filma con playwright-core + Chrome del runner (SwiftShader), 2 páginas en paralelo, JPEG→ffmpeg; Luna 2D 13,1 s = 393 cuadros en 62 s (≈0,16 s/cuadro). Arte con motor2d/blender/arte2d.py (bpy 4.5, Cycles emisión plana + Freestyle, ~6 s por capa 2048x1024). Fuente Anton desde npm @fontsource/anton (github.com/google/fonts no es accesible desde la sesión). Los workflows necesitan apt-get install ffmpeg (el runner no lo trae).
+   fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:08
 

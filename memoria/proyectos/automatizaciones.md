@@ -27,4 +27,11 @@ M0044 · error · automatizaciones · Guardado de produce.yml trabado por cambio
    solución: git checkout -- . tras el commit preparado y pull --rebase --autostash; resultados restaurados desde el release
    la próxima: Si una run de Producción falla en 'Guardar resultados', bajar el tgz del release resultados-<run> (gh api releases/assets con Accept octet-stream) y restaurar jobs/data antes de reintentar
    fuente: ciclo Vigilancia 11/12 tarde · registrada 2026-12-11T15:19
+M0159 · error · automatizaciones · spawn ffmpeg ENOENT
+   qué: Workflow motor2d_prueba (run 50786524869)
+   falló: spawn ffmpeg ENOENT
+   causa: ubuntu-latest no trae ffmpeg
+   solución: apt-get install ffmpeg en el workflow
+   la próxima: Todo workflow nuevo que filma o mezcla audio instala ffmpeg como produce.yml
+   fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:08
 

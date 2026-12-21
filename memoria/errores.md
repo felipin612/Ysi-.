@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0159 · error · automatizaciones · spawn ffmpeg ENOENT
+   qué: Workflow motor2d_prueba (run 50786524869)
+   falló: spawn ffmpeg ENOENT
+   causa: ubuntu-latest no trae ffmpeg
+   solución: apt-get install ffmpeg en el workflow
+   la próxima: Todo workflow nuevo que filma o mezcla audio instala ffmpeg como produce.yml
+   fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:08
+
 M0148 · error · miniaturas · variedad_esquema imposible de cumplir tras 3 clásicas
    qué: miniatura_check.py meta media/S048/meta.json (composición reaccion)
    falló: FAIL variedad_esquema '3 de 4' aunque S048 no era clásica

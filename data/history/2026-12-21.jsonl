@@ -1,1 +1,5 @@
 {"t": "2026-12-21T07:53:19-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de Producción 21/12: revisión, calendario y motor 2D fase 0", "10"]}
+{"t": "2026-12-21T08:08:17-03:00", "trabajador": "animacion", "accion": "set", "datos": ["trabajando", "Motor 2D fase 0: motor2d/ + prueba Luna 2D (r019)", "80"]}
+{"t": "2026-12-21T08:11:21-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Motor 2D fase 0: motor, esqueleto 12 poses, efectos, arte2d.py; prueba Luna 2D OK", "100"]}
+{"t": "2026-12-21T08:11:22-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Workflow motor2d_prueba.yml (release motor2d-prueba)", "100"]}
+{"t": "2026-12-21T08:11:22-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 21/12: calendario cubierto hasta 25/12 12:30 (hueco 25/12 19:30 → I087 viral mañana); ElevenLabs 7.422/124.532 del mes (sin gasto hoy); motor 2D fase 0 cumplida (Luna 2D, correo a Felipe), sigue fase 1", "100"]}

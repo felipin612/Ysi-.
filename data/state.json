@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-21T07:53:19-03:00",
+ "actualizado": "2026-12-21T08:11:22-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 21/12: revisión, calendario y motor 2D fase 0",
-   "progreso": 10,
-   "ultima_actividad": "2026-12-21T07:53:19-03:00",
+   "estado": "completado",
+   "tarea": "Producción 21/12: calendario cubierto hasta 25/12 12:30 (hueco 25/12 19:30 → I087 viral mañana); ElevenLabs 7.422/124.532 del mes (sin gasto hoy); motor 2D fase 0 cumplida (Luna 2D, correo a Felipe), sigue fase 1",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-21T08:11:22-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -51,9 +51,9 @@
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "S049: 2 escenas 3D con Blender (8s)",
+   "tarea": "Motor 2D fase 0: motor, esqueleto 12 poses, efectos, arte2d.py; prueba Luna 2D OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:22:37-03:00",
+   "ultima_actividad": "2026-12-21T08:11:21-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 20/12: Actions sin fallos (Producción y Miniaturas OK)",
+   "tarea": "Workflow motor2d_prueba.yml (release motor2d-prueba)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T15:16:55-03:00",
+   "ultima_actividad": "2026-12-21T08:11:21-03:00",
    "errores": [],
    "pendientes": []
   },
