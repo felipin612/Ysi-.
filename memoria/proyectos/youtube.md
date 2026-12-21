@@ -64,6 +64,9 @@ M0051 · metodo · youtube · ID de video de YouTube desde Buffer
 M0151 · metodo · youtube · Miniatura y etiquetas a Shorts publicados a mano
    Cuando Felipe publica un Short a mano desde Buffer, el externalLink del post da el video_id; Composio YOUTUBE_UPDATE_THUMBNAIL (<ID>_mini.jpg de publicar) + YOUTUBE_UPDATE_VIDEO con tags funcionó a las 08:00 ART (cupo renovado). S024 = 6Ze-RyVKxdA.
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
+M0161 · metodo · youtube · Shorts publicados a mano en lote: reprogramar los rechazados
+   Si Felipe publica a mano varios Shorts de YouTube juntos desde Buffer, los que pasan el límite diario quedan en error: se reprograman (edit_post customScheduled) a su horario original del registro, una sola vez. Con Composio en quotaExceeded (15 ART), Windsor update_video_thumbnail/update_video_details funcionó.
+   fuente: ciclo Publicación 21/12 15:15 · registrada 2026-12-21T15:17
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0012 [reemplazada → M0081] 3 largos por semana con 48 h de anticipación
