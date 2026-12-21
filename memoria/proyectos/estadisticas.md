@@ -14,6 +14,9 @@ M0102 · correccion · estadisticas · Asunto exacto del informe diario
 M0123 · correccion · estadisticas · Envío de correo por Gmail: HTML inline
    
    fuente: ciclo informe 17/12 · registrada 2026-12-17T20:00
+M0162 · correccion · estadisticas · Windsor limita a 30 días de historia
+   Windsor (cuenta de prueba) solo entrega 30 días de historia: consultas desde el 20/11 fallaron. Pedir ventanas dentro de 30 días y guardar el histórico en data/stats.
+   fuente: ciclo informe 21/12 · registrada 2026-12-21T20:00
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día

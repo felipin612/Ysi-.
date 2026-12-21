@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0162 · correccion · estadisticas · Windsor limita a 30 días de historia
+   Windsor (cuenta de prueba) solo entrega 30 días de historia: consultas desde el 20/11 fallaron. Pedir ventanas dentro de 30 días y guardar el histórico en data/stats.
+   fuente: ciclo informe 21/12 · registrada 2026-12-21T20:00
+
 M0159 · error · automatizaciones · spawn ffmpeg ENOENT
    qué: Workflow motor2d_prueba (run 50786524869)
    falló: spawn ffmpeg ENOENT
