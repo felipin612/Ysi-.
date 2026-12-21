@@ -3,3 +3,7 @@
 {"t": "2026-12-21T08:11:21-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Motor 2D fase 0: motor, esqueleto 12 poses, efectos, arte2d.py; prueba Luna 2D OK", "100"]}
 {"t": "2026-12-21T08:11:22-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Workflow motor2d_prueba.yml (release motor2d-prueba)", "100"]}
 {"t": "2026-12-21T08:11:22-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Producción 21/12: calendario cubierto hasta 25/12 12:30 (hueco 25/12 19:30 → I087 viral mañana); ElevenLabs 7.422/124.532 del mes (sin gasto hoy); motor 2D fase 0 cumplida (Luna 2D, correo a Felipe), sigue fase 1", "100"]}
+{"t": "2026-12-21T15:16:59-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 21/12 tarde: Producción sin fallas (motor2d_prueba ya corregido), canales de Buffer conectados", "100"]}
+{"t": "2026-12-21T15:16:59-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S030/S032 reprogramados (25 y 26/12 19:30) tras error por límite diario; S036 publicado: miniatura+etiquetas por Windsor; L007 sale hoy 20:00", "100"]}
+{"t": "2026-12-21T15:16:59-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S047 y S048 publicados y registrados; 8 programados hasta 25/12", "100"]}
+{"t": "2026-12-21T15:16:59-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S047 y S048 publicados y registrados; 7 programados hasta 25/12", "100"]}

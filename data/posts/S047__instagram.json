@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b27b3f7544619e160ffc515",
  "programado": "2026-12-20T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/DhL9v-AoMbo/",
+ "estado": "publicado",
  "registrado": "2026-12-20T07:54:56-03:00",
  "sha256": "b3bf09bfe96deb2c74fd9f658f2193bd21f765bb5af6407213f9797270e99328",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I079",
  "titulo": "¿Por qué duele la cabeza al tomar algo muy frío? No es el cerebro",
  "duracion": 46.48,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-21T15:16:12-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-21T15:16:12-03:00",
+   "url": "https://www.instagram.com/reel/DhL9v-AoMbo/"
+  },
+  {
+   "t": "2026-12-21T15:16:12-03:00",
+   "publicado": "2026-12-20T19:22:50-03:00"
+  }
+ ],
+ "publicado": "2026-12-20T19:22:50-03:00"
 }
