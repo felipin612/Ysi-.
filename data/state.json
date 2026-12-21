@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-21T15:16:59-03:00",
+ "actualizado": "2026-12-21T20:00:21-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Producción 21/12: calendario cubierto hasta 25/12 12:30 (hueco 25/12 19:30 → I087 viral mañana); ElevenLabs 7.422/124.532 del mes (sin gasto hoy); motor 2D fase 0 cumplida (Luna 2D, correo a Felipe), sigue fase 1",
+   "tarea": "Informe diario 21/12 enviado 20:00 ART; avisos: R15 pendiente, Windsor 30 días",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T08:11:22-03:00",
+   "ultima_actividad": "2026-12-21T20:00:21-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 20/12 y informe diario enviado 20:00 ART",
+   "tarea": "Snapshot 21/12 (data/stats) e informe diario enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T20:00:44-03:00",
+   "ultima_actividad": "2026-12-21T20:00:21-03:00",
    "errores": [],
    "pendientes": []
   },

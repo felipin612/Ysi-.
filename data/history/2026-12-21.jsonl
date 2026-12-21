@@ -7,3 +7,7 @@
 {"t": "2026-12-21T15:16:59-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S030/S032 reprogramados (25 y 26/12 19:30) tras error por límite diario; S036 publicado: miniatura+etiquetas por Windsor; L007 sale hoy 20:00", "100"]}
 {"t": "2026-12-21T15:16:59-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S047 y S048 publicados y registrados; 8 programados hasta 25/12", "100"]}
 {"t": "2026-12-21T15:16:59-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S047 y S048 publicados y registrados; 7 programados hasta 25/12", "100"]}
+{"t": "2026-12-21T19:26:49-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas Windsor 21/12 e informe diario", "10"]}
+{"t": "2026-12-21T19:26:49-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 21/12: consolidación y envío 20:00", "20"]}
+{"t": "2026-12-21T20:00:21-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Snapshot 21/12 (data/stats) e informe diario enviado 20:00 ART", "100"]}
+{"t": "2026-12-21T20:00:21-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 21/12 enviado 20:00 ART; avisos: R15 pendiente, Windsor 30 días", "100"]}
