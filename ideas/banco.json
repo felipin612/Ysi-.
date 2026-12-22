@@ -1883,12 +1883,14 @@
         "serie": 8
       },
       "puntaje_total": 73.5,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-20",
       "creada_por": "director (ciclo Producción 20/12, t009)",
       "nota": "t009: verano y cuerpo cotidiano (r013). Glándulas ecrinas/apocrinas y bacterias de la piel por verificar con fuente médica. Ningún dato verificado todavía.",
-      "piezas": []
+      "piezas": [
+        "S051"
+      ]
     },
     {
       "id": "I086",
@@ -1925,12 +1927,56 @@
         "historia": 3
       },
       "puntaje_total": 23,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-21",
       "creada_por": "sistema viral (viral.py, orden 21/12)",
       "prioridad": "viral",
       "nota": "Elegida automáticamente entre 10 (2026-12-21_descubrimiento.json). Tema: cuerpo/sueño. Datos SIN verificar: el Verificador los busca antes del guion.",
+      "piezas": [
+        "S050"
+      ]
+    },
+    {
+      "id": "I088",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué una canción pegajosa no se te sale de la cabeza?",
+      "serie": "viral",
+      "puntajes": {
+        "curiosidad": 5,
+        "atencion": 4,
+        "interes_general": 5,
+        "comentarios_compartidos": 5,
+        "historia": 3
+      },
+      "puntaje_total": 22,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-22",
+      "creada_por": "tendencias (t010)",
+      "prioridad": "viral",
+      "nota": "Siguiente del ranking del 21/12. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I089",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué ves una cara en las nubes, en un enchufe o en una tostada?",
+      "serie": "viral",
+      "puntajes": {
+        "curiosidad": 5,
+        "atencion": 5,
+        "interes_general": 4,
+        "comentarios_compartidos": 5,
+        "historia": 3
+      },
+      "puntaje_total": 22,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-22",
+      "creada_por": "tendencias (t010)",
+      "prioridad": "viral",
+      "nota": "Siguiente del ranking del 21/12. Ningún dato verificado todavía.",
       "piezas": []
     }
   ],

@@ -2,9 +2,10 @@
 // El arte de "lejos" y "cerca" sale de Blender (motor2d/assets/fondos/<tema>/<escenario>/*.png, cámara ortográfica,
 // colores planos). Si un PNG no existe, se dibuja un respaldo procedural con la misma paleta.
 import * as THREE from 'three';
+import { ESCENARIOS } from './escenarios.js';
 import { rng, degrade, circulo, poligono, rect, plano, textura } from './dibujo.js';
 
-export const PISO = (H) => -H * (H > 1500 ? 0.27 : 0.3); // línea del suelo (y) en el encuadre
+export const PISO = (H) => -H * (H > 1500 ? 0.235 : 0.3); // línea del suelo (y) en el encuadre
 
 async function capaArte(ruta, w, h, z) {
   if (!window.ASSETS?.has(ruta)) return null;
@@ -64,20 +65,24 @@ export async function crearFondo({ W, H, tema: T, escenario = 'campo', semilla =
   const base = `motor2d/assets/fondos/${nombreTema}/${escenario}`;
   const lejos = mk(0.3);
   const artL = await capaArte(`${base}/lejos.png`, AW, AW * 0.5, -80);
-  if (artL) { artL.position.y = piso + AW * 0.25 - 40; lejos.add(artL); }
-  else lejos.add(escenario === 'ciudad' ? ciudad(r, AW, piso + 60, T.lejos, -80) : cordillera(r, AW, piso + 120, 330, T.lejos, -80, 7));
+  const propio = !artL && ESCENARIOS[escenario];
   const cerca = mk(0.55);
+  if (propio) propio({ lejos, cerca, W, H, piso, T, oscuro, AW, r });
+  else if (artL) { artL.position.y = piso + AW * 0.25 - 40; lejos.add(artL); }
+  else lejos.add(escenario === 'ciudad' ? ciudad(r, AW, piso + 60, T.lejos, -80) : cordillera(r, AW, piso + 120, 330, T.lejos, -80, 7));
   const artC = await capaArte(`${base}/cerca.png`, AW, AW * 0.5, -70);
-  if (artC) { artC.position.y = piso + AW * 0.25 - 60; cerca.add(artC); }
+  if (propio) { /* escenario por capas propio */ } else if (artC) { artC.position.y = piso + AW * 0.25 - 60; cerca.add(artC); }
   else cerca.add(escenario === 'ciudad' ? ciudad(r, AW, piso, T.cerca, -70, true) : cordillera(r, AW, piso + 30, 170, T.cerca, -70, 5, true));
 
   const suelo = mk(0.8);
   const s1 = rect(AW, H, T.suelo, -60); s1.position.y = piso - H / 2; suelo.add(s1);
   const s2 = rect(AW, 18, T.suelo2, -59); s2.position.y = piso - 9; suelo.add(s2);
-  for (let i = 0; i < 14; i++) { const p = circulo(10 + r() * 22, T.suelo2, -59); p.scale.y = 0.35; p.position.set((r() - 0.5) * AW, piso - 60 - r() * H * 0.25, -59); suelo.add(p); }
+  const cubierto = ['interior', 'oficina', 'laboratorio'].includes(escenario);
+  if (cubierto) for (let i = 0; i < 6; i++) { const l = rect(AW, 7, T.suelo2, -59); l.position.y = piso - 60 - i * i * 16; suelo.add(l); }
+  else for (let i = 0; i < 14; i++) { const p = circulo(10 + r() * 22, T.suelo2, -59); p.scale.y = 0.35; p.position.set((r() - 0.5) * AW, piso - 60 - r() * H * 0.25, -59); suelo.add(p); }
 
   const frente = mk(1.25);
-  for (let i = 0; i < 7; i++) {
+  if (!cubierto && escenario === 'campo') for (let i = 0; i < 7; i++) {
     const x = (r() - 0.5) * AW, y = piso - H * 0.16 - r() * 120;
     const mata = new THREE.Group();
     for (let k = -2; k <= 2; k++) mata.add(poligono([[k * 16 - 9, 0], [k * 16 + 9, 0], [k * 22, 60 + r() * 50]], T.suelo2, 60));
@@ -94,7 +99,7 @@ function ciudad(r, ancho, base, color, z, ventanas = false) {
   const g = new THREE.Group();
   let x = -ancho / 2;
   while (x < ancho / 2) {
-    const w = 70 + r() * 110, h = 160 + r() * (ventanas ? 260 : 420);
+    const w = 100 + r() * 130, h = 300 + r() * (ventanas ? 330 : 620);
     const b = rect(w, h, color, z); b.position.set(x + w / 2, base + h / 2, z); g.add(b);
     if (ventanas) for (let yy = base + 30; yy < base + h - 30; yy += 46) for (let xx = x + 16; xx < x + w - 22; xx += 34) {
       if (r() < 0.55) { const v = rect(14, 20, '#FFFFFF', z + 0.5); v.material.opacity = 0.35; v.position.set(xx + 7, yy, z + 0.5); g.add(v); }

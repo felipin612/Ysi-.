@@ -19,7 +19,13 @@
     font-size: calc(var(--u) * 120px); line-height: 1.02; letter-spacing: calc(var(--u) * 1px); text-transform: uppercase;
     -webkit-text-stroke: calc(var(--u) * 14px) #151515; paint-order: stroke fill; text-shadow: 0 calc(var(--u) * 10px) 0 rgba(21,21,21,0.55); }
   #titulo .clave { display: inline-block; }
-  #subs { position: absolute; left: 6%; right: 6%; top: 78.5%; text-align: center; font-size: calc(var(--u) * 64px); line-height: 1.25;
+  #panel { position: absolute; left: 5%; right: 5%; top: 12%; display: flex; gap: 4%; justify-content: center; text-align: center; }
+  #panel.num { display: block; top: 11%; }
+  #panel .cifra { font-size: calc(var(--u) * 250px); line-height: 1; -webkit-text-stroke: calc(var(--u) * 18px) #151515; paint-order: stroke fill; }
+  #panel .et { font-size: calc(var(--u) * 58px); color: #fff; -webkit-text-stroke: calc(var(--u) * 10px) #151515; paint-order: stroke fill; }
+  #panel .tarjeta { width: 46%; background: #fff; border: calc(var(--u) * 12px) solid; border-radius: calc(var(--u) * 36px); padding: calc(var(--u) * 24px) calc(var(--u) * 12px) calc(var(--u) * 30px); box-shadow: 0 calc(var(--u) * 12px) 0 rgba(21,21,21,0.5); }
+  #panel .tt { font-size: calc(var(--u) * 76px); line-height: 1.1; } #panel .tp { font-size: calc(var(--u) * 50px); color: #151515; line-height: 1.15; }
+  #subs { position: absolute; left: 6%; right: 6%; top: 77.5%; text-align: center; font-size: calc(var(--u) * 64px); line-height: 1.25;
     color: #FFFFFF; -webkit-text-stroke: calc(var(--u) * 9px) #151515; paint-order: stroke fill; }
   #subs .sub { display: inline-block; opacity: 0.92; }
   #subs .suena { color: #FFE14D; opacity: 1; }

@@ -261,6 +261,41 @@ def limpiar_voz(pieza, mp4, sbp):
     return True
 
 
+def renderizar(pieza, sbp, mp4, motor):
+    """Imagen del video con el motor pedido. motor2d: 2 intentos y, si falla, Remotion (r019 §5). Devuelve el motor usado."""
+    if motor == "motor2d":
+        for intento in (1, 2):
+            t0 = time.time()
+            mp4.unlink(missing_ok=True)
+            r = run("node", "motor2d/render.mjs", str(sbp), str(mp4), check=False)
+            if r.returncode == 0 and mp4.exists() and mp4.stat().st_size > 100_000:
+                print(f"[motor2d] {pieza}: {time.time() - t0:.0f} s de filmación", flush=True)
+                return "motor2d"
+            print(f"[motor2d] {pieza}: falló el intento {intento} (código {r.returncode})", flush=True)
+        state("event", "aviso", "automatizaciones", f"{pieza}: motor2d falló 2 veces; sale con Remotion", "Revisar el log de produce.yml ([página] / [motor2d])")
+    run("node", "render.mjs", str(sbp), str(mp4), cwd=ROOT / "render")
+    return "remotion"
+
+
+def comparar_motores(pieza, sbp, mp4, motor):
+    """C001: el mismo storyboard con el otro motor, solo para mirarlos lado a lado (nunca se publica). No frena la pieza."""
+    otro = "remotion" if motor == "motor2d" else "motor2d"
+    b, hoja = ROOT / f"out/{pieza}_{otro}.mp4", ROOT / f"out/{pieza}_comparacion.jpg"
+    try:
+        if otro == "remotion":
+            run("node", "render.mjs", str(sbp), str(b), cwd=ROOT / "render")
+        else:
+            run("node", "motor2d/render.mjs", str(sbp), str(b))
+        dur = json.loads(sbp.read_text())["duracion_total"]
+        f = f"fps=1/{max(1.0, dur / 8):.2f},scale=240:-1,tile=8x1"
+        run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-i", str(b), "-filter_complex",
+            f"[0:v]{f}[a];[1:v]{f}[b];[a][b]vstack", "-frames:v", "1", "-q:v", "4", str(hoja))
+        return [b, hoja]
+    except Exception as e:
+        state("event", "aviso", "animacion", f"{pieza}: no se pudo hacer la comparación de motores ({str(e)[:120]})", "La pieza sigue normal")
+        return []
+
+
 def producir_pieza(pieza):
     d = ROOT / f"media/{pieza}"
     sbp, metap = d / "storyboard.json", d / "meta.json"
@@ -300,13 +335,19 @@ def producir_pieza(pieza):
     r_rit = run(sys.executable, "pipeline/ritmo.py", str(sbp.relative_to(ROOT)), check=False)
     if r_rit.returncode != 0:
         state("event", "aviso", "editor", f"{pieza}: no se pudo calcular el ritmo de edición", "Sale con la cámara anterior; revisar pipeline/ritmo.py")
-    fondos_3d(pieza, sbp)
+    motor = os.environ.get("MOTOR") or sb.get("motor", "remotion")
+    if motor != "motor2d":
+        fondos_3d(pieza, sbp)
     sb = json.loads(sbp.read_text())
     state("set", "editor", "trabajando", f"Render {pieza} ({sb['duracion_total']:.0f}s)", 40)
     (ROOT / "out").mkdir(exist_ok=True)
     mp4 = ROOT / f"out/{pieza}.mp4"
-    run("node", "render.mjs", str(sbp), str(mp4), cwd=ROOT / "render")
-    state("set", "editor", "completado", f"Render {pieza}")
+    motor = renderizar(pieza, sbp, mp4, motor)
+    if meta.get("motor") != motor:  # queda el motor REAL (C001: comparar motor2d contra Remotion)
+        meta["motor"] = motor
+        metap.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    otro_mp4 = comparar_motores(pieza, sbp, mp4, motor) if sb.get("comparar_motor") else []
+    state("set", "editor", "completado", f"Render {pieza} ({motor})")
     state("set", "miniaturas", "trabajando", f"Portada y miniatura {pieza}", 50)
     png, portada_jpg = portada(pieza, meta, sb)
     anteponer_portada(mp4, png)
@@ -353,6 +394,7 @@ def producir_pieza(pieza):
     tag = f"p-{pieza}"
     files = [str(mp4), str(qc_jpg), str(portada_jpg)] + ([str(jpg)] if jpg else []) + ([str(movil)] if movil.exists() else [])
     files += [str(f) for f in (mp4.with_name(f"{pieza}_espectro_antes_despues.jpg"), mp4.with_name(f"{pieza}_antes.mp3"), mp4.with_name(f"{pieza}_despues.mp3")) if f.exists()]
+    files += [str(f) for f in otro_mp4]
     subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag", "-R", REPO], cwd=ROOT, capture_output=True)
     run("gh", "release", "create", tag, *files, "-R", REPO, "--title", f"{pieza} · {meta.get('titulo', '')}"[:120],
         "--notes", f"Pieza lista para publicar. Control de calidad: PASS ({now()}).", "--latest=false")
@@ -361,7 +403,8 @@ def producir_pieza(pieza):
     return {"video_url": pub[mp4.name], "miniatura_url": pub.get(jpg.name) if jpg else None,
             "archivo": base + mp4.name, "hoja_control": base + qc_jpg.name, "portada": base + portada_jpg.name,
             "vista_movil": (base + movil.name) if movil.exists() else None,
-            "duracion": sb["duracion_total"], "formato": sb.get("formato")}
+            "duracion": sb["duracion_total"], "formato": sb.get("formato"), "motor": motor,
+            **({"comparacion_motores": base + f"{pieza}_comparacion.jpg"} if otro_mp4 else {})}
 
 
 def publicar(paths, keep=20):

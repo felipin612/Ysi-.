@@ -20,9 +20,10 @@ export const POSES = {
   duda:      { mi: [-118, -42], md: [118, -42], pi: [-36, -172], pd: [36, -172], incl: 0, cab: -11, agacha: 0, mirada: [-6, 0], boca: 0, ojos: 1 },
   sostiene:  { mi: [-46, -40], md: [46, -40], pi: [-34, -172], pd: [34, -172], incl: 0, cab: 6, agacha: 0, mirada: [0, -6], boca: 0, ojos: 1 },
   camina:    { mi: [-38, -128], md: [38, -128], pi: [-34, -172], pd: [34, -172], incl: -2, cab: 0, agacha: 0, mirada: [6, 0], boca: 0, ojos: 1, ciclo: 1 },
+  triste_:   { mi: [-30, -134], md: [30, -134], pi: [-30, -172], pd: [30, -172], incl: 5, cab: 14, agacha: 8, mirada: [0, -7], boca: 0, ojos: 0.8 },
   corre:     { mi: [-38, -110], md: [38, -110], pi: [-34, -168], pd: [34, -168], incl: -9, cab: 0, agacha: 6, mirada: [8, 0], boca: 0.3, ojos: 1.1, ciclo: 2 },
 };
-const ALIAS = { habla: 'explica', presenta: 'explica', pregunta: 'duda', asombro: 'sorpresa', miedo: 'susto', alegria: 'festejo' };
+const ALIAS = { triste: 'triste_', feliz: 'festejo', habla: 'explica', presenta: 'explica', pregunta: 'duda', asombro: 'sorpresa', miedo: 'susto', alegria: 'festejo' };
 export const resolverPose = (n) => POSES[n] ? n : POSES[ALIAS[n]] ? ALIAS[n] : 'neutral';
 
 function mezclarPose(a, b, k) {
@@ -48,7 +49,7 @@ function ik(ax, ay, tx, ty, l1, l2, doblez) {
 
 export class Personaje {
   // opts: semilla (variación por video), escala, color de acento (accesorio)
-  constructor({ semilla = 'ysi', escala = 1, peinado, anteojos, tono, accesorio } = {}) {
+  constructor({ semilla = 'ysi', escala = 1, peinado, anteojos, tono, accesorio, halo = '#FFFFFF' } = {}) {
     const r = rng(String(semilla));
     this.s = escala;
     this.g = new THREE.Group();
@@ -72,6 +73,12 @@ export class Personaje {
       pieI: elipse(22, 11, TINTA, 1.1), pieD: elipse(22, 11, TINTA, 1.1),
     };
     for (const k of Object.keys(this.m)) this.g.add(this.m[k]);
+    // Contorno claro detrás de todo el cuerpo (C001: brazos y piernas negros se perdían sobre fondos oscuros).
+    this.h = {}; const HW = W + 16;
+    for (const k of ['piernaI', 'piernaD', 'torso', 'brazoI', 'brazoD']) this.h[k] = trazo([[0, 0], [0, 1]], HW, halo, 0.5);
+    this.h.manoI = circulo(21, halo, 0.5, 24); this.h.manoD = circulo(21, halo, 0.5, 24);
+    this.h.pieI = elipse(30, 19, halo, 0.5); this.h.pieD = elipse(30, 19, halo, 0.5);
+    for (const k of Object.keys(this.h)) this.g.add(this.h[k]);
     // Bufanda: el color propio de cada video.
     this.bufanda = new THREE.Group();
     this.bufanda.add(rectRedondo(96, 34, 15, TINTA, 3), rectRedondo(84, 22, 10, this.color, 3.01));
@@ -84,7 +91,7 @@ export class Personaje {
     // Cabeza
     const R = L.cabeza;
     this.cab = new THREE.Group();
-    this.cab.add(circulo(R + 8, TINTA, 5), circulo(R, this.piel, 5.01));
+    this.cab.add(circulo(R + 16, halo, 0.5), circulo(R + 8, TINTA, 5), circulo(R, this.piel, 5.01));
     this.mejillas = [elipse(13, 9, '#FF8F8F', 5.02), elipse(13, 9, '#FF8F8F', 5.02)];
     this.mejillas[0].position.set(-44, -16, 5.02); this.mejillas[1].position.set(44, -16, 5.02);
     this.mejillas.forEach((m) => { m.material.opacity = 0.75; this.cab.add(m); });
@@ -183,6 +190,13 @@ export class Personaje {
     retrazar(this.m.brazoI, [hom, codoI, mi], ANCHO); retrazar(this.m.brazoD, [hom, codoD, md], ANCHO);
     retrazar(this.m.piernaI, [hip, rodI, pi], ANCHO); retrazar(this.m.piernaD, [hip, rodD, pd], ANCHO);
     retrazar(this.m.torso, [hip, cuello], ANCHO + 2);
+    const hw = ANCHO + 16;
+    retrazar(this.h.brazoI, [hom, codoI, mi], hw); retrazar(this.h.brazoD, [hom, codoD, md], hw);
+    retrazar(this.h.piernaI, [hip, rodI, pi], hw); retrazar(this.h.piernaD, [hip, rodD, pd], hw);
+    retrazar(this.h.torso, [hip, cuello], hw + 2);
+    this.h.manoI.position.set(mi[0], mi[1], 0.5); this.h.manoD.position.set(md[0], md[1], 0.5);
+    this.h.pieI.position.set(pi[0] - 8, pi[1] - 4, 0.5); this.h.pieD.position.set(pd[0] + 8, pd[1] - 4, 0.5);
+    this.mano = [md[0], md[1]];
     this.m.manoI.position.set(mi[0], mi[1], 4.1); this.m.manoD.position.set(md[0], md[1], 4.1);
     this.m.pieI.position.set(pi[0] - 8, pi[1] - 4, 1.1); this.m.pieD.position.set(pd[0] + 8, pd[1] - 4, 1.1);
     this.bufanda.position.set(cuello[0], cuello[1] + 4, 0);

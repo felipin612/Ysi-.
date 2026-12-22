@@ -7,11 +7,14 @@ import { crearFondo, PISO } from './fondo.js';
 import { Personaje, resolverPose } from './personaje.js';
 import { crearLuna, crearEfectos } from './efectos.js';
 import { crearTextos } from './textos.js';
+import { cargarIconos, crearIcono, hayIcono } from './iconos.js';
 
 THREE.ColorManagement.enabled = false; // colores planos exactos (#hex = píxel)
 
 let W, H, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral';
 const OBJETOS = { luna: crearLuna };
+// Tipos de escena del SCHEMA que el motor sabe dibujar. Si un storyboard trae otro, render.mjs corta y produce.py usa Remotion.
+const TIPOS = new Set(['gancho', 'titulo', 'pregunta', 'texto', 'personaje', 'escenario', 'numero', 'comparacion', 'planeta', 'cierre', undefined]);
 
 const norm = (w) => String(w).toLowerCase().replace(/[*¿?¡!.,;:"'()«»]/g, '');
 
@@ -35,6 +38,9 @@ function clavesDe(s, palabras) {
 }
 
 window.cargar = async (storyboard, assets = []) => {
+  const faltan = [...new Set(storyboard.escenas.filter((x) => !TIPOS.has(x.tipo)).map((x) => x.tipo))];
+  if (faltan.length) throw new Error('motor2d todavía no dibuja: ' + faltan.join(', '));
+  await cargarIconos();
   sb = storyboard; window.ASSETS = new Set(assets);
   [W, H] = sb.formato === '16:9' ? [1920, 1080] : [1080, 1920];
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -65,24 +71,43 @@ async function construir(e) {
   const piso = PISO(H);
 
   let obj = null;
-  if (s.objeto && OBJETOS[s.objeto.tipo]) {
+  if (s.objeto && OBJETOS[s.objeto.tipo]) { // objeto protagonista animado
     obj = await OBJETOS[s.objeto.tipo]({ r: s.objeto.r || 260, semilla: (sb.id || 'ysi') + s.objeto.tipo });
     obj.g.position.set(s.objeto.x ?? 0, s.objeto.y ?? H * 0.18, -40);
     mundo.add(obj.g);
   }
   let pj = null;
   if (s.personaje !== false) {
-    pj = new Personaje({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', escala: (s.personaje_escala ?? 1.2) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
-    const x = s.personaje_x ?? (i % 2 ? -1 : 1) * W * 0.14;
+    pj = new Personaje({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', escala: (s.personaje_escala ?? (s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
+    const x = s.personaje_x ?? (i % 2 ? 1 : -1) * W * 0.17;
     pj.g.position.set(x, 0, 20); pj.baseY = piso + 6;
     pj.programar({ pose: s.pose || 'neutral', poses: s.poses || [], palabras: e.palabras.map((p) => ({ ...p, t0: p.t0 + e.lead, t1: p.t1 + e.lead })), saltos: s.saltos || [], previa: ultimaPose });
     mundo.add(pj.g);
   }
+  // Dibujos: stickers (en el cuadro que fijó ritmo.py) + iconos/objeto. Sin personaje, el primero es el protagonista, enorme.
+  const lista = [], vistos = new Set();
+  const suma = (n, en, anim) => { if (n && hayIcono(n) && !vistos.has(n)) { vistos.add(n); lista.push({ n, en, anim }); } };
+  for (const k of s.stickers || []) suma(k.n || k, k.a != null ? k.a / 30 : k.t ?? 0.3, k.anim);
+  if (typeof s.objeto === 'string') suma(s.objeto, 0.15);
+  suma(s.objeto_grande, 0.1);
+  if (s.tipo === 'comparacion') { suma(s.a?.icono, 0.25); suma(s.b?.icono, 0.6); }
+  (s.iconos || []).forEach((n, k) => suma(n, 0.2 + k * 0.35));
+  const dibujos = [], lado = pj ? -Math.sign(pj.g.position.x || 1) : 0, u = W / 1080;
+  const anims = ['pop', 'cae', 'gira', 'desliza', 'sello'];
+  for (let k = 0; k < Math.min(lista.length, 3); k++) {
+    const q = lista[k], anim = q.anim || anims[(i + k) % anims.length];
+    if (!pj && k === 0) {
+      dibujos.push(await crearIcono({ ...q, en: Math.min(q.en, 0.3), anim: 'pop', x: 0, y: piso + 430 * u, tam: 640 * u, z: 32, flota: 1.3 }));
+      for (let c = 0; c < 4; c++) dibujos.push(await crearIcono({ n: q.n, en: Math.min(q.en, 0.3) + 0.35 + c * 0.22, x: [-0.36, 0.36, -0.33, 0.35][c] * W, y: piso + [640, 700, 170, 210][c] * u, tam: [190, 160, 210, 180][c] * u, z: 31, fase: c * 1.7, flota: 2 }));
+    } else dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (k % 2 ? 0.29 : 0.23), y: piso + (s.texto || s.lineas ? [330, 640, 150] : [430, 860, 190])[k] * u, tam: (s.texto || s.lineas ? [350, 240, 200] : [430, 330, 240])[k] * u, z: 30 + k, fase: k * 2 }));
+  }
+  if (pj && s.pose === 'camina') pj.camina = [pj.g.position.x, -pj.g.position.x];
+  dibujos.forEach((d) => mundo.add(d.g));
   const efectos = crearEfectos(s.efectos || [], { W, H, T }); mundo.add(efectos.g);
   textos.escena(s, T, e.palabras, e.claves);
   const ultima = (s.poses && s.poses.length) ? s.poses[s.poses.length - 1].pose : s.pose;
   ultimaPose = resolverPose(ultima || 'neutral');
-  return { raiz, capas, fondo, obj, pj, efectos, T };
+  return { raiz, capas, fondo, obj, pj, efectos, dibujos, T };
 }
 
 const ENCUADRES = [{ z: 1, x: 0, y: 0 }, { z: 1.1, x: -36, y: 30 }, { z: 1.05, x: 40, y: -20 }, { z: 1.14, x: 10, y: 50 }];
@@ -93,6 +118,11 @@ function camaraViva(e, tl) {
   const b = s.camara?.hacia || { z: a.z * 1.035, x: a.x + 12, y: a.y };
   const u = s.camara?.hacia ? ease.inOut(k) : k;
   const c = { z: mix(a.z, b.z ?? a.z, u), x: mix(a.x || 0, b.x ?? a.x ?? 0, u), y: mix(a.y || 0, b.y ?? a.y ?? 0, u), rot: 0, sx: 0, sy: 0 };
+  // Acentos de ritmo.py (misma fuente de tiempos que los SFX): impacto del gancho y cambios de encuadre.
+  const ac = s.acentos || []; let ne = 0, te = 0;
+  for (const q of ac) if (q.tipo === 'encuadre' && tl >= q.f / 30) { ne++; te = q.f / 30; }
+  if (ne && !s.camara) { const v = [{ z: 1.1, x: 34, y: -26 }, { z: 1.03, x: -30, y: 14 }, { z: 1.13, x: 0, y: 30 }][(ne - 1 + e.i) % 3], kk = ease.out(prog(tl, te, 0.22)); c.z = mix(c.z, v.z, kk); c.x = mix(c.x, v.x, kk); c.y = mix(c.y, v.y, kk); }
+  if (ac.some((q) => q.tipo === 'impacto')) { const q = prog(tl, 0, 0.4); c.z += 0.2 * (1 - ease.out(q)); if (q < 1) { c.sx += Math.sin(tl * 90) * 14 * (1 - q); c.sy += Math.cos(tl * 77) * 12 * (1 - q); } }
   // Golpe de zoom en cada palabra clave (*asteriscos*) y sacudidas.
   for (const idx of e.claves) c.z += 0.07 * pulso(tl, e.palabras[idx].t0 + e.lead);
   for (const f of (s.efectos || []).filter((x) => x.tipo === 'sacudida')) {
@@ -113,6 +143,7 @@ window.renderAt = async (t) => {
   }
   const tl = t - e.t0;
   const c = camaraViva(e, tl);
+  if (H > W) c.y = Math.min(c.y, 0) - 0.235 * H * (c.z - 1) / c.z; // vertical: el piso queda fijo, los pies nunca tapan los subtítulos
   for (const { g, p } of esc.capas) {
     const zp = 1 + (c.z - 1) * p;
     g.scale.set(zp, zp, 1); g.rotation.z = c.rot * p;
@@ -120,7 +151,8 @@ window.renderAt = async (t) => {
   }
   esc.fondo.update(t);
   if (esc.obj) esc.obj.update(tl, e.s.objeto);
-  if (esc.pj) esc.pj.update(tl);
+  if (esc.pj) { esc.pj.update(tl); if (esc.pj.camina) esc.pj.g.position.x = mix(...esc.pj.camina, tl / e.dur); }
+  esc.dibujos.forEach((d) => d.update(tl));
   esc.efectos.update(tl);
   textos.update(tl, tl - e.lead);
   renderer.render(scene, camara);

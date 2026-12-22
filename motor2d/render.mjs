@@ -65,7 +65,14 @@ function ff(args, entrada = false) {
 
 try {
   const still = rest.find((a) => a.startsWith('--still='));
-  if (still) {
+  const varios = rest.find((a) => a.startsWith('--stills=')); // --stills=carpeta@1,2.5,4 (revisar escenas sin filmar todo)
+  if (varios) {
+    const [dir, ts] = varios.slice(9).split('@');
+    fs.mkdirSync(dir, { recursive: true });
+    const { page } = await abrirPagina(); let k = 0;
+    for (const t of ts.split(',').map(Number)) { await page.evaluate((x) => window.renderAt(x), t); await page.screenshot({ path: path.join(dir, `c${String(++k).padStart(2, '0')}.jpg`), type: 'jpeg', quality: 85 }); }
+    console.log('stills', k, dir);
+  } else if (still) {
     const [file, sec] = still.slice(8).split('@');
     const { page } = await abrirPagina();
     await page.evaluate((t) => window.renderAt(t), Number(sec || 1));

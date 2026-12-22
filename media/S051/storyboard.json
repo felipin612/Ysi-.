@@ -34,7 +34,8 @@
    "texto": "¿Y ese *olor*?",
    "pose": "piensa",
    "iconos": [
-    "pregunta"
+    "ascensor",
+    "olor"
    ],
    "escenario": "ciudad",
    "narracion": "¿Entonces quién tiene la *culpa* de ese ascensor lleno en enero?",
@@ -77,6 +78,12 @@
    "iconos": [
     "gota"
    ],
+   "stickers": [
+    {
+     "n": "plato",
+     "en": "banquete"
+    }
+   ],
    "escenario": "interior",
    "fuente": "Science News Explores",
    "narracion": "El otro sale en las *axilas*… ¡y tampoco huele! Pero para alguien es un banquete.",
@@ -105,7 +112,13 @@
    "tipo": "personaje",
    "pose": "sorpresa",
    "iconos": [
-    "alerta"
+    "olor"
+   ],
+   "stickers": [
+    {
+     "n": "cebolla",
+     "en": "cebolla"
+    }
    ],
    "escenario": "laboratorio",
    "fuente": "NPR, 2015",
@@ -119,6 +132,12 @@
     "*un billón*"
    ],
    "pose": "señala",
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.3
+    }
+   ],
    "escenario": "espacio",
    "fuente": "Universidad de York, 2015",
    "narracion": "¡Y se siente con apenas una parte en un *billón*!",
@@ -132,6 +151,12 @@
     "de años?"
    ],
    "pose": "explica",
+   "stickers": [
+    {
+     "n": "reloj_arena",
+     "t": 0.5
+    }
+   ],
    "escenario": "antiguo",
    "fuente": "Science News Explores",
    "narracion": "¿Lo más loco? Esa maquinaria podría tener sesenta *millones* de años.",
@@ -141,7 +166,7 @@
    "tipo": "personaje",
    "pose": "camina",
    "iconos": [
-    "reloj_arena"
+    "zapatilla"
    ],
    "escenario": "campo",
    "fuente": "Science News Explores",
@@ -152,7 +177,8 @@
    "tipo": "personaje",
    "pose": "señala",
    "iconos": [
-    "check"
+    "bacteria",
+    "plato"
    ],
    "escenario": "ciudad",
    "narracion": "O sea: vos pusiste la comida. ¡El olor lo cocinan *ellas*!",
@@ -161,6 +187,11 @@
   {
    "tipo": "cierre",
    "texto": "¿Avisás o *aguantás*?",
+   "pose": "duda",
+   "iconos": [
+    "ascensor"
+   ],
+   "escenario": "interior",
    "narracion": "En un ascensor lleno, ¿avisás… o aguantás la *respiración*?",
    "id": "s12"
   }

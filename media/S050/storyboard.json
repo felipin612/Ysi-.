@@ -18,11 +18,9 @@
  "escenas": [
   {
    "tipo": "gancho",
-   "texto": "¿Quién te *avisó*?",
+   "texto": "¿*Quién* te avisó?",
    "pose": "sorpresa",
-   "iconos": [
-    "reloj"
-   ],
+   "iconos": [],
    "escenario": "interior",
    "narracion": "¿Te despertás *justo* antes de que suene la alarma?",
    "id": "s01",
@@ -91,15 +89,13 @@
      "f": 54,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "objeto": "reloj"
   },
   {
    "tipo": "personaje",
    "pose": "piensa",
-   "iconos": [
-    "reloj",
-    "pregunta"
-   ],
+   "iconos": [],
    "escenario": "interior",
    "narracion": "Cinco cincuenta y nueve. ¿Quién te *avisó*?",
    "id": "s02",
@@ -155,7 +151,8 @@
      "tipo": "golpe",
      "w": "avisó"
     }
-   ]
+   ],
+   "objeto": "reloj"
   },
   {
    "tipo": "texto",
@@ -357,12 +354,14 @@
     "1 hora antes",
     "*sube* una hormona"
    ],
-   "personaje": false,
    "stickers": [
     {
      "n": "gota",
-     "en": "sangre",
-     "a": 49
+     "en": "sangre"
+    },
+    {
+     "n": "reloj",
+     "t": 0.4
     }
    ],
    "escenario": "laboratorio",
@@ -446,7 +445,8 @@
      "tipo": "golpe",
      "w": "sangre"
     }
-   ]
+   ],
+   "pose": "sorpresa"
   },
   {
    "tipo": "texto",
@@ -534,9 +534,7 @@
   {
    "tipo": "personaje",
    "pose": "sorpresa",
-   "iconos": [
-    "alerta"
-   ],
+   "iconos": [],
    "escenario": "interior",
    "fuente": "NPR, 2022",
    "narracion": "Pero espera: a algunos del grupo de las nueve los despertaron a las seis. ¡*Sorpresa*!",
@@ -645,7 +643,8 @@
      "tipo": "golpe",
      "w": "Sorpresa"
     }
-   ]
+   ],
+   "objeto": "reloj"
   },
   {
    "tipo": "texto",
@@ -715,9 +714,7 @@
   {
    "tipo": "personaje",
    "pose": "señala",
-   "iconos": [
-    "cerebro"
-   ],
+   "iconos": [],
    "escenario": "ciudad",
    "narracion": "O sea: no fue la hora. ¡Fue *saber* la hora!",
    "id": "s09",
@@ -796,7 +793,8 @@
      "tipo": "golpe",
      "w": "saber"
     }
-   ]
+   ],
+   "objeto": "cerebro"
   },
   {
    "tipo": "texto",

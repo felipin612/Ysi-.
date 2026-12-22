@@ -65,6 +65,7 @@ DICC = {
     "microscopio": ["microscopi*", "cientific*", "investigador*", "laboratorio*", "experimento*", "estudio", "estudios"],
     "iman": ["iman", "imanes", "magnet*", "atrae", "atraccion"],
     "dinosaurio": ["dinosaurio*", "fosil*", "jurasic*", "extincion*", "extint*", "prehistori*"],
+    "cebolla": ["cebolla*"], "ascensor": ["ascensor*"], "plato": ["banquete*", "plato", "platos"], "olor": ["olor", "olores", "huele", "huelen", "apesta*"],
     "bacteria": ["bacteria*", "virus", "microbio*", "germen*", "infeccion*", "enfermedad*"],
     "pildora": ["medicamento*", "remedio*", "pastilla*", "vacuna*", "medico*", "medicina*", "hospital*"],
     "termometro": ["temperatura*", "grados", "calor", "fiebre", "caliente"],

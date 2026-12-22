@@ -1,0 +1,12 @@
+{
+ "id": "P038",
+ "piezas": [
+  "S050",
+  "S051"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-22T08:25:00-03:00",
+ "creado_por": "director",
+ "nota": "S050 v2 (23/12 12:30): corrige el reloj que tapaba el título del gancho y escenas con pocos dibujos (vistos en la hoja de P037); misma voz. S051 ¿Por qué huele la transpiración? (I085, cat. A, ocaso + rayosx/archivo, voz Marcos, 24/12 19:30): PILOTO DEL MOTOR 2D (r019 fase 1, orden C001), se compara con Remotion en el release (comparar_motor) y Remotion es el respaldo automático."
+}
