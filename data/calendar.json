@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-22T09:20:00-03:00",
+ "actualizado": "2026-12-22T21:00:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -708,12 +708,11 @@
    "tipo": "corto",
    "pieza": "S043",
    "plataformas": [
-    "youtube",
     "instagram",
     "tiktok"
    ],
    "pedido": "P031",
-   "nota": "El día más caluroso de Buenos Aires: 43,3 °C el 29/01/1957 (I051, cat. H, flat + archivo, estilo cine, voz Martin), serie datos, sin remisión al largo (R15). Pedido P031 (17/12). YouTube al backlog. | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: sin programar (IG/TikTok 10/10 tras S042); se programa cuando salga S033 esta noche (próximo ciclo). | 19/12 08:00: IG 23/12 19:30 y TikTok 21:00 programados en Buffer (cupo liberado por S034). YouTube: backlog."
+   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El día más caluroso de Buenos Aires: 43,3 °C el 29/01/1957 (I051, cat. H, flat + archivo, estilo cine, voz Martin), serie datos, sin remisión al largo (R15). Pedido P031 (17/12). YouTube al backlog. | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: sin programar (IG/TikTok 10/10 tras S042); se programa cuando salga S033 esta noche (próximo ciclo). | 19/12 08:00: IG 23/12 19:30 y TikTok 21:00 programados en Buffer (cupo liberado por S034). YouTube: backlog."
   },
   {
    "fecha": "2026-12-24",
@@ -721,12 +720,11 @@
    "tipo": "corto",
    "pieza": "S044",
    "plataformas": [
-    "youtube",
     "instagram",
     "tiktok"
    ],
    "pedido": "P032",
-   "nota": "El pan dulce nació en Milán (I063, cat. H, stickman + archivo, estilo cine, voz Martin), estacional Nochebuena, serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: 24/12 ya tiene S028 19:30 → backlog (1 subida por día). | 18/12 08:55: listo (P032); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: IG 24/12 12:30 y TikTok 13:00 programados en Buffer. YouTube: backlog."
+   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El pan dulce nació en Milán (I063, cat. H, stickman + archivo, estilo cine, voz Martin), estacional Nochebuena, serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: 24/12 ya tiene S028 19:30 → backlog (1 subida por día). | 18/12 08:55: listo (P032); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: IG 24/12 12:30 y TikTok 13:00 programados en Buffer. YouTube: backlog."
   },
   {
    "fecha": "2026-12-24",
@@ -747,11 +745,10 @@
    "tipo": "corto",
    "pieza": "S046",
    "plataformas": [
-    "youtube",
     "instagram",
     "tiktok"
    ],
-   "nota": "¿Por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, estilo cine, voz Marcos), estacional fiestas, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog (1 subida por día). | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 15:16: IG 25/12 12:30 (6b281b75544619e1602a5acd) y TikTok 13:00 (6b281b75c7a6e541bd54f6eb) programados en Buffer (Vigilancia tarde; cupo liberado por S045). YouTube: backlog.",
+   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | ¿Por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, estilo cine, voz Marcos), estacional fiestas, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog (1 subida por día). | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 15:16: IG 25/12 12:30 (6b281b75544619e1602a5acd) y TikTok 13:00 (6b281b75c7a6e541bd54f6eb) programados en Buffer (Vigilancia tarde; cupo liberado por S045). YouTube: backlog.",
    "pedido": "P034"
   },
   {
@@ -773,18 +770,19 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026)."
+   "nota": "22/12 Gerente General: programar L009 en Buffer a las 21:50 (24 h 10 min después de S026, 27/12 21:40). | pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026).",
+   "hora_real": "21:50"
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer sigue con el suyo a las 19:30.",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001.",
   "plan": [
    {
     "fecha": "2026-12-22",
     "hora": "12:30",
     "pieza": "S037",
-    "estado": "programado",
+    "estado": "publicado",
     "video_id": "a_2a56aUQ0M"
    },
    {
@@ -796,32 +794,109 @@
    {
     "fecha": "2026-12-24",
     "hora": "12:30",
-    "pieza": "S045",
+    "pieza": "S044",
     "estado": "pendiente"
    },
    {
     "fecha": "2026-12-25",
     "hora": "12:30",
-    "pieza": "S047",
+    "pieza": "S045",
     "estado": "pendiente"
    },
    {
     "fecha": "2026-12-26",
     "hora": "12:30",
-    "pieza": "S048",
+    "pieza": "S050",
     "estado": "pendiente"
    },
    {
     "fecha": "2026-12-27",
     "hora": "12:30",
-    "pieza": "S033",
+    "pieza": "S051",
     "estado": "pendiente"
    },
    {
     "fecha": "2026-12-28",
     "hora": "12:30",
+    "pieza": "S046",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2026-12-29",
+    "hora": "12:30",
+    "pieza": "S047",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2026-12-30",
+    "hora": "12:30",
+    "pieza": "S048",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2026-12-31",
+    "hora": "12:30",
+    "pieza": "S033",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "12:30",
     "pieza": "S025",
     "estado": "pendiente"
+   }
+  ]
+ },
+ "youtube_buffer": {
+  "nota": "22/12 Gerente General. Una publicación de YouTube por Buffer cada 24 h REALES desde la salida anterior: programar cada una 10 min más tarde que la del día previo. Un día sin publicación por Buffer permite volver a las 19:30.",
+  "plan": [
+   {
+    "fecha": "2026-12-22",
+    "hora": "20:50",
+    "pieza": "S034",
+    "estado": "publicado"
+   },
+   {
+    "fecha": "2026-12-23",
+    "hora": "21:00",
+    "pieza": "S035",
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-24",
+    "hora": "21:10",
+    "pieza": "S028",
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-25",
+    "hora": "21:20",
+    "pieza": "S030",
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-26",
+    "hora": "21:30",
+    "pieza": "S032",
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-27",
+    "hora": "21:40",
+    "pieza": "S026",
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-28",
+    "hora": "21:50",
+    "pieza": "L009",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2026-12-29",
+    "hora": "22:00",
+    "pieza": "S039",
+    "estado": "programado"
    }
   ]
  }

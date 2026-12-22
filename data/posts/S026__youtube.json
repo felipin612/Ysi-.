@@ -2,7 +2,7 @@
  "id": "S026",
  "plataforma": "youtube",
  "post_id": "6b1d8f84669944ad5febe15b",
- "programado": "2026-12-27T20:00:00-03:00",
+ "programado": "2026-12-27T21:40:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-12T15:17:23-03:00",
@@ -39,6 +39,10 @@
   {
    "t": "2026-12-17T07:53:48-03:00",
    "programado": "2026-12-27T20:00:00-03:00"
+  },
+  {
+   "t": "2026-12-22T20:52:33-03:00",
+   "programado": "2026-12-27T21:40:00-03:00"
   }
  ],
  "reprogramaciones": "1",

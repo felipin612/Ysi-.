@@ -2,7 +2,7 @@
  "id": "S039",
  "plataforma": "youtube",
  "post_id": "6b281b8c544619e1602a634d",
- "programado": "2026-12-29T19:30:00-03:00",
+ "programado": "2026-12-29T22:00:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-20T15:16:55-03:00",
@@ -13,5 +13,11 @@
  "idea": "I070",
  "titulo": "¿Por qué te da hipo? El hombre que lo tuvo 68 años",
  "duracion": 44.95,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T20:52:33-03:00",
+   "programado": "2026-12-29T22:00:00-03:00"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "id": "S032",
  "plataforma": "youtube",
  "post_id": "6b1fdda89ed4ec8b39758cdc",
- "programado": "2026-12-26T19:30:00-03:00",
+ "programado": "2026-12-26T21:30:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-14T09:14:43-03:00",
@@ -34,6 +34,10 @@
   {
    "t": "2026-12-21T15:16:12-03:00",
    "nota": "21/12 tarde: el post falló el 20/12 19:22 ART por el límite diario de YouTube (publicación manual desde Buffer junto con S036); reprogramado una vez a su horario original 26/12 19:30"
+  },
+  {
+   "t": "2026-12-22T20:52:33-03:00",
+   "programado": "2026-12-26T21:30:00-03:00"
   }
  ],
  "nota": "21/12 tarde: el post falló el 20/12 19:22 ART por el límite diario de YouTube (publicación manual desde Buffer junto con S036); reprogramado una vez a su horario original 26/12 19:30"
