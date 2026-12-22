@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-22",
+ "frases": {
+  "s01": {
+   "text": "Recién salido, tu sudor no huele a nada.",
+   "generation_id": "zTBdE6YGm5q0700XrRGM"
+  },
+  "s02": {
+   "text": "¿Entonces quién tiene la culpa de ese ascensor lleno en enero?",
+   "generation_id": "eQXjZo2OC5leoOV1u2Hy"
+  },
+  "s03": {
+   "text": "Resulta que tenés dos tipos de sudor. ¡Dos!",
+   "generation_id": "jzHk93IPTSLrqEtRbbmc"
+  },
+  "s04": {
+   "text": "Uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. ¡Un crack!",
+   "generation_id": "FSEGHfyB9eDmLkvQlK8V"
+  },
+  "s05": {
+   "text": "El otro sale en las axilas… ¡y tampoco huele! Pero para alguien es un banquete.",
+   "generation_id": "GdM8T7p6bCGSoSu99gRd"
+  },
+  "s06": {
+   "text": "Ahí vive una bacteria. Tu inquilina… y no paga alquiler.",
+   "generation_id": "zpxANJ1Ruig30oS6HkIW"
+  },
+  "s07": {
+   "text": "Rompe ese sudor… ¿y a qué huele? A azufre, a carne o a cebolla.",
+   "generation_id": "VOBXIY7gxMhhInKHv3nz"
+  },
+  "s08": {
+   "text": "¡Y se siente con apenas una parte en un billón!",
+   "generation_id": "LYZ3uKREUlHFbQHDgkwh"
+  },
+  "s09": {
+   "text": "¿Lo más loco? Esa maquinaria podría tener sesenta millones de años.",
+   "generation_id": "2GzZTJU1VIghcrcMDM4D"
+  },
+  "s10": {
+   "text": "Ese olor es más viejo que la humanidad. ¡No lo inventaste vos en el gimnasio!",
+   "generation_id": "eb9kqqAfZWVwQSeBTBvk"
+  },
+  "s11": {
+   "text": "O sea: vos pusiste la comida. ¡El olor lo cocinan ellas!",
+   "generation_id": "V3MSXOZfLRB76y57i0t1"
+  },
+  "s12": {
+   "text": "En un ascensor lleno, ¿avisás… o aguantás la respiración?",
+   "generation_id": "eBmZxTiGAP314UvTzglF"
+  }
+ }
+}

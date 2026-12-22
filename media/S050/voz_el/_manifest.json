@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator) por orden de Felipe, correo 14/12 09:20 ART, con voice_settings del 16/12 20:16 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa como toma ElevenLabs si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-22",
+ "frases": {
+  "s01": {
+   "text": "¿Te despertás justo antes de que suene la alarma?",
+   "generation_id": "fc5WaIVzx5eMtNnGQFz9"
+  },
+  "s02": {
+   "text": "Cinco cincuenta y nueve. ¿Quién te avisó?",
+   "generation_id": "70yp5JpDpjAAQVa3E9HL"
+  },
+  "s03": {
+   "text": "En mil novecientos noventa y nueve, lo pusieron a prueba.",
+   "generation_id": "9vUGoRE6Bz5y6VjzgtIG"
+  },
+  "s04": {
+   "text": "A unos les dijeron: mañana, a las seis. A otros, a las nueve. ¡Suertudos!",
+   "generation_id": "dOeXSnxJs0UDHgnRS2sz"
+  },
+  "s05": {
+   "text": "¿Y qué vieron? Una hora antes, en la sangre subía una hormona.",
+   "generation_id": "GiakebMMSX8nkIgk1oYd"
+  },
+  "s06": {
+   "text": "Es un despertador químico: ayuda a prender el cuerpo.",
+   "generation_id": "VBPq78ihPh4ibzzYnl1P"
+  },
+  "s07": {
+   "text": "Pero espera: a algunos del grupo de las nueve los despertaron a las seis. ¡Sorpresa!",
+   "generation_id": "I33J1f2ph5aEb6Xw4fMq"
+  },
+  "s08": {
+   "text": "¡Y ahí, la hormona no había subido!",
+   "generation_id": "IRRLPQxrYSkppD4SjHl2"
+  },
+  "s09": {
+   "text": "O sea: no fue la hora. ¡Fue saber la hora!",
+   "generation_id": "aVFz0o6nLZ29dyLWVArU"
+  },
+  "s10": {
+   "text": "Ojo: no midieron si despertaban solos. Sigue siendo un misterio.",
+   "generation_id": "4AJiLLPwWpDWQlMOnT3K"
+  },
+  "s11": {
+   "text": "¿Y vos? ¿Le ganás a la alarma… o la apagás cinco veces?",
+   "generation_id": "vAA2f9BQ7bR861S90859"
+  }
+ }
+}
