@@ -213,7 +213,8 @@ export const Miniatura = ({s, t}) => {
       {capa(V ? {left: W * 0.02, top: H * 0.04} : {[izq ? 'right' : 'left']: -H * 0.12, top: -H * 0.12}, <Prota nombre={prota} size={sz} rot={izq ? 12 : -12} ink={ink} />)}
       {capa({left: '50%', top: V ? '68%' : '66%', width: W * 1.4, transform: `translate(-50%,-50%) rotate(${izq ? 9 : -9}deg)`, background: ink,
         padding: `${fs * 0.16}px 0`, textAlign: 'center', boxShadow: `0 0 0 14px ${p.acento}`},
-        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: '#fff', textTransform: 'uppercase', letterSpacing: -1}}>
+        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: '#fff', textTransform: 'uppercase', letterSpacing: -1,
+          ...(V ? {width: W * 0.88, margin: '0 auto'} : {})}}>
           <Rich text={s.texto} accent={p.acento} /></div>)}
       {s.etiqueta && capa({[izq ? 'left' : 'right']: W * 0.04, bottom: H * 0.05, background: p.acento, color: ink, fontFamily: FONT, fontWeight: 900,
         fontSize: base * 0.07, padding: `${base * 0.008}px ${base * 0.03}px`, borderRadius: 14, border: `8px solid ${ink}`, transform: 'rotate(-3deg)'}, s.etiqueta)}

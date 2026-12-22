@@ -287,9 +287,13 @@ def comparar_motores(pieza, sbp, mp4, motor):
         else:
             run("node", "motor2d/render.mjs", str(sbp), str(b))
         dur = json.loads(sbp.read_text())["duracion_total"]
-        f = f"fps=1/{max(1.0, dur / 8):.2f},scale=240:-1,tile=8x1"
-        run("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp4), "-i", str(b), "-filter_complex",
-            f"[0:v]{f}[a];[1:v]{f}[b];[a][b]vstack", "-frames:v", "1", "-q:v", "4", str(hoja))
+        # Una hoja por motor y después se apilan: un solo filtro con las dos entradas hacía caer ffmpeg en el runner (P038).
+        hs = []
+        for v in (mp4, b):
+            h = v.with_name(v.stem + "_tira.jpg")
+            run("ffmpeg", "-loglevel", "error", "-y", "-i", str(v), "-vf", f"fps=1/{max(1.0, dur / 8):.2f},scale=240:-2,tile=8x1", "-frames:v", "1", "-q:v", "4", str(h))
+            hs.append(h)
+        run("ffmpeg", "-loglevel", "error", "-y", "-i", str(hs[0]), "-i", str(hs[1]), "-filter_complex", "vstack", "-q:v", "4", str(hoja))
         return [b, hoja]
     except Exception as e:
         state("event", "aviso", "animacion", f"{pieza}: no se pudo hacer la comparación de motores ({str(e)[:120]})", "La pieza sigue normal")

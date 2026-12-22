@@ -223,5 +223,14 @@
    "ajustes": "Se sacó el estudio de 1979 (alargaba y es de 15 personas) y se agregó el límite honesto del experimento."
   },
   "hipotesis_aprendizaje": "cierre con dos equipos (le ganás / la apagás) para medir comentarios"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: reloj propio al centro con cinta y '5:59', legible en la vista en celular.",
+  "voz": "Sí: 11 tomas del conector con Marcos, GATE PASS y audio limpio aceptado.",
+  "visual_narracion": "Sí: reloj, papel de archivo de 1999, dos grupos lado a lado y vista por dentro con la hormona.",
+  "recursos": "Aceptable: fondos sencillos de Remotion; el motor 2D llena más las escenas.",
+  "ritmo": "Sí: 11 escenas en 34,8 s.",
+  "profesional": "Sí, tras la v2: el reloj ya no tapa el título (16 cuadros revisados).",
+  "ganas_de_compartir": "Sí: cierre con dos equipos (le ganás / la apagás)."
  }
 }
