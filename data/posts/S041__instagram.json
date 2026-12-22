@@ -4,7 +4,7 @@
  "post_id": "6b2510b647b7af46067aa9c8",
  "programado": "2026-12-22T19:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "borrador",
  "registrado": "2026-12-18T07:53:46-03:00",
  "sha256": "a551e50386bd7f0cbb0ba0c273664935fc88732f6391d09d32555e60c13ddcd0",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I071",
  "titulo": "¿Por qué el cielo es celeste y el atardecer naranja?",
  "duracion": 37.09,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T02:16:07-03:00",
+   "estado": "borrador"
+  },
+  {
+   "t": "2026-12-22T02:16:07-03:00",
+   "nota": "22/12 Gerente General: a borrador, repite el tema de S017/S018 (10 y 11/12). No publicar."
+  }
+ ],
+ "nota": "22/12 Gerente General: a borrador, repite el tema de S017/S018 (10 y 11/12). No publicar."
 }

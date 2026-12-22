@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-22T02:10
-156 entradas vigentes de 164 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-22T02:16
+157 entradas vigentes de 167 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -57,11 +57,13 @@
 - M0081 [regla] Prioridad Shorts; largos 1-2 por semana (2026-12-13)
 - M0114 [regla] Estándar de calidad profesional (r015) (2026-12-16)
 - M0163 [regla] Gerente General manda mejoras directo a Producción (2026-12-22)
+- M0165 [regla] Felipe no toma decisiones; decide el Gerente General (2026-12-22)
 - M0120 [correccion] Récord de calor de Buenos Aires: 43,3 °C (1957) (2026-12-17)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 
 ## publicacion
 - M0134 [regla] Publicar sin pedir permiso, con descripción, miniatura y etiquetas (2026-12-19)
+- M0166 [correccion] El límite de YouTube es del plan gratis de Buffer: 1 por día (2026-12-22)
 - M0028 [preferencia] Ritmo de cortos (2026-12-10)
 - M0143 [preferencia] Publicaciones manuales de Felipe en Buffer no son alerta (2026-12-19)
 

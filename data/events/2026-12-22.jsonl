@@ -1,1 +1,2 @@
 {"t": "2026-12-22T02:10:40-03:00", "nivel": "info", "origen": "gerente", "mensaje": "Canal directo Gerente General -> Producción creado (data/ceo). Primera orden C001: motor 2D principal por etapas", "solucion": "Producción la toma en su próximo ciclo"}
+{"t": "2026-12-22T02:16:08-03:00", "nivel": "aviso", "origen": "gerente", "mensaje": "YouTube frenado por el tope de Buffer gratis (1 por día), no por YouTube", "solucion": "Orden urgente C002: segundo Short diario por Windsor. S040/S041 a borrador por repetidos; S042 y S049 adelantados al 22/12"}

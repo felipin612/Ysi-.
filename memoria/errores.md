@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0166 · correccion · publicacion · El límite de YouTube es del plan gratis de Buffer: 1 por día
+   Buffer gratis permite 1 publicación de YouTube por canal cada 24 h (el error lo dice y la ayuda lo confirma). No es un límite de YouTube ni falta verificar el teléfono. Windsor gratis suma 1 subida por día. Combinación: Buffer 19:30 + Windsor 12:30 (C002). Corrige M0101, M0108 y M0109.
+   fuente: Buffer API y ayuda de Buffer, 22/12 · registrada 2026-12-22T02:16
+
 M0162 · correccion · estadisticas · Windsor limita a 30 días de historia
    Windsor (cuenta de prueba) solo entrega 30 días de historia: consultas desde el 20/11 fallaron. Pedir ventanas dentro de 30 días y guardar el histórico en data/stats.
    fuente: ciclo informe 21/12 · registrada 2026-12-21T20:00

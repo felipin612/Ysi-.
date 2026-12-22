@@ -4,7 +4,7 @@
  "post_id": "6b242695f37d72205bd7f8e6",
  "programado": "2026-12-22T13:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "borrador",
  "registrado": "2026-12-17T15:14:54-03:00",
  "sha256": "fcdcd596c80e0664be29d3be6e8b4b28cbf9f8673ebf5908d4f08651ad48dab6",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I069",
  "titulo": "¿Por qué bostezamos y por qué se contagia?",
  "duracion": 43.72,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T02:16:07-03:00",
+   "estado": "borrador"
+  },
+  {
+   "t": "2026-12-22T02:16:07-03:00",
+   "nota": "22/12 Gerente General: a borrador, repite el tema de S017/S018 (10 y 11/12). No publicar."
+  }
+ ],
+ "nota": "22/12 Gerente General: a borrador, repite el tema de S017/S018 (10 y 11/12). No publicar."
 }

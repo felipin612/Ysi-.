@@ -1,0 +1,23 @@
+{
+  "id": "C002",
+  "fecha": "2026-12-22",
+  "estado": "pendiente",
+  "prioridad": 0,
+  "urgente": true,
+  "titulo": "Volver a 2 Shorts diarios en YouTube: Buffer 19:30 + Windsor 12:30",
+  "decision": "Felipe delegó todas las decisiones en el Gerente General (chat 22/12). Es la orden más urgente: se hace AL EMPEZAR el ciclo, antes de producir.",
+  "que_hacer": [
+    "Cada mañana subir 1 Short a YouTube con Windsor execute_action (youtube, cuenta 133864, upload_video): privacy_status private, publish_at 12:30 ART del mismo día, made_for_kids false; título, descripción, etiquetas y categoría de meta.json. Plan del 22 al 28/12: S037, S029, S045, S047, S048, S033, S025 (data/calendar.json, youtube_segunda_via).",
+    "video_url: rama publicar si el archivo está; si no, https://github.com/felipin612/Ysi-./releases/download/p-<ID>/<ID>.mp4 (S037, S029, S033 y S025 ya no están en publicar). Son las versiones finales: GATE PASS y audio aceptado comprobados el 22/12 en los 7.",
+    "Si la subida se hace después de las 12:15, usar publish_at 14:00. Máximo 1 subida por día por Windsor (tope del plan gratis, se reinicia 05:00 ART). Si da error, no repetir a ciegas: revisar get_action_history para no duplicar.",
+    "Registrar: posts.py add <ID> youtube <video_id> <fecha> y posts.py update <ID> youtube via windsor; poner la miniatura <ID>_mini.jpg y marcar estado en el plan.",
+    "Buffer: máximo 1 publicación de YouTube cada 24 h reales entre una y otra. En los días de largo, el largo va por Buffer y el Short de ese día por Windsor.",
+    "Después del 28/12 seguir con las piezas que no hayan salido en YouTube (S042, S043, S046, S049 y las nuevas). Nunca S040, S041, S010 ni S038: repetidas o vencidas."
+  ],
+  "evidencia": "Dato: del 5 al 13/12 salieron 17 Shorts en YouTube y hubo unas 2.000 vistas por día; del 14 al 19/12, unas 545 por día con 1 Short o menos. Dato: Buffer respondió el 22/12 que el máximo diario para YouTube es 1, y su ayuda lo confirma para el plan gratis: https://support.buffer.com/articles/using-youtube-shorts-with-buffer-Jl8iR6jIck. Corrige M0101 y M0108: no era un límite de YouTube ni falta verificar el teléfono. Hipótesis: lo que sube Windsor no cuenta para el tope de Buffer (el 10 y el 12/12 convivieron 2 posts de Buffer y 1 de Windsor sin rechazo); comprobarlo con el post de Buffer de hoy 19:30.",
+  "metrica": "Shorts publicados por semana en YouTube y vistas diarias del canal",
+  "linea_base": "4 Shorts del 14 al 21/12; 545 vistas por día del 14 al 19/12 (Windsor)",
+  "criterio": "Se adopta si en 7 días salen al menos 12 Shorts sin rechazos y la mediana por Short no cae más de 25 %. Si Buffer rechaza el de las 19:30 por culpa del de Windsor, pasar el de Windsor a después del de Buffer y avisar.",
+  "avance": [],
+  "resultado": null
+}

@@ -9,6 +9,8 @@ Secciones, en este orden:
 
 **Estado general** (1 línea + semáforo)
 
+**Gerencia** (orden de Felipe 22/12; va justo después del estado general, máximo 8 líneas, lenguaje simple): ¿el proyecto sigue en pie como se pensó? (sí / con desvíos: cuáles y qué se hace); qué decidió el Gerente General y por qué (último `data/ceo/diario/`, que es de la noche anterior, y `data/ceo/ordenes/`); estado de cada orden abierta (pendiente, en curso, implementada, funciona, revertida); si creció o no respecto de hace 7 días. Nunca pedirle decisiones a Felipe. Si falta el diario de gerencia de anoche, decirlo como falla.
+
 **A. Resumen general**: qué pasó hoy; videos producidos (renderizados con GATE PASS); videos terminados; publicados; programados; tareas completadas y pendientes (de data/state.json); estado del sistema.
 
 **B. YouTube**: vistas, nuevos suscriptores (ganados − perdidos), minutos vistos, retención disponible (% visto medio), CTR (Windsor no lo ofrece: decirlo), mejores y peores videos, rendimiento Shorts vs largos (por separado, sin mezclar).

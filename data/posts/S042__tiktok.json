@@ -2,7 +2,7 @@
  "id": "S042",
  "plataforma": "tiktok",
  "post_id": "6b25781f582f23ac1bfb0280",
- "programado": "2026-12-23T13:00:00-03:00",
+ "programado": "2026-12-22T13:00:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-18T15:14:59-03:00",
@@ -13,5 +13,11 @@
  "idea": "I077",
  "titulo": "¿Es cierto que usamos solo el 10 % del cerebro?",
  "duracion": 45.98,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T02:16:08-03:00",
+   "programado": "2026-12-22T13:00:00-03:00"
+  }
+ ]
 }

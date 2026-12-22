@@ -15,10 +15,12 @@ M0143 · preferencia · publicacion · Publicaciones manuales de Felipe en Buffe
    Felipe a veces publica videos a mano desde Buffer. No tratarlo como falla ni alerta, no duplicar.
    fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 
+## correccion
+M0166 · correccion · publicacion · El límite de YouTube es del plan gratis de Buffer: 1 por día
+   Buffer gratis permite 1 publicación de YouTube por canal cada 24 h (el error lo dice y la ayuda lo confirma). No es un límite de YouTube ni falta verificar el teléfono. Windsor gratis suma 1 subida por día. Combinación: Buffer 19:30 + Windsor 12:30 (C002). Corrige M0101, M0108 y M0109.
+   fuente: Buffer API y ayuda de Buffer, 22/12 · registrada 2026-12-22T02:16
+
 ## conocimiento
-M0029 · conocimiento · publicacion · Límite diario de YouTube en Buffer
-   Buffer rechaza el 3.er post de YouTube del día. En días de largo, el corto de las 19:30 va por Windsor upload_video (private + publish_at) y su post de Buffer pasa a borrador.
-   fuente: CLAUDE.md 09/12 (S015) · registrada 2026-12-10T18:54
 M0052 · conocimiento · publicacion [HIPÓTESIS] · Buffer create_post acepta video por URL
    assets: [{video: {url: <raw publicar>, metadata: {thumbnailOffset: 0}}}] funciona sin upload_asset (7 posts creados 12/12).
    fuente: ciclo Vigilancia 12/12 tarde · registrada 2026-12-12T15:18
@@ -76,12 +78,11 @@ M0108 · error · publicacion · daily posting limit con 1 sola subida (S027 15/
 M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
    Con 10 programados por canal, S035 YouTube (19/12 19:30) se programa recién cuando sale S026 (15/12 13:00). 20/12 12:30 de YouTube lo ocupa S024: S036 debe ir a otro horario o por Windsor tras contar las subidas de 24 h.
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
-M0109 · metodo · publicacion [HIPÓTESIS] · YouTube: 1 subida por día a la noche, ≥22 h entre subidas
-   Desde 16/12: cada día una sola subida a YouTube (largo 18:00 o Short 19:30); Shorts de YouTube a las 19:30, no 12:30/13:00; nada de Windsor extra en días de largo. Backlog de YouTube (S029, S033, S036–S041) después del 26/12. Reemplaza M0105 (máx. 1 Short por día, que no evitó el rechazo de S028).
-   fuente: ciclo Vigilancia 16/12 tarde · registrada 2026-12-16T15:17
 M0138 · metodo · publicacion · Cupo de Buffer liberado: programar en cuanto salen los anteriores
    19/12: con S034 IG/TikTok enviados quedaron 8/10 por canal y entraron S043 y S044 (subir con upload_asset desde la rama publicar y create_post con el id). S045 IG/TikTok queda esperando cupo (sale 19/12 S035).
    fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
 
 ## Archivo (reemplazadas, archivadas, vencidas)
+- M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer
 - M0105 [reemplazada → M0109] YouTube: máx. 1 Short por día al programar
+- M0109 [reemplazada] YouTube: 1 subida por día a la noche, ≥22 h entre subidas

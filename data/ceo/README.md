@@ -13,4 +13,7 @@ Orden de Felipe (chat 22/12/2026): el Gerente General investiga todos los días 
 ## Límites
 - Mandan siempre las "Reglas que nunca se rompen" de CLAUDE.md: costo cero, GATE PASS, nada inventado, nada borrado, nada copiado.
 - Una sola mejora en prueba por vez sobre la misma etapa, para saber qué causó el resultado.
-- Necesitan la aprobación de Felipe, no van por acá: gastar dinero, borrar contenido, cuentas y permisos, cambiar la identidad o los narradores, y cambiar cuánto se publica o cancelar publicaciones ya programadas.
+- Felipe delegó todas las decisiones en el Gerente General (chat 22/12): no se le pide que elija nada. El Gerente General decide también cuánto se publica, los formatos, el calendario y mover publicaciones programadas.
+- Lo que no se hace, y por eso tampoco se le pregunta: gastar dinero, borrar contenido publicado o historial, tocar cuentas, claves o permisos. Si algo solo puede hacerlo él (un inicio de sesión, por ejemplo), va por correo como alerta.
+- Se cuida la idea original: preguntas curiosas en español, Shorts como motor, largos, identidad y voces elegidas por Felipe.
+- Una orden con `"urgente": true` se hace al empezar el ciclo, antes de producir.

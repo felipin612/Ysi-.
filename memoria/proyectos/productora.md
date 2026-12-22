@@ -30,6 +30,9 @@ M0114 · regla · productora · Estándar de calidad profesional (r015)
 M0163 · regla · productora · Gerente General manda mejoras directo a Producción
    El Gerente General investiga a diario (20:41 ART) y deja máx. 1 orden por día en data/ceo/ordenes/C###.json; Producción la toma al día siguiente después de cubrir los Shorts. Límites y estados: data/ceo/README.md.
    fuente: chat 22/12 · registrada 2026-12-22T02:10
+M0165 · regla · productora · Felipe no toma decisiones; decide el Gerente General
+   Felipe delegó todas las decisiones. Solo recibe el informe diario por correo, con la sección Gerencia. No pedirle elecciones; siguen las reglas que nunca se rompen.
+   fuente: chat 22/12 · registrada 2026-12-22T02:16
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días
@@ -61,6 +64,9 @@ M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o cre
 M0160 · decision · productora · Motor 2D: fase 0 cumplida el 21/12; sigue fase 1
    21/12: prueba Luna 2D filmada en Actions y revisada; correo enviado a Felipe. Próximo: fase 1 = tipos de escena de Shorts (numero, barras, comparacion, lista, iconos, mapa), stickers de ilustraciones.py como SVG, 2 escenarios por tema con arte2d.py, conexión en produce.py (motor=motor2d, respaldo Remotion) y Short piloto con los dos motores. Hueco 25/12 19:30 sin pieza: candidata I087 (sistema viral 21/12).
    fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:11
+M0167 · decision · productora · Largos: 1 por semana, lunes
+   Se mantiene 1 largo semanal; jueves opcional en pausa: 6 largos con entre 1 y 9 vistas, muestra chica. Revisar con más datos.
+   fuente: chat 22/12 · registrada 2026-12-22T02:16
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal

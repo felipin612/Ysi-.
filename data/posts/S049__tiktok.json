@@ -2,7 +2,7 @@
  "id": "S049",
  "plataforma": "tiktok",
  "post_id": "6b27bc26ba690c34a13ef8ae",
- "programado": "2026-12-24T21:00:00-03:00",
+ "programado": "2026-12-22T21:00:00-03:00",
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-20T08:29:51-03:00",
@@ -13,5 +13,11 @@
  "idea": "I083",
  "titulo": "¿Por qué el mar es salado y los ríos no? La culpa es de la lluvia",
  "duracion": 54.21,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T02:16:08-03:00",
+   "programado": "2026-12-22T21:00:00-03:00"
+  }
+ ]
 }
