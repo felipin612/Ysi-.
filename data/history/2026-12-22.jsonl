@@ -49,3 +49,13 @@
 {"t": "2026-12-22T09:14:13-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S051 (primer cuadro del video)"]}
 {"t": "2026-12-22T09:14:13-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S051", "50"]}
 {"t": "2026-12-22T09:14:22-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S051: GATE PASS"]}
+{"t": "2026-12-22T09:18:18-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t010 (22/12): sin cambios de algoritmo; pista propia: sueño/cerebro/miedo rinden más; 2 ideas nuevas", "100"]}
+{"t": "2026-12-22T09:18:19-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "I087 (S050) e I085 (S051); 2 ideas nuevas (I088, I089); 43 libres", "100"]}
+{"t": "2026-12-22T09:18:19-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S050 alarma (viral) y S051 sudor: GUION OK", "100"]}
+{"t": "2026-12-22T09:18:19-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S050 (Nature 1999, NPR, Psychology Today) y S051 (Univ. de York, NPR, Science News Explores)", "100"]}
+{"t": "2026-12-22T09:18:20-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S050 noche/Remotion; S051 ocaso/motor2d; portadas centro y diagonal", "100"]}
+{"t": "2026-12-22T09:18:20-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Motor 2D fase 1 cumplida: piloto S051 comparado con Remotion; 4 dibujos nuevos", "100"]}
+{"t": "2026-12-22T09:18:21-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "C002: S037 sale 12:30 por Windsor; S034 19:30 por Buffer; L007 con miniatura y etiquetas", "100"]}
+{"t": "2026-12-22T09:18:21-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S050 (23/12 12:30) y S051 (24/12 19:30) programados", "100"]}
+{"t": "2026-12-22T09:18:21-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S050 (23/12 13:00) y S051 (24/12 21:00) programados", "100"]}
+{"t": "2026-12-22T09:18:22-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "22/12: S037 a YouTube por Windsor (12:30), S050 y S051 programados (23 y 24/12), t010; motor 2D fase 1 cumplida; ElevenLabs 8.086 de 124.532. Falta: Short del 25/12 19:30 y L009 (pedido hasta 26/12)", "100"]}

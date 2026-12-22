@@ -67,6 +67,25 @@ M0160 · decision · productora · Motor 2D: fase 0 cumplida el 21/12; sigue fas
 M0167 · decision · productora · Largos: 1 por semana, lunes
    Se mantiene 1 largo semanal; jueves opcional en pausa: 6 largos con entre 1 y 9 vistas, muestra chica. Revisar con más datos.
    fuente: chat 22/12 · registrada 2026-12-22T02:16
+M0170 · decision · productora · Motor 2D fase 1 cumplida con S051; sigue fase 2 paso 1
+   S051 (sudor) es el piloto con motor2d: GATE PASS, audio aceptado, filmación 204 s en Actions, comparado con Remotion (research/motor2d/). Se ve más lleno y legible. Fase 2: alternar 1 Short motor2d y 1 Remotion por día hasta 5 de cada uno; medir % visto en YouTube (base 48,5 %).
+   fuente: ciclo Producción 22/12 (C001) · registrada 2026-12-22T09:05
+
+## error
+M0169 · error · productora · El ícono del gancho tapaba el título y varias escenas quedaban vacías; GATE PASS
+   qué: S050 (P037) con Remotion
+   falló: El ícono del gancho tapaba el título y varias escenas quedaban vacías; GATE PASS no lo detecta
+   causa: Un título de 3 palabras en 9:16 ocupa el lugar del ícono suelto; escena texto con personaje: false y un solo sticker
+   solución: Usar objeto en la mano en vez de iconos en el gancho y sumar personaje y stickers; nueva versión en P038
+   la próxima: Antes de subir un pedido, sacar cuadros con --still (Remotion) o --stills (motor2d) y mirarlos
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T08:18
+M0171 · error · productora · El texto de la banda salía cortado a los lados; miniatura_check no lo detecta
+   qué: Portada 'diagonal' en 9:16 (S051, P038)
+   falló: El texto de la banda salía cortado a los lados; miniatura_check no lo detecta
+   causa: La letra se calcula para 3 líneas pero la banda mide 1,4 veces el ancho y el texto no se partía
+   solución: Ancho del texto limitado a 0,88 W en vertical (Miniatura.jsx)
+   la próxima: Sacar la portada con render.mjs --still antes de subir el pedido, sobre todo con composiciones nuevas en vertical
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T09:05
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -78,4 +97,10 @@ M0128 · metodo · productora · Orden 18/12 estrategia viral llegó con P032 en
 M0158 · metodo · productora · Motor 2D: cómo filmar y fabricar arte
    motor2d/render.mjs (misma interfaz que render/render.mjs) filma con playwright-core + Chrome del runner (SwiftShader), 2 páginas en paralelo, JPEG→ffmpeg; Luna 2D 13,1 s = 393 cuadros en 62 s (≈0,16 s/cuadro). Arte con motor2d/blender/arte2d.py (bpy 4.5, Cycles emisión plana + Freestyle, ~6 s por capa 2048x1024). Fuente Anton desde npm @fontsource/anton (github.com/google/fonts no es accesible desde la sesión). Los workflows necesitan apt-get install ffmpeg (el runner no lo trae).
    fuente: ciclo Producción 21/12 · registrada 2026-12-21T08:08
+M0168 · metodo · productora · Voz por conector: dos vencimientos = dos disparos
+   Si las URLs firmadas de ElevenLabs traen Expires distintos (se redondean por hora), voz_conector.yml se dispara una vez por cada Expires. La URL corta (Expires, KeyName, Signature) está en media[].url. No esperar más de ~110 s en un solo comando.
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T08:18
+M0172 · metodo · productora · C002: Short diario por Windsor desde el release
+   upload_video acepta https://github.com/felipin612/Ysi-./releases/download/p-<ID>/<ID>.mp4 (privado + publish_at 12:30 ART) y después update_video_thumbnail con <ID>_mini.jpg del release. Primer uso 22/12: S037 (a_2a56aUQ0M).
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T09:05
 

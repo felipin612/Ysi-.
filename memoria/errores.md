@@ -2,6 +2,22 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0171 · error · productora · El texto de la banda salía cortado a los lados; miniatura_check no lo detecta
+   qué: Portada 'diagonal' en 9:16 (S051, P038)
+   falló: El texto de la banda salía cortado a los lados; miniatura_check no lo detecta
+   causa: La letra se calcula para 3 líneas pero la banda mide 1,4 veces el ancho y el texto no se partía
+   solución: Ancho del texto limitado a 0,88 W en vertical (Miniatura.jsx)
+   la próxima: Sacar la portada con render.mjs --still antes de subir el pedido, sobre todo con composiciones nuevas en vertical
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T09:05
+
+M0169 · error · productora · El ícono del gancho tapaba el título y varias escenas quedaban vacías; GATE PASS
+   qué: S050 (P037) con Remotion
+   falló: El ícono del gancho tapaba el título y varias escenas quedaban vacías; GATE PASS no lo detecta
+   causa: Un título de 3 palabras en 9:16 ocupa el lugar del ícono suelto; escena texto con personaje: false y un solo sticker
+   solución: Usar objeto en la mano en vez de iconos en el gancho y sumar personaje y stickers; nueva versión en P038
+   la próxima: Antes de subir un pedido, sacar cuadros con --still (Remotion) o --stills (motor2d) y mirarlos
+   fuente: ciclo Producción 22/12 · registrada 2026-12-22T08:18
+
 M0166 · correccion · publicacion · El límite de YouTube es del plan gratis de Buffer: 1 por día
    Buffer gratis permite 1 publicación de YouTube por canal cada 24 h (el error lo dice y la ayuda lo confirma). No es un límite de YouTube ni falta verificar el teléfono. Windsor gratis suma 1 subida por día. Combinación: Buffer 19:30 + Windsor 12:30 (C002). Corrige M0101, M0108 y M0109.
    fuente: Buffer API y ayuda de Buffer, 22/12 · registrada 2026-12-22T02:16

@@ -1,7 +1,7 @@
 {
   "id": "C001",
   "fecha": "2026-12-22",
-  "estado": "pendiente",
+  "estado": "en_curso",
   "prioridad": 1,
   "titulo": "El motor 2D pasa a ser el motor principal, en cuanto apruebe el Short piloto",
   "decision": "Felipe quiere que sea el principal y dejó la decisión a criterio del Gerente General (chat 22/12). Decisión: sí, por etapas, sin arriesgar los 2 Shorts diarios.",
@@ -16,6 +16,12 @@
   "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
   "linea_base": "48,5 % visto medio simple (25 Shorts, Windsor, informe del 21/12/2026)",
   "criterio": "Pasa a todos los Shorts si el % visto no cae más de 10 % respecto de Remotion. Si cae más, se vuelve a Remotion y se corrige antes de insistir.",
-  "avance": [],
+  "avance": [
+    {
+      "fecha": "2026-12-22",
+      "que": "Fase 1 cumplida. Motor con 10 tipos de escena, 113 dibujos propios, 4 escenarios nuevos por capas y contorno claro en el personaje (corrige lo visto en la Luna: el título va arriba, los miembros se ven sobre fondo oscuro, 6 escenarios). Piloto S051 (sudor): GATE PASS, audio aceptado, 204 s de filmación en Actions, mirado cuadro a cuadro y comparado con Remotion (research/motor2d/S051_piloto_motor2d_arriba_remotion_abajo.jpg). Sale con motor2d en IG y TikTok el 24/12. produce.py: 2 intentos y respaldo automático a Remotion; meta.motor guarda el motor real.",
+      "falta": "Fase 2, paso 1: alternar motores hasta 5 y 5 (van S051 motor2d y S050 remotion). La métrica es de YouTube y el plan de C002 no los sube antes del 29/12: si el Gerente General quiere el dato antes, adelantar S051 y S050 en youtube_segunda_via. Faltan los tipos barras, linea, lista, iconos, linea_tiempo, dialogo, cita y mapa, y arte de Blender para más temas."
+    }
+  ],
   "resultado": null
 }

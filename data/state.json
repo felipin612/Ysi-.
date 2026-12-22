@@ -1,59 +1,59 @@
 {
- "actualizado": "2026-12-22T09:14:21-03:00",
+ "actualizado": "2026-12-22T09:18:22-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de Producción 22/12: C002 y Shorts",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-22T07:53:48-03:00",
+   "estado": "completado",
+   "tarea": "22/12: S037 a YouTube por Windsor (12:30), S050 y S051 programados (23 y 24/12), t010; motor 2D fase 1 cumplida; ElevenLabs 8.086 de 124.532. Falta: Short del 25/12 19:30 y L009 (pedido hasta 26/12)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-22T09:18:22-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t009 (20/12): Shorts ~16 s de vista media (Metricool); gancho pregunta/creencia falsa; E rinde -45% en YouTube; 2 ideas nuevas",
+   "tarea": "t010 (22/12): sin cambios de algoritmo; pista propia: sueño/cerebro/miedo rinden más; 2 ideas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T07:57:09-03:00",
+   "ultima_actividad": "2026-12-22T09:18:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I082 (S048) e I083 (S049); 2 ideas nuevas (I085, I086); banco con 42 ideas libres",
+   "tarea": "I087 (S050) e I085 (S051); 2 ideas nuevas (I088, I089); 43 libres",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:09:27-03:00",
+   "ultima_actividad": "2026-12-22T09:18:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S048 piel de gallina y S049 mar salado: GUION OK (r016 + r017)",
+   "tarea": "S050 alarma (viral) y S051 sudor: GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:09:27-03:00",
+   "ultima_actividad": "2026-12-22T09:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S048 (NIH, Harvard HSCRB, Univ. Melbourne) y S049 (USGS, NOAA, WHOI) verificados; descartados 85 % de iones y ejemplos de animales sin fuente",
+   "tarea": "S050 (Nature 1999, NPR, Psychology Today) y S051 (Univ. de York, NPR, Science News Explores)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:09:27-03:00",
+   "ultima_actividad": "2026-12-22T09:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S048 flat+rayosx/archivo, miniatura reaccion/misterio; S049 stickman+rayosx, miniatura titular/naturaleza",
+   "tarea": "S050 noche/Remotion; S051 ocaso/motor2d; portadas centro y diagonal",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:09:27-03:00",
+   "ultima_actividad": "2026-12-22T09:18:19-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Motor 2D fase 0: motor, esqueleto 12 poses, efectos, arte2d.py; prueba Luna 2D OK",
+   "tarea": "Motor 2D fase 1 cumplida: piloto S051 comparado con Remotion; 4 dibujos nuevos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T08:11:21-03:00",
+   "ultima_actividad": "2026-12-22T09:18:20-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S030/S032 reprogramados (25 y 26/12 19:30) tras error por límite diario; S036 publicado: miniatura+etiquetas por Windsor; L007 sale hoy 20:00",
+   "tarea": "C002: S037 sale 12:30 por Windsor; S034 19:30 por Buffer; L007 con miniatura y etiquetas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T15:16:59-03:00",
+   "ultima_actividad": "2026-12-22T09:18:20-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S047 y S048 publicados y registrados; 8 programados hasta 25/12",
+   "tarea": "S050 (23/12 13:00) y S051 (24/12 21:00) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T15:16:59-03:00",
+   "ultima_actividad": "2026-12-22T09:18:21-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S047 y S048 publicados y registrados; 7 programados hasta 25/12",
+   "tarea": "S050 (23/12 12:30) y S051 (24/12 19:30) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T15:16:59-03:00",
+   "ultima_actividad": "2026-12-22T09:18:21-03:00",
    "errores": [],
    "pendientes": []
   },

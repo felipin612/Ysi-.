@@ -138,5 +138,14 @@
    "personaje señala, conclusión",
    "cierre con pregunta"
   ]
+ },
+ "control_calidad": {
+  "miniatura": "Sí, tras corregir el texto cortado de P038: bacteria enorme + 'No fuiste vos', legible en la vista en celular.",
+  "voz": "Sí: 12 tomas del conector con Marcos, GATE PASS y audio limpio aceptado.",
+  "visual_narracion": "Sí: gotas, ascensor, plato en 'banquete', bacteria y cebolla aparecen cuando se nombran.",
+  "recursos": "Sí: escenario completo + personaje u objeto protagonista en las 12 escenas.",
+  "ritmo": "Sí: 12 escenas en 41,3 s, cámara con los acentos de ritmo.py.",
+  "profesional": "Sí, tras la v3: el personaje ya no camina por debajo de la zapatilla (16 cuadros revisados).",
+  "ganas_de_compartir": "Sí: situación del ascensor y pregunta final."
  }
 }
