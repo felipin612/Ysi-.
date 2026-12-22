@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-21T20:00:21-03:00",
+ "actualizado": "2026-12-22T07:53:48-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 21/12 enviado 20:00 ART; avisos: R15 pendiente, Windsor 30 días",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-21T20:00:21-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de Producción 22/12: C002 y Shorts",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-22T07:53:48-03:00",
    "errores": [],
    "pendientes": []
   },

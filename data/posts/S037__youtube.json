@@ -1,0 +1,39 @@
+{
+ "id": "S037",
+ "plataforma": "youtube",
+ "post_id": "a_2a56aUQ0M",
+ "programado": "2026-12-22T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=a_2a56aUQ0M",
+ "estado": "programado",
+ "registrado": "2026-12-22T07:54:27-03:00",
+ "sha256": "dbcfb433190c2f432a880114025c7d63aa479997d3fb95e441988b884e9a535f",
+ "formato": "9:16",
+ "tema": "stickman",
+ "categoria": "H",
+ "idea": "I042",
+ "titulo": "Truco: el juego de cartas donde mentir y hacer señas vale",
+ "duracion": 44.11,
+ "largo_relacionado": null,
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-22T07:54:27-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-22T07:54:27-03:00",
+   "video_id": "a_2a56aUQ0M"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "video_id": "a_2a56aUQ0M",
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}

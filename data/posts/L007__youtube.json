@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1a8455ae0d868b8e2e20ac",
  "programado": "2026-12-21T20:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/watch?v=A7EoGLu7AHE",
+ "estado": "publicado",
  "registrado": "2026-12-10T07:52:09-03:00",
  "sha256": "9cb949ceff8d9db0cf305bf29902bf42420cbd57da629c9f02c663e3afd21389",
  "formato": "16:9",
@@ -23,6 +23,26 @@
   {
    "t": "2026-12-17T07:53:48-03:00",
    "programado": "2026-12-21T20:00:00-03:00"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "url": "https://www.youtube.com/watch?v=A7EoGLu7AHE"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "video_id": "A7EoGLu7AHE"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-22T07:55:00-03:00",
+   "etiquetas": "ok"
   }
  ],
  "estado_verificado_16_12": {
@@ -30,5 +50,8 @@
   "buffer_status": "error",
   "buffer_error": "The daily posting limit for this channel has been reached",
   "nota": "NO publicado. Programado originalmente 16/12 18:00 ART. Pendiente reprogramar (Director, sin superar el cupo diario de YouTube)."
- }
+ },
+ "video_id": "A7EoGLu7AHE",
+ "miniatura": "ok",
+ "etiquetas": "ok"
 }

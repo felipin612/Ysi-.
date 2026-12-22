@@ -1,7 +1,7 @@
 {
   "id": "C002",
   "fecha": "2026-12-22",
-  "estado": "pendiente",
+  "estado": "en_curso",
   "prioridad": 0,
   "urgente": true,
   "titulo": "Volver a 2 Shorts diarios en YouTube: Buffer 19:30 + Windsor 12:30",
@@ -18,6 +18,11 @@
   "metrica": "Shorts publicados por semana en YouTube y vistas diarias del canal",
   "linea_base": "4 Shorts del 14 al 21/12; 545 vistas por día del 14 al 19/12 (Windsor)",
   "criterio": "Se adopta si en 7 días salen al menos 12 Shorts sin rechazos y la mediana por Short no cae más de 25 %. Si Buffer rechaza el de las 19:30 por culpa del de Windsor, pasar el de Windsor a después del de Buffer y avisar.",
-  "avance": [],
+  "avance": [
+    {
+      "fecha": "2026-12-22",
+      "que": "S037 subido a YouTube por Windsor (a_2a56aUQ0M), privado con publish_at 22/12 12:30 ART, miniatura puesta. L007 (publicado 21/12 20:04) recibió miniatura y etiquetas. Falta comprobar que salga a las 12:30 y que Buffer publique S034 a las 19:30 sin rechazo."
+    }
+  ],
   "resultado": null
 }
