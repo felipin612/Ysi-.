@@ -81,6 +81,9 @@ M0097 · metodo · publicacion · Cupo Buffer 15/12: S035 YouTube pendiente
 M0138 · metodo · publicacion · Cupo de Buffer liberado: programar en cuanto salen los anteriores
    19/12: con S034 IG/TikTok enviados quedaron 8/10 por canal y entraron S043 y S044 (subir con upload_asset desde la rama publicar y create_post con el id). S045 IG/TikTok queda esperando cupo (sale 19/12 S035).
    fuente: ciclo Producción 19/12 · registrada 2026-12-19T08:05
+M0174 · metodo · publicacion · Cambiar el video de un post programado en Buffer
+   upload_asset con la URL de publicar fijada al commit (raw.githubusercontent.com/<repo>/<sha_commit>/<ID>.mp4) para evitar caché; comparar tamaño/sha con el GATE PASS; edit_post solo assets con thumbnailOffset 0.
+   fuente: ciclo vigilancia 22/12 15:15 · registrada 2026-12-22T15:16
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer
