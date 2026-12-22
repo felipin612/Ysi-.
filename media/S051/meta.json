@@ -1,0 +1,142 @@
+{
+ "id": "S051",
+ "idea": "I085",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué huele la transpiración? La culpa es de otro",
+ "descripcion": "El sudor recién salido casi no tiene olor. Tenemos dos tipos de glándulas: las ecrinas, por todo el cuerpo, que nos enfrían cuando el sudor se evapora, y las apocrinas, en zonas con pelo como las axilas. El olor aparece cuando bacterias de la piel rompen moléculas de ese segundo sudor. La Universidad de York identificó en 2015 los genes que usa Staphylococcus hominis (y otras dos especies de Staphylococcus) para fabricar tioalcoholes, que se sienten desde 1 parte en un billón y se comparan con el azufre, la cebolla o la carne. La enzima clave podría tener unos 60 millones de años, es decir, sería más vieja que nuestra especie.\n\nFuentes:\n- Universidad de York (2015), genética del olor corporal. https://www.york.ac.uk/news-and-events/news/2015/research/body-odour-genetics/\n- Universidad de York, Body odour. https://www.york.ac.uk/research/themes/body-odour/\n- NPR (31/03/2015), Meet the bacteria that make a stink in your pits. https://www.npr.org/sections/health-shots/2015/03/31/396573607/meet-the-bacteria-that-make-a-stink-i\n- NPR (25/08/2022), Why stinky sweat is good for you. https://www.npr.org/sections/goatsandsoda/2022/08/25/1119228689/why-stinky-sweat-is-good-for-you\n- Science News Explores, Scientists identify the chemistry of B.O. https://www.snexplores.org/article/scientists-identify-the-chemistry-of-b-o\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #verano #datoscuriosos",
+ "etiquetas": [
+  "por qué huele el sudor",
+  "transpiración",
+  "olor corporal",
+  "bacterias de la piel",
+  "cuerpo humano",
+  "verano",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Tu sudor no huele a nada. El olor lo cocina alguien que vive en tus axilas y no paga alquiler. En el ascensor, ¿avisás o aguantás? #cuerpohumano #verano #datoscuriosos",
+ "miniatura": {
+  "idea": "El olor no lo hacés vos: lo hacen bacterias que viven en tu piel",
+  "texto": "Tu *inquilina* secreta",
+  "etiqueta": "axila",
+  "composicion": "diagonal",
+  "protagonista": "bacteria",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "alerta",
+  "patron": "ondas",
+  "referencias": [
+   "Búsqueda 22/12 de notas y videos del tema (Infobae, Maldita Ciencia, Merca2, Digital Trends): el ángulo repetido es 'el sudor no huele' → se toma la contradicción, pero la portada va a la bacteria como inquilina",
+   "Recurso habitual del nicho: microbio gigante con cara de culpable → protagonista único en banda diagonal, dibujo propio, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "Recién salido, tu sudor no huele a nada.",
+  "alternativas": [
+   "¿Por qué huele la transpiración?",
+   "Ese olor de tu axila es más viejo que la humanidad.",
+   "Alguien vive en tus axilas y no paga alquiler."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "Recién salido, tu sudor no huele a nada.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué huele la transpiración?",
+    "frena": 3,
+    "curiosidad": 3,
+    "sorpresa": 2,
+    "necesidad": 3
+   },
+   {
+    "texto": "Ese olor de tu axila es más viejo que la humanidad.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Alguien vive en tus axilas y no paga alquiler.",
+    "frena": 5,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Se pasó de la pregunta genérica a una creencia falsa en 8 palabras (pista de t009) y 'recién salido' la hace exacta."
+ },
+ "guion_vivo": {
+  "tono": "amigo que defiende tu sudor y encuentra al verdadero culpable",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "una inquilina que no paga alquiler",
+   "para alguien es un banquete"
+  ],
+  "chistes": [
+   "tu inquilina no paga alquiler",
+   "no lo inventaste vos en el gimnasio"
+  ],
+  "giro": "el olor es más viejo que la humanidad",
+  "remate": "en un ascensor lleno avisás o aguantás la respiración",
+  "curva": "gancho (no huele) → quién tiene la culpa → dos sudores → banquete → inquilina → cebolla → un billón → escalada (60 millones de años) → conclusión → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo a quien siempre dice 'no fui yo'.",
+  "La próxima, echale la culpa a tu inquilina."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "creencia falsa → culpable → escalada",
+  "preguntas_abiertas": [
+   "quién tiene la culpa de ese ascensor lleno",
+   "para alguien es un banquete"
+  ],
+  "revelaciones": [
+   "Ahí vive una bacteria. Tu inquilina",
+   "esa maquinaria podría tener sesenta millones de años"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s05: el segundo sudor tampoco huele"
+ },
+ "loop": {
+  "aplica": false,
+  "motivo": "cierra con una pregunta para comentar; el gancho no la continúa de forma natural"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "situación del ascensor en verano, que todos vivieron",
+  "a_quien": "amigos y compañeros de trabajo"
+ },
+ "motor2d": {
+  "fase": "1 (Short piloto)",
+  "escenas": [
+   "personaje sorprendido + gota",
+   "personaje pensando en la ciudad",
+   "vista por dentro: dos gotas",
+   "personaje al sol con gota",
+   "personaje con gota en interior",
+   "bacteria protagonista por dentro",
+   "personaje que reacciona al olor",
+   "cifra enorme con personaje",
+   "papel de archivo con la edad",
+   "personaje caminando con reloj de arena",
+   "personaje señala, conclusión",
+   "cierre con pregunta"
+  ]
+ }
+}

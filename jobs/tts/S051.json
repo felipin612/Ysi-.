@@ -1,0 +1,80 @@
+{
+ "id": "S051",
+ "formato": "9:16",
+ "out_dir": "media/S051/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Recién salido, tu sudor no huele a nada.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Entonces quién tiene la culpa de ese ascensor lleno en enero?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Resulta que tenés dos tipos de sudor. ¡Dos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. ¡Un crack!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "El otro sale en las axilas… ¡y tampoco huele! Pero para alguien es un banquete.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Ahí vive una bacteria. Tu inquilina… y no paga alquiler.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Rompe ese sudor… ¿y a qué huele? A azufre, a carne o a cebolla.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¡Y se siente con apenas una parte en un billón!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Lo más loco? Esa maquinaria podría tener sesenta millones de años.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Ese olor es más viejo que la humanidad. ¡No lo inventaste vos en el gimnasio!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "O sea: vos pusiste la comida. ¡El olor lo cocinan ellas!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "En un ascensor lleno, ¿avisás… o aguantás la respiración?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

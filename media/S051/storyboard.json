@@ -1,0 +1,168 @@
+{
+ "id": "S051",
+ "formato": "9:16",
+ "tema": "ocaso",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "A",
+ "idea": "I085",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": true,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-22",
+  "notas": "Abierto el 22/12: NPR (25/08/2022), Gavin Thomas: el sudor apenas sale 'is essentially odorless'. Science News Explores: el líquido apocrino no tiene olor; el ecrino 'cools us as it evaporates'; enzima 'possibly as far back as 60 million years'; el olor existe desde antes que los humanos como especie (Garneau-Tsodikova). Universidad de York (2015): Staphylococcus hominis rompe moléculas del sudor en tioalcoholes, 'as little as 1 part per trillion' (= 1 en un billón en español); York (tema body odour): ecrinas en todo el cuerpo, apocrinas en zonas con pelo como las axilas. NPR (31/03/2015): olores comparables a azufre, cebolla o carne. No es la única especie que lo hace (York: otras 2 de Staphylococcus): va en la descripción. Descartado por falta de fuente: cantidad de glándulas, litros por día, comparación con otros animales."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*No* huele",
+   "pose": "sorpresa",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "ciudad",
+   "fuente": "NPR, 2022",
+   "narracion": "Recién salido, tu sudor no huele a *nada*.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y ese *olor*?",
+   "pose": "piensa",
+   "iconos": [
+    "pregunta"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Entonces quién tiene la *culpa* de ese ascensor lleno en enero?",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Tenés *dos*",
+    "sudores"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "dos"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Universidad de York",
+   "narracion": "Resulta que tenés *dos* tipos de sudor. ¡Dos!",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "feliz",
+   "iconos": [
+    "sol",
+    "gota"
+   ],
+   "escenario": "campo",
+   "fuente": "Science News Explores",
+   "narracion": "Uno es salado, sale por todo el cuerpo y te *enfría* cuando se evapora. ¡Un crack!",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "gota"
+   ],
+   "escenario": "interior",
+   "fuente": "Science News Explores",
+   "narracion": "El otro sale en las *axilas*… ¡y tampoco huele! Pero para alguien es un banquete.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Staphylococcus",
+    "*hominis*"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "bacteria",
+     "en": "bacteria"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Universidad de York, 2015",
+   "narracion": "Ahí vive una *bacteria*. Tu inquilina… y no paga alquiler.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "NPR, 2015",
+   "narracion": "Rompe ese sudor… ¿y a qué huele? A azufre, a carne o a *cebolla*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "1 parte en",
+    "*un billón*"
+   ],
+   "pose": "señala",
+   "escenario": "espacio",
+   "fuente": "Universidad de York, 2015",
+   "narracion": "¡Y se siente con apenas una parte en un *billón*!",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "¿*60 millones*",
+    "de años?"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "fuente": "Science News Explores",
+   "narracion": "¿Lo más loco? Esa maquinaria podría tener sesenta *millones* de años.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "iconos": [
+    "reloj_arena"
+   ],
+   "escenario": "campo",
+   "fuente": "Science News Explores",
+   "narracion": "Ese olor es más viejo que la *humanidad*. ¡No lo inventaste vos en el gimnasio!",
+   "id": "s10"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "check"
+   ],
+   "escenario": "ciudad",
+   "narracion": "O sea: vos pusiste la comida. ¡El olor lo cocinan *ellas*!",
+   "id": "s11"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Avisás o *aguantás*?",
+   "narracion": "En un ascensor lleno, ¿avisás… o aguantás la *respiración*?",
+   "id": "s12"
+  }
+ ]
+}

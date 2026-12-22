@@ -1,0 +1,158 @@
+{
+ "id": "S050",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I087",
+ "verificado": true,
+ "emocion": 0.65,
+ "estilo_ilustraciones": "brillo",
+ "motor": "remotion",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-22",
+  "notas": "Abierto el 22/12: resumen de Born, Hansen, Marshall et al., Nature 397, 29-30 (1999): la expectativa de despertar a una hora 'induces a marked increase in the concentration of the hormone adrenocorticotropin in the blood one hour before waking'. NPR (26/12/2022): 15 personas; un grupo esperaba las 6, otro las 9 y al tercero lo despertaron a las 6 sin aviso; ACTH avisa a las suprarrenales y el cortisol 'helps wake you up'; el experimento no midió si se despertaban solos; Stickgold: 'a true scientific mystery'. Psychology Today (05/1999): Universidad de Lübeck, los despertados por sorpresa no tuvieron la subida. NPR y PT difieren en el diseño (grupos o tres noches) y en la hora de inicio (4:30 o 5): en pantalla va la hora del resumen de Nature ('una hora antes'). Descartado: cortisol medido en el estudio, el dato de Meteored que lo ubica en otra revista, y la cifra de 1979 (15 personas)."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Quién te *avisó*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Te despertás *justo* antes de que suene la alarma?",
+   "id": "s01"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "pregunta"
+   ],
+   "escenario": "interior",
+   "narracion": "Cinco cincuenta y nueve. ¿Quién te *avisó*?",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Alemania,",
+    "*1999*"
+   ],
+   "pose": "explica",
+   "escenario": "antiguo",
+   "fuente": "Born et al., Nature 1999",
+   "narracion": "En mil novecientos noventa y nueve, lo pusieron a *prueba*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Grupo A",
+    "puntos": [
+     "arriba a las 6"
+    ],
+    "icono": "reloj"
+   },
+   "b": {
+    "titulo": "Grupo B",
+    "puntos": [
+     "arriba a las 9"
+    ],
+    "icono": "cama"
+   },
+   "fuente": "NPR, 2022",
+   "narracion": "A unos les dijeron: mañana, a las *seis*. A otros, a las nueve. ¡Suertudos!",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "1 hora antes",
+    "*sube* una hormona"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "sangre"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Born et al., Nature 1999",
+   "narracion": "¿Y qué vieron? Una hora antes, en la *sangre* subía una hormona.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hormona",
+    "*ACTH*"
+   ],
+   "tema": "rayosx",
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "fuente": "NPR, 2022",
+   "narracion": "Es un *despertador* químico: ayuda a prender el cuerpo.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "escenario": "interior",
+   "fuente": "NPR, 2022",
+   "narracion": "Pero espera: a algunos del grupo de las nueve los despertaron a las seis. ¡*Sorpresa*!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin aviso,",
+    "*sin* hormona"
+   ],
+   "pose": "triste",
+   "escenario": "interior",
+   "fuente": "Psychology Today, 1999",
+   "narracion": "¡Y ahí, la hormona no había *subido*!",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "cerebro"
+   ],
+   "escenario": "ciudad",
+   "narracion": "O sea: no fue la hora. ¡Fue *saber* la hora!",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sigue siendo",
+    "un *misterio*"
+   ],
+   "pose": "piensa",
+   "escenario": "espacio",
+   "fuente": "NPR, 2022",
+   "narracion": "Ojo: no midieron si despertaban solos. Sigue siendo un *misterio*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Le *ganás* a la alarma?",
+   "narracion": "¿Y *vos*? ¿Le ganás a la alarma… o la apagás cinco veces?",
+   "id": "s11"
+  }
+ ]
+}

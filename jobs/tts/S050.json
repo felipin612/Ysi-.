@@ -1,0 +1,74 @@
+{
+ "id": "S050",
+ "formato": "9:16",
+ "out_dir": "media/S050/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Te despertás justo antes de que suene la alarma?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s02",
+   "text": "Cinco cincuenta y nueve. ¿Quién te avisó?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s03",
+   "text": "En mil novecientos noventa y nueve, lo pusieron a prueba.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s04",
+   "text": "A unos les dijeron: mañana, a las seis. A otros, a las nueve. ¡Suertudos!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s05",
+   "text": "¿Y qué vieron? Una hora antes, en la sangre subía una hormona.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s06",
+   "text": "Es un despertador químico: ayuda a prender el cuerpo.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s07",
+   "text": "Pero espera: a algunos del grupo de las nueve los despertaron a las seis. ¡Sorpresa!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s08",
+   "text": "¡Y ahí, la hormona no había subido!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s09",
+   "text": "O sea: no fue la hora. ¡Fue saber la hora!",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s10",
+   "text": "Ojo: no midieron si despertaban solos. Sigue siendo un misterio.",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  },
+  {
+   "name": "s11",
+   "text": "¿Y vos? ¿Le ganás a la alarma… o la apagás cinco veces?",
+   "voz": "narrador",
+   "exaggeration": 0.65
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,227 @@
+{
+ "id": "S050",
+ "idea": "I087",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Por qué te despertás justo antes de que suene la alarma?",
+ "descripcion": "¿Por qué a veces abrís los ojos un minuto antes de la alarma? En 1999, el equipo de Jan Born publicó en Nature un experimento con 15 personas: a unas les dijeron que las despertarían a las 6 y a otras a las 9. En las que esperaban las 6, la hormona ACTH empezó a subir en la sangre alrededor de una hora antes de despertar. A otras las despertaron a las 6 por sorpresa, y en ellas no hubo esa subida anticipada. La ACTH les avisa a las glándulas suprarrenales que liberen cortisol, que ayuda a despertarse. Es decir, el cuerpo se preparó porque sabía la hora. Límite importante: el estudio es chico y no midió si las personas se despertaban solas; para el investigador del sueño Robert Stickgold (Harvard), sigue siendo un misterio científico.\n\nFuentes:\n- Born, J. et al. (1999), Timing the end of nocturnal sleep, Nature 397, 29-30. https://link.springer.com/article/10.1038/16166\n- NPR (26/12/2022), I usually wake up just ahead of my alarm. What's up with that? https://www.npr.org/sections/health-shots/2022/12/26/1139781557/i-usually-wake-up-just-ahead-of-my-alarm-whats-up-with-that\n- Psychology Today (mayo de 1999), The Stirring Sound of Stress. https://www.psychologytoday.com/us/articles/199905/the-stirring-sound-of-stress\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #sueño #cuerpohumano #datoscuriosos",
+ "etiquetas": [
+  "despertarse antes de la alarma",
+  "reloj biológico",
+  "ACTH",
+  "sueño",
+  "cuerpo humano",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "5:59. Abrís un ojo. ¿Quién te avisó? Qué pasa en tu sangre una hora antes de la alarma. ¿Le ganás o la apagás cinco veces? #sueño #cuerpohumano #datoscuriosos",
+ "miniatura": {
+  "idea": "Tu cuerpo sabe la hora antes que el despertador",
+  "texto": "Tu *otro* reloj",
+  "etiqueta": "5:59",
+  "composicion": "centro",
+  "protagonista": "reloj",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "espacio",
+  "patron": "rayos",
+  "referencias": [
+   "Búsqueda 22/12 de notas y videos del tema (ScienceAlert, IFLScience, LADbible, Excélsior): casi todos los títulos repiten 'por qué te despertás antes de la alarma' → se evita y se toma el ángulo del reloj propio en 3 palabras",
+   "Recurso habitual del nicho: despertador grande como protagonista → reloj al medio con cinta, dibujo propio, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Te despertás justo antes de que suene la alarma?",
+  "alternativas": [
+   "Tu sangre sabe a qué hora suena la alarma.",
+   "Hay un despertador adentro tuyo, y es una hormona.",
+   "Cinco cincuenta y nueve. ¿Quién te despertó?"
+  ],
+  "tipo": "pregunta",
+  "evaluacion": [
+   {
+    "texto": "¿Te despertás justo antes de que suene la alarma?",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Tu sangre sabe a qué hora suena la alarma.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Hay un despertador adentro tuyo, y es una hormona.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Cinco cincuenta y nueve. ¿Quién te despertó?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Se acortó la pregunta del banco a 9 palabras y se le sumó en pantalla '¿Quién te avisó?', que abre una intriga distinta de la que se oye."
+ },
+ "guion_vivo": {
+  "tono": "amigo curioso que descubre que su propia sangre le gana a la alarma",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "un despertador químico que ayuda a prender el cuerpo"
+  ],
+  "chistes": [
+   "a otros, a las nueve, suertudos",
+   "la apagás cinco veces"
+  ],
+  "giro": "no fue la hora, fue saber la hora",
+  "remate": "le ganás a la alarma o la apagás cinco veces",
+  "curva": "gancho → quién te avisó → experimento de 1999 → dos grupos → hormona una hora antes → giro (sorpresa a las seis) → sin hormona → saber la hora → límite honesto → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo a quien apaga la alarma cinco veces.",
+  "Tu cuerpo escuchó la hora. Vos, la alarma."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "situación cotidiana → experimento → giro",
+  "preguntas_abiertas": [
+   "¿Quién te avisó?",
+   "a algunos del grupo de las nueve los despertaron a las seis"
+  ],
+  "revelaciones": [
+   "una hora antes, en la sangre subía una hormona",
+   "y ahí, la hormona no había subido"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s07: a un grupo lo despiertan de sorpresa y la hormona no aparece"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la pregunta final (le ganás a la alarma) vuelve a la pregunta del gancho"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos son del equipo que se despierta antes o del que apaga cinco veces",
+  "a_quien": "pareja, amigos y familia"
+ },
+ "viral": {
+  "fase1": {
+   "descubrimiento": "data/viral/2026-12-21_descubrimiento.json",
+   "pregunta": "¿Por qué te despertás justo un minuto antes de que suene la alarma?",
+   "tipo": "situacion"
+  },
+  "fase2": {
+   "enganche": "primera frase = la situación que todos vivieron, sin saludo",
+   "sencillo": "una idea por frase; el único término técnico (ACTH) va escrito en pantalla y la voz lo llama despertador químico",
+   "pregunta": "cierra con dos equipos para comentar",
+   "pregunta_final": "¿Le ganás a la alarma… o la apagás cinco veces?"
+  },
+  "fase3": {
+   "investigacion": [
+    {
+     "referencia": "Relato del experimento en NPR (tres grupos: 6, 9 y sorpresa)",
+     "fuente": "https://www.npr.org/sections/health-shots/2022/12/26/1139781557/i-usually-wake-up-just-ahead-of-my-alarm-whats-up-with-that",
+     "se_toma": "mostrar los grupos lado a lado y la sorpresa como giro"
+    },
+    {
+     "referencia": "Resumen de Born et al. en Nature",
+     "fuente": "https://link.springer.com/article/10.1038/16166",
+     "se_toma": "el dato visual 'una hora antes' en la vista por dentro"
+    },
+    {
+     "referencia": "Nota de Psychology Today de 1999",
+     "fuente": "https://www.psychologytoday.com/us/articles/199905/the-stirring-sound-of-stress",
+     "se_toma": "contraste sin aviso / sin hormona en dos líneas"
+    }
+   ],
+   "uso": [
+    {
+     "escena": 1,
+     "recurso": "personaje sorprendido + reloj",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 2,
+     "recurso": "personaje pensando con reloj y signo de pregunta",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 3,
+     "recurso": "fecha y lugar en papel de archivo",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 4,
+     "recurso": "comparación de los dos grupos",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 5,
+     "recurso": "vista por dentro: gota de sangre y hormona que sube",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 6,
+     "recurso": "personaje en laboratorio con rayo (prender el cuerpo)",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 7,
+     "recurso": "personaje sorprendido con alerta",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 8,
+     "recurso": "texto 'sin aviso, sin hormona' con personaje",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 9,
+     "recurso": "personaje señala el cerebro",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 10,
+     "recurso": "texto 'misterio' en el espacio",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 11,
+     "recurso": "cierre con pregunta",
+     "herramienta": "remotion"
+    }
+   ]
+  },
+  "fase5": {
+   "respuestas": {
+    "gancho_potente": true,
+    "primeros_segundos_curiosidad": true,
+    "mantiene_atencion": true,
+    "guion_facil": true,
+    "sin_partes_innecesarias": true,
+    "imagenes_acompanan": true,
+    "final_genera_interaccion": true
+   },
+   "ciclos": 2,
+   "ajustes": "Se sacó el estudio de 1979 (alargaba y es de 15 personas) y se agregó el límite honesto del experimento."
+  },
+  "hipotesis_aprendizaje": "cierre con dos equipos (le ganás / la apagás) para medir comentarios"
+ }
+}
