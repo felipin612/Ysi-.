@@ -951,14 +951,6 @@
    "audio": "media/S051/voz/s10.wav",
    "pausa": 0.22,
    "dur": 3.99,
-   "stickers": [
-    {
-     "n": "olor",
-     "en": "olor",
-     "a": 9
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 39,
@@ -969,7 +961,15 @@
      "f": 96,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "olor",
+     "en": "olor",
+     "a": 9
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",

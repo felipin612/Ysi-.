@@ -4,3 +4,4 @@
 {"t": "2026-12-22T08:12:52-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P037 listo: S050", "solucion": ""}
 {"t": "2026-12-22T08:45:09-03:00", "nivel": "aviso", "origen": "animacion", "mensaje": "S051: no se pudo hacer la comparación de motores (Command '('ffmpeg', '-loglevel', 'error', '-y', '-i', '/home/runner/work/Ysi-./Ysi-./out/S051.mp4', '-i', '/home/runner/)", "solucion": "La pieza sigue normal"}
 {"t": "2026-12-22T08:46:45-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P038 listo: S050, S051", "solucion": ""}
+{"t": "2026-12-22T08:59:48-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P039 listo: S051", "solucion": ""}
