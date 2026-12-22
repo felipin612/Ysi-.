@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-22T14:35
-162 entradas vigentes de 172 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-22T14:36
+163 entradas vigentes de 173 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -12,6 +12,7 @@
 
 ## diseno
 - M0094 [regla] Estilo cine (estudio de @proyecto_atom cuadro por cuadro) (2026-12-14)
+- M0173 [regla] Motor 2D: personaje a color, dibujitos, fondo limpio (2026-12-22)
 - M0070 [preferencia] Estilo de referencia @proyecto_atom (adaptado, sin copiar) (2026-12-13)
 - M0095 [preferencia] Método: estudiar videos de referencia sin guardarlos (2026-12-14)
 

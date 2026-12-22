@@ -6,6 +6,9 @@
 M0094 · regla · diseno · Estilo cine (estudio de @proyecto_atom cuadro por cuadro)
    Felipe autorizó tomar el estilo de ATOM. Todo storyboard nuevo: estilo_visual cine, tema rayosx en escenas 'por dentro', archivo en historia, ocaso en rotación, un protagonista por escena. No se copian personajes, escenas, guiones, voz ni cierre de ATOM (regla 7). Detalle r014.
    fuente: correo 14/12 21:16 · registrada 2026-12-14T21:50
+M0173 · regla · diseno · Motor 2D: personaje a color, dibujitos, fondo limpio
+   Personaje a color (remera, piel, pantalón); fondo limpio con escenario solo de vez en cuando; 1 dibujito por escena; dibujos animados propios cuando la narración menciona algo que se mueve (diafragma, corazón).
+   fuente: correo 22/12 14:01 · registrada 2026-12-22T14:36
 
 ## preferencia
 M0070 · preferencia · diseno · Estilo de referencia @proyecto_atom (adaptado, sin copiar)
