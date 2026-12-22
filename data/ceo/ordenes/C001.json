@@ -1,0 +1,21 @@
+{
+  "id": "C001",
+  "fecha": "2026-12-22",
+  "estado": "pendiente",
+  "prioridad": 1,
+  "titulo": "El motor 2D pasa a ser el motor principal, en cuanto apruebe el Short piloto",
+  "decision": "Felipe quiere que sea el principal y dejó la decisión a criterio del Gerente General (chat 22/12). Decisión: sí, por etapas, sin arriesgar los 2 Shorts diarios.",
+  "que_hacer": [
+    "Adelantar la fase 1 de research/r019: es la tarea principal de cada ciclo una vez cubiertos los Shorts del día.",
+    "Corregir en el piloto lo visto en la prueba de la Luna: el título tapa el borde de la Luna; brazos y piernas negros se pierden sobre fondos oscuros (contorno claro o color propio); hay un solo escenario (hacen falta al menos 2 distintos en el piloto).",
+    "Hacer el piloto con el storyboard de un Short real y compararlo con Remotion según los criterios de r019. Si pasa, sale con el motor 2D.",
+    "Fase 2 en dos pasos: primero 1 de los 2 Shorts diarios con motor2d y el otro con Remotion hasta juntar 5 piezas de cada uno; después, si se cumple el criterio, todos los Shorts nuevos.",
+    "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático."
+  ],
+  "evidencia": "Prueba fase 0 revisada el 22/12 (release motor2d-prueba: MP4 de 13,1 s y 6 fotogramas): personaje e identidad propios, escenas llenas y cambios visuales claros. Todavía no hay datos de audiencia: que mejore la retención es una hipótesis.",
+  "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
+  "linea_base": "48,5 % visto medio simple (25 Shorts, Windsor, informe del 21/12/2026)",
+  "criterio": "Pasa a todos los Shorts si el % visto no cae más de 10 % respecto de Remotion. Si cae más, se vuelve a Remotion y se corrige antes de insistir.",
+  "avance": [],
+  "resultado": null
+}

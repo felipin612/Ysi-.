@@ -30,6 +30,9 @@ M0063 · puntual · edicion · Pedir a Felipe el canal de referencia de edición
 M0060 · decision · edicion · SFX nuevos se mezclan después de la limpieza de voz
    capa_sfx.py corre después de limpiar_voz en produce.py: si los SFX estuvieran en el render, DeepFilterNet los trataría como ruido y efectos_fit no los conoce. Tiempos únicos en storyboard (acentos, sticker.a) para que imagen y sonido coincidan.
    fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
+M0164 · decision · edicion · Motor 2D principal, por etapas
+   Felipe delegó la decisión. Piloto → 1 de los 2 Shorts diarios hasta 5 piezas por motor → todos si el % visto no cae más de 10 % contra Remotion (orden C001).
+   fuente: chat 22/12 · registrada 2026-12-22T02:10
 
 ## error
 M0038 · error · edicion · El whoosh de transición sonaba mal

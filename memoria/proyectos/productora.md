@@ -27,6 +27,9 @@ M0081 · regla · productora · Prioridad Shorts; largos 1-2 por semana
 M0114 · regla · productora · Estándar de calidad profesional (r015)
    Para TODOS los videos: miniaturas = máxima prioridad (referencias del nicho en meta.miniatura.referencias, protagonista con emoción a un lado + texto enorme al otro, profundidad, variación constante); voz natural sin silencios artificiales (guion para el oído; respiro 0,10/pausa 0,22/máx 0,5 s mudo; voice_settings stability 0,40 style 0,35 speed 1,04); sin sonidito en cada recurso visual (pop de escena, pop de stickers y swish apagados); cada escena muestra lo narrado; personaje que varía por video, mueve la boca (lip-sync) y gesticula, poses distintas seguidas; control de calidad de 6 preguntas en meta.control_calidad antes de programar. Calidad antes que velocidad.
    fuente: correo 16/12 20:16 · registrada 2026-12-16T20:48
+M0163 · regla · productora · Gerente General manda mejoras directo a Producción
+   El Gerente General investiga a diario (20:41 ART) y deja máx. 1 orden por día en data/ceo/ordenes/C###.json; Producción la toma al día siguiente después de cubrir los Shorts. Límites y estados: data/ceo/README.md.
+   fuente: chat 22/12 · registrada 2026-12-22T02:10
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días
