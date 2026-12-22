@@ -1,0 +1,11 @@
+{
+ "id": "P041",
+ "piezas": [
+  "S051"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-22T14:50:00-03:00",
+ "creado_por": "correo",
+ "nota": "S051 v4 (correo de Felipe 22/12 14:01 ART): personaje del motor 2D A COLOR (remera, piel, pantalón, zapatillas) como los originales, fondo limpio (escenario con objetos solo cada 4.ª escena) y 1 dibujito por escena. Mismo guion, voz (ElevenLabs ya generada, 0 créditos nuevos) y portada. Al quedar listo hay que cambiar el video en las 2 publicaciones de Buffer (IG y TikTok del 24/12) con edit_post, solo assets."
+}

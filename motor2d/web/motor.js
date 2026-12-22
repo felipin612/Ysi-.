@@ -8,6 +8,7 @@ import { Personaje, resolverPose } from './personaje.js';
 import { crearLuna, crearEfectos } from './efectos.js';
 import { crearTextos } from './textos.js';
 import { cargarIconos, crearIcono, hayIcono } from './iconos.js';
+import { crearAnimado, hayAnimado } from './animados.js';
 
 THREE.ColorManagement.enabled = false; // colores planos exactos (#hex = píxel)
 
@@ -59,12 +60,20 @@ window.cargar = async (storyboard, assets = []) => {
   return { duracion: t0, W, H };
 };
 
+// Fondo limpio por defecto (Felipe 22/12: "no lo llenes de cosas atrás del personaje, de vez en cuando mete algo"):
+// solo cielo y suelo; el escenario con objetos aparece cada 4.ª escena o si la escena lo pide con "escenario_marca": true.
+function escenarioDe(s, i, T) {
+  const real = s.escenario || sb.escenario || T.escenario;
+  if (sb.fondo_cargado === true || s.escenario_marca || i % 4 === 0 || s.objeto) return real;
+  return 'limpio';
+}
+
 async function construir(e) {
   const { s, i } = e;
   const T = THEMES[s.tema || sb.tema] || THEMES.flat;
   const nombreTema = T.nombre || 'flat';
   const raiz = new THREE.Group(); scene.add(raiz);
-  const fondo = await crearFondo({ W, H, tema: T, escenario: s.escenario || sb.escenario || T.escenario, semilla: (sb.id || 'ysi') + i, nombreTema });
+  const fondo = await crearFondo({ W, H, tema: T, escenario: escenarioDe(s, i, T), semilla: (sb.id || 'ysi') + i, nombreTema });
   const capas = [...fondo.capas];
   const mundo = new THREE.Group(); capas.push({ g: mundo, p: 1 });
   capas.forEach((c) => raiz.add(c.g));
@@ -94,12 +103,18 @@ async function construir(e) {
   (s.iconos || []).forEach((n, k) => suma(n, 0.2 + k * 0.35));
   const dibujos = [], lado = pj ? -Math.sign(pj.g.position.x || 1) : 0, u = W / 1080;
   const anims = ['pop', 'cae', 'gira', 'desliza', 'sello'];
-  for (let k = 0; k < Math.min(lista.length, 3); k++) {
+  const maxDib = s.dibujos_max ?? (sb.dibujos_max ?? 1);
+  for (let k = 0; k < Math.min(lista.length, maxDib); k++) {
     const q = lista[k], anim = q.anim || anims[(i + k) % anims.length];
     if (!pj && k === 0) {
       dibujos.push(await crearIcono({ ...q, en: Math.min(q.en, 0.3), anim: 'pop', x: 0, y: piso + 430 * u, tam: 640 * u, z: 32, flota: 1.3 }));
       for (let c = 0; c < 4; c++) dibujos.push(await crearIcono({ n: q.n, en: Math.min(q.en, 0.3) + 0.35 + c * 0.22, x: [-0.36, 0.36, -0.33, 0.35][c] * W, y: piso + [640, 700, 170, 210][c] * u, tam: [190, 160, 210, 180][c] * u, z: 31, fase: c * 1.7, flota: 2 }));
     } else dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (k % 2 ? 0.29 : 0.23), y: piso + (s.texto || s.lineas ? [330, 640, 150] : [430, 860, 190])[k] * u, tam: (s.texto || s.lineas ? [350, 240, 200] : [430, 330, 240])[k] * u, z: 30 + k, fase: k * 2 }));
+  }
+  // Dibujo animado de lo que se menciona (diafragma, corazón…): ocupa el lugar del dibujito, al lado del personaje.
+  if (s.dibujo && hayAnimado(s.dibujo.tipo)) {
+    const a = crearAnimado(s.dibujo.tipo, { x: s.dibujo.x ?? (pj ? -Math.sign(pj.g.position.x || 1) * W * 0.22 : 0), y: s.dibujo.y ?? piso + 430 * u, tam: s.dibujo.tam ?? 1, en: s.dibujo.en ?? 0.3, u });
+    dibujos.push(a);
   }
   if (pj && s.pose === 'camina') pj.camina = dibujos.length ? [pj.g.position.x * 1.25, pj.g.position.x * 0.75] : [pj.g.position.x, -pj.g.position.x]; // con dibujos al lado no los cruza
   dibujos.forEach((d) => mundo.add(d.g));

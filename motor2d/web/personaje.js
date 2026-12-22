@@ -5,7 +5,9 @@ import * as THREE from 'three';
 import { TINTA, rng, ease, clamp, prog, mix, circulo, elipse, trazo, retrazar, rectRedondo, poligono } from './dibujo.js';
 
 const L = { torso: 165, brazo: 74, antebrazo: 72, muslo: 88, pierna: 86, cabeza: 74, cuello: 14, cadera: 176 };
-const ANCHO = 17; // trazo de miembros a escala 1 (≈ 7 px de contorno equivalente a 1080 px)
+const ANCHO = 17;
+const AN = { pierna: 30, brazo: 26, torso: 86 }; // contorno de tinta
+const FI = { pierna: 19, brazo: 15, torso: 74 }; // relleno de color // trazo de miembros a escala 1 (≈ 7 px de contorno equivalente a 1080 px)
 
 // Poses: manos relativas al hombro, pies relativos a la cadera (x hacia la derecha de la pantalla, y hacia arriba).
 export const POSES = {
@@ -64,29 +66,36 @@ export class Personaje {
     this.palabras = [];
     this.saltos = [];
 
-    const W = ANCHO;
+    // Cuerpo A COLOR como los personajes originales del canal (Stickman.jsx): remera de color, brazos y manos de piel,
+    // pantalón oscuro y zapatillas, todo con contorno de tinta. (Pedido de Felipe 22/12.)
+    const PANT = '#2C3A6B', ZAP = '#F4F4F8';
     this.m = {
-      piernaI: trazo([[0, 0], [0, 1]], W, TINTA, 1), piernaD: trazo([[0, 0], [0, 1]], W, TINTA, 1),
-      torso: trazo([[0, 0], [0, 1]], W, TINTA, 2),
-      brazoI: trazo([[0, 0], [0, 1]], W, TINTA, 4), brazoD: trazo([[0, 0], [0, 1]], W, TINTA, 4),
-      manoI: circulo(13, TINTA, 4.1, 24), manoD: circulo(13, TINTA, 4.1, 24),
-      pieI: elipse(22, 11, TINTA, 1.1), pieD: elipse(22, 11, TINTA, 1.1),
+      piernaI: trazo([[0, 0], [0, 1]], AN.pierna, TINTA, 1), piernaD: trazo([[0, 0], [0, 1]], AN.pierna, TINTA, 1),
+      torso: trazo([[0, 0], [0, 1]], AN.torso, TINTA, 2),
+      brazoI: trazo([[0, 0], [0, 1]], AN.brazo, TINTA, 4), brazoD: trazo([[0, 0], [0, 1]], AN.brazo, TINTA, 4),
+      manoI: circulo(16, TINTA, 4.1, 24), manoD: circulo(16, TINTA, 4.1, 24),
+      pieI: elipse(25, 14, TINTA, 1.1), pieD: elipse(25, 14, TINTA, 1.1),
+    };
+    this.f = {
+      piernaI: trazo([[0, 0], [0, 1]], FI.pierna, PANT, 1.05), piernaD: trazo([[0, 0], [0, 1]], FI.pierna, PANT, 1.05),
+      torso: trazo([[0, 0], [0, 1]], FI.torso, this.color, 2.05),
+      brazoI: trazo([[0, 0], [0, 1]], FI.brazo, this.piel, 4.05), brazoD: trazo([[0, 0], [0, 1]], FI.brazo, this.piel, 4.05),
+      manoI: circulo(11.5, this.piel, 4.15, 24), manoD: circulo(11.5, this.piel, 4.15, 24),
+      pieI: elipse(19.5, 9, ZAP, 1.15), pieD: elipse(19.5, 9, ZAP, 1.15),
     };
     for (const k of Object.keys(this.m)) this.g.add(this.m[k]);
-    // Contorno claro detrás de todo el cuerpo (C001: brazos y piernas negros se perdían sobre fondos oscuros).
-    this.h = {}; const HW = W + 16;
-    for (const k of ['piernaI', 'piernaD', 'torso', 'brazoI', 'brazoD']) this.h[k] = trazo([[0, 0], [0, 1]], HW, halo, 0.5);
-    this.h.manoI = circulo(21, halo, 0.5, 24); this.h.manoD = circulo(21, halo, 0.5, 24);
-    this.h.pieI = elipse(30, 19, halo, 0.5); this.h.pieD = elipse(30, 19, halo, 0.5);
+    for (const k of Object.keys(this.f)) this.g.add(this.f[k]);
+    // Contorno claro detrás de todo el cuerpo (C001: se ve sobre fondos oscuros).
+    this.h = {};
+    for (const k of ['piernaI', 'piernaD', 'torso', 'brazoI', 'brazoD']) this.h[k] = trazo([[0, 0], [0, 1]], AN[k.startsWith('pierna') ? 'pierna' : k.startsWith('brazo') ? 'brazo' : 'torso'] + 14, halo, 0.5);
+    this.h.manoI = circulo(23, halo, 0.5, 24); this.h.manoD = circulo(23, halo, 0.5, 24);
+    this.h.pieI = elipse(33, 21, halo, 0.5); this.h.pieD = elipse(33, 21, halo, 0.5);
     for (const k of Object.keys(this.h)) this.g.add(this.h[k]);
-    // Bufanda: el color propio de cada video.
-    this.bufanda = new THREE.Group();
-    this.bufanda.add(rectRedondo(96, 34, 15, TINTA, 3), rectRedondo(84, 22, 10, this.color, 3.01));
-    this.cola = new THREE.Group();
-    this.cola.add(rectRedondo(30, 74, 12, TINTA, 2.9), rectRedondo(18, 62, 8, this.color, 2.91));
-    this.cola.children.forEach((c) => (c.position.y = -30));
-    this.bufanda.add(this.cola); this.cola.position.set(24, -4, 0);
-    this.g.add(this.bufanda);
+    // Marca "?" del canal en la remera.
+    this.marca = new THREE.Group();
+    this.marca.add(trazo([[-13, 14], [-13, 28], [0, 38], [13, 28], [13, 14], [0, 4], [0, -6]], 9, '#FFFFFF', 2.1), circulo(5.5, '#FFFFFF', 2.1, 16));
+    this.marca.children[1].position.set(0, -22, 2.1);
+    this.g.add(this.marca);
 
     // Cabeza
     const R = L.cabeza;
@@ -187,20 +196,20 @@ export class Personaje {
     const [codoD] = ik(hom[0], hom[1], md[0], md[1], L.brazo, L.antebrazo, 1);
     const [rodI] = ik(hip[0], hip[1], pi[0], pi[1], L.muslo, L.pierna, -1);
     const [rodD] = ik(hip[0], hip[1], pd[0], pd[1], L.muslo, L.pierna, 1);
-    retrazar(this.m.brazoI, [hom, codoI, mi], ANCHO); retrazar(this.m.brazoD, [hom, codoD, md], ANCHO);
-    retrazar(this.m.piernaI, [hip, rodI, pi], ANCHO); retrazar(this.m.piernaD, [hip, rodD, pd], ANCHO);
-    retrazar(this.m.torso, [hip, cuello], ANCHO + 2);
-    const hw = ANCHO + 16;
-    retrazar(this.h.brazoI, [hom, codoI, mi], hw); retrazar(this.h.brazoD, [hom, codoD, md], hw);
-    retrazar(this.h.piernaI, [hip, rodI, pi], hw); retrazar(this.h.piernaD, [hip, rodD, pd], hw);
-    retrazar(this.h.torso, [hip, cuello], hw + 2);
+    const pts = { brazoI: [hom, codoI, mi], brazoD: [hom, codoD, md], piernaI: [hip, rodI, pi], piernaD: [hip, rodD, pd], torso: [hip, cuello] };
+    for (const [k, v] of Object.entries(pts)) {
+      const tipo = k.startsWith('pierna') ? 'pierna' : k.startsWith('brazo') ? 'brazo' : 'torso';
+      retrazar(this.m[k], v, AN[tipo]); retrazar(this.f[k], v, FI[tipo]); retrazar(this.h[k], v, AN[tipo] + 14);
+    }
     this.h.manoI.position.set(mi[0], mi[1], 0.5); this.h.manoD.position.set(md[0], md[1], 0.5);
     this.h.pieI.position.set(pi[0] - 8, pi[1] - 4, 0.5); this.h.pieD.position.set(pd[0] + 8, pd[1] - 4, 0.5);
     this.mano = [md[0], md[1]];
     this.m.manoI.position.set(mi[0], mi[1], 4.1); this.m.manoD.position.set(md[0], md[1], 4.1);
+    this.f.manoI.position.set(mi[0], mi[1], 4.15); this.f.manoD.position.set(md[0], md[1], 4.15);
     this.m.pieI.position.set(pi[0] - 8, pi[1] - 4, 1.1); this.m.pieD.position.set(pd[0] + 8, pd[1] - 4, 1.1);
-    this.bufanda.position.set(cuello[0], cuello[1] + 4, 0);
-    this.cola.rotation.z = 0.25 + Math.sin(t * 3) * 0.12 + (dy > 5 ? 0.5 : 0);
+    this.f.pieI.position.set(pi[0] - 8, pi[1] - 3, 1.15); this.f.pieD.position.set(pd[0] + 8, pd[1] - 3, 1.15);
+    this.marca.position.set((hip[0] + cuello[0]) / 2, (hip[1] + cuello[1]) / 2 + 8, 0);
+    this.marca.rotation.z = -incl;
 
     // Cabeza: asiente al hablar, inclinación de la pose.
     const cabA = (P.cab + s * Math.sin(t * 3.4) * 3) * Math.PI / 180 - incl * 0.5;

@@ -65,13 +65,15 @@ export async function crearFondo({ W, H, tema: T, escenario = 'campo', semilla =
   const base = `motor2d/assets/fondos/${nombreTema}/${escenario}`;
   const lejos = mk(0.3);
   const artL = await capaArte(`${base}/lejos.png`, AW, AW * 0.5, -80);
-  const propio = !artL && ESCENARIOS[escenario];
+  const limpio = escenario === 'limpio';
+  const propio = !limpio && !artL && ESCENARIOS[escenario];
   const cerca = mk(0.55);
-  if (propio) propio({ lejos, cerca, W, H, piso, T, oscuro, AW, r });
+  if (limpio) { /* fondo limpio: solo cielo y suelo */ }
+  else if (propio) propio({ lejos, cerca, W, H, piso, T, oscuro, AW, r });
   else if (artL) { artL.position.y = piso + AW * 0.25 - 40; lejos.add(artL); }
   else lejos.add(escenario === 'ciudad' ? ciudad(r, AW, piso + 60, T.lejos, -80) : cordillera(r, AW, piso + 120, 330, T.lejos, -80, 7));
   const artC = await capaArte(`${base}/cerca.png`, AW, AW * 0.5, -70);
-  if (propio) { /* escenario por capas propio */ } else if (artC) { artC.position.y = piso + AW * 0.25 - 60; cerca.add(artC); }
+  if (limpio || propio) { /* sin capa cercana */ } else if (artC) { artC.position.y = piso + AW * 0.25 - 60; cerca.add(artC); }
   else cerca.add(escenario === 'ciudad' ? ciudad(r, AW, piso, T.cerca, -70, true) : cordillera(r, AW, piso + 30, 170, T.cerca, -70, 5, true));
 
   const suelo = mk(0.8);

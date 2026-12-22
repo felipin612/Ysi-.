@@ -98,3 +98,10 @@ Costo cero (todo libre: Blender, Three.js, Playwright, ffmpeg; nada de créditos
 - **Automatizaciones + Editor:** `produce.py`/`produce.yml`, respaldo a Remotion, filmación en paralelo y tiempos de Actions.
 - **Calidad:** comparación lado a lado de la fase 1 y hoja de control de cada pieza.
 - **Guionista / Director creativo:** escriben igual que hoy; pueden pedir poses y efectos nuevos (`"pose": "susto"`, `"efecto": "romper"`) que el motor va sumando. Si piden algo que el motor todavía no tiene, se usa lo más cercano y se anota como pendiente para Animación.
+
+
+## Ajustes por correo de Felipe (22/12 14:01 ART)
+1. Personaje A COLOR como los originales del canal: remera de color con "?", brazos y manos de piel, pantalón azul oscuro, zapatillas blancas, contorno de tinta y halo claro (`motor2d/web/personaje.js`). Se quita la bufanda.
+2. Dibujitos que se mencionan: `motor2d/web/animados.js` suma dibujos ANIMADOS propios para cosas que se mueven (`diafragma` se contrae y relaja; `corazon` late). Se piden en la escena con `"dibujo": {"tipo": "diafragma", "en": 0.5}` (opcional x, y, tam). Regla para el Guionista: si la narración menciona algo con movimiento propio que no está entre los 113 íconos, hacer el dibujo (en `animados.js` o en `herramientas_iconos.mjs`) y pedirlo en la escena; no llenar.
+3. Fondo limpio: por defecto solo cielo y suelo; el escenario con objetos aparece cada 4.ª escena o con `"escenario_marca": true`; 1 dibujito por escena (`dibujos_max`).
+4. Voz: S051 usa ElevenLabs (conector, Marcos, 12 frases en `media/S051/voz_el`), 0 créditos en esta repetición.
