@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:45:05-03:00",
+ "actualizado": "2026-12-22T15:16:30-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "C002: S037 sale 12:30 por Windsor; S034 19:30 por Buffer; L007 con miniatura y etiquetas",
+   "tarea": "S037 publicado (Windsor); S034 programado 19:30 por Buffer",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:20-03:00",
+   "ultima_actividad": "2026-12-22T15:16:30-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S050 (23/12 13:00) y S051 (24/12 21:00) programados",
+   "tarea": "S042 publicado; S051 v4 cambiado en Buffer",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:21-03:00",
+   "ultima_actividad": "2026-12-22T15:16:30-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S050 (23/12 12:30) y S051 (24/12 19:30) programados",
+   "tarea": "S042 publicado; S051 v4 cambiado en Buffer",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:21-03:00",
+   "ultima_actividad": "2026-12-22T15:16:29-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 21/12 tarde: Producción sin fallas (motor2d_prueba ya corregido), canales de Buffer conectados",
+   "tarea": "Vigilancia 22/12 tarde: workflows OK, sin pedidos fallidos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-21T15:16:59-03:00",
+   "ultima_actividad": "2026-12-22T15:16:29-03:00",
    "errores": [],
    "pendientes": []
   },

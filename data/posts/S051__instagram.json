@@ -6,12 +6,28 @@
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-22T09:18:18-03:00",
- "sha256": "e45c9c77aa244eb1fbc15ff0c2ebfe096a747c4dd4eec9146e8429865ababa62",
+ "sha256": "4f4176575cfcfa3dc7f18eb7454b286d7377d5c98309af6a067a6cf140aed1f7",
  "formato": "9:16",
  "tema": "ocaso",
  "categoria": "A",
  "idea": "I085",
  "titulo": "¿Por qué huele la transpiración? La culpa es de otro",
  "duracion": 41.27,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-22T15:16:21-03:00",
+   "sha256": "4f4176575cfcfa3dc7f18eb7454b286d7377d5c98309af6a067a6cf140aed1f7"
+  },
+  {
+   "t": "2026-12-22T15:16:21-03:00",
+   "asset_buffer": "6b2abe63e49620b832bd692f"
+  },
+  {
+   "t": "2026-12-22T15:16:21-03:00",
+   "version": "v4 (P041, motor2d a color)"
+  }
+ ],
+ "asset_buffer": "6b2abe63e49620b832bd692f",
+ "version": "v4 (P041, motor2d a color)"
 }

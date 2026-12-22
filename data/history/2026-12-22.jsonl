@@ -69,3 +69,7 @@
 {"t": "2026-12-22T14:44:55-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S051 (primer cuadro del video)"]}
 {"t": "2026-12-22T14:44:55-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S051", "50"]}
 {"t": "2026-12-22T14:45:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S051: GATE PASS"]}
+{"t": "2026-12-22T15:16:29-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 22/12 tarde: workflows OK, sin pedidos fallidos", "100"]}
+{"t": "2026-12-22T15:16:30-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S042 publicado; S051 v4 cambiado en Buffer", "100"]}
+{"t": "2026-12-22T15:16:30-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S042 publicado; S051 v4 cambiado en Buffer", "100"]}
+{"t": "2026-12-22T15:16:30-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S037 publicado (Windsor); S034 programado 19:30 por Buffer", "100"]}
