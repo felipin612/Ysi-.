@@ -220,5 +220,79 @@
     "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S051",
+  "fecha": "2026-12-22T14:44:55-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S051_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S051_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.236,
+   "bordes": 0.079,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "diagonal",
+   "paleta": "alerta",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El olor no lo hacés vos: lo hace una bacteria que vive en tu piel'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'No *fuiste* vos' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'axila' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "diagonal (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'bacteria'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('diagonal', 'alerta', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'diagonal' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.236 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.079 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

@@ -52,9 +52,9 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.6,
-  "BAK": 4.211,
-  "OVRL": 3.421,
+  "SIG": 3.603,
+  "BAK": 4.21,
+  "OVRL": 3.423,
   "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
@@ -76,29 +76,29 @@
    "80-300Hz": 38.84,
    "300-1000Hz": 42.01,
    "1000-3000Hz": 34.46,
-   "3000-6000Hz": 28.34,
+   "3000-6000Hz": 28.35,
    "6000-10000Hz": 16.43,
-   "10000-16000Hz": 0.91
+   "10000-16000Hz": 0.99
   },
   "cambio_db": {
    "80-300Hz": -0.43,
    "300-1000Hz": -0.49,
    "1000-3000Hz": -0.56,
-   "3000-6000Hz": -0.55,
+   "3000-6000Hz": -0.54,
    "6000-10000Hz": -0.73,
-   "10000-16000Hz": -3.26
+   "10000-16000Hz": -3.18
   }
  },
  "quitado": {
   "nivel_relativo_a_voz_db": -23.8,
-  "correlacion_con_espectro_de_voz": 0.991
+  "correlacion_con_espectro_de_voz": 0.99
  },
  "whisper": {
   "palabras_antes": 138,
   "palabras_despues": 138,
-  "diferencia": 0.0072,
-  "antes": "recién salido, tu sudor no huele a nada. Entonces ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos, uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vi una bacteria, tu inquilina y no paga alquiler. Brompe ese sudor. ¿Y a qué huele? A sufre",
-  "despues": "recién salido, tu sudor no huele a nada. Entonces, ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos, uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vive una bacteria, tu inquilina y no paga alquiler. Brompe ese sudor. ¿Y a qué huele? A su"
+  "diferencia": 0.0217,
+  "antes": "recién salido, tu sudor no huele a nada. Entonces, ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos, uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vi una bacteria, tu inquilina, y no paga alquilel. Brompe ese sudor. ¿Y a qué huele? A suf",
+  "despues": "recién salido, tu sudor no huele a nada. Entonces, ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos. Uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vi una bacteria, tu inquilina y no paga alquiler. Brompe ese sudor. ¿Y a qué huele? A sufr"
  },
  "sonoridad": {
   "original_lufs": -15.0,
@@ -124,7 +124,7 @@
   "cuadros_antes": 1240,
   "cuadros_despues": 1240,
   "aac_kbps_antes": 110,
-  "aac_kbps_despues": 171,
+  "aac_kbps_despues": 172,
   "video_md5_igual": true
  },
  "aceptada": true,

@@ -59,3 +59,13 @@
 {"t": "2026-12-22T09:18:21-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S050 (23/12 12:30) y S051 (24/12 19:30) programados", "100"]}
 {"t": "2026-12-22T09:18:21-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S050 (23/12 13:00) y S051 (24/12 21:00) programados", "100"]}
 {"t": "2026-12-22T09:18:22-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "22/12: S037 a YouTube por Windsor (12:30), S050 y S051 programados (23 y 24/12), t010; motor 2D fase 1 cumplida; ElevenLabs 8.086 de 124.532. Falta: Short del 25/12 19:30 y L009 (pedido hasta 26/12)", "100"]}
+{"t": "2026-12-22T14:39:02-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S051", "10"]}
+{"t": "2026-12-22T14:39:07-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S051"]}
+{"t": "2026-12-22T14:39:08-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S051 (41s)", "40"]}
+{"t": "2026-12-22T14:42:55-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S051 (motor2d)"]}
+{"t": "2026-12-22T14:42:55-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S051", "50"]}
+{"t": "2026-12-22T14:43:37-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S051 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-22T14:44:47-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S051: aplicada"]}
+{"t": "2026-12-22T14:44:55-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S051 (primer cuadro del video)"]}
+{"t": "2026-12-22T14:44:55-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S051", "50"]}
+{"t": "2026-12-22T14:45:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S051: GATE PASS"]}
