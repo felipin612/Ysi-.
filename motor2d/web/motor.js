@@ -101,7 +101,7 @@ async function construir(e) {
       for (let c = 0; c < 4; c++) dibujos.push(await crearIcono({ n: q.n, en: Math.min(q.en, 0.3) + 0.35 + c * 0.22, x: [-0.36, 0.36, -0.33, 0.35][c] * W, y: piso + [640, 700, 170, 210][c] * u, tam: [190, 160, 210, 180][c] * u, z: 31, fase: c * 1.7, flota: 2 }));
     } else dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (k % 2 ? 0.29 : 0.23), y: piso + (s.texto || s.lineas ? [330, 640, 150] : [430, 860, 190])[k] * u, tam: (s.texto || s.lineas ? [350, 240, 200] : [430, 330, 240])[k] * u, z: 30 + k, fase: k * 2 }));
   }
-  if (pj && s.pose === 'camina') pj.camina = [pj.g.position.x, -pj.g.position.x];
+  if (pj && s.pose === 'camina') pj.camina = dibujos.length ? [pj.g.position.x * 1.25, pj.g.position.x * 0.75] : [pj.g.position.x, -pj.g.position.x]; // con dibujos al lado no los cruza
   dibujos.forEach((d) => mundo.add(d.g));
   const efectos = crearEfectos(s.efectos || [], { W, H, T }); mundo.add(efectos.g);
   textos.escena(s, T, e.palabras, e.claves);

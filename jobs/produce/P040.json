@@ -1,0 +1,11 @@
+{
+ "id": "P040",
+ "piezas": [
+  "S051"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-22T09:08:00-03:00",
+ "creado_por": "director",
+ "nota": "S051 v3: en la escena 10 el personaje caminaba por debajo de la zapatilla y le tapaba la cara. Mismo guion, voz y portada; motor2d."
+}

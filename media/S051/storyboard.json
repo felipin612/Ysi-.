@@ -10,7 +10,7 @@
  "emocion": 0.7,
  "estilo_ilustraciones": "sticker",
  "motor": "motor2d",
- "comparar_motor": true,
+ "comparar_motor": false,
  "verificacion": {
   "por": "verificador",
   "fecha": "2026-12-22",
