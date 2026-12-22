@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T08:12:17-03:00",
+ "actualizado": "2026-12-22T08:46:32-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S050: aplicada",
+   "tarea": "Limpieza de audio S051: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T08:12:06-03:00",
+   "ultima_actividad": "2026-12-22T08:46:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S050",
+   "tarea": "Render S051 (motor2d)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T08:11:07-03:00",
+   "ultima_actividad": "2026-12-22T08:45:09-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S050 (primer cuadro del video)",
+   "tarea": "Portada S051 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T08:12:11-03:00",
+   "ultima_actividad": "2026-12-22T08:46:24-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S050: GATE PASS",
+   "tarea": "S051: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T08:12:17-03:00",
+   "ultima_actividad": "2026-12-22T08:46:32-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

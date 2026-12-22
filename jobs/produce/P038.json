@@ -4,9 +4,37 @@
   "S050",
   "S051"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-22T08:25:00-03:00",
  "creado_por": "director",
- "nota": "S050 v2 (23/12 12:30): corrige el reloj que tapaba el título del gancho y escenas con pocos dibujos (vistos en la hoja de P037); misma voz. S051 ¿Por qué huele la transpiración? (I085, cat. A, ocaso + rayosx/archivo, voz Marcos, 24/12 19:30): PILOTO DEL MOTOR 2D (r019 fase 1, orden C001), se compara con Remotion en el release (comparar_motor) y Remotion es el respaldo automático."
+ "nota": "S050 v2 (23/12 12:30): corrige el reloj que tapaba el título del gancho y escenas con pocos dibujos (vistos en la hoja de P037); misma voz. S051 ¿Por qué huele la transpiración? (I085, cat. A, ocaso + rayosx/archivo, voz Marcos, 24/12 19:30): PILOTO DEL MOTOR 2D (r019 fase 1, orden C001), se compara con Remotion en el release (comparar_motor) y Remotion es el respaldo automático.",
+ "inicio": "2026-12-22T08:21:27-03:00",
+ "resultados": {
+  "S050": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S050.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S050_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_mini_movil.jpg",
+   "duracion": 34.79,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 251
+  },
+  "S051": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S051.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S051_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_mini_movil.jpg",
+   "duracion": 41.27,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 1268
+  }
+ },
+ "fin": "2026-12-22T08:46:45-03:00"
 }

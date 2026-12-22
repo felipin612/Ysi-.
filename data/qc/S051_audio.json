@@ -1,0 +1,132 @@
+{
+ "pieza": "S051",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.494,
+  "BAK": 4.148,
+  "OVRL": 3.292,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.582,
+   "BAK": 4.194,
+   "OVRL": 3.397,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.5
+  },
+  "limite_30dB": {
+   "SIG": 3.578,
+   "BAK": 4.193,
+   "OVRL": 3.394,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.5
+  },
+  "doble_pasada": {
+   "SIG": 3.598,
+   "BAK": 4.194,
+   "OVRL": 3.411,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.585,
+   "BAK": 4.201,
+   "OVRL": 3.403,
+   "tramos": 4,
+   "soplido_reduccion_db": 9.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.602,
+   "BAK": 4.207,
+   "OVRL": 3.42,
+   "tramos": 4,
+   "soplido_reduccion_db": 9.9
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.599,
+   "BAK": 4.207,
+   "OVRL": 3.418,
+   "tramos": 4,
+   "soplido_reduccion_db": 11.0
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.6,
+  "BAK": 4.211,
+  "OVRL": 3.421,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.8,
+  "despues": -14.6,
+  "reduccion_db": 9.8,
+  "cuadros": 112
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.27,
+   "300-1000Hz": 42.5,
+   "1000-3000Hz": 35.02,
+   "3000-6000Hz": 28.89,
+   "6000-10000Hz": 17.16,
+   "10000-16000Hz": 4.17
+  },
+  "despues": {
+   "80-300Hz": 38.84,
+   "300-1000Hz": 42.01,
+   "1000-3000Hz": 34.46,
+   "3000-6000Hz": 28.34,
+   "6000-10000Hz": 16.43,
+   "10000-16000Hz": 0.91
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -0.73,
+   "10000-16000Hz": -3.26
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.8,
+  "correlacion_con_espectro_de_voz": 0.991
+ },
+ "whisper": {
+  "palabras_antes": 138,
+  "palabras_despues": 138,
+  "diferencia": 0.0072,
+  "antes": "recién salido, tu sudor no huele a nada. Entonces ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos, uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vi una bacteria, tu inquilina y no paga alquiler. Brompe ese sudor. ¿Y a qué huele? A sufre",
+  "despues": "recién salido, tu sudor no huele a nada. Entonces, ¿Quién tiene la culpa de ese ascensor lleno en enero? Resulta que tenés dos tipos de sudor. Dos, uno es salado, sale por todo el cuerpo y te enfría cuando se evapora. Un crack, el otro sale en las axilas y tampoco huele, pero para alguien es un banquete. Ahí vive una bacteria, tu inquilina y no paga alquiler. Brompe ese sudor. ¿Y a qué huele? A su"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -0.7,
+  "final_lufs": -15.5,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 41.4,
+  "duracion_despues": 41.365,
+  "cuadros_antes": 1240,
+  "cuadros_despues": 1240,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 171,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

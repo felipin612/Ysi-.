@@ -27,7 +27,69 @@
    "escenario": "ciudad",
    "fuente": "NPR, 2022",
    "narracion": "Recién salido, tu sudor no huele a *nada*.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Recién",
+     "t0": 0,
+     "t1": 0.357
+    },
+    {
+     "w": "salido,",
+     "t0": 0.357,
+     "t1": 0.732
+    },
+    {
+     "w": "tu",
+     "t0": 0.911,
+     "t1": 1.018
+    },
+    {
+     "w": "sudor",
+     "t0": 1.018,
+     "t1": 1.304
+    },
+    {
+     "w": "no",
+     "t0": 1.304,
+     "t1": 1.446
+    },
+    {
+     "w": "huele",
+     "t0": 1.446,
+     "t1": 1.714
+    },
+    {
+     "w": "a",
+     "t0": 1.714,
+     "t1": 1.75
+    },
+    {
+     "w": "nada.",
+     "t0": 1.75,
+     "t1": 1.911
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "recien salido tu sudor no huele a nada"
+   },
+   "audio": "media/S051/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 2.81,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -39,7 +101,80 @@
    ],
    "escenario": "ciudad",
    "narracion": "¿Entonces quién tiene la *culpa* de ese ascensor lleno en enero?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Entonces",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "quién",
+     "t0": 0.589,
+     "t1": 0.839
+    },
+    {
+     "w": "tiene",
+     "t0": 0.839,
+     "t1": 1.125
+    },
+    {
+     "w": "la",
+     "t0": 1.125,
+     "t1": 1.25
+    },
+    {
+     "w": "culpa",
+     "t0": 1.25,
+     "t1": 1.464
+    },
+    {
+     "w": "de",
+     "t0": 1.464,
+     "t1": 1.679
+    },
+    {
+     "w": "ese",
+     "t0": 1.679,
+     "t1": 1.804
+    },
+    {
+     "w": "ascensor",
+     "t0": 1.804,
+     "t1": 2.196
+    },
+    {
+     "w": "lleno",
+     "t0": 2.196,
+     "t1": 2.536
+    },
+    {
+     "w": "en",
+     "t0": 2.536,
+     "t1": 2.625
+    },
+    {
+     "w": "enero?",
+     "t0": 2.625,
+     "t1": 2.857
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces quien tiene la culpa de ese ascensor lleno en enero"
+   },
+   "audio": "media/S051/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.26,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "golpe",
+     "w": "culpa"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -52,13 +187,72 @@
    "stickers": [
     {
      "n": "gota",
-     "en": "dos"
+     "en": "dos",
+     "a": 24
     }
    ],
    "escenario": "laboratorio",
    "fuente": "Universidad de York",
    "narracion": "Resulta que tenés *dos* tipos de sudor. ¡Dos!",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.464
+    },
+    {
+     "w": "que",
+     "t0": 0.464,
+     "t1": 0.536
+    },
+    {
+     "w": "tenés",
+     "t0": 0.536,
+     "t1": 0.804
+    },
+    {
+     "w": "dos",
+     "t0": 0.804,
+     "t1": 0.964
+    },
+    {
+     "w": "tipos",
+     "t0": 0.964,
+     "t1": 1.232
+    },
+    {
+     "w": "de",
+     "t0": 1.232,
+     "t1": 1.393
+    },
+    {
+     "w": "sudor.",
+     "t0": 1.393,
+     "t1": 1.768
+    },
+    {
+     "w": "¡Dos!",
+     "t0": 1.982,
+     "t1": 2.25
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que tenes dos tipos de sudor dos"
+   },
+   "audio": "media/S051/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 2.67,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "Dos"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -70,7 +264,105 @@
    "escenario": "campo",
    "fuente": "Science News Explores",
    "narracion": "Uno es salado, sale por todo el cuerpo y te *enfría* cuando se evapora. ¡Un crack!",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Uno",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "es",
+     "t0": 0.25,
+     "t1": 0.411
+    },
+    {
+     "w": "salado,",
+     "t0": 0.411,
+     "t1": 0.964
+    },
+    {
+     "w": "sale",
+     "t0": 0.964,
+     "t1": 1.161
+    },
+    {
+     "w": "por",
+     "t0": 1.161,
+     "t1": 1.339
+    },
+    {
+     "w": "todo",
+     "t0": 1.339,
+     "t1": 1.482
+    },
+    {
+     "w": "el",
+     "t0": 1.482,
+     "t1": 1.607
+    },
+    {
+     "w": "cuerpo",
+     "t0": 1.607,
+     "t1": 1.839
+    },
+    {
+     "w": "y",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "te",
+     "t0": 1.964,
+     "t1": 2.036
+    },
+    {
+     "w": "enfría",
+     "t0": 2.036,
+     "t1": 2.339
+    },
+    {
+     "w": "cuando",
+     "t0": 2.339,
+     "t1": 2.518
+    },
+    {
+     "w": "se",
+     "t0": 2.518,
+     "t1": 2.732
+    },
+    {
+     "w": "evapora.",
+     "t0": 2.732,
+     "t1": 3.143
+    },
+    {
+     "w": "¡Un",
+     "t0": 3.393,
+     "t1": 3.607
+    },
+    {
+     "w": "crack!",
+     "t0": 3.607,
+     "t1": 3.839
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.938,
+    "tomas": 1,
+    "oido": "uno es alado sale por todo el cuerpo y te enfria cuando se evapora un crack"
+   },
+   "audio": "media/S051/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.25,
+   "acentos": [
+    {
+     "f": 64,
+     "tipo": "golpe",
+     "w": "enfría"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -81,13 +373,106 @@
    "stickers": [
     {
      "n": "plato",
-     "en": "banquete"
+     "en": "banquete",
+     "a": 96
     }
    ],
    "escenario": "interior",
    "fuente": "Science News Explores",
    "narracion": "El otro sale en las *axilas*… ¡y tampoco huele! Pero para alguien es un banquete.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "otro",
+     "t0": 0.196,
+     "t1": 0.375
+    },
+    {
+     "w": "sale",
+     "t0": 0.375,
+     "t1": 0.607
+    },
+    {
+     "w": "en",
+     "t0": 0.607,
+     "t1": 0.714
+    },
+    {
+     "w": "las",
+     "t0": 0.714,
+     "t1": 0.821
+    },
+    {
+     "w": "axilas…",
+     "t0": 0.821,
+     "t1": 1.339
+    },
+    {
+     "w": "¡y",
+     "t0": 1.339,
+     "t1": 1.446
+    },
+    {
+     "w": "tampoco",
+     "t0": 1.446,
+     "t1": 1.696
+    },
+    {
+     "w": "huele!",
+     "t0": 1.696,
+     "t1": 2.179
+    },
+    {
+     "w": "Pero",
+     "t0": 2.411,
+     "t1": 2.554
+    },
+    {
+     "w": "para",
+     "t0": 2.554,
+     "t1": 2.732
+    },
+    {
+     "w": "alguien",
+     "t0": 2.732,
+     "t1": 2.946
+    },
+    {
+     "w": "es",
+     "t0": 2.946,
+     "t1": 3.125
+    },
+    {
+     "w": "un",
+     "t0": 3.125,
+     "t1": 3.196
+    },
+    {
+     "w": "banquete.",
+     "t0": 3.196,
+     "t1": 3.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el otro sale en las axilas y tampoco huele pero para alguien es un banquete"
+   },
+   "audio": "media/S051/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 4.04,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -100,13 +485,81 @@
    "stickers": [
     {
      "n": "bacteria",
-     "en": "bacteria"
+     "en": "bacteria",
+     "a": 14
     }
    ],
    "escenario": "laboratorio",
    "fuente": "Universidad de York, 2015",
    "narracion": "Ahí vive una *bacteria*. Tu inquilina… y no paga alquiler.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Ahí",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "vive",
+     "t0": 0.232,
+     "t1": 0.339
+    },
+    {
+     "w": "una",
+     "t0": 0.339,
+     "t1": 0.482
+    },
+    {
+     "w": "bacteria.",
+     "t0": 0.482,
+     "t1": 0.839
+    },
+    {
+     "w": "Tu",
+     "t0": 1.107,
+     "t1": 1.196
+    },
+    {
+     "w": "inquilina…",
+     "t0": 1.196,
+     "t1": 1.625
+    },
+    {
+     "w": "y",
+     "t0": 1.625,
+     "t1": 1.929
+    },
+    {
+     "w": "no",
+     "t0": 1.929,
+     "t1": 2.054
+    },
+    {
+     "w": "paga",
+     "t0": 2.054,
+     "t1": 2.25
+    },
+    {
+     "w": "alquiler.",
+     "t0": 2.25,
+     "t1": 2.554
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 3,
+    "oido": "ahi vive una bacteria tu inquilina y no paga alquiler"
+   },
+   "audio": "media/S051/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 2.96,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -117,13 +570,106 @@
    "stickers": [
     {
      "n": "cebolla",
-     "en": "cebolla"
+     "en": "cebolla",
+     "a": 97
     }
    ],
    "escenario": "laboratorio",
    "fuente": "NPR, 2015",
    "narracion": "Rompe ese sudor… ¿y a qué huele? A azufre, a carne o a *cebolla*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Rompe",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "ese",
+     "t0": 0.411,
+     "t1": 0.554
+    },
+    {
+     "w": "sudor…",
+     "t0": 0.554,
+     "t1": 0.982
+    },
+    {
+     "w": "¿y",
+     "t0": 0.982,
+     "t1": 1.375
+    },
+    {
+     "w": "a",
+     "t0": 1.375,
+     "t1": 1.446
+    },
+    {
+     "w": "qué",
+     "t0": 1.446,
+     "t1": 1.536
+    },
+    {
+     "w": "huele?",
+     "t0": 1.536,
+     "t1": 2.054
+    },
+    {
+     "w": "A",
+     "t0": 2.054,
+     "t1": 2.268
+    },
+    {
+     "w": "azufre,",
+     "t0": 2.268,
+     "t1": 2.786
+    },
+    {
+     "w": "a",
+     "t0": 2.786,
+     "t1": 2.821
+    },
+    {
+     "w": "carne",
+     "t0": 2.821,
+     "t1": 3.071
+    },
+    {
+     "w": "o",
+     "t0": 3.071,
+     "t1": 3.214
+    },
+    {
+     "w": "a",
+     "t0": 3.214,
+     "t1": 3.268
+    },
+    {
+     "w": "cebolla.",
+     "t0": 3.268,
+     "t1": 3.625
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 4,
+    "oido": "brompe ese sudor y a que huele a sufre a carne o a cebolla"
+   },
+   "audio": "media/S051/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.02,
+   "acentos": [
+    {
+     "f": 65,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 101,
+     "tipo": "golpe",
+     "w": "cebolla"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -135,13 +681,82 @@
    "stickers": [
     {
      "n": "lupa",
-     "t": 0.3
+     "t": 0.3,
+     "a": 12
     }
    ],
    "escenario": "espacio",
    "fuente": "Universidad de York, 2015",
    "narracion": "¡Y se siente con apenas una parte en un *billón*!",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.089
+    },
+    {
+     "w": "se",
+     "t0": 0.089,
+     "t1": 0.143
+    },
+    {
+     "w": "siente",
+     "t0": 0.143,
+     "t1": 0.411
+    },
+    {
+     "w": "con",
+     "t0": 0.411,
+     "t1": 0.589
+    },
+    {
+     "w": "apenas",
+     "t0": 0.589,
+     "t1": 0.839
+    },
+    {
+     "w": "una",
+     "t0": 0.839,
+     "t1": 1.018
+    },
+    {
+     "w": "parte",
+     "t0": 1.018,
+     "t1": 1.304
+    },
+    {
+     "w": "en",
+     "t0": 1.304,
+     "t1": 1.446
+    },
+    {
+     "w": "un",
+     "t0": 1.446,
+     "t1": 1.5
+    },
+    {
+     "w": "billón!",
+     "t0": 1.5,
+     "t1": 1.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y se siente con apenas una parte en un billon"
+   },
+   "audio": "media/S051/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "un"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -154,13 +769,91 @@
    "stickers": [
     {
      "n": "reloj_arena",
-     "t": 0.5
+     "t": 0.5,
+     "a": 18
     }
    ],
    "escenario": "antiguo",
    "fuente": "Science News Explores",
    "narracion": "¿Lo más loco? Esa maquinaria podría tener sesenta *millones* de años.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "más",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "loco?",
+     "t0": 0.393,
+     "t1": 0.679
+    },
+    {
+     "w": "Esa",
+     "t0": 0.946,
+     "t1": 1.143
+    },
+    {
+     "w": "maquinaria",
+     "t0": 1.143,
+     "t1": 1.607
+    },
+    {
+     "w": "podría",
+     "t0": 1.607,
+     "t1": 1.804
+    },
+    {
+     "w": "tener",
+     "t0": 1.804,
+     "t1": 2.107
+    },
+    {
+     "w": "sesenta",
+     "t0": 2.107,
+     "t1": 2.5
+    },
+    {
+     "w": "millones",
+     "t0": 2.5,
+     "t1": 2.821
+    },
+    {
+     "w": "de",
+     "t0": 2.821,
+     "t1": 3.036
+    },
+    {
+     "w": "años.",
+     "t0": 3.036,
+     "t1": 3.286
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo mas loco esa maquinaria podria tener sesenta millones de anos"
+   },
+   "audio": "media/S051/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.7,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "millones"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -171,7 +864,112 @@
    "escenario": "campo",
    "fuente": "Science News Explores",
    "narracion": "Ese olor es más viejo que la *humanidad*. ¡No lo inventaste vos en el gimnasio!",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "olor",
+     "t0": 0.286,
+     "t1": 0.482
+    },
+    {
+     "w": "es",
+     "t0": 0.482,
+     "t1": 0.554
+    },
+    {
+     "w": "más",
+     "t0": 0.554,
+     "t1": 0.679
+    },
+    {
+     "w": "viejo",
+     "t0": 0.679,
+     "t1": 1.018
+    },
+    {
+     "w": "que",
+     "t0": 1.018,
+     "t1": 1.107
+    },
+    {
+     "w": "la",
+     "t0": 1.107,
+     "t1": 1.196
+    },
+    {
+     "w": "humanidad.",
+     "t0": 1.196,
+     "t1": 1.679
+    },
+    {
+     "w": "¡No",
+     "t0": 1.911,
+     "t1": 2.161
+    },
+    {
+     "w": "lo",
+     "t0": 2.161,
+     "t1": 2.232
+    },
+    {
+     "w": "inventaste",
+     "t0": 2.232,
+     "t1": 2.661
+    },
+    {
+     "w": "vos",
+     "t0": 2.661,
+     "t1": 2.875
+    },
+    {
+     "w": "en",
+     "t0": 2.875,
+     "t1": 3.036
+    },
+    {
+     "w": "el",
+     "t0": 3.036,
+     "t1": 3.107
+    },
+    {
+     "w": "gimnasio!",
+     "t0": 3.107,
+     "t1": 3.607
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese olor es mas viejo que la humanidad no lo inventaste vos en el gimnasio"
+   },
+   "audio": "media/S051/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.99,
+   "stickers": [
+    {
+     "n": "olor",
+     "en": "olor",
+     "a": 9
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 39,
+     "tipo": "golpe",
+     "w": "humanidad"
+    },
+    {
+     "f": 96,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -182,7 +980,84 @@
    ],
    "escenario": "ciudad",
    "narracion": "O sea: vos pusiste la comida. ¡El olor lo cocinan *ellas*!",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "sea:",
+     "t0": 0.179,
+     "t1": 0.393
+    },
+    {
+     "w": "vos",
+     "t0": 0.643,
+     "t1": 0.732
+    },
+    {
+     "w": "pusiste",
+     "t0": 0.732,
+     "t1": 1.107
+    },
+    {
+     "w": "la",
+     "t0": 1.107,
+     "t1": 1.196
+    },
+    {
+     "w": "comida.",
+     "t0": 1.196,
+     "t1": 1.482
+    },
+    {
+     "w": "¡El",
+     "t0": 1.804,
+     "t1": 1.911
+    },
+    {
+     "w": "olor",
+     "t0": 1.911,
+     "t1": 2.143
+    },
+    {
+     "w": "lo",
+     "t0": 2.143,
+     "t1": 2.232
+    },
+    {
+     "w": "cocinan",
+     "t0": 2.232,
+     "t1": 2.625
+    },
+    {
+     "w": "ellas!",
+     "t0": 2.625,
+     "t1": 2.768
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "o sea vos pusiste la comida el olor lo cocina en ellas"
+   },
+   "audio": "media/S051/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.17,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 82,
+     "tipo": "golpe",
+     "w": "ellas"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -193,7 +1068,73 @@
    ],
    "escenario": "interior",
    "narracion": "En un ascensor lleno, ¿avisás… o aguantás la *respiración*?",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "un",
+     "t0": 0.196,
+     "t1": 0.321
+    },
+    {
+     "w": "ascensor",
+     "t0": 0.321,
+     "t1": 0.804
+    },
+    {
+     "w": "lleno,",
+     "t0": 0.804,
+     "t1": 1.196
+    },
+    {
+     "w": "¿avisás…",
+     "t0": 1.464,
+     "t1": 1.911
+    },
+    {
+     "w": "o",
+     "t0": 1.911,
+     "t1": 2.232
+    },
+    {
+     "w": "aguantás",
+     "t0": 2.232,
+     "t1": 2.696
+    },
+    {
+     "w": "la",
+     "t0": 2.696,
+     "t1": 2.875
+    },
+    {
+     "w": "respiración?",
+     "t0": 2.875,
+     "t1": 3.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en un ascensor lleno avisas o aguantas la respiracion"
+   },
+   "audio": "media/S051/voz/s12.wav",
+   "pausa": 0.22,
+   "dur": 3.9,
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "aguantás"
+    }
+   ]
   }
- ]
+ ],
+ "respiro": 0.1,
+ "duracion_total": 41.27,
+ "musica": "musica/pad_ambar.wav"
 }

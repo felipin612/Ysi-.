@@ -2,3 +2,5 @@
 {"t": "2026-12-22T02:16:08-03:00", "nivel": "aviso", "origen": "gerente", "mensaje": "YouTube frenado por el tope de Buffer gratis (1 por día), no por YouTube", "solucion": "Orden urgente C002: segundo Short diario por Windsor. S040/S041 a borrador por repetidos; S042 y S049 adelantados al 22/12"}
 {"t": "2026-12-22T07:55:01-03:00", "nivel": "info", "origen": "youtube", "mensaje": "C002: S037 subido por Windsor (a_2a56aUQ0M), sale 12:30 ART; miniatura y etiquetas de L007 puestas", "solucion": "Verificar 13:30 que salió y 19:30 que Buffer no rechaza S034"}
 {"t": "2026-12-22T08:12:52-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P037 listo: S050", "solucion": ""}
+{"t": "2026-12-22T08:45:09-03:00", "nivel": "aviso", "origen": "animacion", "mensaje": "S051: no se pudo hacer la comparación de motores (Command '('ffmpeg', '-loglevel', 'error', '-y', '-i', '/home/runner/work/Ysi-./Ysi-./out/S051.mp4', '-i', '/home/runner/)", "solucion": "La pieza sigue normal"}
+{"t": "2026-12-22T08:46:45-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P038 listo: S050, S051", "solucion": ""}
