@@ -3,9 +3,24 @@
  "piezas": [
   "S050"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-22T08:10:00-03:00",
  "creado_por": "director",
- "nota": "Corto URGENTE del 23/12 12:30 (IG/TikTok): S050 ¿Por qué te despertás justo antes de que suene la alarma? (I087, prioridad viral, cat. A, noche + rayosx/archivo, estilo cine, voz Marcos por conector, 11 frases). GUION OK, MINIATURA OK, VIRAL OK. Motor Remotion (el motor 2D se prueba con S051, C001)."
+ "nota": "Corto URGENTE del 23/12 12:30 (IG/TikTok): S050 ¿Por qué te despertás justo antes de que suene la alarma? (I087, prioridad viral, cat. A, noche + rayosx/archivo, estilo cine, voz Marcos por conector, 11 frases). GUION OK, MINIATURA OK, VIRAL OK. Motor Remotion (el motor 2D se prueba con S051, C001).",
+ "inicio": "2026-12-22T08:08:42-03:00",
+ "resultados": {
+  "S050": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S050.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S050_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S050/S050_mini_movil.jpg",
+   "duracion": 34.79,
+   "formato": "9:16",
+   "segundos": 250
+  }
+ },
+ "fin": "2026-12-22T08:12:52-03:00"
 }

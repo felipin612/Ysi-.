@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T07:53:48-03:00",
+ "actualizado": "2026-12-22T08:12:17-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio S049: aplicada",
+   "tarea": "Limpieza de audio S050: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:26:23-03:00",
+   "ultima_actividad": "2026-12-22T08:12:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S049",
+   "tarea": "Render S050",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:25:08-03:00",
+   "ultima_actividad": "2026-12-22T08:11:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S049 (primer cuadro del video)",
+   "tarea": "Portada S050 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:26:29-03:00",
+   "ultima_actividad": "2026-12-22T08:12:11-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S048 y S049 (P036): GATE PASS, audio aceptado, hoja de control, cuadros y vista en celular revisados",
+   "tarea": "S050: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-20T08:29:29-03:00",
+   "ultima_actividad": "2026-12-22T08:12:17-03:00",
    "errores": [
     {
      "t": "2026-12-02T07:28:49-03:00",

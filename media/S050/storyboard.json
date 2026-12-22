@@ -25,7 +25,73 @@
    ],
    "escenario": "interior",
    "narracion": "¿Te despertás *justo* antes de que suene la alarma?",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "despertás",
+     "t0": 0.143,
+     "t1": 0.643
+    },
+    {
+     "w": "justo",
+     "t0": 0.643,
+     "t1": 0.857
+    },
+    {
+     "w": "antes",
+     "t0": 0.857,
+     "t1": 1.161
+    },
+    {
+     "w": "de",
+     "t0": 1.161,
+     "t1": 1.321
+    },
+    {
+     "w": "que",
+     "t0": 1.321,
+     "t1": 1.411
+    },
+    {
+     "w": "suene",
+     "t0": 1.411,
+     "t1": 1.625
+    },
+    {
+     "w": "la",
+     "t0": 1.625,
+     "t1": 1.714
+    },
+    {
+     "w": "alarma?",
+     "t0": 1.714,
+     "t1": 2.036
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te despertas justo antes de que suene la alarma"
+   },
+   "audio": "media/S050/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 2.92,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -36,7 +102,60 @@
    ],
    "escenario": "interior",
    "narracion": "Cinco cincuenta y nueve. ¿Quién te *avisó*?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Cinco",
+     "t0": 0,
+     "t1": 0.214
+    },
+    {
+     "w": "cincuenta",
+     "t0": 0.214,
+     "t1": 0.429
+    },
+    {
+     "w": "y",
+     "t0": 0.429,
+     "t1": 0.643
+    },
+    {
+     "w": "nueve.",
+     "t0": 0.643,
+     "t1": 0.857
+    },
+    {
+     "w": "¿Quién",
+     "t0": 1.089,
+     "t1": 1.268
+    },
+    {
+     "w": "te",
+     "t0": 1.268,
+     "t1": 1.304
+    },
+    {
+     "w": "avisó?",
+     "t0": 1.304,
+     "t1": 1.536
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 1,
+    "oido": "quinientos cincuenta y nueve quien te aviso"
+   },
+   "audio": "media/S050/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 2.44,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "avisó"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -49,7 +168,75 @@
    "escenario": "antiguo",
    "fuente": "Born et al., Nature 1999",
    "narracion": "En mil novecientos noventa y nueve, lo pusieron a *prueba*.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "mil",
+     "t0": 0.161,
+     "t1": 0.35
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.35,
+     "t1": 0.539
+    },
+    {
+     "w": "noventa",
+     "t0": 0.539,
+     "t1": 0.729
+    },
+    {
+     "w": "y",
+     "t0": 0.729,
+     "t1": 0.918
+    },
+    {
+     "w": "nueve,",
+     "t0": 0.918,
+     "t1": 1.107
+    },
+    {
+     "w": "lo",
+     "t0": 1.107,
+     "t1": 1.554
+    },
+    {
+     "w": "pusieron",
+     "t0": 1.554,
+     "t1": 1.893
+    },
+    {
+     "w": "a",
+     "t0": 1.893,
+     "t1": 1.982
+    },
+    {
+     "w": "prueba.",
+     "t0": 1.982,
+     "t1": 2.143
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos noventa y nueve lo pusieron a prueba"
+   },
+   "audio": "media/S050/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 2.56,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "prueba"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -69,7 +256,99 @@
    },
    "fuente": "NPR, 2022",
    "narracion": "A unos les dijeron: mañana, a las *seis*. A otros, a las nueve. ¡Suertudos!",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "unos",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "les",
+     "t0": 0.268,
+     "t1": 0.464
+    },
+    {
+     "w": "dijeron:",
+     "t0": 0.464,
+     "t1": 0.893
+    },
+    {
+     "w": "mañana,",
+     "t0": 0.893,
+     "t1": 1.482
+    },
+    {
+     "w": "a",
+     "t0": 1.482,
+     "t1": 1.893
+    },
+    {
+     "w": "las",
+     "t0": 1.893,
+     "t1": 1.982
+    },
+    {
+     "w": "seis.",
+     "t0": 1.982,
+     "t1": 2.196
+    },
+    {
+     "w": "A",
+     "t0": 2.714,
+     "t1": 2.821
+    },
+    {
+     "w": "otros,",
+     "t0": 2.821,
+     "t1": 3.018
+    },
+    {
+     "w": "a",
+     "t0": 3.018,
+     "t1": 3.214
+    },
+    {
+     "w": "las",
+     "t0": 3.214,
+     "t1": 3.321
+    },
+    {
+     "w": "nueve.",
+     "t0": 3.321,
+     "t1": 3.464
+    },
+    {
+     "w": "¡Suertudos!",
+     "t0": 4.0,
+     "t1": 4.393
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a unos les dijeron manana a las seis a otros a las nueve suertudos"
+   },
+   "audio": "media/S050/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.8,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "seis"
+    },
+    {
+     "f": 123,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -82,13 +361,92 @@
    "stickers": [
     {
      "n": "gota",
-     "en": "sangre"
+     "en": "sangre",
+     "a": 49
     }
    ],
    "escenario": "laboratorio",
    "fuente": "Born et al., Nature 1999",
    "narracion": "¿Y qué vieron? Una hora antes, en la *sangre* subía una hormona.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "qué",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "vieron?",
+     "t0": 0.268,
+     "t1": 0.571
+    },
+    {
+     "w": "Una",
+     "t0": 0.571,
+     "t1": 0.946
+    },
+    {
+     "w": "hora",
+     "t0": 0.946,
+     "t1": 1.143
+    },
+    {
+     "w": "antes,",
+     "t0": 1.143,
+     "t1": 1.375
+    },
+    {
+     "w": "en",
+     "t0": 1.375,
+     "t1": 1.536
+    },
+    {
+     "w": "la",
+     "t0": 1.536,
+     "t1": 1.625
+    },
+    {
+     "w": "sangre",
+     "t0": 1.625,
+     "t1": 1.839
+    },
+    {
+     "w": "subía",
+     "t0": 1.839,
+     "t1": 2.196
+    },
+    {
+     "w": "una",
+     "t0": 2.196,
+     "t1": 2.339
+    },
+    {
+     "w": "hormona.",
+     "t0": 2.339,
+     "t1": 2.732
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y que vieron una hora antes en la sangre subia una hormona"
+   },
+   "audio": "media/S050/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 3.14,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "golpe",
+     "w": "sangre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -101,7 +459,77 @@
    "escenario": "laboratorio",
    "fuente": "NPR, 2022",
    "narracion": "Es un *despertador* químico: ayuda a prender el cuerpo.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "un",
+     "t0": 0.143,
+     "t1": 0.232
+    },
+    {
+     "w": "despertador",
+     "t0": 0.232,
+     "t1": 0.75
+    },
+    {
+     "w": "químico:",
+     "t0": 0.75,
+     "t1": 1.196
+    },
+    {
+     "w": "ayuda",
+     "t0": 1.339,
+     "t1": 1.607
+    },
+    {
+     "w": "a",
+     "t0": 1.607,
+     "t1": 1.696
+    },
+    {
+     "w": "prender",
+     "t0": 1.696,
+     "t1": 1.911
+    },
+    {
+     "w": "el",
+     "t0": 1.911,
+     "t1": 2.071
+    },
+    {
+     "w": "cuerpo.",
+     "t0": 2.071,
+     "t1": 2.25
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "es un despertador quimico ayuda a aprender el cuerpo"
+   },
+   "audio": "media/S050/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 2.66,
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "químico",
+     "a": 22
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -112,7 +540,112 @@
    "escenario": "interior",
    "fuente": "NPR, 2022",
    "narracion": "Pero espera: a algunos del grupo de las nueve los despertaron a las seis. ¡*Sorpresa*!",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "espera:",
+     "t0": 0.179,
+     "t1": 0.375
+    },
+    {
+     "w": "a",
+     "t0": 0.982,
+     "t1": 1.125
+    },
+    {
+     "w": "algunos",
+     "t0": 1.125,
+     "t1": 1.393
+    },
+    {
+     "w": "del",
+     "t0": 1.393,
+     "t1": 1.589
+    },
+    {
+     "w": "grupo",
+     "t0": 1.589,
+     "t1": 1.768
+    },
+    {
+     "w": "de",
+     "t0": 1.768,
+     "t1": 1.946
+    },
+    {
+     "w": "las",
+     "t0": 1.946,
+     "t1": 2.071
+    },
+    {
+     "w": "nueve",
+     "t0": 2.071,
+     "t1": 2.268
+    },
+    {
+     "w": "los",
+     "t0": 2.268,
+     "t1": 2.446
+    },
+    {
+     "w": "despertaron",
+     "t0": 2.446,
+     "t1": 2.982
+    },
+    {
+     "w": "a",
+     "t0": 2.982,
+     "t1": 3.107
+    },
+    {
+     "w": "las",
+     "t0": 3.107,
+     "t1": 3.196
+    },
+    {
+     "w": "seis.",
+     "t0": 3.196,
+     "t1": 3.429
+    },
+    {
+     "w": "¡Sorpresa!",
+     "t0": 3.857,
+     "t1": 4.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero espera a algunos del grupo de las nueve los despertaron a las seis sorpresa"
+   },
+   "audio": "media/S050/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.62,
+   "stickers": [
+    {
+     "n": "regalo",
+     "en": "Sorpresa",
+     "a": 115
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 119,
+     "tipo": "golpe",
+     "w": "Sorpresa"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -124,7 +657,60 @@
    "escenario": "interior",
    "fuente": "Psychology Today, 1999",
    "narracion": "¡Y ahí, la hormona no había *subido*!",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "¡Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.125,
+     "t1": 0.286
+    },
+    {
+     "w": "la",
+     "t0": 0.286,
+     "t1": 0.732
+    },
+    {
+     "w": "hormona",
+     "t0": 0.732,
+     "t1": 1.089
+    },
+    {
+     "w": "no",
+     "t0": 1.089,
+     "t1": 1.196
+    },
+    {
+     "w": "había",
+     "t0": 1.196,
+     "t1": 1.339
+    },
+    {
+     "w": "subido!",
+     "t0": 1.339,
+     "t1": 1.696
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi la hormona no habia subido"
+   },
+   "audio": "media/S050/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "subido"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -134,7 +720,83 @@
    ],
    "escenario": "ciudad",
    "narracion": "O sea: no fue la hora. ¡Fue *saber* la hora!",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "sea:",
+     "t0": 0.125,
+     "t1": 0.321
+    },
+    {
+     "w": "no",
+     "t0": 0.429,
+     "t1": 0.5
+    },
+    {
+     "w": "fue",
+     "t0": 0.5,
+     "t1": 0.661
+    },
+    {
+     "w": "la",
+     "t0": 0.661,
+     "t1": 0.804
+    },
+    {
+     "w": "hora.",
+     "t0": 0.804,
+     "t1": 0.946
+    },
+    {
+     "w": "¡Fue",
+     "t0": 1.232,
+     "t1": 1.339
+    },
+    {
+     "w": "saber",
+     "t0": 1.339,
+     "t1": 1.554
+    },
+    {
+     "w": "la",
+     "t0": 1.554,
+     "t1": 1.804
+    },
+    {
+     "w": "hora!",
+     "t0": 1.804,
+     "t1": 1.929
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea no fue la hora fue saber la hora"
+   },
+   "audio": "media/S050/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 2.5,
+   "stickers": [
+    {
+     "n": "reloj",
+     "en": "hora",
+     "a": 24
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 43,
+     "tipo": "golpe",
+     "w": "saber"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -146,13 +808,173 @@
    "escenario": "espacio",
    "fuente": "NPR, 2022",
    "narracion": "Ojo: no midieron si despertaban solos. Sigue siendo un *misterio*.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Ojo:",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "no",
+     "t0": 0.625,
+     "t1": 0.714
+    },
+    {
+     "w": "midieron",
+     "t0": 0.714,
+     "t1": 1.018
+    },
+    {
+     "w": "si",
+     "t0": 1.018,
+     "t1": 1.179
+    },
+    {
+     "w": "despertaban",
+     "t0": 1.179,
+     "t1": 1.661
+    },
+    {
+     "w": "solos.",
+     "t0": 1.661,
+     "t1": 2.036
+    },
+    {
+     "w": "Sigue",
+     "t0": 2.179,
+     "t1": 2.393
+    },
+    {
+     "w": "siendo",
+     "t0": 2.393,
+     "t1": 2.625
+    },
+    {
+     "w": "un",
+     "t0": 2.625,
+     "t1": 2.804
+    },
+    {
+     "w": "misterio.",
+     "t0": 2.804,
+     "t1": 3.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 1,
+    "oido": "ojo no me dieron si despertaban solos sigue siendo un misterio"
+   },
+   "audio": "media/S050/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.61,
+   "stickers": [
+    {
+     "n": "lupa",
+     "en": "misterio",
+     "a": 84
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 87,
+     "tipo": "golpe",
+     "w": "misterio"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "¿Le *ganás* a la alarma?",
    "narracion": "¿Y *vos*? ¿Le ganás a la alarma… o la apagás cinco veces?",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "vos?",
+     "t0": 0.107,
+     "t1": 0.25
+    },
+    {
+     "w": "¿Le",
+     "t0": 0.589,
+     "t1": 0.732
+    },
+    {
+     "w": "ganás",
+     "t0": 0.732,
+     "t1": 0.929
+    },
+    {
+     "w": "a",
+     "t0": 0.929,
+     "t1": 1.0
+    },
+    {
+     "w": "la",
+     "t0": 1.0,
+     "t1": 1.054
+    },
+    {
+     "w": "alarma…",
+     "t0": 1.054,
+     "t1": 1.536
+    },
+    {
+     "w": "o",
+     "t0": 1.536,
+     "t1": 1.768
+    },
+    {
+     "w": "la",
+     "t0": 1.768,
+     "t1": 1.857
+    },
+    {
+     "w": "apagás",
+     "t0": 1.857,
+     "t1": 2.214
+    },
+    {
+     "w": "cinco",
+     "t0": 2.214,
+     "t1": 2.393
+    },
+    {
+     "w": "veces?",
+     "t0": 2.393,
+     "t1": 2.643
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "y vos le ganas a la alarma o la pagas cinco veces"
+   },
+   "audio": "media/S050/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.04,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "respiro": 0.1,
+ "duracion_total": 34.79,
+ "musica": "musica/pad_ambar.wav"
 }
