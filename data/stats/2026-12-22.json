@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-22",
+ "actualizado": "2026-12-22 19:30 ART (consultas Windsor lanzadas ~19:25 ART; resultados recibidos antes de las 19:30 ART)",
+ "fuente": "Windsor.ai get_fields + get_data. Historia disponible: 30 días (desde el 22/11/2026); las consultas usaron 01/12–22/12 para cuenta diaria y 22/11–22/12 para YouTube por video.",
+ "nota": "Cada plataforma va separada; no se suman métricas distintas. Windsor entrega con retraso: los datos del día en curso y del 21/12 no están todavía.",
+ "no_disponible": {
+  "youtube": [
+   "CTR de miniatura (el conector no lo entrega)",
+   "curva de retención por segundo (no consultada hoy; solo visto medio por video)",
+   "21/12 y 22/12 en el canal diario (llega hasta 20/12)"
+  ],
+  "tiktok_organic": [
+   "crecimiento diario de seguidores (campo en 0; se usa el total)",
+   "21/12 y 22/12 (sin datos todavía)",
+   "métricas por publicación (no consultadas hoy)"
+  ],
+  "instagram": [
+   "seguidores diarios (campo vacío en la consulta de hoy)",
+   "22/12 completo (parcial a las 19:25 ART)",
+   "métricas por reel (no consultadas hoy)"
+  ]
+ },
+ "youtube": {
+  "cuenta": "133864",
+  "canal_diario_14_20_dic": {
+   "vistas": 4562,
+   "minutos_vistos": 1034,
+   "suscriptores_ganados": 3,
+   "suscriptores_perdidos": 1
+  },
+  "canal_diario_02_20_dic": {
+   "vistas": 23853,
+   "minutos_vistos": 5295,
+   "suscriptores_ganados": 26,
+   "suscriptores_perdidos": 3
+  },
+  "por_video_22nov_22dic": {
+   "shorts": {
+    "n": 26,
+    "vistas": 23813,
+    "mediana_vistas": 1063.5,
+    "visto_medio_promedio_pct": 48.6,
+    "suscriptores_atribuidos": 25,
+    "perdidos": 0
+   },
+   "largos_videoOnDemand": {
+    "n": 7,
+    "vistas": 74,
+    "visto_medio_promedio_pct": 31.0,
+    "suscriptores_atribuidos": 0,
+    "perdidos": 0
+   }
+  },
+  "nota_muestra": "Largos n=7: muestra insuficiente para concluir."
+ },
+ "tiktok_organic": {
+  "cuenta": "¿Y SI…? (cuenta diaria)",
+  "02_20_dic": {
+   "vistas": 22768,
+   "likes": 994,
+   "compartidos": 13,
+   "comentarios": 10
+  },
+  "14_20_dic": {
+   "vistas": 11449,
+   "likes": 514
+  },
+  "seguidores_total": 3,
+  "21_22_dic": "sin datos todavía"
+ },
+ "instagram": {
+  "cuenta": "ysi12337 (cuenta diaria)",
+  "02_21_dic": {
+   "vistas": 8213,
+   "alcance": 6974,
+   "interacciones": 233
+  },
+  "15_21_dic": {
+   "vistas": 4370,
+   "interacciones": 144
+  },
+  "22_dic_parcial_19h25": {
+   "vistas": 125,
+   "alcance": 110,
+   "interacciones": 1
+  },
+  "seguidores": "sin datos todavía"
+ }
+}

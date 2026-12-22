@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0175 · error · estadisticas · Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (espera
+   qué: Informe diario 22/12: correo enviado antes de las 20:00 ART
+   falló: Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (esperar si termino antes de las 19:58)
+   causa: Se redactó el informe antes de la hora y no se revisó el horario antes de enviar
+   solución: Informar a Felipe en la respuesta; no reenviar para no duplicar
+   la próxima: Antes de enviar el informe, comprobar la hora ART; si es antes de las 19:58, esperar hasta las 20:00
+   fuente: tarea programada informe 22/12 · registrada 2026-12-22T19:28
+
 M0171 · error · productora · El texto de la banda salía cortado a los lados; miniatura_check no lo detecta
    qué: Portada 'diagonal' en 9:16 (S051, P038)
    falló: El texto de la banda salía cortado a los lados; miniatura_check no lo detecta

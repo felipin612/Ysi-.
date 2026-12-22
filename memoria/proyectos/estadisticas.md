@@ -93,6 +93,13 @@ M0146 · error · estadisticas · El análisis salió vacío pese a tener datos 
    solución: Se agregó youtube.por_video (video_id, tipo, vistas, pct_visto_medio) al snapshot y se reejecutó
    la próxima: Todo snapshot de data/stats debe traer youtube.por_video, tiktok_organic.publicaciones con video_id y publicado, e instagram.publicaciones con publicado_art y saltado_3s_pct (ver pipeline/aprendizaje.py)
    fuente: ciclo estadísticas 19/12 · registrada 2026-12-19T19:30
+M0175 · error · estadisticas · Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (espera
+   qué: Informe diario 22/12: correo enviado antes de las 20:00 ART
+   falló: Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (esperar si termino antes de las 19:58)
+   causa: Se redactó el informe antes de la hora y no se revisó el horario antes de enviar
+   solución: Informar a Felipe en la respuesta; no reenviar para no duplicar
+   la próxima: Antes de enviar el informe, comprobar la hora ART; si es antes de las 19:58, esperar hasta las 20:00
+   fuente: tarea programada informe 22/12 · registrada 2026-12-22T19:28
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones

@@ -73,3 +73,8 @@
 {"t": "2026-12-22T15:16:30-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S042 publicado; S051 v4 cambiado en Buffer", "100"]}
 {"t": "2026-12-22T15:16:30-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S042 publicado; S051 v4 cambiado en Buffer", "100"]}
 {"t": "2026-12-22T15:16:30-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S037 publicado (Windsor); S034 programado 19:30 por Buffer", "100"]}
+{"t": "2026-12-22T19:24:07-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Informe diario 22/12: estadísticas Windsor y análisis", "20"]}
+{"t": "2026-12-22T19:24:08-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de estadísticas e informe diario 22/12", "20"]}
+{"t": "2026-12-22T19:28:01-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 22/12 guardadas (data/stats/2026-12-22.json); análisis y recomendaciones en el informe", "100"]}
+{"t": "2026-12-22T19:28:01-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe 22/12: redactado; envío a las 20:00 ART", "85"]}
+{"t": "2026-12-22T19:28:57-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe 22/12 enviado (19:28 ART, antes de la hora pedida: ver error en memoria); stats guardadas; build_index y commit", "100"]}
