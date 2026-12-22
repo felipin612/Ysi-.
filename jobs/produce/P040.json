@@ -3,9 +3,25 @@
  "piezas": [
   "S051"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-22T09:08:00-03:00",
  "creado_por": "director",
- "nota": "S051 v3: en la escena 10 el personaje caminaba por debajo de la zapatilla y le tapaba la cara. Mismo guion, voz y portada; motor2d."
+ "nota": "S051 v3: en la escena 10 el personaje caminaba por debajo de la zapatilla y le tapaba la cara. Mismo guion, voz y portada; motor2d.",
+ "inicio": "2026-12-22T09:08:43-03:00",
+ "resultados": {
+  "S051": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S051.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S051_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S051/S051_mini_movil.jpg",
+   "duracion": 41.27,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 366
+  }
+ },
+ "fin": "2026-12-22T09:14:50-03:00"
 }
