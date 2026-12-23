@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-23T08:29:26-03:00",
+ "actualizado": "2026-12-23T08:31:28-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "P042 en producción (S052 y S053)",
-   "progreso": 60,
-   "ultima_actividad": "2026-12-23T08:07:09-03:00",
+   "estado": "completado",
+   "tarea": "S052 y S053 programados (cubierto hasta 26/12 12:30); S029 en YouTube 12:30; ElevenLabs 8.765/124.532 en dic; motor 2D fase 2 paso 1 (2 de 5); falta L009 (tope 26/12)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-23T08:31:28-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t010 (22/12): sin cambios de algoritmo; pista propia: sueño/cerebro/miedo rinden más; 2 ideas nuevas",
+   "tarea": "t010 (22/12) vigente; próxima entre el 24 y el 27/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:18-03:00",
+   "ultima_actividad": "2026-12-23T08:31:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I087 (S050) e I085 (S051); 2 ideas nuevas (I088, I089); 43 libres",
+   "tarea": "I088 (S052) e I075 (S053); L009 = I001; 41 ideas libres",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:18-03:00",
+   "ultima_actividad": "2026-12-23T08:31:27-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -43,17 +43,17 @@
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S050 noche/Remotion; S051 ocaso/motor2d; portadas centro y diagonal",
+   "tarea": "S052 neon/motor2d (reaccion) y S053 flat/Remotion (zoom)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:19-03:00",
+   "ultima_actividad": "2026-12-23T08:31:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Motor 2D fase 1 cumplida: piloto S051 comparado con Remotion; 4 dibujos nuevos",
+   "tarea": "Motor 2D fase 2 paso 1: S052; tipos lista y barras; disco y chicle animados; 4 dibujos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:20-03:00",
+   "ultima_actividad": "2026-12-23T08:31:27-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S037 publicado (Windsor); S034 programado 19:30 por Buffer",
+   "tarea": "S029 subido por Windsor, sale 23/12 12:30; S035 por Buffer 21:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T15:16:30-03:00",
+   "ultima_actividad": "2026-12-23T08:31:27-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S042 publicado; S051 v4 cambiado en Buffer",
+   "tarea": "S052 (25/12 21:00) y S053 (26/12 13:00) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T15:16:30-03:00",
+   "ultima_actividad": "2026-12-23T08:31:28-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S042 publicado; S051 v4 cambiado en Buffer",
+   "tarea": "S052 (25/12 19:30) y S053 (26/12 12:30) programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T15:16:29-03:00",
+   "ultima_actividad": "2026-12-23T08:31:28-03:00",
    "errores": [],
    "pendientes": []
   },

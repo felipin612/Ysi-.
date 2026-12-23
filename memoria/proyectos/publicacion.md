@@ -84,6 +84,9 @@ M0138 · metodo · publicacion · Cupo de Buffer liberado: programar en cuanto s
 M0174 · metodo · publicacion · Cambiar el video de un post programado en Buffer
    upload_asset con la URL de publicar fijada al commit (raw.githubusercontent.com/<repo>/<sha_commit>/<ID>.mp4) para evitar caché; comparar tamaño/sha con el GATE PASS; edit_post solo assets con thumbnailOffset 0.
    fuente: ciclo vigilancia 22/12 15:15 · registrada 2026-12-22T15:16
+M0179 · metodo · publicacion · Buffer: primero upload_asset, después create_post con id
+   El conector de Buffer ya no acepta assets por url: subir con upload_asset (url del release p-<ID>) y usar assets [{video:{id, metadata:{thumbnailOffset:0}}}]. El mismo id sirve para IG y TikTok. El video queda guardado en Buffer.
+   fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:31
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer

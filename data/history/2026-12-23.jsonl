@@ -32,3 +32,11 @@
 {"t": "2026-12-23T08:29:20-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S052 (primer cuadro del video)"]}
 {"t": "2026-12-23T08:29:20-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S052", "50"]}
 {"t": "2026-12-23T08:29:26-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S052: GATE PASS"]}
+{"t": "2026-12-23T08:31:27-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "I088 (S052) e I075 (S053); L009 = I001; 41 ideas libres", "100"]}
+{"t": "2026-12-23T08:31:27-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t010 (22/12) vigente; próxima entre el 24 y el 27/12", "100"]}
+{"t": "2026-12-23T08:31:27-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S052 neon/motor2d (reaccion) y S053 flat/Remotion (zoom)", "100"]}
+{"t": "2026-12-23T08:31:27-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Motor 2D fase 2 paso 1: S052; tipos lista y barras; disco y chicle animados; 4 dibujos", "100"]}
+{"t": "2026-12-23T08:31:28-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S029 subido por Windsor, sale 23/12 12:30; S035 por Buffer 21:00", "100"]}
+{"t": "2026-12-23T08:31:28-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S052 (25/12 19:30) y S053 (26/12 12:30) programados", "100"]}
+{"t": "2026-12-23T08:31:28-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S052 (25/12 21:00) y S053 (26/12 13:00) programados", "100"]}
+{"t": "2026-12-23T08:31:28-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S052 y S053 programados (cubierto hasta 26/12 12:30); S029 en YouTube 12:30; ElevenLabs 8.765/124.532 en dic; motor 2D fase 2 paso 1 (2 de 5); falta L009 (tope 26/12)", "100"]}

@@ -225,5 +225,14 @@
    "ajustes": "Primera versión: 51 s estimados, fuera del rango. Se sacó la escena de lo que queda a medias (explicación solo probable) y se acortaron tres frases. También se dejó afuera la duración del episodio porque las fuentes no coinciden."
   },
   "hipotesis_aprendizaje": "pregunta que se contesta sola + pedido de comentar una canción: medir comentarios"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: cara sorprendida + disco + \"¡No se calla!\", legible en chico.",
+  "voz": "Sí: 11 tomas del conector con Marcos; s11 dudosa para Whisper, confirmada palabra por palabra con otro transcriptor. Audio limpio aceptado.",
+  "visual_narracion": "Sí: disco que gira y salta, pergamino, estrella, salto del personaje y globo de chicle que explota.",
+  "recursos": "Sí: personaje + 1 dibujo por escena, 2 de ellos animados propios.",
+  "ritmo": "Sí: 11 escenas en 34,6 s.",
+  "profesional": "Sí, tras la v2 (se quitó un sticker repetido detrás de los animados).",
+  "ganas_de_compartir": "Sí: escribir tu canción y pegársela a otro."
  }
 }
