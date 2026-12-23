@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-23T07:52:42-03:00",
+ "actualizado": "2026-12-23T08:07:09-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
-   "tarea": "Ciclo de Producción 23/12: C002 (S029 por Windsor), guiones 25-26/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-23T07:52:42-03:00",
+   "tarea": "P042 en producción (S052 y S053)",
+   "progreso": 60,
+   "ultima_actividad": "2026-12-23T08:07:09-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -27,17 +27,17 @@
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S050 alarma (viral) y S051 sudor: GUION OK",
+   "tarea": "S052 canción pegajosa (viral, motor 2D) y S053 mosquitos (Remotion): GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:19-03:00",
+   "ultima_actividad": "2026-12-23T08:07:08-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S050 (Nature 1999, NPR, Psychology Today) y S051 (Univ. de York, NPR, Science News Explores)",
+   "tarea": "S052 (APA, Reading, PLoS ONE) y S053 (Rockefeller, Scientific American, NPR)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-22T09:18:19-03:00",
+   "ultima_actividad": "2026-12-23T08:07:08-03:00",
    "errores": [],
    "pendientes": []
   },

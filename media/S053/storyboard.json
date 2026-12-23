@@ -169,23 +169,10 @@
    "id": "s10"
   },
   {
-   "tipo": "personaje",
-   "pose": "señala",
-   "iconos": [
-    "mosquito",
-    "microscopio"
-   ],
-   "escenario": "laboratorio",
-   "fuente": "Universidad Rockefeller, 2022",
-   "narracion": "Eso sí: lo probaron con una sola especie, la que transmite el *dengue*.",
-   "id": "s11",
-   "stickers": []
-  },
-  {
    "tipo": "cierre",
    "texto": "¿A quién *eligen*?",
    "narracion": "En tu grupo, ¿a quién *eligen* siempre los mosquitos? Etiquetalo… ¡y sentate al lado!",
-   "id": "s12"
+   "id": "s11"
   }
  ]
 }
