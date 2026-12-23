@@ -54,6 +54,9 @@ M0062 · error · edicion · El texto del gancho quedaba cortado a la izquierda 
 M0061 · metodo · edicion · Cámara con paralaje para no cortar textos
    Zoom/desplazamiento completo al fondo y fracción al contenido (0,6 en 9:16, 0,35 en 16:9), origen 50% 40%, tope 1,14. Con zoom uniforme 1,08 se cortaban textos alineados a la izquierda en 16:9.
    fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
+M0177 · metodo · edicion · Motor 2D: mirar fotogramas en la nube antes del pedido
+   En la sesión: cd motor2d && npm ci; CHROME_BIN=/usr/bin/google-chrome node motor2d/render.mjs <storyboard> /tmp/x.mp4 --stills=carpeta@1,2.5 (segundos). Igual en render/ con --still=png@seg (hay que poner dur). Evita gastar un pedido por un texto tapado. Tipos nuevos lista (≤4) y barras (≤3); animados disco y chicle.
+   fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0022 [reemplazada → M0059] Sin whoosh de transición

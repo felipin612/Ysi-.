@@ -42,6 +42,9 @@ M0065 · decision · guiones [HIPÓTESIS] · Elegir cortos con gancho de persona
 M0098 · decision · guiones · Primeros Shorts con estilo cine (S036-S039)
    P028 estrena estilo_visual cine con temas por escena (rayosx en mecanismos, archivo en momentos históricos, ocaso en S036). Si el origen de un tema se discute (truco), el guion no afirma un origen y lo dice en la descripción.
    fuente: ciclo Producción 15/12 · registrada 2026-12-15T08:09
+M0178 · decision · guiones · viral.py acepta la siguiente del ranking
+   El control exigía siempre la n.º 1 del descubrimiento, aunque ya tuviera pieza. Ahora acepta la siguiente solo si todas las de mayor puntaje total ya tienen pieza; en empate exige fase1.desempate. Sigue la orden del 21/12 (se pasa a la siguiente del ranking).
+   fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
 
 ## metodo
 M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar

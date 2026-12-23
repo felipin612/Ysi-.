@@ -1,0 +1,11 @@
+{
+ "id": "P043",
+ "piezas": [
+  "S052"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-23T08:40:00-03:00",
+ "creado_por": "director",
+ "nota": "S052 v2: en P042 (GATE PASS) la revisión de cuadros mostró un sticker repetido detrás del disco (s08) y del globo de chicle (s10). Corregido en motor2d/web/motor.js (si hay dibujo animado, no va sticker). Mismas voces, 0 créditos nuevos. 25/12 19:30 IG, 21:00 TikTok."
+}

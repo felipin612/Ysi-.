@@ -73,6 +73,13 @@ M0087 · error · voces · ELEVENLABS_API_KEY vacía en Actions (P026)
    solución: None
    la próxima: None
    fuente: ciclo Producción 14/12 · registrada 2026-12-14T09:14
+M0176 · error · voces · 403 al bajar los mp3
+   qué: Bajar las voces del conector con voz_conector.yml
+   falló: 403 al bajar los mp3
+   causa: Se usó generation_links[].download_url: su firma incluye response-content-disposition, que el workflow no pone en la URL
+   solución: Usar media[].url de creative_get_flow_run_status (firma sin parámetros extra)
+   la próxima: Para voz_conector.yml tomar siempre media[].url. Y no disparar dos veces seguidas: el grupo de concurrencia cancela la corrida que espera; si hay dos Expires distintos, disparar la segunda cuando termina la primera.
+   fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
 
 ## metodo
 M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox

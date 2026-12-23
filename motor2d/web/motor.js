@@ -106,7 +106,8 @@ async function construir(e) {
   (s.iconos || []).forEach((n, k) => suma(n, 0.2 + k * 0.35));
   const dibujos = [], lado = pj ? -Math.sign(pj.g.position.x || 1) : 0, u = W / 1080;
   const anims = ['pop', 'cae', 'gira', 'desliza', 'sello'];
-  const maxDib = s.dibujos_max ?? (sb.dibujos_max ?? 1);
+  const conAnimado = s.dibujo && hayAnimado(s.dibujo.tipo); // el dibujo animado ES el dibujito de la escena: sin sticker repetido detrás (visto en S052 v1)
+  const maxDib = s.dibujos_max ?? (conAnimado ? 0 : sb.dibujos_max ?? 1);
   for (let k = 0; k < Math.min(lista.length, maxDib); k++) {
     const q = lista[k], anim = q.anim || anims[(i + k) % anims.length];
     if (!pj && k === 0) {
@@ -115,7 +116,7 @@ async function construir(e) {
     } else dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (k % 2 ? 0.29 : 0.23), y: piso + (s.texto || s.lineas ? [330, 640, 150] : [430, 860, 190])[k] * u, tam: (s.texto || s.lineas ? [350, 240, 200] : [430, 330, 240])[k] * u, z: 30 + k, fase: k * 2 }));
   }
   // Dibujo animado de lo que se menciona (diafragma, corazón…): ocupa el lugar del dibujito, al lado del personaje.
-  if (s.dibujo && hayAnimado(s.dibujo.tipo)) {
+  if (conAnimado) {
     const a = crearAnimado(s.dibujo.tipo, { x: s.dibujo.x ?? (pj ? -Math.sign(pj.g.position.x || 1) * W * 0.22 : 0), y: s.dibujo.y ?? piso + 430 * u, tam: s.dibujo.tam ?? 1, en: s.dibujo.en ?? 0.3, u });
     dibujos.push(a);
   }

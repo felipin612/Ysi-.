@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0176 · error · voces · 403 al bajar los mp3
+   qué: Bajar las voces del conector con voz_conector.yml
+   falló: 403 al bajar los mp3
+   causa: Se usó generation_links[].download_url: su firma incluye response-content-disposition, que el workflow no pone en la URL
+   solución: Usar media[].url de creative_get_flow_run_status (firma sin parámetros extra)
+   la próxima: Para voz_conector.yml tomar siempre media[].url. Y no disparar dos veces seguidas: el grupo de concurrencia cancela la corrida que espera; si hay dos Expires distintos, disparar la segunda cuando termina la primera.
+   fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
+
 M0175 · error · estadisticas · Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (espera
    qué: Informe diario 22/12: correo enviado antes de las 20:00 ART
    falló: Se envió a las 19:28 ART, sin esperar hasta las 20:00 como pide la tarea (esperar si termino antes de las 19:58)
