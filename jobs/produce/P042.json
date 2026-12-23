@@ -4,9 +4,37 @@
   "S052",
   "S053"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-23T08:10:00-03:00",
  "creado_por": "director",
- "nota": "Shorts para IG/TikTok: S052 ¿Por qué se te pega una canción? (I088, prioridad viral, cat. A, neon, MOTOR 2D, 25/12 19:30) y S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, 26/12 12:30). Voz Marcos por conector (22 frases). GUION OK, MINIATURA OK, VIRAL OK (S052)."
+ "nota": "Shorts para IG/TikTok: S052 ¿Por qué se te pega una canción? (I088, prioridad viral, cat. A, neon, MOTOR 2D, 25/12 19:30) y S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, 26/12 12:30). Voz Marcos por conector (22 frases). GUION OK, MINIATURA OK, VIRAL OK (S052).",
+ "inicio": "2026-12-23T08:09:56-03:00",
+ "resultados": {
+  "S052": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_mini_movil.jpg",
+   "duracion": 34.57,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 364
+  },
+  "S053": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S053.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S053_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_mini_movil.jpg",
+   "duracion": 37.7,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 294
+  }
+ },
+ "fin": "2026-12-23T08:20:54-03:00"
 }

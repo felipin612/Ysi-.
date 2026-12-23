@@ -1,0 +1,132 @@
+{
+ "pieza": "S053",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.445,
+  "BAK": 4.111,
+  "OVRL": 3.227,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.512,
+   "BAK": 4.152,
+   "OVRL": 3.309,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.512,
+   "BAK": 4.153,
+   "OVRL": 3.31,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "doble_pasada": {
+   "SIG": 3.517,
+   "BAK": 4.163,
+   "OVRL": 3.319,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.491,
+   "BAK": 4.15,
+   "OVRL": 3.287,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.503,
+   "BAK": 4.159,
+   "OVRL": 3.302,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.6
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.5,
+   "BAK": 4.158,
+   "OVRL": 3.297,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.492,
+  "BAK": 4.16,
+  "OVRL": 3.293,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.1,
+  "despues": -12.5,
+  "reduccion_db": 7.4,
+  "cuadros": 85
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.47,
+   "300-1000Hz": 42.07,
+   "1000-3000Hz": 34.86,
+   "3000-6000Hz": 29.55,
+   "6000-10000Hz": 19.11,
+   "10000-16000Hz": 7.15
+  },
+  "despues": {
+   "80-300Hz": 39.03,
+   "300-1000Hz": 41.57,
+   "1000-3000Hz": 34.31,
+   "3000-6000Hz": 29.02,
+   "6000-10000Hz": 18.54,
+   "10000-16000Hz": 5.21
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.53,
+   "6000-10000Hz": -0.57,
+   "10000-16000Hz": -1.94
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.981
+ },
+ "whisper": {
+  "palabras_antes": 122,
+  "palabras_despues": 122,
+  "diferencia": 0.0164,
+  "antes": "¿Por qué los mosquitos te eligen a vos? Mismo asado, misma mesa y el bufet sos vos. Sangre dulce? Suena lindo, pero ojo. Casi no hay datos que lo respalden. Así que en Nueva York armaron algo rarísimo. Un torneo de olores. 64 personas usaron medias de nylon en los brazos. Y ahí dos medias, una caja de mosquitos y una pregunta. ¿A cuál vuelan? El campeón los atrajo cien veces más que el último. ¿Ci",
+  "despues": "¿Por qué los mosquitos te eligen a vos? Mismo asado, misma mesa y el bufet sos vos. Sangre dulce? Suena lindo, pero ojo, casi no hay datos que lo respalden, así que en Nueva York armaron algo rarísimo, un torneo de olores. 64 personas usaron medias de nylon en los brazos y ahí dos medias, una caja de mosquitos y una pregunta ¿a cuál vuelan? El campeón los atrajo cien veces más que el último, cien."
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.1,
+  "final_lufs": -15.0,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 37.76,
+  "duracion_despues": 37.76,
+  "cuadros_antes": 1132,
+  "cuadros_despues": 1132,
+  "aac_kbps_antes": 107,
+  "aac_kbps_despues": 167,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

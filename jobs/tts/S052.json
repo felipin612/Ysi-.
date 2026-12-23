@@ -70,5 +70,763 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S052/voz/s01.wav",
+   "dur": 2.15,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "que cancion tenes pegada en la cabeza ahora mismo"
+   },
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "canción",
+     "t0": 0.143,
+     "t1": 0.518
+    },
+    {
+     "w": "tenés",
+     "t0": 0.518,
+     "t1": 0.857
+    },
+    {
+     "w": "pegada",
+     "t0": 0.857,
+     "t1": 1.179
+    },
+    {
+     "w": "en",
+     "t0": 1.179,
+     "t1": 1.268
+    },
+    {
+     "w": "la",
+     "t0": 1.268,
+     "t1": 1.339
+    },
+    {
+     "w": "cabeza",
+     "t0": 1.339,
+     "t1": 1.625
+    },
+    {
+     "w": "ahora",
+     "t0": 1.625,
+     "t1": 1.857
+    },
+    {
+     "w": "mismo?",
+     "t0": 1.857,
+     "t1": 2.071
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S052/voz/s02.wav",
+   "dur": 2.81,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tranqui a nueve de cada diez les pasa todas las semanas"
+   },
+   "palabras": [
+    {
+     "w": "Tranqui:",
+     "t0": 0,
+     "t1": 0.375
+    },
+    {
+     "w": "a",
+     "t0": 0.786,
+     "t1": 0.982
+    },
+    {
+     "w": "nueve",
+     "t0": 0.982,
+     "t1": 1.125
+    },
+    {
+     "w": "de",
+     "t0": 1.125,
+     "t1": 1.268
+    },
+    {
+     "w": "cada",
+     "t0": 1.268,
+     "t1": 1.429
+    },
+    {
+     "w": "diez",
+     "t0": 1.429,
+     "t1": 1.696
+    },
+    {
+     "w": "les",
+     "t0": 1.696,
+     "t1": 1.893
+    },
+    {
+     "w": "pasa",
+     "t0": 1.893,
+     "t1": 2.107
+    },
+    {
+     "w": "todas",
+     "t0": 2.107,
+     "t1": 2.286
+    },
+    {
+     "w": "las",
+     "t0": 2.286,
+     "t1": 2.482
+    },
+    {
+     "w": "semanas.",
+     "t0": 2.482,
+     "t1": 2.714
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S052/voz/s03.wav",
+   "dur": 2.71,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero por que justo esa y no una que te salve la fiesta"
+   },
+   "palabras": [
+    {
+     "w": "¿Pero",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "por",
+     "t0": 0.179,
+     "t1": 0.321
+    },
+    {
+     "w": "qué",
+     "t0": 0.321,
+     "t1": 0.446
+    },
+    {
+     "w": "justo",
+     "t0": 0.446,
+     "t1": 0.696
+    },
+    {
+     "w": "esa…",
+     "t0": 0.696,
+     "t1": 1.018
+    },
+    {
+     "w": "y",
+     "t0": 1.018,
+     "t1": 1.643
+    },
+    {
+     "w": "no",
+     "t0": 1.643,
+     "t1": 1.75
+    },
+    {
+     "w": "una",
+     "t0": 1.75,
+     "t1": 1.893
+    },
+    {
+     "w": "que",
+     "t0": 1.893,
+     "t1": 2.0
+    },
+    {
+     "w": "te",
+     "t0": 2.0,
+     "t1": 2.071
+    },
+    {
+     "w": "salve",
+     "t0": 2.071,
+     "t1": 2.304
+    },
+    {
+     "w": "la",
+     "t0": 2.304,
+     "t1": 2.375
+    },
+    {
+     "w": "fiesta?",
+     "t0": 2.375,
+     "t1": 2.625
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S052/voz/s04.wav",
+   "dur": 2.23,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "le preguntaron a tres mil personas cual se les pegaba"
+   },
+   "palabras": [
+    {
+     "w": "¡Le",
+     "t0": 0,
+     "t1": 0.107
+    },
+    {
+     "w": "preguntaron",
+     "t0": 0.107,
+     "t1": 0.554
+    },
+    {
+     "w": "a",
+     "t0": 0.554,
+     "t1": 0.643
+    },
+    {
+     "w": "tres",
+     "t0": 0.643,
+     "t1": 0.75
+    },
+    {
+     "w": "mil",
+     "t0": 0.75,
+     "t1": 0.857
+    },
+    {
+     "w": "personas",
+     "t0": 0.857,
+     "t1": 1.321
+    },
+    {
+     "w": "cuál",
+     "t0": 1.321,
+     "t1": 1.536
+    },
+    {
+     "w": "se",
+     "t0": 1.536,
+     "t1": 1.696
+    },
+    {
+     "w": "les",
+     "t0": 1.696,
+     "t1": 1.804
+    },
+    {
+     "w": "pegaba!",
+     "t0": 1.804,
+     "t1": 2.143
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S052/voz/s05.wav",
+   "dur": 2.83,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las culpables suelen ser rapidas y con una melodia facil"
+   },
+   "palabras": [
+    {
+     "w": "¿Las",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "culpables?",
+     "t0": 0.161,
+     "t1": 0.643
+    },
+    {
+     "w": "Suelen",
+     "t0": 0.643,
+     "t1": 1.286
+    },
+    {
+     "w": "ser",
+     "t0": 1.286,
+     "t1": 1.411
+    },
+    {
+     "w": "rápidas",
+     "t0": 1.411,
+     "t1": 1.839
+    },
+    {
+     "w": "y",
+     "t0": 1.839,
+     "t1": 1.964
+    },
+    {
+     "w": "con",
+     "t0": 1.964,
+     "t1": 2.071
+    },
+    {
+     "w": "una",
+     "t0": 2.071,
+     "t1": 2.179
+    },
+    {
+     "w": "melodía",
+     "t0": 2.179,
+     "t1": 2.5
+    },
+    {
+     "w": "fácil.",
+     "t0": 2.5,
+     "t1": 2.75
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S052/voz/s06.wav",
+   "dur": 3.75,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como estrellita donde estas primero sube y despues baja"
+   },
+   "palabras": [
+    {
+     "w": "Como",
+     "t0": 0,
+     "t1": 0.268
+    },
+    {
+     "w": "\"Estrellita,",
+     "t0": 0.268,
+     "t1": 0.964
+    },
+    {
+     "w": "¿dónde",
+     "t0": 1.143,
+     "t1": 1.304
+    },
+    {
+     "w": "estás?\":",
+     "t0": 1.304,
+     "t1": 1.518
+    },
+    {
+     "w": "primero",
+     "t0": 2.107,
+     "t1": 2.429
+    },
+    {
+     "w": "sube…",
+     "t0": 2.429,
+     "t1": 2.732
+    },
+    {
+     "w": "y",
+     "t0": 2.732,
+     "t1": 3.161
+    },
+    {
+     "w": "después",
+     "t0": 3.161,
+     "t1": 3.357
+    },
+    {
+     "w": "baja.",
+     "t0": 3.357,
+     "t1": 3.661
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S052/voz/s07.wav",
+   "dur": 2.52,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y algo raro en el medio un salto que no esperabas"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "algo",
+     "t0": 0.125,
+     "t1": 0.286
+    },
+    {
+     "w": "raro",
+     "t0": 0.286,
+     "t1": 0.589
+    },
+    {
+     "w": "en",
+     "t0": 0.589,
+     "t1": 0.696
+    },
+    {
+     "w": "el",
+     "t0": 0.696,
+     "t1": 0.786
+    },
+    {
+     "w": "medio:",
+     "t0": 0.786,
+     "t1": 1.054
+    },
+    {
+     "w": "¡un",
+     "t0": 1.321,
+     "t1": 1.446
+    },
+    {
+     "w": "salto",
+     "t0": 1.446,
+     "t1": 1.768
+    },
+    {
+     "w": "que",
+     "t0": 1.768,
+     "t1": 1.875
+    },
+    {
+     "w": "no",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "esperabas!",
+     "t0": 1.964,
+     "t1": 2.429
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S052/voz/s08.wav",
+   "dur": 3.72,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "pero ojo casi nunca suena entera es un pedacito como un disco rallado"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.196,
+     "t1": 0.482
+    },
+    {
+     "w": "casi",
+     "t0": 0.804,
+     "t1": 0.946
+    },
+    {
+     "w": "nunca",
+     "t0": 0.946,
+     "t1": 1.143
+    },
+    {
+     "w": "suena",
+     "t0": 1.143,
+     "t1": 1.446
+    },
+    {
+     "w": "entera.",
+     "t0": 1.446,
+     "t1": 1.714
+    },
+    {
+     "w": "Es",
+     "t0": 1.964,
+     "t1": 2.143
+    },
+    {
+     "w": "un",
+     "t0": 2.143,
+     "t1": 2.25
+    },
+    {
+     "w": "pedacito,",
+     "t0": 2.25,
+     "t1": 2.679
+    },
+    {
+     "w": "como",
+     "t0": 2.679,
+     "t1": 2.893
+    },
+    {
+     "w": "un",
+     "t0": 2.893,
+     "t1": 3.018
+    },
+    {
+     "w": "disco",
+     "t0": 3.018,
+     "t1": 3.232
+    },
+    {
+     "w": "rayado.",
+     "t0": 3.232,
+     "t1": 3.643
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S052/voz/s09.wav",
+   "dur": 2.34,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.824,
+    "tomas": 1,
+    "oido": "primer truco escucha la entera si hasta el final"
+   },
+   "palabras": [
+    {
+     "w": "¿Primer",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "truco?",
+     "t0": 0.286,
+     "t1": 0.571
+    },
+    {
+     "w": "Escuchala",
+     "t0": 0.571,
+     "t1": 1.125
+    },
+    {
+     "w": "entera.",
+     "t0": 1.125,
+     "t1": 1.393
+    },
+    {
+     "w": "¡Sí,",
+     "t0": 1.571,
+     "t1": 1.768
+    },
+    {
+     "w": "hasta",
+     "t0": 1.821,
+     "t1": 1.964
+    },
+    {
+     "w": "el",
+     "t0": 1.964,
+     "t1": 2.089
+    },
+    {
+     "w": "final!",
+     "t0": 2.089,
+     "t1": 2.25
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S052/voz/s10.wav",
+   "dur": 2.62,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el mas loco chicle en una prueba sono un tercio menos"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "el",
+     "t0": 0.125,
+     "t1": 0.232
+    },
+    {
+     "w": "más",
+     "t0": 0.232,
+     "t1": 0.357
+    },
+    {
+     "w": "loco?",
+     "t0": 0.357,
+     "t1": 0.643
+    },
+    {
+     "w": "¡Chicle!",
+     "t0": 0.643,
+     "t1": 1.0
+    },
+    {
+     "w": "En",
+     "t0": 1.0,
+     "t1": 1.375
+    },
+    {
+     "w": "una",
+     "t0": 1.375,
+     "t1": 1.5
+    },
+    {
+     "w": "prueba,",
+     "t0": 1.5,
+     "t1": 1.75
+    },
+    {
+     "w": "sonó",
+     "t0": 1.75,
+     "t1": 2.071
+    },
+    {
+     "w": "un",
+     "t0": 2.071,
+     "t1": 2.143
+    },
+    {
+     "w": "tercio",
+     "t0": 2.143,
+     "t1": 2.375
+    },
+    {
+     "w": "menos.",
+     "t0": 2.375,
+     "t1": 2.536
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S052/voz/s11.wav",
+   "dur": 2.87,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.762,
+    "tomas": 1,
+    "oido": "y tu cancion cual es escribila y pegas el enio otro"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "tu",
+     "t0": 0.143,
+     "t1": 0.214
+    },
+    {
+     "w": "canción",
+     "t0": 0.214,
+     "t1": 0.482
+    },
+    {
+     "w": "cuál",
+     "t0": 0.482,
+     "t1": 0.714
+    },
+    {
+     "w": "es?",
+     "t0": 0.714,
+     "t1": 0.929
+    },
+    {
+     "w": "Escribila…",
+     "t0": 1.089,
+     "t1": 1.5
+    },
+    {
+     "w": "¡y",
+     "t0": 1.5,
+     "t1": 2.054
+    },
+    {
+     "w": "pegásela",
+     "t0": 2.054,
+     "t1": 2.339
+    },
+    {
+     "w": "a",
+     "t0": 2.339,
+     "t1": 2.625
+    },
+    {
+     "w": "otro!",
+     "t0": 2.625,
+     "t1": 2.786
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s09",
+  "s11"
+ ],
+ "finished": "2026-12-23T11:10:30+0000",
+ "seconds": 29
 }

@@ -25,7 +25,69 @@
    "escenario": "campo",
    "narracion": "¿Por qué los mosquitos te eligen *a vos*?",
    "id": "s01",
-   "objeto_grande": "mosquito"
+   "objeto_grande": "mosquito",
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "qué",
+     "t0": 0.161,
+     "t1": 0.268
+    },
+    {
+     "w": "los",
+     "t0": 0.268,
+     "t1": 0.393
+    },
+    {
+     "w": "mosquitos",
+     "t0": 0.393,
+     "t1": 0.804
+    },
+    {
+     "w": "te",
+     "t0": 0.804,
+     "t1": 0.929
+    },
+    {
+     "w": "eligen",
+     "t0": 0.929,
+     "t1": 1.179
+    },
+    {
+     "w": "a",
+     "t0": 1.179,
+     "t1": 1.268
+    },
+    {
+     "w": "vos?",
+     "t0": 1.268,
+     "t1": 1.393
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que los mosquitos te eligen a vos"
+   },
+   "audio": "media/S053/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 2.3,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "a"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -37,7 +99,70 @@
    "escenario": "campo",
    "narracion": "Mismo asado, misma mesa… ¡y el *buffet* sos vos!",
    "id": "s02",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Mismo",
+     "t0": 0,
+     "t1": 0.286
+    },
+    {
+     "w": "asado,",
+     "t0": 0.286,
+     "t1": 0.714
+    },
+    {
+     "w": "misma",
+     "t0": 1.018,
+     "t1": 1.196
+    },
+    {
+     "w": "mesa…",
+     "t0": 1.196,
+     "t1": 1.518
+    },
+    {
+     "w": "¡y",
+     "t0": 1.518,
+     "t1": 1.875
+    },
+    {
+     "w": "el",
+     "t0": 1.875,
+     "t1": 1.964
+    },
+    {
+     "w": "buffet",
+     "t0": 1.964,
+     "t1": 2.196
+    },
+    {
+     "w": "sos",
+     "t0": 2.196,
+     "t1": 2.304
+    },
+    {
+     "w": "vos!",
+     "t0": 2.304,
+     "t1": 2.464
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "mismo asado misma mesa y el bufet sos vos"
+   },
+   "audio": "media/S053/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 2.88,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "buffet"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -49,13 +174,96 @@
    "stickers": [
     {
      "n": "gota",
-     "en": "sangre"
+     "en": "sangre",
+     "a": 6
     }
    ],
    "escenario": "campo",
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "¿Sangre *dulce*? Suena lindo, pero ojo: casi no hay datos que lo respalden.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "¿Sangre",
+     "t0": 0,
+     "t1": 0.429
+    },
+    {
+     "w": "dulce?",
+     "t0": 0.429,
+     "t1": 0.732
+    },
+    {
+     "w": "Suena",
+     "t0": 1.107,
+     "t1": 1.393
+    },
+    {
+     "w": "lindo,",
+     "t0": 1.393,
+     "t1": 1.589
+    },
+    {
+     "w": "pero",
+     "t0": 1.714,
+     "t1": 1.804
+    },
+    {
+     "w": "ojo:",
+     "t0": 1.804,
+     "t1": 2.054
+    },
+    {
+     "w": "casi",
+     "t0": 2.446,
+     "t1": 2.643
+    },
+    {
+     "w": "no",
+     "t0": 2.643,
+     "t1": 2.857
+    },
+    {
+     "w": "hay",
+     "t0": 2.857,
+     "t1": 2.982
+    },
+    {
+     "w": "datos",
+     "t0": 2.982,
+     "t1": 3.196
+    },
+    {
+     "w": "que",
+     "t0": 3.196,
+     "t1": 3.393
+    },
+    {
+     "w": "lo",
+     "t0": 3.393,
+     "t1": 3.482
+    },
+    {
+     "w": "respalden.",
+     "t0": 3.482,
+     "t1": 3.893
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sangre dulce suena lindo pero ojo casi no hay datos que lo respalden"
+   },
+   "audio": "media/S053/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 4.3,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -68,13 +276,96 @@
    "stickers": [
     {
      "n": "trofeo",
-     "en": "torneo"
+     "en": "torneo",
+     "a": 73
     }
    ],
    "escenario": "antiguo",
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "Así que en Nueva York armaron algo rarísimo: un *torneo* de olores.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.179
+    },
+    {
+     "w": "que",
+     "t0": 0.179,
+     "t1": 0.339
+    },
+    {
+     "w": "en",
+     "t0": 0.339,
+     "t1": 0.446
+    },
+    {
+     "w": "Nueva",
+     "t0": 0.446,
+     "t1": 0.607
+    },
+    {
+     "w": "York",
+     "t0": 0.607,
+     "t1": 0.839
+    },
+    {
+     "w": "armaron",
+     "t0": 0.839,
+     "t1": 1.375
+    },
+    {
+     "w": "algo",
+     "t0": 1.375,
+     "t1": 1.536
+    },
+    {
+     "w": "rarísimo:",
+     "t0": 1.536,
+     "t1": 2.018
+    },
+    {
+     "w": "un",
+     "t0": 2.339,
+     "t1": 2.429
+    },
+    {
+     "w": "torneo",
+     "t0": 2.429,
+     "t1": 2.821
+    },
+    {
+     "w": "de",
+     "t0": 2.821,
+     "t1": 2.946
+    },
+    {
+     "w": "olores.",
+     "t0": 2.946,
+     "t1": 3.214
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que en nueva york armaron algo rarisimo un torneo de olores"
+   },
+   "audio": "media/S053/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.63,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 76,
+     "tipo": "golpe",
+     "w": "torneo"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -87,7 +378,80 @@
    "fuente": "Scientific American, 2022",
    "narracion": "Sesenta y cuatro personas usaron *medias* de nailon… ¡en los brazos!",
    "id": "s05",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Sesenta",
+     "t0": 0,
+     "t1": 0.155
+    },
+    {
+     "w": "y",
+     "t0": 0.155,
+     "t1": 0.31
+    },
+    {
+     "w": "cuatro",
+     "t0": 0.31,
+     "t1": 0.464
+    },
+    {
+     "w": "personas",
+     "t0": 0.464,
+     "t1": 0.929
+    },
+    {
+     "w": "usaron",
+     "t0": 0.929,
+     "t1": 1.232
+    },
+    {
+     "w": "medias",
+     "t0": 1.232,
+     "t1": 1.518
+    },
+    {
+     "w": "de",
+     "t0": 1.518,
+     "t1": 1.589
+    },
+    {
+     "w": "nailon…",
+     "t0": 1.589,
+     "t1": 1.857
+    },
+    {
+     "w": "¡en",
+     "t0": 1.857,
+     "t1": 2.786
+    },
+    {
+     "w": "los",
+     "t0": 2.786,
+     "t1": 2.929
+    },
+    {
+     "w": "brazos!",
+     "t0": 2.929,
+     "t1": 3.268
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "sesenta y cuatro personas usaron medias de nylon en los brazos"
+   },
+   "audio": "media/S053/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 3.68,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "medias"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -107,7 +471,99 @@
    },
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "Y ahí, dos medias, una caja de mosquitos y una pregunta: ¿a cuál *vuelan*?",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.125,
+     "t1": 0.286
+    },
+    {
+     "w": "dos",
+     "t0": 0.482,
+     "t1": 0.661
+    },
+    {
+     "w": "medias,",
+     "t0": 0.661,
+     "t1": 1.107
+    },
+    {
+     "w": "una",
+     "t0": 1.357,
+     "t1": 1.5
+    },
+    {
+     "w": "caja",
+     "t0": 1.5,
+     "t1": 1.786
+    },
+    {
+     "w": "de",
+     "t0": 1.786,
+     "t1": 1.875
+    },
+    {
+     "w": "mosquitos",
+     "t0": 1.875,
+     "t1": 2.304
+    },
+    {
+     "w": "y",
+     "t0": 2.304,
+     "t1": 2.482
+    },
+    {
+     "w": "una",
+     "t0": 2.482,
+     "t1": 2.589
+    },
+    {
+     "w": "pregunta:",
+     "t0": 2.589,
+     "t1": 2.946
+    },
+    {
+     "w": "¿a",
+     "t0": 2.946,
+     "t1": 3.268
+    },
+    {
+     "w": "cuál",
+     "t0": 3.268,
+     "t1": 3.375
+    },
+    {
+     "w": "vuelan?",
+     "t0": 3.375,
+     "t1": 3.696
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi dos medias una caja de mosquitos y una pregunta a cual vuelan"
+   },
+   "audio": "media/S053/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 57,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 104,
+     "tipo": "golpe",
+     "w": "vuelan"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -116,7 +572,85 @@
    "etiqueta": "más atractivo que el último",
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "¿El campeón? Los atrajo *cien* veces más que el último. ¡Cien!",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "campeón?",
+     "t0": 0.143,
+     "t1": 0.643
+    },
+    {
+     "w": "Los",
+     "t0": 0.643,
+     "t1": 0.946
+    },
+    {
+     "w": "atrajo",
+     "t0": 0.946,
+     "t1": 1.304
+    },
+    {
+     "w": "cien",
+     "t0": 1.304,
+     "t1": 1.464
+    },
+    {
+     "w": "veces",
+     "t0": 1.464,
+     "t1": 1.696
+    },
+    {
+     "w": "más",
+     "t0": 1.696,
+     "t1": 1.875
+    },
+    {
+     "w": "que",
+     "t0": 1.875,
+     "t1": 2.018
+    },
+    {
+     "w": "el",
+     "t0": 2.018,
+     "t1": 2.089
+    },
+    {
+     "w": "último.",
+     "t0": 2.089,
+     "t1": 2.268
+    },
+    {
+     "w": "¡Cien!",
+     "t0": 2.5,
+     "t1": 2.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el campeon los atrajo cien veces mas que el ultimo cien"
+   },
+   "audio": "media/S053/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 3.08,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "cien"
+    },
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "Cien"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -129,13 +663,82 @@
    "stickers": [
     {
      "n": "molecula",
-     "en": "ácidos"
+     "en": "ácidos",
+     "a": 49
     }
    ],
    "escenario": "laboratorio",
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "¿Su secreto? Mucho más de unos *ácidos* en la piel.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "¿Su",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "secreto?",
+     "t0": 0.161,
+     "t1": 0.625
+    },
+    {
+     "w": "Mucho",
+     "t0": 0.911,
+     "t1": 1.232
+    },
+    {
+     "w": "más",
+     "t0": 1.232,
+     "t1": 1.411
+    },
+    {
+     "w": "de",
+     "t0": 1.411,
+     "t1": 1.536
+    },
+    {
+     "w": "unos",
+     "t0": 1.536,
+     "t1": 1.625
+    },
+    {
+     "w": "ácidos",
+     "t0": 1.625,
+     "t1": 1.982
+    },
+    {
+     "w": "en",
+     "t0": 1.982,
+     "t1": 2.125
+    },
+    {
+     "w": "la",
+     "t0": 2.125,
+     "t1": 2.232
+    },
+    {
+     "w": "piel.",
+     "t0": 2.232,
+     "t1": 2.375
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "su secreto mucho mas de unos acidos en la piel"
+   },
+   "audio": "media/S053/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 2.78,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "golpe",
+     "w": "ácidos"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -148,7 +751,84 @@
    "fuente": "Scientific American, 2022",
    "narracion": "Están en la grasita que te *protege*… y que también te delata.",
    "id": "s09",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Están",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "en",
+     "t0": 0.25,
+     "t1": 0.375
+    },
+    {
+     "w": "la",
+     "t0": 0.375,
+     "t1": 0.464
+    },
+    {
+     "w": "grasita",
+     "t0": 0.464,
+     "t1": 0.804
+    },
+    {
+     "w": "que",
+     "t0": 0.804,
+     "t1": 0.911
+    },
+    {
+     "w": "te",
+     "t0": 0.911,
+     "t1": 1.0
+    },
+    {
+     "w": "protege…",
+     "t0": 1.0,
+     "t1": 1.464
+    },
+    {
+     "w": "y",
+     "t0": 1.464,
+     "t1": 1.875
+    },
+    {
+     "w": "que",
+     "t0": 1.875,
+     "t1": 1.982
+    },
+    {
+     "w": "también",
+     "t0": 1.982,
+     "t1": 2.25
+    },
+    {
+     "w": "te",
+     "t0": 2.25,
+     "t1": 2.393
+    },
+    {
+     "w": "delata.",
+     "t0": 2.393,
+     "t1": 2.679
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "estan en la grasita que te protege y que tambien te delata"
+   },
+   "audio": "media/S053/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.09,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -160,19 +840,181 @@
    "stickers": [
     {
      "n": "calendario",
-     "en": "años"
+     "en": "años",
+     "a": 26
     }
    ],
    "escenario": "ciudad",
    "fuente": "Universidad Rockefeller, 2022",
    "narracion": "¿Y lo peor? Años después, los imanes seguían siendo *imanes*.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "lo",
+     "t0": 0.161,
+     "t1": 0.25
+    },
+    {
+     "w": "peor?",
+     "t0": 0.25,
+     "t1": 0.536
+    },
+    {
+     "w": "Años",
+     "t0": 0.875,
+     "t1": 1.107
+    },
+    {
+     "w": "después,",
+     "t0": 1.107,
+     "t1": 1.429
+    },
+    {
+     "w": "los",
+     "t0": 1.429,
+     "t1": 1.625
+    },
+    {
+     "w": "imanes",
+     "t0": 1.625,
+     "t1": 1.911
+    },
+    {
+     "w": "seguían",
+     "t0": 1.911,
+     "t1": 2.268
+    },
+    {
+     "w": "siendo",
+     "t0": 2.268,
+     "t1": 2.446
+    },
+    {
+     "w": "imanes.",
+     "t0": 2.446,
+     "t1": 2.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y lo peor anos despues los imanes seguian siendo imanes"
+   },
+   "audio": "media/S053/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.23,
+   "acentos": [
+    {
+     "f": 52,
+     "tipo": "golpe",
+     "w": "imanes"
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "¿A quién *eligen*?",
    "narracion": "En tu grupo, ¿a quién *eligen* siempre los mosquitos? Etiquetalo… ¡y sentate al lado!",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "tu",
+     "t0": 0.143,
+     "t1": 0.268
+    },
+    {
+     "w": "grupo,",
+     "t0": 0.268,
+     "t1": 0.518
+    },
+    {
+     "w": "¿a",
+     "t0": 0.786,
+     "t1": 0.875
+    },
+    {
+     "w": "quién",
+     "t0": 0.875,
+     "t1": 0.964
+    },
+    {
+     "w": "eligen",
+     "t0": 0.964,
+     "t1": 1.286
+    },
+    {
+     "w": "siempre",
+     "t0": 1.286,
+     "t1": 1.554
+    },
+    {
+     "w": "los",
+     "t0": 1.554,
+     "t1": 1.714
+    },
+    {
+     "w": "mosquitos?",
+     "t0": 1.714,
+     "t1": 2.196
+    },
+    {
+     "w": "Etiquetalo…",
+     "t0": 2.25,
+     "t1": 2.696
+    },
+    {
+     "w": "¡y",
+     "t0": 2.696,
+     "t1": 3.268
+    },
+    {
+     "w": "sentate",
+     "t0": 3.268,
+     "t1": 3.571
+    },
+    {
+     "w": "al",
+     "t0": 3.571,
+     "t1": 3.696
+    },
+    {
+     "w": "lado!",
+     "t0": 3.696,
+     "t1": 3.821
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en tu grupo a quien eligen siempre los mosquitos etiquetalo y sentate al lado"
+   },
+   "audio": "media/S053/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 4.23,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 101,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 37.7,
+ "musica": "musica/pad_ambar.wav"
 }
