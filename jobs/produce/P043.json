@@ -3,9 +3,25 @@
  "piezas": [
   "S052"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-23T08:40:00-03:00",
  "creado_por": "director",
- "nota": "S052 v2: en P042 (GATE PASS) la revisión de cuadros mostró un sticker repetido detrás del disco (s08) y del globo de chicle (s10). Corregido en motor2d/web/motor.js (si hay dibujo animado, no va sticker). Mismas voces, 0 créditos nuevos. 25/12 19:30 IG, 21:00 TikTok."
+ "nota": "S052 v2: en P042 (GATE PASS) la revisión de cuadros mostró un sticker repetido detrás del disco (s08) y del globo de chicle (s10). Corregido en motor2d/web/motor.js (si hay dibujo animado, no va sticker). Mismas voces, 0 créditos nuevos. 25/12 19:30 IG, 21:00 TikTok.",
+ "inicio": "2026-12-23T08:25:14-03:00",
+ "resultados": {
+  "S052": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_mini_movil.jpg",
+   "duracion": 34.57,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 284
+  }
+ },
+ "fin": "2026-12-23T08:29:58-03:00"
 }

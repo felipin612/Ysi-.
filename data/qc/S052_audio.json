@@ -52,15 +52,15 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.38,
-  "BAK": 4.196,
-  "OVRL": 3.21,
+  "SIG": 3.369,
+  "BAK": 4.192,
+  "OVRL": 3.198,
   "tramos": 3
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
   "antes": -6.9,
-  "despues": -12.7,
-  "reduccion_db": 5.8,
+  "despues": -12.8,
+  "reduccion_db": 5.9,
   "cuadros": 57
  },
  "voz_por_banda_dbfs": {
@@ -77,28 +77,28 @@
    "300-1000Hz": 41.6,
    "1000-3000Hz": 34.15,
    "3000-6000Hz": 28.91,
-   "6000-10000Hz": 20.99,
-   "10000-16000Hz": 12.96
+   "6000-10000Hz": 21.0,
+   "10000-16000Hz": 12.95
   },
   "cambio_db": {
    "80-300Hz": -0.43,
    "300-1000Hz": -0.49,
    "1000-3000Hz": -0.56,
    "3000-6000Hz": -0.54,
-   "6000-10000Hz": -0.51,
-   "10000-16000Hz": -0.67
+   "6000-10000Hz": -0.5,
+   "10000-16000Hz": -0.68
   }
  },
  "quitado": {
   "nivel_relativo_a_voz_db": -23.8,
-  "correlacion_con_espectro_de_voz": 0.981
+  "correlacion_con_espectro_de_voz": 0.973
  },
  "whisper": {
   "palabras_antes": 115,
   "palabras_despues": 117,
-  "diferencia": 0.0345,
-  "antes": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui. A 9 de cada 10 les pasa todas las semanas. ¿Pero por qué justo esa, y no una que te salve la fiesta, le preguntaron a 3.000 personas cuál se les pegaba? ¿Las culpables? Suelen ser rápidas y con una melodía fácil. ¿Cómo, estrellita, dónde estás? Primero sube y después baja. Y algo raro en el medio, un salto que no esperabas. Pero ojo, cas",
-  "despues": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas, pero ¿por qué justo esa, y no una que te salve la fiesta, le preguntaron a 3.000 personas cuál se les pegaba las culpables? Suelen ser rápidas y con una melodía fácil, como estrellita ¿dónde estás? Primero sube y después baja y algo raro en el medio, un salto que no esperabas. Pero ojo, casi nun"
+  "diferencia": 0.0259,
+  "antes": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas, pero ¿por qué justo esa y no una que te salve la fiesta? ¿Le preguntaron a 3.000 personas cuál se les pegaba? ¿Las culpables? Suelen ser rápidas y con una melodía fácil. ¿Cómo, estrellita, dónde estás? Primero sube y después baja. Y algo raro en el medio, un salto que no esperabas. Pero ojo, cas",
+  "despues": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas, pero ¿por qué justo esa, y no una que te salve la fiesta, le preguntaron a 3.000 personas cuál se les pegaba las culpables? Suelen ser rápidas y con una melodía fácil, como Estrellita, ¿dónde estás? Primero sube y después baja, y algo raro en el medio, un salto que no esperabas, pero ojo, casi n"
  },
  "sonoridad": {
   "original_lufs": -15.0,

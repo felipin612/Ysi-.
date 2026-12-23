@@ -22,3 +22,13 @@
 {"t": "2026-12-23T08:20:35-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S053 (primer cuadro del video)"]}
 {"t": "2026-12-23T08:20:35-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S053", "50"]}
 {"t": "2026-12-23T08:20:44-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S053: GATE PASS"]}
+{"t": "2026-12-23T08:25:14-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S052", "10"]}
+{"t": "2026-12-23T08:25:18-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S052"]}
+{"t": "2026-12-23T08:25:18-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S052 (35s)", "40"]}
+{"t": "2026-12-23T08:27:54-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S052 (motor2d)"]}
+{"t": "2026-12-23T08:27:54-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S052", "50"]}
+{"t": "2026-12-23T08:28:23-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S052 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-23T08:29:14-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S052: aplicada"]}
+{"t": "2026-12-23T08:29:20-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S052 (primer cuadro del video)"]}
+{"t": "2026-12-23T08:29:20-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S052", "50"]}
+{"t": "2026-12-23T08:29:26-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S052: GATE PASS"]}

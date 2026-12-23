@@ -718,6 +718,13 @@
    "audio": "media/S052/voz/s08.wav",
    "pausa": 0.22,
    "dur": 4.04,
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "golpe",
+     "w": "pedacito"
+    }
+   ],
    "stickers": [
     {
      "n": "disco",
@@ -725,14 +732,7 @@
      "a": 91
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 71,
-     "tipo": "golpe",
-     "w": "pedacito"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -897,6 +897,13 @@
    "audio": "media/S052/voz/s10.wav",
    "pausa": 0.22,
    "dur": 2.94,
+   "acentos": [
+    {
+     "f": 65,
+     "tipo": "golpe",
+     "w": "un"
+    }
+   ],
    "stickers": [
     {
      "n": "chicle",
@@ -904,14 +911,7 @@
      "a": 19
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 65,
-     "tipo": "golpe",
-     "w": "un"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "cierre",
