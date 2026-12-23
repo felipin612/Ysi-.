@@ -119,5 +119,14 @@
   "tipo": "identificacion",
   "motivo": "en todo grupo hay uno al que pican siempre",
   "a_quien": "el amigo o familiar que siempre termina picado"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: mosquito enorme que se sale del cuadro + \"Te eligió\", legible en chico.",
+  "voz": "Sí: 11 tomas del conector con Marcos (Whisper ≥ 0,89), audio limpio aceptado.",
+  "visual_narracion": "Sí: mosquito, bife, medias, trofeo, molécula y calendario salen cuando se nombran.",
+  "recursos": "Aceptable: fondos sencillos de Remotion e íconos chicos; el motor 2D llena más.",
+  "ritmo": "Sí: 11 escenas en 37,7 s.",
+  "profesional": "Aceptable: en las escenas de texto el subtítulo pasa por delante del personaje (límite conocido de Remotion en vertical).",
+  "ganas_de_compartir": "Sí: \"etiquetalo y sentate al lado\"."
  }
 }

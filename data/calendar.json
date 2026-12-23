@@ -773,7 +773,7 @@
     "tiktok"
    ],
    "pedido": "P042",
-   "nota": "23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía."
+   "nota": "23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía. | 23/12 08:22: listo (GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b2baef0ea1d4f2684ab9106) y TikTok 13:00 (6b2baef10b284fb40bd61a88) programados."
   },
   {
    "fecha": "2026-12-26",
@@ -891,6 +891,18 @@
     "fecha": "2027-01-01",
     "hora": "12:30",
     "pieza": "S025",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-02",
+    "hora": "12:30",
+    "pieza": "S052",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-03",
+    "hora": "12:30",
+    "pieza": "S053",
     "estado": "pendiente"
    }
   ]
