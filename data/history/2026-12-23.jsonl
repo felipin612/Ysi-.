@@ -44,3 +44,7 @@
 {"t": "2026-12-23T15:15:58-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S029 publicado (Windsor) + miniatura y etiquetas por Windsor", "100"]}
 {"t": "2026-12-23T15:15:58-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S049 y S050 publicados", "100"]}
 {"t": "2026-12-23T15:15:58-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S049 y S050 publicados", "100"]}
+{"t": "2026-12-23T19:24:04-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Estadísticas 23/12 (Windsor) e informe diario", "30"]}
+{"t": "2026-12-23T19:24:04-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe diario 23/12: estado, gerencia y correo 20:00", "40"]}
+{"t": "2026-12-23T20:00:11-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 23/12 guardadas (data/stats/2026-12-23.json); informe enviado 20:00 ART; aprendizaje.py no corrió (falta de datos por publicación)", "100"]}
+{"t": "2026-12-23T20:00:11-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 23/12 enviado 20:00 ART; pendientes: S040 y S041 (borradores), leyendas R15, L009", "100"]}

@@ -1,0 +1,230 @@
+{
+ "fecha": "2026-12-23",
+ "actualizado": "2026-12-23 19:30 ART (consultas Windsor lanzadas ~19:20 ART; resultados recibidos antes de las 19:30 ART)",
+ "fuente": "Windsor.ai get_fields + get_data. Ventanas: canal diario 16–23/12; por video y por publicación 01–23/12. YouTube diario sin 22 y 23/12 (Windsor aún no lo tiene).",
+ "nota": "Cada plataforma va separada; no se suman métricas distintas. Historia disponible en Windsor: 30 días.",
+ "no_disponible": {
+  "youtube": [
+   "CTR de miniatura (el conector no lo entrega)",
+   "curva de retención por segundo (solo % visto medio)",
+   "22 y 23/12 en el canal diario (Windsor aún no lo entrega)",
+   "S037 (22/12 12:30) y S029 (23/12 12:30) no aparecen en el detalle por video todavía"
+  ],
+  "tiktok_organic": [
+   "crecimiento diario de seguidores (0 en todos los días)",
+   "detalle de retención por segundo (no consultada)"
+  ],
+  "instagram": [
+   "seguidores diarios (campo vacío en Windsor)",
+   "alcance por reel (no consultado hoy)",
+   "23/12 completo (parcial)"
+  ]
+ },
+ "youtube": {
+  "cuenta": "133864",
+  "canal_diario_16_21dic": {
+   "vistas": 3635,
+   "minutos_vistos": 839,
+   "suscriptores_ganados": 2,
+   "suscriptores_perdidos": 1,
+   "nota": "16 a 21/12 (Windsor aún no entrega 22 y 23/12)"
+  },
+  "shorts_por_video_01_23dic": {
+   "n": 26,
+   "vistas": 23923,
+   "minutos_vistos": 5162,
+   "vistas_promedio_por_short": 920,
+   "mediana_pct_visto": 45.7,
+   "rango_pct_visto": [
+    33.7,
+    77.1
+   ],
+   "suscriptores_ganados_atribuidos_a_videos": 25,
+   "suscriptores_perdidos_atribuidos_a_videos": 0,
+   "nota": "Suscriptores atribuidos por video (Windsor, campo subscribers_gained por video). No es la serie diaria del canal."
+  },
+  "largos_por_video_01_23dic": {
+   "n": 8,
+   "vistas": 82,
+   "minutos_vistos": 144,
+   "vistas_promedio_por_largo": 10.2,
+   "rango_pct_visto": [
+    3.1,
+    75.8
+   ],
+   "suscriptores_ganados_atribuidos_a_videos": 0,
+   "nota": "n=8: muestra insuficiente para concluir."
+  },
+  "top_shorts": [
+   "El animal que duerme con medio cerebro — 1539 vistas (08/12)",
+   "La mujer que no siente miedo entró en pánico — 1398 vistas (05/12)",
+   "Dormir 6 horas durante dos semanas — 1372 vistas (07/12)",
+   "¿Hay que esperar para nadar después de comer? — 1281 vistas (20/12)",
+   "Gemínidas: lluvia de estrellas de una roca — 1235 vistas (12/12)"
+  ],
+  "peores_shorts": [
+   "Cortés no conquistó solo — 9 vistas (10/12)",
+   "Precios que se duplicaban cada 3,7 días — 120 vistas (03/12)",
+   "Hiroshima y Nagasaki — 170 vistas (04/12)"
+  ],
+  "listado_largos": [
+   {
+    "titulo": "¿Y si todos fuéramos millonarios mañana?",
+    "publicado": "02/12",
+    "vistas": 9,
+    "minutos": 21,
+    "duracion_media_s": 210.0,
+    "pct_visto": 75.8
+   },
+   {
+    "titulo": "¿Y si no pudieras sentir miedo?",
+    "publicado": "04/12",
+    "vistas": 45,
+    "minutos": 48,
+    "duracion_media_s": 110.8,
+    "pct_visto": 30.5
+   },
+   {
+    "titulo": "¿Y si dejaras de dormir?",
+    "publicado": "07/12",
+    "vistas": 3,
+    "minutos": 8,
+    "duracion_media_s": 160.0,
+    "pct_visto": 24.8
+   },
+   {
+    "titulo": "¿Y si los aztecas hubieran derrotado a Cortés?",
+    "publicado": "09/12",
+    "vistas": 4,
+    "minutos": 6,
+    "duracion_media_s": 90.0,
+    "pct_visto": 14.1
+   },
+   {
+    "titulo": "¿Y si pudieras vivir 500 años?",
+    "publicado": "11/12",
+    "vistas": 1,
+    "minutos": 0,
+    "duracion_media_s": 0.0,
+    "pct_visto": 3.1
+   },
+   {
+    "titulo": "¿Y si pudieras leer las mentes durante un día?",
+    "publicado": "14/12",
+    "vistas": 8,
+    "minutos": 13,
+    "duracion_media_s": 97.5,
+    "pct_visto": 16.3
+   },
+   {
+    "titulo": "¿Y si Nokia hubiera dicho que sí?",
+    "publicado": "18/12",
+    "vistas": 4,
+    "minutos": 23,
+    "duracion_media_s": 345.0,
+    "pct_visto": 52.3
+   },
+   {
+    "titulo": "¿Y si la IA hiciera todos los trabajos?",
+    "publicado": "21/12",
+    "vistas": 8,
+    "minutos": 25,
+    "duracion_media_s": 187.5,
+    "pct_visto": 25.8
+   }
+  ]
+ },
+ "tiktok_organic": {
+  "cuenta": "¿Y SI…? (cuenta)",
+  "resumen_por_video_06_23dic": {
+   "n_videos": 38,
+   "vistas": 16193,
+   "likes": 897,
+   "comentarios": 7,
+   "compartidos": 12,
+   "vistas_promedio": 426,
+   "seguidores_nuevos_atribuidos_a_videos": 2,
+   "cuenta_7d_16_22dic": {
+    "vistas": 10748,
+    "likes": 490
+   },
+   "seguidores_total_cuenta": 3,
+   "nota": "Seguidores de la cuenta: total 3 y crecimiento diario 0 en 16-23/12. Hay una contradicción con los 2 seguidores atribuidos a videos: se informa el total de la cuenta."
+  },
+  "cuenta_diaria": [
+   {
+    "fecha": "16/12",
+    "vistas": 1202,
+    "likes": 57
+   },
+   {
+    "fecha": "17/12",
+    "vistas": 1510,
+    "likes": 68
+   },
+   {
+    "fecha": "18/12",
+    "vistas": 2189,
+    "likes": 113
+   },
+   {
+    "fecha": "19/12",
+    "vistas": 1680,
+    "likes": 74
+   },
+   {
+    "fecha": "20/12",
+    "vistas": 2306,
+    "likes": 95
+   },
+   {
+    "fecha": "21/12",
+    "vistas": 1100,
+    "likes": 38
+   },
+   {
+    "fecha": "22/12",
+    "vistas": 761,
+    "likes": 45
+   }
+  ],
+  "top": [
+   "Necochea: huellas (13/12) — 738 vistas",
+   "Birome (17/12) — 637 vistas",
+   "Ushuaia (14/12) — 633 vistas"
+  ],
+  "peores": [
+   "Pulpo (09/12) — 103 vistas",
+   "Delfines (09/12) — 103 vistas",
+   "Cortés (10/12) — 235 vistas"
+  ]
+ },
+ "instagram": {
+  "cuenta": "ysi12337 (cuenta)",
+  "resumen_reels_05_23dic": {
+   "n_reels": 40,
+   "vistas": 8479,
+   "likes": 196,
+   "guardados": 11,
+   "compartidos": 9,
+   "comentarios": 1,
+   "mediana_vistas_por_reel": 129.0,
+   "cuenta_diaria_16_22dic": {
+    "vistas": 4354,
+    "interacciones": 146,
+    "likes": 123,
+    "guardados": 10,
+    "compartidos": 8,
+    "alcance_maximo_dia": 1787
+   },
+   "seguidores": "sin datos: Windsor no entrega el crecimiento diario (campo vacío)",
+   "nota": "23/12 parcial (126 vistas a las 19:25 ART aprox.). Vistas de reel y de cuenta son métricas distintas."
+  },
+  "top": [
+   "El truco (19/12, 19:15 ART) — 1326 vistas",
+   "Huellas en Argentina (13/12) — 1263 vistas",
+   "Hay que esperar una hora para meterse al agua (19/12) — 699 vistas"
+  ],
+  "horario_nota": "Muestra insuficiente para concluir sobre horario. Mediana similar en 12:30 y 19:30 ART (aprox. 125 vistas). Los 4 reels con más vistas de la lista salieron en el lote del 19/12 entre 19:14 y 19:18 ART."
+ }
+}

@@ -17,6 +17,9 @@ M0123 · correccion · estadisticas · Envío de correo por Gmail: HTML inline
 M0162 · correccion · estadisticas · Windsor limita a 30 días de historia
    Windsor (cuenta de prueba) solo entrega 30 días de historia: consultas desde el 20/11 fallaron. Pedir ventanas dentro de 30 días y guardar el histórico en data/stats.
    fuente: ciclo informe 21/12 · registrada 2026-12-21T20:00
+M0183 · correccion · estadisticas · Windsor YouTube: 22 y 23/12 llegan con retraso; seguidores diarios de IG y TikTok no entregados
+   Mostrar 'sin datos' para esos días; TikTok: el total de seguidores de la cuenta (3) manda sobre los atribuidos a videos (2)
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
@@ -100,6 +103,20 @@ M0175 · error · estadisticas · Se envió a las 19:28 ART, sin esperar hasta l
    solución: Informar a Felipe en la respuesta; no reenviar para no duplicar
    la próxima: Antes de enviar el informe, comprobar la hora ART; si es antes de las 19:58, esperar hasta las 20:00
    fuente: tarea programada informe 22/12 · registrada 2026-12-22T19:28
+M0181 · error · estadisticas · S040 y S041 siguen en borrador con horario pasado; leyendas 'Video completo en Y
+   qué: Ciclo de informe 23/12: borradores vencidos y leyendas R15
+   falló: S040 y S041 siguen en borrador con horario pasado; leyendas 'Video completo en YouTube' en delfines (08/12) y tiburón (11/12) sin largo del tema
+   causa: No confirmada para los borradores (sin evento en data/events); R15 no se revisó en leyendas ya publicadas
+   solución: Quedó abierto en el informe para Producción (08:00). Ninguna corrección desde el ciclo de informe
+   la próxima: Revisar en cada informe borradores vencidos y leyendas contra la regla R15
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+M0182 · error · estadisticas · No corrió: el snapshot no trae por publicación los IDs de TikTok/YouTube ni el s
+   qué: aprendizaje.py en el ciclo de las 19:30
+   falló: No corrió: el snapshot no trae por publicación los IDs de TikTok/YouTube ni el salto a 3 s de Instagram
+   causa: El snapshot se arma por plataforma, no por publicación
+   solución: Pendiente. Guardar video_id por publicación y salto a 3 s en data/stats
+   la próxima: Antes de cerrar el ciclo, verificar que el snapshot tiene los campos que cruza aprendizaje.py
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones

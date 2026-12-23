@@ -2,6 +2,26 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0183 · correccion · estadisticas · Windsor YouTube: 22 y 23/12 llegan con retraso; seguidores diarios de IG y TikTok no entregados
+   Mostrar 'sin datos' para esos días; TikTok: el total de seguidores de la cuenta (3) manda sobre los atribuidos a videos (2)
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+
+M0182 · error · estadisticas · No corrió: el snapshot no trae por publicación los IDs de TikTok/YouTube ni el s
+   qué: aprendizaje.py en el ciclo de las 19:30
+   falló: No corrió: el snapshot no trae por publicación los IDs de TikTok/YouTube ni el salto a 3 s de Instagram
+   causa: El snapshot se arma por plataforma, no por publicación
+   solución: Pendiente. Guardar video_id por publicación y salto a 3 s en data/stats
+   la próxima: Antes de cerrar el ciclo, verificar que el snapshot tiene los campos que cruza aprendizaje.py
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+
+M0181 · error · estadisticas · S040 y S041 siguen en borrador con horario pasado; leyendas 'Video completo en Y
+   qué: Ciclo de informe 23/12: borradores vencidos y leyendas R15
+   falló: S040 y S041 siguen en borrador con horario pasado; leyendas 'Video completo en YouTube' en delfines (08/12) y tiburón (11/12) sin largo del tema
+   causa: No confirmada para los borradores (sin evento en data/events); R15 no se revisó en leyendas ya publicadas
+   solución: Quedó abierto en el informe para Producción (08:00). Ninguna corrección desde el ciclo de informe
+   la próxima: Revisar en cada informe borradores vencidos y leyendas contra la regla R15
+   fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+
 M0176 · error · voces · 403 al bajar los mp3
    qué: Bajar las voces del conector con voz_conector.yml
    falló: 403 al bajar los mp3
