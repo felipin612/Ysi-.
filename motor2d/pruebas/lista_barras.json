@@ -1,0 +1,52 @@
+{
+ "id": "prueba_panel",
+ "nota": "PRUEBA de los tipos lista y barras. Valores de ejemplo inventados para mirar el dibujo: NO son datos y esto no se publica.",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "respiro": 0.1,
+ "demo": true,
+ "motor": "motor2d",
+ "escenas": [
+  {
+   "tipo": "lista",
+   "titulo": "Receta *pegadiza*",
+   "items": [
+    "Tempo rápido",
+    "Melodía que sube y baja",
+    "Un salto inesperado"
+   ],
+   "pose": "explica",
+   "iconos": [
+    "nota_musical"
+   ],
+   "dur": 4,
+   "narracion": "Prueba de la lista con *tres* cosas."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "*Ejemplo*",
+   "datos": [
+    {
+     "nombre": "Ejemplo A",
+     "valor": 100
+    },
+    {
+     "nombre": "Ejemplo B",
+     "valor": 62.5
+    },
+    {
+     "nombre": "Ejemplo C",
+     "valor": 25
+    }
+   ],
+   "pose": "sorpresa",
+   "iconos": [
+    "grafico"
+   ],
+   "fuente": "valores de ejemplo",
+   "dur": 4,
+   "narracion": "Prueba de las *barras* que crecen."
+  }
+ ]
+}

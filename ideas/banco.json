@@ -1651,12 +1651,14 @@
         "serie": 8
       },
       "puntaje_total": 71.5,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-16",
       "creada_por": "director/tendencias (t007)",
-      "nota": "t007: verano. Estudios de olor de la piel y CO2 (p. ej. Rockefeller University 2022); separar lo probado de los mitos (sangre dulce, grupo sanguíneo). Ningún dato verificado todavía.",
-      "piezas": []
+      "nota": "23/12: verificada y producida (S053, P042). t007: verano. Estudios de olor de la piel y CO2 (p. ej. Rockefeller University 2022); separar lo probado de los mitos (sangre dulce, grupo sanguíneo). Ningún dato verificado todavía.",
+      "piezas": [
+        "S053"
+      ]
     },
     {
       "id": "I076",
@@ -1950,13 +1952,15 @@
         "historia": 3
       },
       "puntaje_total": 22,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-22",
       "creada_por": "tendencias (t010)",
       "prioridad": "viral",
-      "nota": "Siguiente del ranking del 21/12. Ningún dato verificado todavía.",
-      "piezas": []
+      "nota": "23/12: verificada y producida (S052, P042). Siguiente del ranking del 21/12. Ningún dato verificado todavía.",
+      "piezas": [
+        "S052"
+      ]
     },
     {
       "id": "I089",

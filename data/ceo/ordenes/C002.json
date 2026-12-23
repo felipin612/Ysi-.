@@ -29,6 +29,11 @@
       "fecha": "2026-12-22",
       "que": "Control del Gerente General 20:41: S037 salió 12:30 por Windsor (1.240 vistas a la noche). S034 falló a las 19:30 por no cumplir las 24 h; reprogramado y publicado 20:50 (gNy9Wa1APDg). Comprobado que Windsor no ocupa el cupo de Buffer. Cola de Buffer S035, S028, S030, S032, S026 y S039 corrida 10 min por día para no repetir el rechazo.",
       "falta": "Primera semana completa: medir el 29/12."
+    },
+    {
+      "fecha": "2026-12-23",
+      "que": "S029 subido por Windsor (9n0mrDIO8f4), privado con publish_at 23/12 12:30 ART, con miniatura y etiquetas. S034 (gNy9Wa1APDg) recibió miniatura y etiquetas. Contradicciones de CLAUDE.md marcadas como reemplazadas.",
+      "falta": "Comprobar 13:30 que S029 salió y 21:00 que Buffer publica S035. 24/12: S044 por Windsor."
     }
   ],
   "resultado": null

@@ -15,7 +15,7 @@ THREE.ColorManagement.enabled = false; // colores planos exactos (#hex = píxel)
 let W, H, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral';
 const OBJETOS = { luna: crearLuna };
 // Tipos de escena del SCHEMA que el motor sabe dibujar. Si un storyboard trae otro, render.mjs corta y produce.py usa Remotion.
-const TIPOS = new Set(['gancho', 'titulo', 'pregunta', 'texto', 'personaje', 'escenario', 'numero', 'comparacion', 'planeta', 'cierre', undefined]);
+const TIPOS = new Set(['gancho', 'titulo', 'pregunta', 'texto', 'personaje', 'escenario', 'numero', 'comparacion', 'planeta', 'cierre', 'lista', 'barras', undefined]);
 
 const norm = (w) => String(w).toLowerCase().replace(/[*¿?¡!.,;:"'()«»]/g, '');
 
@@ -41,6 +41,9 @@ function clavesDe(s, palabras) {
 window.cargar = async (storyboard, assets = []) => {
   const faltan = [...new Set(storyboard.escenas.filter((x) => !TIPOS.has(x.tipo)).map((x) => x.tipo))];
   if (faltan.length) throw new Error('motor2d todavía no dibuja: ' + faltan.join(', '));
+  // Más filas que esto taparían al personaje: se corta y produce.py usa Remotion (nunca se omite un dato en silencio).
+  const largas = storyboard.escenas.filter((x) => (x.tipo === 'lista' && (x.items || []).length > 4) || (x.tipo === 'barras' && (x.datos || []).length > 3));
+  if (largas.length) throw new Error('motor2d: lista admite hasta 4 ítems y barras hasta 3 datos');
   await cargarIconos();
   sb = storyboard; window.ASSETS = new Set(assets);
   [W, H] = sb.formato === '16:9' ? [1920, 1080] : [1080, 1920];
@@ -87,7 +90,7 @@ async function construir(e) {
   }
   let pj = null;
   if (s.personaje !== false) {
-    pj = new Personaje({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', escala: (s.personaje_escala ?? (s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
+    pj = new Personaje({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', escala: (s.personaje_escala ?? (['lista', 'barras'].includes(s.tipo) ? ((s.items || []).length > 3 ? 1.08 : 1.2) : s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
     const x = s.personaje_x ?? (i % 2 ? 1 : -1) * W * 0.17;
     pj.g.position.set(x, 0, 20); pj.baseY = piso + 6;
     pj.programar({ pose: s.pose || 'neutral', poses: s.poses || [], palabras: e.palabras.map((p) => ({ ...p, t0: p.t0 + e.lead, t1: p.t1 + e.lead })), saltos: s.saltos || [], previa: ultimaPose });

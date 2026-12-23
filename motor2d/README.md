@@ -22,4 +22,6 @@ Campos del storyboard que suma el motor (opcionales): `"motor": "motor2d"`, `obj
 
 Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, numero, comparacion, planeta, cierre` (otro tipo corta el render y `produce.py` usa Remotion); 113 dibujos propios (`web/dibujos/iconos.json`, se regenera con `cd render && node ../motor2d/herramientas_iconos.mjs`) como stickers con contorno, en el cuadro que marca `ritmo.py`; escenarios por capas `interior, laboratorio, antiguo, espacio` (`web/escenarios.js`) además de ciudad y campo; contorno claro en el personaje; cámara con los acentos de `ritmo.py`; piso fijo en vertical. `"comparar_motor": true` rinde el mismo storyboard con el otro motor y deja `<ID>_comparacion.jpg` en el release. Revisar escenas sin filmar: `--stills=carpeta@1,2.5,4`.
 
-Pendiente: `barras, linea, lista, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.
+23/12: tipos `lista` (hasta 4 ítems) y `barras` (hasta 3 datos, escala desde cero), prueba en `pruebas/lista_barras.json`; dibujos animados `disco` y `chicle` (`web/animados.js`); dibujos `mosquito, disco, chicle, media_nailon` (117 en total).
+
+Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.
