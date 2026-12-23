@@ -87,6 +87,9 @@ M0174 · metodo · publicacion · Cambiar el video de un post programado en Buff
 M0179 · metodo · publicacion · Buffer: primero upload_asset, después create_post con id
    El conector de Buffer ya no acepta assets por url: subir con upload_asset (url del release p-<ID>) y usar assets [{video:{id, metadata:{thumbnailOffset:0}}}]. El mismo id sirve para IG y TikTok. El video queda guardado en Buffer.
    fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:31
+M0180 · metodo · publicacion · Windsor: revisar miniatura y etiquetas del Short diario
+   La subida de S029 por Windsor (C002) no dejó registradas miniatura ni etiquetas; el ciclo de las 13:30 las puso con update_video_thumbnail (S029_mini.jpg del release) y update_video_details tags. Revisar ambos en cada Short de Windsor.
+   fuente: ciclo Publicación 23/12 15:15 · registrada 2026-12-23T15:16
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer
