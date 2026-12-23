@@ -1,0 +1,60 @@
+{
+ "id": "S052",
+ "fecha": "2026-12-23T08:01:52-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [],
+ "medidas": {
+  "escenas_con_voz": 11,
+  "frases": 21,
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 3,
+  "preguntas_exclamaciones": 13,
+  "conectores": 2,
+  "palabras_por_frase": [
+   9,
+   11,
+   5,
+   8,
+   10,
+   2,
+   8,
+   6,
+   3,
+   11,
+   6,
+   7,
+   2,
+   2,
+   4,
+   4,
+   1,
+   7,
+   5,
+   1,
+   4
+  ],
+  "tramos_planos": 0,
+  "estrategia": {
+   "gancho_candidatos": 4,
+   "gancho_puntaje": 17,
+   "gancho_palabras_1a_frase": 9,
+   "dato_mas_fuerte_pos": 0.91,
+   "loop_palabras_compartidas": [
+    "cancion"
+   ]
+  }
+ },
+ "guia": [
+  "research/r016_guiones_dinamicos.md",
+  "research/r017_estrategia_viral.md"
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "S052",
+ "formato": "9:16",
+ "tema": "neon",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "A",
+ "idea": "I088",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "brillo",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-23",
+  "notas": "Abierto el 23/12: APA (03/11/2016, Jakubowski): 3.000 personas nombraron sus canciones pegadizas (pop, rock, rap, R&B; 2010-2013); suelen ser más rápidas, con contorno melódico común (ejemplo: Twinkle Twinkle, primera frase sube y segunda baja) y con intervalos o repeticiones inusuales; escuchar la canción entera puede ayudar. Williamson et al. 2014 (PLoS ONE, PMC3908735): más del 90 % lo vive al menos una vez por semana. Jakubowski et al. 2015 (PMC4624826): son fragmentos cortos en bucle, no canciones enteras. Scientific American: los fragmentos incompletos se recuerdan más (efecto Zeigarnik), propuesto como explicación probable. Universidad de Reading (22/04/2015): 98 voluntarios; mascar chicle redujo un tercio lo que \"oían\" la canción. Descartado: duración del episodio (fuentes no coinciden), que fueran estudiantes (no lo dice Reading)."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Se te *pegó*",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "ciudad",
+   "dibujo": {
+    "tipo": "disco",
+    "en": 0.05,
+    "tam": 1.05
+   },
+   "narracion": "¿Qué canción tenés *pegada* en la cabeza ahora mismo?",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "9 de",
+    "*cada 10*"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.3
+    }
+   ],
+   "fuente": "Williamson et al., PLoS ONE 2014",
+   "narracion": "Tranqui: a nueve de cada *diez* les pasa todas las semanas.",
+   "id": "s02"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *esa*?",
+   "pose": "piensa",
+   "iconos": [
+    "nota_musical"
+   ],
+   "escenario": "interior",
+   "narracion": "¿Pero por qué justo *esa*… y no una que te salve la fiesta?",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "*3.000* personas",
+    "confiesan"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "t": 0.4
+    }
+   ],
+   "escenario": "antiguo",
+   "fuente": "APA, 2016",
+   "narracion": "¡Le preguntaron a *tres mil* personas cuál se les pegaba!",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Rápidas",
+    "y *fáciles*"
+   ],
+   "personaje": false,
+   "stickers": [
+    {
+     "n": "nota_musical",
+     "t": 0.2
+    }
+   ],
+   "escenario": "abstracto",
+   "fuente": "APA, 2016",
+   "narracion": "¿Las culpables? Suelen ser *rápidas* y con una melodía fácil.",
+   "id": "s05"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "estrella"
+   ],
+   "escenario": "campo",
+   "fuente": "APA, 2016",
+   "narracion": "Como \"Estrellita, ¿dónde estás?\": primero sube… y después *baja*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "alerta"
+   ],
+   "saltos": [
+    {
+     "en": 1.0,
+     "alto": 120,
+     "dur": 0.5
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "APA, 2016",
+   "narracion": "Y algo raro en el medio: ¡un *salto* que no esperabas!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Solo un",
+    "*pedacito*"
+   ],
+   "pose": "duda",
+   "dibujo": {
+    "tipo": "disco",
+    "en": 0.2
+   },
+   "escenario": "interior",
+   "fuente": "Jakubowski et al., 2015",
+   "narracion": "Pero ojo: casi nunca suena entera. Es un *pedacito*, como un disco rayado.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Escuchala",
+    "*entera*"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "check",
+     "t": 0.5
+    }
+   ],
+   "escenario": "ciudad",
+   "fuente": "APA, 2016",
+   "narracion": "¿Primer truco? Escuchala *entera*. ¡Sí, hasta el final!",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Con chicle:",
+    "*un tercio* menos"
+   ],
+   "pose": "sorpresa",
+   "dibujo": {
+    "tipo": "chicle",
+    "en": 0.2
+   },
+   "escenario": "laboratorio",
+   "fuente": "Universidad de Reading, 2015",
+   "narracion": "¿Y el más loco? ¡*Chicle*! En una prueba, sonó un tercio menos.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Y *tu* canción?",
+   "pose": "festejo",
+   "iconos": [
+    "nota_musical"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Y tu canción cuál es? *Escribila*… ¡y pegásela a otro!",
+   "id": "s11"
+  }
+ ]
+}

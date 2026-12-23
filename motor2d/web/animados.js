@@ -49,7 +49,40 @@ function corazon() {
   return { g, ancho: 380, update(tl) { const f = tl % 1.0; const k = Math.max(Math.sin(Math.min(f / 0.16, 1) * Math.PI), 0.7 * Math.sin(Math.min(Math.max(f - 0.22, 0) / 0.16, 1) * Math.PI)); const s = 1 + 0.16 * k; cu.scale.set(s, s, 1); } };
 }
 
-export const ANIMADOS = { diafragma, corazon };
+// Disco de vinilo: gira y, cada 1,2 s, "salta" hacia atrás como un disco rayado; notas que salen y vuelven.
+function disco() {
+  const g = new THREE.Group(), v = new THREE.Group();
+  v.add(circulo(206, TINTA, 0, 64), circulo(194, '#2A2638', 0.01, 64));
+  for (const r of [165, 135, 108]) v.add(circulo(r + 3, '#4A4466', 0.02 + (200 - r) * 1e-4, 64), circulo(r - 2, '#2A2638', 0.0205 + (200 - r) * 1e-4, 64));
+  for (const a of [0.5, 0.5 + Math.PI]) v.add(trazo(arco(0, 0, 150, 150, a, a + 0.75, 14), 16, '#8E88B0', 0.05));
+  v.add(circulo(84, TINTA, 0.06, 40), circulo(74, '#FF5A8A', 0.07, 40), trazo([[-40, 28], [40, 28]], 10, '#FFFFFF', 0.08), circulo(15, '#FFFFFF', 0.09, 24));
+  g.add(v);
+  const notas = [0, 1, 2].map((k) => { const n = new THREE.Group(), c = ['#FFD23F', '#38B6FF', '#7CE38B'][k]; const cab = elipse(30, 22, c, 0.21), bor = elipse(37, 29, TINTA, 0.2); n.add(trazo([[24, 0], [24, 110], [62, 84]], 22, TINTA, 0.19), trazo([[24, 0], [24, 110], [62, 84]], 10, c, 0.205), bor, cab); g.add(n); return n; });
+  return { g, ancho: 420, update(tl) {
+    const T = 1.2, k = Math.floor(tl / T), f = (tl % T) / T; // avanza y salta al mismo surco
+    v.rotation.z = -(k * 0.35 + (f < 0.86 ? f / 0.86 * 2.6 : 2.6 * (1 - ease.out((f - 0.86) / 0.14))));
+    notas.forEach((n, i) => { const q = (tl / 1.6 + i / 3) % 1, a = 0.75 + i * 0.75; n.position.set(Math.cos(a) * (190 + 130 * q), Math.sin(a) * (190 + 130 * q), 0.2); const s = Math.sin(q * Math.PI); n.scale.set(s, s, 1); n.rotation.z = Math.sin(tl * 4 + i) * 0.2; });
+  } };
+}
+
+// Boca que mastica e infla un globo de chicle hasta que explota y vuelve a empezar.
+function chicle() {
+  const g = new THREE.Group();
+  const labio = elipse(150, 78, '#E5484D', 0.01), borde = elipse(161, 89, TINTA, 0), hueco = elipse(108, 40, '#5A1522', 0.02);
+  const dientes = poligono([[-86, 20], [86, 20], [74, 2], [-74, 2]], '#FFFFFF', 0.03);
+  const boca = new THREE.Group(); boca.add(borde, labio, hueco, dientes); boca.position.y = -120; g.add(boca);
+  const globo = new THREE.Group(); const br = elipse(26, 40, '#FFFFFF', 0.12); br.position.set(-62, 66, 0.12); br.rotation.z = -0.6;
+  globo.add(circulo(158, TINTA, 0.1, 56), circulo(147, '#FF8FB8', 0.11, 56), br); g.add(globo);
+  const rayos = new THREE.Group(); for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2; rayos.add(trazo([[Math.cos(a) * 120, Math.sin(a) * 120], [Math.cos(a) * 205, Math.sin(a) * 205]], 18, '#FF8FB8', 0.13)); } rayos.position.y = 30; g.add(rayos);
+  return { g, ancho: 400, update(tl) {
+    const T = 2.4, f = (tl % T) / T; const m = f < 0.3 ? Math.abs(Math.sin(f / 0.3 * Math.PI * 2)) : 0;
+    boca.scale.set(1 - 0.12 * m, 0.72 + 0.4 * m, 1);
+    const k = f < 0.3 ? 0 : f < 0.88 ? ease.out((f - 0.3) / 0.58) : 0; globo.visible = k > 0.02; globo.scale.set(Math.max(k, 0.01), Math.max(k, 0.01), 1); globo.position.y = -120 + 150 * k;
+    const e = f >= 0.88 ? (f - 0.88) / 0.12 : -1; rayos.visible = e >= 0; if (e >= 0) rayos.scale.set(0.7 + 0.5 * e, 0.7 + 0.5 * e, 1);
+  } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

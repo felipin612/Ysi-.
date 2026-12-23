@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator), voice_settings del 16/12 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-23",
+ "frases": {
+  "s01": {
+   "text": "¿Qué canción tenés pegada en la cabeza ahora mismo?",
+   "generation_id": "0zf5ROz03bSPOwXaOJSi"
+  },
+  "s02": {
+   "text": "Tranqui: a nueve de cada diez les pasa todas las semanas.",
+   "generation_id": "4KasikKuxZz1oyuOVPoR"
+  },
+  "s03": {
+   "text": "¿Pero por qué justo esa… y no una que te salve la fiesta?",
+   "generation_id": "R5wwqXV92Q8cG0CmACez"
+  },
+  "s04": {
+   "text": "¡Le preguntaron a tres mil personas cuál se les pegaba!",
+   "generation_id": "C9nQS7KCPvBwnEcqZdtD"
+  },
+  "s05": {
+   "text": "¿Las culpables? Suelen ser rápidas y con una melodía fácil.",
+   "generation_id": "QS4BoVrbVYluyHQthuMT"
+  },
+  "s06": {
+   "text": "Como \"Estrellita, ¿dónde estás?\": primero sube… y después baja.",
+   "generation_id": "vKSokzfU8HaJI6yvlpKA"
+  },
+  "s07": {
+   "text": "Y algo raro en el medio: ¡un salto que no esperabas!",
+   "generation_id": "CE34Men6qyKl2j0tjlo6"
+  },
+  "s08": {
+   "text": "Pero ojo: casi nunca suena entera. Es un pedacito, como un disco rayado.",
+   "generation_id": "Lb1odWQB6QL2ZuefbPDo"
+  },
+  "s09": {
+   "text": "¿Primer truco? Escuchala entera. ¡Sí, hasta el final!",
+   "generation_id": "EQhLzqnMynVnaftb35KI"
+  },
+  "s10": {
+   "text": "¿Y el más loco? ¡Chicle! En una prueba, sonó un tercio menos.",
+   "generation_id": "KmUjMsztFkmIJVXNvTgL"
+  },
+  "s11": {
+   "text": "¿Y tu canción cuál es? Escribila… ¡y pegásela a otro!",
+   "generation_id": "dgF2s59hfVz4D6LycW8r"
+  }
+ }
+}

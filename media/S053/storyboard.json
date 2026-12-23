@@ -1,0 +1,191 @@
+{
+ "id": "S053",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "campo",
+ "categoria": "A",
+ "idea": "I075",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "remotion",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-23",
+  "notas": "Abierto el 23/12: Universidad Rockefeller (18/10/2022): 8 participantes con medias de nailon en los antebrazos 6 h por día, torneo de a pares con Aedes aegypti, y otras 56 personas en la validación (64 en total, igual que Scientific American); el sujeto 33 atrajo 100 veces más que el menos atractivo; ácidos carboxílicos mucho más altos en los imanes; algunos participantes siguieron varios años y seguían siendo imanes; sobre grupo sanguíneo, azúcar en sangre, ajo, etc.: \"for most of them, there is little credible data\". Scientific American: los ácidos están en el sebo, capa que hidrata y protege; muestra chica para saber qué rasgos lo causan. NPR (transcripción): los imanes seguían siéndolo tres años después; no se pueden quitar ni tapar. Aedes aegypti transmite dengue. La página de NIH no abrió: no se cita. Descartado: grupo sanguíneo, consejos para evitar picaduras (ninguna fuente abierta los da)."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Por qué *yo*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "campo",
+   "narracion": "¿Por qué los mosquitos te eligen *a vos*?",
+   "id": "s01",
+   "objeto_grande": "mosquito"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "iconos": [
+    "bife",
+    "mosquito"
+   ],
+   "escenario": "campo",
+   "narracion": "Mismo asado, misma mesa… ¡y el *buffet* sos vos!",
+   "id": "s02",
+   "stickers": []
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Sangre",
+    "*dulce*?"
+   ],
+   "pose": "piensa",
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "sangre"
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "¿Sangre *dulce*? Suena lindo, pero ojo: casi no hay datos que lo respalden.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Torneo de",
+    "*olores*"
+   ],
+   "pose": "explica",
+   "stickers": [
+    {
+     "n": "trofeo",
+     "en": "torneo"
+    }
+   ],
+   "escenario": "antiguo",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "Así que en Nueva York armaron algo rarísimo: un *torneo* de olores.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "media_nailon",
+    "media_nailon"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Scientific American, 2022",
+   "narracion": "Sesenta y cuatro personas usaron *medias* de nailon… ¡en los brazos!",
+   "id": "s05",
+   "stickers": []
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Media A",
+    "puntos": [
+     "tu olor"
+    ],
+    "icono": "media_nailon"
+   },
+   "b": {
+    "titulo": "Media B",
+    "puntos": [
+     "el de otro"
+    ],
+    "icono": "media_nailon"
+   },
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "Y ahí, dos medias, una caja de mosquitos y una pregunta: ¿a cuál *vuelan*?",
+   "id": "s06"
+  },
+  {
+   "tipo": "numero",
+   "valor": 100,
+   "sufijo": " veces",
+   "etiqueta": "más atractivo que el último",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "¿El campeón? Los atrajo *cien* veces más que el último. ¡Cien!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Ácidos",
+    "*carboxílicos*"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "molecula",
+     "en": "ácidos"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "¿Su secreto? Mucho más de unos *ácidos* en la piel.",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "escudo",
+    "lupa"
+   ],
+   "escenario": "interior",
+   "fuente": "Scientific American, 2022",
+   "narracion": "Están en la grasita que te *protege*… y que también te delata.",
+   "id": "s09",
+   "stickers": []
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Años después,",
+    "*igual*"
+   ],
+   "pose": "triste",
+   "stickers": [
+    {
+     "n": "calendario",
+     "en": "años"
+    }
+   ],
+   "escenario": "ciudad",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "¿Y lo peor? Años después, los imanes seguían siendo *imanes*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "mosquito",
+    "microscopio"
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Universidad Rockefeller, 2022",
+   "narracion": "Eso sí: lo probaron con una sola especie, la que transmite el *dengue*.",
+   "id": "s11",
+   "stickers": []
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿A quién *eligen*?",
+   "narracion": "En tu grupo, ¿a quién *eligen* siempre los mosquitos? Etiquetalo… ¡y sentate al lado!",
+   "id": "s12"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "S053",
+ "formato": "9:16",
+ "out_dir": "media/S053/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Por qué los mosquitos te eligen a vos?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Mismo asado, misma mesa… ¡y el buffet sos vos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "¿Sangre dulce? Suena lindo, pero ojo: casi no hay datos que lo respalden.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Así que en Nueva York armaron algo rarísimo: un torneo de olores.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Sesenta y cuatro personas usaron medias de nailon… ¡en los brazos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Y ahí, dos medias, una caja de mosquitos y una pregunta: ¿a cuál vuelan?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿El campeón? Los atrajo cien veces más que el último. ¡Cien!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¿Su secreto? Mucho más de unos ácidos en la piel.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Están en la grasita que te protege… y que también te delata.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿Y lo peor? Años después, los imanes seguían siendo imanes.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Eso sí: lo probaron con una sola especie, la que transmite el dengue.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "En tu grupo, ¿a quién eligen siempre los mosquitos? Etiquetalo… ¡y sentate al lado!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

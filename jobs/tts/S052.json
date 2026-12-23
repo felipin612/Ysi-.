@@ -1,0 +1,74 @@
+{
+ "id": "S052",
+ "formato": "9:16",
+ "out_dir": "media/S052/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "¿Qué canción tenés pegada en la cabeza ahora mismo?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Tranqui: a nueve de cada diez les pasa todas las semanas.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "¿Pero por qué justo esa… y no una que te salve la fiesta?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "¡Le preguntaron a tres mil personas cuál se les pegaba!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Las culpables? Suelen ser rápidas y con una melodía fácil.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Como \"Estrellita, ¿dónde estás?\": primero sube… y después baja.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Y algo raro en el medio: ¡un salto que no esperabas!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Pero ojo: casi nunca suena entera. Es un pedacito, como un disco rayado.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Primer truco? Escuchala entera. ¡Sí, hasta el final!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿Y el más loco? ¡Chicle! En una prueba, sonó un tercio menos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Y tu canción cuál es? Escribila… ¡y pegásela a otro!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,229 @@
+{
+ "id": "S052",
+ "idea": "I088",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué se te pega una canción? El truco del chicle",
+ "descripcion": "¿Por qué una canción se te queda dando vueltas en la cabeza? Se llama \"gusano auditivo\" y más del 90 % de las personas lo vive al menos una vez por semana. Un equipo liderado por Kelly Jakubowski le preguntó a 3.000 personas cuáles se les pegaban: suelen ser rápidas, con una melodía de forma común (como \"Estrellita, ¿dónde estás?\", que sube y después baja) y con algún salto o repetición poco habitual. Casi siempre suena un fragmento en bucle, no el tema entero, y una explicación probable es que lo que queda a medias se recuerda más (efecto Zeigarnik). ¿Cómo sacarla? Escuchar la canción completa puede ayudar. Y en un estudio de la Universidad de Reading con 98 voluntarios, mascar chicle redujo un tercio la cantidad de veces que la \"oían\". Es un estudio chico: no es una cura garantizada.\n\nFuentes:\n- American Psychological Association (03/11/2016), estudio de Jakubowski et al. https://www.apa.org/news/press/releases/2016/11/earworms\n- Universidad de Reading (22/04/2015), chicle y canciones pegadizas. https://archive.reading.ac.uk/news-events/2015/April/pr631000.html\n- Williamson et al. (2014), Sticky Tunes, PLoS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908735\n- Jakubowski et al. (2015), The speed of our mental soundtracks. https://pmc.ncbi.nlm.nih.gov/articles/PMC4624826/\n- Scientific American, How do you solve a problem like an earworm? https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #musica #cerebro #datoscuriosos",
+ "etiquetas": [
+  "canción pegajosa",
+  "canción pegada en la cabeza",
+  "gusano auditivo",
+  "earworm",
+  "cerebro",
+  "música",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "¿Qué canción tenés pegada ahora mismo? Por qué tu cerebro la repite como disco rayado… y el truco del chicle. Escribí la tuya y contagiá a alguien. #musica #cerebro #datoscuriosos",
+ "miniatura": {
+  "idea": "Tu cabeza repite una canción como un disco rayado y no la podés apagar",
+  "texto": "¡No se *calla*!",
+  "etiqueta": "otra vez",
+  "composicion": "reaccion",
+  "protagonista": "disco",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "tecnologia",
+  "patron": "cuadricula",
+  "referencias": [
+   "Búsqueda 23/12 de notas del tema (APA, Smithsonian, Time, CBS, Medical Xpress): casi todas ilustran con auriculares o notas sueltas → se evita y se toma el disco rayado, que es la explicación del video",
+   "Recurso habitual del nicho: primer plano de cara desbordada con un solo objeto → cara propia del personaje + disco, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Qué canción tenés pegada en la cabeza ahora mismo?",
+  "alternativas": [
+   "Hay un chicle que te saca una canción de la cabeza.",
+   "Tu cerebro es un disco rayado, y hay una razón.",
+   "Tres mil personas confesaron la canción que no se pueden sacar."
+  ],
+  "tipo": "pregunta",
+  "evaluacion": [
+   {
+    "texto": "¿Qué canción tenés pegada en la cabeza ahora mismo?",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Hay un chicle que te saca una canción de la cabeza.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu cerebro es un disco rayado, y hay una razón.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tres mil personas confesaron la canción que no se pueden sacar.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "De la pregunta general del banco (por qué se pega) se pasó a una que obliga a contestar mentalmente ahora mismo: el espectador se engancha con su propia canción."
+ },
+ "guion_vivo": {
+  "tono": "amigo que se ríe porque a él también le pasa",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como un disco rayado",
+   "como \"Estrellita, ¿dónde estás?\""
+  ],
+  "chistes": [
+   "una que te salve la fiesta",
+   "pegásela a otro"
+  ],
+  "giro": "casi nunca suena entera: es un pedacito",
+  "remate": "escribila y pegásela a otro",
+  "curva": "gancho (tu canción) → le pasa a casi todos → por qué esa → 3.000 personas → rápidas y fáciles → el salto raro → giro (pedacito) → truco 1 → truco loco (chicle) → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo a quien siempre tararea lo mismo.",
+  "Perdón: ahora la tenés vos."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "pregunta personal → receta de la canción → giro → dos trucos",
+  "preguntas_abiertas": [
+   "por qué justo esa",
+   "¿Y el más loco?"
+  ],
+  "revelaciones": [
+   "casi nunca suena entera",
+   "sonó un tercio menos"
+  ],
+  "dato_mas_fuerte_escena": 10,
+  "interrupcion": "s08: no es la canción, es un pedacito"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última pregunta (y tu canción cuál es) vuelve a la del gancho (qué canción tenés pegada)"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos tienen una canción pegada y contagiarla es un juego",
+  "a_quien": "amigos, pareja y familia"
+ },
+ "viral": {
+  "fase1": {
+   "descubrimiento": "data/viral/2026-12-21_descubrimiento.json",
+   "pregunta": "¿Por qué una canción pegajosa no se te sale de la cabeza?",
+   "tipo": "situacion",
+   "desempate": "Empata en 22/25 con I089 (caras en objetos) y con la de los chicos en Navidad, que no está en el banco: se elige esta porque sale en Navidad, cuando suenan las mismas canciones en todos lados, y se verificó completa con fuentes abiertas."
+  },
+  "fase2": {
+   "enganche": "primera frase = pregunta que cada uno contesta en su cabeza, sin saludo",
+   "sencillo": "una idea por frase; el término técnico queda solo en la descripción",
+   "pregunta": "cierra pidiendo la canción de cada uno",
+   "pregunta_final": "¿Y tu canción cuál es?"
+  },
+  "fase3": {
+   "investigacion": [
+    {
+     "referencia": "Comunicado de la APA sobre las 3.000 respuestas",
+     "fuente": "https://www.apa.org/news/press/releases/2016/11/earworms",
+     "se_toma": "la receta en tres pasos: rápida, sube y baja, salto raro"
+    },
+    {
+     "referencia": "Comunicado de la Universidad de Reading",
+     "fuente": "https://archive.reading.ac.uk/news-events/2015/April/pr631000.html",
+     "se_toma": "mostrar la boca mascando chicle mientras se dice el resultado"
+    },
+    {
+     "referencia": "Scientific American, la canción incompleta",
+     "fuente": "https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/",
+     "se_toma": "la idea del fragmento, dibujada como disco que salta al mismo surco"
+    }
+   ],
+   "uso": [
+    {
+     "escena": 1,
+     "recurso": "disco animado que gira y salta",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 2,
+     "recurso": "texto 9 de cada 10 con personas",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 3,
+     "recurso": "personaje pensando con nota musical",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 4,
+     "recurso": "papel de archivo con pergamino",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 5,
+     "recurso": "nota musical protagonista, vista por dentro",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 6,
+     "recurso": "personaje con estrella (Estrellita)",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 7,
+     "recurso": "personaje que salta con alerta",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 8,
+     "recurso": "disco rayado animado",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 9,
+     "recurso": "texto con tilde",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 10,
+     "recurso": "boca que infla un globo de chicle (animado)",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 11,
+     "recurso": "cierre con nota musical",
+     "herramienta": "motor2d"
+    }
+   ]
+  },
+  "fase5": {
+   "respuestas": {
+    "gancho_potente": true,
+    "primeros_segundos_curiosidad": true,
+    "mantiene_atencion": true,
+    "guion_facil": true,
+    "sin_partes_innecesarias": true,
+    "imagenes_acompanan": true,
+    "final_genera_interaccion": true
+   },
+   "ciclos": 2,
+   "ajustes": "Primera versión: 51 s estimados, fuera del rango. Se sacó la escena de lo que queda a medias (explicación solo probable) y se acortaron tres frases. También se dejó afuera la duración del episodio porque las fuentes no coinciden."
+  },
+  "hipotesis_aprendizaje": "pregunta que se contesta sola + pedido de comentar una canción: medir comentarios"
+ }
+}

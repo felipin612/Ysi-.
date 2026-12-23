@@ -1,0 +1,123 @@
+{
+ "id": "S053",
+ "idea": "I075",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Por qué los mosquitos te pican más a vos? No es la sangre",
+ "descripcion": "¿Sos el que siempre termina picado? En 2022, el equipo de Leslie Vosshall (Universidad Rockefeller, Nueva York) publicó en Cell un \"torneo\" de olores: 64 personas usaron medias de nailon en los brazos y mosquitos Aedes aegypti eligieron entre dos medias por vez. La persona más atractiva atrajo unas 100 veces más que la menos atractiva. La diferencia estaba en la piel: los \"imanes\" producían muchos más ácidos carboxílicos, que forman parte del sebo que la protege. Y quienes fueron seguidos durante años seguían siendo imanes. Sobre la sangre dulce, el grupo sanguíneo o el ajo, los investigadores dicen que hay pocos datos confiables. Límites: se probó con una sola especie y la muestra es chica para saber qué hace que alguien tenga más de esos ácidos.\n\nFuentes:\n- Universidad Rockefeller (18/10/2022), Why mosquitoes bite some people more. https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/\n- Scientific American (2022), Some people really are mosquito magnets. https://www.scientificamerican.com/article/some-people-really-are-mosquito-magnets-and-theyre-stuck-that-way\n- NPR (2022), entrevista a Leslie Vosshall. https://www.npr.org/transcripts/1130725600\n- Estudio: De Obaldia et al., Cell (2022). https://doi.org/10.1016/j.cell.2022.09.034\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #mosquitos #verano #datoscuriosos",
+ "etiquetas": [
+  "por qué me pican los mosquitos",
+  "mosquitos",
+  "Aedes aegypti",
+  "sangre dulce",
+  "verano",
+  "cuerpo humano",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Mismo asado, misma mesa… y el buffet sos vos. No es la sangre dulce: hubo un torneo de olores para averiguarlo. Etiquetá al imán del grupo. #mosquitos #verano #datoscuriosos",
+ "miniatura": {
+  "idea": "El mosquito te eligió a vos entre todos los de la mesa",
+  "texto": "Te *eligió*",
+  "composicion": "zoom",
+  "protagonista": "mosquito",
+  "paleta": "sol",
+  "patron": "puntos",
+  "lado": "izquierda",
+  "referencias": [
+   "Búsqueda 23/12 de notas del tema (Rockefeller, Scientific American, NPR, Phys.org): casi todas muestran un mosquito en macro sobre la piel → se toma el mosquito enorme como único protagonista, en dibujo propio",
+   "Recurso habitual del nicho: insecto gigante que se sale del cuadro + 2 palabras → sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Por qué los mosquitos te eligen a vos?",
+  "alternativas": [
+   "Hubo un torneo para elegir a la persona más picable.",
+   "No tenés la sangre dulce. Es algo peor.",
+   "Hay gente que atrae cien veces más mosquitos que otra."
+  ],
+  "tipo": "pregunta",
+  "evaluacion": [
+   {
+    "texto": "¿Por qué los mosquitos te eligen a vos?",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Hubo un torneo para elegir a la persona más picable.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "No tenés la sangre dulce. Es algo peor.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Hay gente que atrae cien veces más mosquitos que otra.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "De \"algunas personas\" (banco) a \"a vos\": la pregunta apunta directo al que mira, en 7 palabras."
+ },
+ "guion_vivo": {
+  "tono": "amigo picado que por fin encuentra al culpable",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "el buffet sos vos",
+   "un torneo de olores"
+  ],
+  "chistes": [
+   "el buffet sos vos",
+   "Etiquetalo… ¡y sentate al lado!"
+  ],
+  "giro": "la grasita que te protege también te delata",
+  "remate": "etiquetá al imán y sentate al lado",
+  "curva": "gancho → el buffet sos vos → mito de la sangre dulce → torneo de olores → medias en los brazos → cien veces → secreto en la piel → giro (te delata) → escalada (años después) → límite honesto → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo al que nunca lo pican: lo odiamos.",
+  "No sos vos. Bueno, sí: sos vos."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "mito → experimento raro → culpable → escalada",
+  "preguntas_abiertas": [
+   "¿a cuál vuelan?",
+   "¿Su secreto?"
+  ],
+  "revelaciones": [
+   "Los atrajo cien veces más que el último",
+   "Años después, los imanes seguían siendo imanes"
+  ],
+  "dato_mas_fuerte_escena": 7,
+  "interrupcion": "s05: las medias van en los brazos"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última pregunta (a quién eligen siempre los mosquitos) vuelve a la del gancho (por qué te eligen a vos)"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "en todo grupo hay uno al que pican siempre",
+  "a_quien": "el amigo o familiar que siempre termina picado"
+ }
+}

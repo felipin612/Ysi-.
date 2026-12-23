@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator), voice_settings del 16/12 (stability 0,40, similarity 0,80, style 0,35, speaker_boost, speed 1,04). Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-23",
+ "frases": {
+  "s01": {
+   "text": "¿Por qué los mosquitos te eligen a vos?",
+   "generation_id": "K2K9lF3TmXsQn5zSrcIi"
+  },
+  "s02": {
+   "text": "Mismo asado, misma mesa… ¡y el buffet sos vos!",
+   "generation_id": "ILJsSjkAq7HSvHpEcGbL"
+  },
+  "s03": {
+   "text": "¿Sangre dulce? Suena lindo, pero ojo: casi no hay datos que lo respalden.",
+   "generation_id": "wuHb9wizVZ8t1s9cdE2S"
+  },
+  "s04": {
+   "text": "Así que en Nueva York armaron algo rarísimo: un torneo de olores.",
+   "generation_id": "82AQNLBF2naojT9pEcLr"
+  },
+  "s05": {
+   "text": "Sesenta y cuatro personas usaron medias de nailon… ¡en los brazos!",
+   "generation_id": "JKOTVLGPXNgQc5VkNIzy"
+  },
+  "s06": {
+   "text": "Y ahí, dos medias, una caja de mosquitos y una pregunta: ¿a cuál vuelan?",
+   "generation_id": "O3aH7fo2CByChSC8si1X"
+  },
+  "s07": {
+   "text": "¿El campeón? Los atrajo cien veces más que el último. ¡Cien!",
+   "generation_id": "kZroPVfsJaibUp2q4IVE"
+  },
+  "s08": {
+   "text": "¿Su secreto? Mucho más de unos ácidos en la piel.",
+   "generation_id": "9wNRsVTBYB1mxyxq4C1t"
+  },
+  "s09": {
+   "text": "Están en la grasita que te protege… y que también te delata.",
+   "generation_id": "G9Myl67OeX9jVlPKXPAw"
+  },
+  "s10": {
+   "text": "¿Y lo peor? Años después, los imanes seguían siendo imanes.",
+   "generation_id": "cNjy9EcZLOzEH6SGSSw5"
+  },
+  "s11": {
+   "text": "Eso sí: lo probaron con una sola especie, la que transmite el dengue.",
+   "generation_id": "2wcr5fW0EmE7mLIBPiLs"
+  },
+  "s12": {
+   "text": "En tu grupo, ¿a quién eligen siempre los mosquitos? Etiquetalo… ¡y sentate al lado!",
+   "generation_id": "goYIEmZpC19lPXAwDSAs"
+  }
+ }
+}

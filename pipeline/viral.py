@@ -116,7 +116,18 @@ def check(meta_path, sb_path=None):
             if not sel:
                 fallas.append("el descubrimiento no tiene selección (correr viral.py descubrir)")
             elif norm(f1.get("pregunta")) != norm(sel.get("pregunta")):
-                fallas.append("fase1.pregunta no coincide con la elegida automáticamente (la elige el puntaje, no a mano)")
+                # Orden 21/12: "si no se puede verificar, se pasa a la siguiente del ranking". Vale solo si TODAS las de mayor
+                # total ya tienen pieza propia en media/; en un empate de total hay que escribir fase1.desempate.
+                rk = {norm(q): tot for tot, q in sel.get("ranking", [])}
+                mia = rk.get(norm(f1.get("pregunta")))
+                hechas = set()
+                for o in (ROOT / "media").glob("S*/meta.json"):
+                    if o.parent.name != pid:
+                        hechas.add(norm(((json.loads(o.read_text()).get("viral") or {}).get("fase1") or {}).get("pregunta")))
+                if mia is None or any(tot > mia and q not in hechas for q, tot in rk.items()):
+                    fallas.append("fase1.pregunta no coincide con la elegida automáticamente ni es la siguiente del ranking (la elige el puntaje, no a mano)")
+                elif any(tot == mia and q not in hechas and q != norm(f1.get("pregunta")) for q, tot in rk.items()) and not f1.get("desempate"):
+                    fallas.append("fase1: empate de puntaje en el ranking; falta fase1.desempate (por qué esta)")
         # Fase 2
         f2 = v.get("fase2", {})
         txt = " ".join(e.get("narracion", "") for e in sb.get("escenas", [])) if sb else ""
