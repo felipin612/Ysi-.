@@ -40,3 +40,7 @@
 {"t": "2026-12-23T08:31:28-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S052 (25/12 19:30) y S053 (26/12 12:30) programados", "100"]}
 {"t": "2026-12-23T08:31:28-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S052 (25/12 21:00) y S053 (26/12 13:00) programados", "100"]}
 {"t": "2026-12-23T08:31:28-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S052 y S053 programados (cubierto hasta 26/12 12:30); S029 en YouTube 12:30; ElevenLabs 8.765/124.532 en dic; motor 2D fase 2 paso 1 (2 de 5); falta L009 (tope 26/12)", "100"]}
+{"t": "2026-12-23T15:15:58-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 23/12 tarde: sin workflows fallidos, sin posts en error", "100"]}
+{"t": "2026-12-23T15:15:58-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S029 publicado (Windsor) + miniatura y etiquetas por Windsor", "100"]}
+{"t": "2026-12-23T15:15:58-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S049 y S050 publicados", "100"]}
+{"t": "2026-12-23T15:15:58-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S049 y S050 publicados", "100"]}
