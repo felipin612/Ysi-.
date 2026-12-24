@@ -2,3 +2,4 @@
 {"t": "2026-12-24T08:18:32-03:00", "nivel": "info", "origen": "director", "mensaje": "C002: S044 subido a YouTube por Windsor (0y744qES8m4), sale 12:30 ART. S035 con miniatura y etiquetas", "solucion": "Verificar 13:30"}
 {"t": "2026-12-24T08:18:32-03:00", "nivel": "info", "origen": "produccion", "mensaje": "S054 programado en IG y TikTok (26/12). L009 en producción (P045); al quedar listo: revisar hoja y programar en Buffer 28/12 21:50", "solucion": "Vigilancia 13:30 o Producción 25/12"}
 {"t": "2026-12-24T11:24:33-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P045 listo: L009", "solucion": ""}
+{"t": "2026-12-24T15:18:19-03:00", "nivel": "info", "origen": "youtube", "mensaje": "Composio sin cupo de YouTube (quotaExceeded) al poner miniatura/etiquetas de S044 y etiquetas de S034", "solucion": "Respaldo Windsor update_video_thumbnail/update_video_details: hecho"}

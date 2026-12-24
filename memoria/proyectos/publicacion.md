@@ -90,6 +90,9 @@ M0179 · metodo · publicacion · Buffer: primero upload_asset, después create_
 M0180 · metodo · publicacion · Windsor: revisar miniatura y etiquetas del Short diario
    La subida de S029 por Windsor (C002) no dejó registradas miniatura ni etiquetas; el ciclo de las 13:30 las puso con update_video_thumbnail (S029_mini.jpg del release) y update_video_details tags. Revisar ambos en cada Short de Windsor.
    fuente: ciclo Publicación 23/12 15:15 · registrada 2026-12-23T15:16
+M0188 · metodo · publicacion · Shorts subidos por Windsor: miniatura y etiquetas al salir
+   La subida por Windsor (C002) no deja miniatura ni etiquetas puestas: al salir (12:30) el ciclo de vigilancia controla data/posts/<ID>__youtube.json y, si faltan, las pone con Composio o, con quotaExceeded, Windsor update_video_thumbnail/update_video_details (cuenta 133864). 24/12: S044 y etiquetas faltantes de S034.
+   fuente: ciclo vigilancia 24/12 · registrada 2026-12-24T15:18
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer
