@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-24T08:17:13-03:00",
+ "actualizado": "2026-12-24T08:18:33-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 24/12: C002 (S044), S054, L009, C003",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-24T07:52:55-03:00",
+   "estado": "completado",
+   "tarea": "24/12: S044 en YouTube 12:30; S054 programado 26/12; L009 en producción (P045, sin revisar); C003 snapshot.py listo; ElevenLabs 9.119/124.532; motor 2D fase 2 paso 1 (3 de 5)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-24T08:18:33-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S029 publicado (Windsor) + miniatura y etiquetas por Windsor",
+   "tarea": "S044 por Windsor 12:30 (0y744qES8m4); S035 miniatura y etiquetas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T15:15:58-03:00",
+   "ultima_actividad": "2026-12-24T08:18:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S049 y S050 publicados",
+   "tarea": "S054 programado 26/12 21:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T15:15:58-03:00",
+   "ultima_actividad": "2026-12-24T08:18:33-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S049 y S050 publicados",
+   "tarea": "S054 programado 26/12 19:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T15:15:58-03:00",
+   "ultima_actividad": "2026-12-24T08:18:32-03:00",
    "errores": [],
    "pendientes": []
   },

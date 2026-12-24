@@ -56,6 +56,9 @@ M0104 · conocimiento · productora · Shorts rinden ~70x más que los largos en
 M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más en TikTok e Instagram
    Al 17/12: en TikTok (23 piezas, mediana 375) las 3 más vistas son H (Vucetich 732, birome 631, yerba 581); en IG Vucetich 1.263 vs mediana 127. Solo 3 piezas H: hipótesis; no cambia el reparto H ≈ 1/5.
    fuente: ciclo Producción 18/12 (t008) · registrada 2026-12-18T08:03
+M0186 · conocimiento · productora · Largo de 10 min = unas 2.200 palabras
+   L006 y L007: 3,27 palabras por segundo con pausas. Para pasar los 600 s de R02 con margen, 2.150 a 2.400 palabras (unas 100 escenas).
+   fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
 
 ## decision
 M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
@@ -70,6 +73,9 @@ M0167 · decision · productora · Largos: 1 por semana, lunes
 M0170 · decision · productora · Motor 2D fase 1 cumplida con S051; sigue fase 2 paso 1
    S051 (sudor) es el piloto con motor2d: GATE PASS, audio aceptado, filmación 204 s en Actions, comparado con Remotion (research/motor2d/). Se ve más lleno y legible. Fase 2: alternar 1 Short motor2d y 1 Remotion por día hasta 5 de cada uno; medir % visto en YouTube (base 48,5 %).
    fuente: ciclo Producción 22/12 (C001) · registrada 2026-12-22T09:05
+M0187 · decision · productora · L009 con voz Chatterbox (Marcos)
+   ELEVENLABS_API_KEY sigue vacía en Actions y generar 105 frases una por una con el conector no se hizo; se usó el respaldo permitido el 13/12. Queda cupo de sobra (9.119 de 124.532).
+   fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
 
 ## error
 M0169 · error · productora · El ícono del gancho tapaba el título y varias escenas quedaban vacías; GATE PASS
@@ -103,4 +109,10 @@ M0168 · metodo · productora · Voz por conector: dos vencimientos = dos dispar
 M0172 · metodo · productora · C002: Short diario por Windsor desde el release
    upload_video acepta https://github.com/felipin612/Ysi-./releases/download/p-<ID>/<ID>.mp4 (privado + publish_at 12:30 ART) y después update_video_thumbnail con <ID>_mini.jpg del release. Primer uso 22/12: S037 (a_2a56aUQ0M).
    fuente: ciclo Producción 22/12 · registrada 2026-12-22T09:05
+M0184 · metodo · productora · Voces por conector: usar voz_entradas.py
+   Desde el 24/12 content_url y download_url del conector traen response-content-disposition y no sirven para voz_conector.yml; thumbnail_url conserva la URL simple. pipeline/voz_entradas.py arma manifiesto y entradas (la salida va fuera del repo).
+   fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
+M0185 · metodo · productora · Revisar un largo antes de producir: render/stills.mjs
+   Un cuadro por escena con un solo bundle (105 cuadros en 72 s). En L009 mostró 60 de 105 escenas iguales (tarjeta blanca), Saturno como Tierra y stickers automáticos fuera de tema (trofeo, tarjeta de crédito). Con dur fijo y sin acentos el gancho parece cortado; con acentos de ritmo.py no.
+   fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
 

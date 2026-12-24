@@ -120,5 +120,14 @@
   "tipo": "identificacion",
   "motivo": "todos sienten que las vacaciones se van volando y cada uno puede escribir sus días",
   "a_quien": "compañeros de viaje, de trabajo y familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: \"Duran cero\" enorme con reloj de arena; legible en la vista de celular.",
+  "voz": "Sí: 11 tomas del conector con Marcos; s03 quedó marcada por Whisper (oyó \"cuatrocientos\" y \"fin de\"), el texto pedido era correcto. Audio limpio aceptado.",
+  "visual_narracion": "Sí: calendario que pierde hojas, avión, 46 %, reloj con alas, tarjetas lindo/feo.",
+  "recursos": "Sí: personaje + 1 dibujo por escena; 2 animados propios nuevos.",
+  "ritmo": "Sí: 11 escenas en 38,5 s, la más larga 4,2 s.",
+  "profesional": "Sí: 20 cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: escribir cuántos días tenés y etiquetar al compañero de viaje."
  }
 }

@@ -24,4 +24,6 @@ Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, nu
 
 23/12: tipos `lista` (hasta 4 ítems) y `barras` (hasta 3 datos, escala desde cero), prueba en `pruebas/lista_barras.json`; dibujos animados `disco` y `chicle` (`web/animados.js`); dibujos `mosquito, disco, chicle, media_nailon` (117 en total).
 
+24/12: dibujos animados `reloj_volando` (agujas desbocadas y alas; usar `tam` ≈ 0,72 al lado del personaje) y `calendario_volando` (pierde las hojas).
+
 Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.

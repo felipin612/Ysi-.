@@ -41,6 +41,11 @@
       "fecha": "2026-12-23",
       "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S052 motor2d y S053 Remotion programados en IG y TikTok, meta.motor correcto). S052 y S053 adelantados en YouTube al 29 y 30/12 (data/calendar.json, youtube_segunda_via). Todavía no hay ninguna pieza de motor2d publicada: sin conclusiones.",
       "falta": "Seguir la alternancia: 26/12 19:30 motor2d, 27/12 12:30 Remotion, 27/12 19:30 motor2d. Cada par nuevo entra a la segunda vía de YouTube justo después de S053, antes de S047."
+    },
+    {
+      "fecha": "2026-12-24",
+      "que": "S054 (vacaciones, cat. C) hecho con motor2d: GATE PASS, audio aceptado, 20 cuadros revisados y programado en IG (26/12 19:30) y TikTok (21:00). Dos dibujos animados nuevos: reloj_volando y calendario_volando. En YouTube entra el 31/12, después de S053.",
+      "falta": "Van 3 motor2d (S051, S052, S054) y 2 Remotion (S050, S053). 27/12: 12:30 Remotion y 19:30 motor2d. Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
     }
   ],
   "resultado": null

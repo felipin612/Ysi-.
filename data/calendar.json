@@ -784,7 +784,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
+   "nota": "24/12 08:18: listo (P044, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 19:30 (6b2cff69f3f624c49fd8addb) y TikTok 21:00 (6b2cff6a2880381f195119d2) programados. | 24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
    "pedido": "P044"
   },
   {
@@ -825,7 +825,7 @@
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01.",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01).",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -887,23 +887,29 @@
    {
     "fecha": "2026-12-31",
     "hora": "12:30",
-    "pieza": "S047",
+    "pieza": "S054",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-01",
     "hora": "12:30",
-    "pieza": "S048",
+    "pieza": "S047",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-02",
     "hora": "12:30",
-    "pieza": "S033",
+    "pieza": "S048",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-03",
+    "hora": "12:30",
+    "pieza": "S033",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-04",
     "hora": "12:30",
     "pieza": "S025",
     "estado": "pendiente"
