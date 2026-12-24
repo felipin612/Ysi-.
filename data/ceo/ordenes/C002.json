@@ -34,6 +34,11 @@
       "fecha": "2026-12-23",
       "que": "S029 subido por Windsor (9n0mrDIO8f4), privado con publish_at 23/12 12:30 ART, con miniatura y etiquetas. S034 (gNy9Wa1APDg) recibió miniatura y etiquetas. Contradicciones de CLAUDE.md marcadas como reemplazadas.",
       "falta": "Comprobar 13:30 que S029 salió y 21:00 que Buffer publica S035. 24/12: S044 por Windsor."
+    },
+    {
+      "fecha": "2026-12-23",
+      "que": "Control del Gerente General 20:41: orden cumplida por segundo día. S029 salió 12:30 por Windsor y S035 salió 21:03 por Buffer sin rechazo (XB2o_u2KXWk). Vistas leídas en Windsor cerca de las 20:45: S037 1.455, S034 1.390, S029 1.103 a unas 8 h de salir (mediana histórica 1.061). Van 4 Shorts en 2 días.",
+      "falta": "24/12 al empezar: S044 (pan dulce) por Windsor a las 12:30, última fecha útil; miniatura y etiquetas a S035. A la noche, S028 21:10. S040 y S041 quedan en borrador a propósito, aunque el informe del 23/12 pida resolverlos. Medir el 29/12."
     }
   ],
   "resultado": null

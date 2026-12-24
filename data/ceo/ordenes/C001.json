@@ -36,6 +36,11 @@
       "fecha": "2026-12-23",
       "que": "Fase 2, paso 1: S052 (canción pegajosa) escrito para motor2d y S053 (mosquitos) para Remotion, pedido P042. El motor suma los tipos lista y barras (probados en fotogramas), 2 dibujos animados (disco rayado y globo de chicle) y 4 dibujos nuevos. S052 v2 (P043) y S053 (P042): GATE PASS, revisados en cuadros y programados en IG y TikTok (25/12 19:30 y 26/12 12:30).",
       "falta": "Sumados en YouTube al final de la segunda vía (02 y 03/01): si el Gerente General quiere medir antes, adelantarlos. Llegar a 5 y 5 (con P042: 2 motor2d, 2 Remotion). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+    },
+    {
+      "fecha": "2026-12-23",
+      "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S052 motor2d y S053 Remotion programados en IG y TikTok, meta.motor correcto). S052 y S053 adelantados en YouTube al 29 y 30/12 (data/calendar.json, youtube_segunda_via). Todavía no hay ninguna pieza de motor2d publicada: sin conclusiones.",
+      "falta": "Seguir la alternancia: 26/12 19:30 motor2d, 27/12 12:30 Remotion, 27/12 19:30 motor2d. Cada par nuevo entra a la segunda vía de YouTube justo después de S053, antes de S047."
     }
   ],
   "resultado": null

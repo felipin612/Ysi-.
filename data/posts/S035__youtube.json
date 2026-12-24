@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b226df05ad244f848ad68e8",
  "programado": "2026-12-23T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/watch?v=XB2o_u2KXWk",
+ "estado": "publicado",
  "registrado": "2026-12-16T07:54:43-03:00",
  "sha256": "478931d523b24c7ce497722c34f7d2e94f88e3ae163910151c2a4cddc3b4b0da",
  "formato": "9:16",
@@ -26,7 +26,20 @@
   {
    "t": "2026-12-22T20:52:33-03:00",
    "programado": "2026-12-23T21:00:00-03:00"
+  },
+  {
+   "t": "2026-12-23T21:06:38-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-23T21:06:38-03:00",
+   "url": "https://www.youtube.com/watch?v=XB2o_u2KXWk"
+  },
+  {
+   "t": "2026-12-23T21:06:38-03:00",
+   "publicado": "2026-12-23T21:03:13-03:00"
   }
  ],
- "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028)."
+ "nota": "16/12 tarde: movido preventivamente al horario de la noche (19:30), 1 subida de YouTube cada ~24 h: 3 rechazos seguidos de Shorts de la mañana (S024, S026, S028).",
+ "publicado": "2026-12-23T21:03:13-03:00"
 }

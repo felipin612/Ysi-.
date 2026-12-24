@@ -1,0 +1,23 @@
+{
+  "id": "C003",
+  "fecha": "2026-12-23",
+  "estado": "pendiente",
+  "prioridad": 1,
+  "urgente": true,
+  "titulo": "Corrección: snapshot diario con formato fijo, para que el canal vuelva a aprender de sus datos",
+  "decision": "Es una reparación, no un experimento: sin esto no se pueden medir C001 ni C002. Por eso va como urgente aunque haya 2 órdenes abiertas. Es chica: se hace en un ciclo, después de subir S044 a YouTube por Windsor (C002) y sin tocar los Shorts del día.",
+  "que_hacer": [
+    "Crear pipeline/snapshot.py: recibe las filas de Windsor por publicación y escribe data/stats/<fecha>.json siempre con youtube.por_video, tiktok_organic.publicaciones e instagram.publicaciones, con los nombres de campo que lee pipeline/aprendizaje.py. Modelo que ya funciona: data/ceo/datos/2026-12-23_por_pieza.json. El resto del snapshot (resúmenes, canal diario) puede seguir.",
+    "Campos de Windsor. youtube: video, video_title, creator_content_type, published_at, views, engaged_views, average_view_percentage, subscribers_gained, shares. tiktok_organic: video_id, video_caption, video_create_datetime, video_views_count, video_average_time_watched, video_full_watched_rate, video_likes, video_shares. instagram: media_id, media_caption, timestamp, media_views, media_reach, media_reel_avg_watch_time, media_reel_skip_rate, media_shares, media_saved, media_like_count.",
+    "Conversiones: Windsor entrega las horas en UTC y aprendizaje.py las compara con la hora programada, así que se guardan en hora argentina con -03:00; creator_content_type 'shorts' pasa a tipo 'short'; las tasas de 0 a 1 pasan a porcentaje; milisegundos a segundos.",
+    "Control: snapshot.py termina con error si falta una de las 3 listas o si aprendizaje.py cruza menos de 30 Shorts. Con el archivo modelo cruza 47.",
+    "Escribir en CLAUDE.md, ciclo de las 19:30, que el snapshot se arma con ese comando y que aprendizaje.py corre después. No borrar ni reescribir los snapshots viejos.",
+    "En pipeline/INFORME.md, sección F: antes de informar una falla, revisar data/ceo/ y meta.largo_relacionado. El informe del 23/12 marcó dos fallas que no lo son: S040 y S041 están en borrador por decisión del 22/12 (temas repetidos) y NO se reprograman; las leyendas de delfines (S012) y tiburón (S019) sí tienen su largo (L003 y L005) y NO se tocan."
+  ],
+  "evidencia": "DATO: el último análisis automático es data/aprendizaje/2026-12-20.md. Los snapshots del 22 y 23/12 no traen las listas por publicación que lee aprendizaje.py; el evento del 23/12 20:00 confirma que no corrió. DATO: con los mismos campos pedidos a Windsor el 23/12 a la noche, el análisis volvió a correr sin tocar el código: 93 publicaciones de 47 Shorts (data/ceo/datos/2026-12-23_aprendizaje.md). HIPÓTESIS: con el formato fijo por código, el ciclo de las 19:30 deja de cambiarlo de un día a otro.",
+  "metrica": "Días seguidos con data/aprendizaje/<fecha>.md generado",
+  "linea_base": "0 de los últimos 3 días (21, 22 y 23/12)",
+  "criterio": "Funciona si se genera 5 días seguidos desde el 24/12 y cruza al menos 30 Shorts cada vez. Para revertir: volver a armar el snapshot a mano y sacar el paso de CLAUDE.md; no afecta publicaciones.",
+  "avance": [],
+  "resultado": null
+}
