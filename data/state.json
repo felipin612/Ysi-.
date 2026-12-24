@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-23T20:00:11-03:00",
+ "actualizado": "2026-12-24T07:52:55-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 23/12 enviado 20:00 ART; pendientes: S040 y S041 (borradores), leyendas R15, L009",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-23T20:00:11-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 24/12: C002 (S044), S054, L009, C003",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-24T07:52:55-03:00",
    "errores": [],
    "pendientes": []
   },

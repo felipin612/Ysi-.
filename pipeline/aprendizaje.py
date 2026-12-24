@@ -179,7 +179,7 @@ def emparejar(stats, posts):
 
 def main(argv):
     if argv:
-        sp = pathlib.Path(argv[0])
+        sp = pathlib.Path(argv[0]).resolve()
     else:
         cands = sorted(glob.glob(str(ROOT / "data" / "stats" / "2*.json")))
         if not cands:

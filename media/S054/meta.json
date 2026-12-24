@@ -1,0 +1,124 @@
+{
+ "id": "S054",
+ "idea": "I090",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué las vacaciones se pasan volando? Empieza antes de salir",
+ "descripcion": "¿Por qué sentís que las vacaciones se terminan antes de empezar? Un equipo de investigadores de Estados Unidos publicó cuatro estudios en el Journal of Consumer Psychology (2021). En uno, 451 personas pensaron en su próximo fin de semana: cuando iba a ser divertido, el 46 % sintió que no tendría \"ninguna duración\". Lo lindo se juzga más lejano y más corto; lo que da pereza, más cercano y más largo. En otra encuesta, con 510 personas antes de un feriado, quienes más ganas tenían de que llegara lo sentían más corto (es una relación, no prueba que una cosa cause la otra). Una explicación: aplicamos de más la idea de que el tiempo vuela cuando la pasamos bien. ¿Qué ayuda? Recordar cuántos días va a durar de verdad. Ojo: los estudios miden lo que sentimos ANTES del viaje, no lo que dura después en la memoria.\n\nFuentes:\n- Ohio State News (26/05/2021), Why a vacation seems like it will end as soon as it begins. https://news.osu.edu/why-a-vacation-seems-like-it-will-end-as-soon-as-it-begins/\n- Selin Malkoc, Ohio State News / The Conversation (06/07/2021), Why vacations feel like they're over before they even start. https://news.osu.edu/why-vacations-feel-like-theyre-over-before-they-even-start/\n- Big Think (23/07/2021), misma investigación. https://bigthink.com/mind-brain/vacations-sense-of-time\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #vacaciones #cerebro #datoscuriosos",
+ "etiquetas": [
+  "vacaciones",
+  "por qué el tiempo pasa rápido",
+  "percepción del tiempo",
+  "psicología",
+  "cerebro",
+  "verano",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Todavía no armaste la valija y tu cabeza ya las dio por terminadas. ¿Cuántos días de vacaciones tenés? Escribilo y etiquetá a tu compañero de viaje. #vacaciones #verano #cerebro #datoscuriosos",
+ "miniatura": {
+  "idea": "En tu cabeza, las vacaciones duran cero",
+  "texto": "Duran *cero*",
+  "etiqueta": "tu verano",
+  "composicion": "titular",
+  "protagonista": "reloj_arena",
+  "pose": "susto",
+  "expresion": "sorpresa",
+  "paleta": "naturaleza",
+  "patron": "ondas",
+  "referencias": [
+   "Notas del tema vistas el 24/12 (Ohio State News, Big Think, The Ladders): casi todas ilustran con playa o valija → se evita la postal y se toma el reloj de arena, que es la idea del video",
+   "Recurso habitual del nicho: titular gigante de dos palabras con un objeto → texto enorme arriba y personaje asustado asomando, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "Tus vacaciones ya se terminaron… y todavía no empezaron.",
+  "alternativas": [
+   "¿Por qué el lunes dura más que tus vacaciones?",
+   "Casi la mitad siente que un finde lindo dura cero.",
+   "Cuantas más ganas tenés de irte, más corto se te hace."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "Tus vacaciones ya se terminaron… y todavía no empezaron.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué el lunes dura más que tus vacaciones?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Casi la mitad siente que un finde lindo dura cero.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Cuantas más ganas tenés de irte, más corto se te hace.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "De la pregunta de siempre (por qué se pasan rápido) se pasó a una frase que parece imposible y habla de TUS vacaciones: terminaron sin empezar."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te descubre haciendo cuentas tristes antes de viajar",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "Como el lunes: a la vuelta de la esquina y larguísimo"
+  ],
+  "chistes": [
+   "Dos días enteros y para ellos cero",
+   "Como el lunes, larguísimo"
+  ],
+  "giro": "los que más ganas tenían, más corto lo sentían",
+  "remate": "Escribilos antes de que se terminen",
+  "curva": "gancho (terminaron sin empezar) → antes de la valija → el estudio → 46 % → ¡cero! → lo feo al revés → lunes → giro (más ganas, más corto) → razón → truco → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo a quien ya está contando los días.",
+  "Y ahora contalos de nuevo."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "frase imposible → dato → al revés con lo feo → giro → truco",
+  "preguntas_abiertas": [
+   "¿Y con lo que te da pereza?",
+   "¿El truco de los investigadores?"
+  ],
+  "revelaciones": [
+   "sintió que no duraba nada",
+   "los que más ganas tenían, más corto lo sentían"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s08: tener más ganas no las alarga, las acorta"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última frase (antes de que se terminen) vuelve a la primera (ya se terminaron)"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos sienten que las vacaciones se van volando y cada uno puede escribir sus días",
+  "a_quien": "compañeros de viaje, de trabajo y familia"
+ }
+}

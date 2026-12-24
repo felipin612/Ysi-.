@@ -1,0 +1,196 @@
+{
+ "id": "S054",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "campo",
+ "categoria": "C",
+ "idea": "I090",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "doodle",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-24",
+  "notas": "Páginas abiertas el 24/12: Ohio State News, universidad (26/05/2021, Grabmeier): 4 estudios, Journal of Consumer Psychology; en uno, 451 participantes por internet pensaron en su próximo fin de semana (bueno, malo o neutro) y el 46 % sintió que el divertido no tenía \"ninguna duración\"; lo positivo se juzga más lejano y más corto, lo temido más cercano y más largo. Nota de Selin Malkoc (06/07/2021, news.osu.edu): 510 personas antes del Día de Acción de Gracias 2019, a más ganas de que llegara, más corto lo sentían (correlación); recordarse cuántos días va a durar reduce el efecto. Límite: es percepción ANTES del evento, no cuánto dura en la memoria; encuestas en EE. UU."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Ya se *terminaron*",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "campo",
+   "dibujo": {
+    "tipo": "calendario_volando",
+    "en": 0.05,
+    "tam": 1.05
+   },
+   "narracion": "Tus vacaciones ya se *terminaron*… y todavía no empezaron.",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Antes de",
+    "la *valija*"
+   ],
+   "pose": "duda",
+   "stickers": [
+    {
+     "n": "avion",
+     "t": 0.3
+    }
+   ],
+   "escenario": "interior",
+   "narracion": "¿Suena absurdo? Tu cabeza hace esa cuenta *antes* de armar la valija.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "*451* personas",
+    "un finde"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.3
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Ohio State News, 2021",
+   "narracion": "A ver: les preguntaron a más de *cuatrocientas* personas por su próximo finde.",
+   "id": "s03"
+  },
+  {
+   "tipo": "numero",
+   "valor": 46,
+   "sufijo": " %",
+   "etiqueta": "sintió que un finde lindo no duraría nada",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "campo",
+   "fuente": "Ohio State News, 2021",
+   "narracion": "Si venía divertido, el *cuarenta y seis* por ciento sintió que no duraba nada.",
+   "id": "s04",
+   "personaje_escala": 1.2
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Dos días = *cero*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj_arena"
+   ],
+   "escenario": "abstracto",
+   "narracion": "¡Nada! Dos días enteros… y para ellos, *cero*.",
+   "id": "s05"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "En tu *cabeza*",
+   "a": {
+    "titulo": "Lo lindo",
+    "puntos": [
+     "lejos",
+     "cortísimo"
+    ]
+   },
+   "b": {
+    "titulo": "Lo feo",
+    "puntos": [
+     "cerca",
+     "eterno"
+    ]
+   },
+   "escenario": "abstracto",
+   "fuente": "Ohio State News, 2021",
+   "narracion": "¿Y con lo que te da pereza? Al revés: se siente *cerca* y eterno.",
+   "id": "s06",
+   "pose": "duda",
+   "personaje_escala": 1.3,
+   "iconos": [
+    "reloj"
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "cama"
+   ],
+   "escenario": "interior",
+   "narracion": "Como el *lunes*: siempre a la vuelta de la esquina y larguísimo.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más *ganas*",
+    "= más corto"
+   ],
+   "pose": "explica",
+   "dibujo": {
+    "tipo": "reloj_volando",
+    "en": 0.2,
+    "tam": 0.72
+   },
+   "escenario": "campo",
+   "fuente": "Malkoc, Ohio State News, 2021",
+   "narracion": "Pero ojo con esto: los que más *ganas* tenían, más corto lo sentían.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "\"Lo lindo",
+    "*vuela*\""
+   ],
+   "pose": "mira_arriba",
+   "stickers": [
+    {
+     "n": "cerebro",
+     "t": 0.3
+    }
+   ],
+   "escenario": "abstracto",
+   "fuente": "Ohio State News, 2021",
+   "narracion": "¿La razón? Creemos que lo lindo siempre pasa *volando*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Contá",
+    "los *días*"
+   ],
+   "pose": "festejo",
+   "stickers": [
+    {
+     "n": "calendario",
+     "t": 0.4
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "Malkoc, Ohio State News, 2021",
+   "narracion": "¿El truco de los investigadores? Recordarte cuántos *días* son. ¡Uno por uno!",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿*Cuántos* días?",
+   "pose": "festejo",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "campo",
+   "narracion": "¿Cuántos días de vacaciones tenés vos? *Escribilos* antes de que se terminen.",
+   "id": "s11"
+  }
+ ]
+}

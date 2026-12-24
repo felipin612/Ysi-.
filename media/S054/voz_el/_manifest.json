@@ -1,0 +1,7 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator), voice_settings del 16/12. Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-24",
+ "frases": {}
+}

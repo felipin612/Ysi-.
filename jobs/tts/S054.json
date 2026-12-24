@@ -1,0 +1,74 @@
+{
+ "id": "S054",
+ "formato": "9:16",
+ "out_dir": "media/S054/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tus vacaciones ya se terminaron… y todavía no empezaron.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Suena absurdo? Tu cabeza hace esa cuenta antes de armar la valija.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "A ver: les preguntaron a más de cuatrocientas personas por su próximo finde.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Si venía divertido, el cuarenta y seis por ciento sintió que no duraba nada.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¡Nada! Dos días enteros… y para ellos, cero.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Y con lo que te da pereza? Al revés: se siente cerca y eterno.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Como el lunes: siempre a la vuelta de la esquina y larguísimo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Pero ojo con esto: los que más ganas tenían, más corto lo sentían.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿La razón? Creemos que lo lindo siempre pasa volando.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿El truco de los investigadores? Recordarte cuántos días son. ¡Uno por uno!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Cuántos días de vacaciones tenés vos? Escribilos antes de que se terminen.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

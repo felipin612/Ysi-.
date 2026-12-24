@@ -82,7 +82,28 @@ function chicle() {
   } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle };
+// Reloj con las agujas desbocadas: el tiempo que "se pasa volando" (24/12, S054). Alitas que baten a los costados.
+function reloj_volando() {
+  const g = new THREE.Group(), c = new THREE.Group();
+  const alas = [-1, 1].map((s) => { const a = new THREE.Group(); const p = [[0, -20], [70, 70], [170, 110], [150, 50], [190, 30], [140, -10], [160, -45], [60, -60]].map(([x, y]) => [x * s, y]); a.add(poligono(p, '#FFFFFF', 0), contorno(p, 11, 0.01)); a.position.set(s * 165, 20, -0.1); g.add(a); return a; });
+  c.add(circulo(190, TINTA, 0.1, 64), circulo(176, '#FFD23F', 0.11, 64), circulo(146, '#FFFFFF', 0.12, 64));
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2, r = i % 3 ? 122 : 112; c.add(trazo([[Math.cos(a) * r, Math.sin(a) * r], [Math.cos(a) * 134, Math.sin(a) * 134]], i % 3 ? 7 : 12, TINTA, 0.13)); }
+  const m = new THREE.Group(), h = new THREE.Group(); m.add(trazo([[0, -18], [0, 108]], 12, '#E5484D', 0.15)); h.add(trazo([[0, -12], [0, 70]], 18, TINTA, 0.14)); c.add(h, m, circulo(16, TINTA, 0.16, 20)); g.add(c);
+  return { g, ancho: 560, update(tl) { m.rotation.z = -tl * 14; h.rotation.z = -tl * 14 / 12 - 0.8; alas.forEach((a, i) => { a.rotation.z = (i ? 1 : -1) * 0.45 * Math.sin(tl * 16); }); g.position.y = 0; c.position.y = 14 * Math.sin(tl * 5); } };
+}
+
+// Calendario al que se le vuelan las hojas, una tras otra (24/12, S054).
+function calendario_volando() {
+  const g = new THREE.Group();
+  const caja = (x0, y0, x1, y1, col, z) => { const p = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; const k = new THREE.Group(); k.add(poligono(p, col, z), contorno(p, 11, z + 0.005)); return k; };
+  const cuadros = (z) => { const k = new THREE.Group(); for (let f = 0; f < 3; f++) for (let q = 0; q < 4; q++) k.add(poligono([[-118 + q * 64, 40 - f * 66], [-74 + q * 64, 40 - f * 66], [-74 + q * 64, 0 - f * 66], [-118 + q * 64, 0 - f * 66]], (f * 4 + q) % 5 === 2 ? '#FF7A59' : '#BFD7EA', z)); return k; };
+  g.add(caja(-160, -170, 160, 170, '#FFFFFF', 0), cuadros(0.01), caja(-160, 90, 160, 170, '#E5484D', 0.02));
+  for (const x of [-85, 85]) g.add(trazo([[x, 140], [x, 205]], 20, TINTA, 0.9));
+  const hojas = [0, 1, 2].map((i) => { const k = new THREE.Group(); k.add(caja(-150, -160, 150, 85, '#FFFFFF', 0.1 + i * 0.05), cuadros(0.11 + i * 0.05)); g.add(k); return k; });
+  return { g, ancho: 420, update(tl) { hojas.forEach((k, i) => { const q = (tl / 1.5 + i / 3) % 1, e = q * q; k.position.set(230 * e, 330 * e, 0); k.rotation.z = -1.5 * e; const s = 1 - 0.75 * q; k.scale.set(s, s, 1); k.visible = q > 0.02; }); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();
