@@ -70,5 +70,822 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S054/voz/s01.wav",
+   "dur": 2.62,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "tus vacaciones ya se terminaron todavia no empezaron"
+   },
+   "palabras": [
+    {
+     "w": "Tus",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "vacaciones",
+     "t0": 0.143,
+     "t1": 0.554
+    },
+    {
+     "w": "ya",
+     "t0": 0.554,
+     "t1": 0.714
+    },
+    {
+     "w": "se",
+     "t0": 0.714,
+     "t1": 0.804
+    },
+    {
+     "w": "terminaron…",
+     "t0": 0.804,
+     "t1": 1.321
+    },
+    {
+     "w": "y",
+     "t0": 1.321,
+     "t1": 1.696
+    },
+    {
+     "w": "todavía",
+     "t0": 1.696,
+     "t1": 2.054
+    },
+    {
+     "w": "no",
+     "t0": 2.054,
+     "t1": 2.179
+    },
+    {
+     "w": "empezaron.",
+     "t0": 2.179,
+     "t1": 2.536
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S054/voz/s02.wav",
+   "dur": 3.35,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "suena absurdo tu cabeza hace esa cuenta antes de armar la balija"
+   },
+   "palabras": [
+    {
+     "w": "¿Suena",
+     "t0": 0,
+     "t1": 0.304
+    },
+    {
+     "w": "absurdo?",
+     "t0": 0.304,
+     "t1": 0.804
+    },
+    {
+     "w": "Tu",
+     "t0": 1.25,
+     "t1": 1.429
+    },
+    {
+     "w": "cabeza",
+     "t0": 1.429,
+     "t1": 1.643
+    },
+    {
+     "w": "hace",
+     "t0": 1.643,
+     "t1": 1.929
+    },
+    {
+     "w": "esa",
+     "t0": 1.929,
+     "t1": 2.071
+    },
+    {
+     "w": "cuenta",
+     "t0": 2.071,
+     "t1": 2.304
+    },
+    {
+     "w": "antes",
+     "t0": 2.304,
+     "t1": 2.536
+    },
+    {
+     "w": "de",
+     "t0": 2.536,
+     "t1": 2.661
+    },
+    {
+     "w": "armar",
+     "t0": 2.661,
+     "t1": 2.911
+    },
+    {
+     "w": "la",
+     "t0": 2.911,
+     "t1": 2.964
+    },
+    {
+     "w": "valija.",
+     "t0": 2.964,
+     "t1": 3.286
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S054/voz/s03.wav",
+   "dur": 3.44,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.815,
+    "tomas": 1,
+    "oido": "a ver les preguntaron a mas de cuatrocientos personas por su proximo fin de"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.125
+    },
+    {
+     "w": "ver:",
+     "t0": 0.125,
+     "t1": 0.25
+    },
+    {
+     "w": "les",
+     "t0": 0.464,
+     "t1": 0.679
+    },
+    {
+     "w": "preguntaron",
+     "t0": 0.679,
+     "t1": 1.143
+    },
+    {
+     "w": "a",
+     "t0": 1.143,
+     "t1": 1.232
+    },
+    {
+     "w": "más",
+     "t0": 1.232,
+     "t1": 1.357
+    },
+    {
+     "w": "de",
+     "t0": 1.357,
+     "t1": 1.446
+    },
+    {
+     "w": "cuatrocientas",
+     "t0": 1.446,
+     "t1": 1.732
+    },
+    {
+     "w": "personas",
+     "t0": 1.732,
+     "t1": 2.357
+    },
+    {
+     "w": "por",
+     "t0": 2.357,
+     "t1": 2.589
+    },
+    {
+     "w": "su",
+     "t0": 2.589,
+     "t1": 2.75
+    },
+    {
+     "w": "próximo",
+     "t0": 2.75,
+     "t1": 2.946
+    },
+    {
+     "w": "finde.",
+     "t0": 2.946,
+     "t1": 3.357
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S054/voz/s04.wav",
+   "dur": 3.34,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si venia divertido el cuarenta y seis por ciento sintio que no duraba nada"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "venía",
+     "t0": 0.143,
+     "t1": 0.357
+    },
+    {
+     "w": "divertido,",
+     "t0": 0.357,
+     "t1": 0.839
+    },
+    {
+     "w": "el",
+     "t0": 0.929,
+     "t1": 1.0
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.0,
+     "t1": 1.185
+    },
+    {
+     "w": "y",
+     "t0": 1.185,
+     "t1": 1.369
+    },
+    {
+     "w": "seis",
+     "t0": 1.369,
+     "t1": 1.554
+    },
+    {
+     "w": "por",
+     "t0": 1.554,
+     "t1": 1.741
+    },
+    {
+     "w": "ciento",
+     "t0": 1.741,
+     "t1": 1.929
+    },
+    {
+     "w": "sintió",
+     "t0": 1.929,
+     "t1": 2.536
+    },
+    {
+     "w": "que",
+     "t0": 2.536,
+     "t1": 2.679
+    },
+    {
+     "w": "no",
+     "t0": 2.679,
+     "t1": 2.804
+    },
+    {
+     "w": "duraba",
+     "t0": 2.804,
+     "t1": 3.089
+    },
+    {
+     "w": "nada.",
+     "t0": 3.089,
+     "t1": 3.25
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S054/voz/s05.wav",
+   "dur": 2.69,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nada dos dias enteros y para ellos cero"
+   },
+   "palabras": [
+    {
+     "w": "¡Nada!",
+     "t0": 0,
+     "t1": 0.232
+    },
+    {
+     "w": "Dos",
+     "t0": 0.732,
+     "t1": 0.946
+    },
+    {
+     "w": "días",
+     "t0": 0.946,
+     "t1": 1.125
+    },
+    {
+     "w": "enteros…",
+     "t0": 1.125,
+     "t1": 1.571
+    },
+    {
+     "w": "y",
+     "t0": 1.911,
+     "t1": 1.982
+    },
+    {
+     "w": "para",
+     "t0": 1.982,
+     "t1": 2.125
+    },
+    {
+     "w": "ellos,",
+     "t0": 2.125,
+     "t1": 2.286
+    },
+    {
+     "w": "cero.",
+     "t0": 2.286,
+     "t1": 2.607
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S054/voz/s06.wav",
+   "dur": 3.39,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y con lo que te da pereza al reves se siente cerca y eterno"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "con",
+     "t0": 0.25,
+     "t1": 0.429
+    },
+    {
+     "w": "lo",
+     "t0": 0.429,
+     "t1": 0.536
+    },
+    {
+     "w": "que",
+     "t0": 0.536,
+     "t1": 0.607
+    },
+    {
+     "w": "te",
+     "t0": 0.607,
+     "t1": 0.696
+    },
+    {
+     "w": "da",
+     "t0": 0.696,
+     "t1": 0.804
+    },
+    {
+     "w": "pereza?",
+     "t0": 0.804,
+     "t1": 1.125
+    },
+    {
+     "w": "Al",
+     "t0": 1.125,
+     "t1": 1.357
+    },
+    {
+     "w": "revés:",
+     "t0": 1.357,
+     "t1": 1.679
+    },
+    {
+     "w": "se",
+     "t0": 1.821,
+     "t1": 2.036
+    },
+    {
+     "w": "siente",
+     "t0": 2.036,
+     "t1": 2.25
+    },
+    {
+     "w": "cerca",
+     "t0": 2.25,
+     "t1": 2.5
+    },
+    {
+     "w": "y",
+     "t0": 2.5,
+     "t1": 2.875
+    },
+    {
+     "w": "eterno.",
+     "t0": 2.875,
+     "t1": 3.304
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S054/voz/s07.wav",
+   "dur": 2.75,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como el lunes siempre a la vuelta de la esquina y larguisimo"
+   },
+   "palabras": [
+    {
+     "w": "Como",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "el",
+     "t0": 0.196,
+     "t1": 0.321
+    },
+    {
+     "w": "lunes:",
+     "t0": 0.321,
+     "t1": 0.571
+    },
+    {
+     "w": "siempre",
+     "t0": 0.786,
+     "t1": 1.143
+    },
+    {
+     "w": "a",
+     "t0": 1.143,
+     "t1": 1.321
+    },
+    {
+     "w": "la",
+     "t0": 1.321,
+     "t1": 1.393
+    },
+    {
+     "w": "vuelta",
+     "t0": 1.393,
+     "t1": 1.571
+    },
+    {
+     "w": "de",
+     "t0": 1.571,
+     "t1": 1.732
+    },
+    {
+     "w": "la",
+     "t0": 1.732,
+     "t1": 1.804
+    },
+    {
+     "w": "esquina",
+     "t0": 1.804,
+     "t1": 2.143
+    },
+    {
+     "w": "y",
+     "t0": 2.143,
+     "t1": 2.286
+    },
+    {
+     "w": "larguísimo.",
+     "t0": 2.286,
+     "t1": 2.661
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S054/voz/s08.wav",
+   "dur": 3.67,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo con esto los que mas ganas tenian mas corto lo sentian"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.196
+    },
+    {
+     "w": "ojo",
+     "t0": 0.196,
+     "t1": 0.411
+    },
+    {
+     "w": "con",
+     "t0": 0.411,
+     "t1": 0.554
+    },
+    {
+     "w": "esto:",
+     "t0": 0.554,
+     "t1": 0.714
+    },
+    {
+     "w": "los",
+     "t0": 1.125,
+     "t1": 1.304
+    },
+    {
+     "w": "que",
+     "t0": 1.304,
+     "t1": 1.446
+    },
+    {
+     "w": "más",
+     "t0": 1.446,
+     "t1": 1.589
+    },
+    {
+     "w": "ganas",
+     "t0": 1.589,
+     "t1": 1.857
+    },
+    {
+     "w": "tenían,",
+     "t0": 1.857,
+     "t1": 2.089
+    },
+    {
+     "w": "más",
+     "t0": 2.5,
+     "t1": 2.768
+    },
+    {
+     "w": "corto",
+     "t0": 2.768,
+     "t1": 3.143
+    },
+    {
+     "w": "lo",
+     "t0": 3.143,
+     "t1": 3.196
+    },
+    {
+     "w": "sentían.",
+     "t0": 3.196,
+     "t1": 3.589
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S054/voz/s09.wav",
+   "dur": 2.39,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la razon creemos que lo lindo siempre pasa volando"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.143
+    },
+    {
+     "w": "razón?",
+     "t0": 0.143,
+     "t1": 0.393
+    },
+    {
+     "w": "Creemos",
+     "t0": 0.393,
+     "t1": 1.196
+    },
+    {
+     "w": "que",
+     "t0": 1.196,
+     "t1": 1.321
+    },
+    {
+     "w": "lo",
+     "t0": 1.321,
+     "t1": 1.393
+    },
+    {
+     "w": "lindo",
+     "t0": 1.393,
+     "t1": 1.554
+    },
+    {
+     "w": "siempre",
+     "t0": 1.554,
+     "t1": 1.75
+    },
+    {
+     "w": "pasa",
+     "t0": 1.75,
+     "t1": 2.0
+    },
+    {
+     "w": "volando.",
+     "t0": 2.0,
+     "t1": 2.321
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S054/voz/s10.wav",
+   "dur": 3.45,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el truco de los investigadores recordarte cuantos dias son uno por uno"
+   },
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.161
+    },
+    {
+     "w": "truco",
+     "t0": 0.161,
+     "t1": 0.393
+    },
+    {
+     "w": "de",
+     "t0": 0.393,
+     "t1": 0.5
+    },
+    {
+     "w": "los",
+     "t0": 0.5,
+     "t1": 0.589
+    },
+    {
+     "w": "investigadores?",
+     "t0": 0.589,
+     "t1": 1.25
+    },
+    {
+     "w": "Recordarte",
+     "t0": 1.571,
+     "t1": 2.036
+    },
+    {
+     "w": "cuántos",
+     "t0": 2.036,
+     "t1": 2.429
+    },
+    {
+     "w": "días",
+     "t0": 2.429,
+     "t1": 2.554
+    },
+    {
+     "w": "son.",
+     "t0": 2.554,
+     "t1": 2.786
+    },
+    {
+     "w": "¡Uno",
+     "t0": 2.786,
+     "t1": 3.036
+    },
+    {
+     "w": "por",
+     "t0": 3.036,
+     "t1": 3.214
+    },
+    {
+     "w": "uno!",
+     "t0": 3.214,
+     "t1": 3.357
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S054/voz/s11.wav",
+   "dur": 3.31,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuantos dias de vacaciones tenes vos escribilos antes de que se terminen"
+   },
+   "palabras": [
+    {
+     "w": "¿Cuántos",
+     "t0": 0,
+     "t1": 0.411
+    },
+    {
+     "w": "días",
+     "t0": 0.411,
+     "t1": 0.571
+    },
+    {
+     "w": "de",
+     "t0": 0.571,
+     "t1": 0.714
+    },
+    {
+     "w": "vacaciones",
+     "t0": 0.714,
+     "t1": 1.179
+    },
+    {
+     "w": "tenés",
+     "t0": 1.179,
+     "t1": 1.571
+    },
+    {
+     "w": "vos?",
+     "t0": 1.571,
+     "t1": 1.696
+    },
+    {
+     "w": "Escribilos",
+     "t0": 1.929,
+     "t1": 2.304
+    },
+    {
+     "w": "antes",
+     "t0": 2.304,
+     "t1": 2.536
+    },
+    {
+     "w": "de",
+     "t0": 2.536,
+     "t1": 2.679
+    },
+    {
+     "w": "que",
+     "t0": 2.679,
+     "t1": 2.75
+    },
+    {
+     "w": "se",
+     "t0": 2.75,
+     "t1": 2.839
+    },
+    {
+     "w": "terminen.",
+     "t0": 2.839,
+     "t1": 3.232
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s03"
+ ],
+ "finished": "2026-12-24T11:11:15+0000",
+ "seconds": 22
 }
