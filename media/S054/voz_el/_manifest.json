@@ -1,7 +1,52 @@
 {
  "motor": "elevenlabs-conector",
- "nota": "Frases generadas con el conector de ElevenLabs (plan Creator), voice_settings del 16/12. Voz: Marcos (eEyWolF7iBpMA65GbtAm). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
  "modelo": "eleven_multilingual_v2",
  "creado": "2026-12-24",
- "frases": {}
+ "frases": {
+  "s01": {
+   "text": "Tus vacaciones ya se terminaron… y todavía no empezaron.",
+   "generation_id": "raKVdv3Cl6QKDJH7Mr4t"
+  },
+  "s02": {
+   "text": "¿Suena absurdo? Tu cabeza hace esa cuenta antes de armar la valija.",
+   "generation_id": "n7nz8fgjtJw5pyCqmiCD"
+  },
+  "s03": {
+   "text": "A ver: les preguntaron a más de cuatrocientas personas por su próximo finde.",
+   "generation_id": "LGaGIHx9kO73EqWhDmeF"
+  },
+  "s04": {
+   "text": "Si venía divertido, el cuarenta y seis por ciento sintió que no duraba nada.",
+   "generation_id": "qAeYDtOtivnOcdHHL7Pk"
+  },
+  "s05": {
+   "text": "¡Nada! Dos días enteros… y para ellos, cero.",
+   "generation_id": "Q9FfdcNPjHKaHUEfSKhl"
+  },
+  "s06": {
+   "text": "¿Y con lo que te da pereza? Al revés: se siente cerca y eterno.",
+   "generation_id": "sLwohNivB8nS6xnZqMVQ"
+  },
+  "s07": {
+   "text": "Como el lunes: siempre a la vuelta de la esquina y larguísimo.",
+   "generation_id": "HZzphwxRi96sg9fG5kuD"
+  },
+  "s08": {
+   "text": "Pero ojo con esto: los que más ganas tenían, más corto lo sentían.",
+   "generation_id": "Zf6A4ZIjAuYoZ8TKjWKm"
+  },
+  "s09": {
+   "text": "¿La razón? Creemos que lo lindo siempre pasa volando.",
+   "generation_id": "vDYWUwxJqx6ZFnIrhUNY"
+  },
+  "s10": {
+   "text": "¿El truco de los investigadores? Recordarte cuántos días son. ¡Uno por uno!",
+   "generation_id": "xQCtfPU1x7PEJczfvbKJ"
+  },
+  "s11": {
+   "text": "¿Cuántos días de vacaciones tenés vos? Escribilos antes de que se terminen.",
+   "generation_id": "KbKEe6UB4rXDyBnHuCYD"
+  }
+ }
 }
