@@ -1,7 +1,7 @@
 {
   "id": "C003",
   "fecha": "2026-12-23",
-  "estado": "pendiente",
+  "estado": "en_curso",
   "prioridad": 1,
   "urgente": true,
   "titulo": "Corrección: snapshot diario con formato fijo, para que el canal vuelva a aprender de sus datos",
@@ -18,6 +18,12 @@
   "metrica": "Días seguidos con data/aprendizaje/<fecha>.md generado",
   "linea_base": "0 de los últimos 3 días (21, 22 y 23/12)",
   "criterio": "Funciona si se genera 5 días seguidos desde el 24/12 y cruza al menos 30 Shorts cada vez. Para revertir: volver a armar el snapshot a mano y sacar el paso de CLAUDE.md; no afecta publicaciones.",
-  "avance": [],
+  "avance": [
+    {
+      "fecha": "2026-12-24",
+      "que": "Creado pipeline/snapshot.py. Probado con las filas del modelo del 23/12 llevadas al formato crudo de Windsor: TikTok e Instagram salen idénticos al modelo, cruza 93 publicaciones de 47 Shorts; con una lista vacía termina con error y no escribe nada. CLAUDE.md (ciclo 19:30) e INFORME.md (sección F) actualizados.",
+      "falta": "Primera corrida real: hoy 19:30. El criterio (5 días seguidos) se cuenta desde hoy."
+    }
+  ],
   "resultado": null
 }

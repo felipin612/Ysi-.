@@ -1,0 +1,129 @@
+{
+ "id": "L009",
+ "idea": "I001",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Y si la Tierra dejara de girar por un segundo?",
+ "descripcion": "¿Qué pasaría si la Tierra frenara de golpe… un solo segundo? Hoy el suelo del ecuador se mueve a unos 1.670 km/h y no lo sentimos porque gira parejo. Si parara, todo lo que no está atado a la roca seguiría de largo: personas, aire y mar. En el video: cuánto te deslizarías según tu ciudad, por qué no saldrías al espacio, el viento supersónico, los mejores lugares para estar, qué pasa si no vuelve a arrancar (días de seis meses, dos océanos polares y un megacontinente) y la parte real: la Tierra ya está frenando, unos 1,8 milisegundos por siglo.\n\nImportante: es un experimento mental. Ninguna fuerza natural conocida podría frenar la Tierra de golpe. Los cálculos de velocidad por ciudad, metros recorridos y peso son propios, con física básica. Lo del avión y lo del \"segundo golpe\" al rearrancar es un razonamiento propio, no un estudio. Las fuentes no coinciden en todo: algunas suponen escombros que llegan al espacio.\n\nFuentes:\n- Randall Munroe, What If? (fragmento en Gizmodo, 2014). https://gizmodo.com/xkcds-creator-explains-what-would-happen-if-earth-stopp-1625068208\n- Astronomy (02/2026), What happens if Earth stops rotating? https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/\n- Space.com, James Zimbelman (Smithsonian). https://www.space.com/what-if-earth-stopped-spinning.html\n- Smithsonian, How Things Fly. https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen\n- Discover (2021). https://discovermagazine.com/planet-earth/what-would-happen-if-the-earth-stopped-spinning\n- Esri ArcUser, Witold Fraczek. https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning\n- Stephenson, Morrison y Hohenkerk (2016). https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/\n- Live Science (2016), tablillas babilónicas. https://www.livescience.com/57118-earth-spin-slowdown-shown-in-ancient-tablets.html\n- AGU (2020), concha de hace 70 millones de años. https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/\n- NASA JPL (2011), terremoto de Japón. https://www.jpl.nasa.gov/news/japan-quake-may-have-shortened-earth-days-moved-axis/\n- BBC Science Focus (2026), represa de las Tres Gargantas. https://www.sciencefocus.com/news/human-structures-slowing-earths-spin\n- Universe Today, rotación de Venus. https://www.universetoday.com/36687/rotation-of-venus\n- The Weather Network (2026), récord de viento. https://www.theweathernetwork.com/en/news/weather/severe/april-10-1996-408-km-h-barrow-island-australia-saw-the-worlds-strongest-wind-gust\n- Guinness World Records. https://www.guinnessworldrecords.com/world-records/73283-fastest-wind-speed-not-surface-speed\n- Meteored (2025), por qué no sentimos el giro. https://www.meteored.com.ar/noticias/ciencia/estamos-girando-por-el-espacio-ahora-mismo-amas-de-1600-km-h-pero-no-lo-percibimos-por-que.html\n- Wikipedia, péndulo de Foucault. https://en.wikipedia.org/wiki/Foucault_pendulum\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#tierra #ciencia #espacio #ysi",
+ "etiquetas": [
+  "y si la tierra dejara de girar",
+  "rotación de la tierra",
+  "la tierra se detiene",
+  "inercia",
+  "Venus",
+  "luna y mareas",
+  "ciencia",
+  "experimento mental",
+  "y si"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "¿Y si la Tierra frenara un segundo? #tierra #ciencia #ysi",
+ "miniatura": {
+  "idea": "El planeta clava los frenos un segundo",
+  "texto": "¡*Frenó* todo!",
+  "etiqueta": "1 segundo",
+  "composicion": "centro",
+  "protagonista": "globo",
+  "pose": "susto",
+  "paleta": "espacio",
+  "patron": "rayos",
+  "referencias": [
+   "Resultados de búsqueda del tema vistos el 24/12 (Live Science, Space.com, Esri, Big Think): usan la foto del planeta o el mapa con el agua corrida → se toma el planeta solo, dibujado propio, como protagonista en el centro",
+   "Recurso habitual del nicho de ciencia: una acción de dos o tres palabras cruzada sobre el objeto → cinta inclinada propia, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "La Tierra frena. Un segundo. ¡Y tú sales disparado!",
+  "alternativas": [
+   "Ahora mismo viajas a más de mil kilómetros por hora y no lo sientes.",
+   "¿Y si alguien pisara el freno del planeta?",
+   "Un segundo sin girar alcanza para tirar casi todo abajo."
+  ],
+  "tipo": "situación difícil de creer",
+  "evaluacion": [
+   {
+    "texto": "La Tierra frena. Un segundo. ¡Y tú sales disparado!",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Ahora mismo viajas a más de mil kilómetros por hora y no lo sientes.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "¿Y si alguien pisara el freno del planeta?",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Un segundo sin girar alcanza para tirar casi todo abajo.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "De la pregunta del título se pasó a la acción ya ocurriendo, en tres golpes cortos y con el espectador adentro."
+ },
+ "guion_vivo": {
+  "tono": "amigo que hace la cuenta con vos y se asusta de su propio resultado",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como un pollo a la parrilla muy lento",
+   "terminaste abrazando a un desconocido",
+   "como la falda de una bailarina",
+   "Pruébalo con un balde de agua"
+  ],
+  "chistes": [
+   "el perro del vecino",
+   "sin delivery nadie va a venir a traerte la comida",
+   "un lunes de seis meses"
+  ],
+  "giro": "la Tierra ya está frenando",
+  "remate": "Un segundo de freno son dos choques",
+  "curva": "gancho → pregunta abierta (¿y si arranca otra vez?) → no lo sientes → el segundo → dónde estar → si no arranca → el freno real → respuesta: dos choques"
+ },
+ "remate_alternativas": [
+  "No estás quieto. Nunca lo estuviste.",
+  "Mandáselo a quien siempre dice que hoy no hizo nada."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "pregunta abierta en la escena 5 que se contesta al final; re-gancho en cada capítulo",
+  "preguntas_abiertas": [
+   "si después del segundo vuelve a arrancar, ¿te salvas… o es peor?",
+   "¿Qué pasa con los océanos?"
+  ],
+  "revelaciones": [
+   "lo peor es el aire, que tampoco frenó",
+   "la Tierra ya está frenando"
+  ],
+  "dato_mas_fuerte_escena": 77,
+  "interrupcion": "capítulo 5: el freno existe y está pasando ahora"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última pregunta vuelve a la Tierra que frena un segundo"
+ },
+ "compartible": {
+  "tipo": "debate",
+  "motivo": "elegir dónde querrías estar: Polo Sur, metro o avión",
+  "a_quien": "amigos que discuten hipótesis imposibles"
+ }
+}

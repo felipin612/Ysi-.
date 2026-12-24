@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:16:09-03:00",
+ "actualizado": "2026-12-24T08:17:13-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -11,49 +11,49 @@
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t010 (22/12) vigente; próxima entre el 24 y el 27/12",
+   "tarea": "t011 (24/12); próxima entre el 26 y el 29/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:31:27-03:00",
+   "ultima_actividad": "2026-12-24T08:17:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I088 (S052) e I075 (S053); L009 = I001; 41 ideas libres",
+   "tarea": "I090 (S054) e I001 (L009); 5 ideas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:31:27-03:00",
+   "ultima_actividad": "2026-12-24T08:17:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S052 canción pegajosa (viral, motor 2D) y S053 mosquitos (Remotion): GUION OK",
+   "tarea": "S054 vacaciones y L009 Tierra frenada: GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:07:08-03:00",
+   "ultima_actividad": "2026-12-24T08:17:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S052 (APA, Reading, PLoS ONE) y S053 (Rockefeller, Scientific American, NPR)",
+   "tarea": "S054 (Ohio State News) y L009 (16 fuentes)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:07:08-03:00",
+   "ultima_actividad": "2026-12-24T08:17:12-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S052 neon/motor2d (reaccion) y S053 flat/Remotion (zoom)",
+   "tarea": "S054 stickman/motor2d (titular) y L009 noche/Remotion (centro)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:31:27-03:00",
+   "ultima_actividad": "2026-12-24T08:17:13-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Motor 2D fase 2 paso 1: S052; tipos lista y barras; disco y chicle animados; 4 dibujos",
+   "tarea": "Motor 2D fase 2: dibujos animados reloj y calendario que vuelan",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T08:31:27-03:00",
+   "ultima_actividad": "2026-12-24T08:17:13-03:00",
    "errores": [],
    "pendientes": []
   },

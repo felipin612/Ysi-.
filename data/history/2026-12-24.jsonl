@@ -9,3 +9,9 @@
 {"t": "2026-12-24T08:16:02-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S054 (primer cuadro del video)"]}
 {"t": "2026-12-24T08:16:02-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S054", "50"]}
 {"t": "2026-12-24T08:16:09-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S054: GATE PASS"]}
+{"t": "2026-12-24T08:17:12-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t011 (24/12); próxima entre el 26 y el 29/12", "100"]}
+{"t": "2026-12-24T08:17:12-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "I090 (S054) e I001 (L009); 5 ideas nuevas", "100"]}
+{"t": "2026-12-24T08:17:12-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S054 vacaciones y L009 Tierra frenada: GUION OK", "100"]}
+{"t": "2026-12-24T08:17:12-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S054 (Ohio State News) y L009 (16 fuentes)", "100"]}
+{"t": "2026-12-24T08:17:13-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S054 stickman/motor2d (titular) y L009 noche/Remotion (centro)", "100"]}
+{"t": "2026-12-24T08:17:13-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Motor 2D fase 2: dibujos animados reloj y calendario que vuelan", "100"]}

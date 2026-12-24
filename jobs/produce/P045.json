@@ -1,0 +1,11 @@
+{
+ "id": "P045",
+ "piezas": [
+  "L009"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-24T08:18:00-03:00",
+ "creado_por": "director",
+ "nota": "Largo del lunes 28/12 (Buffer 21:50 ART): L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, cat. A, noche, cine, Remotion, sin escenas 3D). 105 escenas, 2.193 palabras. Voz Marcos: Chatterbox (la clave ELEVENLABS_API_KEY sigue vacía en Actions y no se generaron las 105 frases por el conector). GUION OK, MINIATURA OK, un cuadro por escena mirado antes de subir."
+}

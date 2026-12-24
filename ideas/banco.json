@@ -222,11 +222,14 @@
         "serie": 9
       },
       "puntaje_total": 76.0,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "largo",
       "creada": "2026-12-02",
       "creada_por": "investigador-temas",
-      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+      "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+      "piezas": [
+        "L009"
+      ]
     },
     {
       "id": "I012",
@@ -2004,6 +2007,116 @@
       "piezas": [
         "S054"
       ]
+    },
+    {
+      "id": "I091",
+      "categoria": "H",
+      "titulo_provisional": "¿Por qué en Argentina se cena tan tarde?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 8
+      },
+      "puntaje_total": 75.7,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-24",
+      "creada_por": "tendencias (t011)",
+      "nota": "t011: datos argentinos rinden en Instagram; pregunta que cada uno contesta. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I092",
+      "categoria": "H",
+      "titulo_provisional": "¿De dónde sale la palabra \"che\"?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 7,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 74.3,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-24",
+      "creada_por": "tendencias (t011)",
+      "nota": "t011: varias versiones sobre el origen; contar qué se sabe y qué no. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I093",
+      "categoria": "D",
+      "titulo_provisional": "¿Por qué las olas parecen llegar en grupos?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 8,
+        "narrativa": 6,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 71.4,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-24",
+      "creada_por": "tendencias (t011)",
+      "nota": "Candidata del 21/12 (18/25), verano; dibujo animado propio. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I094",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué el último bocado parece el mejor?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 8,
+        "narrativa": 7,
+        "facilidad": 7,
+        "competencia": 8,
+        "serie": 7
+      },
+      "puntaje_total": 74.3,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-24",
+      "creada_por": "tendencias (t011)",
+      "nota": "Candidata del 21/12 (21/25), cat. C. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I095",
+      "categoria": "A",
+      "titulo_provisional": "¿Por qué las uñas de la mano crecen más rápido que las del pie?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 6,
+        "facilidad": 8,
+        "competencia": 7,
+        "serie": 8
+      },
+      "puntaje_total": 72.9,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-24",
+      "creada_por": "tendencias (t011)",
+      "nota": "Cuerpo cotidiano. Ningún dato verificado todavía.",
+      "piezas": []
     }
   ],
   "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

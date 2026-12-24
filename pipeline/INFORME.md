@@ -21,7 +21,7 @@ Secciones, en este orden:
 
 **E. Análisis de contenido**: mejores nichos, ganchos, títulos, duraciones, formatos; temas para repetir y para abandonar. Con poca muestra, decir "muestra insuficiente (n=…)" en vez de concluir.
 
-**F. Errores**: tabla con qué ocurrió · causa probable · consecuencias · solución aplicada · estado actual (de data/events y data/qc).
+**F. Errores**: tabla con qué ocurrió · causa probable · consecuencias · solución aplicada · estado actual (de data/events y data/qc). Antes de informar una falla, revisar `data/ceo/` y `meta.largo_relacionado`: puede ser una decisión (C003, 23/12). Ejemplos: S040 y S041 están en borrador a propósito (temas repetidos) y no se reprograman; delfines (S012 → L003) y tiburón (S019 → L005) sí tienen su largo y no se tocan.
 
 **G. Recomendaciones**: específicas y basadas en los datos de hoy (nada genérico).
 

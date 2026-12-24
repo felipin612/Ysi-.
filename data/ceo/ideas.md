@@ -29,3 +29,5 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 - **Dato propio:** los Shorts que empiezan con pregunta se ven 11,3 s contra 7,0 s del resto (n = 5 y 28).
 - **Cuidado:** casi todos son recientes y todo lo reciente se ve más. Comparando solo desde S028, la ventaja baja a 11,6 s contra 9,6 s (n = 4 y 10) y el final no mejora (6,0 % contra 7,2 %). Es una pista.
 - **Prueba posible:** 5 y 5 en la misma semana, cuando cierre C001.
+
+- 24/12 (Producción, t011): YouTube tiene series de Shorts en todo el mundo desde el 19/11/2026 (AIR Media-Tech). Idea: serie "Datos argentinos". Sin comprobar si Buffer o Windsor la pueden crear (Windsor sí agrega videos a listas de reproducción).
