@@ -19,3 +19,13 @@
 {"t": "2026-12-24T08:18:33-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S054 programado 26/12 21:00", "100"]}
 {"t": "2026-12-24T08:18:33-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S044 por Windsor 12:30 (0y744qES8m4); S035 miniatura y etiquetas", "100"]}
 {"t": "2026-12-24T08:18:33-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "24/12: S044 en YouTube 12:30; S054 programado 26/12; L009 en producción (P045, sin revisar); C003 snapshot.py listo; ElevenLabs 9.119/124.532; motor 2D fase 2 paso 1 (3 de 5)", "100"]}
+{"t": "2026-12-24T08:20:43-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L009", "10"]}
+{"t": "2026-12-24T10:23:59-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L009"]}
+{"t": "2026-12-24T10:24:04-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L009 (646s)", "40"]}
+{"t": "2026-12-24T10:59:45-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L009 (remotion)"]}
+{"t": "2026-12-24T10:59:45-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L009", "50"]}
+{"t": "2026-12-24T11:11:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L009 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-24T11:21:27-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L009: aplicada"]}
+{"t": "2026-12-24T11:21:56-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L009 (primer cuadro del video)"]}
+{"t": "2026-12-24T11:21:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L009", "50"]}
+{"t": "2026-12-24T11:23:35-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L009: GATE PASS"]}

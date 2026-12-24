@@ -1,0 +1,14 @@
+{
+ "efectos": 70,
+ "por_tipo": {
+  "impacto": 1,
+  "ding": 69
+ },
+ "por_minuto": 6.5,
+ "picos_dbfs": {
+  "impacto": -15.0,
+  "ding": -21.0,
+  "pop": -21.0,
+  "swish": -24.0
+ }
+}

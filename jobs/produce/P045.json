@@ -3,9 +3,25 @@
  "piezas": [
   "L009"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-24T08:18:00-03:00",
  "creado_por": "director",
- "nota": "Largo del lunes 28/12 (Buffer 21:50 ART): L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, cat. A, noche, cine, Remotion, sin escenas 3D). 105 escenas, 2.193 palabras. Voz Marcos: Chatterbox (la clave ELEVENLABS_API_KEY sigue vacía en Actions y no se generaron las 105 frases por el conector). GUION OK, MINIATURA OK, un cuadro por escena mirado antes de subir."
+ "nota": "Largo del lunes 28/12 (Buffer 21:50 ART): L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, cat. A, noche, cine, Remotion, sin escenas 3D). 105 escenas, 2.193 palabras. Voz Marcos: Chatterbox (la clave ELEVENLABS_API_KEY sigue vacía en Actions y no se generaron las 105 frases por el conector). GUION OK, MINIATURA OK, un cuadro por escena mirado antes de subir.",
+ "inicio": "2026-12-24T08:20:43-03:00",
+ "resultados": {
+  "L009": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L009.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L009_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_mini_movil.jpg",
+   "duracion": 646.17,
+   "formato": "16:9",
+   "motor": "remotion",
+   "segundos": 11030
+  }
+ },
+ "fin": "2026-12-24T11:24:33-03:00"
 }

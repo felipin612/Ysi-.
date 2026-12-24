@@ -1,0 +1,83 @@
+[
+ {
+  "id": "L009",
+  "video": "/home/runner/work/Ysi-./Ysi-./out/L009.mp4",
+  "sha256": "22f204ecb80bf5e7160a21d19c9f384c080b2959a65b46c86da420ea16c70316",
+  "fecha": "2026-12-24T11:23:35-03:00",
+  "resultado": "PASS",
+  "reglas": [
+   {
+    "regla": "R01",
+    "ok": true,
+    "detalle": "1920x1080 30.00fps h264/aac"
+   },
+   {
+    "regla": "R02",
+    "ok": true,
+    "detalle": "646.4s (permitido 600-899)"
+   },
+   {
+    "regla": "R03",
+    "ok": true,
+    "detalle": "tema noche / anterior stickman"
+   },
+   {
+    "regla": "R04",
+    "ok": true,
+    "detalle": "-15.6 LUFS, pico -2.4 dBFS, silencios largos []"
+   },
+   {
+    "regla": "R05",
+    "ok": true,
+    "detalle": "negro [] congelado []"
+   },
+   {
+    "regla": "R06",
+    "ok": true,
+    "detalle": "gancho: gancho 3.89s, 9 palabras (máx 5.5 s y 14 palabras)"
+   },
+   {
+    "regla": "R07",
+    "ok": true,
+    "detalle": "escena más larga 8.93s"
+   },
+   {
+    "regla": "R08",
+    "ok": true,
+    "detalle": "carpetas de voz ['media/L009/voz']"
+   },
+   {
+    "regla": "R09",
+    "ok": true,
+    "detalle": "verificado=True escenas con cifra sin fuente: []"
+   },
+   {
+    "regla": "R10",
+    "ok": true,
+    "detalle": "título 47 car., mayúsculas [], sección 'Fuentes' en la descripción: True"
+   },
+   {
+    "regla": "R11",
+    "ok": true,
+    "detalle": "video 646.42s vs escenas 646.13s; escenas cortas []"
+   },
+   {
+    "regla": "R12",
+    "ok": true,
+    "detalle": "22f204ecb80bf5e7"
+   },
+   {
+    "regla": "R15",
+    "ok": true,
+    "detalle": "no aplica (largo o corto con largo_relacionado)"
+   },
+   {
+    "regla": "R13",
+    "ok": true,
+    "detalle": "idea única, 2–3 palabras, protagonista, variedad y vista en celular OK"
+   }
+  ],
+  "duracion": 646.42,
+  "lufs": -15.6
+ }
+]
