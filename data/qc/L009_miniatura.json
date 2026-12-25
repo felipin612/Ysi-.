@@ -72,5 +72,79 @@
     "detalle": "alto de letra a 168 px ≈ 13.2 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "L009",
+  "fecha": "2026-12-25T09:44:43-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/L009_mini.jpg",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/L009_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.287,
+   "bordes": 0.114,
+   "alto_letra_168px": 13.2
+  },
+  "diseno": {
+   "composicion": "centro",
+   "paleta": "espacio",
+   "pose": "susto"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El planeta clava los frenos un segundo'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¡*Frenó* todo!' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta '1 segundo' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "centro (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'globo'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('centro', 'espacio', 'susto') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'centro' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.287 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.114 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 13.2 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

@@ -82,5 +82,785 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S055/voz/s01.wav",
+   "dur": 4.04,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.818,
+    "tomas": 1,
+    "oido": "te siche todo el dia y nadie sabe de donde salio"
+   },
+   "palabras": [
+    {
+     "w": "Decís",
+     "t0": 0,
+     "t1": 0.23
+    },
+    {
+     "w": "che",
+     "t0": 0.23,
+     "t1": 0.46
+    },
+    {
+     "w": "todo",
+     "t0": 0.46,
+     "t1": 0.68
+    },
+    {
+     "w": "el",
+     "t0": 0.68,
+     "t1": 0.82
+    },
+    {
+     "w": "día…",
+     "t0": 0.82,
+     "t1": 1.02
+    },
+    {
+     "w": "y",
+     "t0": 1.02,
+     "t1": 2.4
+    },
+    {
+     "w": "nadie",
+     "t0": 2.4,
+     "t1": 2.56
+    },
+    {
+     "w": "sabe",
+     "t0": 2.56,
+     "t1": 2.9
+    },
+    {
+     "w": "de",
+     "t0": 2.9,
+     "t1": 3.08
+    },
+    {
+     "w": "dónde",
+     "t0": 3.08,
+     "t1": 3.26
+    },
+    {
+     "w": "salió.",
+     "t0": 3.26,
+     "t1": 3.7
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S055/voz/s02.wav",
+   "dur": 5.96,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadie fijate un academico de la lengua lo llamo un berenjenal"
+   },
+   "palabras": [
+    {
+     "w": "¡Nadie!",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "Fijate:",
+     "t0": 0.98,
+     "t1": 1.54
+    },
+    {
+     "w": "un",
+     "t0": 2.04,
+     "t1": 2.22
+    },
+    {
+     "w": "académico",
+     "t0": 2.22,
+     "t1": 2.84
+    },
+    {
+     "w": "de",
+     "t0": 2.84,
+     "t1": 2.92
+    },
+    {
+     "w": "la",
+     "t0": 2.92,
+     "t1": 3.04
+    },
+    {
+     "w": "lengua",
+     "t0": 3.04,
+     "t1": 3.4
+    },
+    {
+     "w": "lo",
+     "t0": 3.4,
+     "t1": 3.52
+    },
+    {
+     "w": "llamó…",
+     "t0": 3.52,
+     "t1": 3.94
+    },
+    {
+     "w": "un",
+     "t0": 3.94,
+     "t1": 4.98
+    },
+    {
+     "w": "berenjenal.",
+     "t0": 4.98,
+     "t1": 5.72
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S055/voz/s03.wav",
+   "dur": 5.62,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "pista uno en mapuche que significa gente te cierra perfecto no"
+   },
+   "palabras": [
+    {
+     "w": "Pista",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "uno:",
+     "t0": 0.32,
+     "t1": 0.56
+    },
+    {
+     "w": "en",
+     "t0": 1.14,
+     "t1": 1.4
+    },
+    {
+     "w": "mapuche,",
+     "t0": 1.4,
+     "t1": 1.86
+    },
+    {
+     "w": "che",
+     "t0": 1.86,
+     "t1": 2.5
+    },
+    {
+     "w": "significa",
+     "t0": 2.5,
+     "t1": 2.88
+    },
+    {
+     "w": "gente.",
+     "t0": 2.88,
+     "t1": 3.38
+    },
+    {
+     "w": "Te",
+     "t0": 3.94,
+     "t1": 4.18
+    },
+    {
+     "w": "cierra",
+     "t0": 4.18,
+     "t1": 4.48
+    },
+    {
+     "w": "perfecto,",
+     "t0": 4.48,
+     "t1": 5.08
+    },
+    {
+     "w": "¿no?",
+     "t0": 5.12,
+     "t1": 5.2
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S055/voz/s04.wav",
+   "dur": 6.22,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo en chile tambien hay mapuches y ahi el che no prendio"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.5,
+     "t1": 0.76
+    },
+    {
+     "w": "en",
+     "t0": 1.44,
+     "t1": 1.56
+    },
+    {
+     "w": "Chile",
+     "t0": 1.56,
+     "t1": 1.86
+    },
+    {
+     "w": "también",
+     "t0": 1.86,
+     "t1": 2.3
+    },
+    {
+     "w": "hay",
+     "t0": 2.3,
+     "t1": 2.5
+    },
+    {
+     "w": "mapuches…",
+     "t0": 2.5,
+     "t1": 3.08
+    },
+    {
+     "w": "y",
+     "t0": 3.08,
+     "t1": 4.06
+    },
+    {
+     "w": "ahí",
+     "t0": 4.06,
+     "t1": 4.36
+    },
+    {
+     "w": "el",
+     "t0": 4.36,
+     "t1": 4.9
+    },
+    {
+     "w": "che",
+     "t0": 4.9,
+     "t1": 5.16
+    },
+    {
+     "w": "no",
+     "t0": 5.16,
+     "t1": 5.48
+    },
+    {
+     "w": "prendió.",
+     "t0": 5.48,
+     "t1": 5.86
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S055/voz/s05.wav",
+   "dur": 3.11,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "pista dos en guarani se quiere decir mi"
+   },
+   "palabras": [
+    {
+     "w": "Pista",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "dos:",
+     "t0": 0.36,
+     "t1": 0.68
+    },
+    {
+     "w": "en",
+     "t0": 1.1,
+     "t1": 1.34
+    },
+    {
+     "w": "guaraní,",
+     "t0": 1.34,
+     "t1": 1.72
+    },
+    {
+     "w": "che",
+     "t0": 1.72,
+     "t1": 2.12
+    },
+    {
+     "w": "quiere",
+     "t0": 2.12,
+     "t1": 2.3
+    },
+    {
+     "w": "decir",
+     "t0": 2.3,
+     "t1": 2.58
+    },
+    {
+     "w": "mi.",
+     "t0": 2.58,
+     "t1": 2.78
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S055/voz/s06.wav",
+   "dur": 4.36,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mi capitan che capitan asi hablaban los soldados guaranies"
+   },
+   "palabras": [
+    {
+     "w": "¿Mi",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "capitán?",
+     "t0": 0.14,
+     "t1": 0.66
+    },
+    {
+     "w": "¡Che",
+     "t0": 1.2,
+     "t1": 1.44
+    },
+    {
+     "w": "capitán!",
+     "t0": 1.44,
+     "t1": 2.04
+    },
+    {
+     "w": "Así",
+     "t0": 2.52,
+     "t1": 2.72
+    },
+    {
+     "w": "hablaban",
+     "t0": 2.72,
+     "t1": 3.08
+    },
+    {
+     "w": "los",
+     "t0": 3.08,
+     "t1": 3.22
+    },
+    {
+     "w": "soldados",
+     "t0": 3.22,
+     "t1": 3.54
+    },
+    {
+     "w": "guaraníes.",
+     "t0": 3.54,
+     "t1": 4.12
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S055/voz/s07.wav",
+   "dur": 3.99,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "y la pista mas loca en valencia de espana tambien lo dicen"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "la",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "pista",
+     "t0": 0.26,
+     "t1": 0.48
+    },
+    {
+     "w": "más",
+     "t0": 0.48,
+     "t1": 0.68
+    },
+    {
+     "w": "loca?",
+     "t0": 0.68,
+     "t1": 0.98
+    },
+    {
+     "w": "En",
+     "t0": 0.98,
+     "t1": 1.66
+    },
+    {
+     "w": "Valencia,",
+     "t0": 1.66,
+     "t1": 2.14
+    },
+    {
+     "w": "España,",
+     "t0": 2.22,
+     "t1": 2.56
+    },
+    {
+     "w": "también",
+     "t0": 2.56,
+     "t1": 3.14
+    },
+    {
+     "w": "lo",
+     "t0": 3.14,
+     "t1": 3.32
+    },
+    {
+     "w": "dicen.",
+     "t0": 3.32,
+     "t1": 3.54
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S055/voz/s08.wav",
+   "dur": 3.16,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tanto que a los hinchas del valencia les dicen los che"
+   },
+   "palabras": [
+    {
+     "w": "¡Tanto,",
+     "t0": 0,
+     "t1": 0.42
+    },
+    {
+     "w": "que",
+     "t0": 0.42,
+     "t1": 1.04
+    },
+    {
+     "w": "a",
+     "t0": 1.04,
+     "t1": 1.12
+    },
+    {
+     "w": "los",
+     "t0": 1.12,
+     "t1": 1.22
+    },
+    {
+     "w": "hinchas",
+     "t0": 1.22,
+     "t1": 1.54
+    },
+    {
+     "w": "del",
+     "t0": 1.54,
+     "t1": 1.64
+    },
+    {
+     "w": "Valencia",
+     "t0": 1.64,
+     "t1": 2.04
+    },
+    {
+     "w": "les",
+     "t0": 2.04,
+     "t1": 2.2
+    },
+    {
+     "w": "dicen",
+     "t0": 2.2,
+     "t1": 2.46
+    },
+    {
+     "w": "los",
+     "t0": 2.46,
+     "t1": 2.62
+    },
+    {
+     "w": "che!",
+     "t0": 2.62,
+     "t1": 2.84
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S055/voz/s09.wav",
+   "dur": 3.9,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "y cual gano ninguna a las tres le faltan pruebas"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "cuál",
+     "t0": 0.14,
+     "t1": 0.3
+    },
+    {
+     "w": "ganó?",
+     "t0": 0.3,
+     "t1": 0.76
+    },
+    {
+     "w": "Ninguna.",
+     "t0": 0.76,
+     "t1": 1.54
+    },
+    {
+     "w": "A",
+     "t0": 2.12,
+     "t1": 2.44
+    },
+    {
+     "w": "las",
+     "t0": 2.44,
+     "t1": 2.52
+    },
+    {
+     "w": "tres",
+     "t0": 2.52,
+     "t1": 2.72
+    },
+    {
+     "w": "les",
+     "t0": 2.72,
+     "t1": 2.84
+    },
+    {
+     "w": "faltan",
+     "t0": 2.84,
+     "t1": 3.22
+    },
+    {
+     "w": "pruebas.",
+     "t0": 3.22,
+     "t1": 3.66
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S055/voz/s10.wav",
+   "dur": 4.88,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "lo que si se sabe aguevara le quedo de apodo de tanto decirlo"
+   },
+   "palabras": [
+    {
+     "w": "Lo",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "que",
+     "t0": 0.14,
+     "t1": 0.28
+    },
+    {
+     "w": "sí",
+     "t0": 0.28,
+     "t1": 0.44
+    },
+    {
+     "w": "se",
+     "t0": 0.44,
+     "t1": 0.58
+    },
+    {
+     "w": "sabe:",
+     "t0": 0.58,
+     "t1": 0.88
+    },
+    {
+     "w": "a",
+     "t0": 0.88,
+     "t1": 1.4
+    },
+    {
+     "w": "Guevara",
+     "t0": 1.4,
+     "t1": 1.92
+    },
+    {
+     "w": "le",
+     "t0": 1.92,
+     "t1": 2.28
+    },
+    {
+     "w": "quedó",
+     "t0": 2.28,
+     "t1": 2.6
+    },
+    {
+     "w": "de",
+     "t0": 2.6,
+     "t1": 2.68
+    },
+    {
+     "w": "apodo…",
+     "t0": 2.68,
+     "t1": 3.06
+    },
+    {
+     "w": "de",
+     "t0": 3.6,
+     "t1": 3.78
+    },
+    {
+     "w": "tanto",
+     "t0": 3.78,
+     "t1": 4.06
+    },
+    {
+     "w": "decirlo.",
+     "t0": 4.06,
+     "t1": 4.58
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S055/voz/s11.wav",
+   "dur": 4.23,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "che y vos cuantas veces lo dijiste hoy contalas todo el dia"
+   },
+   "palabras": [
+    {
+     "w": "Che,",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "¿y",
+     "t0": 0.62,
+     "t1": 0.7
+    },
+    {
+     "w": "vos?",
+     "t0": 0.7,
+     "t1": 0.86
+    },
+    {
+     "w": "¿Cuántas",
+     "t0": 1.4,
+     "t1": 1.68
+    },
+    {
+     "w": "veces",
+     "t0": 1.68,
+     "t1": 1.84
+    },
+    {
+     "w": "lo",
+     "t0": 1.84,
+     "t1": 2.04
+    },
+    {
+     "w": "dijiste",
+     "t0": 2.04,
+     "t1": 2.42
+    },
+    {
+     "w": "hoy?",
+     "t0": 2.42,
+     "t1": 2.64
+    },
+    {
+     "w": "Contalas",
+     "t0": 2.92,
+     "t1": 3.36
+    },
+    {
+     "w": "todo",
+     "t0": 3.36,
+     "t1": 3.5
+    },
+    {
+     "w": "el",
+     "t0": 3.5,
+     "t1": 3.66
+    },
+    {
+     "w": "día.",
+     "t0": 3.66,
+     "t1": 3.82
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s01"
+ ],
+ "finished": "2026-12-25T11:26:59+0000",
+ "seconds": 0
 }

@@ -634,5 +634,12588 @@
    "exaggeration": 0.6
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/L009/voz/s01.wav",
+   "dur": 3.72,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la tierra frena un segundo y tu sales disparado"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "Tierra",
+     "t0": 0.16,
+     "t1": 0.38
+    },
+    {
+     "w": "frena.",
+     "t0": 0.38,
+     "t1": 0.9
+    },
+    {
+     "w": "Un",
+     "t0": 1.26,
+     "t1": 1.34
+    },
+    {
+     "w": "segundo.",
+     "t0": 1.34,
+     "t1": 1.7
+    },
+    {
+     "w": "¡Y",
+     "t0": 2.38,
+     "t1": 2.52
+    },
+    {
+     "w": "tú",
+     "t0": 2.52,
+     "t1": 2.64
+    },
+    {
+     "w": "sales",
+     "t0": 2.64,
+     "t1": 2.88
+    },
+    {
+     "w": "disparado!",
+     "t0": 2.88,
+     "t1": 3.48
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/L009/voz/s02.wav",
+   "dur": 5.65,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no al espacio tranquilo sales de costado hacia el este mas rapido que un avion de pasajeros"
+   },
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "al",
+     "t0": 0.18,
+     "t1": 0.36
+    },
+    {
+     "w": "espacio,",
+     "t0": 0.36,
+     "t1": 0.7
+    },
+    {
+     "w": "tranquilo.",
+     "t0": 0.7,
+     "t1": 1.34
+    },
+    {
+     "w": "Sales",
+     "t0": 1.62,
+     "t1": 1.86
+    },
+    {
+     "w": "de",
+     "t0": 1.86,
+     "t1": 2.1
+    },
+    {
+     "w": "costado,",
+     "t0": 2.1,
+     "t1": 2.52
+    },
+    {
+     "w": "hacia",
+     "t0": 2.52,
+     "t1": 2.74
+    },
+    {
+     "w": "el",
+     "t0": 2.74,
+     "t1": 2.94
+    },
+    {
+     "w": "este,",
+     "t0": 2.94,
+     "t1": 3.18
+    },
+    {
+     "w": "más",
+     "t0": 3.18,
+     "t1": 3.48
+    },
+    {
+     "w": "rápido",
+     "t0": 3.48,
+     "t1": 4.1
+    },
+    {
+     "w": "que",
+     "t0": 4.1,
+     "t1": 4.34
+    },
+    {
+     "w": "un",
+     "t0": 4.34,
+     "t1": 4.46
+    },
+    {
+     "w": "avión",
+     "t0": 4.46,
+     "t1": 4.74
+    },
+    {
+     "w": "de",
+     "t0": 4.74,
+     "t1": 4.84
+    },
+    {
+     "w": "pasajeros.",
+     "t0": 4.84,
+     "t1": 5.36
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/L009/voz/s03.wav",
+   "dur": 6.28,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y por que si hace un instante estabas quieto tomando un cafe en la acera o no estabas quieto"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "por",
+     "t0": 0.14,
+     "t1": 0.3
+    },
+    {
+     "w": "qué?",
+     "t0": 0.3,
+     "t1": 0.46
+    },
+    {
+     "w": "Si",
+     "t0": 1.28,
+     "t1": 1.52
+    },
+    {
+     "w": "hace",
+     "t0": 1.52,
+     "t1": 1.72
+    },
+    {
+     "w": "un",
+     "t0": 1.72,
+     "t1": 1.94
+    },
+    {
+     "w": "instante",
+     "t0": 1.94,
+     "t1": 2.44
+    },
+    {
+     "w": "estabas",
+     "t0": 2.44,
+     "t1": 2.84
+    },
+    {
+     "w": "quieto,",
+     "t0": 2.84,
+     "t1": 3.24
+    },
+    {
+     "w": "tomando",
+     "t0": 3.24,
+     "t1": 3.64
+    },
+    {
+     "w": "un",
+     "t0": 3.64,
+     "t1": 3.76
+    },
+    {
+     "w": "café",
+     "t0": 3.76,
+     "t1": 3.98
+    },
+    {
+     "w": "en",
+     "t0": 3.98,
+     "t1": 4.12
+    },
+    {
+     "w": "la",
+     "t0": 4.12,
+     "t1": 4.24
+    },
+    {
+     "w": "acera.",
+     "t0": 4.24,
+     "t1": 4.6
+    },
+    {
+     "w": "¿O",
+     "t0": 4.82,
+     "t1": 5.16
+    },
+    {
+     "w": "no",
+     "t0": 5.16,
+     "t1": 5.28
+    },
+    {
+     "w": "estabas",
+     "t0": 5.28,
+     "t1": 5.62
+    },
+    {
+     "w": "quieto?",
+     "t0": 5.62,
+     "t1": 6.04
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/L009/voz/s04.wav",
+   "dur": 4.65,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hoy le ponemos el freno al planeta y si la tierra dejara de girar por un segundo"
+   },
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "le",
+     "t0": 0.22,
+     "t1": 0.38
+    },
+    {
+     "w": "ponemos",
+     "t0": 0.38,
+     "t1": 0.74
+    },
+    {
+     "w": "el",
+     "t0": 0.74,
+     "t1": 0.9
+    },
+    {
+     "w": "freno",
+     "t0": 0.9,
+     "t1": 1.18
+    },
+    {
+     "w": "al",
+     "t0": 1.18,
+     "t1": 1.24
+    },
+    {
+     "w": "planeta:",
+     "t0": 1.24,
+     "t1": 1.66
+    },
+    {
+     "w": "¿y",
+     "t0": 1.66,
+     "t1": 2.22
+    },
+    {
+     "w": "si",
+     "t0": 2.22,
+     "t1": 2.34
+    },
+    {
+     "w": "la",
+     "t0": 2.34,
+     "t1": 2.5
+    },
+    {
+     "w": "Tierra",
+     "t0": 2.5,
+     "t1": 2.8
+    },
+    {
+     "w": "dejara",
+     "t0": 2.8,
+     "t1": 3.26
+    },
+    {
+     "w": "de",
+     "t0": 3.26,
+     "t1": 3.36
+    },
+    {
+     "w": "girar",
+     "t0": 3.36,
+     "t1": 3.7
+    },
+    {
+     "w": "por",
+     "t0": 3.7,
+     "t1": 3.84
+    },
+    {
+     "w": "un",
+     "t0": 3.84,
+     "t1": 3.98
+    },
+    {
+     "w": "segundo?",
+     "t0": 3.98,
+     "t1": 4.36
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/L009/voz/s05.wav",
+   "dur": 7.24,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y guardate esta duda porque la contestamos al final si despues del segundo vuelve a arrancar te salvas o es peor"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "guárdate",
+     "t0": 0.16,
+     "t1": 0.64
+    },
+    {
+     "w": "esta",
+     "t0": 0.64,
+     "t1": 0.96
+    },
+    {
+     "w": "duda,",
+     "t0": 0.96,
+     "t1": 1.22
+    },
+    {
+     "w": "porque",
+     "t0": 1.22,
+     "t1": 1.64
+    },
+    {
+     "w": "la",
+     "t0": 1.64,
+     "t1": 1.8
+    },
+    {
+     "w": "contestamos",
+     "t0": 1.8,
+     "t1": 2.3
+    },
+    {
+     "w": "al",
+     "t0": 2.3,
+     "t1": 2.46
+    },
+    {
+     "w": "final:",
+     "t0": 2.46,
+     "t1": 2.72
+    },
+    {
+     "w": "si",
+     "t0": 2.72,
+     "t1": 3.22
+    },
+    {
+     "w": "después",
+     "t0": 3.22,
+     "t1": 3.6
+    },
+    {
+     "w": "del",
+     "t0": 3.6,
+     "t1": 3.78
+    },
+    {
+     "w": "segundo",
+     "t0": 3.78,
+     "t1": 4.14
+    },
+    {
+     "w": "vuelve",
+     "t0": 4.14,
+     "t1": 4.56
+    },
+    {
+     "w": "a",
+     "t0": 4.56,
+     "t1": 4.64
+    },
+    {
+     "w": "arrancar,",
+     "t0": 4.64,
+     "t1": 5.14
+    },
+    {
+     "w": "¿te",
+     "t0": 5.4,
+     "t1": 5.52
+    },
+    {
+     "w": "salvas…",
+     "t0": 5.52,
+     "t1": 6.06
+    },
+    {
+     "w": "o",
+     "t0": 6.06,
+     "t1": 6.46
+    },
+    {
+     "w": "es",
+     "t0": 6.46,
+     "t1": 6.62
+    },
+    {
+     "w": "peor?",
+     "t0": 6.62,
+     "t1": 7.0
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/L009/voz/s06.wav",
+   "dur": 2.79,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo uno el viaje que no sientes"
+   },
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "uno.",
+     "t0": 0.44,
+     "t1": 0.7
+    },
+    {
+     "w": "El",
+     "t0": 1.16,
+     "t1": 1.38
+    },
+    {
+     "w": "viaje",
+     "t0": 1.38,
+     "t1": 1.66
+    },
+    {
+     "w": "que",
+     "t0": 1.66,
+     "t1": 1.94
+    },
+    {
+     "w": "no",
+     "t0": 1.94,
+     "t1": 2.06
+    },
+    {
+     "w": "sientes.",
+     "t0": 2.06,
+     "t1": 2.46
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/L009/voz/s07.wav",
+   "dur": 7.76,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si vives sobre el ecuador ahora mismo viajas a unos mil seiscientos setenta kilometros por hora sentado en pijama"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "vives",
+     "t0": 0.16,
+     "t1": 0.44
+    },
+    {
+     "w": "sobre",
+     "t0": 0.44,
+     "t1": 0.68
+    },
+    {
+     "w": "el",
+     "t0": 0.68,
+     "t1": 0.88
+    },
+    {
+     "w": "ecuador,",
+     "t0": 0.88,
+     "t1": 1.2
+    },
+    {
+     "w": "ahora",
+     "t0": 1.66,
+     "t1": 1.78
+    },
+    {
+     "w": "mismo",
+     "t0": 1.78,
+     "t1": 2.06
+    },
+    {
+     "w": "viajas",
+     "t0": 2.06,
+     "t1": 2.56
+    },
+    {
+     "w": "a",
+     "t0": 2.56,
+     "t1": 2.74
+    },
+    {
+     "w": "unos",
+     "t0": 2.74,
+     "t1": 2.9
+    },
+    {
+     "w": "mil",
+     "t0": 2.9,
+     "t1": 3.38
+    },
+    {
+     "w": "seiscientos",
+     "t0": 3.38,
+     "t1": 3.86
+    },
+    {
+     "w": "setenta",
+     "t0": 3.86,
+     "t1": 4.34
+    },
+    {
+     "w": "kilómetros",
+     "t0": 4.34,
+     "t1": 5.0
+    },
+    {
+     "w": "por",
+     "t0": 5.0,
+     "t1": 5.24
+    },
+    {
+     "w": "hora.",
+     "t0": 5.24,
+     "t1": 5.48
+    },
+    {
+     "w": "¡Sentado!",
+     "t0": 5.9,
+     "t1": 6.46
+    },
+    {
+     "w": "En",
+     "t0": 7.06,
+     "t1": 7.14
+    },
+    {
+     "w": "pijama.",
+     "t0": 7.14,
+     "t1": 7.52
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/L009/voz/s08.wav",
+   "dur": 10.78,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "y segun donde vivas la cifra cambia en ciudad de mexico son unos uno quinientos setenta y cinco en buenos aires uno trescientos setenta y cinco"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "según",
+     "t0": 0.16,
+     "t1": 0.44
+    },
+    {
+     "w": "dónde",
+     "t0": 0.44,
+     "t1": 0.8
+    },
+    {
+     "w": "vivas,",
+     "t0": 0.8,
+     "t1": 1.32
+    },
+    {
+     "w": "la",
+     "t0": 1.64,
+     "t1": 1.84
+    },
+    {
+     "w": "cifra",
+     "t0": 1.84,
+     "t1": 2.26
+    },
+    {
+     "w": "cambia.",
+     "t0": 2.26,
+     "t1": 2.72
+    },
+    {
+     "w": "En",
+     "t0": 3.36,
+     "t1": 3.46
+    },
+    {
+     "w": "Ciudad",
+     "t0": 3.46,
+     "t1": 3.8
+    },
+    {
+     "w": "de",
+     "t0": 3.8,
+     "t1": 3.88
+    },
+    {
+     "w": "México",
+     "t0": 3.88,
+     "t1": 4.18
+    },
+    {
+     "w": "son",
+     "t0": 4.18,
+     "t1": 4.5
+    },
+    {
+     "w": "unos",
+     "t0": 4.5,
+     "t1": 4.8
+    },
+    {
+     "w": "mil",
+     "t0": 4.8,
+     "t1": 4.94
+    },
+    {
+     "w": "quinientos",
+     "t0": 4.94,
+     "t1": 5.31
+    },
+    {
+     "w": "setenta",
+     "t0": 5.31,
+     "t1": 5.68
+    },
+    {
+     "w": "y",
+     "t0": 5.68,
+     "t1": 6.05
+    },
+    {
+     "w": "cinco.",
+     "t0": 6.05,
+     "t1": 6.42
+    },
+    {
+     "w": "¿En",
+     "t0": 7.06,
+     "t1": 7.24
+    },
+    {
+     "w": "Buenos",
+     "t0": 7.24,
+     "t1": 7.44
+    },
+    {
+     "w": "Aires?",
+     "t0": 7.44,
+     "t1": 7.7
+    },
+    {
+     "w": "Mil",
+     "t0": 7.7,
+     "t1": 8.8
+    },
+    {
+     "w": "trescientos",
+     "t0": 8.8,
+     "t1": 9.185
+    },
+    {
+     "w": "setenta",
+     "t0": 9.185,
+     "t1": 9.57
+    },
+    {
+     "w": "y",
+     "t0": 9.57,
+     "t1": 9.955
+    },
+    {
+     "w": "cinco.",
+     "t0": 9.955,
+     "t1": 10.34
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/L009/voz/s09.wav",
+   "dur": 9.6,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si estas en bogota vas a unos mil seiscientos sesenta en madrid a mil doscientos setenta y en ushuaia bien al sur a novecientos sesenta y tres"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "estás",
+     "t0": 0.18,
+     "t1": 0.4
+    },
+    {
+     "w": "en",
+     "t0": 0.4,
+     "t1": 0.58
+    },
+    {
+     "w": "Bogotá,",
+     "t0": 0.58,
+     "t1": 1.02
+    },
+    {
+     "w": "vas",
+     "t0": 1.02,
+     "t1": 1.22
+    },
+    {
+     "w": "a",
+     "t0": 1.22,
+     "t1": 1.38
+    },
+    {
+     "w": "unos",
+     "t0": 1.38,
+     "t1": 1.54
+    },
+    {
+     "w": "mil",
+     "t0": 1.54,
+     "t1": 1.98
+    },
+    {
+     "w": "seiscientos",
+     "t0": 1.98,
+     "t1": 2.42
+    },
+    {
+     "w": "sesenta.",
+     "t0": 2.42,
+     "t1": 2.86
+    },
+    {
+     "w": "En",
+     "t0": 3.58,
+     "t1": 3.74
+    },
+    {
+     "w": "Madrid,",
+     "t0": 3.74,
+     "t1": 4.0
+    },
+    {
+     "w": "a",
+     "t0": 4.0,
+     "t1": 4.22
+    },
+    {
+     "w": "mil",
+     "t0": 4.22,
+     "t1": 4.64
+    },
+    {
+     "w": "doscientos",
+     "t0": 4.64,
+     "t1": 5.06
+    },
+    {
+     "w": "setenta.",
+     "t0": 5.06,
+     "t1": 5.48
+    },
+    {
+     "w": "Y",
+     "t0": 5.48,
+     "t1": 6.2
+    },
+    {
+     "w": "en",
+     "t0": 6.2,
+     "t1": 6.3
+    },
+    {
+     "w": "Ushuaia,",
+     "t0": 6.3,
+     "t1": 6.82
+    },
+    {
+     "w": "bien",
+     "t0": 6.94,
+     "t1": 7.06
+    },
+    {
+     "w": "al",
+     "t0": 7.06,
+     "t1": 7.22
+    },
+    {
+     "w": "sur,",
+     "t0": 7.22,
+     "t1": 7.44
+    },
+    {
+     "w": "a",
+     "t0": 7.82,
+     "t1": 7.98
+    },
+    {
+     "w": "novecientos",
+     "t0": 7.98,
+     "t1": 8.305
+    },
+    {
+     "w": "sesenta",
+     "t0": 8.305,
+     "t1": 8.63
+    },
+    {
+     "w": "y",
+     "t0": 8.63,
+     "t1": 8.955
+    },
+    {
+     "w": "tres.",
+     "t0": 8.955,
+     "t1": 9.28
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/L009/voz/s10.wav",
+   "dur": 7.01,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que cambia porque todos damos la vuelta en el mismo dia pero el que esta mas cerca del polo recorre un circulo mas chico"
+   },
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "qué",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "cambia?",
+     "t0": 0.34,
+     "t1": 0.76
+    },
+    {
+     "w": "Porque",
+     "t0": 1.18,
+     "t1": 1.52
+    },
+    {
+     "w": "todos",
+     "t0": 1.52,
+     "t1": 1.82
+    },
+    {
+     "w": "damos",
+     "t0": 1.82,
+     "t1": 2.16
+    },
+    {
+     "w": "la",
+     "t0": 2.16,
+     "t1": 2.32
+    },
+    {
+     "w": "vuelta",
+     "t0": 2.32,
+     "t1": 2.56
+    },
+    {
+     "w": "en",
+     "t0": 2.56,
+     "t1": 2.72
+    },
+    {
+     "w": "el",
+     "t0": 2.72,
+     "t1": 2.84
+    },
+    {
+     "w": "mismo",
+     "t0": 2.84,
+     "t1": 3.1
+    },
+    {
+     "w": "día,",
+     "t0": 3.1,
+     "t1": 3.42
+    },
+    {
+     "w": "pero",
+     "t0": 3.52,
+     "t1": 3.64
+    },
+    {
+     "w": "el",
+     "t0": 3.64,
+     "t1": 3.78
+    },
+    {
+     "w": "que",
+     "t0": 3.78,
+     "t1": 3.9
+    },
+    {
+     "w": "está",
+     "t0": 3.9,
+     "t1": 4.08
+    },
+    {
+     "w": "más",
+     "t0": 4.08,
+     "t1": 4.28
+    },
+    {
+     "w": "cerca",
+     "t0": 4.28,
+     "t1": 4.54
+    },
+    {
+     "w": "del",
+     "t0": 4.54,
+     "t1": 4.74
+    },
+    {
+     "w": "polo",
+     "t0": 4.74,
+     "t1": 5.12
+    },
+    {
+     "w": "recorre",
+     "t0": 5.12,
+     "t1": 5.58
+    },
+    {
+     "w": "un",
+     "t0": 5.58,
+     "t1": 5.74
+    },
+    {
+     "w": "círculo",
+     "t0": 5.74,
+     "t1": 6.12
+    },
+    {
+     "w": "más",
+     "t0": 6.12,
+     "t1": 6.3
+    },
+    {
+     "w": "chico.",
+     "t0": 6.3,
+     "t1": 6.62
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/L009/voz/s11.wav",
+   "dur": 5.66,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te acuerdas del carrusel el que va en el borde se agarra fuerte el que esta en el centro bosteza"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "acuerdas",
+     "t0": 0.14,
+     "t1": 0.5
+    },
+    {
+     "w": "del",
+     "t0": 0.5,
+     "t1": 0.66
+    },
+    {
+     "w": "carrusel?",
+     "t0": 0.66,
+     "t1": 1.12
+    },
+    {
+     "w": "El",
+     "t0": 1.64,
+     "t1": 1.8
+    },
+    {
+     "w": "que",
+     "t0": 1.8,
+     "t1": 1.92
+    },
+    {
+     "w": "va",
+     "t0": 1.92,
+     "t1": 2.04
+    },
+    {
+     "w": "en",
+     "t0": 2.04,
+     "t1": 2.16
+    },
+    {
+     "w": "el",
+     "t0": 2.16,
+     "t1": 2.28
+    },
+    {
+     "w": "borde",
+     "t0": 2.28,
+     "t1": 2.56
+    },
+    {
+     "w": "se",
+     "t0": 2.56,
+     "t1": 2.72
+    },
+    {
+     "w": "agarra",
+     "t0": 2.72,
+     "t1": 3.0
+    },
+    {
+     "w": "fuerte.",
+     "t0": 3.0,
+     "t1": 3.24
+    },
+    {
+     "w": "El",
+     "t0": 3.76,
+     "t1": 3.86
+    },
+    {
+     "w": "que",
+     "t0": 3.86,
+     "t1": 3.98
+    },
+    {
+     "w": "está",
+     "t0": 3.98,
+     "t1": 4.16
+    },
+    {
+     "w": "en",
+     "t0": 4.16,
+     "t1": 4.32
+    },
+    {
+     "w": "el",
+     "t0": 4.32,
+     "t1": 4.44
+    },
+    {
+     "w": "centro,",
+     "t0": 4.44,
+     "t1": 4.74
+    },
+    {
+     "w": "bosteza.",
+     "t0": 4.74,
+     "t1": 5.36
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/L009/voz/s12.wav",
+   "dur": 7.72,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en el polo sur cero ahi solo giras sobre tus pies una vuelta por dia como un pollo a la parrilla muy lento"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "en",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "el",
+     "t0": 0.26,
+     "t1": 0.38
+    },
+    {
+     "w": "Polo",
+     "t0": 0.38,
+     "t1": 0.64
+    },
+    {
+     "w": "Sur?",
+     "t0": 0.64,
+     "t1": 0.82
+    },
+    {
+     "w": "Cero.",
+     "t0": 1.54,
+     "t1": 1.92
+    },
+    {
+     "w": "Ahí",
+     "t0": 2.6,
+     "t1": 2.84
+    },
+    {
+     "w": "solo",
+     "t0": 2.84,
+     "t1": 3.08
+    },
+    {
+     "w": "giras",
+     "t0": 3.08,
+     "t1": 3.52
+    },
+    {
+     "w": "sobre",
+     "t0": 3.52,
+     "t1": 3.7
+    },
+    {
+     "w": "tus",
+     "t0": 3.7,
+     "t1": 3.9
+    },
+    {
+     "w": "pies,",
+     "t0": 3.9,
+     "t1": 4.16
+    },
+    {
+     "w": "una",
+     "t0": 4.56,
+     "t1": 4.7
+    },
+    {
+     "w": "vuelta",
+     "t0": 4.7,
+     "t1": 4.94
+    },
+    {
+     "w": "por",
+     "t0": 4.94,
+     "t1": 5.14
+    },
+    {
+     "w": "día,",
+     "t0": 5.14,
+     "t1": 5.38
+    },
+    {
+     "w": "como",
+     "t0": 5.62,
+     "t1": 5.84
+    },
+    {
+     "w": "un",
+     "t0": 5.84,
+     "t1": 5.98
+    },
+    {
+     "w": "pollo",
+     "t0": 5.98,
+     "t1": 6.26
+    },
+    {
+     "w": "a",
+     "t0": 6.26,
+     "t1": 6.36
+    },
+    {
+     "w": "la",
+     "t0": 6.36,
+     "t1": 6.46
+    },
+    {
+     "w": "parrilla",
+     "t0": 6.46,
+     "t1": 6.88
+    },
+    {
+     "w": "muy",
+     "t0": 6.88,
+     "t1": 7.12
+    },
+    {
+     "w": "lento.",
+     "t0": 7.12,
+     "t1": 7.48
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/L009/voz/s13.wav",
+   "dur": 4.5,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces por que no te despeinas por que el cafe no se vuela de la taza"
+   },
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.54
+    },
+    {
+     "w": "¿por",
+     "t0": 0.78,
+     "t1": 0.88
+    },
+    {
+     "w": "qué",
+     "t0": 0.88,
+     "t1": 1.04
+    },
+    {
+     "w": "no",
+     "t0": 1.04,
+     "t1": 1.18
+    },
+    {
+     "w": "te",
+     "t0": 1.18,
+     "t1": 1.32
+    },
+    {
+     "w": "despeinas?",
+     "t0": 1.32,
+     "t1": 1.86
+    },
+    {
+     "w": "¿Por",
+     "t0": 2.42,
+     "t1": 2.58
+    },
+    {
+     "w": "qué",
+     "t0": 2.58,
+     "t1": 2.76
+    },
+    {
+     "w": "el",
+     "t0": 2.76,
+     "t1": 2.9
+    },
+    {
+     "w": "café",
+     "t0": 2.9,
+     "t1": 3.16
+    },
+    {
+     "w": "no",
+     "t0": 3.16,
+     "t1": 3.38
+    },
+    {
+     "w": "se",
+     "t0": 3.38,
+     "t1": 3.52
+    },
+    {
+     "w": "vuela",
+     "t0": 3.52,
+     "t1": 3.76
+    },
+    {
+     "w": "de",
+     "t0": 3.76,
+     "t1": 3.88
+    },
+    {
+     "w": "la",
+     "t0": 3.88,
+     "t1": 3.98
+    },
+    {
+     "w": "taza?",
+     "t0": 3.98,
+     "t1": 4.26
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "file": "media/L009/voz/s14.wav",
+   "dur": 7.66,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "piensa en un avion en el despegue te aplasta contra el asiento y a velocidad de crucero hasta te sirven jugo"
+   },
+   "palabras": [
+    {
+     "w": "Piensa",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "en",
+     "t0": 0.38,
+     "t1": 0.52
+    },
+    {
+     "w": "un",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "w": "avión.",
+     "t0": 0.64,
+     "t1": 0.98
+    },
+    {
+     "w": "En",
+     "t0": 1.54,
+     "t1": 1.68
+    },
+    {
+     "w": "el",
+     "t0": 1.68,
+     "t1": 1.8
+    },
+    {
+     "w": "despegue",
+     "t0": 1.8,
+     "t1": 2.24
+    },
+    {
+     "w": "te",
+     "t0": 2.24,
+     "t1": 2.4
+    },
+    {
+     "w": "aplasta",
+     "t0": 2.4,
+     "t1": 2.82
+    },
+    {
+     "w": "contra",
+     "t0": 2.82,
+     "t1": 3.1
+    },
+    {
+     "w": "el",
+     "t0": 3.1,
+     "t1": 3.26
+    },
+    {
+     "w": "asiento.",
+     "t0": 3.26,
+     "t1": 3.66
+    },
+    {
+     "w": "¿Y",
+     "t0": 4.2,
+     "t1": 4.48
+    },
+    {
+     "w": "a",
+     "t0": 4.48,
+     "t1": 4.56
+    },
+    {
+     "w": "velocidad",
+     "t0": 4.56,
+     "t1": 4.94
+    },
+    {
+     "w": "de",
+     "t0": 4.94,
+     "t1": 5.18
+    },
+    {
+     "w": "crucero?",
+     "t0": 5.18,
+     "t1": 6.12
+    },
+    {
+     "w": "Hasta",
+     "t0": 6.12,
+     "t1": 6.4
+    },
+    {
+     "w": "te",
+     "t0": 6.4,
+     "t1": 6.62
+    },
+    {
+     "w": "sirven",
+     "t0": 6.62,
+     "t1": 6.98
+    },
+    {
+     "w": "jugo.",
+     "t0": 6.98,
+     "t1": 7.42
+    }
+   ]
+  },
+  {
+   "name": "s15",
+   "file": "media/L009/voz/s15.wav",
+   "dur": 7.46,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu cuerpo no siente la velocidad siente los cambios y la tierra gira parejo con el aire el mar y tu cafe a bordo"
+   },
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "cuerpo",
+     "t0": 0.14,
+     "t1": 0.44
+    },
+    {
+     "w": "no",
+     "t0": 0.44,
+     "t1": 0.66
+    },
+    {
+     "w": "siente",
+     "t0": 0.66,
+     "t1": 1.02
+    },
+    {
+     "w": "la",
+     "t0": 1.02,
+     "t1": 1.16
+    },
+    {
+     "w": "velocidad:",
+     "t0": 1.16,
+     "t1": 1.58
+    },
+    {
+     "w": "siente",
+     "t0": 2.1,
+     "t1": 2.6
+    },
+    {
+     "w": "los",
+     "t0": 2.6,
+     "t1": 2.78
+    },
+    {
+     "w": "cambios.",
+     "t0": 2.78,
+     "t1": 3.3
+    },
+    {
+     "w": "Y",
+     "t0": 3.64,
+     "t1": 3.92
+    },
+    {
+     "w": "la",
+     "t0": 3.92,
+     "t1": 4.04
+    },
+    {
+     "w": "Tierra",
+     "t0": 4.04,
+     "t1": 4.26
+    },
+    {
+     "w": "gira",
+     "t0": 4.26,
+     "t1": 4.62
+    },
+    {
+     "w": "parejo,",
+     "t0": 4.62,
+     "t1": 5.02
+    },
+    {
+     "w": "con",
+     "t0": 5.02,
+     "t1": 5.24
+    },
+    {
+     "w": "el",
+     "t0": 5.24,
+     "t1": 5.38
+    },
+    {
+     "w": "aire,",
+     "t0": 5.38,
+     "t1": 5.6
+    },
+    {
+     "w": "el",
+     "t0": 6.08,
+     "t1": 6.18
+    },
+    {
+     "w": "mar",
+     "t0": 6.18,
+     "t1": 6.36
+    },
+    {
+     "w": "y",
+     "t0": 6.36,
+     "t1": 6.52
+    },
+    {
+     "w": "tu",
+     "t0": 6.52,
+     "t1": 6.62
+    },
+    {
+     "w": "café",
+     "t0": 6.62,
+     "t1": 6.82
+    },
+    {
+     "w": "a",
+     "t0": 6.82,
+     "t1": 7.0
+    },
+    {
+     "w": "bordo.",
+     "t0": 7.0,
+     "t1": 7.22
+    }
+   ]
+  },
+  {
+   "name": "s16",
+   "file": "media/L009/voz/s16.wav",
+   "dur": 7.67,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.913,
+    "tomas": 1,
+    "oido": "y espera que eso es solo el giro ademas la tierra viaja alrededor del sol a unos ciento siete cero km por hora"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "espera,",
+     "t0": 0.16,
+     "t1": 0.36
+    },
+    {
+     "w": "que",
+     "t0": 0.36,
+     "t1": 0.72
+    },
+    {
+     "w": "eso",
+     "t0": 0.72,
+     "t1": 1.0
+    },
+    {
+     "w": "es",
+     "t0": 1.0,
+     "t1": 1.16
+    },
+    {
+     "w": "solo",
+     "t0": 1.16,
+     "t1": 1.36
+    },
+    {
+     "w": "el",
+     "t0": 1.36,
+     "t1": 1.5
+    },
+    {
+     "w": "giro.",
+     "t0": 1.5,
+     "t1": 1.84
+    },
+    {
+     "w": "Además,",
+     "t0": 2.26,
+     "t1": 2.6
+    },
+    {
+     "w": "la",
+     "t0": 3.08,
+     "t1": 3.16
+    },
+    {
+     "w": "Tierra",
+     "t0": 3.16,
+     "t1": 3.44
+    },
+    {
+     "w": "viaja",
+     "t0": 3.44,
+     "t1": 3.78
+    },
+    {
+     "w": "alrededor",
+     "t0": 3.78,
+     "t1": 4.08
+    },
+    {
+     "w": "del",
+     "t0": 4.08,
+     "t1": 4.54
+    },
+    {
+     "w": "Sol",
+     "t0": 4.54,
+     "t1": 4.8
+    },
+    {
+     "w": "a",
+     "t0": 4.8,
+     "t1": 5.22
+    },
+    {
+     "w": "unos",
+     "t0": 5.22,
+     "t1": 5.38
+    },
+    {
+     "w": "ciento",
+     "t0": 5.38,
+     "t1": 5.73
+    },
+    {
+     "w": "siete",
+     "t0": 5.73,
+     "t1": 6.08
+    },
+    {
+     "w": "mil",
+     "t0": 6.08,
+     "t1": 6.33
+    },
+    {
+     "w": "kilómetros",
+     "t0": 6.33,
+     "t1": 6.58
+    },
+    {
+     "w": "por",
+     "t0": 6.58,
+     "t1": 7.14
+    },
+    {
+     "w": "hora.",
+     "t0": 7.14,
+     "t1": 7.3
+    }
+   ]
+  },
+  {
+   "name": "s17",
+   "file": "media/L009/voz/s17.wav",
+   "dur": 7.16,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.95,
+    "tomas": 1,
+    "oido": "y todo el sistema solar da vueltas por la galaxia a unos ochocientos veintiocho cero y tu buscando las llaves"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "todo",
+     "t0": 0.12,
+     "t1": 0.28
+    },
+    {
+     "w": "el",
+     "t0": 0.28,
+     "t1": 0.48
+    },
+    {
+     "w": "Sistema",
+     "t0": 0.48,
+     "t1": 0.8
+    },
+    {
+     "w": "Solar",
+     "t0": 0.8,
+     "t1": 1.08
+    },
+    {
+     "w": "da",
+     "t0": 1.08,
+     "t1": 1.3
+    },
+    {
+     "w": "vueltas",
+     "t0": 1.3,
+     "t1": 1.68
+    },
+    {
+     "w": "por",
+     "t0": 1.68,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 2.08
+    },
+    {
+     "w": "galaxia",
+     "t0": 2.08,
+     "t1": 2.7
+    },
+    {
+     "w": "a",
+     "t0": 2.7,
+     "t1": 2.82
+    },
+    {
+     "w": "unos",
+     "t0": 2.82,
+     "t1": 2.96
+    },
+    {
+     "w": "ochocientos",
+     "t0": 2.96,
+     "t1": 3.67
+    },
+    {
+     "w": "veintiocho",
+     "t0": 3.67,
+     "t1": 4.38
+    },
+    {
+     "w": "mil.",
+     "t0": 4.38,
+     "t1": 5.68
+    },
+    {
+     "w": "¡Y",
+     "t0": 5.68,
+     "t1": 5.84
+    },
+    {
+     "w": "tú",
+     "t0": 5.84,
+     "t1": 6.0
+    },
+    {
+     "w": "buscando",
+     "t0": 6.0,
+     "t1": 6.32
+    },
+    {
+     "w": "las",
+     "t0": 6.32,
+     "t1": 6.6
+    },
+    {
+     "w": "llaves!",
+     "t0": 6.6,
+     "t1": 6.88
+    }
+   ]
+  },
+  {
+   "name": "s18",
+   "file": "media/L009/voz/s18.wav",
+   "dur": 9.99,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil ochocientos cincuenta y uno un frances llamado foucault encontro la forma de mostrarlo como colgo una bola del techo"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "mil",
+     "t0": 0.18,
+     "t1": 0.508
+    },
+    {
+     "w": "ochocientos",
+     "t0": 0.508,
+     "t1": 0.836
+    },
+    {
+     "w": "cincuenta",
+     "t0": 0.836,
+     "t1": 1.164
+    },
+    {
+     "w": "y",
+     "t0": 1.164,
+     "t1": 1.492
+    },
+    {
+     "w": "uno,",
+     "t0": 1.492,
+     "t1": 1.82
+    },
+    {
+     "w": "un",
+     "t0": 2.4,
+     "t1": 2.6
+    },
+    {
+     "w": "francés",
+     "t0": 2.6,
+     "t1": 3.14
+    },
+    {
+     "w": "llamado",
+     "t0": 3.14,
+     "t1": 3.36
+    },
+    {
+     "w": "Foucault",
+     "t0": 3.36,
+     "t1": 4.1
+    },
+    {
+     "w": "encontró",
+     "t0": 4.1,
+     "t1": 5.1
+    },
+    {
+     "w": "la",
+     "t0": 5.1,
+     "t1": 5.24
+    },
+    {
+     "w": "forma",
+     "t0": 5.24,
+     "t1": 5.48
+    },
+    {
+     "w": "de",
+     "t0": 5.48,
+     "t1": 5.68
+    },
+    {
+     "w": "mostrarlo.",
+     "t0": 5.68,
+     "t1": 6.3
+    },
+    {
+     "w": "¿Cómo?",
+     "t0": 7.14,
+     "t1": 7.42
+    },
+    {
+     "w": "Colgó",
+     "t0": 8.18,
+     "t1": 8.6
+    },
+    {
+     "w": "una",
+     "t0": 8.6,
+     "t1": 8.84
+    },
+    {
+     "w": "bola",
+     "t0": 8.84,
+     "t1": 9.08
+    },
+    {
+     "w": "del",
+     "t0": 9.08,
+     "t1": 9.3
+    },
+    {
+     "w": "techo.",
+     "t0": 9.3,
+     "t1": 9.72
+    }
+   ]
+  },
+  {
+   "name": "s19",
+   "file": "media/L009/voz/s19.wav",
+   "dur": 7.32,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "bueno una bola de veintiocho kilos con un cable de sesenta y siete metros en la cupula del panteon"
+   },
+   "palabras": [
+    {
+     "w": "Bueno,",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "una",
+     "t0": 0.8,
+     "t1": 1.0
+    },
+    {
+     "w": "bola…",
+     "t0": 1.0,
+     "t1": 1.24
+    },
+    {
+     "w": "de",
+     "t0": 1.24,
+     "t1": 2.04
+    },
+    {
+     "w": "veintiocho",
+     "t0": 2.04,
+     "t1": 2.5
+    },
+    {
+     "w": "kilos,",
+     "t0": 2.5,
+     "t1": 2.88
+    },
+    {
+     "w": "con",
+     "t0": 2.88,
+     "t1": 3.52
+    },
+    {
+     "w": "un",
+     "t0": 3.52,
+     "t1": 3.66
+    },
+    {
+     "w": "cable",
+     "t0": 3.66,
+     "t1": 3.98
+    },
+    {
+     "w": "de",
+     "t0": 3.98,
+     "t1": 4.24
+    },
+    {
+     "w": "sesenta",
+     "t0": 4.24,
+     "t1": 4.433
+    },
+    {
+     "w": "y",
+     "t0": 4.433,
+     "t1": 4.627
+    },
+    {
+     "w": "siete",
+     "t0": 4.627,
+     "t1": 4.82
+    },
+    {
+     "w": "metros,",
+     "t0": 4.82,
+     "t1": 5.42
+    },
+    {
+     "w": "en",
+     "t0": 5.42,
+     "t1": 5.92
+    },
+    {
+     "w": "la",
+     "t0": 5.92,
+     "t1": 6.06
+    },
+    {
+     "w": "cúpula",
+     "t0": 6.06,
+     "t1": 6.46
+    },
+    {
+     "w": "del",
+     "t0": 6.46,
+     "t1": 6.62
+    },
+    {
+     "w": "Panteón.",
+     "t0": 6.62,
+     "t1": 7.08
+    }
+   ]
+  },
+  {
+   "name": "s20",
+   "file": "media/L009/voz/s20.wav",
+   "dur": 9.57,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el pendulo iba y venia y su dibujo giraba unos once grados por hora pero el pendulo no doblaba giraba el piso con la gente encima"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "péndulo",
+     "t0": 0.16,
+     "t1": 0.52
+    },
+    {
+     "w": "iba",
+     "t0": 0.52,
+     "t1": 0.74
+    },
+    {
+     "w": "y",
+     "t0": 0.74,
+     "t1": 0.9
+    },
+    {
+     "w": "venía,",
+     "t0": 0.9,
+     "t1": 1.26
+    },
+    {
+     "w": "y",
+     "t0": 1.64,
+     "t1": 1.82
+    },
+    {
+     "w": "su",
+     "t0": 1.82,
+     "t1": 1.94
+    },
+    {
+     "w": "dibujo",
+     "t0": 1.94,
+     "t1": 2.38
+    },
+    {
+     "w": "giraba",
+     "t0": 2.38,
+     "t1": 2.7
+    },
+    {
+     "w": "unos",
+     "t0": 2.7,
+     "t1": 2.9
+    },
+    {
+     "w": "once",
+     "t0": 2.9,
+     "t1": 3.18
+    },
+    {
+     "w": "grados",
+     "t0": 3.18,
+     "t1": 3.68
+    },
+    {
+     "w": "por",
+     "t0": 3.68,
+     "t1": 3.84
+    },
+    {
+     "w": "hora.",
+     "t0": 3.84,
+     "t1": 4.08
+    },
+    {
+     "w": "Pero",
+     "t0": 4.64,
+     "t1": 4.84
+    },
+    {
+     "w": "el",
+     "t0": 4.84,
+     "t1": 5.02
+    },
+    {
+     "w": "péndulo",
+     "t0": 5.02,
+     "t1": 5.46
+    },
+    {
+     "w": "no",
+     "t0": 5.46,
+     "t1": 5.72
+    },
+    {
+     "w": "doblaba:",
+     "t0": 5.72,
+     "t1": 6.14
+    },
+    {
+     "w": "giraba",
+     "t0": 6.62,
+     "t1": 7.0
+    },
+    {
+     "w": "el",
+     "t0": 7.0,
+     "t1": 7.12
+    },
+    {
+     "w": "piso.",
+     "t0": 7.12,
+     "t1": 7.5
+    },
+    {
+     "w": "¡Con",
+     "t0": 8.08,
+     "t1": 8.4
+    },
+    {
+     "w": "la",
+     "t0": 8.4,
+     "t1": 8.56
+    },
+    {
+     "w": "gente",
+     "t0": 8.56,
+     "t1": 8.82
+    },
+    {
+     "w": "encima!",
+     "t0": 8.82,
+     "t1": 9.26
+    }
+   ]
+  },
+  {
+   "name": "s21",
+   "file": "media/L009/voz/s21.wav",
+   "dur": 7.82,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "piensalo para ver girar al planeta no hizo falta subir al espacio alcanzo con mirar el piso eso y mucha paciencia"
+   },
+   "palabras": [
+    {
+     "w": "Piénsalo:",
+     "t0": 0,
+     "t1": 0.54
+    },
+    {
+     "w": "para",
+     "t0": 0.92,
+     "t1": 1.18
+    },
+    {
+     "w": "ver",
+     "t0": 1.18,
+     "t1": 1.34
+    },
+    {
+     "w": "girar",
+     "t0": 1.34,
+     "t1": 1.7
+    },
+    {
+     "w": "al",
+     "t0": 1.7,
+     "t1": 1.8
+    },
+    {
+     "w": "planeta",
+     "t0": 1.8,
+     "t1": 2.2
+    },
+    {
+     "w": "no",
+     "t0": 2.2,
+     "t1": 2.44
+    },
+    {
+     "w": "hizo",
+     "t0": 2.44,
+     "t1": 2.62
+    },
+    {
+     "w": "falta",
+     "t0": 2.62,
+     "t1": 2.9
+    },
+    {
+     "w": "subir",
+     "t0": 2.9,
+     "t1": 3.18
+    },
+    {
+     "w": "al",
+     "t0": 3.18,
+     "t1": 3.4
+    },
+    {
+     "w": "espacio.",
+     "t0": 3.4,
+     "t1": 3.84
+    },
+    {
+     "w": "¡Alcanzó",
+     "t0": 4.18,
+     "t1": 4.76
+    },
+    {
+     "w": "con",
+     "t0": 4.76,
+     "t1": 4.9
+    },
+    {
+     "w": "mirar",
+     "t0": 4.9,
+     "t1": 5.18
+    },
+    {
+     "w": "el",
+     "t0": 5.18,
+     "t1": 5.28
+    },
+    {
+     "w": "piso!",
+     "t0": 5.28,
+     "t1": 5.6
+    },
+    {
+     "w": "Eso,",
+     "t0": 6.02,
+     "t1": 6.32
+    },
+    {
+     "w": "y",
+     "t0": 6.84,
+     "t1": 6.88
+    },
+    {
+     "w": "mucha",
+     "t0": 6.88,
+     "t1": 7.1
+    },
+    {
+     "w": "paciencia.",
+     "t0": 7.1,
+     "t1": 7.58
+    }
+   ]
+  },
+  {
+   "name": "s22",
+   "file": "media/L009/voz/s22.wav",
+   "dur": 7.08,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "perfecto vas a bordo de algo rapidisimo ahora viene la parte divertida quien quiere tocar el freno"
+   },
+   "palabras": [
+    {
+     "w": "¡Perfecto!",
+     "t0": 0,
+     "t1": 0.86
+    },
+    {
+     "w": "Vas",
+     "t0": 1.18,
+     "t1": 1.4
+    },
+    {
+     "w": "a",
+     "t0": 1.4,
+     "t1": 1.6
+    },
+    {
+     "w": "bordo",
+     "t0": 1.6,
+     "t1": 1.82
+    },
+    {
+     "w": "de",
+     "t0": 1.82,
+     "t1": 1.98
+    },
+    {
+     "w": "algo",
+     "t0": 1.98,
+     "t1": 2.14
+    },
+    {
+     "w": "rapidísimo.",
+     "t0": 2.14,
+     "t1": 2.82
+    },
+    {
+     "w": "Ahora",
+     "t0": 3.2,
+     "t1": 3.48
+    },
+    {
+     "w": "viene",
+     "t0": 3.48,
+     "t1": 3.76
+    },
+    {
+     "w": "la",
+     "t0": 3.76,
+     "t1": 3.92
+    },
+    {
+     "w": "parte",
+     "t0": 3.92,
+     "t1": 4.18
+    },
+    {
+     "w": "divertida.",
+     "t0": 4.18,
+     "t1": 4.88
+    },
+    {
+     "w": "¿Quién",
+     "t0": 5.52,
+     "t1": 5.7
+    },
+    {
+     "w": "quiere",
+     "t0": 5.7,
+     "t1": 5.9
+    },
+    {
+     "w": "tocar",
+     "t0": 5.9,
+     "t1": 6.22
+    },
+    {
+     "w": "el",
+     "t0": 6.22,
+     "t1": 6.44
+    },
+    {
+     "w": "freno?",
+     "t0": 6.44,
+     "t1": 6.84
+    }
+   ]
+  },
+  {
+   "name": "s23",
+   "file": "media/L009/voz/s23.wav",
+   "dur": 2.67,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo dos un segundo muy largo"
+   },
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "dos.",
+     "t0": 0.5,
+     "t1": 0.78
+    },
+    {
+     "w": "Un",
+     "t0": 1.16,
+     "t1": 1.32
+    },
+    {
+     "w": "segundo",
+     "t0": 1.32,
+     "t1": 1.78
+    },
+    {
+     "w": "muy",
+     "t0": 1.78,
+     "t1": 2.08
+    },
+    {
+     "w": "largo.",
+     "t0": 2.08,
+     "t1": 2.36
+    }
+   ]
+  },
+  {
+   "name": "s24",
+   "file": "media/L009/voz/s24.wav",
+   "dur": 8.4,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.957,
+    "tomas": 1,
+    "oido": "te parece poco un segundo en ese rato la luz podria darles siete vueltas al planeta un segundo alcanza para arruinar muchas cosas"
+   },
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "parece",
+     "t0": 0.16,
+     "t1": 0.46
+    },
+    {
+     "w": "poco",
+     "t0": 0.46,
+     "t1": 0.68
+    },
+    {
+     "w": "un",
+     "t0": 0.68,
+     "t1": 0.9
+    },
+    {
+     "w": "segundo?",
+     "t0": 0.9,
+     "t1": 1.22
+    },
+    {
+     "w": "En",
+     "t0": 1.9,
+     "t1": 2.08
+    },
+    {
+     "w": "ese",
+     "t0": 2.08,
+     "t1": 2.26
+    },
+    {
+     "w": "rato,",
+     "t0": 2.26,
+     "t1": 2.64
+    },
+    {
+     "w": "la",
+     "t0": 2.64,
+     "t1": 2.78
+    },
+    {
+     "w": "luz",
+     "t0": 2.78,
+     "t1": 2.94
+    },
+    {
+     "w": "podría",
+     "t0": 2.94,
+     "t1": 3.34
+    },
+    {
+     "w": "darle",
+     "t0": 3.34,
+     "t1": 3.76
+    },
+    {
+     "w": "siete",
+     "t0": 3.76,
+     "t1": 4.04
+    },
+    {
+     "w": "vueltas",
+     "t0": 4.04,
+     "t1": 4.6
+    },
+    {
+     "w": "al",
+     "t0": 4.6,
+     "t1": 4.74
+    },
+    {
+     "w": "planeta.",
+     "t0": 4.74,
+     "t1": 5.14
+    },
+    {
+     "w": "Un",
+     "t0": 5.7,
+     "t1": 5.92
+    },
+    {
+     "w": "segundo",
+     "t0": 5.92,
+     "t1": 6.22
+    },
+    {
+     "w": "alcanza",
+     "t0": 6.22,
+     "t1": 6.7
+    },
+    {
+     "w": "para",
+     "t0": 6.7,
+     "t1": 6.92
+    },
+    {
+     "w": "arruinar",
+     "t0": 6.92,
+     "t1": 7.36
+    },
+    {
+     "w": "muchas",
+     "t0": 7.36,
+     "t1": 7.68
+    },
+    {
+     "w": "cosas.",
+     "t0": 7.68,
+     "t1": 8.04
+    }
+   ]
+  },
+  {
+   "name": "s25",
+   "file": "media/L009/voz/s25.wav",
+   "dur": 7.15,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "alguna vez el chofer del autobus clavo los frenos y terminaste abrazando a un desconocido es eso pero sin autobus"
+   },
+   "palabras": [
+    {
+     "w": "¿Alguna",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "vez",
+     "t0": 0.38,
+     "t1": 0.58
+    },
+    {
+     "w": "el",
+     "t0": 0.58,
+     "t1": 0.74
+    },
+    {
+     "w": "chofer",
+     "t0": 0.74,
+     "t1": 1.18
+    },
+    {
+     "w": "del",
+     "t0": 1.18,
+     "t1": 1.38
+    },
+    {
+     "w": "autobús",
+     "t0": 1.38,
+     "t1": 1.92
+    },
+    {
+     "w": "clavó",
+     "t0": 1.92,
+     "t1": 2.26
+    },
+    {
+     "w": "los",
+     "t0": 2.26,
+     "t1": 2.38
+    },
+    {
+     "w": "frenos",
+     "t0": 2.38,
+     "t1": 2.82
+    },
+    {
+     "w": "y",
+     "t0": 2.82,
+     "t1": 2.9
+    },
+    {
+     "w": "terminaste",
+     "t0": 2.9,
+     "t1": 3.4
+    },
+    {
+     "w": "abrazando",
+     "t0": 3.4,
+     "t1": 3.96
+    },
+    {
+     "w": "a",
+     "t0": 3.96,
+     "t1": 4.06
+    },
+    {
+     "w": "un",
+     "t0": 4.06,
+     "t1": 4.18
+    },
+    {
+     "w": "desconocido?",
+     "t0": 4.18,
+     "t1": 4.88
+    },
+    {
+     "w": "Es",
+     "t0": 5.18,
+     "t1": 5.46
+    },
+    {
+     "w": "eso,",
+     "t0": 5.46,
+     "t1": 5.76
+    },
+    {
+     "w": "¡pero",
+     "t0": 5.88,
+     "t1": 6.02
+    },
+    {
+     "w": "sin",
+     "t0": 6.02,
+     "t1": 6.22
+    },
+    {
+     "w": "autobús!",
+     "t0": 6.22,
+     "t1": 6.84
+    }
+   ]
+  },
+  {
+   "name": "s26",
+   "file": "media/L009/voz/s26.wav",
+   "dur": 8.36,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "quieres probarlo en casa pon una tarjeta sobre un vaso y una moneda sobre la tarjeta ahora golpe seco a la tarjeta"
+   },
+   "palabras": [
+    {
+     "w": "¿Quieres",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "probarlo",
+     "t0": 0.36,
+     "t1": 0.8
+    },
+    {
+     "w": "en",
+     "t0": 0.8,
+     "t1": 0.92
+    },
+    {
+     "w": "casa?",
+     "t0": 0.92,
+     "t1": 1.14
+    },
+    {
+     "w": "Pon",
+     "t0": 1.9,
+     "t1": 2.08
+    },
+    {
+     "w": "una",
+     "t0": 2.08,
+     "t1": 2.36
+    },
+    {
+     "w": "tarjeta",
+     "t0": 2.36,
+     "t1": 2.86
+    },
+    {
+     "w": "sobre",
+     "t0": 2.86,
+     "t1": 3.06
+    },
+    {
+     "w": "un",
+     "t0": 3.06,
+     "t1": 3.24
+    },
+    {
+     "w": "vaso",
+     "t0": 3.24,
+     "t1": 3.64
+    },
+    {
+     "w": "y",
+     "t0": 3.64,
+     "t1": 3.76
+    },
+    {
+     "w": "una",
+     "t0": 3.76,
+     "t1": 3.9
+    },
+    {
+     "w": "moneda",
+     "t0": 3.9,
+     "t1": 4.28
+    },
+    {
+     "w": "sobre",
+     "t0": 4.28,
+     "t1": 4.56
+    },
+    {
+     "w": "la",
+     "t0": 4.56,
+     "t1": 4.74
+    },
+    {
+     "w": "tarjeta.",
+     "t0": 4.74,
+     "t1": 5.62
+    },
+    {
+     "w": "Ahora,",
+     "t0": 5.8,
+     "t1": 6.12
+    },
+    {
+     "w": "¡golpe",
+     "t0": 6.64,
+     "t1": 6.82
+    },
+    {
+     "w": "seco",
+     "t0": 6.82,
+     "t1": 7.42
+    },
+    {
+     "w": "a",
+     "t0": 7.42,
+     "t1": 7.48
+    },
+    {
+     "w": "la",
+     "t0": 7.48,
+     "t1": 7.56
+    },
+    {
+     "w": "tarjeta!",
+     "t0": 7.56,
+     "t1": 8.12
+    }
+   ]
+  },
+  {
+   "name": "s27",
+   "file": "media/L009/voz/s27.wav",
+   "dur": 11.36,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la tarjeta sale volando y la moneda cae al vaso quien la empujo nadie quiso quedarse como estaba eso se llama inercia y hoy la moneda eres tu"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "tarjeta",
+     "t0": 0.16,
+     "t1": 0.6
+    },
+    {
+     "w": "sale",
+     "t0": 0.6,
+     "t1": 0.76
+    },
+    {
+     "w": "volando",
+     "t0": 0.76,
+     "t1": 1.18
+    },
+    {
+     "w": "y",
+     "t0": 1.18,
+     "t1": 1.3
+    },
+    {
+     "w": "la",
+     "t0": 1.3,
+     "t1": 1.44
+    },
+    {
+     "w": "moneda",
+     "t0": 1.44,
+     "t1": 1.76
+    },
+    {
+     "w": "cae",
+     "t0": 1.76,
+     "t1": 2.24
+    },
+    {
+     "w": "al",
+     "t0": 2.24,
+     "t1": 2.36
+    },
+    {
+     "w": "vaso.",
+     "t0": 2.36,
+     "t1": 2.78
+    },
+    {
+     "w": "¿Quién",
+     "t0": 3.26,
+     "t1": 3.56
+    },
+    {
+     "w": "la",
+     "t0": 3.56,
+     "t1": 3.64
+    },
+    {
+     "w": "empujó?",
+     "t0": 3.64,
+     "t1": 4.04
+    },
+    {
+     "w": "Nadie:",
+     "t0": 4.74,
+     "t1": 5.38
+    },
+    {
+     "w": "quiso",
+     "t0": 5.96,
+     "t1": 6.28
+    },
+    {
+     "w": "quedarse",
+     "t0": 6.28,
+     "t1": 6.66
+    },
+    {
+     "w": "como",
+     "t0": 6.66,
+     "t1": 6.88
+    },
+    {
+     "w": "estaba.",
+     "t0": 6.88,
+     "t1": 7.12
+    },
+    {
+     "w": "Eso",
+     "t0": 7.9,
+     "t1": 8.18
+    },
+    {
+     "w": "se",
+     "t0": 8.18,
+     "t1": 8.4
+    },
+    {
+     "w": "llama",
+     "t0": 8.4,
+     "t1": 8.72
+    },
+    {
+     "w": "inercia,",
+     "t0": 8.72,
+     "t1": 9.26
+    },
+    {
+     "w": "y",
+     "t0": 9.86,
+     "t1": 9.94
+    },
+    {
+     "w": "hoy",
+     "t0": 9.94,
+     "t1": 10.06
+    },
+    {
+     "w": "la",
+     "t0": 10.06,
+     "t1": 10.24
+    },
+    {
+     "w": "moneda",
+     "t0": 10.24,
+     "t1": 10.6
+    },
+    {
+     "w": "eres",
+     "t0": 10.6,
+     "t1": 10.84
+    },
+    {
+     "w": "tú.",
+     "t0": 10.84,
+     "t1": 11.12
+    }
+   ]
+  },
+  {
+   "name": "s28",
+   "file": "media/L009/voz/s28.wav",
+   "dur": 7.94,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el suelo se detiene tu no tampoco el aire ni el mar ni la taza todo lo que no esta atado a la roca sigue de largo"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "suelo",
+     "t0": 0.16,
+     "t1": 0.44
+    },
+    {
+     "w": "se",
+     "t0": 0.44,
+     "t1": 0.62
+    },
+    {
+     "w": "detiene.",
+     "t0": 0.62,
+     "t1": 1.08
+    },
+    {
+     "w": "¡Tú",
+     "t0": 1.54,
+     "t1": 1.74
+    },
+    {
+     "w": "no!",
+     "t0": 1.74,
+     "t1": 1.9
+    },
+    {
+     "w": "Tampoco",
+     "t0": 2.52,
+     "t1": 2.88
+    },
+    {
+     "w": "el",
+     "t0": 2.88,
+     "t1": 3.02
+    },
+    {
+     "w": "aire,",
+     "t0": 3.02,
+     "t1": 3.24
+    },
+    {
+     "w": "ni",
+     "t0": 3.4,
+     "t1": 3.48
+    },
+    {
+     "w": "el",
+     "t0": 3.48,
+     "t1": 3.6
+    },
+    {
+     "w": "mar,",
+     "t0": 3.6,
+     "t1": 3.78
+    },
+    {
+     "w": "ni",
+     "t0": 3.96,
+     "t1": 4.04
+    },
+    {
+     "w": "la",
+     "t0": 4.04,
+     "t1": 4.18
+    },
+    {
+     "w": "taza.",
+     "t0": 4.18,
+     "t1": 4.48
+    },
+    {
+     "w": "Todo",
+     "t0": 5.04,
+     "t1": 5.28
+    },
+    {
+     "w": "lo",
+     "t0": 5.28,
+     "t1": 5.46
+    },
+    {
+     "w": "que",
+     "t0": 5.46,
+     "t1": 5.58
+    },
+    {
+     "w": "no",
+     "t0": 5.58,
+     "t1": 5.7
+    },
+    {
+     "w": "está",
+     "t0": 5.7,
+     "t1": 5.88
+    },
+    {
+     "w": "atado",
+     "t0": 5.88,
+     "t1": 6.32
+    },
+    {
+     "w": "a",
+     "t0": 6.32,
+     "t1": 6.4
+    },
+    {
+     "w": "la",
+     "t0": 6.4,
+     "t1": 6.48
+    },
+    {
+     "w": "roca",
+     "t0": 6.48,
+     "t1": 6.82
+    },
+    {
+     "w": "sigue",
+     "t0": 6.82,
+     "t1": 7.14
+    },
+    {
+     "w": "de",
+     "t0": 7.14,
+     "t1": 7.3
+    },
+    {
+     "w": "largo.",
+     "t0": 7.3,
+     "t1": 7.54
+    }
+   ]
+  },
+  {
+   "name": "s29",
+   "file": "media/L009/voz/s29.wav",
+   "dur": 9.8,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "vamos cuadro por cuadro primera decima de segundo en el ecuador ya te moviste cuarenta y seis metros todavia no terminaste de decir uy"
+   },
+   "palabras": [
+    {
+     "w": "Vamos",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "cuadro",
+     "t0": 0.32,
+     "t1": 0.78
+    },
+    {
+     "w": "por",
+     "t0": 0.78,
+     "t1": 0.92
+    },
+    {
+     "w": "cuadro.",
+     "t0": 0.92,
+     "t1": 1.38
+    },
+    {
+     "w": "Primera",
+     "t0": 1.74,
+     "t1": 2.18
+    },
+    {
+     "w": "décima",
+     "t0": 2.18,
+     "t1": 2.6
+    },
+    {
+     "w": "de",
+     "t0": 2.6,
+     "t1": 2.7
+    },
+    {
+     "w": "segundo:",
+     "t0": 2.7,
+     "t1": 3.04
+    },
+    {
+     "w": "en",
+     "t0": 3.64,
+     "t1": 3.8
+    },
+    {
+     "w": "el",
+     "t0": 3.8,
+     "t1": 3.92
+    },
+    {
+     "w": "ecuador",
+     "t0": 3.92,
+     "t1": 4.36
+    },
+    {
+     "w": "ya",
+     "t0": 4.36,
+     "t1": 4.86
+    },
+    {
+     "w": "te",
+     "t0": 4.86,
+     "t1": 5.0
+    },
+    {
+     "w": "moviste",
+     "t0": 5.0,
+     "t1": 5.38
+    },
+    {
+     "w": "cuarenta",
+     "t0": 5.38,
+     "t1": 5.62
+    },
+    {
+     "w": "y",
+     "t0": 5.62,
+     "t1": 5.86
+    },
+    {
+     "w": "seis",
+     "t0": 5.86,
+     "t1": 6.1
+    },
+    {
+     "w": "metros.",
+     "t0": 6.1,
+     "t1": 6.46
+    },
+    {
+     "w": "Todavía",
+     "t0": 7.04,
+     "t1": 7.52
+    },
+    {
+     "w": "no",
+     "t0": 7.52,
+     "t1": 7.72
+    },
+    {
+     "w": "terminaste",
+     "t0": 7.72,
+     "t1": 8.26
+    },
+    {
+     "w": "de",
+     "t0": 8.26,
+     "t1": 8.46
+    },
+    {
+     "w": "decir",
+     "t0": 8.46,
+     "t1": 8.8
+    },
+    {
+     "w": "\"uy\".",
+     "t0": 8.8,
+     "t1": 9.56
+    }
+   ]
+  },
+  {
+   "name": "s30",
+   "file": "media/L009/voz/s30.wav",
+   "dur": 9.33,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y mientras te vas de costado tambien caes como cualquiera que tropieza cuanto casi cinco metros en un segundo si el piso siguiera ahi abajo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "mientras",
+     "t0": 0.14,
+     "t1": 0.42
+    },
+    {
+     "w": "te",
+     "t0": 0.42,
+     "t1": 0.64
+    },
+    {
+     "w": "vas",
+     "t0": 0.64,
+     "t1": 0.76
+    },
+    {
+     "w": "de",
+     "t0": 0.76,
+     "t1": 0.92
+    },
+    {
+     "w": "costado,",
+     "t0": 0.92,
+     "t1": 1.34
+    },
+    {
+     "w": "también",
+     "t0": 1.34,
+     "t1": 1.66
+    },
+    {
+     "w": "caes,",
+     "t0": 1.66,
+     "t1": 2.14
+    },
+    {
+     "w": "como",
+     "t0": 2.14,
+     "t1": 2.38
+    },
+    {
+     "w": "cualquiera",
+     "t0": 2.38,
+     "t1": 3.02
+    },
+    {
+     "w": "que",
+     "t0": 3.02,
+     "t1": 3.16
+    },
+    {
+     "w": "tropieza.",
+     "t0": 3.16,
+     "t1": 3.62
+    },
+    {
+     "w": "¿Cuánto?",
+     "t0": 4.38,
+     "t1": 4.72
+    },
+    {
+     "w": "Casi",
+     "t0": 5.42,
+     "t1": 5.74
+    },
+    {
+     "w": "cinco",
+     "t0": 5.74,
+     "t1": 6.08
+    },
+    {
+     "w": "metros",
+     "t0": 6.08,
+     "t1": 6.42
+    },
+    {
+     "w": "en",
+     "t0": 6.42,
+     "t1": 6.68
+    },
+    {
+     "w": "un",
+     "t0": 6.68,
+     "t1": 6.8
+    },
+    {
+     "w": "segundo,",
+     "t0": 6.8,
+     "t1": 7.2
+    },
+    {
+     "w": "si",
+     "t0": 7.46,
+     "t1": 7.68
+    },
+    {
+     "w": "el",
+     "t0": 7.68,
+     "t1": 7.8
+    },
+    {
+     "w": "piso",
+     "t0": 7.8,
+     "t1": 8.1
+    },
+    {
+     "w": "siguiera",
+     "t0": 8.1,
+     "t1": 8.52
+    },
+    {
+     "w": "ahí",
+     "t0": 8.52,
+     "t1": 8.68
+    },
+    {
+     "w": "abajo.",
+     "t0": 8.68,
+     "t1": 8.96
+    }
+   ]
+  },
+  {
+   "name": "s31",
+   "file": "media/L009/voz/s31.wav",
+   "dur": 8.64,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto en un solo segundo alguien en el ecuador se deslizaria cuatrocientos sesenta y cuatro metros mas de cuatro canchas de futbol"
+   },
+   "palabras": [
+    {
+     "w": "¿Cuánto?",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "En",
+     "t0": 1.22,
+     "t1": 1.4
+    },
+    {
+     "w": "un",
+     "t0": 1.4,
+     "t1": 1.54
+    },
+    {
+     "w": "solo",
+     "t0": 1.54,
+     "t1": 1.74
+    },
+    {
+     "w": "segundo,",
+     "t0": 1.74,
+     "t1": 2.18
+    },
+    {
+     "w": "alguien",
+     "t0": 2.18,
+     "t1": 2.56
+    },
+    {
+     "w": "en",
+     "t0": 2.56,
+     "t1": 2.78
+    },
+    {
+     "w": "el",
+     "t0": 2.78,
+     "t1": 2.92
+    },
+    {
+     "w": "ecuador",
+     "t0": 2.92,
+     "t1": 3.16
+    },
+    {
+     "w": "se",
+     "t0": 3.16,
+     "t1": 3.48
+    },
+    {
+     "w": "deslizaría",
+     "t0": 3.48,
+     "t1": 4.16
+    },
+    {
+     "w": "cuatrocientos",
+     "t0": 4.16,
+     "t1": 4.54
+    },
+    {
+     "w": "sesenta",
+     "t0": 4.54,
+     "t1": 4.92
+    },
+    {
+     "w": "y",
+     "t0": 4.92,
+     "t1": 5.3
+    },
+    {
+     "w": "cuatro",
+     "t0": 5.3,
+     "t1": 5.68
+    },
+    {
+     "w": "metros.",
+     "t0": 5.68,
+     "t1": 6.16
+    },
+    {
+     "w": "¡Más",
+     "t0": 6.52,
+     "t1": 6.88
+    },
+    {
+     "w": "de",
+     "t0": 6.88,
+     "t1": 7.08
+    },
+    {
+     "w": "cuatro",
+     "t0": 7.08,
+     "t1": 7.32
+    },
+    {
+     "w": "canchas",
+     "t0": 7.32,
+     "t1": 7.8
+    },
+    {
+     "w": "de",
+     "t0": 7.8,
+     "t1": 7.98
+    },
+    {
+     "w": "fútbol!",
+     "t0": 7.98,
+     "t1": 8.4
+    }
+   ]
+  },
+  {
+   "name": "s32",
+   "file": "media/L009/voz/s32.wav",
+   "dur": 7.4,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en buenos aires o en santiago unos trescientos ochenta sales de tu cocina y apareces en la cocina de alguien a cuatro cuadras"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "Buenos",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "Aires",
+     "t0": 0.3,
+     "t1": 0.64
+    },
+    {
+     "w": "o",
+     "t0": 0.64,
+     "t1": 0.88
+    },
+    {
+     "w": "en",
+     "t0": 0.88,
+     "t1": 0.96
+    },
+    {
+     "w": "Santiago,",
+     "t0": 0.96,
+     "t1": 1.34
+    },
+    {
+     "w": "unos",
+     "t0": 1.56,
+     "t1": 1.74
+    },
+    {
+     "w": "trescientos",
+     "t0": 1.74,
+     "t1": 2.26
+    },
+    {
+     "w": "ochenta.",
+     "t0": 2.26,
+     "t1": 2.78
+    },
+    {
+     "w": "Sales",
+     "t0": 3.36,
+     "t1": 3.6
+    },
+    {
+     "w": "de",
+     "t0": 3.6,
+     "t1": 3.86
+    },
+    {
+     "w": "tu",
+     "t0": 3.86,
+     "t1": 3.98
+    },
+    {
+     "w": "cocina",
+     "t0": 3.98,
+     "t1": 4.36
+    },
+    {
+     "w": "y",
+     "t0": 4.36,
+     "t1": 4.46
+    },
+    {
+     "w": "apareces",
+     "t0": 4.46,
+     "t1": 4.86
+    },
+    {
+     "w": "en",
+     "t0": 4.86,
+     "t1": 5.0
+    },
+    {
+     "w": "la",
+     "t0": 5.0,
+     "t1": 5.1
+    },
+    {
+     "w": "cocina",
+     "t0": 5.1,
+     "t1": 5.46
+    },
+    {
+     "w": "de",
+     "t0": 5.46,
+     "t1": 5.56
+    },
+    {
+     "w": "alguien,",
+     "t0": 5.56,
+     "t1": 5.82
+    },
+    {
+     "w": "a",
+     "t0": 5.82,
+     "t1": 6.42
+    },
+    {
+     "w": "cuatro",
+     "t0": 6.42,
+     "t1": 6.72
+    },
+    {
+     "w": "cuadras.",
+     "t0": 6.72,
+     "t1": 7.16
+    }
+   ]
+  },
+  {
+   "name": "s33",
+   "file": "media/L009/voz/s33.wav",
+   "dur": 4.47,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y no saldriamos volando al espacio como en las peliculas a ver hagamos la cuenta"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "no",
+     "t0": 0.16,
+     "t1": 0.24
+    },
+    {
+     "w": "saldríamos",
+     "t0": 0.24,
+     "t1": 0.74
+    },
+    {
+     "w": "volando",
+     "t0": 0.74,
+     "t1": 1.12
+    },
+    {
+     "w": "al",
+     "t0": 1.12,
+     "t1": 1.22
+    },
+    {
+     "w": "espacio,",
+     "t0": 1.22,
+     "t1": 1.58
+    },
+    {
+     "w": "como",
+     "t0": 1.58,
+     "t1": 1.84
+    },
+    {
+     "w": "en",
+     "t0": 1.84,
+     "t1": 1.94
+    },
+    {
+     "w": "las",
+     "t0": 1.94,
+     "t1": 2.06
+    },
+    {
+     "w": "películas?",
+     "t0": 2.06,
+     "t1": 2.72
+    },
+    {
+     "w": "A",
+     "t0": 3.12,
+     "t1": 3.14
+    },
+    {
+     "w": "ver,",
+     "t0": 3.14,
+     "t1": 3.3
+    },
+    {
+     "w": "hagamos",
+     "t0": 3.44,
+     "t1": 3.68
+    },
+    {
+     "w": "la",
+     "t0": 3.68,
+     "t1": 3.86
+    },
+    {
+     "w": "cuenta.",
+     "t0": 3.86,
+     "t1": 4.04
+    }
+   ]
+  },
+  {
+   "name": "s34",
+   "file": "media/L009/voz/s34.wav",
+   "dur": 8.04,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.905,
+    "tomas": 1,
+    "oido": "para escapar de la tierra hacen falta casi cuarenta cero kilometros por hora tu llevas uno seiscientos setenta te falta muchisimo"
+   },
+   "palabras": [
+    {
+     "w": "Para",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "escapar",
+     "t0": 0.22,
+     "t1": 0.62
+    },
+    {
+     "w": "de",
+     "t0": 0.62,
+     "t1": 0.7
+    },
+    {
+     "w": "la",
+     "t0": 0.7,
+     "t1": 0.8
+    },
+    {
+     "w": "Tierra",
+     "t0": 0.8,
+     "t1": 1.04
+    },
+    {
+     "w": "hacen",
+     "t0": 1.04,
+     "t1": 1.3
+    },
+    {
+     "w": "falta",
+     "t0": 1.3,
+     "t1": 1.6
+    },
+    {
+     "w": "casi",
+     "t0": 1.6,
+     "t1": 1.92
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.92,
+     "t1": 2.3
+    },
+    {
+     "w": "mil",
+     "t0": 2.3,
+     "t1": 2.74
+    },
+    {
+     "w": "kilómetros",
+     "t0": 2.74,
+     "t1": 3.3
+    },
+    {
+     "w": "por",
+     "t0": 3.3,
+     "t1": 3.58
+    },
+    {
+     "w": "hora.",
+     "t0": 3.58,
+     "t1": 3.84
+    },
+    {
+     "w": "Tú",
+     "t0": 4.3,
+     "t1": 4.5
+    },
+    {
+     "w": "llevas",
+     "t0": 4.5,
+     "t1": 4.9
+    },
+    {
+     "w": "mil",
+     "t0": 4.9,
+     "t1": 5.02
+    },
+    {
+     "w": "seiscientos",
+     "t0": 5.02,
+     "t1": 5.56
+    },
+    {
+     "w": "setenta.",
+     "t0": 5.56,
+     "t1": 6.1
+    },
+    {
+     "w": "¡Te",
+     "t0": 6.7,
+     "t1": 6.92
+    },
+    {
+     "w": "falta",
+     "t0": 6.92,
+     "t1": 7.16
+    },
+    {
+     "w": "muchísimo!",
+     "t0": 7.16,
+     "t1": 7.62
+    }
+   ]
+  },
+  {
+   "name": "s35",
+   "file": "media/L009/voz/s35.wav",
+   "dur": 5.32,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que la gravedad te sigue sosteniendo la mala noticia lo hace a ras del suelo"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "que",
+     "t0": 0.26,
+     "t1": 0.48
+    },
+    {
+     "w": "la",
+     "t0": 0.48,
+     "t1": 0.66
+    },
+    {
+     "w": "gravedad",
+     "t0": 0.66,
+     "t1": 1.16
+    },
+    {
+     "w": "te",
+     "t0": 1.16,
+     "t1": 1.26
+    },
+    {
+     "w": "sigue",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "sosteniendo.",
+     "t0": 1.5,
+     "t1": 2.12
+    },
+    {
+     "w": "¿La",
+     "t0": 2.52,
+     "t1": 2.68
+    },
+    {
+     "w": "mala",
+     "t0": 2.68,
+     "t1": 2.84
+    },
+    {
+     "w": "noticia?",
+     "t0": 2.84,
+     "t1": 3.42
+    },
+    {
+     "w": "Lo",
+     "t0": 3.42,
+     "t1": 3.94
+    },
+    {
+     "w": "hace",
+     "t0": 3.94,
+     "t1": 4.18
+    },
+    {
+     "w": "a",
+     "t0": 4.18,
+     "t1": 4.28
+    },
+    {
+     "w": "ras",
+     "t0": 4.28,
+     "t1": 4.46
+    },
+    {
+     "w": "del",
+     "t0": 4.46,
+     "t1": 4.66
+    },
+    {
+     "w": "suelo.",
+     "t0": 4.66,
+     "t1": 5.02
+    }
+   ]
+  },
+  {
+   "name": "s36",
+   "file": "media/L009/voz/s36.wav",
+   "dur": 9.14,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "repito arras del suelo mas rapido que un avion y con todo lo demas volando al lado el refrigerador el sillon el perro del vecino"
+   },
+   "palabras": [
+    {
+     "w": "Repito:",
+     "t0": 0,
+     "t1": 0.54
+    },
+    {
+     "w": "a",
+     "t0": 0.54,
+     "t1": 0.89
+    },
+    {
+     "w": "ras",
+     "t0": 0.89,
+     "t1": 1.24
+    },
+    {
+     "w": "del",
+     "t0": 1.24,
+     "t1": 1.4
+    },
+    {
+     "w": "suelo,",
+     "t0": 1.4,
+     "t1": 1.76
+    },
+    {
+     "w": "más",
+     "t0": 1.76,
+     "t1": 1.96
+    },
+    {
+     "w": "rápido",
+     "t0": 1.96,
+     "t1": 2.36
+    },
+    {
+     "w": "que",
+     "t0": 2.36,
+     "t1": 2.58
+    },
+    {
+     "w": "un",
+     "t0": 2.58,
+     "t1": 2.72
+    },
+    {
+     "w": "avión,",
+     "t0": 2.72,
+     "t1": 3.06
+    },
+    {
+     "w": "y",
+     "t0": 3.06,
+     "t1": 3.4
+    },
+    {
+     "w": "con",
+     "t0": 3.4,
+     "t1": 3.58
+    },
+    {
+     "w": "todo",
+     "t0": 3.58,
+     "t1": 3.78
+    },
+    {
+     "w": "lo",
+     "t0": 3.78,
+     "t1": 3.94
+    },
+    {
+     "w": "demás",
+     "t0": 3.94,
+     "t1": 4.16
+    },
+    {
+     "w": "volando",
+     "t0": 4.16,
+     "t1": 4.6
+    },
+    {
+     "w": "al",
+     "t0": 4.6,
+     "t1": 4.72
+    },
+    {
+     "w": "lado.",
+     "t0": 4.72,
+     "t1": 4.98
+    },
+    {
+     "w": "El",
+     "t0": 5.44,
+     "t1": 5.6
+    },
+    {
+     "w": "refrigerador,",
+     "t0": 5.6,
+     "t1": 6.4
+    },
+    {
+     "w": "el",
+     "t0": 6.8,
+     "t1": 6.88
+    },
+    {
+     "w": "sillón…",
+     "t0": 6.88,
+     "t1": 7.36
+    },
+    {
+     "w": "¡el",
+     "t0": 7.84,
+     "t1": 7.98
+    },
+    {
+     "w": "perro",
+     "t0": 7.98,
+     "t1": 8.36
+    },
+    {
+     "w": "del",
+     "t0": 8.36,
+     "t1": 8.48
+    },
+    {
+     "w": "vecino!",
+     "t0": 8.48,
+     "t1": 8.9
+    }
+   ]
+  },
+  {
+   "name": "s37",
+   "file": "media/L009/voz/s37.wav",
+   "dur": 7.62,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo lo peor no eres tu volando lo peor es el aire todo el aire del planeta que tampoco freno"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.22,
+     "t1": 0.56
+    },
+    {
+     "w": "lo",
+     "t0": 0.98,
+     "t1": 1.12
+    },
+    {
+     "w": "peor",
+     "t0": 1.12,
+     "t1": 1.48
+    },
+    {
+     "w": "no",
+     "t0": 1.48,
+     "t1": 1.78
+    },
+    {
+     "w": "eres",
+     "t0": 1.78,
+     "t1": 2.0
+    },
+    {
+     "w": "tú",
+     "t0": 2.0,
+     "t1": 2.16
+    },
+    {
+     "w": "volando.",
+     "t0": 2.16,
+     "t1": 2.54
+    },
+    {
+     "w": "Lo",
+     "t0": 3.04,
+     "t1": 3.12
+    },
+    {
+     "w": "peor",
+     "t0": 3.12,
+     "t1": 3.46
+    },
+    {
+     "w": "es",
+     "t0": 3.46,
+     "t1": 3.62
+    },
+    {
+     "w": "el",
+     "t0": 3.62,
+     "t1": 3.74
+    },
+    {
+     "w": "aire.",
+     "t0": 3.74,
+     "t1": 3.94
+    },
+    {
+     "w": "¡Todo",
+     "t0": 4.64,
+     "t1": 4.86
+    },
+    {
+     "w": "el",
+     "t0": 4.86,
+     "t1": 5.06
+    },
+    {
+     "w": "aire",
+     "t0": 5.06,
+     "t1": 5.3
+    },
+    {
+     "w": "del",
+     "t0": 5.3,
+     "t1": 5.48
+    },
+    {
+     "w": "planeta!",
+     "t0": 5.48,
+     "t1": 5.98
+    },
+    {
+     "w": "Que",
+     "t0": 5.98,
+     "t1": 6.5
+    },
+    {
+     "w": "tampoco",
+     "t0": 6.5,
+     "t1": 6.84
+    },
+    {
+     "w": "frenó.",
+     "t0": 6.84,
+     "t1": 7.38
+    }
+   ]
+  },
+  {
+   "name": "s38",
+   "file": "media/L009/voz/s38.wav",
+   "dur": 9.32,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la rafaga mas fuerte medida en tierra fue de cuatrocientos ocho kilometros por hora australia mil novecientos noventa y seis durante un ciclon"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "ráfaga",
+     "t0": 0.14,
+     "t1": 0.5
+    },
+    {
+     "w": "más",
+     "t0": 0.5,
+     "t1": 0.66
+    },
+    {
+     "w": "fuerte",
+     "t0": 0.66,
+     "t1": 0.9
+    },
+    {
+     "w": "medida",
+     "t0": 0.9,
+     "t1": 1.36
+    },
+    {
+     "w": "en",
+     "t0": 1.36,
+     "t1": 1.46
+    },
+    {
+     "w": "tierra",
+     "t0": 1.46,
+     "t1": 1.74
+    },
+    {
+     "w": "fue",
+     "t0": 1.74,
+     "t1": 2.06
+    },
+    {
+     "w": "de",
+     "t0": 2.06,
+     "t1": 2.24
+    },
+    {
+     "w": "cuatrocientos",
+     "t0": 2.24,
+     "t1": 2.73
+    },
+    {
+     "w": "ocho",
+     "t0": 2.73,
+     "t1": 3.22
+    },
+    {
+     "w": "kilómetros",
+     "t0": 3.22,
+     "t1": 3.8
+    },
+    {
+     "w": "por",
+     "t0": 3.8,
+     "t1": 4.04
+    },
+    {
+     "w": "hora:",
+     "t0": 4.04,
+     "t1": 4.28
+    },
+    {
+     "w": "Australia,",
+     "t0": 4.8,
+     "t1": 5.46
+    },
+    {
+     "w": "mil",
+     "t0": 5.46,
+     "t1": 5.796
+    },
+    {
+     "w": "novecientos",
+     "t0": 5.796,
+     "t1": 6.132
+    },
+    {
+     "w": "noventa",
+     "t0": 6.132,
+     "t1": 6.468
+    },
+    {
+     "w": "y",
+     "t0": 6.468,
+     "t1": 6.804
+    },
+    {
+     "w": "seis,",
+     "t0": 6.804,
+     "t1": 7.14
+    },
+    {
+     "w": "durante",
+     "t0": 7.14,
+     "t1": 8.26
+    },
+    {
+     "w": "un",
+     "t0": 8.26,
+     "t1": 8.64
+    },
+    {
+     "w": "ciclón.",
+     "t0": 8.64,
+     "t1": 9.08
+    }
+   ]
+  },
+  {
+   "name": "s39",
+   "file": "media/L009/voz/s39.wav",
+   "dur": 10.0,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con la tierra clavada en el ecuador soplaria cuatro veces mas rapido y la fuerza del viento crece con el cuadrado unas dieciseis veces mas"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "la",
+     "t0": 0.18,
+     "t1": 0.34
+    },
+    {
+     "w": "Tierra",
+     "t0": 0.34,
+     "t1": 0.58
+    },
+    {
+     "w": "clavada,",
+     "t0": 0.58,
+     "t1": 1.14
+    },
+    {
+     "w": "en",
+     "t0": 1.58,
+     "t1": 1.78
+    },
+    {
+     "w": "el",
+     "t0": 1.78,
+     "t1": 1.9
+    },
+    {
+     "w": "ecuador",
+     "t0": 1.9,
+     "t1": 2.28
+    },
+    {
+     "w": "soplaría",
+     "t0": 2.28,
+     "t1": 2.8
+    },
+    {
+     "w": "cuatro",
+     "t0": 2.8,
+     "t1": 3.16
+    },
+    {
+     "w": "veces",
+     "t0": 3.16,
+     "t1": 3.58
+    },
+    {
+     "w": "más",
+     "t0": 3.58,
+     "t1": 3.96
+    },
+    {
+     "w": "rápido.",
+     "t0": 3.96,
+     "t1": 4.44
+    },
+    {
+     "w": "Y",
+     "t0": 5.2,
+     "t1": 5.34
+    },
+    {
+     "w": "la",
+     "t0": 5.34,
+     "t1": 5.44
+    },
+    {
+     "w": "fuerza",
+     "t0": 5.44,
+     "t1": 5.7
+    },
+    {
+     "w": "del",
+     "t0": 5.7,
+     "t1": 5.96
+    },
+    {
+     "w": "viento",
+     "t0": 5.96,
+     "t1": 6.26
+    },
+    {
+     "w": "crece",
+     "t0": 6.26,
+     "t1": 6.68
+    },
+    {
+     "w": "con",
+     "t0": 6.68,
+     "t1": 6.86
+    },
+    {
+     "w": "el",
+     "t0": 6.86,
+     "t1": 6.96
+    },
+    {
+     "w": "cuadrado:",
+     "t0": 6.96,
+     "t1": 7.48
+    },
+    {
+     "w": "unas",
+     "t0": 7.92,
+     "t1": 8.2
+    },
+    {
+     "w": "dieciséis",
+     "t0": 8.2,
+     "t1": 8.98
+    },
+    {
+     "w": "veces",
+     "t0": 8.98,
+     "t1": 9.28
+    },
+    {
+     "w": "más.",
+     "t0": 9.28,
+     "t1": 9.68
+    }
+   ]
+  },
+  {
+   "name": "s40",
+   "file": "media/L009/voz/s40.wav",
+   "dur": 7.64,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "eso es mas rapido que el sonido o sea el viento llega antes que el ruido del viento no te enteras ni del silbido"
+   },
+   "palabras": [
+    {
+     "w": "Eso",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "es",
+     "t0": 0.22,
+     "t1": 0.34
+    },
+    {
+     "w": "más",
+     "t0": 0.34,
+     "t1": 0.48
+    },
+    {
+     "w": "rápido",
+     "t0": 0.48,
+     "t1": 0.88
+    },
+    {
+     "w": "que",
+     "t0": 0.88,
+     "t1": 1.1
+    },
+    {
+     "w": "el",
+     "t0": 1.1,
+     "t1": 1.2
+    },
+    {
+     "w": "sonido.",
+     "t0": 1.2,
+     "t1": 1.62
+    },
+    {
+     "w": "O",
+     "t0": 2.18,
+     "t1": 2.28
+    },
+    {
+     "w": "sea:",
+     "t0": 2.28,
+     "t1": 2.52
+    },
+    {
+     "w": "el",
+     "t0": 3.1,
+     "t1": 3.24
+    },
+    {
+     "w": "viento",
+     "t0": 3.24,
+     "t1": 3.6
+    },
+    {
+     "w": "llega",
+     "t0": 3.6,
+     "t1": 3.86
+    },
+    {
+     "w": "antes",
+     "t0": 3.86,
+     "t1": 4.24
+    },
+    {
+     "w": "que",
+     "t0": 4.24,
+     "t1": 4.46
+    },
+    {
+     "w": "el",
+     "t0": 4.46,
+     "t1": 4.6
+    },
+    {
+     "w": "ruido",
+     "t0": 4.6,
+     "t1": 4.88
+    },
+    {
+     "w": "del",
+     "t0": 4.88,
+     "t1": 5.02
+    },
+    {
+     "w": "viento.",
+     "t0": 5.02,
+     "t1": 5.4
+    },
+    {
+     "w": "¡No",
+     "t0": 5.8,
+     "t1": 6.0
+    },
+    {
+     "w": "te",
+     "t0": 6.0,
+     "t1": 6.12
+    },
+    {
+     "w": "enteras",
+     "t0": 6.12,
+     "t1": 6.62
+    },
+    {
+     "w": "ni",
+     "t0": 6.62,
+     "t1": 6.78
+    },
+    {
+     "w": "del",
+     "t0": 6.78,
+     "t1": 6.98
+    },
+    {
+     "w": "silbido!",
+     "t0": 6.98,
+     "t1": 7.4
+    }
+   ]
+  },
+  {
+   "name": "s41",
+   "file": "media/L009/voz/s41.wav",
+   "dur": 9.26,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.96,
+    "tomas": 1,
+    "oido": "el divulgador randall monroe hizo la cuenta ese viento supersonico cubriria la franja donde vive cerca del ochenta y cinco por ciento de la gente"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "divulgador",
+     "t0": 0.16,
+     "t1": 0.74
+    },
+    {
+     "w": "Randall",
+     "t0": 1.02,
+     "t1": 1.56
+    },
+    {
+     "w": "Munroe",
+     "t0": 1.56,
+     "t1": 2.42
+    },
+    {
+     "w": "hizo",
+     "t0": 2.42,
+     "t1": 2.68
+    },
+    {
+     "w": "la",
+     "t0": 2.68,
+     "t1": 2.84
+    },
+    {
+     "w": "cuenta:",
+     "t0": 2.84,
+     "t1": 3.12
+    },
+    {
+     "w": "ese",
+     "t0": 3.7,
+     "t1": 3.94
+    },
+    {
+     "w": "viento",
+     "t0": 3.94,
+     "t1": 4.3
+    },
+    {
+     "w": "supersónico",
+     "t0": 4.3,
+     "t1": 5.08
+    },
+    {
+     "w": "cubriría",
+     "t0": 5.08,
+     "t1": 5.68
+    },
+    {
+     "w": "la",
+     "t0": 5.68,
+     "t1": 5.82
+    },
+    {
+     "w": "franja",
+     "t0": 5.82,
+     "t1": 6.18
+    },
+    {
+     "w": "donde",
+     "t0": 6.18,
+     "t1": 6.36
+    },
+    {
+     "w": "vive",
+     "t0": 6.36,
+     "t1": 6.66
+    },
+    {
+     "w": "cerca",
+     "t0": 6.66,
+     "t1": 7.04
+    },
+    {
+     "w": "del",
+     "t0": 7.04,
+     "t1": 7.34
+    },
+    {
+     "w": "ochenta",
+     "t0": 7.34,
+     "t1": 7.453
+    },
+    {
+     "w": "y",
+     "t0": 7.453,
+     "t1": 7.567
+    },
+    {
+     "w": "cinco",
+     "t0": 7.567,
+     "t1": 7.68
+    },
+    {
+     "w": "por",
+     "t0": 7.68,
+     "t1": 7.99
+    },
+    {
+     "w": "ciento",
+     "t0": 7.99,
+     "t1": 8.3
+    },
+    {
+     "w": "de",
+     "t0": 8.3,
+     "t1": 8.64
+    },
+    {
+     "w": "la",
+     "t0": 8.64,
+     "t1": 8.74
+    },
+    {
+     "w": "gente.",
+     "t0": 8.74,
+     "t1": 8.98
+    }
+   ]
+  },
+  {
+   "name": "s42",
+   "file": "media/L009/voz/s42.wav",
+   "dur": 9.42,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.96,
+    "tomas": 1,
+    "oido": "fuera de esa franja no hay premio consuelo en boston dice moonrow el viento seria el doble de fuerte que en los tornados mas potentes"
+   },
+   "palabras": [
+    {
+     "w": "Fuera",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "de",
+     "t0": 0.32,
+     "t1": 0.44
+    },
+    {
+     "w": "esa",
+     "t0": 0.44,
+     "t1": 0.6
+    },
+    {
+     "w": "franja",
+     "t0": 0.6,
+     "t1": 1.04
+    },
+    {
+     "w": "no",
+     "t0": 1.04,
+     "t1": 1.58
+    },
+    {
+     "w": "hay",
+     "t0": 1.58,
+     "t1": 1.72
+    },
+    {
+     "w": "premio",
+     "t0": 1.72,
+     "t1": 2.08
+    },
+    {
+     "w": "consuelo.",
+     "t0": 2.08,
+     "t1": 2.72
+    },
+    {
+     "w": "En",
+     "t0": 3.26,
+     "t1": 3.42
+    },
+    {
+     "w": "Boston,",
+     "t0": 3.42,
+     "t1": 3.68
+    },
+    {
+     "w": "dice",
+     "t0": 4.18,
+     "t1": 4.52
+    },
+    {
+     "w": "Munroe,",
+     "t0": 4.52,
+     "t1": 5.5
+    },
+    {
+     "w": "el",
+     "t0": 5.5,
+     "t1": 5.6
+    },
+    {
+     "w": "viento",
+     "t0": 5.6,
+     "t1": 5.96
+    },
+    {
+     "w": "sería",
+     "t0": 5.96,
+     "t1": 6.3
+    },
+    {
+     "w": "el",
+     "t0": 6.3,
+     "t1": 6.5
+    },
+    {
+     "w": "doble",
+     "t0": 6.5,
+     "t1": 6.8
+    },
+    {
+     "w": "de",
+     "t0": 6.8,
+     "t1": 6.94
+    },
+    {
+     "w": "fuerte",
+     "t0": 6.94,
+     "t1": 7.22
+    },
+    {
+     "w": "que",
+     "t0": 7.22,
+     "t1": 7.46
+    },
+    {
+     "w": "en",
+     "t0": 7.46,
+     "t1": 7.6
+    },
+    {
+     "w": "los",
+     "t0": 7.6,
+     "t1": 7.76
+    },
+    {
+     "w": "tornados",
+     "t0": 7.76,
+     "t1": 8.36
+    },
+    {
+     "w": "más",
+     "t0": 8.36,
+     "t1": 8.58
+    },
+    {
+     "w": "potentes.",
+     "t0": 8.58,
+     "t1": 9.06
+    }
+   ]
+  },
+  {
+   "name": "s43",
+   "file": "media/L009/voz/s43.wav",
+   "dur": 7.96,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en las islas svalbard casi en el polo norte ahi soplaria como en el ciclon tropical mas fuerte y esa es la zona tranquila"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "en",
+     "t0": 0.12,
+     "t1": 0.24
+    },
+    {
+     "w": "las",
+     "t0": 0.24,
+     "t1": 0.36
+    },
+    {
+     "w": "islas",
+     "t0": 0.36,
+     "t1": 0.74
+    },
+    {
+     "w": "Svalbard,",
+     "t0": 0.74,
+     "t1": 1.4
+    },
+    {
+     "w": "casi",
+     "t0": 1.66,
+     "t1": 1.9
+    },
+    {
+     "w": "en",
+     "t0": 1.9,
+     "t1": 2.14
+    },
+    {
+     "w": "el",
+     "t0": 2.14,
+     "t1": 2.24
+    },
+    {
+     "w": "Polo",
+     "t0": 2.24,
+     "t1": 2.5
+    },
+    {
+     "w": "Norte?",
+     "t0": 2.5,
+     "t1": 2.78
+    },
+    {
+     "w": "Ahí",
+     "t0": 3.4,
+     "t1": 3.58
+    },
+    {
+     "w": "soplaría",
+     "t0": 3.58,
+     "t1": 4.06
+    },
+    {
+     "w": "como",
+     "t0": 4.06,
+     "t1": 4.28
+    },
+    {
+     "w": "en",
+     "t0": 4.28,
+     "t1": 4.4
+    },
+    {
+     "w": "el",
+     "t0": 4.4,
+     "t1": 4.52
+    },
+    {
+     "w": "ciclón",
+     "t0": 4.52,
+     "t1": 4.88
+    },
+    {
+     "w": "tropical",
+     "t0": 4.88,
+     "t1": 5.2
+    },
+    {
+     "w": "más",
+     "t0": 5.2,
+     "t1": 5.54
+    },
+    {
+     "w": "fuerte.",
+     "t0": 5.54,
+     "t1": 5.9
+    },
+    {
+     "w": "¡Y",
+     "t0": 6.18,
+     "t1": 6.36
+    },
+    {
+     "w": "esa",
+     "t0": 6.36,
+     "t1": 6.62
+    },
+    {
+     "w": "es",
+     "t0": 6.62,
+     "t1": 6.8
+    },
+    {
+     "w": "la",
+     "t0": 6.8,
+     "t1": 6.94
+    },
+    {
+     "w": "zona",
+     "t0": 6.94,
+     "t1": 7.18
+    },
+    {
+     "w": "tranquila!",
+     "t0": 7.18,
+     "t1": 7.72
+    }
+   ]
+  },
+  {
+   "name": "s44",
+   "file": "media/L009/voz/s44.wav",
+   "dur": 8.26,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y los edificios el astronomo edward herrick gleason lo resume asi casi todas las estructuras se caerian a la vez"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "los",
+     "t0": 0.22,
+     "t1": 0.4
+    },
+    {
+     "w": "edificios?",
+     "t0": 0.4,
+     "t1": 1.14
+    },
+    {
+     "w": "El",
+     "t0": 1.44,
+     "t1": 1.64
+    },
+    {
+     "w": "astrónomo",
+     "t0": 1.64,
+     "t1": 2.2
+    },
+    {
+     "w": "Edward",
+     "t0": 2.2,
+     "t1": 2.54
+    },
+    {
+     "w": "Herrick-Gleason",
+     "t0": 2.54,
+     "t1": 3.78
+    },
+    {
+     "w": "lo",
+     "t0": 3.78,
+     "t1": 4.32
+    },
+    {
+     "w": "resume",
+     "t0": 4.32,
+     "t1": 4.66
+    },
+    {
+     "w": "así:",
+     "t0": 4.66,
+     "t1": 4.94
+    },
+    {
+     "w": "casi",
+     "t0": 5.54,
+     "t1": 5.82
+    },
+    {
+     "w": "todas",
+     "t0": 5.82,
+     "t1": 6.06
+    },
+    {
+     "w": "las",
+     "t0": 6.06,
+     "t1": 6.32
+    },
+    {
+     "w": "estructuras",
+     "t0": 6.32,
+     "t1": 7.0
+    },
+    {
+     "w": "se",
+     "t0": 7.0,
+     "t1": 7.16
+    },
+    {
+     "w": "caerían",
+     "t0": 7.16,
+     "t1": 7.62
+    },
+    {
+     "w": "a",
+     "t0": 7.62,
+     "t1": 7.74
+    },
+    {
+     "w": "la",
+     "t0": 7.74,
+     "t1": 7.8
+    },
+    {
+     "w": "vez.",
+     "t0": 7.8,
+     "t1": 8.02
+    }
+   ]
+  },
+  {
+   "name": "s45",
+   "file": "media/L009/voz/s45.wav",
+   "dur": 9.29,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.943,
+    "tomas": 1,
+    "oido": "moon row cita a un comediante ron white que lo explico mejor que nadie el problema no es que sople el viento es que trae el viento"
+   },
+   "palabras": [
+    {
+     "w": "Munroe",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "cita",
+     "t0": 0.48,
+     "t1": 0.88
+    },
+    {
+     "w": "a",
+     "t0": 0.88,
+     "t1": 1.02
+    },
+    {
+     "w": "un",
+     "t0": 1.02,
+     "t1": 1.12
+    },
+    {
+     "w": "comediante,",
+     "t0": 1.12,
+     "t1": 1.7
+    },
+    {
+     "w": "Ron",
+     "t0": 1.94,
+     "t1": 2.2
+    },
+    {
+     "w": "White,",
+     "t0": 2.2,
+     "t1": 2.54
+    },
+    {
+     "w": "que",
+     "t0": 2.88,
+     "t1": 3.02
+    },
+    {
+     "w": "lo",
+     "t0": 3.02,
+     "t1": 3.16
+    },
+    {
+     "w": "explicó",
+     "t0": 3.16,
+     "t1": 3.74
+    },
+    {
+     "w": "mejor",
+     "t0": 3.74,
+     "t1": 4.0
+    },
+    {
+     "w": "que",
+     "t0": 4.0,
+     "t1": 4.22
+    },
+    {
+     "w": "nadie:",
+     "t0": 4.22,
+     "t1": 4.46
+    },
+    {
+     "w": "el",
+     "t0": 5.3,
+     "t1": 5.6
+    },
+    {
+     "w": "problema",
+     "t0": 5.6,
+     "t1": 5.98
+    },
+    {
+     "w": "no",
+     "t0": 5.98,
+     "t1": 6.24
+    },
+    {
+     "w": "es",
+     "t0": 6.24,
+     "t1": 6.38
+    },
+    {
+     "w": "que",
+     "t0": 6.38,
+     "t1": 6.48
+    },
+    {
+     "w": "sople",
+     "t0": 6.48,
+     "t1": 6.84
+    },
+    {
+     "w": "el",
+     "t0": 6.84,
+     "t1": 6.96
+    },
+    {
+     "w": "viento.",
+     "t0": 6.96,
+     "t1": 7.28
+    },
+    {
+     "w": "Es",
+     "t0": 7.92,
+     "t1": 8.14
+    },
+    {
+     "w": "qué",
+     "t0": 8.14,
+     "t1": 8.26
+    },
+    {
+     "w": "trae",
+     "t0": 8.26,
+     "t1": 8.6
+    },
+    {
+     "w": "el",
+     "t0": 8.6,
+     "t1": 8.7
+    },
+    {
+     "w": "viento.",
+     "t0": 8.7,
+     "t1": 9.02
+    }
+   ]
+  },
+  {
+   "name": "s46",
+   "file": "media/L009/voz/s46.wav",
+   "dur": 6.09,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el mar hace lo mismo que tu cafe sigue de largo el agua entraria sobre las costas y quizas bastante adentro"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "el",
+     "t0": 0.14,
+     "t1": 0.24
+    },
+    {
+     "w": "mar",
+     "t0": 0.24,
+     "t1": 0.38
+    },
+    {
+     "w": "hace",
+     "t0": 0.38,
+     "t1": 0.56
+    },
+    {
+     "w": "lo",
+     "t0": 0.56,
+     "t1": 0.68
+    },
+    {
+     "w": "mismo",
+     "t0": 0.68,
+     "t1": 0.88
+    },
+    {
+     "w": "que",
+     "t0": 0.88,
+     "t1": 1.08
+    },
+    {
+     "w": "tu",
+     "t0": 1.08,
+     "t1": 1.2
+    },
+    {
+     "w": "café:",
+     "t0": 1.2,
+     "t1": 1.44
+    },
+    {
+     "w": "sigue",
+     "t0": 1.6,
+     "t1": 1.78
+    },
+    {
+     "w": "de",
+     "t0": 1.78,
+     "t1": 1.9
+    },
+    {
+     "w": "largo.",
+     "t0": 1.9,
+     "t1": 2.14
+    },
+    {
+     "w": "El",
+     "t0": 2.52,
+     "t1": 2.7
+    },
+    {
+     "w": "agua",
+     "t0": 2.7,
+     "t1": 2.88
+    },
+    {
+     "w": "entraría",
+     "t0": 2.88,
+     "t1": 3.4
+    },
+    {
+     "w": "sobre",
+     "t0": 3.4,
+     "t1": 3.66
+    },
+    {
+     "w": "las",
+     "t0": 3.66,
+     "t1": 3.88
+    },
+    {
+     "w": "costas,",
+     "t0": 3.88,
+     "t1": 4.4
+    },
+    {
+     "w": "y",
+     "t0": 4.4,
+     "t1": 4.52
+    },
+    {
+     "w": "quizás",
+     "t0": 4.52,
+     "t1": 5.36
+    },
+    {
+     "w": "bastante",
+     "t0": 5.36,
+     "t1": 5.36
+    },
+    {
+     "w": "adentro.",
+     "t0": 5.36,
+     "t1": 5.84
+    }
+   ]
+  },
+  {
+   "name": "s47",
+   "file": "media/L009/voz/s47.wav",
+   "dur": 9.18,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un problema mas este es raro todo ese viento termina frenando contra el suelo y la energia no desaparece se vuelve calor"
+   },
+   "palabras": [
+    {
+     "w": "¿Un",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "problema",
+     "t0": 0.26,
+     "t1": 0.74
+    },
+    {
+     "w": "más?",
+     "t0": 0.74,
+     "t1": 1.02
+    },
+    {
+     "w": "Este",
+     "t0": 1.88,
+     "t1": 2.22
+    },
+    {
+     "w": "es",
+     "t0": 2.22,
+     "t1": 2.46
+    },
+    {
+     "w": "raro.",
+     "t0": 2.46,
+     "t1": 2.84
+    },
+    {
+     "w": "Todo",
+     "t0": 3.52,
+     "t1": 3.72
+    },
+    {
+     "w": "ese",
+     "t0": 3.72,
+     "t1": 3.98
+    },
+    {
+     "w": "viento",
+     "t0": 3.98,
+     "t1": 4.28
+    },
+    {
+     "w": "termina",
+     "t0": 4.28,
+     "t1": 4.76
+    },
+    {
+     "w": "frenando",
+     "t0": 4.76,
+     "t1": 5.26
+    },
+    {
+     "w": "contra",
+     "t0": 5.26,
+     "t1": 5.52
+    },
+    {
+     "w": "el",
+     "t0": 5.52,
+     "t1": 5.7
+    },
+    {
+     "w": "suelo,",
+     "t0": 5.7,
+     "t1": 6.0
+    },
+    {
+     "w": "y",
+     "t0": 6.0,
+     "t1": 6.12
+    },
+    {
+     "w": "la",
+     "t0": 6.12,
+     "t1": 6.22
+    },
+    {
+     "w": "energía",
+     "t0": 6.22,
+     "t1": 6.66
+    },
+    {
+     "w": "no",
+     "t0": 6.66,
+     "t1": 7.02
+    },
+    {
+     "w": "desaparece:",
+     "t0": 7.02,
+     "t1": 7.74
+    },
+    {
+     "w": "se",
+     "t0": 8.16,
+     "t1": 8.34
+    },
+    {
+     "w": "vuelve",
+     "t0": 8.34,
+     "t1": 8.68
+    },
+    {
+     "w": "calor.",
+     "t0": 8.68,
+     "t1": 8.9
+    }
+   ]
+  },
+  {
+   "name": "s48",
+   "file": "media/L009/voz/s48.wav",
+   "dur": 8.5,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el aire se calentaria en todo el planeta y sobre las zonas humedas se armarian tormentas electricas gigantes como si faltara algo"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "aire",
+     "t0": 0.18,
+     "t1": 0.38
+    },
+    {
+     "w": "se",
+     "t0": 0.38,
+     "t1": 0.6
+    },
+    {
+     "w": "calentaría",
+     "t0": 0.6,
+     "t1": 1.22
+    },
+    {
+     "w": "en",
+     "t0": 1.22,
+     "t1": 1.38
+    },
+    {
+     "w": "todo",
+     "t0": 1.38,
+     "t1": 1.64
+    },
+    {
+     "w": "el",
+     "t0": 1.64,
+     "t1": 1.86
+    },
+    {
+     "w": "planeta,",
+     "t0": 1.86,
+     "t1": 2.38
+    },
+    {
+     "w": "y",
+     "t0": 2.38,
+     "t1": 2.92
+    },
+    {
+     "w": "sobre",
+     "t0": 2.92,
+     "t1": 3.14
+    },
+    {
+     "w": "las",
+     "t0": 3.14,
+     "t1": 3.36
+    },
+    {
+     "w": "zonas",
+     "t0": 3.36,
+     "t1": 3.7
+    },
+    {
+     "w": "húmedas",
+     "t0": 3.7,
+     "t1": 4.16
+    },
+    {
+     "w": "se",
+     "t0": 4.16,
+     "t1": 4.28
+    },
+    {
+     "w": "armarían",
+     "t0": 4.28,
+     "t1": 4.68
+    },
+    {
+     "w": "tormentas",
+     "t0": 4.68,
+     "t1": 5.32
+    },
+    {
+     "w": "eléctricas",
+     "t0": 5.32,
+     "t1": 6.0
+    },
+    {
+     "w": "gigantes.",
+     "t0": 6.0,
+     "t1": 6.58
+    },
+    {
+     "w": "¡Como",
+     "t0": 6.92,
+     "t1": 7.2
+    },
+    {
+     "w": "si",
+     "t0": 7.2,
+     "t1": 7.34
+    },
+    {
+     "w": "faltara",
+     "t0": 7.34,
+     "t1": 7.88
+    },
+    {
+     "w": "algo!",
+     "t0": 7.88,
+     "t1": 8.18
+    }
+   ]
+  },
+  {
+   "name": "s49",
+   "file": "media/L009/voz/s49.wav",
+   "dur": 9.33,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "al mismo tiempo el mas revuelto sube agua del fondo que esta a unos cuatro grados para muchos peces y tortugas un baldazo mortal"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "mismo",
+     "t0": 0.16,
+     "t1": 0.36
+    },
+    {
+     "w": "tiempo,",
+     "t0": 0.36,
+     "t1": 0.78
+    },
+    {
+     "w": "el",
+     "t0": 1.12,
+     "t1": 1.32
+    },
+    {
+     "w": "mar",
+     "t0": 1.32,
+     "t1": 1.5
+    },
+    {
+     "w": "revuelto",
+     "t0": 1.5,
+     "t1": 2.08
+    },
+    {
+     "w": "sube",
+     "t0": 2.08,
+     "t1": 2.48
+    },
+    {
+     "w": "agua",
+     "t0": 2.48,
+     "t1": 2.78
+    },
+    {
+     "w": "del",
+     "t0": 2.78,
+     "t1": 2.96
+    },
+    {
+     "w": "fondo,",
+     "t0": 2.96,
+     "t1": 3.34
+    },
+    {
+     "w": "que",
+     "t0": 3.82,
+     "t1": 3.96
+    },
+    {
+     "w": "está",
+     "t0": 3.96,
+     "t1": 4.2
+    },
+    {
+     "w": "a",
+     "t0": 4.2,
+     "t1": 4.4
+    },
+    {
+     "w": "unos",
+     "t0": 4.4,
+     "t1": 4.58
+    },
+    {
+     "w": "cuatro",
+     "t0": 4.58,
+     "t1": 4.9
+    },
+    {
+     "w": "grados.",
+     "t0": 4.9,
+     "t1": 5.52
+    },
+    {
+     "w": "Para",
+     "t0": 5.94,
+     "t1": 6.14
+    },
+    {
+     "w": "muchos",
+     "t0": 6.14,
+     "t1": 6.38
+    },
+    {
+     "w": "peces",
+     "t0": 6.38,
+     "t1": 6.88
+    },
+    {
+     "w": "y",
+     "t0": 6.88,
+     "t1": 7.02
+    },
+    {
+     "w": "tortugas,",
+     "t0": 7.02,
+     "t1": 7.62
+    },
+    {
+     "w": "un",
+     "t0": 7.94,
+     "t1": 8.1
+    },
+    {
+     "w": "baldazo",
+     "t0": 8.1,
+     "t1": 8.58
+    },
+    {
+     "w": "mortal.",
+     "t0": 8.58,
+     "t1": 8.94
+    }
+   ]
+  },
+  {
+   "name": "s50",
+   "file": "media/L009/voz/s50.wav",
+   "dur": 11.19,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.912,
+    "tomas": 1,
+    "oido": "el geologo james thimbelman va mas lejos imagina escombros tan alto que al volver a caer derrite en el suelo es su hipotesis y otros no llegan a tanto"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "geólogo",
+     "t0": 0.16,
+     "t1": 0.6
+    },
+    {
+     "w": "James",
+     "t0": 0.6,
+     "t1": 0.9
+    },
+    {
+     "w": "Zimbelman",
+     "t0": 0.9,
+     "t1": 1.68
+    },
+    {
+     "w": "va",
+     "t0": 1.68,
+     "t1": 2.14
+    },
+    {
+     "w": "más",
+     "t0": 2.14,
+     "t1": 2.38
+    },
+    {
+     "w": "lejos:",
+     "t0": 2.38,
+     "t1": 2.8
+    },
+    {
+     "w": "imagina",
+     "t0": 3.24,
+     "t1": 3.7
+    },
+    {
+     "w": "escombros",
+     "t0": 3.7,
+     "t1": 4.16
+    },
+    {
+     "w": "tan",
+     "t0": 4.16,
+     "t1": 4.34
+    },
+    {
+     "w": "alto",
+     "t0": 4.34,
+     "t1": 4.66
+    },
+    {
+     "w": "que,",
+     "t0": 4.66,
+     "t1": 5.02
+    },
+    {
+     "w": "al",
+     "t0": 5.34,
+     "t1": 5.44
+    },
+    {
+     "w": "volver",
+     "t0": 5.44,
+     "t1": 5.72
+    },
+    {
+     "w": "a",
+     "t0": 5.72,
+     "t1": 5.84
+    },
+    {
+     "w": "caer,",
+     "t0": 5.84,
+     "t1": 6.18
+    },
+    {
+     "w": "derriten",
+     "t0": 6.18,
+     "t1": 7.04
+    },
+    {
+     "w": "el",
+     "t0": 7.04,
+     "t1": 7.16
+    },
+    {
+     "w": "suelo.",
+     "t0": 7.16,
+     "t1": 7.48
+    },
+    {
+     "w": "Es",
+     "t0": 8.26,
+     "t1": 8.48
+    },
+    {
+     "w": "su",
+     "t0": 8.48,
+     "t1": 8.6
+    },
+    {
+     "w": "hipótesis,",
+     "t0": 8.6,
+     "t1": 9.26
+    },
+    {
+     "w": "y",
+     "t0": 9.26,
+     "t1": 9.66
+    },
+    {
+     "w": "otros",
+     "t0": 9.66,
+     "t1": 9.88
+    },
+    {
+     "w": "no",
+     "t0": 9.88,
+     "t1": 10.2
+    },
+    {
+     "w": "llegan",
+     "t0": 10.2,
+     "t1": 10.54
+    },
+    {
+     "w": "a",
+     "t0": 10.54,
+     "t1": 10.6
+    },
+    {
+     "w": "tanto.",
+     "t0": 10.6,
+     "t1": 10.86
+    }
+   ]
+  },
+  {
+   "name": "s51",
+   "file": "media/L009/voz/s51.wav",
+   "dur": 5.94,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "suena a final de pelicula pero resulta que hay lugares donde conviene estar adivinas cuales"
+   },
+   "palabras": [
+    {
+     "w": "Suena",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "a",
+     "t0": 0.34,
+     "t1": 0.42
+    },
+    {
+     "w": "final",
+     "t0": 0.42,
+     "t1": 0.64
+    },
+    {
+     "w": "de",
+     "t0": 0.64,
+     "t1": 0.86
+    },
+    {
+     "w": "película.",
+     "t0": 0.86,
+     "t1": 1.26
+    },
+    {
+     "w": "Pero",
+     "t0": 1.7,
+     "t1": 1.88
+    },
+    {
+     "w": "resulta",
+     "t0": 1.88,
+     "t1": 2.42
+    },
+    {
+     "w": "que",
+     "t0": 2.42,
+     "t1": 2.52
+    },
+    {
+     "w": "hay",
+     "t0": 2.52,
+     "t1": 2.68
+    },
+    {
+     "w": "lugares",
+     "t0": 2.68,
+     "t1": 3.0
+    },
+    {
+     "w": "donde",
+     "t0": 3.0,
+     "t1": 3.28
+    },
+    {
+     "w": "conviene",
+     "t0": 3.28,
+     "t1": 3.78
+    },
+    {
+     "w": "estar.",
+     "t0": 3.78,
+     "t1": 4.04
+    },
+    {
+     "w": "¿Adivinas",
+     "t0": 4.74,
+     "t1": 5.26
+    },
+    {
+     "w": "cuáles?",
+     "t0": 5.26,
+     "t1": 5.48
+    }
+   ]
+  },
+  {
+   "name": "s52",
+   "file": "media/L009/voz/s52.wav",
+   "dur": 2.57,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo tres los mejores asientos"
+   },
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "tres.",
+     "t0": 0.5,
+     "t1": 0.78
+    },
+    {
+     "w": "Los",
+     "t0": 1.06,
+     "t1": 1.3
+    },
+    {
+     "w": "mejores",
+     "t0": 1.3,
+     "t1": 1.66
+    },
+    {
+     "w": "asientos.",
+     "t0": 1.66,
+     "t1": 2.22
+    }
+   ]
+  },
+  {
+   "name": "s53",
+   "file": "media/L009/voz/s53.wav",
+   "dur": 7.67,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "primer lugar el polo sur como ahi la velocidad de giro es casi cero la base cientifica no sentiria ese viento de golpe"
+   },
+   "palabras": [
+    {
+     "w": "¿Primer",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "lugar?",
+     "t0": 0.34,
+     "t1": 0.58
+    },
+    {
+     "w": "El",
+     "t0": 1.4,
+     "t1": 1.56
+    },
+    {
+     "w": "Polo",
+     "t0": 1.56,
+     "t1": 1.88
+    },
+    {
+     "w": "Sur.",
+     "t0": 1.88,
+     "t1": 2.12
+    },
+    {
+     "w": "Como",
+     "t0": 2.6,
+     "t1": 2.8
+    },
+    {
+     "w": "ahí",
+     "t0": 2.8,
+     "t1": 2.96
+    },
+    {
+     "w": "la",
+     "t0": 2.96,
+     "t1": 3.08
+    },
+    {
+     "w": "velocidad",
+     "t0": 3.08,
+     "t1": 3.42
+    },
+    {
+     "w": "de",
+     "t0": 3.42,
+     "t1": 3.68
+    },
+    {
+     "w": "giro",
+     "t0": 3.68,
+     "t1": 3.94
+    },
+    {
+     "w": "es",
+     "t0": 3.94,
+     "t1": 4.06
+    },
+    {
+     "w": "casi",
+     "t0": 4.06,
+     "t1": 4.22
+    },
+    {
+     "w": "cero,",
+     "t0": 4.22,
+     "t1": 4.7
+    },
+    {
+     "w": "la",
+     "t0": 4.78,
+     "t1": 4.86
+    },
+    {
+     "w": "base",
+     "t0": 4.86,
+     "t1": 5.08
+    },
+    {
+     "w": "científica",
+     "t0": 5.08,
+     "t1": 5.84
+    },
+    {
+     "w": "no",
+     "t0": 5.84,
+     "t1": 6.0
+    },
+    {
+     "w": "sentiría",
+     "t0": 6.0,
+     "t1": 6.54
+    },
+    {
+     "w": "ese",
+     "t0": 6.54,
+     "t1": 6.7
+    },
+    {
+     "w": "viento",
+     "t0": 6.7,
+     "t1": 7.02
+    },
+    {
+     "w": "de",
+     "t0": 7.02,
+     "t1": 7.14
+    },
+    {
+     "w": "golpe.",
+     "t0": 7.14,
+     "t1": 7.32
+    }
+   ]
+  },
+  {
+   "name": "s54",
+   "file": "media/L009/voz/s54.wav",
+   "dur": 5.83,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por una vez el que se fue a vivir en medio del hielo puede decir vieron que era buena idea"
+   },
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "una",
+     "t0": 0.2,
+     "t1": 0.38
+    },
+    {
+     "w": "vez,",
+     "t0": 0.38,
+     "t1": 0.7
+    },
+    {
+     "w": "el",
+     "t0": 0.7,
+     "t1": 1.08
+    },
+    {
+     "w": "que",
+     "t0": 1.08,
+     "t1": 1.22
+    },
+    {
+     "w": "se",
+     "t0": 1.22,
+     "t1": 1.34
+    },
+    {
+     "w": "fue",
+     "t0": 1.34,
+     "t1": 1.6
+    },
+    {
+     "w": "a",
+     "t0": 1.6,
+     "t1": 1.74
+    },
+    {
+     "w": "vivir",
+     "t0": 1.74,
+     "t1": 1.92
+    },
+    {
+     "w": "en",
+     "t0": 1.92,
+     "t1": 2.18
+    },
+    {
+     "w": "medio",
+     "t0": 2.18,
+     "t1": 2.48
+    },
+    {
+     "w": "del",
+     "t0": 2.48,
+     "t1": 2.7
+    },
+    {
+     "w": "hielo",
+     "t0": 2.7,
+     "t1": 3.06
+    },
+    {
+     "w": "puede",
+     "t0": 3.06,
+     "t1": 3.36
+    },
+    {
+     "w": "decir:",
+     "t0": 3.36,
+     "t1": 3.82
+    },
+    {
+     "w": "¿vieron",
+     "t0": 4.4,
+     "t1": 4.66
+    },
+    {
+     "w": "que",
+     "t0": 4.66,
+     "t1": 4.86
+    },
+    {
+     "w": "era",
+     "t0": 4.86,
+     "t1": 5.0
+    },
+    {
+     "w": "buena",
+     "t0": 5.0,
+     "t1": 5.18
+    },
+    {
+     "w": "idea?",
+     "t0": 5.18,
+     "t1": 5.48
+    }
+   ]
+  },
+  {
+   "name": "s55",
+   "file": "media/L009/voz/s55.wav",
+   "dur": 8.36,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "eso si cerca de cero no es vacaciones afuera el resto del mundo esta patas arriba y nadie va a venir a traerte la comida"
+   },
+   "palabras": [
+    {
+     "w": "Eso",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "sí:",
+     "t0": 0.34,
+     "t1": 0.58
+    },
+    {
+     "w": "cerca",
+     "t0": 1.02,
+     "t1": 1.2
+    },
+    {
+     "w": "de",
+     "t0": 1.2,
+     "t1": 1.44
+    },
+    {
+     "w": "cero",
+     "t0": 1.44,
+     "t1": 1.7
+    },
+    {
+     "w": "no",
+     "t0": 1.7,
+     "t1": 1.88
+    },
+    {
+     "w": "es",
+     "t0": 1.88,
+     "t1": 1.98
+    },
+    {
+     "w": "vacaciones.",
+     "t0": 1.98,
+     "t1": 2.46
+    },
+    {
+     "w": "Afuera",
+     "t0": 3.04,
+     "t1": 3.4
+    },
+    {
+     "w": "el",
+     "t0": 3.4,
+     "t1": 3.54
+    },
+    {
+     "w": "resto",
+     "t0": 3.54,
+     "t1": 3.82
+    },
+    {
+     "w": "del",
+     "t0": 3.82,
+     "t1": 4.02
+    },
+    {
+     "w": "mundo",
+     "t0": 4.02,
+     "t1": 4.22
+    },
+    {
+     "w": "está",
+     "t0": 4.22,
+     "t1": 4.48
+    },
+    {
+     "w": "patas",
+     "t0": 4.48,
+     "t1": 4.88
+    },
+    {
+     "w": "arriba,",
+     "t0": 4.88,
+     "t1": 5.14
+    },
+    {
+     "w": "y",
+     "t0": 5.14,
+     "t1": 5.78
+    },
+    {
+     "w": "nadie",
+     "t0": 5.78,
+     "t1": 6.04
+    },
+    {
+     "w": "va",
+     "t0": 6.04,
+     "t1": 6.32
+    },
+    {
+     "w": "a",
+     "t0": 6.32,
+     "t1": 6.46
+    },
+    {
+     "w": "venir",
+     "t0": 6.46,
+     "t1": 6.62
+    },
+    {
+     "w": "a",
+     "t0": 6.62,
+     "t1": 6.82
+    },
+    {
+     "w": "traerte",
+     "t0": 6.82,
+     "t1": 7.22
+    },
+    {
+     "w": "la",
+     "t0": 7.22,
+     "t1": 7.38
+    },
+    {
+     "w": "comida.",
+     "t0": 7.38,
+     "t1": 7.66
+    }
+   ]
+  },
+  {
+   "name": "s56",
+   "file": "media/L009/voz/s56.wav",
+   "dur": 8.96,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "segundo lugar bajo tierra un sotano profundo bien un tunel del metro mucho mejor el viento pasa por arriba"
+   },
+   "palabras": [
+    {
+     "w": "Segundo",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "lugar:",
+     "t0": 0.36,
+     "t1": 0.56
+    },
+    {
+     "w": "bajo",
+     "t0": 0.98,
+     "t1": 1.18
+    },
+    {
+     "w": "tierra.",
+     "t0": 1.18,
+     "t1": 1.5
+    },
+    {
+     "w": "¿Un",
+     "t0": 2.08,
+     "t1": 2.2
+    },
+    {
+     "w": "sótano",
+     "t0": 2.2,
+     "t1": 2.58
+    },
+    {
+     "w": "profundo?",
+     "t0": 2.58,
+     "t1": 3.08
+    },
+    {
+     "w": "Bien.",
+     "t0": 3.68,
+     "t1": 3.82
+    },
+    {
+     "w": "¿Un",
+     "t0": 4.56,
+     "t1": 4.74
+    },
+    {
+     "w": "túnel",
+     "t0": 4.74,
+     "t1": 5.08
+    },
+    {
+     "w": "del",
+     "t0": 5.08,
+     "t1": 5.26
+    },
+    {
+     "w": "metro?",
+     "t0": 5.26,
+     "t1": 5.56
+    },
+    {
+     "w": "Mucho",
+     "t0": 6.18,
+     "t1": 6.5
+    },
+    {
+     "w": "mejor:",
+     "t0": 6.5,
+     "t1": 6.68
+    },
+    {
+     "w": "el",
+     "t0": 7.3,
+     "t1": 7.42
+    },
+    {
+     "w": "viento",
+     "t0": 7.42,
+     "t1": 7.66
+    },
+    {
+     "w": "pasa",
+     "t0": 7.66,
+     "t1": 8.0
+    },
+    {
+     "w": "por",
+     "t0": 8.0,
+     "t1": 8.24
+    },
+    {
+     "w": "arriba.",
+     "t0": 8.24,
+     "t1": 8.48
+    }
+   ]
+  },
+  {
+   "name": "s57",
+   "file": "media/L009/voz/s57.wav",
+   "dur": 8.7,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.955,
+    "tomas": 1,
+    "oido": "y si hay que elegir una ciudad moonrow elige helsinki en finlandia bien al norte y con una red enorme de tuneles"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "si",
+     "t0": 0.26,
+     "t1": 0.48
+    },
+    {
+     "w": "hay",
+     "t0": 0.48,
+     "t1": 0.7
+    },
+    {
+     "w": "que",
+     "t0": 0.7,
+     "t1": 0.86
+    },
+    {
+     "w": "elegir",
+     "t0": 0.86,
+     "t1": 1.32
+    },
+    {
+     "w": "una",
+     "t0": 1.32,
+     "t1": 1.48
+    },
+    {
+     "w": "ciudad?",
+     "t0": 1.48,
+     "t1": 1.8
+    },
+    {
+     "w": "Munroe",
+     "t0": 1.8,
+     "t1": 2.8
+    },
+    {
+     "w": "elige",
+     "t0": 2.8,
+     "t1": 3.5
+    },
+    {
+     "w": "Helsinki,",
+     "t0": 3.5,
+     "t1": 4.22
+    },
+    {
+     "w": "en",
+     "t0": 4.22,
+     "t1": 4.44
+    },
+    {
+     "w": "Finlandia:",
+     "t0": 4.44,
+     "t1": 5.2
+    },
+    {
+     "w": "bien",
+     "t0": 5.36,
+     "t1": 5.6
+    },
+    {
+     "w": "al",
+     "t0": 5.6,
+     "t1": 5.8
+    },
+    {
+     "w": "norte",
+     "t0": 5.8,
+     "t1": 6.1
+    },
+    {
+     "w": "y",
+     "t0": 6.1,
+     "t1": 6.72
+    },
+    {
+     "w": "con",
+     "t0": 6.72,
+     "t1": 6.92
+    },
+    {
+     "w": "una",
+     "t0": 6.92,
+     "t1": 7.12
+    },
+    {
+     "w": "red",
+     "t0": 7.12,
+     "t1": 7.4
+    },
+    {
+     "w": "enorme",
+     "t0": 7.4,
+     "t1": 7.76
+    },
+    {
+     "w": "de",
+     "t0": 7.76,
+     "t1": 7.98
+    },
+    {
+     "w": "túneles.",
+     "t0": 7.98,
+     "t1": 8.46
+    }
+   ]
+  },
+  {
+   "name": "s58",
+   "file": "media/L009/voz/s58.wav",
+   "dur": 2.33,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y los que justo van en avion se salvan"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "los",
+     "t0": 0.16,
+     "t1": 0.26
+    },
+    {
+     "w": "que",
+     "t0": 0.26,
+     "t1": 0.42
+    },
+    {
+     "w": "justo",
+     "t0": 0.42,
+     "t1": 0.66
+    },
+    {
+     "w": "van",
+     "t0": 0.66,
+     "t1": 0.92
+    },
+    {
+     "w": "en",
+     "t0": 0.92,
+     "t1": 1.04
+    },
+    {
+     "w": "avión?",
+     "t0": 1.04,
+     "t1": 1.36
+    },
+    {
+     "w": "¿Se",
+     "t0": 1.36,
+     "t1": 1.54
+    },
+    {
+     "w": "salvan?",
+     "t0": 1.54,
+     "t1": 2.0
+    }
+   ]
+  },
+  {
+   "name": "s59",
+   "file": "media/L009/voz/s59.wav",
+   "dur": 7.52,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "al principio ni se enteran van dentro del aire y el aire no freno el problema ya no hay donde aterrizar"
+   },
+   "palabras": [
+    {
+     "w": "Al",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "principio,",
+     "t0": 0.16,
+     "t1": 0.56
+    },
+    {
+     "w": "ni",
+     "t0": 0.56,
+     "t1": 0.86
+    },
+    {
+     "w": "se",
+     "t0": 0.86,
+     "t1": 1.0
+    },
+    {
+     "w": "enteran:",
+     "t0": 1.0,
+     "t1": 1.4
+    },
+    {
+     "w": "van",
+     "t0": 1.74,
+     "t1": 1.9
+    },
+    {
+     "w": "dentro",
+     "t0": 1.9,
+     "t1": 2.28
+    },
+    {
+     "w": "del",
+     "t0": 2.28,
+     "t1": 2.56
+    },
+    {
+     "w": "aire,",
+     "t0": 2.56,
+     "t1": 2.78
+    },
+    {
+     "w": "y",
+     "t0": 2.78,
+     "t1": 3.2
+    },
+    {
+     "w": "el",
+     "t0": 3.2,
+     "t1": 3.34
+    },
+    {
+     "w": "aire",
+     "t0": 3.34,
+     "t1": 3.52
+    },
+    {
+     "w": "no",
+     "t0": 3.52,
+     "t1": 3.74
+    },
+    {
+     "w": "frenó.",
+     "t0": 3.74,
+     "t1": 4.18
+    },
+    {
+     "w": "¿El",
+     "t0": 4.68,
+     "t1": 4.88
+    },
+    {
+     "w": "problema?",
+     "t0": 4.88,
+     "t1": 5.3
+    },
+    {
+     "w": "Ya",
+     "t0": 5.9,
+     "t1": 6.08
+    },
+    {
+     "w": "no",
+     "t0": 6.08,
+     "t1": 6.22
+    },
+    {
+     "w": "hay",
+     "t0": 6.22,
+     "t1": 6.4
+    },
+    {
+     "w": "dónde",
+     "t0": 6.4,
+     "t1": 6.66
+    },
+    {
+     "w": "aterrizar.",
+     "t0": 6.66,
+     "t1": 7.28
+    }
+   ]
+  },
+  {
+   "name": "s60",
+   "file": "media/L009/voz/s60.wav",
+   "dur": 6.62,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "eso ultimo es un razonamiento nuestro no un estudio nadie freno un planeta para probarlo por suerte"
+   },
+   "palabras": [
+    {
+     "w": "Eso",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "último",
+     "t0": 0.26,
+     "t1": 0.64
+    },
+    {
+     "w": "es",
+     "t0": 0.64,
+     "t1": 0.84
+    },
+    {
+     "w": "un",
+     "t0": 0.84,
+     "t1": 0.94
+    },
+    {
+     "w": "razonamiento",
+     "t0": 0.94,
+     "t1": 1.52
+    },
+    {
+     "w": "nuestro,",
+     "t0": 1.52,
+     "t1": 1.86
+    },
+    {
+     "w": "no",
+     "t0": 2.1,
+     "t1": 2.22
+    },
+    {
+     "w": "un",
+     "t0": 2.22,
+     "t1": 2.38
+    },
+    {
+     "w": "estudio.",
+     "t0": 2.38,
+     "t1": 2.74
+    },
+    {
+     "w": "Nadie",
+     "t0": 3.3,
+     "t1": 3.7
+    },
+    {
+     "w": "frenó",
+     "t0": 3.7,
+     "t1": 4.1
+    },
+    {
+     "w": "un",
+     "t0": 4.1,
+     "t1": 4.2
+    },
+    {
+     "w": "planeta",
+     "t0": 4.2,
+     "t1": 4.56
+    },
+    {
+     "w": "para",
+     "t0": 4.56,
+     "t1": 4.8
+    },
+    {
+     "w": "probarlo.",
+     "t0": 4.8,
+     "t1": 5.32
+    },
+    {
+     "w": "¡Por",
+     "t0": 5.72,
+     "t1": 5.9
+    },
+    {
+     "w": "suerte!",
+     "t0": 5.9,
+     "t1": 6.36
+    }
+   ]
+  },
+  {
+   "name": "s61",
+   "file": "media/L009/voz/s61.wav",
+   "dur": 11.3,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.96,
+    "tomas": 1,
+    "oido": "segun monroe casi todos moririamos pero la humanidad no se extinguiria por que quedaria gente bajo tierra y ahi empieza la segunda parte del problema"
+   },
+   "palabras": [
+    {
+     "w": "Según",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "Munroe,",
+     "t0": 0.38,
+     "t1": 1.3
+    },
+    {
+     "w": "casi",
+     "t0": 1.3,
+     "t1": 1.46
+    },
+    {
+     "w": "todos",
+     "t0": 1.46,
+     "t1": 1.8
+    },
+    {
+     "w": "moriríamos.",
+     "t0": 1.8,
+     "t1": 2.42
+    },
+    {
+     "w": "Pero",
+     "t0": 3.16,
+     "t1": 3.42
+    },
+    {
+     "w": "la",
+     "t0": 3.42,
+     "t1": 3.58
+    },
+    {
+     "w": "humanidad",
+     "t0": 3.58,
+     "t1": 4.1
+    },
+    {
+     "w": "no",
+     "t0": 4.1,
+     "t1": 4.38
+    },
+    {
+     "w": "se",
+     "t0": 4.38,
+     "t1": 4.56
+    },
+    {
+     "w": "extinguiría.",
+     "t0": 4.56,
+     "t1": 5.24
+    },
+    {
+     "w": "¿Por",
+     "t0": 5.7,
+     "t1": 5.84
+    },
+    {
+     "w": "qué?",
+     "t0": 5.84,
+     "t1": 6.04
+    },
+    {
+     "w": "Quedaría",
+     "t0": 6.72,
+     "t1": 7.06
+    },
+    {
+     "w": "gente",
+     "t0": 7.06,
+     "t1": 7.46
+    },
+    {
+     "w": "bajo",
+     "t0": 7.46,
+     "t1": 7.72
+    },
+    {
+     "w": "tierra.",
+     "t0": 7.72,
+     "t1": 8.1
+    },
+    {
+     "w": "Y",
+     "t0": 8.88,
+     "t1": 8.96
+    },
+    {
+     "w": "ahí",
+     "t0": 8.96,
+     "t1": 9.1
+    },
+    {
+     "w": "empieza",
+     "t0": 9.1,
+     "t1": 9.54
+    },
+    {
+     "w": "la",
+     "t0": 9.54,
+     "t1": 9.74
+    },
+    {
+     "w": "segunda",
+     "t0": 9.74,
+     "t1": 10.04
+    },
+    {
+     "w": "parte",
+     "t0": 10.04,
+     "t1": 10.38
+    },
+    {
+     "w": "del",
+     "t0": 10.38,
+     "t1": 10.6
+    },
+    {
+     "w": "problema.",
+     "t0": 10.6,
+     "t1": 11.0
+    }
+   ]
+  },
+  {
+   "name": "s62",
+   "file": "media/L009/voz/s62.wav",
+   "dur": 7.98,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "bien sobreviviste en el metro de helsinki sales a la calle miras el cielo y el sol no se mueve y ahora"
+   },
+   "palabras": [
+    {
+     "w": "Bien.",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "Sobreviviste",
+     "t0": 1.14,
+     "t1": 1.62
+    },
+    {
+     "w": "en",
+     "t0": 1.62,
+     "t1": 1.76
+    },
+    {
+     "w": "el",
+     "t0": 1.76,
+     "t1": 1.86
+    },
+    {
+     "w": "metro",
+     "t0": 1.86,
+     "t1": 2.14
+    },
+    {
+     "w": "de",
+     "t0": 2.14,
+     "t1": 2.28
+    },
+    {
+     "w": "Helsinki.",
+     "t0": 2.28,
+     "t1": 2.86
+    },
+    {
+     "w": "Sales",
+     "t0": 3.54,
+     "t1": 3.82
+    },
+    {
+     "w": "a",
+     "t0": 3.82,
+     "t1": 4.06
+    },
+    {
+     "w": "la",
+     "t0": 4.06,
+     "t1": 4.16
+    },
+    {
+     "w": "calle,",
+     "t0": 4.16,
+     "t1": 4.44
+    },
+    {
+     "w": "miras",
+     "t0": 4.6,
+     "t1": 4.88
+    },
+    {
+     "w": "el",
+     "t0": 4.88,
+     "t1": 5.0
+    },
+    {
+     "w": "cielo…",
+     "t0": 5.0,
+     "t1": 5.24
+    },
+    {
+     "w": "y",
+     "t0": 5.24,
+     "t1": 5.76
+    },
+    {
+     "w": "el",
+     "t0": 5.76,
+     "t1": 5.88
+    },
+    {
+     "w": "Sol",
+     "t0": 5.88,
+     "t1": 6.06
+    },
+    {
+     "w": "no",
+     "t0": 6.06,
+     "t1": 6.28
+    },
+    {
+     "w": "se",
+     "t0": 6.28,
+     "t1": 6.42
+    },
+    {
+     "w": "mueve.",
+     "t0": 6.42,
+     "t1": 6.76
+    },
+    {
+     "w": "¿Y",
+     "t0": 7.28,
+     "t1": 7.4
+    },
+    {
+     "w": "ahora?",
+     "t0": 7.4,
+     "t1": 7.62
+    }
+   ]
+  },
+  {
+   "name": "s63",
+   "file": "media/L009/voz/s63.wav",
+   "dur": 2.52,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo cuatro y si no vuelve a arrancar"
+   },
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "cuatro.",
+     "t0": 0.48,
+     "t1": 0.8
+    },
+    {
+     "w": "¿Y",
+     "t0": 0.8,
+     "t1": 1.3
+    },
+    {
+     "w": "si",
+     "t0": 1.3,
+     "t1": 1.42
+    },
+    {
+     "w": "no",
+     "t0": 1.42,
+     "t1": 1.54
+    },
+    {
+     "w": "vuelve",
+     "t0": 1.54,
+     "t1": 1.8
+    },
+    {
+     "w": "a",
+     "t0": 1.8,
+     "t1": 1.88
+    },
+    {
+     "w": "arrancar?",
+     "t0": 1.88,
+     "t1": 2.28
+    }
+   ]
+  },
+  {
+   "name": "s64",
+   "file": "media/L009/voz/s64.wav",
+   "dur": 7.17,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sin giro el dia y la noche dependen solo de la vuelta alrededor del sol cada uno duraria unos seis meses"
+   },
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "giro,",
+     "t0": 0.2,
+     "t1": 0.52
+    },
+    {
+     "w": "el",
+     "t0": 0.52,
+     "t1": 0.66
+    },
+    {
+     "w": "día",
+     "t0": 0.66,
+     "t1": 0.86
+    },
+    {
+     "w": "y",
+     "t0": 0.86,
+     "t1": 1.0
+    },
+    {
+     "w": "la",
+     "t0": 1.0,
+     "t1": 1.12
+    },
+    {
+     "w": "noche",
+     "t0": 1.12,
+     "t1": 1.36
+    },
+    {
+     "w": "dependen",
+     "t0": 1.36,
+     "t1": 1.94
+    },
+    {
+     "w": "solo",
+     "t0": 1.94,
+     "t1": 2.18
+    },
+    {
+     "w": "de",
+     "t0": 2.18,
+     "t1": 2.36
+    },
+    {
+     "w": "la",
+     "t0": 2.36,
+     "t1": 2.44
+    },
+    {
+     "w": "vuelta",
+     "t0": 2.44,
+     "t1": 2.7
+    },
+    {
+     "w": "alrededor",
+     "t0": 2.7,
+     "t1": 3.14
+    },
+    {
+     "w": "del",
+     "t0": 3.14,
+     "t1": 3.58
+    },
+    {
+     "w": "Sol.",
+     "t0": 3.58,
+     "t1": 3.86
+    },
+    {
+     "w": "Cada",
+     "t0": 4.42,
+     "t1": 4.7
+    },
+    {
+     "w": "uno",
+     "t0": 4.7,
+     "t1": 5.02
+    },
+    {
+     "w": "duraría",
+     "t0": 5.02,
+     "t1": 5.56
+    },
+    {
+     "w": "unos",
+     "t0": 5.56,
+     "t1": 5.8
+    },
+    {
+     "w": "seis",
+     "t0": 5.8,
+     "t1": 6.2
+    },
+    {
+     "w": "meses.",
+     "t0": 6.2,
+     "t1": 6.64
+    }
+   ]
+  },
+  {
+   "name": "s65",
+   "file": "media/L009/voz/s65.wav",
+   "dur": 7.36,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "imagina el lunes un lunes de seis meses y el que te dice nos vemos manana se despide hasta el ano que viene"
+   },
+   "palabras": [
+    {
+     "w": "Imagina",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.5,
+     "t1": 0.6
+    },
+    {
+     "w": "lunes.",
+     "t0": 0.6,
+     "t1": 0.92
+    },
+    {
+     "w": "¡Un",
+     "t0": 1.26,
+     "t1": 1.4
+    },
+    {
+     "w": "lunes",
+     "t0": 1.4,
+     "t1": 1.72
+    },
+    {
+     "w": "de",
+     "t0": 1.72,
+     "t1": 1.9
+    },
+    {
+     "w": "seis",
+     "t0": 1.9,
+     "t1": 2.12
+    },
+    {
+     "w": "meses!",
+     "t0": 2.12,
+     "t1": 2.48
+    },
+    {
+     "w": "Y",
+     "t0": 2.48,
+     "t1": 3.02
+    },
+    {
+     "w": "el",
+     "t0": 3.02,
+     "t1": 3.12
+    },
+    {
+     "w": "que",
+     "t0": 3.12,
+     "t1": 3.24
+    },
+    {
+     "w": "te",
+     "t0": 3.24,
+     "t1": 3.36
+    },
+    {
+     "w": "dice",
+     "t0": 3.36,
+     "t1": 3.68
+    },
+    {
+     "w": "\"nos",
+     "t0": 3.68,
+     "t1": 4.24
+    },
+    {
+     "w": "vemos",
+     "t0": 4.24,
+     "t1": 4.62
+    },
+    {
+     "w": "mañana\"",
+     "t0": 4.62,
+     "t1": 5.08
+    },
+    {
+     "w": "se",
+     "t0": 5.54,
+     "t1": 5.72
+    },
+    {
+     "w": "despide",
+     "t0": 5.72,
+     "t1": 6.18
+    },
+    {
+     "w": "hasta",
+     "t0": 6.18,
+     "t1": 6.38
+    },
+    {
+     "w": "el",
+     "t0": 6.38,
+     "t1": 6.58
+    },
+    {
+     "w": "año",
+     "t0": 6.58,
+     "t1": 6.74
+    },
+    {
+     "w": "que",
+     "t0": 6.74,
+     "t1": 6.9
+    },
+    {
+     "w": "viene.",
+     "t0": 6.9,
+     "t1": 7.1
+    }
+   ]
+  },
+  {
+   "name": "s66",
+   "file": "media/L009/voz/s66.wav",
+   "dur": 6.87,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu cuerpo tampoco lo entenderia el reloj interno el que te da sueno de noche quedaria completamente perdido"
+   },
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "cuerpo",
+     "t0": 0.14,
+     "t1": 0.4
+    },
+    {
+     "w": "tampoco",
+     "t0": 0.4,
+     "t1": 0.72
+    },
+    {
+     "w": "lo",
+     "t0": 0.72,
+     "t1": 1.04
+    },
+    {
+     "w": "entendería.",
+     "t0": 1.04,
+     "t1": 1.72
+    },
+    {
+     "w": "El",
+     "t0": 2.2,
+     "t1": 2.38
+    },
+    {
+     "w": "reloj",
+     "t0": 2.38,
+     "t1": 2.8
+    },
+    {
+     "w": "interno,",
+     "t0": 2.8,
+     "t1": 3.34
+    },
+    {
+     "w": "el",
+     "t0": 3.56,
+     "t1": 3.72
+    },
+    {
+     "w": "que",
+     "t0": 3.72,
+     "t1": 3.84
+    },
+    {
+     "w": "te",
+     "t0": 3.84,
+     "t1": 3.96
+    },
+    {
+     "w": "da",
+     "t0": 3.96,
+     "t1": 4.1
+    },
+    {
+     "w": "sueño",
+     "t0": 4.1,
+     "t1": 4.42
+    },
+    {
+     "w": "de",
+     "t0": 4.42,
+     "t1": 4.52
+    },
+    {
+     "w": "noche,",
+     "t0": 4.52,
+     "t1": 4.76
+    },
+    {
+     "w": "quedaría",
+     "t0": 4.92,
+     "t1": 5.26
+    },
+    {
+     "w": "completamente",
+     "t0": 5.26,
+     "t1": 5.86
+    },
+    {
+     "w": "perdido.",
+     "t0": 5.86,
+     "t1": 6.54
+    }
+   ]
+  },
+  {
+   "name": "s67",
+   "file": "media/L009/voz/s67.wav",
+   "dur": 4.09,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.929,
+    "tomas": 1,
+    "oido": "hay algun planeta si que casi no gire si y lo tenemos al lado"
+   },
+   "palabras": [
+    {
+     "w": "¿Hay",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "algún",
+     "t0": 0.2,
+     "t1": 0.5
+    },
+    {
+     "w": "planeta",
+     "t0": 0.5,
+     "t1": 0.98
+    },
+    {
+     "w": "así,",
+     "t0": 0.98,
+     "t1": 1.32
+    },
+    {
+     "w": "que",
+     "t0": 1.32,
+     "t1": 1.38
+    },
+    {
+     "w": "casi",
+     "t0": 1.38,
+     "t1": 1.58
+    },
+    {
+     "w": "no",
+     "t0": 1.58,
+     "t1": 1.74
+    },
+    {
+     "w": "gire?",
+     "t0": 1.74,
+     "t1": 1.98
+    },
+    {
+     "w": "Sí.",
+     "t0": 2.14,
+     "t1": 2.26
+    },
+    {
+     "w": "Y",
+     "t0": 2.9,
+     "t1": 3.04
+    },
+    {
+     "w": "lo",
+     "t0": 3.04,
+     "t1": 3.14
+    },
+    {
+     "w": "tenemos",
+     "t0": 3.14,
+     "t1": 3.38
+    },
+    {
+     "w": "al",
+     "t0": 3.38,
+     "t1": 3.62
+    },
+    {
+     "w": "lado.",
+     "t0": 3.62,
+     "t1": 3.8
+    }
+   ]
+  },
+  {
+   "name": "s68",
+   "file": "media/L009/voz/s68.wav",
+   "dur": 6.36,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.938,
+    "tomas": 1,
+    "oido": "venos tarda doscientos cuarenta y tres dias nuestros en dar una sola vuelta sobre si mismo"
+   },
+   "palabras": [
+    {
+     "w": "Venus.",
+     "t0": 0,
+     "t1": 1.28
+    },
+    {
+     "w": "Tarda",
+     "t0": 1.28,
+     "t1": 1.62
+    },
+    {
+     "w": "doscientos",
+     "t0": 1.62,
+     "t1": 1.935
+    },
+    {
+     "w": "cuarenta",
+     "t0": 1.935,
+     "t1": 2.25
+    },
+    {
+     "w": "y",
+     "t0": 2.25,
+     "t1": 2.565
+    },
+    {
+     "w": "tres",
+     "t0": 2.565,
+     "t1": 2.88
+    },
+    {
+     "w": "días",
+     "t0": 2.88,
+     "t1": 3.16
+    },
+    {
+     "w": "nuestros",
+     "t0": 3.16,
+     "t1": 3.64
+    },
+    {
+     "w": "en",
+     "t0": 3.64,
+     "t1": 4.3
+    },
+    {
+     "w": "dar",
+     "t0": 4.3,
+     "t1": 4.46
+    },
+    {
+     "w": "una",
+     "t0": 4.46,
+     "t1": 4.66
+    },
+    {
+     "w": "sola",
+     "t0": 4.66,
+     "t1": 4.86
+    },
+    {
+     "w": "vuelta",
+     "t0": 4.86,
+     "t1": 5.2
+    },
+    {
+     "w": "sobre",
+     "t0": 5.2,
+     "t1": 5.5
+    },
+    {
+     "w": "sí",
+     "t0": 5.5,
+     "t1": 5.74
+    },
+    {
+     "w": "mismo.",
+     "t0": 5.74,
+     "t1": 6.12
+    }
+   ]
+  },
+  {
+   "name": "s69",
+   "file": "media/L009/voz/s69.wav",
+   "dur": 8.66,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en dar la vuelta al sol tarda doscientos veinticinco si oiste bien gira tan lento que su ano termina antes que su vuelta"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "en",
+     "t0": 0.16,
+     "t1": 0.26
+    },
+    {
+     "w": "dar",
+     "t0": 0.26,
+     "t1": 0.4
+    },
+    {
+     "w": "la",
+     "t0": 0.4,
+     "t1": 0.54
+    },
+    {
+     "w": "vuelta",
+     "t0": 0.54,
+     "t1": 0.74
+    },
+    {
+     "w": "al",
+     "t0": 0.74,
+     "t1": 0.94
+    },
+    {
+     "w": "Sol",
+     "t0": 0.94,
+     "t1": 1.12
+    },
+    {
+     "w": "tarda",
+     "t0": 1.12,
+     "t1": 1.6
+    },
+    {
+     "w": "doscientos",
+     "t0": 1.6,
+     "t1": 2.25
+    },
+    {
+     "w": "veinticinco.",
+     "t0": 2.25,
+     "t1": 2.9
+    },
+    {
+     "w": "Sí,",
+     "t0": 3.5,
+     "t1": 3.98
+    },
+    {
+     "w": "oíste",
+     "t0": 4.34,
+     "t1": 4.7
+    },
+    {
+     "w": "bien:",
+     "t0": 4.7,
+     "t1": 4.94
+    },
+    {
+     "w": "gira",
+     "t0": 5.54,
+     "t1": 5.84
+    },
+    {
+     "w": "tan",
+     "t0": 5.84,
+     "t1": 6.02
+    },
+    {
+     "w": "lento",
+     "t0": 6.02,
+     "t1": 6.4
+    },
+    {
+     "w": "que",
+     "t0": 6.4,
+     "t1": 6.52
+    },
+    {
+     "w": "su",
+     "t0": 6.52,
+     "t1": 6.7
+    },
+    {
+     "w": "año",
+     "t0": 6.7,
+     "t1": 6.88
+    },
+    {
+     "w": "termina",
+     "t0": 6.88,
+     "t1": 7.38
+    },
+    {
+     "w": "antes",
+     "t0": 7.38,
+     "t1": 7.64
+    },
+    {
+     "w": "que",
+     "t0": 7.64,
+     "t1": 7.86
+    },
+    {
+     "w": "su",
+     "t0": 7.86,
+     "t1": 8.0
+    },
+    {
+     "w": "vuelta.",
+     "t0": 8.0,
+     "t1": 8.26
+    }
+   ]
+  },
+  {
+   "name": "s70",
+   "file": "media/L009/voz/s70.wav",
+   "dur": 8.08,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "en su ecuador el suelo se mueve a unos seis cinco km por hora podrias ganarle trotando si no fuera venus claro"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "su",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "ecuador,",
+     "t0": 0.32,
+     "t1": 0.66
+    },
+    {
+     "w": "el",
+     "t0": 1.22,
+     "t1": 1.42
+    },
+    {
+     "w": "suelo",
+     "t0": 1.42,
+     "t1": 1.68
+    },
+    {
+     "w": "se",
+     "t0": 1.68,
+     "t1": 1.82
+    },
+    {
+     "w": "mueve",
+     "t0": 1.82,
+     "t1": 2.1
+    },
+    {
+     "w": "a",
+     "t0": 2.1,
+     "t1": 2.22
+    },
+    {
+     "w": "unos",
+     "t0": 2.22,
+     "t1": 2.38
+    },
+    {
+     "w": "seis",
+     "t0": 2.38,
+     "t1": 2.68
+    },
+    {
+     "w": "kilómetros",
+     "t0": 2.68,
+     "t1": 2.973
+    },
+    {
+     "w": "y",
+     "t0": 2.973,
+     "t1": 3.267
+    },
+    {
+     "w": "medio",
+     "t0": 3.267,
+     "t1": 3.56
+    },
+    {
+     "w": "por",
+     "t0": 3.56,
+     "t1": 3.92
+    },
+    {
+     "w": "hora.",
+     "t0": 3.92,
+     "t1": 4.12
+    },
+    {
+     "w": "¡Podrías",
+     "t0": 4.78,
+     "t1": 5.3
+    },
+    {
+     "w": "ganarle",
+     "t0": 5.3,
+     "t1": 5.8
+    },
+    {
+     "w": "trotando!",
+     "t0": 5.8,
+     "t1": 6.36
+    },
+    {
+     "w": "Si",
+     "t0": 6.62,
+     "t1": 6.8
+    },
+    {
+     "w": "no",
+     "t0": 6.8,
+     "t1": 6.92
+    },
+    {
+     "w": "fuera",
+     "t0": 6.92,
+     "t1": 7.12
+    },
+    {
+     "w": "Venus,",
+     "t0": 7.12,
+     "t1": 7.44
+    },
+    {
+     "w": "claro.",
+     "t0": 7.66,
+     "t1": 7.76
+    }
+   ]
+  },
+  {
+   "name": "s71",
+   "file": "media/L009/voz/s71.wav",
+   "dur": 6.23,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los huracanes se terminarian porque para girar necesitan que gire el planeta primera buena noticia del dia"
+   },
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "huracanes",
+     "t0": 0.18,
+     "t1": 0.74
+    },
+    {
+     "w": "se",
+     "t0": 0.74,
+     "t1": 0.92
+    },
+    {
+     "w": "terminarían,",
+     "t0": 0.92,
+     "t1": 1.58
+    },
+    {
+     "w": "porque",
+     "t0": 1.58,
+     "t1": 1.82
+    },
+    {
+     "w": "para",
+     "t0": 1.82,
+     "t1": 2.08
+    },
+    {
+     "w": "girar",
+     "t0": 2.08,
+     "t1": 2.48
+    },
+    {
+     "w": "necesitan",
+     "t0": 2.48,
+     "t1": 3.1
+    },
+    {
+     "w": "que",
+     "t0": 3.1,
+     "t1": 3.24
+    },
+    {
+     "w": "gire",
+     "t0": 3.24,
+     "t1": 3.54
+    },
+    {
+     "w": "el",
+     "t0": 3.54,
+     "t1": 3.68
+    },
+    {
+     "w": "planeta.",
+     "t0": 3.68,
+     "t1": 4.02
+    },
+    {
+     "w": "¡Primera",
+     "t0": 4.4,
+     "t1": 4.84
+    },
+    {
+     "w": "buena",
+     "t0": 4.84,
+     "t1": 4.98
+    },
+    {
+     "w": "noticia",
+     "t0": 4.98,
+     "t1": 5.58
+    },
+    {
+     "w": "del",
+     "t0": 5.58,
+     "t1": 5.76
+    },
+    {
+     "w": "día!",
+     "t0": 5.76,
+     "t1": 5.96
+    }
+   ]
+  },
+  {
+   "name": "s72",
+   "file": "media/L009/voz/s72.wav",
+   "dur": 7.24,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la mala el campo magnetico es el escudo que nos cubre de la radiacion y sin giro es probable que se apague"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "mala:",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "el",
+     "t0": 0.86,
+     "t1": 0.96
+    },
+    {
+     "w": "campo",
+     "t0": 0.96,
+     "t1": 1.26
+    },
+    {
+     "w": "magnético.",
+     "t0": 1.26,
+     "t1": 1.98
+    },
+    {
+     "w": "Es",
+     "t0": 2.48,
+     "t1": 2.72
+    },
+    {
+     "w": "el",
+     "t0": 2.72,
+     "t1": 2.84
+    },
+    {
+     "w": "escudo",
+     "t0": 2.84,
+     "t1": 3.18
+    },
+    {
+     "w": "que",
+     "t0": 3.18,
+     "t1": 3.32
+    },
+    {
+     "w": "nos",
+     "t0": 3.32,
+     "t1": 3.46
+    },
+    {
+     "w": "cubre",
+     "t0": 3.46,
+     "t1": 3.82
+    },
+    {
+     "w": "de",
+     "t0": 3.82,
+     "t1": 3.92
+    },
+    {
+     "w": "la",
+     "t0": 3.92,
+     "t1": 4.04
+    },
+    {
+     "w": "radiación,",
+     "t0": 4.04,
+     "t1": 4.6
+    },
+    {
+     "w": "y",
+     "t0": 4.6,
+     "t1": 5.02
+    },
+    {
+     "w": "sin",
+     "t0": 5.02,
+     "t1": 5.18
+    },
+    {
+     "w": "giro",
+     "t0": 5.18,
+     "t1": 5.54
+    },
+    {
+     "w": "es",
+     "t0": 5.54,
+     "t1": 5.88
+    },
+    {
+     "w": "probable",
+     "t0": 5.88,
+     "t1": 6.3
+    },
+    {
+     "w": "que",
+     "t0": 6.3,
+     "t1": 6.56
+    },
+    {
+     "w": "se",
+     "t0": 6.56,
+     "t1": 6.68
+    },
+    {
+     "w": "apague.",
+     "t0": 6.68,
+     "t1": 7.0
+    }
+   ]
+  },
+  {
+   "name": "s73",
+   "file": "media/L009/voz/s73.wav",
+   "dur": 4.1,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahora lo que casi nadie se imagina que pasa con los oceanos"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "ahora",
+     "t0": 0.14,
+     "t1": 0.42
+    },
+    {
+     "w": "lo",
+     "t0": 0.42,
+     "t1": 0.62
+    },
+    {
+     "w": "que",
+     "t0": 0.62,
+     "t1": 0.74
+    },
+    {
+     "w": "casi",
+     "t0": 0.74,
+     "t1": 0.96
+    },
+    {
+     "w": "nadie",
+     "t0": 0.96,
+     "t1": 1.26
+    },
+    {
+     "w": "se",
+     "t0": 1.26,
+     "t1": 1.46
+    },
+    {
+     "w": "imagina.",
+     "t0": 1.46,
+     "t1": 2.0
+    },
+    {
+     "w": "¿Qué",
+     "t0": 2.4,
+     "t1": 2.56
+    },
+    {
+     "w": "pasa",
+     "t0": 2.56,
+     "t1": 2.9
+    },
+    {
+     "w": "con",
+     "t0": 2.9,
+     "t1": 3.12
+    },
+    {
+     "w": "los",
+     "t0": 3.12,
+     "t1": 3.26
+    },
+    {
+     "w": "océanos?",
+     "t0": 3.26,
+     "t1": 3.8
+    }
+   ]
+  },
+  {
+   "name": "s74",
+   "file": "media/L009/voz/s74.wav",
+   "dur": 7.41,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.87,
+    "tomas": 1,
+    "oido": "la tierra no es una bola perfecta al girarse en sancha como la falda de una bailarina es mas gordita en el ecuador"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "Tierra",
+     "t0": 0.16,
+     "t1": 0.44
+    },
+    {
+     "w": "no",
+     "t0": 0.44,
+     "t1": 0.78
+    },
+    {
+     "w": "es",
+     "t0": 0.78,
+     "t1": 0.9
+    },
+    {
+     "w": "una",
+     "t0": 0.9,
+     "t1": 1.06
+    },
+    {
+     "w": "bola",
+     "t0": 1.06,
+     "t1": 1.26
+    },
+    {
+     "w": "perfecta.",
+     "t0": 1.26,
+     "t1": 1.96
+    },
+    {
+     "w": "Al",
+     "t0": 2.12,
+     "t1": 2.36
+    },
+    {
+     "w": "girar",
+     "t0": 2.36,
+     "t1": 2.713
+    },
+    {
+     "w": "se",
+     "t0": 2.713,
+     "t1": 3.067
+    },
+    {
+     "w": "ensancha,",
+     "t0": 3.067,
+     "t1": 3.42
+    },
+    {
+     "w": "como",
+     "t0": 3.42,
+     "t1": 3.66
+    },
+    {
+     "w": "la",
+     "t0": 3.66,
+     "t1": 3.8
+    },
+    {
+     "w": "falda",
+     "t0": 3.8,
+     "t1": 4.14
+    },
+    {
+     "w": "de",
+     "t0": 4.14,
+     "t1": 4.26
+    },
+    {
+     "w": "una",
+     "t0": 4.26,
+     "t1": 4.38
+    },
+    {
+     "w": "bailarina.",
+     "t0": 4.38,
+     "t1": 4.92
+    },
+    {
+     "w": "¡Es",
+     "t0": 5.36,
+     "t1": 5.7
+    },
+    {
+     "w": "más",
+     "t0": 5.7,
+     "t1": 5.9
+    },
+    {
+     "w": "gordita",
+     "t0": 5.9,
+     "t1": 6.44
+    },
+    {
+     "w": "en",
+     "t0": 6.44,
+     "t1": 6.56
+    },
+    {
+     "w": "el",
+     "t0": 6.56,
+     "t1": 6.66
+    },
+    {
+     "w": "ecuador!",
+     "t0": 6.66,
+     "t1": 6.84
+    }
+   ]
+  },
+  {
+   "name": "s75",
+   "file": "media/L009/voz/s75.wav",
+   "dur": 7.99,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.95,
+    "tomas": 1,
+    "oido": "y el agua acompana en el ecuador el mar esta avultado unos ocho kilometros que lo sostiene ahi el giro"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "el",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "agua",
+     "t0": 0.26,
+     "t1": 0.52
+    },
+    {
+     "w": "acompaña:",
+     "t0": 0.52,
+     "t1": 1.26
+    },
+    {
+     "w": "en",
+     "t0": 1.74,
+     "t1": 1.9
+    },
+    {
+     "w": "el",
+     "t0": 1.9,
+     "t1": 2.02
+    },
+    {
+     "w": "ecuador,",
+     "t0": 2.02,
+     "t1": 2.32
+    },
+    {
+     "w": "el",
+     "t0": 2.92,
+     "t1": 3.1
+    },
+    {
+     "w": "mar",
+     "t0": 3.1,
+     "t1": 3.26
+    },
+    {
+     "w": "está",
+     "t0": 3.26,
+     "t1": 3.56
+    },
+    {
+     "w": "abultado",
+     "t0": 3.56,
+     "t1": 4.14
+    },
+    {
+     "w": "unos",
+     "t0": 4.14,
+     "t1": 4.32
+    },
+    {
+     "w": "ocho",
+     "t0": 4.32,
+     "t1": 4.64
+    },
+    {
+     "w": "kilómetros.",
+     "t0": 4.64,
+     "t1": 5.26
+    },
+    {
+     "w": "¿Qué",
+     "t0": 5.8,
+     "t1": 5.98
+    },
+    {
+     "w": "lo",
+     "t0": 5.98,
+     "t1": 6.14
+    },
+    {
+     "w": "sostiene",
+     "t0": 6.14,
+     "t1": 6.6
+    },
+    {
+     "w": "ahí?",
+     "t0": 6.6,
+     "t1": 6.8
+    },
+    {
+     "w": "El",
+     "t0": 7.22,
+     "t1": 7.32
+    },
+    {
+     "w": "giro.",
+     "t0": 7.32,
+     "t1": 7.62
+    }
+   ]
+  },
+  {
+   "name": "s76",
+   "file": "media/L009/voz/s76.wav",
+   "dur": 10.61,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pruebalo con un balde de agua si lo haces girar rapido por encima de tu cabeza el agua no se cae si paras bueno ten una toalla cerca"
+   },
+   "palabras": [
+    {
+     "w": "Pruébalo",
+     "t0": 0,
+     "t1": 0.56
+    },
+    {
+     "w": "con",
+     "t0": 0.56,
+     "t1": 0.74
+    },
+    {
+     "w": "un",
+     "t0": 0.74,
+     "t1": 0.88
+    },
+    {
+     "w": "balde",
+     "t0": 0.88,
+     "t1": 1.28
+    },
+    {
+     "w": "de",
+     "t0": 1.28,
+     "t1": 1.38
+    },
+    {
+     "w": "agua.",
+     "t0": 1.38,
+     "t1": 1.66
+    },
+    {
+     "w": "Si",
+     "t0": 2.28,
+     "t1": 2.52
+    },
+    {
+     "w": "lo",
+     "t0": 2.52,
+     "t1": 2.66
+    },
+    {
+     "w": "haces",
+     "t0": 2.66,
+     "t1": 2.88
+    },
+    {
+     "w": "girar",
+     "t0": 2.88,
+     "t1": 3.24
+    },
+    {
+     "w": "rápido",
+     "t0": 3.24,
+     "t1": 3.52
+    },
+    {
+     "w": "por",
+     "t0": 3.52,
+     "t1": 3.8
+    },
+    {
+     "w": "encima",
+     "t0": 3.8,
+     "t1": 4.1
+    },
+    {
+     "w": "de",
+     "t0": 4.1,
+     "t1": 4.26
+    },
+    {
+     "w": "tu",
+     "t0": 4.26,
+     "t1": 4.38
+    },
+    {
+     "w": "cabeza,",
+     "t0": 4.38,
+     "t1": 4.76
+    },
+    {
+     "w": "el",
+     "t0": 5.46,
+     "t1": 5.58
+    },
+    {
+     "w": "agua",
+     "t0": 5.58,
+     "t1": 5.84
+    },
+    {
+     "w": "no",
+     "t0": 5.84,
+     "t1": 6.12
+    },
+    {
+     "w": "se",
+     "t0": 6.12,
+     "t1": 6.28
+    },
+    {
+     "w": "cae.",
+     "t0": 6.28,
+     "t1": 6.64
+    },
+    {
+     "w": "Si",
+     "t0": 7.14,
+     "t1": 7.34
+    },
+    {
+     "w": "paras…",
+     "t0": 7.34,
+     "t1": 7.58
+    },
+    {
+     "w": "bueno,",
+     "t0": 8.3,
+     "t1": 8.44
+    },
+    {
+     "w": "ten",
+     "t0": 9.26,
+     "t1": 9.42
+    },
+    {
+     "w": "una",
+     "t0": 9.42,
+     "t1": 9.66
+    },
+    {
+     "w": "toalla",
+     "t0": 9.66,
+     "t1": 9.98
+    },
+    {
+     "w": "cerca.",
+     "t0": 9.98,
+     "t1": 10.26
+    }
+   ]
+  },
+  {
+   "name": "s77",
+   "file": "media/L009/voz/s77.wav",
+   "dur": 9.28,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "sin giro esa agua se va de a poco hacia los polos lo calculo wittl fratschek una especialista en mapas con un programa de computadora"
+   },
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "giro,",
+     "t0": 0.22,
+     "t1": 0.62
+    },
+    {
+     "w": "esa",
+     "t0": 0.9,
+     "t1": 1.22
+    },
+    {
+     "w": "agua",
+     "t0": 1.22,
+     "t1": 1.58
+    },
+    {
+     "w": "se",
+     "t0": 1.58,
+     "t1": 1.8
+    },
+    {
+     "w": "va",
+     "t0": 1.8,
+     "t1": 1.96
+    },
+    {
+     "w": "de",
+     "t0": 1.96,
+     "t1": 2.1
+    },
+    {
+     "w": "a",
+     "t0": 2.1,
+     "t1": 2.18
+    },
+    {
+     "w": "poco",
+     "t0": 2.18,
+     "t1": 2.4
+    },
+    {
+     "w": "hacia",
+     "t0": 2.4,
+     "t1": 2.68
+    },
+    {
+     "w": "los",
+     "t0": 2.68,
+     "t1": 2.86
+    },
+    {
+     "w": "polos.",
+     "t0": 2.86,
+     "t1": 3.34
+    },
+    {
+     "w": "Lo",
+     "t0": 3.62,
+     "t1": 3.9
+    },
+    {
+     "w": "calculó",
+     "t0": 3.9,
+     "t1": 4.44
+    },
+    {
+     "w": "Witold",
+     "t0": 4.44,
+     "t1": 4.927
+    },
+    {
+     "w": "Fraczek,",
+     "t0": 4.927,
+     "t1": 5.413
+    },
+    {
+     "w": "un",
+     "t0": 5.413,
+     "t1": 5.9
+    },
+    {
+     "w": "especialista",
+     "t0": 5.9,
+     "t1": 6.56
+    },
+    {
+     "w": "en",
+     "t0": 6.56,
+     "t1": 6.7
+    },
+    {
+     "w": "mapas,",
+     "t0": 6.7,
+     "t1": 7.18
+    },
+    {
+     "w": "con",
+     "t0": 7.18,
+     "t1": 7.64
+    },
+    {
+     "w": "un",
+     "t0": 7.64,
+     "t1": 7.78
+    },
+    {
+     "w": "programa",
+     "t0": 7.78,
+     "t1": 8.24
+    },
+    {
+     "w": "de",
+     "t0": 8.24,
+     "t1": 8.44
+    },
+    {
+     "w": "computadora.",
+     "t0": 8.44,
+     "t1": 9.04
+    }
+   ]
+  },
+  {
+   "name": "s78",
+   "file": "media/L009/voz/s78.wav",
+   "dur": 8.06,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.927,
+    "tomas": 1,
+    "oido": "el resultado un solo mega continente que rodea el ecuador como un cinturon y dos oceanos enormes uno en cada polo"
+   },
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "resultado?",
+     "t0": 0.2,
+     "t1": 0.66
+    },
+    {
+     "w": "Un",
+     "t0": 1.4,
+     "t1": 1.54
+    },
+    {
+     "w": "solo",
+     "t0": 1.54,
+     "t1": 1.78
+    },
+    {
+     "w": "megacontinente",
+     "t0": 1.78,
+     "t1": 2.64
+    },
+    {
+     "w": "que",
+     "t0": 2.64,
+     "t1": 2.8
+    },
+    {
+     "w": "rodea",
+     "t0": 2.8,
+     "t1": 3.18
+    },
+    {
+     "w": "el",
+     "t0": 3.18,
+     "t1": 3.26
+    },
+    {
+     "w": "ecuador",
+     "t0": 3.26,
+     "t1": 3.64
+    },
+    {
+     "w": "como",
+     "t0": 3.64,
+     "t1": 3.86
+    },
+    {
+     "w": "un",
+     "t0": 3.86,
+     "t1": 4.06
+    },
+    {
+     "w": "cinturón,",
+     "t0": 4.06,
+     "t1": 4.64
+    },
+    {
+     "w": "y",
+     "t0": 4.64,
+     "t1": 5.06
+    },
+    {
+     "w": "dos",
+     "t0": 5.06,
+     "t1": 5.24
+    },
+    {
+     "w": "océanos",
+     "t0": 5.24,
+     "t1": 5.82
+    },
+    {
+     "w": "enormes,",
+     "t0": 5.82,
+     "t1": 6.5
+    },
+    {
+     "w": "uno",
+     "t0": 6.68,
+     "t1": 7.0
+    },
+    {
+     "w": "en",
+     "t0": 7.0,
+     "t1": 7.24
+    },
+    {
+     "w": "cada",
+     "t0": 7.24,
+     "t1": 7.4
+    },
+    {
+     "w": "polo.",
+     "t0": 7.4,
+     "t1": 7.82
+    }
+   ]
+  },
+  {
+   "name": "s79",
+   "file": "media/L009/voz/s79.wav",
+   "dur": 7.74,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.955,
+    "tomas": 1,
+    "oido": "y los dos oceanos ni siquiera estarian a la misma altura entre uno y otro habria unos uno cuatrocientos metros de diferencia"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "los",
+     "t0": 0.12,
+     "t1": 0.3
+    },
+    {
+     "w": "dos",
+     "t0": 0.3,
+     "t1": 0.48
+    },
+    {
+     "w": "océanos",
+     "t0": 0.48,
+     "t1": 1.0
+    },
+    {
+     "w": "ni",
+     "t0": 1.0,
+     "t1": 1.26
+    },
+    {
+     "w": "siquiera",
+     "t0": 1.26,
+     "t1": 1.62
+    },
+    {
+     "w": "estarían",
+     "t0": 1.62,
+     "t1": 2.04
+    },
+    {
+     "w": "a",
+     "t0": 2.04,
+     "t1": 2.14
+    },
+    {
+     "w": "la",
+     "t0": 2.14,
+     "t1": 2.22
+    },
+    {
+     "w": "misma",
+     "t0": 2.22,
+     "t1": 2.44
+    },
+    {
+     "w": "altura.",
+     "t0": 2.44,
+     "t1": 2.8
+    },
+    {
+     "w": "Entre",
+     "t0": 3.38,
+     "t1": 3.66
+    },
+    {
+     "w": "uno",
+     "t0": 3.66,
+     "t1": 3.94
+    },
+    {
+     "w": "y",
+     "t0": 3.94,
+     "t1": 4.1
+    },
+    {
+     "w": "otro",
+     "t0": 4.1,
+     "t1": 4.34
+    },
+    {
+     "w": "habría",
+     "t0": 4.34,
+     "t1": 5.02
+    },
+    {
+     "w": "unos",
+     "t0": 5.02,
+     "t1": 5.2
+    },
+    {
+     "w": "mil",
+     "t0": 5.2,
+     "t1": 5.42
+    },
+    {
+     "w": "cuatrocientos",
+     "t0": 5.42,
+     "t1": 5.9
+    },
+    {
+     "w": "metros",
+     "t0": 5.9,
+     "t1": 6.54
+    },
+    {
+     "w": "de",
+     "t0": 6.54,
+     "t1": 6.84
+    },
+    {
+     "w": "diferencia.",
+     "t0": 6.84,
+     "t1": 7.14
+    }
+   ]
+  },
+  {
+   "name": "s80",
+   "file": "media/L009/voz/s80.wav",
+   "dur": 8.03,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "podrias ir caminando de ecuador a indonesia y volver eso si el norte de canada y de siberia quedarian bajo el agua"
+   },
+   "palabras": [
+    {
+     "w": "¡Podrías",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "ir",
+     "t0": 0.48,
+     "t1": 0.62
+    },
+    {
+     "w": "caminando",
+     "t0": 0.62,
+     "t1": 1.04
+    },
+    {
+     "w": "de",
+     "t0": 1.04,
+     "t1": 1.2
+    },
+    {
+     "w": "Ecuador",
+     "t0": 1.2,
+     "t1": 1.44
+    },
+    {
+     "w": "a",
+     "t0": 1.44,
+     "t1": 1.68
+    },
+    {
+     "w": "Indonesia!",
+     "t0": 1.68,
+     "t1": 2.02
+    },
+    {
+     "w": "Y",
+     "t0": 2.98,
+     "t1": 3.08
+    },
+    {
+     "w": "volver.",
+     "t0": 3.08,
+     "t1": 3.4
+    },
+    {
+     "w": "Eso",
+     "t0": 4.06,
+     "t1": 4.24
+    },
+    {
+     "w": "sí,",
+     "t0": 4.24,
+     "t1": 4.48
+    },
+    {
+     "w": "el",
+     "t0": 4.98,
+     "t1": 5.1
+    },
+    {
+     "w": "norte",
+     "t0": 5.1,
+     "t1": 5.32
+    },
+    {
+     "w": "de",
+     "t0": 5.32,
+     "t1": 5.5
+    },
+    {
+     "w": "Canadá",
+     "t0": 5.5,
+     "t1": 5.92
+    },
+    {
+     "w": "y",
+     "t0": 5.92,
+     "t1": 6.0
+    },
+    {
+     "w": "de",
+     "t0": 6.0,
+     "t1": 6.12
+    },
+    {
+     "w": "Siberia",
+     "t0": 6.12,
+     "t1": 6.6
+    },
+    {
+     "w": "quedarían",
+     "t0": 6.6,
+     "t1": 7.18
+    },
+    {
+     "w": "bajo",
+     "t0": 7.18,
+     "t1": 7.38
+    },
+    {
+     "w": "el",
+     "t0": 7.38,
+     "t1": 7.58
+    },
+    {
+     "w": "agua.",
+     "t0": 7.58,
+     "t1": 7.76
+    }
+   ]
+  },
+  {
+   "name": "s81",
+   "file": "media/L009/voz/s81.wav",
+   "dur": 9.78,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un detalle simpatico sin giro la balanza te castiga alguien de setenta kilos en el ecuador marcaria unos doscientos cuarenta gramos mas"
+   },
+   "palabras": [
+    {
+     "w": "¿Un",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "detalle",
+     "t0": 0.16,
+     "t1": 0.5
+    },
+    {
+     "w": "simpático?",
+     "t0": 0.5,
+     "t1": 1.08
+    },
+    {
+     "w": "Sin",
+     "t0": 2.14,
+     "t1": 2.44
+    },
+    {
+     "w": "giro,",
+     "t0": 2.44,
+     "t1": 2.8
+    },
+    {
+     "w": "la",
+     "t0": 3.2,
+     "t1": 3.38
+    },
+    {
+     "w": "balanza",
+     "t0": 3.38,
+     "t1": 3.76
+    },
+    {
+     "w": "te",
+     "t0": 3.76,
+     "t1": 3.94
+    },
+    {
+     "w": "castiga.",
+     "t0": 3.94,
+     "t1": 4.42
+    },
+    {
+     "w": "Alguien",
+     "t0": 5.14,
+     "t1": 5.5
+    },
+    {
+     "w": "de",
+     "t0": 5.5,
+     "t1": 5.62
+    },
+    {
+     "w": "setenta",
+     "t0": 5.62,
+     "t1": 6.02
+    },
+    {
+     "w": "kilos",
+     "t0": 6.02,
+     "t1": 6.32
+    },
+    {
+     "w": "en",
+     "t0": 6.32,
+     "t1": 6.6
+    },
+    {
+     "w": "el",
+     "t0": 6.6,
+     "t1": 6.72
+    },
+    {
+     "w": "ecuador",
+     "t0": 6.72,
+     "t1": 7.1
+    },
+    {
+     "w": "marcaría",
+     "t0": 7.1,
+     "t1": 7.6
+    },
+    {
+     "w": "unos",
+     "t0": 7.6,
+     "t1": 7.76
+    },
+    {
+     "w": "doscientos",
+     "t0": 7.76,
+     "t1": 8.05
+    },
+    {
+     "w": "cuarenta",
+     "t0": 8.05,
+     "t1": 8.34
+    },
+    {
+     "w": "gramos",
+     "t0": 8.34,
+     "t1": 9.32
+    },
+    {
+     "w": "más.",
+     "t0": 9.32,
+     "t1": 9.46
+    }
+   ]
+  },
+  {
+   "name": "s82",
+   "file": "media/L009/voz/s82.wav",
+   "dur": 7.18,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todo muy lindo pero esto puede pasar aqui viene lo mas loco la tierra ya esta frenando"
+   },
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "muy",
+     "t0": 0.26,
+     "t1": 0.54
+    },
+    {
+     "w": "lindo,",
+     "t0": 0.54,
+     "t1": 0.82
+    },
+    {
+     "w": "pero…",
+     "t0": 0.9,
+     "t1": 1.88
+    },
+    {
+     "w": "¿esto",
+     "t0": 1.88,
+     "t1": 2.16
+    },
+    {
+     "w": "puede",
+     "t0": 2.16,
+     "t1": 2.38
+    },
+    {
+     "w": "pasar?",
+     "t0": 2.38,
+     "t1": 2.72
+    },
+    {
+     "w": "Aquí",
+     "t0": 3.4,
+     "t1": 3.68
+    },
+    {
+     "w": "viene",
+     "t0": 3.68,
+     "t1": 3.98
+    },
+    {
+     "w": "lo",
+     "t0": 3.98,
+     "t1": 4.14
+    },
+    {
+     "w": "más",
+     "t0": 4.14,
+     "t1": 4.3
+    },
+    {
+     "w": "loco:",
+     "t0": 4.3,
+     "t1": 4.66
+    },
+    {
+     "w": "la",
+     "t0": 5.12,
+     "t1": 5.36
+    },
+    {
+     "w": "Tierra",
+     "t0": 5.36,
+     "t1": 5.72
+    },
+    {
+     "w": "ya",
+     "t0": 5.72,
+     "t1": 5.98
+    },
+    {
+     "w": "está",
+     "t0": 5.98,
+     "t1": 6.24
+    },
+    {
+     "w": "frenando.",
+     "t0": 6.24,
+     "t1": 6.78
+    }
+   ]
+  },
+  {
+   "name": "s83",
+   "file": "media/L009/voz/s83.wav",
+   "dur": 2.69,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo cinco el freno existe"
+   },
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "cinco.",
+     "t0": 0.48,
+     "t1": 0.82
+    },
+    {
+     "w": "El",
+     "t0": 1.28,
+     "t1": 1.56
+    },
+    {
+     "w": "freno",
+     "t0": 1.56,
+     "t1": 1.94
+    },
+    {
+     "w": "existe.",
+     "t0": 1.94,
+     "t1": 2.26
+    }
+   ]
+  },
+  {
+   "name": "s84",
+   "file": "media/L009/voz/s84.wav",
+   "dur": 8.84,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el culpable sale todas las noches la luna mueve las mareas y ese roce del agua va frenando el giro muy muy despacito"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "culpable",
+     "t0": 0.18,
+     "t1": 0.58
+    },
+    {
+     "w": "sale",
+     "t0": 0.58,
+     "t1": 0.88
+    },
+    {
+     "w": "todas",
+     "t0": 0.88,
+     "t1": 1.14
+    },
+    {
+     "w": "las",
+     "t0": 1.14,
+     "t1": 1.42
+    },
+    {
+     "w": "noches:",
+     "t0": 1.42,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 2.44,
+     "t1": 2.54
+    },
+    {
+     "w": "Luna.",
+     "t0": 2.54,
+     "t1": 2.8
+    },
+    {
+     "w": "Mueve",
+     "t0": 3.4,
+     "t1": 3.76
+    },
+    {
+     "w": "las",
+     "t0": 3.76,
+     "t1": 3.9
+    },
+    {
+     "w": "mareas,",
+     "t0": 3.9,
+     "t1": 4.38
+    },
+    {
+     "w": "y",
+     "t0": 4.38,
+     "t1": 4.52
+    },
+    {
+     "w": "ese",
+     "t0": 4.52,
+     "t1": 4.7
+    },
+    {
+     "w": "roce",
+     "t0": 4.7,
+     "t1": 5.14
+    },
+    {
+     "w": "del",
+     "t0": 5.14,
+     "t1": 5.3
+    },
+    {
+     "w": "agua",
+     "t0": 5.3,
+     "t1": 5.58
+    },
+    {
+     "w": "va",
+     "t0": 5.58,
+     "t1": 5.76
+    },
+    {
+     "w": "frenando",
+     "t0": 5.76,
+     "t1": 6.36
+    },
+    {
+     "w": "el",
+     "t0": 6.36,
+     "t1": 6.5
+    },
+    {
+     "w": "giro.",
+     "t0": 6.5,
+     "t1": 6.84
+    },
+    {
+     "w": "¡Muy,",
+     "t0": 7.3,
+     "t1": 7.6
+    },
+    {
+     "w": "muy",
+     "t0": 7.72,
+     "t1": 7.92
+    },
+    {
+     "w": "despacito!",
+     "t0": 7.92,
+     "t1": 8.6
+    }
+   ]
+  },
+  {
+   "name": "s85",
+   "file": "media/L009/voz/s85.wav",
+   "dur": 6.32,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ella paga su precio cada ano se aleja de nosotros casi cuatro centimetros ni siquiera se despide"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "ella",
+     "t0": 0.16,
+     "t1": 0.34
+    },
+    {
+     "w": "paga",
+     "t0": 0.34,
+     "t1": 0.6
+    },
+    {
+     "w": "su",
+     "t0": 0.6,
+     "t1": 0.74
+    },
+    {
+     "w": "precio:",
+     "t0": 0.74,
+     "t1": 1.06
+    },
+    {
+     "w": "cada",
+     "t0": 1.44,
+     "t1": 1.74
+    },
+    {
+     "w": "año",
+     "t0": 1.74,
+     "t1": 2.0
+    },
+    {
+     "w": "se",
+     "t0": 2.0,
+     "t1": 2.2
+    },
+    {
+     "w": "aleja",
+     "t0": 2.2,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.56
+    },
+    {
+     "w": "nosotros",
+     "t0": 2.56,
+     "t1": 2.94
+    },
+    {
+     "w": "casi",
+     "t0": 2.94,
+     "t1": 3.24
+    },
+    {
+     "w": "cuatro",
+     "t0": 3.24,
+     "t1": 3.7
+    },
+    {
+     "w": "centímetros.",
+     "t0": 3.7,
+     "t1": 4.34
+    },
+    {
+     "w": "¡Ni",
+     "t0": 4.7,
+     "t1": 4.96
+    },
+    {
+     "w": "siquiera",
+     "t0": 4.96,
+     "t1": 5.3
+    },
+    {
+     "w": "se",
+     "t0": 5.3,
+     "t1": 5.44
+    },
+    {
+     "w": "despide!",
+     "t0": 5.44,
+     "t1": 5.9
+    }
+   ]
+  },
+  {
+   "name": "s86",
+   "file": "media/L009/voz/s86.wav",
+   "dur": 8.01,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.974,
+    "tomas": 1,
+    "oido": "como lo sabemos por unas tablillas de babilonia hace mas de dos setecientos anos alguien anoto eclipses en barro"
+   },
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "lo",
+     "t0": 0.22,
+     "t1": 0.38
+    },
+    {
+     "w": "sabemos?",
+     "t0": 0.38,
+     "t1": 0.7
+    },
+    {
+     "w": "Por",
+     "t0": 1.3,
+     "t1": 1.46
+    },
+    {
+     "w": "unas",
+     "t0": 1.46,
+     "t1": 1.66
+    },
+    {
+     "w": "tablillas",
+     "t0": 1.66,
+     "t1": 2.14
+    },
+    {
+     "w": "de",
+     "t0": 2.14,
+     "t1": 2.3
+    },
+    {
+     "w": "Babilonia.",
+     "t0": 2.3,
+     "t1": 2.84
+    },
+    {
+     "w": "Hace",
+     "t0": 3.3,
+     "t1": 3.7
+    },
+    {
+     "w": "más",
+     "t0": 3.7,
+     "t1": 3.86
+    },
+    {
+     "w": "de",
+     "t0": 3.86,
+     "t1": 4.04
+    },
+    {
+     "w": "dos",
+     "t0": 4.04,
+     "t1": 4.26
+    },
+    {
+     "w": "mil",
+     "t0": 4.26,
+     "t1": 4.26
+    },
+    {
+     "w": "setecientos",
+     "t0": 4.26,
+     "t1": 4.74
+    },
+    {
+     "w": "años,",
+     "t0": 4.74,
+     "t1": 5.36
+    },
+    {
+     "w": "alguien",
+     "t0": 5.7,
+     "t1": 6.06
+    },
+    {
+     "w": "anotó",
+     "t0": 6.06,
+     "t1": 6.64
+    },
+    {
+     "w": "eclipses",
+     "t0": 6.64,
+     "t1": 7.26
+    },
+    {
+     "w": "en",
+     "t0": 7.26,
+     "t1": 7.38
+    },
+    {
+     "w": "barro.",
+     "t0": 7.38,
+     "t1": 7.76
+    }
+   ]
+  },
+  {
+   "name": "s87",
+   "file": "media/L009/voz/s87.wav",
+   "dur": 10.62,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuando los cientificos calcularon esos eclipses no coincidian habia un desfase de unas siete horas los babilonios no se equivocaron se movio el reloj"
+   },
+   "palabras": [
+    {
+     "w": "Cuando",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "los",
+     "t0": 0.2,
+     "t1": 0.4
+    },
+    {
+     "w": "científicos",
+     "t0": 0.4,
+     "t1": 1.04
+    },
+    {
+     "w": "calcularon",
+     "t0": 1.04,
+     "t1": 1.68
+    },
+    {
+     "w": "esos",
+     "t0": 1.68,
+     "t1": 1.9
+    },
+    {
+     "w": "eclipses,",
+     "t0": 1.9,
+     "t1": 2.66
+    },
+    {
+     "w": "no",
+     "t0": 2.66,
+     "t1": 3.12
+    },
+    {
+     "w": "coincidían.",
+     "t0": 3.12,
+     "t1": 3.82
+    },
+    {
+     "w": "¡Había",
+     "t0": 4.34,
+     "t1": 4.68
+    },
+    {
+     "w": "un",
+     "t0": 4.68,
+     "t1": 4.78
+    },
+    {
+     "w": "desfase",
+     "t0": 4.78,
+     "t1": 5.18
+    },
+    {
+     "w": "de",
+     "t0": 5.18,
+     "t1": 5.38
+    },
+    {
+     "w": "unas",
+     "t0": 5.38,
+     "t1": 5.52
+    },
+    {
+     "w": "siete",
+     "t0": 5.52,
+     "t1": 5.86
+    },
+    {
+     "w": "horas!",
+     "t0": 5.86,
+     "t1": 6.26
+    },
+    {
+     "w": "Los",
+     "t0": 6.88,
+     "t1": 6.98
+    },
+    {
+     "w": "babilonios",
+     "t0": 6.98,
+     "t1": 7.6
+    },
+    {
+     "w": "no",
+     "t0": 7.6,
+     "t1": 7.86
+    },
+    {
+     "w": "se",
+     "t0": 7.86,
+     "t1": 8.02
+    },
+    {
+     "w": "equivocaron:",
+     "t0": 8.02,
+     "t1": 8.62
+    },
+    {
+     "w": "se",
+     "t0": 9.08,
+     "t1": 9.3
+    },
+    {
+     "w": "movió",
+     "t0": 9.3,
+     "t1": 9.74
+    },
+    {
+     "w": "el",
+     "t0": 9.74,
+     "t1": 9.94
+    },
+    {
+     "w": "reloj.",
+     "t0": 9.94,
+     "t1": 10.38
+    }
+   ]
+  },
+  {
+   "name": "s88",
+   "file": "media/L009/voz/s88.wav",
+   "dur": 9.52,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "piensalo asi siete horas de giro son mas de un cuarto de planeta el eclipse que ellos vieron segun la cuenta vieja caia en otro lado"
+   },
+   "palabras": [
+    {
+     "w": "Piénsalo",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "así:",
+     "t0": 0.46,
+     "t1": 0.72
+    },
+    {
+     "w": "siete",
+     "t0": 1.38,
+     "t1": 1.46
+    },
+    {
+     "w": "horas",
+     "t0": 1.46,
+     "t1": 1.78
+    },
+    {
+     "w": "de",
+     "t0": 1.78,
+     "t1": 1.98
+    },
+    {
+     "w": "giro",
+     "t0": 1.98,
+     "t1": 2.3
+    },
+    {
+     "w": "son",
+     "t0": 2.3,
+     "t1": 2.52
+    },
+    {
+     "w": "más",
+     "t0": 2.52,
+     "t1": 2.74
+    },
+    {
+     "w": "de",
+     "t0": 2.74,
+     "t1": 2.9
+    },
+    {
+     "w": "un",
+     "t0": 2.9,
+     "t1": 3.0
+    },
+    {
+     "w": "cuarto",
+     "t0": 3.0,
+     "t1": 3.26
+    },
+    {
+     "w": "de",
+     "t0": 3.26,
+     "t1": 3.46
+    },
+    {
+     "w": "planeta.",
+     "t0": 3.46,
+     "t1": 3.84
+    },
+    {
+     "w": "¿El",
+     "t0": 4.64,
+     "t1": 4.82
+    },
+    {
+     "w": "eclipse",
+     "t0": 4.82,
+     "t1": 5.12
+    },
+    {
+     "w": "que",
+     "t0": 5.12,
+     "t1": 5.42
+    },
+    {
+     "w": "ellos",
+     "t0": 5.42,
+     "t1": 5.64
+    },
+    {
+     "w": "vieron?",
+     "t0": 5.64,
+     "t1": 5.96
+    },
+    {
+     "w": "Según",
+     "t0": 6.44,
+     "t1": 6.92
+    },
+    {
+     "w": "la",
+     "t0": 6.92,
+     "t1": 7.02
+    },
+    {
+     "w": "cuenta",
+     "t0": 7.02,
+     "t1": 7.26
+    },
+    {
+     "w": "vieja,",
+     "t0": 7.26,
+     "t1": 7.78
+    },
+    {
+     "w": "caía",
+     "t0": 8.06,
+     "t1": 8.44
+    },
+    {
+     "w": "en",
+     "t0": 8.44,
+     "t1": 8.62
+    },
+    {
+     "w": "otro",
+     "t0": 8.62,
+     "t1": 8.8
+    },
+    {
+     "w": "lado.",
+     "t0": 8.8,
+     "t1": 9.1
+    }
+   ]
+  },
+  {
+   "name": "s89",
+   "file": "media/L009/voz/s89.wav",
+   "dur": 6.54,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.968,
+    "tomas": 1,
+    "oido": "el dia se alarga unos uno ocho milisegundos por siglo un parpadeo dura muchisimo mas"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "día",
+     "t0": 0.2,
+     "t1": 0.44
+    },
+    {
+     "w": "se",
+     "t0": 0.44,
+     "t1": 0.62
+    },
+    {
+     "w": "alarga",
+     "t0": 0.62,
+     "t1": 1.0
+    },
+    {
+     "w": "unos",
+     "t0": 1.0,
+     "t1": 1.22
+    },
+    {
+     "w": "uno",
+     "t0": 1.22,
+     "t1": 1.54
+    },
+    {
+     "w": "coma",
+     "t0": 1.54,
+     "t1": 1.54
+    },
+    {
+     "w": "ocho",
+     "t0": 1.54,
+     "t1": 2.22
+    },
+    {
+     "w": "milisegundos…",
+     "t0": 2.22,
+     "t1": 3.02
+    },
+    {
+     "w": "por",
+     "t0": 3.44,
+     "t1": 3.74
+    },
+    {
+     "w": "siglo.",
+     "t0": 3.74,
+     "t1": 4.0
+    },
+    {
+     "w": "¡Un",
+     "t0": 4.58,
+     "t1": 4.74
+    },
+    {
+     "w": "parpadeo",
+     "t0": 4.74,
+     "t1": 5.32
+    },
+    {
+     "w": "dura",
+     "t0": 5.32,
+     "t1": 5.58
+    },
+    {
+     "w": "muchísimo",
+     "t0": 5.58,
+     "t1": 6.02
+    },
+    {
+     "w": "más!",
+     "t0": 6.02,
+     "t1": 6.28
+    }
+   ]
+  },
+  {
+   "name": "s90",
+   "file": "media/L009/voz/s90.wav",
+   "dur": 7.43,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y las conchas lo confirman hace setenta millones de anos con dinosaurios el dia duraba veintitres horas y media"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "las",
+     "t0": 0.14,
+     "t1": 0.28
+    },
+    {
+     "w": "conchas",
+     "t0": 0.28,
+     "t1": 0.76
+    },
+    {
+     "w": "lo",
+     "t0": 0.76,
+     "t1": 1.14
+    },
+    {
+     "w": "confirman.",
+     "t0": 1.14,
+     "t1": 1.74
+    },
+    {
+     "w": "Hace",
+     "t0": 2.18,
+     "t1": 2.46
+    },
+    {
+     "w": "setenta",
+     "t0": 2.46,
+     "t1": 2.96
+    },
+    {
+     "w": "millones",
+     "t0": 2.96,
+     "t1": 3.22
+    },
+    {
+     "w": "de",
+     "t0": 3.22,
+     "t1": 3.56
+    },
+    {
+     "w": "años,",
+     "t0": 3.56,
+     "t1": 3.84
+    },
+    {
+     "w": "con",
+     "t0": 4.02,
+     "t1": 4.14
+    },
+    {
+     "w": "dinosaurios,",
+     "t0": 4.14,
+     "t1": 4.86
+    },
+    {
+     "w": "el",
+     "t0": 5.12,
+     "t1": 5.26
+    },
+    {
+     "w": "día",
+     "t0": 5.26,
+     "t1": 5.4
+    },
+    {
+     "w": "duraba",
+     "t0": 5.4,
+     "t1": 5.8
+    },
+    {
+     "w": "veintitrés",
+     "t0": 5.8,
+     "t1": 6.22
+    },
+    {
+     "w": "horas",
+     "t0": 6.22,
+     "t1": 6.76
+    },
+    {
+     "w": "y",
+     "t0": 6.76,
+     "t1": 6.96
+    },
+    {
+     "w": "media.",
+     "t0": 6.96,
+     "t1": 7.12
+    }
+   ]
+  },
+  {
+   "name": "s91",
+   "file": "media/L009/voz/s91.wav",
+   "dur": 10.92,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ojo el ano duraba lo mismo lo que cambiaba era cuantos dias entraban en el siete mas que ahora una semana mas de lunes a domingo exacto"
+   },
+   "palabras": [
+    {
+     "w": "Ojo,",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "el",
+     "t0": 0.78,
+     "t1": 0.9
+    },
+    {
+     "w": "año",
+     "t0": 0.9,
+     "t1": 1.1
+    },
+    {
+     "w": "duraba",
+     "t0": 1.1,
+     "t1": 1.48
+    },
+    {
+     "w": "lo",
+     "t0": 1.48,
+     "t1": 1.62
+    },
+    {
+     "w": "mismo.",
+     "t0": 1.62,
+     "t1": 1.9
+    },
+    {
+     "w": "Lo",
+     "t0": 2.74,
+     "t1": 2.82
+    },
+    {
+     "w": "que",
+     "t0": 2.82,
+     "t1": 2.96
+    },
+    {
+     "w": "cambiaba",
+     "t0": 2.96,
+     "t1": 3.34
+    },
+    {
+     "w": "era",
+     "t0": 3.34,
+     "t1": 3.52
+    },
+    {
+     "w": "cuántos",
+     "t0": 3.52,
+     "t1": 3.92
+    },
+    {
+     "w": "días",
+     "t0": 3.92,
+     "t1": 4.08
+    },
+    {
+     "w": "entraban",
+     "t0": 4.08,
+     "t1": 4.68
+    },
+    {
+     "w": "en",
+     "t0": 4.68,
+     "t1": 4.8
+    },
+    {
+     "w": "él:",
+     "t0": 4.8,
+     "t1": 5.02
+    },
+    {
+     "w": "siete",
+     "t0": 5.56,
+     "t1": 5.84
+    },
+    {
+     "w": "más",
+     "t0": 5.84,
+     "t1": 6.1
+    },
+    {
+     "w": "que",
+     "t0": 6.1,
+     "t1": 6.28
+    },
+    {
+     "w": "ahora.",
+     "t0": 6.28,
+     "t1": 6.52
+    },
+    {
+     "w": "¿Una",
+     "t0": 7.42,
+     "t1": 7.62
+    },
+    {
+     "w": "semana",
+     "t0": 7.62,
+     "t1": 7.92
+    },
+    {
+     "w": "más",
+     "t0": 7.92,
+     "t1": 8.16
+    },
+    {
+     "w": "de",
+     "t0": 8.16,
+     "t1": 8.32
+    },
+    {
+     "w": "lunes",
+     "t0": 8.32,
+     "t1": 8.62
+    },
+    {
+     "w": "a",
+     "t0": 8.62,
+     "t1": 8.76
+    },
+    {
+     "w": "domingo?",
+     "t0": 8.76,
+     "t1": 9.16
+    },
+    {
+     "w": "Exacto.",
+     "t0": 10.16,
+     "t1": 10.68
+    }
+   ]
+  },
+  {
+   "name": "s92",
+   "file": "media/L009/voz/s92.wav",
+   "dur": 10.46,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea si alguna vez pensaste necesito mas horas en el dia ten paciencia al ritmo de hoy en doscientos millones de anos tienes una"
+   },
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "sea:",
+     "t0": 0.14,
+     "t1": 0.4
+    },
+    {
+     "w": "si",
+     "t0": 1.1,
+     "t1": 1.3
+    },
+    {
+     "w": "alguna",
+     "t0": 1.3,
+     "t1": 1.54
+    },
+    {
+     "w": "vez",
+     "t0": 1.54,
+     "t1": 1.82
+    },
+    {
+     "w": "pensaste",
+     "t0": 1.82,
+     "t1": 2.46
+    },
+    {
+     "w": "\"necesito",
+     "t0": 2.8,
+     "t1": 3.5
+    },
+    {
+     "w": "más",
+     "t0": 3.5,
+     "t1": 3.7
+    },
+    {
+     "w": "horas",
+     "t0": 3.7,
+     "t1": 4.0
+    },
+    {
+     "w": "en",
+     "t0": 4.0,
+     "t1": 4.24
+    },
+    {
+     "w": "el",
+     "t0": 4.24,
+     "t1": 4.36
+    },
+    {
+     "w": "día\",",
+     "t0": 4.36,
+     "t1": 4.64
+    },
+    {
+     "w": "ten",
+     "t0": 5.26,
+     "t1": 5.38
+    },
+    {
+     "w": "paciencia.",
+     "t0": 5.38,
+     "t1": 5.96
+    },
+    {
+     "w": "Al",
+     "t0": 6.44,
+     "t1": 6.64
+    },
+    {
+     "w": "ritmo",
+     "t0": 6.64,
+     "t1": 7.0
+    },
+    {
+     "w": "de",
+     "t0": 7.0,
+     "t1": 7.14
+    },
+    {
+     "w": "hoy,",
+     "t0": 7.14,
+     "t1": 7.32
+    },
+    {
+     "w": "en",
+     "t0": 7.62,
+     "t1": 7.74
+    },
+    {
+     "w": "doscientos",
+     "t0": 7.74,
+     "t1": 8.08
+    },
+    {
+     "w": "millones",
+     "t0": 8.08,
+     "t1": 8.48
+    },
+    {
+     "w": "de",
+     "t0": 8.48,
+     "t1": 8.84
+    },
+    {
+     "w": "años",
+     "t0": 8.84,
+     "t1": 9.16
+    },
+    {
+     "w": "tienes",
+     "t0": 9.16,
+     "t1": 9.9
+    },
+    {
+     "w": "una.",
+     "t0": 9.9,
+     "t1": 10.22
+    }
+   ]
+  },
+  {
+   "name": "s93",
+   "file": "media/L009/voz/s93.wav",
+   "dur": 8.99,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tambien hay empujones el terremoto de japon de dos mil once acorto el dia segun un calculo de la nasa casi dos millonesimas de segundo"
+   },
+   "palabras": [
+    {
+     "w": "También",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "hay",
+     "t0": 0.3,
+     "t1": 0.52
+    },
+    {
+     "w": "empujones.",
+     "t0": 0.52,
+     "t1": 1.04
+    },
+    {
+     "w": "El",
+     "t0": 1.8,
+     "t1": 2.1
+    },
+    {
+     "w": "terremoto",
+     "t0": 2.1,
+     "t1": 2.56
+    },
+    {
+     "w": "de",
+     "t0": 2.56,
+     "t1": 2.7
+    },
+    {
+     "w": "Japón",
+     "t0": 2.7,
+     "t1": 3.12
+    },
+    {
+     "w": "de",
+     "t0": 3.12,
+     "t1": 3.22
+    },
+    {
+     "w": "dos",
+     "t0": 3.22,
+     "t1": 3.4
+    },
+    {
+     "w": "mil",
+     "t0": 3.4,
+     "t1": 3.58
+    },
+    {
+     "w": "once",
+     "t0": 3.58,
+     "t1": 3.76
+    },
+    {
+     "w": "acortó",
+     "t0": 3.76,
+     "t1": 4.3
+    },
+    {
+     "w": "el",
+     "t0": 4.3,
+     "t1": 4.4
+    },
+    {
+     "w": "día,",
+     "t0": 4.4,
+     "t1": 4.6
+    },
+    {
+     "w": "según",
+     "t0": 4.6,
+     "t1": 4.92
+    },
+    {
+     "w": "un",
+     "t0": 4.92,
+     "t1": 5.14
+    },
+    {
+     "w": "cálculo",
+     "t0": 5.14,
+     "t1": 5.56
+    },
+    {
+     "w": "de",
+     "t0": 5.56,
+     "t1": 5.7
+    },
+    {
+     "w": "la",
+     "t0": 5.7,
+     "t1": 5.8
+    },
+    {
+     "w": "NASA,",
+     "t0": 5.8,
+     "t1": 6.12
+    },
+    {
+     "w": "casi",
+     "t0": 6.46,
+     "t1": 6.82
+    },
+    {
+     "w": "dos",
+     "t0": 6.82,
+     "t1": 7.18
+    },
+    {
+     "w": "millonésimas",
+     "t0": 7.18,
+     "t1": 8.1
+    },
+    {
+     "w": "de",
+     "t0": 8.1,
+     "t1": 8.32
+    },
+    {
+     "w": "segundo.",
+     "t0": 8.32,
+     "t1": 8.7
+    }
+   ]
+  },
+  {
+   "name": "s94",
+   "file": "media/L009/voz/s94.wav",
+   "dur": 7.42,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hasta el eje se corrio unos diecisiete centimetros y quien sintio que el dia fue mas corto nadie"
+   },
+   "palabras": [
+    {
+     "w": "Hasta",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "el",
+     "t0": 0.3,
+     "t1": 0.5
+    },
+    {
+     "w": "eje",
+     "t0": 0.5,
+     "t1": 0.7
+    },
+    {
+     "w": "se",
+     "t0": 0.7,
+     "t1": 0.9
+    },
+    {
+     "w": "corrió:",
+     "t0": 0.9,
+     "t1": 1.3
+    },
+    {
+     "w": "unos",
+     "t0": 1.3,
+     "t1": 2.0
+    },
+    {
+     "w": "diecisiete",
+     "t0": 2.0,
+     "t1": 2.52
+    },
+    {
+     "w": "centímetros.",
+     "t0": 2.52,
+     "t1": 3.3
+    },
+    {
+     "w": "¿Y",
+     "t0": 3.3,
+     "t1": 4.08
+    },
+    {
+     "w": "quién",
+     "t0": 4.08,
+     "t1": 4.26
+    },
+    {
+     "w": "sintió",
+     "t0": 4.26,
+     "t1": 4.68
+    },
+    {
+     "w": "que",
+     "t0": 4.68,
+     "t1": 4.8
+    },
+    {
+     "w": "el",
+     "t0": 4.8,
+     "t1": 4.92
+    },
+    {
+     "w": "día",
+     "t0": 4.92,
+     "t1": 5.08
+    },
+    {
+     "w": "fue",
+     "t0": 5.08,
+     "t1": 5.3
+    },
+    {
+     "w": "más",
+     "t0": 5.3,
+     "t1": 5.48
+    },
+    {
+     "w": "corto?",
+     "t0": 5.48,
+     "t1": 6.18
+    },
+    {
+     "w": "Nadie.",
+     "t0": 6.78,
+     "t1": 7.18
+    }
+   ]
+  },
+  {
+   "name": "s95",
+   "file": "media/L009/voz/s95.wav",
+   "dur": 9.06,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y nosotros tambien la represa de las tres gargantas en china llena alargaria el dia seis centesimas de millonesima de segundo"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "nosotros?",
+     "t0": 0.14,
+     "t1": 0.52
+    },
+    {
+     "w": "También.",
+     "t0": 1.14,
+     "t1": 1.52
+    },
+    {
+     "w": "La",
+     "t0": 2.16,
+     "t1": 2.34
+    },
+    {
+     "w": "represa",
+     "t0": 2.34,
+     "t1": 2.8
+    },
+    {
+     "w": "de",
+     "t0": 2.8,
+     "t1": 2.88
+    },
+    {
+     "w": "las",
+     "t0": 2.88,
+     "t1": 3.02
+    },
+    {
+     "w": "Tres",
+     "t0": 3.02,
+     "t1": 3.24
+    },
+    {
+     "w": "Gargantas,",
+     "t0": 3.24,
+     "t1": 3.8
+    },
+    {
+     "w": "en",
+     "t0": 3.8,
+     "t1": 4.02
+    },
+    {
+     "w": "China,",
+     "t0": 4.02,
+     "t1": 4.34
+    },
+    {
+     "w": "llena,",
+     "t0": 4.76,
+     "t1": 5.12
+    },
+    {
+     "w": "alargaría",
+     "t0": 5.54,
+     "t1": 6.14
+    },
+    {
+     "w": "el",
+     "t0": 6.14,
+     "t1": 6.32
+    },
+    {
+     "w": "día",
+     "t0": 6.32,
+     "t1": 6.52
+    },
+    {
+     "w": "seis",
+     "t0": 6.52,
+     "t1": 6.84
+    },
+    {
+     "w": "centésimas",
+     "t0": 6.84,
+     "t1": 7.56
+    },
+    {
+     "w": "de",
+     "t0": 7.56,
+     "t1": 7.74
+    },
+    {
+     "w": "millonésima",
+     "t0": 7.74,
+     "t1": 8.34
+    },
+    {
+     "w": "de",
+     "t0": 8.34,
+     "t1": 8.46
+    },
+    {
+     "w": "segundo.",
+     "t0": 8.46,
+     "t1": 8.78
+    }
+   ]
+  },
+  {
+   "name": "s96",
+   "file": "media/L009/voz/s96.wav",
+   "dur": 10.56,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "poquisimo si el viento y las corrientes del mar solos cambian el dia cerca de un milisegundo a lo largo del ano el planeta vive ajustando el reloj"
+   },
+   "palabras": [
+    {
+     "w": "¿Poquísimo?",
+     "t0": 0,
+     "t1": 0.58
+    },
+    {
+     "w": "Sí.",
+     "t0": 1.38,
+     "t1": 1.7
+    },
+    {
+     "w": "El",
+     "t0": 2.28,
+     "t1": 2.48
+    },
+    {
+     "w": "viento",
+     "t0": 2.48,
+     "t1": 2.74
+    },
+    {
+     "w": "y",
+     "t0": 2.74,
+     "t1": 2.86
+    },
+    {
+     "w": "las",
+     "t0": 2.86,
+     "t1": 2.98
+    },
+    {
+     "w": "corrientes",
+     "t0": 2.98,
+     "t1": 3.38
+    },
+    {
+     "w": "del",
+     "t0": 3.38,
+     "t1": 3.58
+    },
+    {
+     "w": "mar,",
+     "t0": 3.58,
+     "t1": 3.8
+    },
+    {
+     "w": "solos,",
+     "t0": 4.08,
+     "t1": 4.6
+    },
+    {
+     "w": "cambian",
+     "t0": 4.86,
+     "t1": 5.24
+    },
+    {
+     "w": "el",
+     "t0": 5.24,
+     "t1": 5.38
+    },
+    {
+     "w": "día",
+     "t0": 5.38,
+     "t1": 5.54
+    },
+    {
+     "w": "cerca",
+     "t0": 5.54,
+     "t1": 5.82
+    },
+    {
+     "w": "de",
+     "t0": 5.82,
+     "t1": 6.08
+    },
+    {
+     "w": "un",
+     "t0": 6.08,
+     "t1": 6.2
+    },
+    {
+     "w": "milisegundo",
+     "t0": 6.2,
+     "t1": 6.86
+    },
+    {
+     "w": "a",
+     "t0": 6.86,
+     "t1": 6.98
+    },
+    {
+     "w": "lo",
+     "t0": 6.98,
+     "t1": 7.06
+    },
+    {
+     "w": "largo",
+     "t0": 7.06,
+     "t1": 7.3
+    },
+    {
+     "w": "del",
+     "t0": 7.3,
+     "t1": 7.48
+    },
+    {
+     "w": "año.",
+     "t0": 7.48,
+     "t1": 7.74
+    },
+    {
+     "w": "El",
+     "t0": 8.34,
+     "t1": 8.52
+    },
+    {
+     "w": "planeta",
+     "t0": 8.52,
+     "t1": 8.9
+    },
+    {
+     "w": "vive",
+     "t0": 8.9,
+     "t1": 9.18
+    },
+    {
+     "w": "ajustando",
+     "t0": 9.18,
+     "t1": 9.8
+    },
+    {
+     "w": "el",
+     "t0": 9.8,
+     "t1": 9.9
+    },
+    {
+     "w": "reloj.",
+     "t0": 9.9,
+     "t1": 10.32
+    }
+   ]
+  },
+  {
+   "name": "s97",
+   "file": "media/L009/voz/s97.wav",
+   "dur": 8.11,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ultimamente va un poco mas rapido tanto que hacia dos mil veintinueve quizas haya que quitarle un segundo a los relojes del mundo"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "últimamente",
+     "t0": 0.14,
+     "t1": 0.7
+    },
+    {
+     "w": "va",
+     "t0": 0.7,
+     "t1": 0.82
+    },
+    {
+     "w": "un",
+     "t0": 0.82,
+     "t1": 0.92
+    },
+    {
+     "w": "poco",
+     "t0": 0.92,
+     "t1": 1.1
+    },
+    {
+     "w": "más",
+     "t0": 1.1,
+     "t1": 1.32
+    },
+    {
+     "w": "rápido.",
+     "t0": 1.32,
+     "t1": 1.72
+    },
+    {
+     "w": "Tanto",
+     "t0": 2.04,
+     "t1": 2.3
+    },
+    {
+     "w": "que,",
+     "t0": 2.3,
+     "t1": 2.6
+    },
+    {
+     "w": "hacia",
+     "t0": 2.92,
+     "t1": 3.22
+    },
+    {
+     "w": "dos",
+     "t0": 3.22,
+     "t1": 3.54
+    },
+    {
+     "w": "mil",
+     "t0": 3.54,
+     "t1": 3.86
+    },
+    {
+     "w": "veintinueve,",
+     "t0": 3.86,
+     "t1": 4.18
+    },
+    {
+     "w": "quizás",
+     "t0": 4.7,
+     "t1": 5.04
+    },
+    {
+     "w": "haya",
+     "t0": 5.04,
+     "t1": 5.24
+    },
+    {
+     "w": "que",
+     "t0": 5.24,
+     "t1": 5.46
+    },
+    {
+     "w": "quitarle",
+     "t0": 5.46,
+     "t1": 5.98
+    },
+    {
+     "w": "un",
+     "t0": 5.98,
+     "t1": 6.08
+    },
+    {
+     "w": "segundo",
+     "t0": 6.08,
+     "t1": 6.5
+    },
+    {
+     "w": "a",
+     "t0": 6.5,
+     "t1": 6.64
+    },
+    {
+     "w": "los",
+     "t0": 6.64,
+     "t1": 6.76
+    },
+    {
+     "w": "relojes",
+     "t0": 6.76,
+     "t1": 7.26
+    },
+    {
+     "w": "del",
+     "t0": 7.26,
+     "t1": 7.42
+    },
+    {
+     "w": "mundo.",
+     "t0": 7.42,
+     "t1": 7.68
+    }
+   ]
+  },
+  {
+   "name": "s98",
+   "file": "media/L009/voz/s98.wav",
+   "dur": 9.34,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.81,
+    "tomas": 1,
+    "oido": "pero una frenada de golpe no el geologo james thimbelmann de la smith sonnian dice que ninguna fuerza natural detendria la tierra"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "una",
+     "t0": 0.22,
+     "t1": 0.46
+    },
+    {
+     "w": "frenada",
+     "t0": 0.46,
+     "t1": 0.9
+    },
+    {
+     "w": "de",
+     "t0": 0.9,
+     "t1": 1.08
+    },
+    {
+     "w": "golpe…",
+     "t0": 1.08,
+     "t1": 1.92
+    },
+    {
+     "w": "no.",
+     "t0": 1.92,
+     "t1": 2.18
+    },
+    {
+     "w": "El",
+     "t0": 2.66,
+     "t1": 2.86
+    },
+    {
+     "w": "geólogo",
+     "t0": 2.86,
+     "t1": 3.42
+    },
+    {
+     "w": "James",
+     "t0": 3.42,
+     "t1": 3.76
+    },
+    {
+     "w": "Zimbelman,",
+     "t0": 3.76,
+     "t1": 4.64
+    },
+    {
+     "w": "del",
+     "t0": 4.64,
+     "t1": 5.52
+    },
+    {
+     "w": "Smithsonian,",
+     "t0": 5.52,
+     "t1": 6.4
+    },
+    {
+     "w": "dice",
+     "t0": 6.4,
+     "t1": 6.56
+    },
+    {
+     "w": "que",
+     "t0": 6.56,
+     "t1": 6.74
+    },
+    {
+     "w": "ninguna",
+     "t0": 6.74,
+     "t1": 7.0
+    },
+    {
+     "w": "fuerza",
+     "t0": 7.0,
+     "t1": 7.36
+    },
+    {
+     "w": "natural",
+     "t0": 7.36,
+     "t1": 7.94
+    },
+    {
+     "w": "detendría",
+     "t0": 7.94,
+     "t1": 8.66
+    },
+    {
+     "w": "la",
+     "t0": 8.66,
+     "t1": 8.78
+    },
+    {
+     "w": "Tierra.",
+     "t0": 8.78,
+     "t1": 9.1
+    }
+   ]
+  },
+  {
+   "name": "s99",
+   "file": "media/L009/voz/s99.wav",
+   "dur": 8.66,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y si igual pasara hay final feliz la misma luna con sus mareas la haria girar otra vez muy de a poco pero lo haria"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "si",
+     "t0": 0.28,
+     "t1": 0.4
+    },
+    {
+     "w": "igual",
+     "t0": 0.4,
+     "t1": 0.68
+    },
+    {
+     "w": "pasara?",
+     "t0": 0.68,
+     "t1": 1.18
+    },
+    {
+     "w": "Hay",
+     "t0": 1.94,
+     "t1": 2.2
+    },
+    {
+     "w": "final",
+     "t0": 2.2,
+     "t1": 2.48
+    },
+    {
+     "w": "feliz:",
+     "t0": 2.48,
+     "t1": 2.82
+    },
+    {
+     "w": "la",
+     "t0": 3.34,
+     "t1": 3.48
+    },
+    {
+     "w": "misma",
+     "t0": 3.48,
+     "t1": 3.72
+    },
+    {
+     "w": "Luna,",
+     "t0": 3.72,
+     "t1": 4.06
+    },
+    {
+     "w": "con",
+     "t0": 4.06,
+     "t1": 4.24
+    },
+    {
+     "w": "sus",
+     "t0": 4.24,
+     "t1": 4.44
+    },
+    {
+     "w": "mareas,",
+     "t0": 4.44,
+     "t1": 4.94
+    },
+    {
+     "w": "la",
+     "t0": 4.94,
+     "t1": 5.44
+    },
+    {
+     "w": "haría",
+     "t0": 5.44,
+     "t1": 5.74
+    },
+    {
+     "w": "girar",
+     "t0": 5.74,
+     "t1": 6.2
+    },
+    {
+     "w": "otra",
+     "t0": 6.2,
+     "t1": 6.36
+    },
+    {
+     "w": "vez.",
+     "t0": 6.36,
+     "t1": 6.72
+    },
+    {
+     "w": "Muy",
+     "t0": 7.06,
+     "t1": 7.26
+    },
+    {
+     "w": "de",
+     "t0": 7.26,
+     "t1": 7.4
+    },
+    {
+     "w": "a",
+     "t0": 7.4,
+     "t1": 7.48
+    },
+    {
+     "w": "poco,",
+     "t0": 7.48,
+     "t1": 7.66
+    },
+    {
+     "w": "pero",
+     "t0": 7.86,
+     "t1": 7.96
+    },
+    {
+     "w": "lo",
+     "t0": 7.96,
+     "t1": 8.14
+    },
+    {
+     "w": "haría.",
+     "t0": 8.14,
+     "t1": 8.42
+    }
+   ]
+  },
+  {
+   "name": "s100",
+   "file": "media/L009/voz/s100.wav",
+   "dur": 7.44,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahora si lo que te debia paso el segundo la tierra vuelve a girar como si nada te salvas"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "ahora",
+     "t0": 0.14,
+     "t1": 0.34
+    },
+    {
+     "w": "sí,",
+     "t0": 0.34,
+     "t1": 0.6
+    },
+    {
+     "w": "lo",
+     "t0": 1.14,
+     "t1": 1.32
+    },
+    {
+     "w": "que",
+     "t0": 1.32,
+     "t1": 1.44
+    },
+    {
+     "w": "te",
+     "t0": 1.44,
+     "t1": 1.56
+    },
+    {
+     "w": "debía.",
+     "t0": 1.56,
+     "t1": 1.94
+    },
+    {
+     "w": "Pasó",
+     "t0": 2.46,
+     "t1": 2.86
+    },
+    {
+     "w": "el",
+     "t0": 2.86,
+     "t1": 2.98
+    },
+    {
+     "w": "segundo.",
+     "t0": 2.98,
+     "t1": 3.3
+    },
+    {
+     "w": "La",
+     "t0": 3.98,
+     "t1": 4.1
+    },
+    {
+     "w": "Tierra",
+     "t0": 4.1,
+     "t1": 4.36
+    },
+    {
+     "w": "vuelve",
+     "t0": 4.36,
+     "t1": 4.76
+    },
+    {
+     "w": "a",
+     "t0": 4.76,
+     "t1": 4.84
+    },
+    {
+     "w": "girar",
+     "t0": 4.84,
+     "t1": 5.2
+    },
+    {
+     "w": "como",
+     "t0": 5.2,
+     "t1": 5.36
+    },
+    {
+     "w": "si",
+     "t0": 5.36,
+     "t1": 5.54
+    },
+    {
+     "w": "nada.",
+     "t0": 5.54,
+     "t1": 5.76
+    },
+    {
+     "w": "¿Te",
+     "t0": 6.56,
+     "t1": 6.66
+    },
+    {
+     "w": "salvas?",
+     "t0": 6.66,
+     "t1": 7.08
+    }
+   ]
+  },
+  {
+   "name": "s101",
+   "file": "media/L009/voz/s101.wav",
+   "dur": 9.99,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si estabas en el aire justo saltando pasa algo rarisimo el suelo vuelve a ir a tu velocidad para ti todo se queda quieto de nuevo"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "estabas",
+     "t0": 0.2,
+     "t1": 0.6
+    },
+    {
+     "w": "en",
+     "t0": 0.6,
+     "t1": 0.74
+    },
+    {
+     "w": "el",
+     "t0": 0.74,
+     "t1": 0.86
+    },
+    {
+     "w": "aire,",
+     "t0": 0.86,
+     "t1": 1.08
+    },
+    {
+     "w": "justo",
+     "t0": 1.58,
+     "t1": 1.84
+    },
+    {
+     "w": "saltando,",
+     "t0": 1.84,
+     "t1": 2.62
+    },
+    {
+     "w": "pasa",
+     "t0": 2.9,
+     "t1": 3.2
+    },
+    {
+     "w": "algo",
+     "t0": 3.2,
+     "t1": 3.48
+    },
+    {
+     "w": "rarísimo:",
+     "t0": 3.48,
+     "t1": 4.04
+    },
+    {
+     "w": "el",
+     "t0": 4.74,
+     "t1": 4.92
+    },
+    {
+     "w": "suelo",
+     "t0": 4.92,
+     "t1": 5.32
+    },
+    {
+     "w": "vuelve",
+     "t0": 5.32,
+     "t1": 5.7
+    },
+    {
+     "w": "a",
+     "t0": 5.7,
+     "t1": 5.84
+    },
+    {
+     "w": "ir",
+     "t0": 5.84,
+     "t1": 5.96
+    },
+    {
+     "w": "a",
+     "t0": 5.96,
+     "t1": 6.04
+    },
+    {
+     "w": "tu",
+     "t0": 6.04,
+     "t1": 6.16
+    },
+    {
+     "w": "velocidad.",
+     "t0": 6.16,
+     "t1": 6.56
+    },
+    {
+     "w": "¡Para",
+     "t0": 7.4,
+     "t1": 7.58
+    },
+    {
+     "w": "ti,",
+     "t0": 7.58,
+     "t1": 7.8
+    },
+    {
+     "w": "todo",
+     "t0": 8.32,
+     "t1": 8.5
+    },
+    {
+     "w": "se",
+     "t0": 8.5,
+     "t1": 8.8
+    },
+    {
+     "w": "queda",
+     "t0": 8.8,
+     "t1": 9.04
+    },
+    {
+     "w": "quieto",
+     "t0": 9.04,
+     "t1": 9.42
+    },
+    {
+     "w": "de",
+     "t0": 9.42,
+     "t1": 9.5
+    },
+    {
+     "w": "nuevo!",
+     "t0": 9.5,
+     "t1": 9.7
+    }
+   ]
+  },
+  {
+   "name": "s102",
+   "file": "media/L009/voz/s102.wav",
+   "dur": 5.88,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "solo que ahora estas a cuatro cuadras de tu casa sin cafe y rodeado de todo lo que volo contigo"
+   },
+   "palabras": [
+    {
+     "w": "Solo",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "que",
+     "t0": 0.22,
+     "t1": 0.44
+    },
+    {
+     "w": "ahora",
+     "t0": 0.44,
+     "t1": 0.62
+    },
+    {
+     "w": "estás",
+     "t0": 0.62,
+     "t1": 0.86
+    },
+    {
+     "w": "a",
+     "t0": 0.86,
+     "t1": 1.06
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.06,
+     "t1": 1.3
+    },
+    {
+     "w": "cuadras",
+     "t0": 1.3,
+     "t1": 1.78
+    },
+    {
+     "w": "de",
+     "t0": 1.78,
+     "t1": 1.9
+    },
+    {
+     "w": "tu",
+     "t0": 1.9,
+     "t1": 2.04
+    },
+    {
+     "w": "casa,",
+     "t0": 2.04,
+     "t1": 2.32
+    },
+    {
+     "w": "sin",
+     "t0": 2.32,
+     "t1": 2.64
+    },
+    {
+     "w": "café",
+     "t0": 2.64,
+     "t1": 3.0
+    },
+    {
+     "w": "y",
+     "t0": 3.0,
+     "t1": 3.62
+    },
+    {
+     "w": "rodeado",
+     "t0": 3.62,
+     "t1": 4.1
+    },
+    {
+     "w": "de",
+     "t0": 4.1,
+     "t1": 4.28
+    },
+    {
+     "w": "todo",
+     "t0": 4.28,
+     "t1": 4.48
+    },
+    {
+     "w": "lo",
+     "t0": 4.48,
+     "t1": 4.7
+    },
+    {
+     "w": "que",
+     "t0": 4.7,
+     "t1": 4.82
+    },
+    {
+     "w": "voló",
+     "t0": 4.82,
+     "t1": 5.1
+    },
+    {
+     "w": "contigo.",
+     "t0": 5.1,
+     "t1": 5.56
+    }
+   ]
+  },
+  {
+   "name": "s103",
+   "file": "media/L009/voz/s103.wav",
+   "dur": 7.57,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero si algo te habia frenado un muro un arbol el piso el arranque es un segundo golpe igual de fuerte y al reves"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "si",
+     "t0": 0.2,
+     "t1": 0.4
+    },
+    {
+     "w": "algo",
+     "t0": 0.4,
+     "t1": 0.6
+    },
+    {
+     "w": "te",
+     "t0": 0.6,
+     "t1": 0.78
+    },
+    {
+     "w": "había",
+     "t0": 0.78,
+     "t1": 0.98
+    },
+    {
+     "w": "frenado,",
+     "t0": 0.98,
+     "t1": 1.52
+    },
+    {
+     "w": "un",
+     "t0": 1.72,
+     "t1": 1.88
+    },
+    {
+     "w": "muro,",
+     "t0": 1.88,
+     "t1": 2.16
+    },
+    {
+     "w": "un",
+     "t0": 2.24,
+     "t1": 2.32
+    },
+    {
+     "w": "árbol,",
+     "t0": 2.32,
+     "t1": 2.6
+    },
+    {
+     "w": "el",
+     "t0": 2.7,
+     "t1": 2.78
+    },
+    {
+     "w": "piso…",
+     "t0": 2.78,
+     "t1": 3.16
+    },
+    {
+     "w": "el",
+     "t0": 3.66,
+     "t1": 3.86
+    },
+    {
+     "w": "arranque",
+     "t0": 3.86,
+     "t1": 4.34
+    },
+    {
+     "w": "es",
+     "t0": 4.34,
+     "t1": 4.52
+    },
+    {
+     "w": "un",
+     "t0": 4.52,
+     "t1": 4.64
+    },
+    {
+     "w": "segundo",
+     "t0": 4.64,
+     "t1": 5.02
+    },
+    {
+     "w": "golpe.",
+     "t0": 5.02,
+     "t1": 5.4
+    },
+    {
+     "w": "¡Igual",
+     "t0": 5.82,
+     "t1": 6.12
+    },
+    {
+     "w": "de",
+     "t0": 6.12,
+     "t1": 6.3
+    },
+    {
+     "w": "fuerte,",
+     "t0": 6.3,
+     "t1": 6.56
+    },
+    {
+     "w": "y",
+     "t0": 6.56,
+     "t1": 6.76
+    },
+    {
+     "w": "al",
+     "t0": 6.76,
+     "t1": 6.86
+    },
+    {
+     "w": "revés!",
+     "t0": 6.86,
+     "t1": 7.24
+    }
+   ]
+  },
+  {
+   "name": "s104",
+   "file": "media/L009/voz/s104.wav",
+   "dur": 9.74,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que la respuesta es peor un segundo de freno son dos choques la proxima vez que estes aburrido y quieto acuerdate no estas quieto"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "que",
+     "t0": 0.22,
+     "t1": 0.38
+    },
+    {
+     "w": "la",
+     "t0": 0.38,
+     "t1": 0.48
+    },
+    {
+     "w": "respuesta",
+     "t0": 0.48,
+     "t1": 0.88
+    },
+    {
+     "w": "es:",
+     "t0": 0.88,
+     "t1": 1.34
+    },
+    {
+     "w": "peor.",
+     "t0": 1.34,
+     "t1": 2.1
+    },
+    {
+     "w": "Un",
+     "t0": 2.54,
+     "t1": 2.78
+    },
+    {
+     "w": "segundo",
+     "t0": 2.78,
+     "t1": 3.12
+    },
+    {
+     "w": "de",
+     "t0": 3.12,
+     "t1": 3.3
+    },
+    {
+     "w": "freno",
+     "t0": 3.3,
+     "t1": 3.66
+    },
+    {
+     "w": "son",
+     "t0": 3.66,
+     "t1": 3.86
+    },
+    {
+     "w": "dos",
+     "t0": 3.86,
+     "t1": 4.12
+    },
+    {
+     "w": "choques.",
+     "t0": 4.12,
+     "t1": 4.56
+    },
+    {
+     "w": "La",
+     "t0": 5.02,
+     "t1": 5.16
+    },
+    {
+     "w": "próxima",
+     "t0": 5.16,
+     "t1": 5.4
+    },
+    {
+     "w": "vez",
+     "t0": 5.4,
+     "t1": 5.74
+    },
+    {
+     "w": "que",
+     "t0": 5.74,
+     "t1": 5.9
+    },
+    {
+     "w": "estés",
+     "t0": 5.9,
+     "t1": 6.16
+    },
+    {
+     "w": "aburrido",
+     "t0": 6.16,
+     "t1": 6.68
+    },
+    {
+     "w": "y",
+     "t0": 6.68,
+     "t1": 6.8
+    },
+    {
+     "w": "quieto,",
+     "t0": 6.8,
+     "t1": 7.42
+    },
+    {
+     "w": "acuérdate:",
+     "t0": 7.64,
+     "t1": 8.16
+    },
+    {
+     "w": "no",
+     "t0": 8.74,
+     "t1": 8.84
+    },
+    {
+     "w": "estás",
+     "t0": 8.84,
+     "t1": 9.02
+    },
+    {
+     "w": "quieto.",
+     "t0": 9.02,
+     "t1": 9.5
+    }
+   ]
+  },
+  {
+   "name": "s105",
+   "file": "media/L009/voz/s105.wav",
+   "dur": 7.41,
+   "voz": "el_luca",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si la tierra frenara un segundo donde querrias estar en el polo sur en el metro o en un avion te leo en los comentarios"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "la",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "Tierra",
+     "t0": 0.3,
+     "t1": 0.52
+    },
+    {
+     "w": "frenara",
+     "t0": 0.52,
+     "t1": 0.98
+    },
+    {
+     "w": "un",
+     "t0": 0.98,
+     "t1": 1.14
+    },
+    {
+     "w": "segundo,",
+     "t0": 1.14,
+     "t1": 1.5
+    },
+    {
+     "w": "¿dónde",
+     "t0": 1.66,
+     "t1": 1.86
+    },
+    {
+     "w": "querrías",
+     "t0": 1.86,
+     "t1": 2.32
+    },
+    {
+     "w": "estar:",
+     "t0": 2.32,
+     "t1": 2.7
+    },
+    {
+     "w": "en",
+     "t0": 3.18,
+     "t1": 3.28
+    },
+    {
+     "w": "el",
+     "t0": 3.28,
+     "t1": 3.38
+    },
+    {
+     "w": "Polo",
+     "t0": 3.38,
+     "t1": 3.62
+    },
+    {
+     "w": "Sur,",
+     "t0": 3.62,
+     "t1": 3.8
+    },
+    {
+     "w": "en",
+     "t0": 4.0,
+     "t1": 4.02
+    },
+    {
+     "w": "el",
+     "t0": 4.02,
+     "t1": 4.12
+    },
+    {
+     "w": "metro",
+     "t0": 4.12,
+     "t1": 4.4
+    },
+    {
+     "w": "o",
+     "t0": 4.4,
+     "t1": 4.58
+    },
+    {
+     "w": "en",
+     "t0": 4.58,
+     "t1": 4.72
+    },
+    {
+     "w": "un",
+     "t0": 4.72,
+     "t1": 4.82
+    },
+    {
+     "w": "avión?",
+     "t0": 4.82,
+     "t1": 5.16
+    },
+    {
+     "w": "Te",
+     "t0": 5.62,
+     "t1": 5.96
+    },
+    {
+     "w": "leo",
+     "t0": 5.96,
+     "t1": 6.24
+    },
+    {
+     "w": "en",
+     "t0": 6.24,
+     "t1": 6.32
+    },
+    {
+     "w": "los",
+     "t0": 6.32,
+     "t1": 6.44
+    },
+    {
+     "w": "comentarios.",
+     "t0": 6.44,
+     "t1": 6.92
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s03",
+  "s08",
+  "s09",
+  "s12",
+  "s18",
+  "s26",
+  "s27",
+  "s30",
+  "s31",
+  "s39",
+  "s45",
+  "s47",
+  "s50",
+  "s51",
+  "s53",
+  "s56",
+  "s61",
+  "s62",
+  "s68",
+  "s76",
+  "s78",
+  "s80",
+  "s81",
+  "s88",
+  "s91",
+  "s92",
+  "s93",
+  "s96",
+  "s98",
+  "s99",
+  "s100",
+  "s101"
+ ],
+ "finished": "2026-12-25T11:31:15+0000",
+ "seconds": 247
 }

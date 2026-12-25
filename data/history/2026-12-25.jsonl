@@ -30,10 +30,15 @@
 {"t": "2026-12-25T08:23:24-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S052 (primer cuadro del video)"]}
 {"t": "2026-12-25T08:23:24-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S052", "50"]}
 {"t": "2026-12-25T08:23:30-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S052: GATE PASS"]}
-{"t": "2026-12-25T08:40:04-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S055 (che, I092) y S056 (caras en objetos, I089)", "100"]}
-{"t": "2026-12-25T08:40:05-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S055 y S056: GUION OK", "100"]}
-{"t": "2026-12-25T08:40:05-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "Che y pareidolia: 9 páginas abiertas", "100"]}
-{"t": "2026-12-25T08:40:05-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S055 ocaso Remotion, S056 flat motor 2D", "100"]}
-{"t": "2026-12-25T08:40:05-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Dibujos enchufe, nube y tostada; módulo pueblo de bloques (C005)", "100"]}
-{"t": "2026-12-25T08:40:06-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Esperando P049 (L009 con Luca) y P047 (S055/S056)", "85"]}
-{"t": "2026-12-25T08:48:31-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "C002 y C004: S045 en YouTube 12:30; S052-S054 con la voz a su ritmo; en producción L009 (Luca), S055 y S056. ElevenLabs 15.736/124.532. Motor 2D fase 2", "85"]}
+{"t": "2026-12-25T08:26:58-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S055", "10"]}
+{"t": "2026-12-25T08:27:01-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S055"]}
+{"t": "2026-12-25T08:27:02-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L009", "10"]}
+{"t": "2026-12-25T08:31:33-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L009"]}
+{"t": "2026-12-25T08:31:38-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L009 (840s)", "40"]}
+{"t": "2026-12-25T09:15:58-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L009 (remotion)"]}
+{"t": "2026-12-25T09:15:59-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L009", "50"]}
+{"t": "2026-12-25T09:32:02-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L009 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-25T09:44:15-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L009: aplicada"]}
+{"t": "2026-12-25T09:44:43-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L009 (primer cuadro del video)"]}
+{"t": "2026-12-25T09:44:43-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L009", "50"]}
+{"t": "2026-12-25T09:46:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L009: GATE PASS"]}

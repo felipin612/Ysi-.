@@ -1,9 +1,27 @@
 {
  "id": "P049",
- "piezas": ["L009"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "L009"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-25T08:25:00-03:00",
  "creado_por": "director",
- "nota": "L009 v2 (orden C004 y correos de Felipe 24-25/12): toda la narración con Luca (105 tomas del conector, 6.014 créditos) a su velocidad y con sus pausas, sin acelerar. Estimado 14:15. Reemplaza el archivo en Buffer (6b2d61a1a2e9933895fbfa90, 28/12 21:50) solo con GATE PASS, audio aceptado y cuadros mirados. La versión anterior queda en el asset de Buffer 6b2d618a05ee39ca3ea6ac40."
+ "nota": "L009 v2 (orden C004 y correos de Felipe 24-25/12): toda la narración con Luca (105 tomas del conector, 6.014 créditos) a su velocidad y con sus pausas, sin acelerar. Estimado 14:15. Reemplaza el archivo en Buffer (6b2d61a1a2e9933895fbfa90, 28/12 21:50) solo con GATE PASS, audio aceptado y cuadros mirados. La versión anterior queda en el asset de Buffer 6b2d618a05ee39ca3ea6ac40.",
+ "inicio": "2026-12-25T08:27:02-03:00",
+ "resultados": {
+  "L009": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L009.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L009_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-L009/L009_mini_movil.jpg",
+   "duracion": 839.83,
+   "formato": "16:9",
+   "motor": "remotion",
+   "segundos": 4835
+  }
+ },
+ "fin": "2026-12-25T09:47:37-03:00"
 }
