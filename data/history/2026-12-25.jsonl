@@ -67,3 +67,6 @@
 {"t": "2026-12-25T15:17:26-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S045 publicado 12:30 (Windsor), miniatura puesta por Windsor; S030 21:20 programado en Buffer", "100"]}
 {"t": "2026-12-25T15:17:26-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S046 publicado 13:06; S052 21:00 programado", "100"]}
 {"t": "2026-12-25T15:17:27-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S046 publicado 12:33; S052 19:30 programado", "100"]}
+{"t": "2026-12-25T19:23:51-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Informe 25/12: estadísticas Windsor (24 y 25/12 sin snapshot)", "10"]}
+{"t": "2026-12-25T20:00:29-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 25/12 guardadas (data/stats/2026-12-25.json, SNAPSHOT OK); informe enviado 20:00 ART; aprendizaje.py corrido", "100"]}
+{"t": "2026-12-25T20:00:29-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 25/12 enviado 20:00 ART con sección Gerencia", "100"]}

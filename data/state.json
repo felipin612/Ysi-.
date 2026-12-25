@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-25T15:17:26-03:00",
+ "actualizado": "2026-12-25T20:00:29-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "S045 en YouTube 12:30; S052-S054 y L009 con la voz a su ritmo en Buffer; S055 y S056 programados 27/12. ElevenLabs 15.736/124.532. Motor 2D fase 2 (4 y 3 de 5)",
+   "tarea": "Informe diario 25/12 enviado 20:00 ART con sección Gerencia",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T11:12:17-03:00",
+   "ultima_actividad": "2026-12-25T20:00:29-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Estadísticas 23/12 guardadas (data/stats/2026-12-23.json); informe enviado 20:00 ART; aprendizaje.py no corrió (falta de datos por publicación)",
+   "tarea": "Estadísticas 25/12 guardadas (data/stats/2026-12-25.json, SNAPSHOT OK); informe enviado 20:00 ART; aprendizaje.py corrido",
    "progreso": 100,
-   "ultima_actividad": "2026-12-23T20:00:11-03:00",
+   "ultima_actividad": "2026-12-25T20:00:29-03:00",
    "errores": [],
    "pendientes": []
   },
