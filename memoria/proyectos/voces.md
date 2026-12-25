@@ -27,6 +27,9 @@ M0189 · regla · voces · Respetar el ritmo de cada voz de ElevenLabs
 M0191 · regla · voces · Ritmo de voz respetado en todas las voces y videos
    El ritmo propio de cada voz (pausas, preguntas, énfasis, estilo) se respeta en TODAS las voces y en TODOS los videos/Shorts, no solo Marcos ni S054/L009.
    fuente: correo 24/12 21:04 · registrada 2026-12-24T21:32
+M0192 · regla · voces · Voz del largo: Luca
+   Felipe no recuerda la voz nueva y delegó (utiliza la que mejor quede); L009 usa Luca - Surprising Facts (tPj27q4aRdkqwcZ2tKGY), no Nestor ni Jacob.
+   fuente: correo 25/12 01:41 · registrada 2026-12-24T23:02
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
