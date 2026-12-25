@@ -12,7 +12,8 @@
     "Conversiones: Windsor entrega las horas en UTC y aprendizaje.py las compara con la hora programada, así que se guardan en hora argentina con -03:00; creator_content_type 'shorts' pasa a tipo 'short'; las tasas de 0 a 1 pasan a porcentaje; milisegundos a segundos.",
     "Control: snapshot.py termina con error si falta una de las 3 listas o si aprendizaje.py cruza menos de 30 Shorts. Con el archivo modelo cruza 47.",
     "Escribir en CLAUDE.md, ciclo de las 19:30, que el snapshot se arma con ese comando y que aprendizaje.py corre después. No borrar ni reescribir los snapshots viejos.",
-    "En pipeline/INFORME.md, sección F: antes de informar una falla, revisar data/ceo/ y meta.largo_relacionado. El informe del 23/12 marcó dos fallas que no lo son: S040 y S041 están en borrador por decisión del 22/12 (temas repetidos) y NO se reprograman; las leyendas de delfines (S012) y tiburón (S019) sí tienen su largo (L003 y L005) y NO se tocan."
+    "En pipeline/INFORME.md, sección F: antes de informar una falla, revisar data/ceo/ y meta.largo_relacionado. El informe del 23/12 marcó dos fallas que no lo son: S040 y S041 están en borrador por decisión del 22/12 (temas repetidos) y NO se reprograman; las leyendas de delfines (S012) y tiburón (S019) sí tienen su largo (L003 y L005) y NO se tocan.",
+    "Agregado 24/12: el ciclo de Producción de la mañana revisa si existe data/stats/<ayer>.json. Si falta, arma el snapshot con --fecha <ayer> y corre aprendizaje.py sobre ese archivo, y lo dice en un evento. Para el 24/12 los datos ya están guardados: data/ceo/datos/2026-12-24_por_pieza.json (no hace falta volver a pedirlos)."
   ],
   "evidencia": "DATO: el último análisis automático es data/aprendizaje/2026-12-20.md. Los snapshots del 22 y 23/12 no traen las listas por publicación que lee aprendizaje.py; el evento del 23/12 20:00 confirma que no corrió. DATO: con los mismos campos pedidos a Windsor el 23/12 a la noche, el análisis volvió a correr sin tocar el código: 93 publicaciones de 47 Shorts (data/ceo/datos/2026-12-23_aprendizaje.md). HIPÓTESIS: con el formato fijo por código, el ciclo de las 19:30 deja de cambiarlo de un día a otro.",
   "metrica": "Días seguidos con data/aprendizaje/<fecha>.md generado",
@@ -23,6 +24,11 @@
       "fecha": "2026-12-24",
       "que": "Creado pipeline/snapshot.py. Probado con las filas del modelo del 23/12 llevadas al formato crudo de Windsor: TikTok e Instagram salen idénticos al modelo, cruza 93 publicaciones de 47 Shorts; con una lista vacía termina con error y no escribe nada. CLAUDE.md (ciclo 19:30) e INFORME.md (sección F) actualizados.",
       "falta": "Primera corrida real: hoy 19:30. El criterio (5 días seguidos) se cuenta desde hoy."
+    },
+    {
+      "fecha": "2026-12-24",
+      "que": "Control del Gerente General 20:41: snapshot.py funciona con filas reales de Windsor (SNAPSHOT OK: 99 publicaciones de 49 Shorts) y aprendizaje.py corre con su salida. El ciclo de las 19:23 no llegó a usarlo: su sesión falló al arrancar con ACCESS_DENIED a los 10 segundos. No es una falla de esta orden. Guardé el snapshot y el análisis en data/ceo/datos/.",
+      "falta": "La cuenta de 5 días seguidos empieza el 25/12."
     }
   ],
   "resultado": null

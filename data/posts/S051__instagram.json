@@ -4,7 +4,7 @@
  "post_id": "6b2a6a733471993f9bff2047",
  "programado": "2026-12-24T19:30:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-22T09:18:18-03:00",
  "sha256": "4f4176575cfcfa3dc7f18eb7454b286d7377d5c98309af6a067a6cf140aed1f7",
  "formato": "9:16",
@@ -26,6 +26,10 @@
   {
    "t": "2026-12-22T15:16:21-03:00",
    "version": "v4 (P041, motor2d a color)"
+  },
+  {
+   "t": "2026-12-24T21:16:43-03:00",
+   "estado": "publicado"
   }
  ],
  "asset_buffer": "6b2abe63e49620b832bd692f",

@@ -31,3 +31,16 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 - **Prueba posible:** 5 y 5 en la misma semana, cuando cierre C001.
 
 - 24/12 (Producción, t011): YouTube tiene series de Shorts en todo el mundo desde el 19/11/2026 (AIR Media-Tech). Idea: serie "Datos argentinos". Sin comprobar si Buffer o Windsor la pueden crear (Windsor sí agrega videos a listas de reproducción).
+
+## 5. Romper el techo de las 1.500 vistas en YouTube (24/12)
+- **Dato propio:** 28 Shorts, mediana 1.066 vistas, máximo 1.535. Ninguno se despegó del resto.
+- **Referencia externa:** vidIQ siguió a 367.243 canales nuevos con al menos 10 Shorts en sus primeros 90 días. Mediana por Short: 1.275 a 1.362 vistas a los 30 días. El mejor de los primeros 10 tuvo una mediana de 8.832, y el 48 % de los canales tuvo al menos uno de 10.000. [Estudio](https://vidiq.com/research/youtube-first-10-videos-study/) (observacional; excluye a los canales que abandonaron antes de 10 videos, y nuestros Shorts tienen menos de 30 días).
+- **Qué sugiere:** el piso es casi normal para un canal nuevo; lo que falta es un Short que se despegue. No prueba la causa.
+- **Prueba posible, después de C001 y C002:** 5 Shorts con una apuesta más fuerte (historia real con conflicto y desenlace, o mito cotidiano) contra 5 explicaciones del cuerpo, comparando el máximo y el % visto, no solo la mediana.
+
+## 6. Frecuencia de Shorts (24/12)
+- [Metricool](https://metricool.com/youtube-trends/) dice que cada Short rinde mejor con 2 a 4 por semana, pero no detalla el método en esa página y mezcla tamaños de canal. Nosotros hacemos 14. Es un aviso para mirar en la medición de C002 del 29/12: si la mediana por Short cae más de 25 %, probar 1 por día.
+
+## Actualización del punto 3 · Monetización (24/12): confirmado
+- El nivel de 500 suscriptores pide 3 millones de vistas **calificadas** de Shorts en 90 días y 3 subidas públicas en ese plazo ([YouTube](https://support.google.com/youtube/answer/13429240)). YouTube define las calificadas como vistas con interés ("engaged views") de Shorts públicos ([blog oficial, 12/08/2026](https://blog.youtube/news-and-events/youtube-monetization-qualified-watch-hours-shorts-views/)).
+- Llevamos 13.361 (0,45 %), no 26.666. Desde hoy el tablero usa ese número.

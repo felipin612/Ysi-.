@@ -46,6 +46,11 @@
       "fecha": "2026-12-24",
       "que": "S054 (vacaciones, cat. C) hecho con motor2d: GATE PASS, audio aceptado, 20 cuadros revisados y programado en IG (26/12 19:30) y TikTok (21:00). Dos dibujos animados nuevos: reloj_volando y calendario_volando. En YouTube entra el 31/12, después de S053.",
       "falta": "Van 3 motor2d (S051, S052, S054) y 2 Remotion (S050, S053). 27/12: 12:30 Remotion y 19:30 motor2d. Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+    },
+    {
+      "fecha": "2026-12-24",
+      "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S054 motor2d programado, meta.motor correcto). S051, la primera pieza con motor 2D, salió en Instagram (19:32) y TikTok (21:03). Van 3 motor2d y 2 Remotion producidas; en YouTube, ninguna de las 5 salió todavía: sin conclusiones.",
+      "falta": "27/12: 12:30 Remotion y 19:30 motor2d. Aviso para medir: desde el 25/12 cambia el recorte de voz (tts.py, cola 0,24 s) en toda pieza nueva. Mantener la alternancia para que afecte por igual a los dos motores, y anotar en meta cuáles usan el recorte nuevo."
     }
   ],
   "resultado": null

@@ -1,0 +1,25 @@
+{
+  "id": "C004",
+  "fecha": "2026-12-24",
+  "estado": "pendiente",
+  "prioridad": 0,
+  "urgente": true,
+  "titulo": "Corrección: destrabar las voces de S054 y L009 (la voz nueva no es Nestor ni Jacob)",
+  "decision": "CLAUDE.md (orden de Felipe del 24/12) ya manda rehacer S054 y L009, pero quedó frenada por no saber cuál es la voz nueva. Decido no esperar: S054 no depende de eso y se rehace el 25/12. L009 se rehace con Luca, salvo que Felipe haya nombrado otra voz antes de generar. Va como urgente porque las dos piezas ya tienen fecha de salida. No es un experimento.",
+  "que_hacer": [
+    "S054, el 25/12 después de C002: la voz es Marcos y no cambia. Volver a producirla con el tts.py corregido (cola 0,24 s) usando las tomas ya pagadas de media/S054/voz_el/, sin generar otras, y sin recortar las pausas propias de la toma. Verificar que ninguna palabra quede cortada.",
+    "Cambiar el archivo de S054 en Buffer (IG 6b2cff69f3f624c49fd8addb y TikTok 6b2cff6a2880381f195119d2) solo con GATE PASS, audio aceptado y cuadros mirados. Tope: 26/12 18:00. Si no llega, sale la versión actual, que ya tiene GATE PASS.",
+    "L009: antes de generar, mirar si CLAUDE.md o la memoria ya nombran la voz nueva. Si la nombran, usar esa. Si no, usar 'Luca - Surprising Facts' (voice_id tPj27q4aRdkqwcZ2tKGY), con su ritmo propio. No usar Nestor ni Jacob.",
+    "Agregar Luca a pipeline/voice.json como perfil para el largo, sin tocar al narrador de los Shorts (Marcos) ni el de temas argentinos (Martin).",
+    "Generar primero UNA frase de L009 y comprobar que suene completa y bien pronunciada; después el resto, una sola generación por frase. Son unos 12.237 caracteres; quedan 115.413 créditos y la reserva de Shorts no se toca. Revisar account_get_usage antes y anotar el gasto real en data/elevenlabs_uso.json.",
+    "Subir el pedido de L009 el 26/12 (tope 27/12 a la mañana): la producción anterior tardó unas 3 horas. Cambiar el archivo en Buffer (6b2d61a1a2e9933895fbfa90) solo con GATE PASS y audio aceptado.",
+    "Si L009 no está listo el 28/12 a las 18:00, pasarlo a otro día en Buffer y en data/calendar.json, y no publicarlo con la voz de respaldo. Respetar las 24 h reales de C002.",
+    "Corregir en CLAUDE.md la mención a Nestor y Jacob como candidatas."
+  ],
+  "evidencia": "DATO: en la lista de voces en español de ElevenLabs leída el 24/12, Nestor y Jacob figuran como voces de la biblioteca pública (is_library_voice: true), no guardadas en la cuenta. DATO: entre las guardadas (is_library_voice: false) hay dos que no aparecen en ningún archivo del repo: 'Luca - Surprising Facts' (tPj27q4aRdkqwcZ2tKGY, descripta para datos sorprendentes e historias en redes) y 'Martin Alvarez - Soothing and Hopeful' (Wl3O9lmFSMgGFTTwuS6f). DATO: L009 se hizo con la voz de respaldo (nota de P045). HIPÓTESIS: la voz nueva es Luca, por ser la que más se ajusta al canal; la lista no muestra la fecha en que se guardó cada una.",
+  "metrica": "Palabras cortadas en S054 y L009 (control con Whisper y escucha de los finales de frase) y piezas entregadas antes de su horario",
+  "linea_base": "Las dos piezas programadas con la versión anterior; cola de voz de 0,09 s",
+  "criterio": "Funciona si las dos salen sin palabras cortadas, con GATE PASS y a tiempo. Para revertir: volver a poner en Buffer los archivos anteriores (releases p-S054 y p-L009, conservar una copia antes de reemplazar) y sacar el perfil de Luca.",
+  "avance": [],
+  "resultado": null
+}
