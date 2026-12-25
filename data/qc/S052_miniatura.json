@@ -146,5 +146,79 @@
     "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S052",
+  "fecha": "2026-12-25T08:23:24-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S052_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S052_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.223,
+   "bordes": 0.082,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "reaccion",
+   "paleta": "tecnologia",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Tu cabeza repite una canción como un disco rayado y no la podés apagar'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en '¡No se *calla*!' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'otra vez' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "reaccion (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'disco'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('reaccion', 'tecnologia', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'reaccion' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.223 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.082 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

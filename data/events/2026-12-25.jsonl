@@ -1,2 +1,4 @@
 {"t": "2026-12-25T08:04:24-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P046 listo: S054", "solucion": ""}
 {"t": "2026-12-25T08:06:47-03:00", "nivel": "aviso", "origen": "correo", "mensaje": "Correos 25/12 (estilo Roblox, skills por estilo, voz, herramientas): skills/ creadas, voz narrador_roblox, orden C005, r021. Video de referencia no se pudo descargar (15,7 MB).", "solucion": "Pendiente: video de referencia y motor roblox (C005)"}
+{"t": "2026-12-25T08:14:58-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P047 falló (intento 1): RuntimeError: Ritmo S055: primera escena 4.36s (máx 5.5), escenas demasiado largas ['s02', 's04']. El Guionista debe acortar o dividir esas narraciones.", "solucion": "Se reintenta en la próxima ejecución"}
+{"t": "2026-12-25T08:23:56-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P048 listo: S053, S052", "solucion": ""}

@@ -1,9 +1,40 @@
 {
  "id": "P048",
- "piezas": ["S053", "S052"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S053",
+  "S052"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-25T08:40:00-03:00",
  "creado_por": "director",
- "nota": "S053 (IG/TikTok 26/12 12:30) y S052 (IG/TikTok 25/12 19:30) v2: mismas tomas de Marcos ya pagadas (0 créditos), enteras y a su velocidad, por la orden de Felipe del 24-25/12 (ritmo de todas las voces, palabras cortadas). Se cambia el archivo en Buffer solo con GATE PASS, audio aceptado y cuadros mirados; si no llega, sale la versión actual."
+ "nota": "S053 (IG/TikTok 26/12 12:30) y S052 (IG/TikTok 25/12 19:30) v2: mismas tomas de Marcos ya pagadas (0 créditos), enteras y a su velocidad, por la orden de Felipe del 24-25/12 (ritmo de todas las voces, palabras cortadas). Se cambia el archivo en Buffer solo con GATE PASS, audio aceptado y cuadros mirados; si no llega, sale la versión actual.",
+ "inicio": "2026-12-25T08:14:58-03:00",
+ "resultados": {
+  "S053": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S053.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S053_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S053/S053_mini_movil.jpg",
+   "duracion": 43.07,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 269
+  },
+  "S052": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S052_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S052/S052_mini_movil.jpg",
+   "duracion": 39.68,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 269
+  }
+ },
+ "fin": "2026-12-25T08:23:56-03:00"
 }

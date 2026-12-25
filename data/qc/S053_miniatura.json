@@ -67,5 +67,74 @@
     "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S053",
+  "fecha": "2026-12-25T08:18:53-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S053_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S053_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.259,
+   "bordes": 0.101,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "sol",
+   "pose": "-"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El mosquito te eligió a vos entre todos los de la mesa'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Te *eligió*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['te']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'mosquito'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'sol', '-') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'zoom' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.259 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.101 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

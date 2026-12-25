@@ -1,10 +1,16 @@
 {
  "id": "P047",
- "piezas": ["S055", "S056"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S055",
+  "S056"
+ ],
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-25T08:30:00-03:00",
  "creado_por": "director",
  "disparo": "2 (1.º cancelado: faltaban los mp3 del conector)",
- "nota": "Shorts IG/TikTok del 27/12: 12:30 S055 ¿De dónde sale la palabra che? (I092, cat. H, ocaso, Remotion, voz Martin) y 19:30 S056 ¿Por qué ves caras en los enchufes? (I089 viral, cat. A, flat, MOTOR 2D, voz Marcos). Voces del conector (22 frases) a su velocidad natural. GUION OK, MINIATURA OK, VIRAL OK (S056), cuadros mirados antes de subir."
+ "nota": "Shorts IG/TikTok del 27/12: 12:30 S055 ¿De dónde sale la palabra che? (I092, cat. H, ocaso, Remotion, voz Martin) y 19:30 S056 ¿Por qué ves caras en los enchufes? (I089 viral, cat. A, flat, MOTOR 2D, voz Marcos). Voces del conector (22 frases) a su velocidad natural. GUION OK, MINIATURA OK, VIRAL OK (S056), cuadros mirados antes de subir.",
+ "inicio": "2026-12-25T08:14:31-03:00",
+ "resultados": {},
+ "error": "RuntimeError: Ritmo S055: primera escena 4.36s (máx 5.5), escenas demasiado largas ['s02', 's04']. El Guionista debe acortar o dividir esas narraciones."
 }

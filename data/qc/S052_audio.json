@@ -2,109 +2,109 @@
  "pieza": "S052",
  "variante_elegida": "doble_compuerta_p30_f2.5",
  "dnsmos_antes": {
-  "SIG": 3.291,
-  "BAK": 4.134,
-  "OVRL": 3.11,
-  "tramos": 3
+  "SIG": 3.477,
+  "BAK": 4.121,
+  "OVRL": 3.261,
+  "tramos": 4
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.367,
-   "BAK": 4.169,
-   "OVRL": 3.186,
-   "tramos": 3,
-   "soplido_reduccion_db": 1.5
+   "SIG": 3.547,
+   "BAK": 4.185,
+   "OVRL": 3.352,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
   },
   "limite_30dB": {
-   "SIG": 3.365,
-   "BAK": 4.168,
-   "OVRL": 3.185,
-   "tramos": 3,
-   "soplido_reduccion_db": 1.5
+   "SIG": 3.546,
+   "BAK": 4.185,
+   "OVRL": 3.351,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
   },
   "doble_pasada": {
-   "SIG": 3.381,
-   "BAK": 4.189,
-   "OVRL": 3.209,
-   "tramos": 3,
-   "soplido_reduccion_db": 2.1
+   "SIG": 3.566,
+   "BAK": 4.196,
+   "OVRL": 3.373,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.2
   },
   "df_compuerta_p30_f2.5": {
-   "SIG": 3.347,
-   "BAK": 4.174,
-   "OVRL": 3.17,
-   "tramos": 3,
-   "soplido_reduccion_db": 5.6
+   "SIG": 3.545,
+   "BAK": 4.193,
+   "OVRL": 3.355,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.6
   },
   "doble_compuerta_p30_f2.5": {
-   "SIG": 3.36,
-   "BAK": 4.194,
-   "OVRL": 3.192,
-   "tramos": 3,
-   "soplido_reduccion_db": 5.9
+   "SIG": 3.564,
+   "BAK": 4.201,
+   "OVRL": 3.373,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.9
   },
   "doble_compuerta_p30_f4.0": {
-   "SIG": 3.353,
-   "BAK": 4.195,
-   "OVRL": 3.186,
-   "tramos": 3,
-   "soplido_reduccion_db": 6.5
+   "SIG": 3.562,
+   "BAK": 4.202,
+   "OVRL": 3.372,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.6
   }
  },
  "dnsmos_final": {
-  "SIG": 3.369,
-  "BAK": 4.192,
-  "OVRL": 3.198,
-  "tramos": 3
+  "SIG": 3.564,
+  "BAK": 4.201,
+  "OVRL": 3.374,
+  "tramos": 4
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
-  "antes": -6.9,
-  "despues": -12.8,
-  "reduccion_db": 5.9,
-  "cuadros": 57
+  "antes": -4.0,
+  "despues": -10.7,
+  "reduccion_db": 6.7,
+  "cuadros": 87
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 39.93,
-   "300-1000Hz": 42.09,
-   "1000-3000Hz": 34.71,
-   "3000-6000Hz": 29.45,
-   "6000-10000Hz": 21.5,
-   "10000-16000Hz": 13.63
+   "80-300Hz": 40.04,
+   "300-1000Hz": 41.87,
+   "1000-3000Hz": 34.49,
+   "3000-6000Hz": 29.71,
+   "6000-10000Hz": 22.91,
+   "10000-16000Hz": 12.67
   },
   "despues": {
-   "80-300Hz": 39.5,
-   "300-1000Hz": 41.6,
-   "1000-3000Hz": 34.15,
-   "3000-6000Hz": 28.91,
-   "6000-10000Hz": 21.0,
-   "10000-16000Hz": 12.95
+   "80-300Hz": 39.61,
+   "300-1000Hz": 41.39,
+   "1000-3000Hz": 33.94,
+   "3000-6000Hz": 29.2,
+   "6000-10000Hz": 22.53,
+   "10000-16000Hz": 11.97
   },
   "cambio_db": {
    "80-300Hz": -0.43,
-   "300-1000Hz": -0.49,
-   "1000-3000Hz": -0.56,
-   "3000-6000Hz": -0.54,
-   "6000-10000Hz": -0.5,
-   "10000-16000Hz": -0.68
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.51,
+   "6000-10000Hz": -0.38,
+   "10000-16000Hz": -0.7
   }
  },
  "quitado": {
-  "nivel_relativo_a_voz_db": -23.8,
-  "correlacion_con_espectro_de_voz": 0.973
+  "nivel_relativo_a_voz_db": -24.0,
+  "correlacion_con_espectro_de_voz": 0.974
  },
  "whisper": {
-  "palabras_antes": 115,
-  "palabras_despues": 117,
-  "diferencia": 0.0259,
-  "antes": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas, pero ¿por qué justo esa y no una que te salve la fiesta? ¿Le preguntaron a 3.000 personas cuál se les pegaba? ¿Las culpables? Suelen ser rápidas y con una melodía fácil. ¿Cómo, estrellita, dónde estás? Primero sube y después baja. Y algo raro en el medio, un salto que no esperabas. Pero ojo, cas",
-  "despues": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas, pero ¿por qué justo esa, y no una que te salve la fiesta, le preguntaron a 3.000 personas cuál se les pegaba las culpables? Suelen ser rápidas y con una melodía fácil, como Estrellita, ¿dónde estás? Primero sube y después baja, y algo raro en el medio, un salto que no esperabas, pero ojo, casi n"
+  "palabras_antes": 117,
+  "palabras_despues": 116,
+  "diferencia": 0.0129,
+  "antes": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui. A 9 de cada 10 les pasa todas las semanas. Pero ¿por qué justo esa y no una que te salve la fiesta? Le preguntaron a 3.000 personas cuál se les pegaba. ¿Las culpables? Suelen ser rápidas y con una melodía fácil. ¿Cómo Estrellita? ¿Dónde estás? Primero sube y después baja. Y algo raro en el medio, un salto que no esperabas. Pero ojo, casi",
+  "despues": "¿Qué canción tenés pegada en la cabeza ahora mismo? Tranqui, a 9 de cada 10 les pasa todas las semanas. Pero ¿por qué justo esa y no una que te salve la fiesta? Le preguntaron a 3.000 personas cuál se les pegaba. ¿Las culpables? Suelen ser rápidas y con una melodía fácil, como Estrellita, ¿dónde estás? Primero sube y después baja y algo raro en el medio, un salto que no esperabas. Pero ojo, casi n"
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -1.0,
-  "final_lufs": -15.1,
-  "final_tp": -1.2
+  "original_tp": -1.7,
+  "final_lufs": -15.0,
+  "final_tp": -1.6
  },
  "efectos": {
   "whoosh": 0,
@@ -119,12 +119,12 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 34.7,
-  "duracion_despues": 34.666,
-  "cuadros_antes": 1039,
-  "cuadros_despues": 1039,
-  "aac_kbps_antes": 104,
-  "aac_kbps_despues": 166,
+  "duracion_antes": 39.765,
+  "duracion_despues": 39.765,
+  "cuadros_antes": 1192,
+  "cuadros_despues": 1192,
+  "aac_kbps_antes": 105,
+  "aac_kbps_despues": 164,
   "video_md5_igual": true
  },
  "aceptada": true,
