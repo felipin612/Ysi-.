@@ -221,6 +221,21 @@ def alinear(texto, words, corte, tempo):
             for w, t in zip(script, times)]
 
 
+def limites_sonido(wav, umbral_db=-46):
+    """Primer y último instante con sonido real (energía por tramos de 10 ms, respecto del pico). 25/12: Whisper marca
+    el fin de la última palabra antes de que termine; con la energía la toma nunca se corta a mitad de palabra."""
+    import array, math
+    pcm = array.array("h", subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                                          check=True, capture_output=True).stdout)
+    n = 160
+    rms = [math.sqrt(sum(x * x for x in pcm[i:i + n]) / n) for i in range(0, len(pcm) - n + 1, n)]
+    if not rms or max(rms) <= 0:
+        return None
+    piso = max(rms) * 10 ** (umbral_db / 20)
+    con = [i for i, r in enumerate(rms) if r > piso]
+    return con[0] * 0.01, (con[-1] + 1) * 0.01, len(pcm) / 16000
+
+
 def conector_toma(job, it, destino):
     """Frase ya generada con el conector de ElevenLabs (orden de Felipe 14/12: "utilizá el CONECTOR DE ELEVENLABS").
     Está en media/<ID>/voz_el/<frase>.mp3 (la baja voz_conector.yml) y solo se usa si el texto coincide con _manifest.json.
@@ -258,7 +273,8 @@ def main(job_path):
     except Exception:
         parcial = {}
     deadline = float(os.environ.get("TTS_DEADLINE") or 0)
-    firma = lambda it: {"text": it["text"], "voz": it.get("voz", "narrador"), "exaggeration": it.get("exaggeration")}
+    firma = lambda it: {"text": it["text"], "voz": it.get("voz", "narrador"), "exaggeration": it.get("exaggeration"),
+                        "corte": f"v3-cola-energia-tempo{VOICE.get('tempo', {}).get(job.get('formato', '16:9'), 1.0)}"}   # 25/12: invalida las frases viejas (cola corta y audio acelerado)
     res_by_idx = {}
     for idx, it in enumerate(job["items"]):
         c = parcial.get(it["name"])
@@ -319,6 +335,8 @@ def main(job_path):
             if not elevenlabs_tts(p, it["text"], cand, job.get("formato", "16:9")):
                 break
             ev = evaluar(asr, cand, it["text"]); ev["archivo"] = cand; tomas.append(ev)
+            if ev["pausas"] and ev["score"] >= UMBRAL and not ev["fillers"] and not ev["repeticiones"]:
+                ev["ok"] = True   # 25/12 (Felipe): las pausas propias de la voz se respetan, no se regeneran
             print(f"{it['name']} toma ElevenLabs {intento + 1}: score {ev['score']} muletillas {ev['fillers']} repet. {ev['repeticiones']} extra {ev['extra']} pausas {ev['pausas']}", flush=True)
             if ev["ok"]:
                 break
@@ -359,9 +377,15 @@ def main(job_path):
         ws = best["words"]
         ini = max(0.0, ws[0][1] - 0.12) if ws else 0.0
         fin = (ws[-1][2] + 0.24) if ws else None   # 25/12 (Felipe: palabras que se cortan): Whisper marca el fin de la última palabra antes de que termine; cola 0,24 s (antes 0,09)
+        fade_d = 0.12
+        lim = limites_sonido(raw) if motor_frase.startswith("elevenlabs") else None
+        if lim and ws:   # tomas de ElevenLabs (limpias): la toma entera, del primer al último sonido real
+            ini = max(0.0, min(ini, lim[0] - 0.05))
+            fin = min(lim[2], max(fin, lim[1] + 0.10))
+            fade_d = 0.06
         chain, tempo = post_chain(p, tempo_fmt)
         trim = f"atrim=start={ini:.3f}" + (f":end={fin:.3f}" if fin else "") + ",asetpts=PTS-STARTPTS,"
-        fade = f"afade=t=out:st={max(0, (fin - ini) - 0.12):.3f}:d=0.12," if fin else ""
+        fade = f"afade=t=out:st={max(0, (fin - ini) - fade_d):.3f}:d={fade_d}," if fin else ""
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
                         f"{trim}{fade}{chain}loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", str(wav_path)], check=True)
         raw.unlink()

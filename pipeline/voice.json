@@ -8,8 +8,8 @@
   "temperature": 0.8,
   "notas": "ORDEN DE FELIPE 13/12 (chat): NARRADOR PRINCIPAL = MARCOS (el_marcos); temas argentinos = JUANCHI (narrador_ar); el resto de las voces elegidas (el_mauricio, el_juan, el_antonio, el_fernando, el_mark, el_antony) solo cuando haya más personas en el video. Antes: ORDEN DE FELIPE 05/12 (correo 15:12): voces argentinas. NARRADOR PRINCIPAL = NAHUEL (referencia brand/voces/el_nahuel.wav: grabación de ~21 s hecha con créditos GRATIS de ElevenLabs y clonada con Chatterbox, costo cero; muestras V009). Voces secundarias aprobadas para diálogos y secciones: el_juanchi (Juanchiofamerica), el_santo, el_carlos (Carlos Rearte), el_mirta y el_milagros (mujeres), el_juanma (elegida por Jarvis a pedido de Felipe). Charon (gemini_charon.wav) deja de ser el narrador: queda como perfil 'charon'. Siguen PROHIBIDAS grave, aguda y mujer. Los guiones NO se generan en ElevenLabs (solo las referencias). Toda voz: post.suave (sin zumbidos) y control ruido_ok antes de mandar muestras. Historial: ORDEN DE FELIPE 04/12 (correo): cambio de planes en la voz. A partir de ahora la voz principal explicativa (narrador) es CHARON (referencia brand/voces/gemini_charon.wav, clonada con Chatterbox: costo cero). Voces adicionales enviadas por Felipe, usables en diálogos y secciones (perfiles gemini_*): sulafat, achernar, vindemiatrix, gacrux, despina (voces tipo 'argentino') y orus, algieba, fenrir (r",
   "tempo": {
-    "9:16": 1.12,
-    "16:9": 1.06
+    "9:16": 1.0,
+    "16:9": 1.0
   },
   "verificador": "small",
   "perfiles": {
@@ -422,8 +422,9 @@
       "similarity_boost": 0.8,
       "style": 0.35,
       "use_speaker_boost": true,
-      "speed": 1.04
+      "speed": 1.0
     },
     "nota_voice_settings": "16/12 (correo de Felipe 23:16): voz más natural y expresiva (stability 0,40, style 0,35) y ritmo apenas más ágil (speed 1,04) en vez de acelerar el audio. Mismos valores en el conector (model_parameters.voice_settings)."
-  }
+  },
+  "nota_tempo": "25/12 (orden de Felipe: respetar el ritmo de TODAS las voces): antes 9:16 = 1,12 y 16:9 = 1,06 aceleraban el audio con atempo. Desde hoy 1,0: la toma sale a su velocidad."
 }
