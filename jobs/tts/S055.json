@@ -84,7 +84,9 @@
  ],
  "done": true,
  "motor": "chatterbox-multilingual",
- "motores": [],
+ "motores": [
+  "elevenlabs-conector"
+ ],
  "voz": "clon-a-fiel",
  "results": [
   {
@@ -160,14 +162,14 @@
   {
    "name": "s02",
    "file": "media/S055/voz/s02.wav",
-   "dur": 5.96,
+   "dur": 4.39,
    "voz": "narrador_ar",
    "motor": "elevenlabs-conector",
    "verificacion": {
     "ok": true,
     "score": 1.0,
     "tomas": 1,
-    "oido": "nadie fijate un academico de la lengua lo llamo un berenjenal"
+    "oido": "nadie fijate un academico de la lengua lo llamo"
    },
    "palabras": [
     {
@@ -177,8 +179,8 @@
     },
     {
      "w": "Fijate:",
-     "t0": 0.98,
-     "t1": 1.54
+     "t0": 1.0,
+     "t1": 1.52
     },
     {
      "w": "un",
@@ -213,17 +215,32 @@
     {
      "w": "llamó…",
      "t0": 3.52,
-     "t1": 3.94
-    },
+     "t1": 3.86
+    }
+   ]
+  },
+  {
+   "name": "s02b",
+   "file": "media/S055/voz/s02b.wav",
+   "dur": 1.53,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.5,
+    "tomas": 1,
+    "oido": "un verengenal"
+   },
+   "palabras": [
     {
      "w": "un",
-     "t0": 3.94,
-     "t1": 4.98
+     "t0": 0,
+     "t1": 0.44
     },
     {
      "w": "berenjenal.",
-     "t0": 4.98,
-     "t1": 5.72
+     "t0": 0.44,
+     "t1": 1.14
     }
    ]
   },
@@ -300,14 +317,14 @@
   {
    "name": "s04",
    "file": "media/S055/voz/s04.wav",
-   "dur": 6.22,
+   "dur": 3.68,
    "voz": "narrador_ar",
    "motor": "elevenlabs-conector",
    "verificacion": {
     "ok": true,
     "score": 1.0,
     "tomas": 1,
-    "oido": "pero ojo en chile tambien hay mapuches y ahi el che no prendio"
+    "oido": "pero ojo en chile tambien hay mapuches"
    },
    "palabras": [
     {
@@ -323,11 +340,11 @@
     {
      "w": "en",
      "t0": 1.44,
-     "t1": 1.56
+     "t1": 1.58
     },
     {
      "w": "Chile",
-     "t0": 1.56,
+     "t0": 1.58,
      "t1": 1.86
     },
     {
@@ -343,37 +360,52 @@
     {
      "w": "mapuches…",
      "t0": 2.5,
-     "t1": 3.08
-    },
+     "t1": 3.04
+    }
+   ]
+  },
+  {
+   "name": "s04b",
+   "file": "media/S055/voz/s04b.wav",
+   "dur": 2.54,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi el che no prendio"
+   },
+   "palabras": [
     {
      "w": "y",
-     "t0": 3.08,
-     "t1": 4.06
+     "t0": 0,
+     "t1": 0.4
     },
     {
      "w": "ahí",
-     "t0": 4.06,
-     "t1": 4.36
+     "t0": 0.4,
+     "t1": 0.68
     },
     {
      "w": "el",
-     "t0": 4.36,
-     "t1": 4.9
+     "t0": 0.68,
+     "t1": 1.22
     },
     {
      "w": "che",
-     "t0": 4.9,
-     "t1": 5.16
+     "t0": 1.22,
+     "t1": 1.5
     },
     {
      "w": "no",
-     "t0": 5.16,
-     "t1": 5.48
+     "t0": 1.5,
+     "t1": 1.8
     },
     {
      "w": "prendió.",
-     "t0": 5.48,
-     "t1": 5.86
+     "t0": 1.8,
+     "t1": 2.18
     }
    ]
   },
@@ -859,8 +891,9 @@
   }
  ],
  "frases_dudosas": [
-  "s01"
+  "s01",
+  "s02b"
  ],
- "finished": "2026-12-25T11:26:59+0000",
- "seconds": 0
+ "finished": "2026-12-25T14:05:45+0000",
+ "seconds": 7
 }

@@ -3,9 +3,25 @@
  "piezas": [
   "S056"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-25T10:58:00-03:00",
  "creado_por": "director",
- "nota": "S056 (IG/TikTok 27/12 19:30, MOTOR 2D). Nunca llegó a producirse: P047 se frenó antes en S055. GUION OK, MINIATURA OK, VIRAL OK, cuadros mirados antes de subir."
+ "nota": "S056 (IG/TikTok 27/12 19:30, MOTOR 2D). Nunca llegó a producirse: P047 se frenó antes en S055. GUION OK, MINIATURA OK, VIRAL OK, cuadros mirados antes de subir.",
+ "inicio": "2026-12-25T11:00:13-03:00",
+ "resultados": {
+  "S056": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S056.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S056_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S056/S056.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S056/S056_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S056/S056_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S056/S056_mini_movil.jpg",
+   "duracion": 37.38,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 322
+  }
+ },
+ "fin": "2026-12-25T11:05:36-03:00"
 }

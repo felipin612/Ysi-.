@@ -3,9 +3,25 @@
  "piezas": [
   "S055"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-25T10:58:00-03:00",
  "creado_por": "director",
- "nota": "S055 (IG/TikTok 27/12 12:30, Remotion) corregida: s02 y s04 divididas para no pasar de 6 s. Los 2 intentos de P047 corrieron con la versión sin corregir (el segundo se disparó solo desde un commit anterior al arreglo): es la primera vez que se produce esta versión. Si falla, no se vuelve a subir: se cubre el horario con otra pieza."
+ "nota": "S055 (IG/TikTok 27/12 12:30, Remotion) corregida: s02 y s04 divididas para no pasar de 6 s. Los 2 intentos de P047 corrieron con la versión sin corregir (el segundo se disparó solo desde un commit anterior al arreglo): es la primera vez que se produce esta versión. Si falla, no se vuelve a subir: se cubre el horario con otra pieza.",
+ "inicio": "2026-12-25T11:05:36-03:00",
+ "resultados": {
+  "S055": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S055.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S055_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S055/S055.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S055/S055_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S055/S055_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S055/S055_mini_movil.jpg",
+   "duracion": 54.59,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 295
+  }
+ },
+ "fin": "2026-12-25T11:10:31-03:00"
 }

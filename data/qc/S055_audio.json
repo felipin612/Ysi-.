@@ -1,0 +1,132 @@
+{
+ "pieza": "S055",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.243,
+  "BAK": 3.948,
+  "OVRL": 2.97,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.438,
+   "BAK": 4.109,
+   "OVRL": 3.197,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "limite_30dB": {
+   "SIG": 3.437,
+   "BAK": 4.108,
+   "OVRL": 3.196,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.8
+  },
+  "doble_pasada": {
+   "SIG": 3.444,
+   "BAK": 4.122,
+   "OVRL": 3.211,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.439,
+   "BAK": 4.109,
+   "OVRL": 3.199,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.445,
+   "BAK": 4.12,
+   "OVRL": 3.21,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.442,
+   "BAK": 4.117,
+   "OVRL": 3.206,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.445,
+  "BAK": 4.122,
+  "OVRL": 3.211,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -0.8,
+  "despues": -4.3,
+  "reduccion_db": 3.5,
+  "cuadros": 211
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.52,
+   "300-1000Hz": 43.46,
+   "1000-3000Hz": 33.01,
+   "3000-6000Hz": 18.96,
+   "6000-10000Hz": 8.62,
+   "10000-16000Hz": 2.23
+  },
+  "despues": {
+   "80-300Hz": 39.2,
+   "300-1000Hz": 43.03,
+   "1000-3000Hz": 32.52,
+   "3000-6000Hz": 18.4,
+   "6000-10000Hz": 7.32,
+   "10000-16000Hz": -2.42
+  },
+  "cambio_db": {
+   "80-300Hz": -0.32,
+   "300-1000Hz": -0.43,
+   "1000-3000Hz": -0.49,
+   "3000-6000Hz": -0.56,
+   "6000-10000Hz": -1.3,
+   "10000-16000Hz": -4.65
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -26.1,
+  "correlacion_con_espectro_de_voz": 0.969
+ },
+ "whisper": {
+  "palabras_antes": 122,
+  "palabras_despues": 122,
+  "diferencia": 0.0328,
+  "antes": "Decís Che todo el día y nadie sabe de dónde salió. Nadie, fíjate, un académico de la lengua lo llamó un berenjénal. Pista 1. En Mapuche, Che significa gente. Te cierra perfecto, ¿no? Pero, ojo, en Chile también hay Mapuches. Y ahí el Che no prendió. Pista 2. En Guarani, Che quiere decir mi. Mi capitán, Che, capitán, así hablaban los soldados guaraníes. Y la pista más loca, en Valencia de España, t",
+  "despues": "Decís Che todo el día y nadie sabe de dónde salió. Nadie, fíjate, un académico de la lengua lo llamó un berenjénal. Pista 1, en Mapuche, ya significa gente, te cierra perfecto ¿no? Pero ojo, en Chile también hay Mapuches y ahí el Che no prendió. Pista 2, en Guarani, ya quiere decir mi. Mi capitán, Che capitán, así hablaban los soldados guaraníes. Y la pista más loca, en Valencia de España, también"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.3,
+  "final_lufs": -15.0,
+  "final_tp": -2.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 54.698,
+  "duracion_despues": 54.698,
+  "cuadros_antes": 1640,
+  "cuadros_despues": 1640,
+  "aac_kbps_antes": 88,
+  "aac_kbps_despues": 134,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

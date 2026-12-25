@@ -70,5 +70,725 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S056/voz/s01.wav",
+   "dur": 2.68,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "es enchufe te esta mirando y tu cerebro le cree"
+   },
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "enchufe",
+     "t0": 0.18,
+     "t1": 0.66
+    },
+    {
+     "w": "te",
+     "t0": 0.66,
+     "t1": 0.72
+    },
+    {
+     "w": "está",
+     "t0": 0.72,
+     "t1": 0.94
+    },
+    {
+     "w": "mirando…",
+     "t0": 0.94,
+     "t1": 1.44
+    },
+    {
+     "w": "y",
+     "t0": 1.44,
+     "t1": 1.62
+    },
+    {
+     "w": "tu",
+     "t0": 1.62,
+     "t1": 1.74
+    },
+    {
+     "w": "cerebro",
+     "t0": 1.74,
+     "t1": 2.1
+    },
+    {
+     "w": "le",
+     "t0": 2.1,
+     "t1": 2.22
+    },
+    {
+     "w": "cree.",
+     "t0": 2.22,
+     "t1": 2.44
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S056/voz/s02.wav",
+   "dur": 3.04,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "tranqui ver caras en las cosas se llama paraidolia"
+   },
+   "palabras": [
+    {
+     "w": "Tranqui:",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "ver",
+     "t0": 0.86,
+     "t1": 1.04
+    },
+    {
+     "w": "caras",
+     "t0": 1.04,
+     "t1": 1.36
+    },
+    {
+     "w": "en",
+     "t0": 1.36,
+     "t1": 1.46
+    },
+    {
+     "w": "las",
+     "t0": 1.46,
+     "t1": 1.56
+    },
+    {
+     "w": "cosas",
+     "t0": 1.56,
+     "t1": 1.78
+    },
+    {
+     "w": "se",
+     "t0": 1.78,
+     "t1": 1.98
+    },
+    {
+     "w": "llama",
+     "t0": 1.98,
+     "t1": 2.16
+    },
+    {
+     "w": "pareidolia.",
+     "t0": 2.16,
+     "t1": 2.8
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S056/voz/s03.wav",
+   "dur": 1.77,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y por que tu cabeza inventa gente"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "por",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "qué",
+     "t0": 0.3,
+     "t1": 0.42
+    },
+    {
+     "w": "tu",
+     "t0": 0.42,
+     "t1": 0.52
+    },
+    {
+     "w": "cabeza",
+     "t0": 0.52,
+     "t1": 0.72
+    },
+    {
+     "w": "inventa",
+     "t0": 0.72,
+     "t1": 1.3
+    },
+    {
+     "w": "gente?",
+     "t0": 1.3,
+     "t1": 1.48
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S056/voz/s04.wav",
+   "dur": 2.99,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "porque prefiere equivocarse antes que perderse una cara real"
+   },
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "prefiere",
+     "t0": 0.22,
+     "t1": 0.62
+    },
+    {
+     "w": "equivocarse",
+     "t0": 0.62,
+     "t1": 1.22
+    },
+    {
+     "w": "antes",
+     "t0": 1.22,
+     "t1": 1.42
+    },
+    {
+     "w": "que",
+     "t0": 1.42,
+     "t1": 1.62
+    },
+    {
+     "w": "perderse",
+     "t0": 1.62,
+     "t1": 2.06
+    },
+    {
+     "w": "una",
+     "t0": 2.06,
+     "t1": 2.24
+    },
+    {
+     "w": "cara",
+     "t0": 2.24,
+     "t1": 2.48
+    },
+    {
+     "w": "real.",
+     "t0": 2.48,
+     "t1": 2.74
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S056/voz/s05.wav",
+   "dur": 3.0,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "como la alarma que salta por un gato exagerada pero atenta"
+   },
+   "palabras": [
+    {
+     "w": "Como",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "la",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "alarma",
+     "t0": 0.34,
+     "t1": 0.66
+    },
+    {
+     "w": "que",
+     "t0": 0.66,
+     "t1": 0.74
+    },
+    {
+     "w": "salta",
+     "t0": 0.74,
+     "t1": 1.02
+    },
+    {
+     "w": "por",
+     "t0": 1.02,
+     "t1": 1.16
+    },
+    {
+     "w": "un",
+     "t0": 1.16,
+     "t1": 1.28
+    },
+    {
+     "w": "gato:",
+     "t0": 1.28,
+     "t1": 1.54
+    },
+    {
+     "w": "exagerada,",
+     "t0": 1.54,
+     "t1": 2.26
+    },
+    {
+     "w": "pero",
+     "t0": 2.26,
+     "t1": 2.46
+    },
+    {
+     "w": "atenta.",
+     "t0": 2.46,
+     "t1": 2.76
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S056/voz/s06.wav",
+   "dur": 3.15,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo no solo ve la cara tambien le lee la emocion"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.22,
+     "t1": 0.56
+    },
+    {
+     "w": "no",
+     "t0": 0.9,
+     "t1": 1.06
+    },
+    {
+     "w": "solo",
+     "t0": 1.06,
+     "t1": 1.24
+    },
+    {
+     "w": "ve",
+     "t0": 1.24,
+     "t1": 1.38
+    },
+    {
+     "w": "la",
+     "t0": 1.38,
+     "t1": 1.5
+    },
+    {
+     "w": "cara.",
+     "t0": 1.5,
+     "t1": 1.7
+    },
+    {
+     "w": "¡También",
+     "t0": 1.92,
+     "t1": 2.0
+    },
+    {
+     "w": "le",
+     "t0": 2.0,
+     "t1": 2.22
+    },
+    {
+     "w": "lee",
+     "t0": 2.22,
+     "t1": 2.38
+    },
+    {
+     "w": "la",
+     "t0": 2.38,
+     "t1": 2.52
+    },
+    {
+     "w": "emoción!",
+     "t0": 2.52,
+     "t1": 2.9
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S056/voz/s07.wav",
+   "dur": 2.86,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea para vos este enchufe esta preocupado pobre"
+   },
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "sea:",
+     "t0": 0.12,
+     "t1": 0.34
+    },
+    {
+     "w": "para",
+     "t0": 0.52,
+     "t1": 0.58
+    },
+    {
+     "w": "vos,",
+     "t0": 0.58,
+     "t1": 0.78
+    },
+    {
+     "w": "este",
+     "t0": 0.78,
+     "t1": 1.24
+    },
+    {
+     "w": "enchufe",
+     "t0": 1.24,
+     "t1": 1.68
+    },
+    {
+     "w": "está",
+     "t0": 1.68,
+     "t1": 1.82
+    },
+    {
+     "w": "preocupado.",
+     "t0": 1.82,
+     "t1": 2.4
+    },
+    {
+     "w": "Pobre.",
+     "t0": 2.48,
+     "t1": 2.6
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S056/voz/s08.wav",
+   "dur": 3.35,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "hombre o mujer se lo preguntaron a casi cuatro cero personas"
+   },
+   "palabras": [
+    {
+     "w": "¿Hombre",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "o",
+     "t0": 0.3,
+     "t1": 0.56
+    },
+    {
+     "w": "mujer?",
+     "t0": 0.56,
+     "t1": 0.9
+    },
+    {
+     "w": "Se",
+     "t0": 1.12,
+     "t1": 1.36
+    },
+    {
+     "w": "lo",
+     "t0": 1.36,
+     "t1": 1.44
+    },
+    {
+     "w": "preguntaron",
+     "t0": 1.44,
+     "t1": 1.9
+    },
+    {
+     "w": "a",
+     "t0": 1.9,
+     "t1": 2.0
+    },
+    {
+     "w": "casi",
+     "t0": 2.0,
+     "t1": 2.18
+    },
+    {
+     "w": "cuatro",
+     "t0": 2.18,
+     "t1": 2.4
+    },
+    {
+     "w": "mil",
+     "t0": 2.4,
+     "t1": 2.66
+    },
+    {
+     "w": "personas.",
+     "t0": 2.66,
+     "t1": 2.96
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S056/voz/s09.wav",
+   "dur": 2.43,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "gano hombre hay cuatro a uno y eran objetos"
+   },
+   "palabras": [
+    {
+     "w": "Ganó",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "hombre…",
+     "t0": 0.32,
+     "t1": 0.6
+    },
+    {
+     "w": "¡cuatro",
+     "t0": 0.84,
+     "t1": 1.08
+    },
+    {
+     "w": "a",
+     "t0": 1.08,
+     "t1": 1.24
+    },
+    {
+     "w": "uno!",
+     "t0": 1.24,
+     "t1": 1.42
+    },
+    {
+     "w": "¡Y",
+     "t0": 1.42,
+     "t1": 1.68
+    },
+    {
+     "w": "eran",
+     "t0": 1.68,
+     "t1": 1.82
+    },
+    {
+     "w": "objetos!",
+     "t0": 1.82,
+     "t1": 2.12
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S056/voz/s10.wav",
+   "dur": 4.45,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "la cara mas cara un sandwich tostado veintiocho cero dolares en internet"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "cara",
+     "t0": 0.2,
+     "t1": 0.42
+    },
+    {
+     "w": "más",
+     "t0": 0.42,
+     "t1": 0.62
+    },
+    {
+     "w": "cara?",
+     "t0": 0.62,
+     "t1": 0.82
+    },
+    {
+     "w": "Un",
+     "t0": 1.14,
+     "t1": 1.62
+    },
+    {
+     "w": "sándwich",
+     "t0": 1.62,
+     "t1": 1.94
+    },
+    {
+     "w": "tostado:",
+     "t0": 1.94,
+     "t1": 2.44
+    },
+    {
+     "w": "veintiocho",
+     "t0": 2.66,
+     "t1": 2.96
+    },
+    {
+     "w": "mil",
+     "t0": 2.96,
+     "t1": 3.38
+    },
+    {
+     "w": "dólares",
+     "t0": 3.38,
+     "t1": 3.58
+    },
+    {
+     "w": "en",
+     "t0": 3.58,
+     "t1": 3.82
+    },
+    {
+     "w": "internet.",
+     "t0": 3.82,
+     "t1": 4.12
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S056/voz/s11.wav",
+   "dur": 3.23,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ahora fijate que cosa de tu casa te esta mirando contamelo"
+   },
+   "palabras": [
+    {
+     "w": "Ahora",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "fijate:",
+     "t0": 0.26,
+     "t1": 0.78
+    },
+    {
+     "w": "¿qué",
+     "t0": 1.02,
+     "t1": 1.08
+    },
+    {
+     "w": "cosa",
+     "t0": 1.08,
+     "t1": 1.32
+    },
+    {
+     "w": "de",
+     "t0": 1.32,
+     "t1": 1.44
+    },
+    {
+     "w": "tu",
+     "t0": 1.44,
+     "t1": 1.54
+    },
+    {
+     "w": "casa",
+     "t0": 1.54,
+     "t1": 1.74
+    },
+    {
+     "w": "te",
+     "t0": 1.74,
+     "t1": 1.92
+    },
+    {
+     "w": "está",
+     "t0": 1.92,
+     "t1": 2.14
+    },
+    {
+     "w": "mirando?",
+     "t0": 2.14,
+     "t1": 2.52
+    },
+    {
+     "w": "Contámelo.",
+     "t0": 2.62,
+     "t1": 2.98
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2026-12-25T14:00:38+0000",
+ "seconds": 19
 }

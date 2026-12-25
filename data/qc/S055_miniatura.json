@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S055",
+  "fecha": "2026-12-25T11:09:58-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S055_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S055_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.19,
+   "bordes": 0.113,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "archivo",
+   "paleta": "argentina",
+   "pose": "piensa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La palabra que todos usan no tiene origen conocido: caso abierto'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¿*Che* qué?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'caso abierto' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['che']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "archivo (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'mate'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('archivo', 'argentina', 'piensa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'archivo' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.190 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.113 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

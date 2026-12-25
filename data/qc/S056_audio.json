@@ -1,0 +1,132 @@
+{
+ "pieza": "S056",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.428,
+  "BAK": 4.151,
+  "OVRL": 3.234,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.496,
+   "BAK": 4.18,
+   "OVRL": 3.301,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "limite_30dB": {
+   "SIG": 3.496,
+   "BAK": 4.178,
+   "OVRL": 3.3,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.3
+  },
+  "doble_pasada": {
+   "SIG": 3.513,
+   "BAK": 4.196,
+   "OVRL": 3.323,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.0
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.503,
+   "BAK": 4.184,
+   "OVRL": 3.307,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.512,
+   "BAK": 4.2,
+   "OVRL": 3.325,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.509,
+   "BAK": 4.2,
+   "OVRL": 3.323,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.506,
+  "BAK": 4.205,
+  "OVRL": 3.321,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.0,
+  "despues": -10.9,
+  "reduccion_db": 6.9,
+  "cuadros": 83
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.16,
+   "300-1000Hz": 42.05,
+   "1000-3000Hz": 34.91,
+   "3000-6000Hz": 29.69,
+   "6000-10000Hz": 23.43,
+   "10000-16000Hz": 9.61
+  },
+  "despues": {
+   "80-300Hz": 38.76,
+   "300-1000Hz": 41.56,
+   "1000-3000Hz": 34.34,
+   "3000-6000Hz": 29.17,
+   "6000-10000Hz": 23.03,
+   "10000-16000Hz": 8.45
+  },
+  "cambio_db": {
+   "80-300Hz": -0.4,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.57,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -0.4,
+   "10000-16000Hz": -1.16
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.7,
+  "correlacion_con_espectro_de_voz": 0.973
+ },
+ "whisper": {
+  "palabras_antes": 110,
+  "palabras_despues": 110,
+  "diferencia": 0.0273,
+  "antes": "Ese enchufe te está mirando y tu cerebro le cree. Tranquí, ver caras en las cosas se llama paraidolia. ¿Y por qué tu cabeza inventa gente? Porque prefiere equivocarse antes que perderse una cara real. Como la alarma que salta por un gato exagerada pero atenta. Pero ojo, no solo ve la cara, también le lee la emoción. O sea, para vos este enchufe está preocupado, pobre. Hombre o mujer, se lo pregunt",
+  "despues": "Ese enchufe te está mirando y tu cerebro le cree. Tranquí, ver caras en las cosas se llama paraidolia. ¿Y por qué tu cabeza inventa gente? Porque prefiere equivocarse antes que perderse una cara real. Como la alarma que salta por un gato, exagerada, pero atenta. Pero ojo, no solo ve la cara, también le lee la emoción. O sea, para vos, este enchufe está preocupado, pobre. Hombre o mujer. Se lo preg"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.8,
+  "final_lufs": -15.0,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 37.482,
+  "duracion_despues": 37.482,
+  "cuadros_antes": 1123,
+  "cuadros_despues": 1123,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

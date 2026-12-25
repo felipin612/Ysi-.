@@ -91,7 +91,21 @@
    },
    "audio": "media/S055/voz/s01.wav",
    "pausa": 0.22,
-   "dur": 4.36
+   "dur": 4.36,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 34,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 90,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -103,13 +117,77 @@
    "stickers": [
     {
      "n": "lupa",
-     "t": 0.6
+     "t": 0.6,
+     "a": 21
     }
    ],
    "escenario": "interior",
    "fuente": "El Observador / BBC Mundo, 2018",
    "narracion": "¡Nadie! Fijate: un *académico* de la lengua lo llamó…",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¡Nadie!",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "Fijate:",
+     "t0": 1.0,
+     "t1": 1.52
+    },
+    {
+     "w": "un",
+     "t0": 2.04,
+     "t1": 2.22
+    },
+    {
+     "w": "académico",
+     "t0": 2.22,
+     "t1": 2.84
+    },
+    {
+     "w": "de",
+     "t0": 2.84,
+     "t1": 2.92
+    },
+    {
+     "w": "la",
+     "t0": 2.92,
+     "t1": 3.04
+    },
+    {
+     "w": "lengua",
+     "t0": 3.04,
+     "t1": 3.4
+    },
+    {
+     "w": "lo",
+     "t0": 3.4,
+     "t1": 3.52
+    },
+    {
+     "w": "llamó…",
+     "t0": 3.52,
+     "t1": 3.86
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadie fijate un academico de la lengua lo llamo"
+   },
+   "audio": "media/S055/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 4.71,
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "académico"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -118,7 +196,8 @@
    "stickers": [
     {
      "n": "exclamacion",
-     "t": 0.2
+     "t": 0.2,
+     "a": 9
     }
    ],
    "id": "s02b",
@@ -126,7 +205,29 @@
    "fuente": "El Observador / BBC Mundo, 2018",
    "lineas": [
     "*Un berenjenal*"
-   ]
+   ],
+   "palabras": [
+    {
+     "w": "un",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "berenjenal.",
+     "t0": 0.44,
+     "t1": 1.14
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.5,
+    "tomas": 1,
+    "oido": "un verengenal"
+   },
+   "audio": "media/S055/voz/s02b.wav",
+   "pausa": 0.22,
+   "dur": 2.35,
+   "acentos": []
   },
   {
    "tipo": "personaje",
@@ -204,7 +305,22 @@
    },
    "audio": "media/S055/voz/s03.wav",
    "pausa": 0.22,
-   "dur": 5.94
+   "dur": 5.94,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "gente"
+    },
+    {
+     "f": 137,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -216,7 +332,64 @@
     "personas"
    ],
    "escenario": "campo",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.5,
+     "t1": 0.76
+    },
+    {
+     "w": "en",
+     "t0": 1.44,
+     "t1": 1.58
+    },
+    {
+     "w": "Chile",
+     "t0": 1.58,
+     "t1": 1.86
+    },
+    {
+     "w": "también",
+     "t0": 1.86,
+     "t1": 2.3
+    },
+    {
+     "w": "hay",
+     "t0": 2.3,
+     "t1": 2.5
+    },
+    {
+     "w": "mapuches…",
+     "t0": 2.5,
+     "t1": 3.04
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo en chile tambien hay mapuches"
+   },
+   "audio": "media/S055/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.0,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "mapuches…"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -236,7 +409,55 @@
    },
    "id": "s04b",
    "narracion": "y ahí el *che* no prendió.",
-   "fuente": "El Observador / BBC Mundo, 2018"
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "palabras": [
+    {
+     "w": "y",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "ahí",
+     "t0": 0.4,
+     "t1": 0.68
+    },
+    {
+     "w": "el",
+     "t0": 0.68,
+     "t1": 1.22
+    },
+    {
+     "w": "che",
+     "t0": 1.22,
+     "t1": 1.5
+    },
+    {
+     "w": "no",
+     "t0": 1.5,
+     "t1": 1.8
+    },
+    {
+     "w": "prendió.",
+     "t0": 1.8,
+     "t1": 2.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi el che no prendio"
+   },
+   "audio": "media/S055/voz/s04b.wav",
+   "pausa": 0.22,
+   "dur": 3.36,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "che"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -249,7 +470,8 @@
    "stickers": [
     {
      "n": "pergamino",
-     "t": 0.4
+     "t": 0.4,
+     "a": 15
     }
    ],
    "escenario": "antiguo",
@@ -306,7 +528,14 @@
    },
    "audio": "media/S055/voz/s05.wav",
    "pausa": 0.22,
-   "dur": 3.43
+   "dur": 3.43,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "golpe",
+     "w": "che"
+    }
+   ]
   },
   {
    "tipo": "dialogo",
@@ -380,7 +609,26 @@
    },
    "audio": "media/S055/voz/s06.wav",
    "pausa": 0.22,
-   "dur": 4.68
+   "dur": 4.68,
+   "stickers": [
+    {
+     "n": "espada",
+     "en": "soldados",
+     "a": 97
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "capitán"
+    },
+    {
+     "f": 100,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -458,7 +706,18 @@
    },
    "audio": "media/S055/voz/s07.wav",
    "pausa": 0.22,
-   "dur": 4.31
+   "dur": 4.31,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "Valencia"
+    },
+    {
+     "f": 103,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -470,7 +729,8 @@
    "stickers": [
     {
      "n": "pelota",
-     "en": "Valencia"
+     "en": "Valencia",
+     "a": 49
     }
    ],
    "escenario": "campo",
@@ -542,7 +802,19 @@
    },
    "audio": "media/S055/voz/s08.wav",
    "pausa": 0.22,
-   "dur": 3.48
+   "dur": 3.48,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "los"
+    },
+    {
+     "f": 77,
+     "tipo": "golpe",
+     "w": "los"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -615,7 +887,13 @@
    },
    "audio": "media/S055/voz/s09.wav",
    "pausa": 0.22,
-   "dur": 4.22
+   "dur": 4.22,
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -709,7 +987,18 @@
    },
    "audio": "media/S055/voz/s10.wav",
    "pausa": 0.22,
-   "dur": 5.2
+   "dur": 5.2,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 125,
+     "tipo": "golpe",
+     "w": "decirlo"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -791,8 +1080,20 @@
    },
    "audio": "media/S055/voz/s11.wav",
    "pausa": 0.22,
-   "dur": 4.55
+   "dur": 4.55,
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "Cuántas"
+    },
+    {
+     "f": 104,
+     "tipo": "encuadre"
+    }
+   ]
   }
  ],
- "duracion_total": 52.99
+ "duracion_total": 54.59,
+ "musica": "musica/pad_ambar.wav"
 }
