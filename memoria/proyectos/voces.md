@@ -21,6 +21,9 @@ M0088 · regla · voces · Voces con el conector de ElevenLabs
 M0113 · regla · voces · Narrador Marcos; temas argentinos Martin
    Narrador general = el_marcos. Temas argentinos (categoría H o acento argentino) = el_martin (Martin - Customer Service, 9FG0AH71kXEuvM9IJg7u, cordobés; asignado por assemble.py vía narrador_ar). Juanchi pasa a secundaria. Otras elegidas solo con más personas. Pendiente: Felipe aclara si 'y etc' amplía el uso de Martin.
    fuente: correo 16/12 20:20 · registrada 2026-12-16T20:48
+M0189 · regla · voces · Respetar el ritmo de cada voz de ElevenLabs
+   Shorts: respetar el ritmo de Marcos (pausas, preguntas, énfasis). Largos: voz nueva que Felipe agregó, con su ritmo. No recortar el estilo de la voz. Palabras cortadas: cola de tts.py subida a 0,24 s.
+   fuente: correo 24/12 20:31 · registrada 2026-12-24T21:03
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
@@ -34,6 +37,9 @@ M0076 · puntual · voces · Voz de ATOM: pedir nombre de la voz de biblioteca
 M0078 · puntual · voces · 8 voces de ElevenLabs elegidas por Felipe (13/12)
    Lista con voice_id en brand/voces/elevenlabs_elegidas.json: Marcos (peninsular), Mauricio, Juan, Juanchi (argentinos), Antonio, Fernando Martínez, Mark, Antony (latinos). Falta: cuál es narrador y roles; reparto Shorts/largos con el cupo Creator.
    fuente: chat 13/12 16:17 · registrada 2026-12-13T16:17
+M0190 · puntual · voces · Rehacer voz de S054 y L009
+   Pendiente: identificar la voz nueva de Felipe (Nestor o Jacob candidatas), L009 sin voz_el.
+   fuente: correo 24/12 20:31 · registrada 2026-12-24T21:03
 
 ## conocimiento
 M0075 · conocimiento · voces · Consumo de voz y planes ElevenLabs (13/12)

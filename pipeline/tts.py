@@ -357,11 +357,11 @@ def main(job_path):
             if e["archivo"].exists():
                 e["archivo"].unlink()
         ws = best["words"]
-        ini = max(0.0, ws[0][1] - 0.06) if ws else 0.0
-        fin = (ws[-1][2] + 0.09) if ws else None   # 16/12: cola más corta (menos silencio entre frases)
+        ini = max(0.0, ws[0][1] - 0.12) if ws else 0.0
+        fin = (ws[-1][2] + 0.24) if ws else None   # 25/12 (Felipe: palabras que se cortan): Whisper marca el fin de la última palabra antes de que termine; cola 0,24 s (antes 0,09)
         chain, tempo = post_chain(p, tempo_fmt)
         trim = f"atrim=start={ini:.3f}" + (f":end={fin:.3f}" if fin else "") + ",asetpts=PTS-STARTPTS,"
-        fade = f"afade=t=out:st={max(0, (fin - ini) - 0.06):.3f}:d=0.06," if fin else ""
+        fade = f"afade=t=out:st={max(0, (fin - ini) - 0.12):.3f}:d=0.12," if fin else ""
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
                         f"{trim}{fade}{chain}loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", str(wav_path)], check=True)
         raw.unlink()

@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-24T15:18
-178 entradas vigentes de 188 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-24T21:03
+180 entradas vigentes de 190 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -76,6 +76,7 @@
 - M0077 [regla] Plan Creator de ElevenLabs autorizado (2026-12-13)
 - M0088 [regla] Voces con el conector de ElevenLabs (2026-12-14)
 - M0113 [regla] Narrador Marcos; temas argentinos Martin (2026-12-16)
+- M0189 [regla] Respetar el ritmo de cada voz de ElevenLabs (2026-12-24)
 - M0089 [preferencia] Método: bajar audios del conector vía Actions (2026-12-14)
 
 ## youtube
