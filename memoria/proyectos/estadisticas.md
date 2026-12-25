@@ -20,6 +20,9 @@ M0162 · correccion · estadisticas · Windsor limita a 30 días de historia
 M0183 · correccion · estadisticas · Windsor YouTube: 22 y 23/12 llegan con retraso; seguidores diarios de IG y TikTok no entregados
    Mostrar 'sin datos' para esos días; TikTok: el total de seguidores de la cuenta (3) manda sobre los atribuidos a videos (2)
    fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+M0205 · correccion · estadisticas · Largos de YouTube fuera de la consulta diaria
+   dos largos (02 y 04/12) no vinieron en la consulta por video del 25/12; la consulta de hoy trae 6 largos. no reusar cifras de informes anteriores; decirlo como sin datos.
+   fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
@@ -117,6 +120,20 @@ M0182 · error · estadisticas · No corrió: el snapshot no trae por publicaci�
    solución: Pendiente. Guardar video_id por publicación y salto a 3 s en data/stats
    la próxima: Antes de cerrar el ciclo, verificar que el snapshot tiene los campos que cruza aprendizaje.py
    fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30
+M0203 · error · estadisticas · Snapshot rechazado por campos incompletos en la primera consulta
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29
+M0204 · error · estadisticas · Informe del 24/12 no enviado: ACCESS_DENIED de la tarea
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: diario de gerencia 24/12 21:xx ART · registrada 2026-12-25T19:29
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones

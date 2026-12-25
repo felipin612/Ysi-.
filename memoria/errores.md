@@ -2,6 +2,26 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0205 · correccion · estadisticas · Largos de YouTube fuera de la consulta diaria
+   dos largos (02 y 04/12) no vinieron en la consulta por video del 25/12; la consulta de hoy trae 6 largos. no reusar cifras de informes anteriores; decirlo como sin datos.
+   fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29
+
+M0204 · error · estadisticas · Informe del 24/12 no enviado: ACCESS_DENIED de la tarea
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: diario de gerencia 24/12 21:xx ART · registrada 2026-12-25T19:29
+
+M0203 · error · estadisticas · Snapshot rechazado por campos incompletos en la primera consulta
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29
+
 M0202 · error · productora · P047 quedó en fallo sin probar el arreglo
    qué: Corregir un pedido en reintentar mientras otra producción está en cola
    falló: P047 quedó en fallo sin probar el arreglo
