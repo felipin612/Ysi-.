@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b281b75c7a6e541bd54f6eb",
  "programado": "2026-12-25T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7723273344031706389",
+ "estado": "publicado",
  "registrado": "2026-12-20T15:16:55-03:00",
  "sha256": "5f1d5a4189ce8f33dff9e498bc2f6fcaaf773639560c2824b304afed7bda2113",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I081",
  "titulo": "¿Por qué los fuegos artificiales tienen colores? Es química",
  "duracion": 46.18,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-25T15:16:48-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-25T15:16:48-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7723273344031706389"
+  }
+ ]
 }

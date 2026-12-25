@@ -63,3 +63,7 @@
 {"t": "2026-12-25T11:09:58-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S055", "50"]}
 {"t": "2026-12-25T11:10:08-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S055: GATE PASS"]}
 {"t": "2026-12-25T11:12:18-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S045 en YouTube 12:30; S052-S054 y L009 con la voz a su ritmo en Buffer; S055 y S056 programados 27/12. ElevenLabs 15.736/124.532. Motor 2D fase 2 (4 y 3 de 5)", "100"]}
+{"t": "2026-12-25T15:17:26-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 25/12 tarde: 12 ejecuciones recientes de Producción OK (P047 superado por P050/P051), sin pedidos listos sin programar", "100"]}
+{"t": "2026-12-25T15:17:26-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S045 publicado 12:30 (Windsor), miniatura puesta por Windsor; S030 21:20 programado en Buffer", "100"]}
+{"t": "2026-12-25T15:17:26-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S046 publicado 13:06; S052 21:00 programado", "100"]}
+{"t": "2026-12-25T15:17:27-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S046 publicado 12:33; S052 19:30 programado", "100"]}

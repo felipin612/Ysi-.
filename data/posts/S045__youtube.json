@@ -4,7 +4,7 @@
  "post_id": "s1jwoXDEGOQ",
  "programado": "2026-12-25T12:30:00-03:00",
  "url": "https://www.youtube.com/watch?v=s1jwoXDEGOQ",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-25T08:38:07-03:00",
  "sha256": "560f19e189e535c955bd75ff904d6d9591ae12735155f1ed25400f916a91f815",
  "formato": "9:16",
@@ -27,8 +27,17 @@
   {
    "t": "2026-12-25T08:38:07-03:00",
    "etiquetas": "ok (en la subida por Windsor 25/12)"
+  },
+  {
+   "t": "2026-12-25T15:16:48-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-25T15:17:13-03:00",
+   "miniatura": "ok (Windsor 25/12 15:20)"
   }
  ],
  "video_id": "s1jwoXDEGOQ",
- "etiquetas": "ok (en la subida por Windsor 25/12)"
+ "etiquetas": "ok (en la subida por Windsor 25/12)",
+ "miniatura": "ok (Windsor 25/12 15:20)"
 }

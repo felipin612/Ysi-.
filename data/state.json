@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:12:17-03:00",
+ "actualizado": "2026-12-25T15:17:26-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "L009 programado 28/12 21:50 (Buffer); S044 publicado + miniatura/etiquetas (Windsor); etiquetas S034",
+   "tarea": "S045 publicado 12:30 (Windsor), miniatura puesta por Windsor; S030 21:20 programado en Buffer",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T15:18:19-03:00",
+   "ultima_actividad": "2026-12-25T15:17:26-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S044 publicado y registrado; S051 sale hoy 21:00",
+   "tarea": "S046 publicado 13:06; S052 21:00 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T15:18:19-03:00",
+   "ultima_actividad": "2026-12-25T15:17:26-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S043 y S044 publicados y registrados; S051 sale hoy 19:30",
+   "tarea": "S046 publicado 12:33; S052 19:30 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T15:18:19-03:00",
+   "ultima_actividad": "2026-12-25T15:17:26-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 24/12 tarde: workflows de Producción OK (P044, P045 listos), sin pedidos fallidos",
+   "tarea": "Vigilancia 25/12 tarde: 12 ejecuciones recientes de Producción OK (P047 superado por P050/P051), sin pedidos listos sin programar",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T15:18:18-03:00",
+   "ultima_actividad": "2026-12-25T15:17:26-03:00",
    "errores": [],
    "pendientes": []
   },
