@@ -30,3 +30,9 @@
 {"t": "2026-12-25T08:23:24-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S052 (primer cuadro del video)"]}
 {"t": "2026-12-25T08:23:24-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S052", "50"]}
 {"t": "2026-12-25T08:23:30-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S052: GATE PASS"]}
+{"t": "2026-12-25T08:40:04-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S055 (che, I092) y S056 (caras en objetos, I089)", "100"]}
+{"t": "2026-12-25T08:40:05-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S055 y S056: GUION OK", "100"]}
+{"t": "2026-12-25T08:40:05-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "Che y pareidolia: 9 páginas abiertas", "100"]}
+{"t": "2026-12-25T08:40:05-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S055 ocaso Remotion, S056 flat motor 2D", "100"]}
+{"t": "2026-12-25T08:40:05-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Dibujos enchufe, nube y tostada; módulo pueblo de bloques (C005)", "100"]}
+{"t": "2026-12-25T08:40:06-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Esperando P049 (L009 con Luca) y P047 (S055/S056)", "85"]}

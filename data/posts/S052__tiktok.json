@@ -6,12 +6,23 @@
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-23T08:31:13-03:00",
- "sha256": "c54525d515d65f59f5c59d6e671ede7c7576a374f47b37676e3ce571fb922e62",
+ "sha256": "c4306d6eb891eb86f7afb7c366a3ca84f363f6a8670cac6f786fbffa5fd7f92e",
  "formato": "9:16",
  "tema": "neon",
  "categoria": "A",
  "idea": "I088",
  "titulo": "¿Por qué se te pega una canción? El truco del chicle",
  "duracion": 34.57,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-25T08:38:07-03:00",
+   "sha256": "c4306d6eb891eb86f7afb7c366a3ca84f363f6a8670cac6f786fbffa5fd7f92e"
+  },
+  {
+   "t": "2026-12-25T08:38:07-03:00",
+   "version": "voz a su ritmo, sin atempo (25/12)"
+  }
+ ],
+ "version": "voz a su ritmo, sin atempo (25/12)"
 }

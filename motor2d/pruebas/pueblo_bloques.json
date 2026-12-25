@@ -1,0 +1,268 @@
+{
+ "id": "prueba_pueblo",
+ "nota": "PRUEBA del estilo pueblo de bloques (C005): ficción, sin voz, no se publica.",
+ "demo": true,
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "roblox",
+ "motor": "motor2d",
+ "protagonista": {
+  "ropa": "#FF6B4A"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "narracion": "En este pueblo nadie mira el *reloj*.",
+   "pose": "neutral",
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0.0,
+     "t1": 0.27
+    },
+    {
+     "w": "este",
+     "t0": 0.27,
+     "t1": 0.54
+    },
+    {
+     "w": "pueblo",
+     "t0": 0.54,
+     "t1": 0.81
+    },
+    {
+     "w": "nadie",
+     "t0": 0.81,
+     "t1": 1.08
+    },
+    {
+     "w": "mira",
+     "t0": 1.08,
+     "t1": 1.35
+    },
+    {
+     "w": "el",
+     "t0": 1.35,
+     "t1": 1.62
+    },
+    {
+     "w": "reloj.",
+     "t0": 1.62,
+     "t1": 1.8900000000000001
+    }
+   ],
+   "iconos": [
+    "reloj"
+   ],
+   "texto": "Nadie mira el *reloj*"
+  },
+  {
+   "id": "s02",
+   "tipo": "personaje",
+   "narracion": "El panadero abre cuando se *despierta* el gato.",
+   "pose": "señala",
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0.0,
+     "t1": 0.27
+    },
+    {
+     "w": "panadero",
+     "t0": 0.27,
+     "t1": 0.54
+    },
+    {
+     "w": "abre",
+     "t0": 0.54,
+     "t1": 0.81
+    },
+    {
+     "w": "cuando",
+     "t0": 0.81,
+     "t1": 1.08
+    },
+    {
+     "w": "se",
+     "t0": 1.08,
+     "t1": 1.35
+    },
+    {
+     "w": "despierta",
+     "t0": 1.35,
+     "t1": 1.62
+    },
+    {
+     "w": "el",
+     "t0": 1.62,
+     "t1": 1.8900000000000001
+    },
+    {
+     "w": "gato.",
+     "t0": 1.8900000000000001,
+     "t1": 2.16
+    }
+   ],
+   "iconos": [
+    "gato"
+   ],
+   "vecino": {
+    "semilla": "panadero",
+    "ropa": "#F4F4F8"
+   }
+  },
+  {
+   "id": "s03",
+   "tipo": "personaje",
+   "narracion": "La escuela termina cuando *bosteza* la directora.",
+   "pose": "duda",
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0.0,
+     "t1": 0.27
+    },
+    {
+     "w": "escuela",
+     "t0": 0.27,
+     "t1": 0.54
+    },
+    {
+     "w": "termina",
+     "t0": 0.54,
+     "t1": 0.81
+    },
+    {
+     "w": "cuando",
+     "t0": 0.81,
+     "t1": 1.08
+    },
+    {
+     "w": "bosteza",
+     "t0": 1.08,
+     "t1": 1.35
+    },
+    {
+     "w": "la",
+     "t0": 1.35,
+     "t1": 1.62
+    },
+    {
+     "w": "directora.",
+     "t0": 1.62,
+     "t1": 1.8900000000000001
+    }
+   ],
+   "iconos": [
+    "campana"
+   ],
+   "vecino": {
+    "semilla": "directora",
+    "ropa": "#9B6BFF"
+   }
+  },
+  {
+   "id": "s04",
+   "tipo": "personaje",
+   "narracion": "Nadie mira el reloj… excepto *yo*.",
+   "pose": "neutral",
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "Nadie",
+     "t0": 0.0,
+     "t1": 0.27
+    },
+    {
+     "w": "mira",
+     "t0": 0.27,
+     "t1": 0.54
+    },
+    {
+     "w": "el",
+     "t0": 0.54,
+     "t1": 0.81
+    },
+    {
+     "w": "reloj…",
+     "t0": 0.81,
+     "t1": 1.08
+    },
+    {
+     "w": "excepto",
+     "t0": 1.08,
+     "t1": 1.35
+    },
+    {
+     "w": "yo.",
+     "t0": 1.35,
+     "t1": 1.62
+    }
+   ],
+   "huss": [
+    1.6,
+    2.1,
+    2.6
+   ],
+   "personaje_escala": 2.1
+  },
+  {
+   "id": "s05",
+   "tipo": "cierre",
+   "narracion": "Porque el reloj… me mira a *mí*.",
+   "pose": "susto",
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0.0,
+     "t1": 0.27
+    },
+    {
+     "w": "el",
+     "t0": 0.27,
+     "t1": 0.54
+    },
+    {
+     "w": "reloj…",
+     "t0": 0.54,
+     "t1": 0.81
+    },
+    {
+     "w": "me",
+     "t0": 0.81,
+     "t1": 1.08
+    },
+    {
+     "w": "mira",
+     "t0": 1.08,
+     "t1": 1.35
+    },
+    {
+     "w": "a",
+     "t0": 1.35,
+     "t1": 1.62
+    },
+    {
+     "w": "mí.",
+     "t0": 1.62,
+     "t1": 1.8900000000000001
+    }
+   ],
+   "escenario": "pueblo_noche",
+   "iconos": [
+    "reloj"
+   ],
+   "huss": [
+    1.4,
+    1.8,
+    2.2
+   ],
+   "texto": "Te *mira* él"
+  }
+ ]
+}

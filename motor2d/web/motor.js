@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { THEMES } from '/render/src/themes.js'; // paleta única del canal (no se duplican colores)
 import { ease, prog, pulso, liberar, mix } from './dibujo.js';
 import { crearFondo, PISO } from './fondo.js';
+import { PersonajeBloques, crearPueblo, crearHuss } from './estilos/roblox.js';
 import { Personaje, resolverPose } from './personaje.js';
 import { crearLuna, crearEfectos } from './efectos.js';
 import { crearTextos } from './textos.js';
@@ -54,7 +55,7 @@ window.cargar = async (storyboard, assets = []) => {
   scene = new THREE.Scene();
   camara = new THREE.OrthographicCamera(-W / 2, W / 2, H / 2, -H / 2, -1000, 1000); camara.position.z = 500;
   const capa = document.getElementById('capa'); capa.style.width = W + 'px'; capa.style.height = H + 'px';
-  if (sb.estilo_visual === 'cine') capa.classList.add('cine');
+  if (sb.estilo_visual === 'cine' || sb.estilo_visual === 'roblox') capa.classList.add('cine');
   textos = crearTextos(capa, W, H);
   const lead = sb.respiro ?? 0.15;
   let t0 = 0;
@@ -76,7 +77,8 @@ async function construir(e) {
   const T = THEMES[s.tema || sb.tema] || THEMES.flat;
   const nombreTema = T.nombre || 'flat';
   const raiz = new THREE.Group(); scene.add(raiz);
-  const fondo = await crearFondo({ W, H, tema: T, escenario: escenarioDe(s, i, T), semilla: (sb.id || 'ysi') + i, nombreTema });
+  const bloques = sb.estilo_visual === 'roblox'; // C005: pueblo de bloques propio
+  const fondo = bloques ? crearPueblo({ W, H, semilla: sb.id || 'ysi', noche: s.escenario === 'pueblo_noche' }) : await crearFondo({ W, H, tema: T, escenario: escenarioDe(s, i, T), semilla: (sb.id || 'ysi') + i, nombreTema });
   const capas = [...fondo.capas];
   const mundo = new THREE.Group(); capas.push({ g: mundo, p: 1 });
   capas.forEach((c) => raiz.add(c.g));
@@ -90,8 +92,8 @@ async function construir(e) {
   }
   let pj = null;
   if (s.personaje !== false) {
-    pj = new Personaje({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', escala: (s.personaje_escala ?? (['lista', 'barras'].includes(s.tipo) ? ((s.items || []).length > 3 ? 1.08 : 1.2) : s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
-    const x = s.personaje_x ?? (i % 2 ? 1 : -1) * W * 0.17;
+    pj = new (bloques ? PersonajeBloques : Personaje)({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', ...(bloques ? s.vecino || sb.protagonista || {} : {}), escala: (s.personaje_escala ?? (['lista', 'barras'].includes(s.tipo) ? ((s.items || []).length > 3 ? 1.08 : 1.2) : s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
+    const x = s.personaje_x ?? (bloques && s.huss && !(s.iconos || []).length ? 0 : (i % 2 ? 1 : -1) * W * (bloques ? 0.13 : 0.17));
     pj.g.position.set(x, 0, 20); pj.baseY = piso + 6;
     pj.programar({ pose: s.pose || 'neutral', poses: s.poses || [], palabras: e.palabras.map((p) => ({ ...p, t0: p.t0 + e.lead, t1: p.t1 + e.lead })), saltos: s.saltos || [], previa: ultimaPose });
     mundo.add(pj.g);
@@ -123,6 +125,7 @@ async function construir(e) {
   if (pj && s.pose === 'camina') pj.camina = dibujos.length ? [pj.g.position.x * 1.25, pj.g.position.x * 0.75] : [pj.g.position.x, -pj.g.position.x]; // con dibujos al lado no los cruza
   dibujos.forEach((d) => mundo.add(d.g));
   const efectos = crearEfectos(s.efectos || [], { W, H, T }); mundo.add(efectos.g);
+  if (bloques && s.huss && pj) { const hu = crearHuss(s.huss, pj); mundo.add(hu.g); dibujos.push(hu); }
   textos.escena(s, T, e.palabras, e.claves);
   const ultima = (s.poses && s.poses.length) ? s.poses[s.poses.length - 1].pose : s.pose;
   ultimaPose = resolverPose(ultima || 'neutral');

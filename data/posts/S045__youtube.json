@@ -1,0 +1,34 @@
+{
+ "id": "S045",
+ "plataforma": "youtube",
+ "post_id": "s1jwoXDEGOQ",
+ "programado": "2026-12-25T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=s1jwoXDEGOQ",
+ "estado": "programado",
+ "registrado": "2026-12-25T08:38:07-03:00",
+ "sha256": "560f19e189e535c955bd75ff904d6d9591ae12735155f1ed25400f916a91f815",
+ "formato": "9:16",
+ "tema": "noche",
+ "categoria": "A",
+ "idea": "I078",
+ "titulo": "¿Por qué se te duerme la pierna? No es lo que te dijeron",
+ "duracion": 46.34,
+ "largo_relacionado": null,
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-25T08:38:07-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-25T08:38:07-03:00",
+   "video_id": "s1jwoXDEGOQ"
+  },
+  {
+   "t": "2026-12-25T08:38:07-03:00",
+   "etiquetas": "ok (en la subida por Windsor 25/12)"
+  }
+ ],
+ "video_id": "s1jwoXDEGOQ",
+ "etiquetas": "ok (en la subida por Windsor 25/12)"
+}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-25T08:23:30-03:00",
+ "actualizado": "2026-12-25T08:40:05-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "24/12: S044 en YouTube 12:30; S054 programado 26/12; L009 en producción (P045, sin revisar); C003 snapshot.py listo; ElevenLabs 9.119/124.532; motor 2D fase 2 paso 1 (3 de 5)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:18:33-03:00",
+   "estado": "trabajando",
+   "tarea": "Esperando P049 (L009 con Luca) y P047 (S055/S056)",
+   "progreso": 85,
+   "ultima_actividad": "2026-12-25T08:40:05-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,41 +19,41 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "I090 (S054) e I001 (L009); 5 ideas nuevas",
+   "tarea": "S055 (che, I092) y S056 (caras en objetos, I089)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:12-03:00",
+   "ultima_actividad": "2026-12-25T08:40:04-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S054 vacaciones y L009 Tierra frenada: GUION OK",
+   "tarea": "S055 y S056: GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:12-03:00",
+   "ultima_actividad": "2026-12-25T08:40:04-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S054 (Ohio State News) y L009 (16 fuentes)",
+   "tarea": "Che y pareidolia: 9 páginas abiertas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:12-03:00",
+   "ultima_actividad": "2026-12-25T08:40:05-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S054 stickman/motor2d (titular) y L009 noche/Remotion (centro)",
+   "tarea": "S055 ocaso Remotion, S056 flat motor 2D",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:13-03:00",
+   "ultima_actividad": "2026-12-25T08:40:05-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Motor 2D fase 2: dibujos animados reloj y calendario que vuelan",
+   "tarea": "Dibujos enchufe, nube y tostada; módulo pueblo de bloques (C005)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:13-03:00",
+   "ultima_actividad": "2026-12-25T08:40:05-03:00",
    "errores": [],
    "pendientes": []
   },

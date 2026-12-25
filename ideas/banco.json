@@ -1978,13 +1978,15 @@
         "historia": 3
       },
       "puntaje_total": 22,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-22",
       "creada_por": "tendencias (t010)",
       "prioridad": "viral",
       "nota": "Siguiente del ranking del 21/12. Ningún dato verificado todavía.",
-      "piezas": []
+      "piezas": [
+        "S056"
+      ]
     },
     {
       "id": "I090",
@@ -2045,12 +2047,14 @@
         "serie": 8
       },
       "puntaje_total": 74.3,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-24",
       "creada_por": "tendencias (t011)",
       "nota": "t011: varias versiones sobre el origen; contar qué se sabe y qué no. Ningún dato verificado todavía.",
-      "piezas": []
+      "piezas": [
+        "S055"
+      ]
     },
     {
       "id": "I093",

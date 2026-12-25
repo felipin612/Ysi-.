@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-24T21:25:00-03:00",
+ "actualizado": "2026-12-25T08:40:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -760,8 +760,8 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "23/12 08:31: listo (P043 v2, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b2bb0f9366f7359f714219b) y TikTok 21:00 (6b2bb0fab55a186b85659804) programados. | 23/12: S052 ¿Por qué se te pega una canción? (I088 viral, cat. A, neon, MOTOR 2D, voz Marcos). Pedido P042. YouTube: segunda vía. | pendiente: Short nuevo para IG y TikTok, ciclo de Producción del 23/12 (con motor 2D si S051 queda aprobado: alternar motores, C001). | ¿Por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, estilo cine, voz Marcos), verano, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog. | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 08:00: S047 se adelantó al 20/12 19:30. Horario libre: pieza nueva en el ciclo del 21/12.",
-   "pedido": "P043"
+   "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 19 cuadros mirados). | 23/12 08:31: listo (P043 v2, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b2bb0f9366f7359f714219b) y TikTok 21:00 (6b2bb0fab55a186b85659804) programados. | 23/12: S052 ¿Por qué se te pega una canción? (I088 viral, cat. A, neon, MOTOR 2D, voz Marcos). Pedido P042. YouTube: segunda vía. | pendiente: Short nuevo para IG y TikTok, ciclo de Producción del 23/12 (con motor 2D si S051 queda aprobado: alternar motores, C001). | ¿Por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, estilo cine, voz Marcos), verano, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog. | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 08:00: S047 se adelantó al 20/12 19:30. Horario libre: pieza nueva en el ciclo del 21/12.",
+   "pedido": "P048"
   },
   {
    "fecha": "2026-12-26",
@@ -772,8 +772,8 @@
     "instagram",
     "tiktok"
    ],
-   "pedido": "P042",
-   "nota": "23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía. | 23/12 08:22: listo (GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b2baef0ea1d4f2684ab9106) y TikTok 13:00 (6b2baef10b284fb40bd61a88) programados."
+   "pedido": "P048",
+   "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía. | 23/12 08:22: listo (GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b2baef0ea1d4f2684ab9106) y TikTok 13:00 (6b2baef10b284fb40bd61a88) programados."
   },
   {
    "fecha": "2026-12-26",
@@ -784,11 +784,35 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "24/12 08:18: listo (P044, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 19:30 (6b2cff69f3f624c49fd8addb) y TikTok 21:00 (6b2cff6a2880381f195119d2) programados. | 24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
-   "pedido": "P044"
+   "nota": "25/12: archivo reemplazado en Buffer (P046, orden C004: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 24/12 08:18: listo (P044, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 19:30 (6b2cff69f3f624c49fd8addb) y TikTok 21:00 (6b2cff6a2880381f195119d2) programados. | 24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
+   "pedido": "P046"
   },
   {
    "fecha": "2026-12-27",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": "S055",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "25/12: S055 ¿De dónde sale la palabra che? (I092, cat. H, ocaso, Remotion, voz Martin). Pedido P047. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 25/12, con Remotion (alternancia C001). Propuesta: I084 (auto al sol, D) o I092 (\"che\", H).",
+   "pedido": "P047"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S056",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "25/12: S056 ¿Por qué ves caras en los enchufes? (I089 viral, cat. A, flat, MOTOR 2D, voz Marcos). Pedido P047. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 25/12, con motor 2D (alternancia C001). Propuesta: I089 (caras en objetos, primera del ranking viral).",
+   "pedido": "P047"
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "12:30",
    "tipo": "corto",
    "pieza": null,
@@ -796,18 +820,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 25/12, con Remotion (alternancia C001). Propuesta: I084 (auto al sol, D) o I092 (\"che\", H)."
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": null,
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "pendiente: Short nuevo, ciclo del 25/12, con motor 2D (alternancia C001). Propuesta: I089 (caras en objetos, primera del ranking viral)."
+   "nota": "pendiente: Short nuevo, ciclo del 26/12, con Remotion (alternancia C001); no cat. A."
   },
   {
    "fecha": "2026-12-28",
@@ -817,15 +830,26 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "24/12: L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, noche, Remotion). Pedido P045. Programar en Buffer 21:50. | 23/12: tema elegido I001 (¿Y si la Tierra dejara de girar por un segundo?, 76,0). Guion y pedido en el ciclo del 24/12 (tope 26/12 18:00). | 22/12 Gerente General: programar L009 en Buffer a las 21:50 (24 h 10 min después de S026, 27/12 21:40). | pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026). | 24/12 15:17 (vigilancia): programado en Buffer YouTube 28/12 21:50 ART (6b2d61a1a2e9933895fbfa90, regularVideo, cat. 28, IA), tras mirar hoja de control y vista móvil.",
+   "nota": "25/12: P049 en producción con la voz de Luca. Reemplazar el archivo en Buffer (6b2d61a1a2e9933895fbfa90) con GATE PASS y audio aceptado; si el 28/12 18:00 no está, pasarlo de día. | 24/12: L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, noche, Remotion). Pedido P045. Programar en Buffer 21:50. | 23/12: tema elegido I001 (¿Y si la Tierra dejara de girar por un segundo?, 76,0). Guion y pedido en el ciclo del 24/12 (tope 26/12 18:00). | 22/12 Gerente General: programar L009 en Buffer a las 21:50 (24 h 10 min después de S026, 27/12 21:40). | pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026). | 24/12 15:17 (vigilancia): programado en Buffer YouTube 28/12 21:50 ART (6b2d61a1a2e9933895fbfa90, regularVideo, cat. 28, IA), tras mirar hoja de control y vista móvil.",
    "hora_real": "21:50",
    "idea": "I001",
-   "pedido": "P045"
+   "pedido": "P049"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: Short nuevo, ciclo del 26/12, con motor 2D (alternancia C001) o prueba Roblox (C005) si el módulo ya está."
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01).",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días.",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -852,7 +876,8 @@
     "fecha": "2026-12-25",
     "hora": "12:30",
     "pieza": "S045",
-    "estado": "pendiente"
+    "estado": "programado",
+    "video_id": "s1jwoXDEGOQ"
    },
    {
     "fecha": "2026-12-26",
@@ -893,23 +918,35 @@
    {
     "fecha": "2027-01-01",
     "hora": "12:30",
-    "pieza": "S047",
+    "pieza": "S055",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-02",
     "hora": "12:30",
-    "pieza": "S048",
+    "pieza": "S056",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-03",
     "hora": "12:30",
-    "pieza": "S033",
+    "pieza": "S047",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-04",
+    "hora": "12:30",
+    "pieza": "S048",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-05",
+    "hora": "12:30",
+    "pieza": "S033",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-06",
     "hora": "12:30",
     "pieza": "S025",
     "estado": "pendiente"

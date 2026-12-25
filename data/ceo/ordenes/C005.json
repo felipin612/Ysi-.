@@ -1,7 +1,7 @@
 {
   "id": "C005",
   "fecha": "2026-12-25",
-  "estado": "pendiente",
+  "estado": "en_curso",
   "prioridad": 1,
   "urgente": false,
   "titulo": "Estilo Roblox 'In This Town': módulo de motor 2D, voz confirmada y primera pieza de prueba",
@@ -17,6 +17,12 @@
   "metrica": "Retención y vistas de las piezas Roblox contra los Shorts normales (≥ 5 piezas por grupo)",
   "linea_base": "Shorts de datos curiosos actuales (data/stats)",
   "criterio": "Funciona si, con ≥ 5 piezas, supera la mediana de vistas o retención de los Shorts normales. Para revertir: dejar de producir el estilo; no se toca nada de lo demás.",
-  "avance": [],
+  "avance": [
+    {
+      "fecha": "2026-12-25",
+      "que": "Módulo motor2d/web/estilos/roblox.js hecho y probado en fotogramas (motor2d/pruebas/pueblo_bloques.json, sin voz, no se publica): personaje de cajas con cara plana y lip-sync, vecinos con otra ropa/piel, pueblo de día y de noche con 3 capas, y respiración 'huss' (campo de escena huss: [segundos]). Se activa con estilo_visual 'roblox' y motor 'motor2d'. Los estilos anteriores siguen igual (S056 mirado después del cambio).",
+      "falta": "Una frase de prueba con narrador_roblox, dibujar un reloj de pueblo y 2 o 3 objetos de bloques, sonido 'huss' propio, y escribir y producir la primera pieza. Lugar previsto: 28/12 19:30. El video de referencia de Felipe sigue sin poder bajarse."
+    }
+  ],
   "resultado": null
 }
