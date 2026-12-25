@@ -94,7 +94,8 @@
      "f": 73,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -222,7 +223,8 @@
      "tipo": "golpe",
      "w": "este"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -351,7 +353,8 @@
      "tipo": "golpe",
      "w": "quieto"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -469,7 +472,8 @@
      "tipo": "golpe",
      "w": "girar"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -613,7 +617,8 @@
      "tipo": "golpe",
      "w": "peor"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -677,7 +682,8 @@
      "tipo": "golpe",
      "w": "sientes"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -820,7 +826,8 @@
      "f": 152,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -1000,7 +1007,8 @@
      "tipo": "golpe",
      "w": "Mil"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "barras",
@@ -1187,7 +1195,8 @@
      "f": 181,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -1346,7 +1355,8 @@
      "f": 151,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -1487,7 +1497,8 @@
      "tipo": "golpe",
      "w": "bosteza"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -1640,7 +1651,8 @@
      "f": 141,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -1754,7 +1766,8 @@
      "tipo": "golpe",
      "w": "taza"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -1897,7 +1910,8 @@
      "tipo": "golpe",
      "w": "jugo"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -2065,7 +2079,8 @@
      "f": 146,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -2216,7 +2231,8 @@
      "tipo": "golpe",
      "w": "ciento"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -2352,7 +2368,8 @@
      "f": 154,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -2493,7 +2510,8 @@
      "tipo": "golpe",
      "w": "mostrarlo"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -2620,7 +2638,8 @@
      "tipo": "golpe",
      "w": "sesenta"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -2791,7 +2810,8 @@
      "tipo": "golpe",
      "w": "piso"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -2936,7 +2956,8 @@
      "tipo": "golpe",
      "w": "paciencia"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -3054,7 +3075,8 @@
      "tipo": "golpe",
      "w": "freno"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -3113,7 +3135,8 @@
      "tipo": "golpe",
      "w": "largo"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -3268,7 +3291,8 @@
      "f": 176,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -3401,7 +3425,8 @@
      "tipo": "golpe",
      "w": "desconocido"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -3547,7 +3572,8 @@
      "tipo": "golpe",
      "w": "tarjeta"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -3731,7 +3757,8 @@
      "tipo": "golpe",
      "w": "tú"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -3914,7 +3941,8 @@
      "tipo": "golpe",
      "w": "no"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -4069,7 +4097,8 @@
      "f": 125,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -4229,7 +4258,8 @@
      "tipo": "golpe",
      "w": "cinco"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -4379,7 +4409,8 @@
      "tipo": "golpe",
      "w": "cuatro"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -4538,7 +4569,8 @@
      "f": 139,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -4643,7 +4675,8 @@
      "tipo": "golpe",
      "w": "espacio"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "barras",
@@ -4790,7 +4823,8 @@
      "tipo": "golpe",
      "w": "mil"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -4903,7 +4937,8 @@
      "tipo": "golpe",
      "w": "suelo"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -5079,7 +5114,8 @@
      "tipo": "golpe",
      "w": "perro"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -5226,7 +5262,8 @@
      "tipo": "golpe",
      "w": "aire"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -5377,7 +5414,8 @@
      "tipo": "golpe",
      "w": "mil"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "barras",
@@ -5543,7 +5581,8 @@
      "f": 134,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -5707,7 +5746,8 @@
      "f": 111,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -5871,7 +5911,8 @@
      "tipo": "golpe",
      "w": "ochenta"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -6033,7 +6074,8 @@
      "tipo": "golpe",
      "w": "doble"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -6192,7 +6234,8 @@
      "f": 131,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -6326,7 +6369,8 @@
      "tipo": "golpe",
      "w": "a"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "cita",
@@ -6488,7 +6532,8 @@
      "tipo": "golpe",
      "w": "que"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -6651,7 +6696,8 @@
      "tipo": "golpe",
      "w": "adentro"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -6809,7 +6855,8 @@
      "tipo": "golpe",
      "w": "calor"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -6958,7 +7005,8 @@
      "f": 191,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -7118,7 +7166,8 @@
      "f": 201,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -7297,7 +7346,8 @@
      "tipo": "golpe",
      "w": "hipótesis"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -7402,7 +7452,8 @@
      "tipo": "golpe",
      "w": "conviene"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -7456,7 +7507,8 @@
      "tipo": "golpe",
      "w": "asientos"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -7619,7 +7671,8 @@
      "f": 189,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -7760,7 +7813,8 @@
      "tipo": "golpe",
      "w": "idea"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -7918,7 +7972,8 @@
      "f": 150,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -8053,7 +8108,8 @@
      "tipo": "golpe",
      "w": "mejor"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "lista",
@@ -8203,7 +8259,8 @@
      "f": 142,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "dialogo",
@@ -8276,7 +8333,8 @@
    "audio": "media/L009/voz/s58.wav",
    "pausa": 0.22,
    "dur": 2.52,
-   "acentos": []
+   "acentos": [],
+   "voz": "el_luca"
   },
   {
    "tipo": "dialogo",
@@ -8419,7 +8477,8 @@
      "tipo": "golpe",
      "w": "aterrizar"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -8552,7 +8611,8 @@
      "tipo": "golpe",
      "w": "suerte"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -8716,7 +8776,8 @@
      "f": 180,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -8859,7 +8920,8 @@
      "tipo": "golpe",
      "w": "mueve"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -8928,7 +8990,8 @@
      "tipo": "golpe",
      "w": "no"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -9069,7 +9132,8 @@
      "tipo": "golpe",
      "w": "seis"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -9217,7 +9281,8 @@
      "tipo": "golpe",
      "w": "mañana\""
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -9342,7 +9407,8 @@
      "tipo": "golpe",
      "w": "perdido"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -9446,7 +9512,8 @@
      "tipo": "golpe",
      "w": "lado"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -9556,7 +9623,8 @@
      "f": 70,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -9723,7 +9791,8 @@
      "tipo": "golpe",
      "w": "antes"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -9884,7 +9953,8 @@
      "f": 171,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -10012,7 +10082,8 @@
      "tipo": "golpe",
      "w": "noticia"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -10162,7 +10233,8 @@
      "tipo": "golpe",
      "w": "apague"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -10257,7 +10329,8 @@
      "tipo": "golpe",
      "w": "océanos"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "planeta",
@@ -10404,7 +10477,8 @@
      "tipo": "golpe",
      "w": "ecuador"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -10536,7 +10610,8 @@
      "tipo": "golpe",
      "w": "ocho"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -10714,7 +10789,8 @@
      "tipo": "golpe",
      "w": "toalla"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "planeta",
@@ -10883,7 +10959,8 @@
      "f": 131,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -11028,7 +11105,8 @@
      "f": 122,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -11173,7 +11251,8 @@
      "tipo": "golpe",
      "w": "mil"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -11318,7 +11397,8 @@
      "f": 122,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -11466,7 +11546,8 @@
      "tipo": "golpe",
      "w": "gramos"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -11586,7 +11667,8 @@
      "tipo": "golpe",
      "w": "frenando"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -11640,7 +11722,8 @@
      "tipo": "golpe",
      "w": "existe"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "planeta",
@@ -11803,7 +11886,8 @@
      "f": 197,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -11930,7 +12014,8 @@
      "tipo": "golpe",
      "w": "cuatro"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "linea_tiempo",
@@ -12080,7 +12165,8 @@
      "f": 180,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -12253,7 +12339,8 @@
      "f": 194,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -12432,7 +12519,8 @@
      "f": 149,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -12548,7 +12636,8 @@
      "f": 118,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -12688,7 +12777,8 @@
      "f": 140,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -12858,7 +12948,8 @@
      "f": 158,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -13023,7 +13114,8 @@
      "tipo": "golpe",
      "w": "millones"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -13202,7 +13294,8 @@
      "tipo": "golpe",
      "w": "millonésimas"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -13327,7 +13420,8 @@
      "f": 137,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -13467,7 +13561,8 @@
      "tipo": "golpe",
      "w": "centésimas"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -13655,7 +13750,8 @@
      "f": 191,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -13814,7 +13910,8 @@
      "f": 165,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -13949,7 +14046,8 @@
      "tipo": "golpe",
      "w": "natural"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "planeta",
@@ -14113,7 +14211,8 @@
      "tipo": "golpe",
      "w": "girar"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
@@ -14247,7 +14346,8 @@
      "tipo": "golpe",
      "w": "nada"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -14415,7 +14515,8 @@
      "f": 197,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -14557,7 +14658,8 @@
      "f": 107,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "escenario",
@@ -14719,7 +14821,8 @@
      "tipo": "golpe",
      "w": "segundo"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -14878,7 +14981,8 @@
      "f": 160,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   },
   {
    "tipo": "cierre",
@@ -15031,7 +15135,8 @@
      "f": 131,
      "tipo": "encuadre"
     }
-   ]
+   ],
+   "voz": "el_luca"
   }
  ],
  "duracion_total": 646.17,

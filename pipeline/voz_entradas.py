@@ -4,6 +4,9 @@
 Uso: python pipeline/voz_entradas.py <ID> <respuesta creative_get_flow_run_status .json> <salida_dispatch.json>
 La salida lleva firmas de URL: va FUERA del repo y se borra después de disparar el workflow (nunca se sube):
   gh api -X POST repos/<repo>/actions/workflows/voz_conector.yml/dispatches --input <salida_dispatch.json>
+25/12: para muchas frases (largos), una lista de texto de hasta 17 frases (creative_add_flow_list_node) conectada a un nodo tts
+(creative_add_flow_node con connect_from: aunque devuelva un error de esquema, el nodo queda creado) y creative_run_flow_nodes
+por lista, de a una: con 51 el conector responde 429 y no cobra. Un solo estado con todas las sesiones sirve para este script.
 24/12: content_url y download_url ahora suman response-content-disposition; la URL simple viene en thumbnail_url.
 """
 import datetime, json, pathlib, re, sys
@@ -16,7 +19,7 @@ if ROOT in pathlib.Path(salida).resolve().parents:
     sys.exit("la salida lleva firmas: elegir una ruta fuera del repo")
 d = json.loads(pathlib.Path(estado).read_text())
 items = json.loads((ROOT / f"jobs/tts/{pid}.json").read_text())["items"]
-gens = {g["prompt"].strip(): g for g in d["generations"] if g["status"] == "completed"}
+gens = {g["prompt"].strip(): g for g in d["generations"] if g["status"] == "completed" and g.get("prompt")}   # los nodos de lista devuelven un "iterator" sin prompt
 pares, frases, exps, ws = [], {}, [], None
 for it in items:
     g = gens.get(it["text"].strip())
