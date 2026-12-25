@@ -95,6 +95,13 @@ M0176 · error · voces · 403 al bajar los mp3
    solución: Usar media[].url de creative_get_flow_run_status (firma sin parámetros extra)
    la próxima: Para voz_conector.yml tomar siempre media[].url. Y no disparar dos veces seguidas: el grupo de concurrencia cancela la corrida que espera; si hay dos Expires distintos, disparar la segunda cuando termina la primera.
    fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
+M0198 · error · voces · Los Shorts salían acelerados y con finales cortados
+   qué: Conservar el ritmo de las voces de ElevenLabs
+   falló: Los Shorts salían acelerados y con finales cortados
+   causa: voice.json tempo 1,12 (9:16) y 1,06 (16:9) aplicaba atempo a todas las voces; además cola de 0,09 s
+   solución: tempo 1,0, speed 1,0 y corte por energía en tts.py (limites_sonido)
+   la próxima: No tocar tempo; con la voz a su ritmo, frases de Short de hasta 75 caracteres
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
 
 ## metodo
 M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
@@ -118,6 +125,9 @@ M0136 · metodo · voces · Conector ElevenLabs 19/12: 27 frases, 886 créditos
 M0149 · metodo · voces · voz_conector: usar media[].url del estado del flow
    En creative_get_flow_run_status, generation_links[].download_url y generations[].content_url traen response-content-disposition dentro de la firma; la URL limpia (Expires/KeyName/Signature) está en media[].url. De ahí salen sesión/generación/firma para voz_conector.yml. 20/12: 28 frases bajadas sin fallas.
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
+M0200 · metodo · voces · Muchas frases por el conector: listas de 17
+   creative_add_flow_list_node (texto, hasta 17 frases) + creative_add_flow_node tts con connect_from (devuelve error de esquema pero crea el nodo; ver ids con creative_get_flow) + creative_run_flow_nodes de a una lista cada 25 s. Con 51 da 429 y no cobra. Un solo creative_get_flow_run_status con todas las sesiones alimenta voz_entradas.py. L009: 105 frases, 6.014 créditos.
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi

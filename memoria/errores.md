@@ -2,6 +2,22 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0199 · error · productora · P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el pu
+   qué: Subir un pedido con voces del conector
+   falló: P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el push
+   causa: Otro ciclo hizo push a la vez y no se comprobó que los mp3 estuvieran en main
+   solución: voz_conector.yml reintenta el push 5 veces; tts.py frena si falta una toma del manifiesto
+   la próxima: Antes de subir el pedido, git pull y contar los mp3 de voz_el
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+
+M0198 · error · voces · Los Shorts salían acelerados y con finales cortados
+   qué: Conservar el ritmo de las voces de ElevenLabs
+   falló: Los Shorts salían acelerados y con finales cortados
+   causa: voice.json tempo 1,12 (9:16) y 1,06 (16:9) aplicaba atempo a todas las voces; además cola de 0,09 s
+   solución: tempo 1,0, speed 1,0 y corte por energía en tts.py (limites_sonido)
+   la próxima: No tocar tempo; con la voz a su ritmo, frases de Short de hasta 75 caracteres
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+
 M0197 · error · jarvis · Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestor
    qué: Bajar el video de referencia (15,7 MB) del correo de Felipe
    falló: Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestorage.com bloqueado por la red de la sesión

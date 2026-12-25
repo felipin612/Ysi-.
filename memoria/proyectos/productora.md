@@ -98,6 +98,13 @@ M0171 · error · productora · El texto de la banda salía cortado a los lados;
    solución: Ancho del texto limitado a 0,88 W en vertical (Miniatura.jsx)
    la próxima: Sacar la portada con render.mjs --still antes de subir el pedido, sobre todo con composiciones nuevas en vertical
    fuente: ciclo Producción 22/12 · registrada 2026-12-22T09:05
+M0199 · error · productora · P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el pu
+   qué: Subir un pedido con voces del conector
+   falló: P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el push
+   causa: Otro ciclo hizo push a la vez y no se comprobó que los mp3 estuvieran en main
+   solución: voz_conector.yml reintenta el push 5 veces; tts.py frena si falta una toma del manifiesto
+   la próxima: Antes de subir el pedido, git pull y contar los mp3 de voz_el
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -121,4 +128,7 @@ M0184 · metodo · productora · Voces por conector: usar voz_entradas.py
 M0185 · metodo · productora · Revisar un largo antes de producir: render/stills.mjs
    Un cuadro por escena con un solo bundle (105 cuadros en 72 s). En L009 mostró 60 de 105 escenas iguales (tarjeta blanca), Saturno como Tierra y stickers automáticos fuera de tema (trofeo, tarjeta de crédito). Con dur fijo y sin acentos el gancho parece cortado; con acentos de ritmo.py no.
    fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
+M0201 · metodo · productora · Estilo pueblo de bloques en motor2d
+   motor2d/web/estilos/roblox.js con estilo_visual roblox; prueba motor2d/pruebas/pueblo_bloques.json. Falta probar la voz, sonido huss propio y la primera pieza (C005).
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
 
