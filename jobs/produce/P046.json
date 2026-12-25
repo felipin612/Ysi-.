@@ -1,9 +1,27 @@
 {
  "id": "P046",
- "piezas": ["S054"],
- "estado": "pendiente",
- "intentos": 0,
+ "piezas": [
+  "S054"
+ ],
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-25T08:15:00-03:00",
  "creado_por": "director",
- "nota": "S054 v2 (orden C004 y correos de Felipe 24-25/12): mismas tomas de Marcos ya pagadas (0 créditos), enteras (corte por energía, sin palabras cortadas) y a su velocidad (antes el tempo 1,12 las aceleraba). Reemplaza el archivo en Buffer IG/TikTok 26/12 si da GATE PASS."
+ "nota": "S054 v2 (orden C004 y correos de Felipe 24-25/12): mismas tomas de Marcos ya pagadas (0 créditos), enteras (corte por energía, sin palabras cortadas) y a su velocidad (antes el tempo 1,12 las aceleraba). Reemplaza el archivo en Buffer IG/TikTok 26/12 si da GATE PASS.",
+ "inicio": "2026-12-25T07:58:00-03:00",
+ "resultados": {
+  "S054": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S054.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S054_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S054/S054.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S054/S054_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S054/S054_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S054/S054_mini_movil.jpg",
+   "duracion": 43.99,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 385
+  }
+ },
+ "fin": "2026-12-25T08:04:24-03:00"
 }
