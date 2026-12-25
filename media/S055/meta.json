@@ -121,5 +121,13 @@
   "motivo": "todos conocen a alguien que dice che en cada frase",
   "a_quien": "amigos argentinos, uruguayos y los que viven afuera"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: ficha con mate y \"¿Che qué?\", legible en chico.",
+  "voz": "Sí, con 2 dudas de Whisper: s01 (oyó \"te si che\") y s02b (oyó \"verengenal\"); el texto pedido era correcto y las tomas van enteras. No se escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: lupa, tarjetas Argentina/Chile, pergamino, diálogo de soldados, pelota.",
+  "recursos": "Sí; en s03 el corazón es genérico.",
+  "ritmo": "Sí: 13 escenas en 54,7 s, más largo que lo habitual porque Martin habla pausado.",
+  "profesional": "Sí: 23 cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: etiquetar al que dice che en cada frase."
+ }
 }

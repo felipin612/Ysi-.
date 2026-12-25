@@ -56,6 +56,11 @@
       "fecha": "2026-12-25",
       "que": "S056 (caras en objetos, cat. A) para motor2d y S055 (che, cat. H) para Remotion, pedido P047. Tres dibujos animados nuevos: enchufe, nube_cara y tostada.",
       "falta": "Con P047 van 4 motor2d (S051, S052, S054, S056) y 3 Remotion (S050, S053, S055). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "S055 (Remotion, P051) y S056 (motor2d, P050) con GATE PASS, programados en IG y TikTok para el 27/12.",
+      "falta": "4 motor2d y 3 Remotion producidos. 28/12: 12:30 Remotion y 19:30 motor2d."
     }
   ],
   "resultado": null

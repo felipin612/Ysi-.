@@ -225,5 +225,13 @@
   },
   "hipotesis_aprendizaje": "objeto cotidiano que interpela + pedido de comentar uno propio: medir comentarios"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: enchufe gigante y \"Te mira\".",
+  "voz": "Sí: 11 tomas de Marcos, todas OK en Whisper. Audio limpio aceptado.",
+  "visual_narracion": "Sí: enchufe que mira, nube con cara, barras 4 a 1, tostada.",
+  "recursos": "Sí: 3 dibujos animados propios nuevos.",
+  "ritmo": "Sí: 11 escenas en 37,5 s.",
+  "profesional": "Sí: 16 cuadros revisados.",
+  "ganas_de_compartir": "Sí: buscar qué objeto de la casa te mira."
+ }
 }

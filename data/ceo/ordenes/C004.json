@@ -25,6 +25,11 @@
       "fecha": "2026-12-25",
       "que": "Causa principal hallada: además de la cola corta, voice.json aceleraba toda la narración (tempo 1,12 en Shorts y 1,06 en largos). Ahora 1,0, corte por energía (la toma entera) y speed 1,0. S054 rehecho (P046, 0 créditos): GATE PASS, audio aceptado, cuadros mirados y archivo cambiado en IG y TikTok; Whisper oye completa la última palabra de las 11 frases. También S052 y S053 (P048), que todavía no habían salido. L009: primero una frase de Luca y dos más de prueba, después las 105 (6.014 créditos), bajadas al repo; pedido P049 en producción.",
       "falta": "L009: al quedar listo P049, mirar la hoja, comprobar GATE PASS y audio aceptado, cambiar el archivo en Buffer (6b2d61a1a2e9933895fbfa90) y poner su miniatura al salir. Para revertir S054: asset de Buffer 6b2cff60a2e584b19b55671c; L009: 6b2d618a05ee39ca3ea6ac40."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "L009 con Luca listo (P049): GATE PASS, audio aceptado, 13:59, 56 cuadros revisados, 105 de 105 frases del conector. Archivo cambiado en Buffer (asset 6b2e76581f019993af9601ff), sale 28/12 21:50. Whisper oye la última palabra de las 105 frases; 32 quedaron marcadas solo por pausas o cifras.",
+      "falta": "Que salga el 28/12 y ponerle miniatura y etiquetas. Nadie lo escuchó a oído."
     }
   ],
   "resultado": null

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-25T11:10:08-03:00",
+ "actualizado": "2026-12-25T11:12:17-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "C002 y C004: S045 en YouTube 12:30; S052-S054 con la voz a su ritmo; en producción L009 (Luca), S055 y S056. ElevenLabs 15.736/124.532. Motor 2D fase 2",
-   "progreso": 85,
-   "ultima_actividad": "2026-12-25T08:48:31-03:00",
+   "estado": "completado",
+   "tarea": "S045 en YouTube 12:30; S052-S054 y L009 con la voz a su ritmo en Buffer; S055 y S056 programados 27/12. ElevenLabs 15.736/124.532. Motor 2D fase 2 (4 y 3 de 5)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-25T11:12:17-03:00",
    "errores": [],
    "pendientes": []
   },

@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0202 · error · productora · P047 quedó en fallo sin probar el arreglo
+   qué: Corregir un pedido en reintentar mientras otra producción está en cola
+   falló: P047 quedó en fallo sin probar el arreglo
+   causa: La ejecución en cola volvió a correr P047 con el storyboard viejo y su resultado pisó el estado pendiente
+   solución: Pedido nuevo con la versión corregida (P051) y la pieza que nunca corrió aparte (P050)
+   la próxima: Un pedido por pieza; si hay otra ejecución en cola, corregir con un pedido nuevo y no reabrir el viejo
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T11:12
+
 M0199 · error · productora · P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el pu
    qué: Subir un pedido con voces del conector
    falló: P047 se subió antes de que llegaran los mp3 y dos voz_conector fallaron en el push

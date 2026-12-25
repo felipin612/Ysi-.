@@ -62,3 +62,4 @@
 {"t": "2026-12-25T11:09:58-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S055 (primer cuadro del video)"]}
 {"t": "2026-12-25T11:09:58-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S055", "50"]}
 {"t": "2026-12-25T11:10:08-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S055: GATE PASS"]}
+{"t": "2026-12-25T11:12:18-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S045 en YouTube 12:30; S052-S054 y L009 con la voz a su ritmo en Buffer; S055 y S056 programados 27/12. ElevenLabs 15.736/124.532. Motor 2D fase 2 (4 y 3 de 5)", "100"]}

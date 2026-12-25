@@ -105,6 +105,13 @@ M0199 · error · productora · P047 se subió antes de que llegaran los mp3 y d
    solución: voz_conector.yml reintenta el push 5 veces; tts.py frena si falta una toma del manifiesto
    la próxima: Antes de subir el pedido, git pull y contar los mp3 de voz_el
    fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+M0202 · error · productora · P047 quedó en fallo sin probar el arreglo
+   qué: Corregir un pedido en reintentar mientras otra producción está en cola
+   falló: P047 quedó en fallo sin probar el arreglo
+   causa: La ejecución en cola volvió a correr P047 con el storyboard viejo y su resultado pisó el estado pendiente
+   solución: Pedido nuevo con la versión corregida (P051) y la pieza que nunca corrió aparte (P050)
+   la próxima: Un pedido por pieza; si hay otra ejecución en cola, corregir con un pedido nuevo y no reabrir el viejo
+   fuente: ciclo Producción 25/12 · registrada 2026-12-25T11:12
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal

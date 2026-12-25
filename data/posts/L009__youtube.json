@@ -6,12 +6,23 @@
  "url": null,
  "estado": "programado",
  "registrado": "2026-12-24T15:17:11-03:00",
- "sha256": "22f204ecb80bf5e7160a21d19c9f384c080b2959a65b46c86da420ea16c70316",
+ "sha256": "b138cbe3d5f659e8d7bdbfce36ac933d7a0c231e68ddfe0b462bb1c08227537f",
  "formato": "16:9",
  "tema": "noche",
  "categoria": "A",
  "idea": "I001",
  "titulo": "¿Y si la Tierra dejara de girar por un segundo?",
  "duracion": 646.17,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-25T11:12:17-03:00",
+   "sha256": "b138cbe3d5f659e8d7bdbfce36ac933d7a0c231e68ddfe0b462bb1c08227537f"
+  },
+  {
+   "t": "2026-12-25T11:12:17-03:00",
+   "version": "voz de Luca a su ritmo (25/12)"
+  }
+ ],
+ "version": "voz de Luca a su ritmo (25/12)"
 }
