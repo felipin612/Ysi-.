@@ -1,0 +1,9 @@
+{
+ "id": "P049",
+ "piezas": ["L009"],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-25T08:25:00-03:00",
+ "creado_por": "director",
+ "nota": "L009 v2 (orden C004 y correos de Felipe 24-25/12): toda la narración con Luca (105 tomas del conector, 6.014 créditos) a su velocidad y con sus pausas, sin acelerar. Estimado 14:15. Reemplaza el archivo en Buffer (6b2d61a1a2e9933895fbfa90, 28/12 21:50) solo con GATE PASS, audio aceptado y cuadros mirados. La versión anterior queda en el asset de Buffer 6b2d618a05ee39ca3ea6ac40."
+}
