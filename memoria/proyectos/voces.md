@@ -24,6 +24,9 @@ M0113 · regla · voces · Narrador Marcos; temas argentinos Martin
 M0189 · regla · voces · Respetar el ritmo de cada voz de ElevenLabs
    Shorts: respetar el ritmo de Marcos (pausas, preguntas, énfasis). Largos: voz nueva que Felipe agregó, con su ritmo. No recortar el estilo de la voz. Palabras cortadas: cola de tts.py subida a 0,24 s.
    fuente: correo 24/12 20:31 · registrada 2026-12-24T21:03
+M0191 · regla · voces · Ritmo de voz respetado en todas las voces y videos
+   El ritmo propio de cada voz (pausas, preguntas, énfasis, estilo) se respeta en TODAS las voces y en TODOS los videos/Shorts, no solo Marcos ni S054/L009.
+   fuente: correo 24/12 21:04 · registrada 2026-12-24T21:32
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
