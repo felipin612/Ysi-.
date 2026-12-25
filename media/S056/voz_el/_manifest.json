@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-25",
+ "frases": {
+  "s01": {
+   "text": "Ese enchufe te está mirando… y tu cerebro le cree.",
+   "generation_id": "7W76SPZGihJ42Y0HrYrM"
+  },
+  "s02": {
+   "text": "Tranqui: ver caras en las cosas se llama pareidolia.",
+   "generation_id": "KHDlrKU021790AI9SlRF"
+  },
+  "s03": {
+   "text": "¿Y por qué tu cabeza inventa gente?",
+   "generation_id": "XIi8zq1yfvxojje33Nk0"
+  },
+  "s04": {
+   "text": "Porque prefiere equivocarse antes que perderse una cara real.",
+   "generation_id": "cktyPFkLGUy2BFcqxAyr"
+  },
+  "s05": {
+   "text": "Como la alarma que salta por un gato: exagerada, pero atenta.",
+   "generation_id": "sX2LaCBrV2dELIr6wb9h"
+  },
+  "s06": {
+   "text": "Pero ojo: no solo ve la cara. ¡También le lee la emoción!",
+   "generation_id": "Y7oXnjmb28rAYSK6f9bP"
+  },
+  "s07": {
+   "text": "O sea: para vos, este enchufe está preocupado. Pobre.",
+   "generation_id": "FaBX9dT9yqdHYHXukA1U"
+  },
+  "s08": {
+   "text": "¿Hombre o mujer? Se lo preguntaron a casi cuatro mil personas.",
+   "generation_id": "1Cg5e41La4gO5LFbghjZ"
+  },
+  "s09": {
+   "text": "Ganó hombre… ¡cuatro a uno! ¡Y eran objetos!",
+   "generation_id": "8SVHF9jzdMhpIMNa5vWu"
+  },
+  "s10": {
+   "text": "¿La cara más cara? Un sándwich tostado: veintiocho mil dólares en internet.",
+   "generation_id": "rxGXK7OI72PJY24bboAf"
+  },
+  "s11": {
+   "text": "Ahora fijate: ¿qué cosa de tu casa te está mirando? Contámelo.",
+   "generation_id": "bPNdPbcYjWJrq6dC7SEY"
+  }
+ }
+}

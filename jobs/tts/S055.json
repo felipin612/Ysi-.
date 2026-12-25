@@ -1,0 +1,74 @@
+{
+ "id": "S055",
+ "formato": "9:16",
+ "out_dir": "media/S055/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Decís che todo el día… y nadie sabe de dónde salió.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¡Nadie! Fijate: un académico de la lengua lo llamó… un berenjenal.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Pista uno: en mapuche, che significa gente. Te cierra perfecto, ¿no?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Pero ojo: en Chile también hay mapuches… y ahí el che no prendió.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Pista dos: en guaraní, che quiere decir mi.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Mi capitán? ¡Che capitán! Así hablaban los soldados guaraníes.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿Y la pista más loca? En Valencia, España, también lo dicen.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¡Tanto, que a los hinchas del Valencia les dicen los che!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Y cuál ganó? Ninguna. A las tres les faltan pruebas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Lo que sí se sabe: a Guevara le quedó de apodo… de tanto decirlo.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Che, ¿y vos? ¿Cuántas veces lo dijiste hoy? Contalas todo el día.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

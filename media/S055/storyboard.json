@@ -1,0 +1,184 @@
+{
+ "id": "S055",
+ "formato": "9:16",
+ "tema": "ocaso",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "idea": "I092",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "doodle",
+ "motor": "remotion",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-25",
+  "notas": "Páginas abiertas el 25/12: El Observador (14/11/2018, reproduce a BBC Mundo): Kalinowski (Academia Argentina de Letras) 'etimología insegura'; Pedro Luis Barcia lo llamó 'un berenjenal'; en mapuche 'che' = gente/persona; Yliana Rodríguez (Udelar): 'es raro que no dejara rastro en el español de Chile, donde no existe che'; guaraní 'che irú' = mi compañero, y los soldados guaraníes de las guerras de independencia decían 'che capitán', 'che coronel' (Rodríguez); Bertolotti: 'pruebas nunca tienes'. Academia Nacional de Letras de Uruguay (reproduce a Di Maggio, Página 12): hipótesis valenciana de Rosenblat, los hinchas del Valencia son 'los Che'. Wikipedia (Che, interjection): origen incierto; Guevara recibió el apodo por usar mucho la palabra (cita a von Tunzelmann, Red Heat). Billiken: 'No hay un origen definido'. Límites: el PDF de la UCM no abrió; todas son hipótesis y así se dicen. No se afirma cuál es el uso escrito más antiguo."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿*Che*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "ciudad",
+   "narracion": "Decís *che* todo el día… y nadie sabe de dónde salió.",
+   "id": "s01",
+   "objeto_grande": "mate"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Origen:",
+    "*un berenjenal*"
+   ],
+   "pose": "duda",
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.6
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "¡Nadie! Fijate: un académico de la lengua lo llamó… un *berenjenal*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "personas"
+   ],
+   "escenario": "campo",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "Pista uno: en mapuche, che significa *gente*. Te cierra perfecto, ¿no?",
+   "stickers": [],
+   "id": "s03"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Argentina",
+    "puntos": [
+     "¡che!"
+    ],
+    "icono": "mapa_arg"
+   },
+   "b": {
+    "titulo": "Chile",
+    "puntos": [
+     "no prendió"
+    ],
+    "icono": "lupa"
+   },
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "Pero ojo: en Chile también hay mapuches… y ahí el *che* no prendió.",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Guaraní:",
+    "*che* = mi"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "pergamino",
+     "t": 0.4
+    }
+   ],
+   "escenario": "antiguo",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "Pista dos: en guaraní, che quiere decir *mi*.",
+   "id": "s05"
+  },
+  {
+   "tipo": "dialogo",
+   "tema": "archivo",
+   "a": {
+    "pose": "señala",
+    "ropa": 2
+   },
+   "b": {
+    "pose": "feliz",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "¡Che capitán!",
+   "escenario": "campo",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "¿Mi capitán? ¡Che *capitán*! Así hablaban los soldados guaraníes.",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "barco"
+   ],
+   "escenario": "ciudad",
+   "fuente": "Academia Nacional de Letras (Uruguay)",
+   "narracion": "¿Y la pista más loca? En *Valencia*, España, también lo dicen.",
+   "stickers": [],
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Valencia CF:",
+    "*los che*"
+   ],
+   "pose": "festejo",
+   "stickers": [
+    {
+     "n": "pelota",
+     "en": "Valencia"
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "Academia Nacional de Letras (Uruguay)",
+   "narracion": "¡Tanto, que a los hinchas del Valencia les dicen *los che*!",
+   "id": "s08"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuál *ganó*?",
+   "pose": "piensa",
+   "iconos": [
+    "trofeo"
+   ],
+   "escenario": "interior",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "¿Y cuál ganó? *Ninguna*. A las tres les faltan pruebas.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "estrella"
+   ],
+   "escenario": "antiguo",
+   "tema": "archivo",
+   "fuente": "Wikipedia (von Tunzelmann, Red Heat)",
+   "narracion": "Lo que sí se sabe: a Guevara le quedó de apodo… de tanto *decirlo*.",
+   "stickers": [],
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuántos *che*?",
+   "pose": "festejo",
+   "iconos": [
+    "mate"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Che, ¿y vos? ¿*Cuántas* veces lo dijiste hoy? Contalas todo el día.",
+   "id": "s11"
+  }
+ ]
+}

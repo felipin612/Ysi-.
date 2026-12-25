@@ -1,0 +1,229 @@
+{
+ "id": "S056",
+ "idea": "I089",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué ves caras en los enchufes? Tu cerebro no puede evitarlo",
+ "descripcion": "Ver una cara en un enchufe, en una nube o en una tostada tiene nombre: pareidolia. Según David Alais y su equipo de la Universidad de Sídney (2021), al cerebro le conviene más equivocarse que perderse una cara real. Y no descarta la cara falsa: le analiza la expresión igual que a una de verdad. En otro estudio (PNAS, 2022), 3.815 adultos miraron caras en objetos y las vieron como masculinas unas cuatro veces más que como femeninas. ¿La cara más cara? En 2004, un sándwich de queso tostado con una supuesta imagen religiosa se vendió en eBay por 28.000 dólares. Que el enchufe del video parezca preocupado es un ejemplo dibujado por nosotros.\n\nFuentes:\n- Universidad de Sídney (07/07/2021), Why our brains see human faces everywhere. https://www.sydney.edu.au/news-opinion/news/2021/07/07/man-in-moon-why-our-brains-see-human-faces-everywhere-face-pareidolia.html\n- Sci.News (2022), Pareidolia faces more likely to be perceived as male (Wardle et al., PNAS). https://www.sci.news/othersciences/psychology/pareidolia-male-faces-10507.html\n- Wardle et al. (2020), Nature Communications. https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186\n- Live Science, What is pareidolia? https://www.livescience.com/25448-pareidolia.html\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #pareidolia #cerebro #datoscuriosos",
+ "etiquetas": [
+  "pareidolia",
+  "caras en objetos",
+  "por qué vemos caras",
+  "cerebro",
+  "psicología",
+  "ilusión",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Ese enchufe te mira, y tu cerebro hasta le lee el humor. ¿Qué cosa de tu casa tiene cara? Contámelo y mandáselo a quien también las ve. #pareidolia #cerebro #datoscuriosos",
+ "miniatura": {
+  "idea": "Un enchufe con cara te está mirando",
+  "texto": "Te *mira*",
+  "etiqueta": "cuidado",
+  "composicion": "diagonal",
+  "protagonista": "enchufe",
+  "pose": "susto",
+  "expresion": "sorpresa",
+  "paleta": "misterio",
+  "patron": "rayos",
+  "referencias": [
+   "Notas del tema vistas el 25/12 (Universidad de Sídney, Live Science, Sci.News): usan mosaicos de fotos de objetos con cara → se toma un solo objeto enorme, el enchufe argentino, dibujado por nosotros",
+   "Recurso habitual del nicho: objeto gigante que interpela con dos palabras → banda diagonal propia, sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "Ese enchufe te está mirando… y tu cerebro le cree.",
+  "alternativas": [
+   "¿Por qué ves caras donde no hay nadie?",
+   "Alguien pagó veintiocho mil dólares por un sándwich con cara.",
+   "Tu cerebro cree que las cosas son hombres."
+  ],
+  "tipo": "situación difícil de creer",
+  "evaluacion": [
+   {
+    "texto": "Ese enchufe te está mirando… y tu cerebro le cree.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué ves caras donde no hay nadie?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Alguien pagó veintiocho mil dólares por un sándwich con cara.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu cerebro cree que las cosas son hombres.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "De la pregunta con tres ejemplos se pasó a un solo objeto que todos tienen en la pared y que te mira a vos: imagen y frase llegan juntas en el primer segundo."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te hace mirar de reojo la pared",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "Como la alarma que salta por un gato"
+  ],
+  "chistes": [
+   "este enchufe está preocupado. Pobre",
+   "La cara más cara"
+  ],
+  "giro": "no solo ve la cara: también le lee la emoción",
+  "remate": "¿qué cosa de tu casa te está mirando?",
+  "curva": "gancho (te mira) → tiene nombre → por qué → prefiere equivocarse → alarma y gato → giro (emoción) → enchufe preocupado → hombre o mujer → 4 a 1 → sándwich → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo a quien le habla a la tostadora.",
+  "Y no lo mires fijo."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "objeto que mira → explicación → giro (emoción) → votación → remate caro",
+  "preguntas_abiertas": [
+   "¿Y por qué tu cabeza inventa gente?",
+   "¿Hombre o mujer?"
+  ],
+  "revelaciones": [
+   "También le lee la emoción",
+   "veintiocho mil dólares en internet"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s06: no solo ve la cara, le lee la emoción"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última pregunta (qué te está mirando) vuelve a la primera frase (ese enchufe te está mirando)"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos tienen un objeto con cara en casa y es un juego buscarlo",
+  "a_quien": "familia, amigos y compañeros de casa"
+ },
+ "viral": {
+  "fase1": {
+   "descubrimiento": "data/viral/2026-12-21_descubrimiento.json",
+   "pregunta": "¿Por qué ves una cara en las nubes, en un enchufe o en una tostada?",
+   "tipo": "situacion",
+   "desempate": "Siguiente del ranking del 21/12 (22/25) después de I087 e I088, ya producidas."
+  },
+  "fase2": {
+   "enganche": "primera frase = el objeto te mira, sin saludo",
+   "sencillo": "una idea por frase; un solo término técnico, explicado antes de nombrarlo",
+   "pregunta": "cierra pidiendo qué objeto de la casa te mira",
+   "pregunta_final": "¿qué cosa de tu casa te está mirando?"
+  },
+  "fase3": {
+   "investigacion": [
+    {
+     "referencia": "Nota de la Universidad de Sídney",
+     "fuente": "https://www.sydney.edu.au/news-opinion/news/2021/07/07/man-in-moon-why-our-brains-see-human-faces-everywhere-face-pareidolia.html",
+     "se_toma": "la idea de la expresión: el mismo objeto se ve con una emoción"
+    },
+    {
+     "referencia": "Sci.News, caras en objetos",
+     "fuente": "https://www.sci.news/othersciences/psychology/pareidolia-male-faces-10507.html",
+     "se_toma": "mostrar el resultado 4 a 1 como votación en barras"
+    },
+    {
+     "referencia": "Live Science, historia de la pareidolia",
+     "fuente": "https://www.livescience.com/25448-pareidolia.html",
+     "se_toma": "el sándwich vendido, dibujado como tostada con cara sin figura religiosa"
+    }
+   ],
+   "uso": [
+    {
+     "escena": 1,
+     "recurso": "enchufe argentino animado que parpadea y mira",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 2,
+     "recurso": "nube con cara animada",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 3,
+     "recurso": "personaje pensando con cerebro",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 4,
+     "recurso": "personaje que señala con un ojo",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 5,
+     "recurso": "gato: la falsa alarma",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 6,
+     "recurso": "vista por dentro con cerebro",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 7,
+     "recurso": "el mismo enchufe, con gota de sudor",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 8,
+     "recurso": "pregunta con personas",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 9,
+     "recurso": "barras 4 a 1",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 10,
+     "recurso": "tostada animada con cara y contador de dólares",
+     "herramienta": "motor2d"
+    },
+    {
+     "escena": 11,
+     "recurso": "cierre con ojo",
+     "herramienta": "motor2d"
+    }
+   ]
+  },
+  "fase5": {
+   "respuestas": {
+    "gancho_potente": true,
+    "primeros_segundos_curiosidad": true,
+    "mantiene_atencion": true,
+    "guion_facil": true,
+    "sin_partes_innecesarias": true,
+    "imagenes_acompanan": true,
+    "final_genera_interaccion": true
+   },
+   "ciclos": 2,
+   "ajustes": "Primera versión estimada en 47 s: se acortaron cinco frases y se sacó 'mil veces', que podía sonar a dato."
+  },
+  "hipotesis_aprendizaje": "objeto cotidiano que interpela + pedido de comentar uno propio: medir comentarios"
+ },
+ "control_calidad": {}
+}

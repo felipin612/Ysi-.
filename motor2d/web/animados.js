@@ -103,7 +103,53 @@ function calendario_volando() {
   return { g, ancho: 420, update(tl) { hojas.forEach((k, i) => { const q = (tl / 1.5 + i / 3) % 1, e = q * q; k.position.set(230 * e, 330 * e, 0); k.rotation.z = -1.5 * e; const s = 1 - 0.75 * q; k.scale.set(s, s, 1); k.visible = q > 0.02; }); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando };
+// Enchufe argentino (tipo I) que es una cara: las dos ranuras inclinadas son ojos preocupados que parpadean y miran (25/12, S056).
+function enchufe() {
+  const g = new THREE.Group(), c = new THREE.Group();
+  const cuadro = (r, k) => [[-r, -r + k], [-r + k, -r], [r - k, -r], [r, -r + k], [r, r - k], [r - k, r], [-r + k, r], [-r, r - k]];
+  c.add(poligono(cuadro(215, 40), '#FFFFFF', 0), contorno(cuadro(215, 40), 13, 0.01), circulo(158, TINTA, 0.02, 64), circulo(147, '#E9EEF7', 0.03, 64));
+  for (const [x, y] of [[-178, 178], [178, 178], [-178, -178], [178, -178]]) c.add(circulo(11, '#9AA3B5', 0.04, 20));
+  const ojos = [-1, 1].map((q) => { const o = new THREE.Group(); o.add(trazo([[0, -40], [0, 40]], 30, TINTA, 0.05)); const b = circulo(8, '#FFFFFF', 0.06, 20); b.position.set(0, 14, 0.06); o.add(b); o.position.set(q * 62, 38, 0); o.rotation.z = q * 0.52; c.add(o); return o; });
+  const boca = trazo([[0, -34], [0, 34]], 28, TINTA, 0.05); boca.position.y = -76; c.add(boca);
+  const gota = new THREE.Group(); const pg = [[0, 46], [26, 0], [20, -24], [0, -34], [-20, -24], [-26, 0]]; gota.add(poligono(pg, '#38B6FF', 0.2), contorno(pg, 8, 0.21)); g.add(c, gota);
+  return { g, ancho: 450, update(tl) {
+    const f = tl % 1.9, cerrado = f > 1.72 ? 0.12 : 1; const mira = Math.sin(tl * 2.1) * 13;
+    ojos.forEach((o, i) => { o.scale.y = cerrado; o.position.x = (i ? 62 : -62) + mira; });
+    boca.scale.y = 0.8 + 0.35 * Math.abs(Math.sin(tl * 3.2)); boca.position.x = mira * 0.6; c.rotation.z = 0.05 * Math.sin(tl * 2.6);
+    const q = (tl / 1.4) % 1; gota.position.set(182, 150 - 190 * q, 0.2); gota.scale.set(Math.sin(q * Math.PI), Math.sin(q * Math.PI), 1);
+  } };
+}
+
+// Nube con cara: se infla, parpadea y sonríe (25/12, S056).
+function nube_cara() {
+  const g = new THREE.Group(), c = new THREE.Group();
+  const bolas = [[-150, -20, 92], [-60, 50, 118], [70, 60, 128], [165, -10, 92], [0, -45, 110], [-85, -50, 88], [100, -50, 92]];
+  for (const [x, y, r] of bolas) { const k = circulo(r + 12, TINTA, 0, 48); k.position.set(x, y, 0); c.add(k); }
+  for (const [x, y, r] of bolas) { const k = circulo(r, '#FFFFFF', 0.01, 48); k.position.set(x, y, 0.01); c.add(k); }
+  const ojos = [-58, 62].map((x) => { const o = elipse(17, 27, TINTA, 0.03); o.position.set(x, 40, 0.03); c.add(o); return o; });
+  for (const x of [-104, 108]) { const m = elipse(28, 17, '#FFB3C7', 0.03); m.position.set(x, -4, 0.03); c.add(m); }
+  c.add(trazo(arco(2, 2, 44, 34, Math.PI * 1.1, Math.PI * 1.9, 18), 12, TINTA, 0.04)); g.add(c);
+  return { g, ancho: 520, update(tl) { const s = 1 + 0.03 * Math.sin(tl * 3); c.scale.set(s, 2 - s, 1); c.position.x = 16 * Math.sin(tl * 1.4); const b = tl % 2.1 > 1.95 ? 0.12 : 1; ojos.forEach((o) => { o.scale.y = 27 * b; }); } };
+}
+
+// Tostada con cara dorada que salta como recién hecha, con vapor (25/12, S056).
+function tostada() {
+  const g = new THREE.Group(), c = new THREE.Group();
+  const pan = [[-150, -180], [150, -180], [160, 20], ...arco(95, 95, 105, 100, -0.4, Math.PI * 0.62, 14), ...arco(-95, 95, 105, 100, Math.PI * 0.38, Math.PI + 0.4, 14), [-160, 20]];
+  const miga = pan.map(([x, y]) => [x * 0.84, y * 0.84 + 2]);
+  c.add(poligono(pan, '#B9713A', 0), contorno(pan, 13, 0.01), poligono(miga, '#F6D08E', 0.02));
+  const ojos = [-52, 52].map((x) => { const o = elipse(20, 25, '#8A4B22', 0.04); o.position.set(x, 40, 0.04); c.add(o); return o; });
+  const boca = trazo(arco(0, -28, 58, 44, Math.PI * 1.08, Math.PI * 1.92, 18), 17, '#8A4B22', 0.04); c.add(boca);
+  const vapor = [-70, 0, 70].map((x, i) => { const v = trazo([[0, 0], [16, 26], [-12, 54], [12, 84]], 12, '#FFFFFF', 0.3); v.position.x = x; g.add(v); return v; });
+  g.add(c);
+  return { g, ancho: 400, update(tl) {
+    const f = (tl % 1.6) / 1.6, h = f < 0.45 ? Math.sin(f / 0.45 * Math.PI) : 0; c.position.y = 62 * h; const a = f >= 0.45 && f < 0.6 ? Math.sin((f - 0.45) / 0.15 * Math.PI) : 0; c.scale.set(1 + 0.08 * a, 1 - 0.1 * a, 1);
+    const b = tl % 2.3 > 2.15 ? 0.12 : 1; ojos.forEach((o) => { o.scale.y = 25 * b; });
+    vapor.forEach((v, i) => { const q = (tl / 1.3 + i / 3) % 1; v.position.y = 205 + 70 * q; const s = Math.sin(q * Math.PI); v.scale.set(s, s, 1); });
+  } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

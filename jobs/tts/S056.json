@@ -1,0 +1,74 @@
+{
+ "id": "S056",
+ "formato": "9:16",
+ "out_dir": "media/S056/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Ese enchufe te está mirando… y tu cerebro le cree.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Tranqui: ver caras en las cosas se llama pareidolia.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "¿Y por qué tu cabeza inventa gente?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Porque prefiere equivocarse antes que perderse una cara real.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Como la alarma que salta por un gato: exagerada, pero atenta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Pero ojo: no solo ve la cara. ¡También le lee la emoción!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "O sea: para vos, este enchufe está preocupado. Pobre.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¿Hombre o mujer? Se lo preguntaron a casi cuatro mil personas.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Ganó hombre… ¡cuatro a uno! ¡Y eran objetos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿La cara más cara? Un sándwich tostado: veintiocho mil dólares en internet.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Ahora fijate: ¿qué cosa de tu casa te está mirando? Contámelo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,125 @@
+{
+ "id": "S055",
+ "idea": "I092",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿De dónde sale la palabra \"che\"? Tres pistas y ningún ganador",
+ "descripcion": "Decimos \"che\" todo el día y su origen sigue en discusión. Santiago Kalinowski, de la Academia Argentina de Letras, habla de \"etimología insegura\", y Pedro Luis Barcia lo llamó \"un berenjenal\". Tres pistas: 1) en mapuche, \"che\" es gente o persona, pero la lingüista Yliana Rodríguez señala que es raro que no dejara rastro en el español de Chile. 2) En guaraní, \"che\" es mi (\"che irú\", mi compañero), y según Rodríguez los soldados guaraníes de las guerras de independencia decían \"che capitán\". 3) En Valencia (España) también existe, y Ángel Rosenblat defendió ese parentesco; a los hinchas del Valencia les dicen \"los che\". Hay más hipótesis, y ninguna tiene pruebas definitivas. Y Ernesto Guevara recibió el apodo por usar tanto la palabra.\n\nFuentes:\n- El Observador / BBC Mundo (14/11/2018), ¿De dónde viene la palabra \"che\"? https://www.elobservador.com.uy/nota/-de-donde-viene-la-palabra-che--2018111491049\n- Academia Nacional de Letras de Uruguay, \"Che\" (nota de V. M. di Maggio). https://www.gub.uy/ministerio-educacion-cultura/academia-nacional-letras/noticias/che-nuestro-amor-ch\n- Billiken (2023). https://billiken.lat/interesante/che-cual-es-el-origen-de-la-palabra/\n- Wikipedia, Che (interjection). https://en.wikipedia.org/wiki/Che_(interjection)\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #argentina #che #datoscuriosos",
+ "etiquetas": [
+  "che",
+  "origen de la palabra che",
+  "argentina",
+  "español rioplatense",
+  "mapuche",
+  "guaraní",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Lo decís todo el día y nadie sabe de dónde salió: tres pistas y ningún ganador. Che, ¿cuántas veces lo dijiste hoy? Etiquetá al que lo dice en cada frase. #argentina #che #datoscuriosos",
+ "miniatura": {
+  "idea": "La palabra que todos usan no tiene origen conocido: caso abierto",
+  "texto": "¿*Che* qué?",
+  "etiqueta": "caso abierto",
+  "composicion": "archivo",
+  "protagonista": "mate",
+  "pose": "piensa",
+  "expresion": "duda",
+  "paleta": "argentina",
+  "patron": "papel",
+  "referencias": [
+   "Notas del tema vistas el 25/12 (El Observador, Billiken, Metro): casi todas ilustran con la foto de Guevara → se evita y se toma el mate, que lleva la idea a la charla de todos los días",
+   "Recurso habitual del nicho de historia: ficha de archivo con sello → papel propio con sello \"caso abierto\", sin copiar diseño ni textos"
+  ]
+ },
+ "gancho": {
+  "elegido": "Decís che todo el día… y nadie sabe de dónde salió.",
+  "alternativas": [
+   "¿Por qué los argentinos decimos che?",
+   "A los hinchas de un club español les dicen los che.",
+   "La palabra más argentina quizás no es argentina."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "Decís che todo el día… y nadie sabe de dónde salió.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 5
+   },
+   {
+    "texto": "¿Por qué los argentinos decimos che?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 4
+   },
+   {
+    "texto": "A los hinchas de un club español les dicen los che.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 2
+   },
+   {
+    "texto": "La palabra más argentina quizás no es argentina.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "De la pregunta de siempre se pasó a algo que el espectador hace todos los días sin saber: primero lo señala a él y después abre el misterio."
+ },
+ "guion_vivo": {
+  "tono": "detective de sobremesa que se divierte con cada pista",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "¿Mi capitán? ¡Che capitán!"
+  ],
+  "chistes": [
+   "un berenjenal",
+   "de tanto decirlo"
+  ],
+  "giro": "¿Y cuál ganó? Ninguna",
+  "remate": "¿Cuántas veces lo dijiste hoy?",
+  "curva": "gancho (nadie sabe) → berenjenal → pista mapuche → se cae en Chile → pista guaraní → soldados → pista Valencia → los che → ninguna ganó → Guevara → pregunta"
+ },
+ "remate_alternativas": [
+  "Mandáselo al que lo dice en cada frase.",
+  "Che, el caso sigue abierto."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "misterio con tres pistas: cada una parece ganar y se cae",
+  "preguntas_abiertas": [
+   "¿Y la pista más loca?",
+   "¿Y cuál ganó?"
+  ],
+  "revelaciones": [
+   "en Chile también hay mapuches… y ahí el che no prendió",
+   "a los hinchas del Valencia les dicen los che"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s04: la pista que parecía perfecta se cae apenas cruzás la cordillera"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última frase (contalas todo el día) vuelve a la primera (decís che todo el día)"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos conocen a alguien que dice che en cada frase",
+  "a_quien": "amigos argentinos, uruguayos y los que viven afuera"
+ },
+ "control_calidad": {}
+}

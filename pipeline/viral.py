@@ -31,7 +31,7 @@ TIPOS = ["problema", "pregunta", "contradiccion", "curiosidad", "situacion"]
 
 
 def norm(t):
-    return re.sub(r"\s+", " ", (t or "").lower()).strip()
+    return re.sub(r"\s+", " ", (t or "").replace("*", "").lower()).strip()
 
 
 def total(c):

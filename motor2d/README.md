@@ -26,4 +26,6 @@ Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, nu
 
 24/12: dibujos animados `reloj_volando` (agujas desbocadas y alas; usar `tam` ≈ 0,72 al lado del personaje) y `calendario_volando` (pierde las hojas).
 
+25/12: dibujos animados `enchufe` (tipo I argentino con cara preocupada que mira y parpadea), `nube_cara` y `tostada` (salta con vapor).
+
 Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.

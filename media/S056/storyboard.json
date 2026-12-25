@@ -1,0 +1,177 @@
+{
+ "id": "S056",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I089",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-25",
+  "notas": "Páginas abiertas el 25/12: Universidad de Sídney (07/07/2021, Alais; Royal Society B): 'the benefit of never missing a face far outweighs the errors where inanimate objects are seen as faces'; las caras falsas 'are not discarded as false detections but undergo facial expression analysis in the same way as real faces'. Sci.News (Wardle et al., PNAS 2022): 3.815 adultos por internet; sesgo a verlas como masculinas, proporción 4:1. Live Science: sándwich de queso tostado de 10 años vendido por 28.000 dólares en eBay en 2004 (Live Science dice que la vendedora veía a Jesús; NBC titula Virgen María: el video no dice de quién era la cara). Límites: que el enchufe se vea 'preocupado' es el ejemplo dibujado, no un dato del estudio; la explicación evolutiva es la interpretación de los autores."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Te está *mirando*",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "enchufe",
+    "en": 0.05,
+    "tam": 1.05
+   },
+   "escenario": "interior",
+   "narracion": "Ese enchufe te está *mirando*… y tu cerebro le cree.",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Se llama",
+    "*pareidolia*"
+   ],
+   "pose": "explica",
+   "dibujo": {
+    "tipo": "nube_cara",
+    "en": 0.3,
+    "tam": 0.8
+   },
+   "escenario": "campo",
+   "fuente": "Universidad de Sídney, 2021",
+   "narracion": "Tranqui: ver caras en las cosas se llama *pareidolia*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué *pasa*?",
+   "pose": "piensa",
+   "iconos": [
+    "cerebro"
+   ],
+   "escenario": "abstracto",
+   "narracion": "¿Y por qué tu cabeza *inventa* gente?",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "ojo"
+   ],
+   "escenario": "ciudad",
+   "fuente": "Universidad de Sídney, 2021",
+   "narracion": "Porque prefiere *equivocarse* antes que perderse una cara real.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "gato"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Como la alarma que salta por un *gato*: exagerada, pero atenta.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "También lee",
+    "su *emoción*"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "cerebro",
+     "t": 0.4
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Universidad de Sídney, 2021",
+   "narracion": "Pero ojo: no solo ve la cara. ¡También le lee la *emoción*!",
+   "id": "s06"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "triste",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "enchufe",
+    "en": 0.15,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "narracion": "O sea: para vos, este enchufe está *preocupado*. Pobre.",
+   "id": "s07"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Él o *ella*?",
+   "pose": "piensa",
+   "iconos": [
+    "personas"
+   ],
+   "escenario": "abstracto",
+   "fuente": "PNAS 2022, vía Sci.News",
+   "narracion": "¿Hombre o *mujer*? Se lo preguntaron a casi cuatro mil personas.",
+   "id": "s08"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "*4 a 1*",
+   "datos": [
+    {
+     "nombre": "Hombre",
+     "valor": 4
+    },
+    {
+     "nombre": "Mujer",
+     "valor": 1
+    }
+   ],
+   "pose": "sorpresa",
+   "escenario": "abstracto",
+   "fuente": "PNAS 2022, vía Sci.News",
+   "narracion": "Ganó hombre… ¡*cuatro* a uno! ¡Y eran objetos!",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "tostada",
+    "en": 0.15,
+    "tam": 0.8
+   },
+   "escenario": "abstracto",
+   "fuente": "Live Science (eBay, 2004)",
+   "narracion": "¿La cara más cara? Un sándwich tostado: *veintiocho mil* dólares en internet.",
+   "id": "s10",
+   "lineas": [
+    "*28.000*",
+    "dólares"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Qué te *mira*?",
+   "pose": "señala",
+   "iconos": [
+    "ojo"
+   ],
+   "escenario": "interior",
+   "narracion": "Ahora fijate: ¿qué cosa de tu casa te está *mirando*? Contámelo.",
+   "id": "s11"
+  }
+ ]
+}

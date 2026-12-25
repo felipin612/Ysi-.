@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-25",
+ "frases": {
+  "s01": {
+   "text": "Decís che todo el día… y nadie sabe de dónde salió.",
+   "generation_id": "aGXIr43Oz1DuRhSPX9LE"
+  },
+  "s02": {
+   "text": "¡Nadie! Fijate: un académico de la lengua lo llamó… un berenjenal.",
+   "generation_id": "jXwCKBzmN5K8yw9NN6DI"
+  },
+  "s03": {
+   "text": "Pista uno: en mapuche, che significa gente. Te cierra perfecto, ¿no?",
+   "generation_id": "XOrakXfuYgR9wC3z8dQ5"
+  },
+  "s04": {
+   "text": "Pero ojo: en Chile también hay mapuches… y ahí el che no prendió.",
+   "generation_id": "7pdjTry8EG5FQ30RkWjB"
+  },
+  "s05": {
+   "text": "Pista dos: en guaraní, che quiere decir mi.",
+   "generation_id": "V2GNANpMbEqZ0sUdUA7z"
+  },
+  "s06": {
+   "text": "¿Mi capitán? ¡Che capitán! Así hablaban los soldados guaraníes.",
+   "generation_id": "ToZ3C0jbLCJTM4EPZYh0"
+  },
+  "s07": {
+   "text": "¿Y la pista más loca? En Valencia, España, también lo dicen.",
+   "generation_id": "f47JlILGfZ7Emjw5KDaO"
+  },
+  "s08": {
+   "text": "¡Tanto, que a los hinchas del Valencia les dicen los che!",
+   "generation_id": "jWMmS2wd8Dv7fTIukNw1"
+  },
+  "s09": {
+   "text": "¿Y cuál ganó? Ninguna. A las tres les faltan pruebas.",
+   "generation_id": "e9w9TO7IZqtgwwK8xlVP"
+  },
+  "s10": {
+   "text": "Lo que sí se sabe: a Guevara le quedó de apodo… de tanto decirlo.",
+   "generation_id": "8qPSu3aW3aSgKhbZDDeg"
+  },
+  "s11": {
+   "text": "Che, ¿y vos? ¿Cuántas veces lo dijiste hoy? Contalas todo el día.",
+   "generation_id": "oWIbtKxDtrKl30srpKlB"
+  }
+ }
+}
