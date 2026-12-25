@@ -9,16 +9,18 @@
    "generation_id": "aGXIr43Oz1DuRhSPX9LE"
   },
   "s02": {
-   "text": "¡Nadie! Fijate: un académico de la lengua lo llamó… un berenjenal.",
-   "generation_id": "jXwCKBzmN5K8yw9NN6DI"
+   "text": "¡Nadie! Fijate: un académico de la lengua lo llamó…",
+   "generation_id": "jXwCKBzmN5K8yw9NN6DI",
+   "corte": "0-4.55"
   },
   "s03": {
    "text": "Pista uno: en mapuche, che significa gente. Te cierra perfecto, ¿no?",
    "generation_id": "XOrakXfuYgR9wC3z8dQ5"
   },
   "s04": {
-   "text": "Pero ojo: en Chile también hay mapuches… y ahí el che no prendió.",
-   "generation_id": "7pdjTry8EG5FQ30RkWjB"
+   "text": "Pero ojo: en Chile también hay mapuches…",
+   "generation_id": "7pdjTry8EG5FQ30RkWjB",
+   "corte": "0-3.68"
   },
   "s05": {
    "text": "Pista dos: en guaraní, che quiere decir mi.",
@@ -47,6 +49,16 @@
   "s11": {
    "text": "Che, ¿y vos? ¿Cuántas veces lo dijiste hoy? Contalas todo el día.",
    "generation_id": "oWIbtKxDtrKl30srpKlB"
+  },
+  "s02b": {
+   "text": "un berenjenal.",
+   "generation_id": "jXwCKBzmN5K8yw9NN6DI",
+   "corte": "4.55-fin"
+  },
+  "s04b": {
+   "text": "y ahí el che no prendió.",
+   "generation_id": "7pdjTry8EG5FQ30RkWjB",
+   "corte": "3.68-fin"
   }
  }
 }

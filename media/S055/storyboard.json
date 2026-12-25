@@ -96,8 +96,8 @@
   {
    "tipo": "texto",
    "lineas": [
-    "Origen:",
-    "*un berenjenal*"
+    "Un académico",
+    "dijo *esto*…"
    ],
    "pose": "duda",
    "stickers": [
@@ -108,80 +108,31 @@
    ],
    "escenario": "interior",
    "fuente": "El Observador / BBC Mundo, 2018",
-   "narracion": "¡Nadie! Fijate: un académico de la lengua lo llamó… un *berenjenal*.",
-   "id": "s02",
-   "palabras": [
+   "narracion": "¡Nadie! Fijate: un *académico* de la lengua lo llamó…",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "stickers": [
     {
-     "w": "¡Nadie!",
-     "t0": 0,
-     "t1": 0.46
-    },
-    {
-     "w": "Fijate:",
-     "t0": 0.98,
-     "t1": 1.54
-    },
-    {
-     "w": "un",
-     "t0": 2.04,
-     "t1": 2.22
-    },
-    {
-     "w": "académico",
-     "t0": 2.22,
-     "t1": 2.84
-    },
-    {
-     "w": "de",
-     "t0": 2.84,
-     "t1": 2.92
-    },
-    {
-     "w": "la",
-     "t0": 2.92,
-     "t1": 3.04
-    },
-    {
-     "w": "lengua",
-     "t0": 3.04,
-     "t1": 3.4
-    },
-    {
-     "w": "lo",
-     "t0": 3.4,
-     "t1": 3.52
-    },
-    {
-     "w": "llamó…",
-     "t0": 3.52,
-     "t1": 3.94
-    },
-    {
-     "w": "un",
-     "t0": 3.94,
-     "t1": 4.98
-    },
-    {
-     "w": "berenjenal.",
-     "t0": 4.98,
-     "t1": 5.72
+     "n": "exclamacion",
+     "t": 0.2
     }
    ],
-   "verificacion_voz": {
-    "ok": true,
-    "score": 1.0,
-    "tomas": 1,
-    "oido": "nadie fijate un academico de la lengua lo llamo un berenjenal"
-   },
-   "audio": "media/S055/voz/s02.wav",
-   "pausa": 0.22,
-   "dur": 6.28
+   "id": "s02b",
+   "narracion": "un *berenjenal*.",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "lineas": [
+    "*Un berenjenal*"
+   ]
   },
   {
    "tipo": "personaje",
    "pose": "explica",
    "iconos": [
-    "personas"
+    "corazon"
    ],
    "escenario": "campo",
    "fuente": "El Observador / BBC Mundo, 2018",
@@ -256,6 +207,18 @@
    "dur": 5.94
   },
   {
+   "tipo": "personaje",
+   "fuente": "El Observador / BBC Mundo, 2018",
+   "narracion": "Pero ojo: en Chile también hay *mapuches*…",
+   "id": "s04",
+   "pose": "señala",
+   "iconos": [
+    "personas"
+   ],
+   "escenario": "campo",
+   "stickers": []
+  },
+  {
    "tipo": "comparacion",
    "a": {
     "titulo": "Argentina",
@@ -271,85 +234,9 @@
     ],
     "icono": "lupa"
    },
-   "fuente": "El Observador / BBC Mundo, 2018",
-   "narracion": "Pero ojo: en Chile también hay mapuches… y ahí el *che* no prendió.",
-   "id": "s04",
-   "palabras": [
-    {
-     "w": "Pero",
-     "t0": 0,
-     "t1": 0.24
-    },
-    {
-     "w": "ojo:",
-     "t0": 0.5,
-     "t1": 0.76
-    },
-    {
-     "w": "en",
-     "t0": 1.44,
-     "t1": 1.56
-    },
-    {
-     "w": "Chile",
-     "t0": 1.56,
-     "t1": 1.86
-    },
-    {
-     "w": "también",
-     "t0": 1.86,
-     "t1": 2.3
-    },
-    {
-     "w": "hay",
-     "t0": 2.3,
-     "t1": 2.5
-    },
-    {
-     "w": "mapuches…",
-     "t0": 2.5,
-     "t1": 3.08
-    },
-    {
-     "w": "y",
-     "t0": 3.08,
-     "t1": 4.06
-    },
-    {
-     "w": "ahí",
-     "t0": 4.06,
-     "t1": 4.36
-    },
-    {
-     "w": "el",
-     "t0": 4.36,
-     "t1": 4.9
-    },
-    {
-     "w": "che",
-     "t0": 4.9,
-     "t1": 5.16
-    },
-    {
-     "w": "no",
-     "t0": 5.16,
-     "t1": 5.48
-    },
-    {
-     "w": "prendió.",
-     "t0": 5.48,
-     "t1": 5.86
-    }
-   ],
-   "verificacion_voz": {
-    "ok": true,
-    "score": 1.0,
-    "tomas": 1,
-    "oido": "pero ojo en chile tambien hay mapuches y ahi el che no prendio"
-   },
-   "audio": "media/S055/voz/s04.wav",
-   "pausa": 0.22,
-   "dur": 6.54
+   "id": "s04b",
+   "narracion": "y ahí el *che* no prendió.",
+   "fuente": "El Observador / BBC Mundo, 2018"
   },
   {
    "tipo": "texto",

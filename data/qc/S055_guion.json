@@ -1,11 +1,11 @@
 {
  "id": "S055",
- "fecha": "2026-12-25T08:06:20-03:00",
+ "fecha": "2026-12-25T08:27:56-03:00",
  "ok": true,
  "fallas": [],
  "avisos": [],
  "medidas": {
-  "escenas_con_voz": 11,
+  "escenas_con_voz": 13,
   "frases": 24,
   "herramientas": [
    "segunda_persona",
@@ -50,7 +50,7 @@
    "gancho_candidatos": 4,
    "gancho_puntaje": 19,
    "gancho_palabras_1a_frase": 5,
-   "dato_mas_fuerte_pos": 0.73,
+   "dato_mas_fuerte_pos": 0.77,
    "loop_palabras_compartidas": [
     "todo"
    ]
