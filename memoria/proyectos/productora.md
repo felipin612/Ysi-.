@@ -33,6 +33,12 @@ M0163 · regla · productora · Gerente General manda mejoras directo a Producci
 M0165 · regla · productora · Felipe no toma decisiones; decide el Gerente General
    Felipe delegó todas las decisiones. Solo recibe el informe diario por correo, con la sección Gerencia. No pedirle elecciones; siguen las reglas que nunca se rompen.
    fuente: chat 22/12 · registrada 2026-12-22T02:16
+M0194 · regla · productora · Una skill independiente por cada estilo de video
+   skills/<estilo>/SKILL.md con 8 secciones (identidad, guion, hooks, edición, producción, optimización, retención, referencias). Leer la del estilo antes del guion; estilo nuevo = skill nueva (skills/_generar.py).
+   fuente: correo 25/12 02:08 UTC · registrada 2026-12-25T08:06
+M0196 · regla · productora · Usar las mejores herramientas de código en TODOS los estilos
+   Usar los programas que den mejor resultado; VS Code de escritorio no corre en la nube: editor+shell y Actions (Node, Python, Three.js, Remotion, Blender bpy, ffmpeg, Chrome sin pantalla).
+   fuente: correo 25/12 07:47 UTC · registrada 2026-12-25T08:06
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días

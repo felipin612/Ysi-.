@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-24T23:02
-182 entradas vigentes de 192 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-25T08:06
+187 entradas vigentes de 197 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -13,6 +13,7 @@
 ## diseno
 - M0094 [regla] Estilo cine (estudio de @proyecto_atom cuadro por cuadro) (2026-12-14)
 - M0173 [regla] Motor 2D: personaje a color, dibujitos, fondo limpio (2026-12-22)
+- M0193 [regla] Estilo Roblox 'In This Town' como formato adicional (2026-12-25)
 - M0070 [preferencia] Estilo de referencia @proyecto_atom (adaptado, sin copiar) (2026-12-13)
 - M0095 [preferencia] Método: estudiar videos de referencia sin guardarlos (2026-12-14)
 
@@ -60,6 +61,8 @@
 - M0114 [regla] Estándar de calidad profesional (r015) (2026-12-16)
 - M0163 [regla] Gerente General manda mejoras directo a Producción (2026-12-22)
 - M0165 [regla] Felipe no toma decisiones; decide el Gerente General (2026-12-22)
+- M0194 [regla] Una skill independiente por cada estilo de video (2026-12-25)
+- M0196 [regla] Usar las mejores herramientas de código en TODOS los estilos (2026-12-25)
 - M0120 [correccion] Récord de calor de Buenos Aires: 43,3 °C (1957) (2026-12-17)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 
@@ -79,6 +82,7 @@
 - M0189 [regla] Respetar el ritmo de cada voz de ElevenLabs (2026-12-24)
 - M0191 [regla] Ritmo de voz respetado en todas las voces y videos (2026-12-24)
 - M0192 [regla] Voz del largo: Luca (2026-12-24)
+- M0195 [regla] Voz distinta para el estilo Roblox (2026-12-25)
 - M0089 [preferencia] Método: bajar audios del conector vía Actions (2026-12-14)
 
 ## youtube

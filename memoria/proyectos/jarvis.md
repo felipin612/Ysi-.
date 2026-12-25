@@ -33,6 +33,13 @@ M0147 · error · jarvis · Marcas de conflicto de git en memoria/registro.jsonl
    solución: Se quitaron las marcas, se conservaron ambas entradas y la del informe pasó a M0146
    la próxima: Antes de commitear registro.jsonl, correr memoria.py contexto (o grep '^<<<<<<<'); en conflictos de .jsonl quedarse con las dos líneas y renumerar la nueva
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
+M0197 · error · jarvis · Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestor
+   qué: Bajar el video de referencia (15,7 MB) del correo de Felipe
+   falló: Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestorage.com bloqueado por la red de la sesión
+   causa: Límite de tamaño + lista de dominios permitidos de la nube
+   solución: Pedir que el archivo llegue al repo o a un host permitido; no se esquiva el bloqueo
+   la próxima: Los videos grandes de Felipe no se pueden analizar desde el ciclo de correo; avisarle al responder
+   fuente: correo 25/12 02:09 UTC · registrada 2026-12-25T08:06
 
 ## metodo
 M0072 · metodo · jarvis · Gmail: si pide re-login, reintentar por nombre de herramienta

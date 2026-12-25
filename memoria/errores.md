@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0197 · error · jarvis · Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestor
+   qué: Bajar el video de referencia (15,7 MB) del correo de Felipe
+   falló: Gmail MCP limita adjuntos a 12 MB; la URL de Composio apunta a r2.cloudflarestorage.com bloqueado por la red de la sesión
+   causa: Límite de tamaño + lista de dominios permitidos de la nube
+   solución: Pedir que el archivo llegue al repo o a un host permitido; no se esquiva el bloqueo
+   la próxima: Los videos grandes de Felipe no se pueden analizar desde el ciclo de correo; avisarle al responder
+   fuente: correo 25/12 02:09 UTC · registrada 2026-12-25T08:06
+
 M0183 · correccion · estadisticas · Windsor YouTube: 22 y 23/12 llegan con retraso; seguidores diarios de IG y TikTok no entregados
    Mostrar 'sin datos' para esos días; TikTok: el total de seguidores de la cuenta (3) manda sobre los atribuidos a videos (2)
    fuente: ciclo informe 23/12 19:30 ART · registrada 2026-12-23T19:30

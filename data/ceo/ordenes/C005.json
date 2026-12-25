@@ -1,0 +1,22 @@
+{
+  "id": "C005",
+  "fecha": "2026-12-25",
+  "estado": "pendiente",
+  "prioridad": 1,
+  "urgente": false,
+  "titulo": "Estilo Roblox 'In This Town': módulo de motor 2D, voz confirmada y primera pieza de prueba",
+  "decision": "Felipe pidió (correo 25/12) sumar este estilo como formato adicional y producirlo si tiene potencial. No reemplaza nada de la estrategia actual. Se implementa por etapas, sin descuidar los 2 Shorts diarios ni C004.",
+  "que_hacer": [
+    "Leer skills/roblox-in-this-town/SKILL.md y research/r021_estilo_roblox.md.",
+    "Agregar a motor2d el módulo web/estilos/roblox.js: personaje de cajas (3 tonos planos por cara), casas y árboles de caja, cámara ortográfica fija, subtítulos palabra por palabra, efecto 'huss'. Misma interfaz que render.mjs; storyboard con estilo_visual 'roblox' y motor 'motor2d'. Probar con un storyboard de prueba antes de producir.",
+    "Confirmar la voz: generar UNA frase con narrador_roblox (Santiago 15bJsujCI3tcDWeoZsQP) y, si no queda plana y natural, probar Rada (HJmys3t5KLr6DUWl0kSe); fijar el ganador en pipeline/voice.json. Una generación por frase, respetando account_get_usage y la reserva de Shorts.",
+    "Elegir 1 regla del banco inicial (r021) o una propia, escribir guion con GATE de guion, producir 1 pieza de 15-30 s con GATE PASS y revisar hoja_control. Publicar solo con GATE PASS y audio aceptado.",
+    "Si el video de referencia de Felipe (correo 25/12 02:09 UTC) llega al repo, medirlo con estudio_estilo.yml y ajustar la skill."
+  ],
+  "evidencia": "DATO: el formato 'In This Town' (origen 13/11/2026, TikTok) es una tendencia con la fórmula regla → escalada → excepción → remate (fuentes de terceros en r021). HIPOTESIS: puede traer vistas nuevas; no hay datos propios todavía.",
+  "metrica": "Retención y vistas de las piezas Roblox contra los Shorts normales (≥ 5 piezas por grupo)",
+  "linea_base": "Shorts de datos curiosos actuales (data/stats)",
+  "criterio": "Funciona si, con ≥ 5 piezas, supera la mediana de vistas o retención de los Shorts normales. Para revertir: dejar de producir el estilo; no se toca nada de lo demás.",
+  "avance": [],
+  "resultado": null
+}

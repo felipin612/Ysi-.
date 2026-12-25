@@ -9,6 +9,9 @@ M0094 · regla · diseno · Estilo cine (estudio de @proyecto_atom cuadro por cu
 M0173 · regla · diseno · Motor 2D: personaje a color, dibujitos, fondo limpio
    Personaje a color (remera, piel, pantalón); fondo limpio con escenario solo de vez en cuando; 1 dibujito por escena; dibujos animados propios cuando la narración menciona algo que se mueve (diafragma, corazón).
    fuente: correo 22/12 14:01 · registrada 2026-12-22T14:36
+M0193 · regla · diseno · Estilo Roblox 'In This Town' como formato adicional
+   Sumar videos estética Roblox (In This Town/Huss Huss Huss) sin reemplazar la estrategia; Jarvis investiga e idea solo y puede producirlos y probarlos. Sin assets/avatares de Roblox ni contenido/música de otros creadores. Skill: skills/roblox-in-this-town; orden C005; r021.
+   fuente: correo 25/12 02:08 UTC · registrada 2026-12-25T08:06
 
 ## preferencia
 M0070 · preferencia · diseno · Estilo de referencia @proyecto_atom (adaptado, sin copiar)

@@ -30,6 +30,9 @@ M0191 · regla · voces · Ritmo de voz respetado en todas las voces y videos
 M0192 · regla · voces · Voz del largo: Luca
    Felipe no recuerda la voz nueva y delegó (utiliza la que mejor quede); L009 usa Luca - Surprising Facts (tPj27q4aRdkqwcZ2tKGY), no Nestor ni Jacob.
    fuente: correo 25/12 01:41 · registrada 2026-12-24T23:02
+M0195 · regla · voces · Voz distinta para el estilo Roblox
+   Perfil narrador_roblox = Santiago 15bJsujCI3tcDWeoZsQP (alt. Rada HJmys3t5KLr6DUWl0kSe), elegido por ficha sin escuchar; confirmar con 1 frase antes de la primera pieza.
+   fuente: correo 25/12 06:51 UTC · registrada 2026-12-25T08:06
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
