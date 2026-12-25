@@ -33,5 +33,9 @@ jobs:
           done
           echo "fallas: $fallas"
           git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"
-          git add media/*/voz_el && git commit -qm "Voces del conector de ElevenLabs ($(date -u +%FT%TZ))" && git pull -q --rebase -X theirs && git push -q
+          git add media/*/voz_el && git commit -qm "Voces del conector de ElevenLabs ($(date -u +%FT%TZ))" 
+          # 25/12: otro ciclo subió algo entre el pull y el push y se perdieron las voces bajadas; ahora reintenta.
+          subido=0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && subido=1 && break; sleep $((i*3)); done
+          [ $subido = 1 ]
           [ $fallas = 0 ]

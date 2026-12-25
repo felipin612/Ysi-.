@@ -284,6 +284,14 @@ def main(job_path):
             res_by_idx[idx] = c["res"]
     if res_by_idx:
         print(f"[tts] reanudación: {len(res_by_idx)}/{len(job['items'])} frases ya hechas en una ejecución anterior", flush=True)
+    # 25/12: si el manifiesto del conector promete una toma y el mp3 no llegó, se frena (antes seguía con Chatterbox en silencio).
+    try:
+        man = json.loads((out.parent / "voz_el" / "_manifest.json").read_text()).get("frases", {})
+    except Exception:
+        man = {}
+    faltan = [it["name"] for it in job["items"] if (man.get(it["name"]) or {}).get("text") == it["text"] and not (out.parent / "voz_el" / f"{it['name']}.mp3").exists()]
+    if faltan:
+        sys.exit(f"faltan mp3 del conector de ElevenLabs: {faltan}. Volver a correr voz_conector.yml y repetir el pedido.")
     lang = VOICE.get("idioma", "es")
     model = None
     if len(res_by_idx) < len(job["items"]):   # solo se carga el verificador si queda algo por generar
