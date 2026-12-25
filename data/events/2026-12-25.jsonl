@@ -4,3 +4,4 @@
 {"t": "2026-12-25T08:23:56-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P048 listo: S053, S052", "solucion": ""}
 {"t": "2026-12-25T08:27:02-03:00", "nivel": "error", "origen": "produccion", "mensaje": "Pedido P047 falló (intento 2): RuntimeError: Ritmo S055: primera escena 4.36s (máx 5.5), escenas demasiado largas ['s02', 's04']. El Guionista debe acortar o dividir esas narraciones.", "solucion": "Requiere revisión del Responsable de automatizaciones"}
 {"t": "2026-12-25T09:47:37-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P049 listo: L009", "solucion": ""}
+{"t": "2026-12-25T10:57:30-03:00", "nivel": "error", "origen": "produccion", "mensaje": "P047 agotó sus 2 intentos: el segundo corrió con S055 sin corregir (carrera entre el arreglo y otra ejecución) y el arreglo no llegó a probarse", "solucion": "S056 sigue en P050 y S055 corregida en P051"}

@@ -1,0 +1,11 @@
+{
+ "id": "P051",
+ "piezas": [
+  "S055"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-25T10:58:00-03:00",
+ "creado_por": "director",
+ "nota": "S055 (IG/TikTok 27/12 12:30, Remotion) corregida: s02 y s04 divididas para no pasar de 6 s. Los 2 intentos de P047 corrieron con la versión sin corregir (el segundo se disparó solo desde un commit anterior al arreglo): es la primera vez que se produce esta versión. Si falla, no se vuelve a subir: se cubre el horario con otra pieza."
+}
