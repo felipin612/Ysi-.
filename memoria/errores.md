@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0206 · correccion · diseno · Brazos del personaje mal formados: corregidos
+   Arreglados en motor2d/web/personaje.js: hombros a los costados, codo leve, brazos más gruesos. Rige para toda producción nueva.
+   fuente: correo 26/12 00:19 ART · registrada 2026-12-26T08:03
+
 M0205 · correccion · estadisticas · Largos de YouTube fuera de la consulta diaria
    dos largos (02 y 04/12) no vinieron en la consulta por video del 25/12; la consulta de hoy trae 6 largos. no reusar cifras de informes anteriores; decirlo como sin datos.
    fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29

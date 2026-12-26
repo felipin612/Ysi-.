@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-26T07:53
-195 entradas vigentes de 205 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-26T08:03
+196 entradas vigentes de 206 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -14,6 +14,7 @@
 - M0094 [regla] Estilo cine (estudio de @proyecto_atom cuadro por cuadro) (2026-12-14)
 - M0173 [regla] Motor 2D: personaje a color, dibujitos, fondo limpio (2026-12-22)
 - M0193 [regla] Estilo Roblox 'In This Town' como formato adicional (2026-12-25)
+- M0206 [correccion] Brazos del personaje mal formados: corregidos (2026-12-26)
 - M0070 [preferencia] Estilo de referencia @proyecto_atom (adaptado, sin copiar) (2026-12-13)
 - M0095 [preferencia] Método: estudiar videos de referencia sin guardarlos (2026-12-14)
 
