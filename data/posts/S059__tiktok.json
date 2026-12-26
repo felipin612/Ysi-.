@@ -4,7 +4,7 @@
  "post_id": "6b2fa7ee73b72b98a416b9ce",
  "programado": "2026-12-29T16:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "retirado",
  "registrado": "2026-12-26T08:41:57-03:00",
  "sha256": "a189aa3e6372e1e05dbb8cce12ef3a7eaf240de2465acb701c2e1aafadd521b3",
  "formato": "9:16",
@@ -13,5 +13,6 @@
  "idea": "I098",
  "titulo": "En este pueblo nadie mira el reloj… excepto yo",
  "duracion": 26.62,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "nota": "Retirada de Buffer el 26/12 por orden de Felipe (rehacer en 3D); no se publicó."
 }

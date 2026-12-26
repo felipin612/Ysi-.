@@ -1,0 +1,24 @@
+{
+  "id": "C006",
+  "fecha": "2026-12-26",
+  "estado": "pendiente",
+  "prioridad": 1,
+  "urgente": true,
+  "titulo": "Roblox 3D con preguntas + 'En este pueblo' (≈1 min), rehacer S059, seguir con el otro estilo nuevo; informe con MP4; portadas con FORGEGUI",
+  "decision": "Órdenes de Felipe (correos 26/12 23:16 y 23:28 UTC). Los dos pedidos de S059 se sacaron de Buffer el 26/12 (programados, nunca publicados).",
+  "que_hacer": [
+    "Roblox: mantener el formato de preguntas combinado con 'En este pueblo…' y similares; narrativa más dinámica; ≈ 60 s; gancho de los primeros 5 s impactante e intrigante. Hecho COMPLETAMENTE en 3D (estética Roblox viral en TikTok): excepción autorizada por Felipe a la regla 'no 3D' del 20/12, solo para este estilo (Blender bpy + Three.js + Node). Investigar referencias actuales (visual, animación, cámara, narración) y anotarlas en research/r022. Rehacer S059 desde cero con estas pautas. Actualizar skills/roblox-in-this-town.",
+    "Sonido 'HUSS': Felipe pidió usar exactamente el audio del video de referencia. No se hace: es audio de otro creador (regla 7). Se mide su forma (duración, espectro, ritmo) y se sintetiza uno propio equivalente. Ver respuesta a Felipe.",
+    "Roblox es PRUEBA: 3 estilos en comparación (Roblox, el nuevo formato de referencia, y los Shorts de curiosidades) para ver cuál consigue más vistas. No concentrar la producción en Roblox: producir más piezas del OTRO estilo nuevo (el segundo formato de referencia que mandó Felipe; identificar cuál es en skills/ y r021) en paralelo.",
+    "Informes (desde el de hoy y los siguientes): sección 'Videos producidos' con los MP4 finales de todo lo creado en el período, abribles en el celular. Gmail admite adjuntos hasta 25 MB: adjuntar los MP4 que entren y, para el resto, enlace directo de descarga (release p-<ID> del repo). Actualizar pipeline/INFORME.md.",
+    "Portadas y miniaturas (16:9 y 9:16) de los 3 estilos: usar FORGEGUI (10.000 créditos de Felipe). Si se agotan, ElevenLabs (créditos de su suscripción) o ChatGPT hasta su límite de imágenes. Todas pensadas para el mayor CTR: investigar a fondo (composición, contraste, color, luz, expresión, jerarquía, tipografía, texto, curiosidad), referencias de YouTube/TikTok/IG, cada portada con identidad propia. Seguir miniatura_check y la regla de variedad. FORGEGUI no figura entre las herramientas conectadas de esta tarea: el ciclo de Producción debe comprobar si tiene conector; si no, usar el respaldo y avisar en el informe."
+  ],
+  "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
+  "avance": [
+    {
+      "fecha": "2026-12-26",
+      "que": "Orden recibida. S059 (IG y TikTok, programada 29/12) retirada de Buffer.",
+      "falta": "Todo lo demás."
+    }
+  ]
+}
