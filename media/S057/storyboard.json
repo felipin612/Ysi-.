@@ -453,90 +453,13 @@
    "stickers": [
     {
      "n": "bombon",
-     "en": "quinto",
-     "a": 31
+     "en": "quinto"
     }
    ],
    "fuente": "APS, 2012 (O'Brien y Ellsworth)",
-   "narracion": "Sin aviso, el quinto fue el favorito del *veintidós* por ciento.",
+   "narracion": "Sin aviso, al quinto lo eligió apenas el *veintidós* por ciento.",
    "id": "s06",
-   "palabras": [
-    {
-     "w": "Sin",
-     "t0": 0,
-     "t1": 0.18
-    },
-    {
-     "w": "aviso,",
-     "t0": 0.18,
-     "t1": 0.6
-    },
-    {
-     "w": "el",
-     "t0": 0.9,
-     "t1": 1.02
-    },
-    {
-     "w": "quinto",
-     "t0": 1.02,
-     "t1": 1.32
-    },
-    {
-     "w": "fue",
-     "t0": 1.32,
-     "t1": 1.5
-    },
-    {
-     "w": "el",
-     "t0": 1.5,
-     "t1": 1.98
-    },
-    {
-     "w": "favorito",
-     "t0": 1.98,
-     "t1": 2.44
-    },
-    {
-     "w": "del",
-     "t0": 2.44,
-     "t1": 2.58
-    },
-    {
-     "w": "veintidós",
-     "t0": 2.58,
-     "t1": 2.807
-    },
-    {
-     "w": "por",
-     "t0": 2.807,
-     "t1": 3.033
-    },
-    {
-     "w": "ciento.",
-     "t0": 3.033,
-     "t1": 3.26
-    }
-   ],
-   "verificacion_voz": {
-    "ok": false,
-    "score": 0.833,
-    "tomas": 1,
-    "oido": "sin aviso el quinto fue la mi reacul favorito del veintidos por ciento"
-   },
-   "audio": "media/S057/voz/s06.wav",
-   "pausa": 0.22,
-   "dur": 4.07,
-   "acentos": [
-    {
-     "f": 62,
-     "tipo": "encuadre"
-    },
-    {
-     "f": 80,
-     "tipo": "golpe",
-     "w": "veintidós"
-    }
-   ]
+   "pausa": 0.22
   },
   {
    "tipo": "barras",

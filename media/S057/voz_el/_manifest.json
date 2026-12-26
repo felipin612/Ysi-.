@@ -25,8 +25,9 @@
    "generation_id": "rKzn3588qhpTs6rhN3Ec"
   },
   "s06": {
-   "text": "Sin aviso, el quinto fue el favorito del veintidós por ciento.",
-   "generation_id": "9TWhZ0fzxU6mYeO2lhk0"
+   "text": "Sin aviso, al quinto lo eligió apenas el veintidós por ciento.",
+   "generation_id": "idwWcvGjblmPAxPJdWCT",
+   "nota": "26/12: segunda toma, con otro texto; la primera traía un balbuceo después de 'fue' (visto con Whisper)."
   },
   "s07": {
    "text": "¿Y con el aviso? ¡Sesenta y cuatro! Casi el triple.",
