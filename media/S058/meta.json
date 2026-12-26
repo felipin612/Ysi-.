@@ -121,5 +121,13 @@
   "motivo": "todos corrieron alguna vez por la arena caliente",
   "a_quien": "el grupo con el que vas a la playa"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: cara con susto, ojotas y \"Pies al horno\".",
+  "voz": "Sí: 11 tomas de Marcos completas; Whisper dudó solo en s08 (\"asarten\" por \"sartén\"). Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: pie que salta, corte de arena, barras 47 contra 27, desierto con 62 °C, palita.",
+  "recursos": "Sí: 3 dibujos animados y 2 escenarios nuevos.",
+  "ritmo": "Sí: 11 escenas en 40,4 s.",
+  "profesional": "Sí: 21 cuadros revisados, brazos corregidos, sin textos cortados. En s08 el contador pasa por 47 antes de llegar a 62.",
+  "ganas_de_compartir": "Sí: todos corrieron alguna vez por la arena."
+ }
 }

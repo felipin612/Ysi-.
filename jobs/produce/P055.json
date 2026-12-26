@@ -1,0 +1,11 @@
+{
+ "id": "P055",
+ "piezas": [
+  "S057"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-26T08:28:00-03:00",
+ "creado_por": "director",
+ "nota": "S057 v2 (IG 12:30 y TikTok 13:00 del 28/12): la v1 (P052) tenía GATE PASS, pero la toma de s06 traía un balbuceo. Solo cambia esa frase."
+}
