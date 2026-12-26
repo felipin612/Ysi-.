@@ -1,0 +1,132 @@
+{
+ "pieza": "S059",
+ "variante_elegida": "doble_pasada",
+ "dnsmos_antes": {
+  "SIG": 3.351,
+  "BAK": 3.66,
+  "OVRL": 2.935,
+  "tramos": 3
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.462,
+   "BAK": 3.999,
+   "OVRL": 3.173,
+   "tramos": 3,
+   "soplido_reduccion_db": 4.8
+  },
+  "limite_30dB": {
+   "SIG": 3.461,
+   "BAK": 3.999,
+   "OVRL": 3.172,
+   "tramos": 3,
+   "soplido_reduccion_db": 4.6
+  },
+  "doble_pasada": {
+   "SIG": 3.488,
+   "BAK": 4.028,
+   "OVRL": 3.206,
+   "tramos": 3,
+   "soplido_reduccion_db": 5.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.437,
+   "BAK": 3.98,
+   "OVRL": 3.14,
+   "tramos": 3,
+   "soplido_reduccion_db": 7.0
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.461,
+   "BAK": 4.017,
+   "OVRL": 3.177,
+   "tramos": 3,
+   "soplido_reduccion_db": 7.3
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.458,
+   "BAK": 4.017,
+   "OVRL": 3.175,
+   "tramos": 3,
+   "soplido_reduccion_db": 7.7
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.488,
+  "BAK": 4.029,
+  "OVRL": 3.206,
+  "tramos": 3
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.1,
+  "despues": -9.6,
+  "reduccion_db": 5.5,
+  "cuadros": 118
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 40.48,
+   "300-1000Hz": 41.18,
+   "1000-3000Hz": 32.53,
+   "3000-6000Hz": 26.93,
+   "6000-10000Hz": 25.72,
+   "10000-16000Hz": 9.41
+  },
+  "despues": {
+   "80-300Hz": 40.02,
+   "300-1000Hz": 40.67,
+   "1000-3000Hz": 32.03,
+   "3000-6000Hz": 26.47,
+   "6000-10000Hz": 25.48,
+   "10000-16000Hz": 8.49
+  },
+  "cambio_db": {
+   "80-300Hz": -0.46,
+   "300-1000Hz": -0.51,
+   "1000-3000Hz": -0.5,
+   "3000-6000Hz": -0.46,
+   "6000-10000Hz": -0.24,
+   "10000-16000Hz": -0.92
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.2,
+  "correlacion_con_espectro_de_voz": 0.913
+ },
+ "whisper": {
+  "palabras_antes": 58,
+  "palabras_despues": 58,
+  "diferencia": 0.0,
+  "antes": "En este pueblo nadie mira el reloj. El panadero abre cuando se despierta el gato. La escuela termina cuando bostezas a la directora. ¿Quieres saberla ahora? Preguntale a la gallina. Miente. Nadie mira el reloj, excepto yo. Anoche lo miré a las 12. ¿Y sabes qué hizo? Me miró él. ¿Y vos? ¿Cuántas veces miraste el reloj hoy?",
+  "despues": "En este pueblo nadie mira el reloj. El panadero abre cuando se despierta el gato. La escuela termina cuando bostezas a la directora. ¿Quieres saberla ahora? Preguntale a la gallina. Miente. Nadie mira el reloj, excepto yo. Anoche lo miré a las 12. ¿Y sabes qué hizo? Me miró él. ¿Y vos? ¿Cuántas veces miraste el reloj hoy?"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.3,
+  "final_lufs": -15.1,
+  "final_tp": -2.4
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 26.709,
+  "duracion_despues": 26.709,
+  "cuadros_antes": 801,
+  "cuadros_despues": 801,
+  "aac_kbps_antes": 95,
+  "aac_kbps_despues": 147,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

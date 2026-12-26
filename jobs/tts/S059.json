@@ -52,5 +52,430 @@
    "exaggeration": 0.4
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S059/voz/s01.wav",
+   "dur": 2.36,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en este pueblo nadie mira el reloj"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "este",
+     "t0": 0.16,
+     "t1": 0.34
+    },
+    {
+     "w": "pueblo",
+     "t0": 0.34,
+     "t1": 0.68
+    },
+    {
+     "w": "nadie",
+     "t0": 0.68,
+     "t1": 1.18
+    },
+    {
+     "w": "mira",
+     "t0": 1.18,
+     "t1": 1.52
+    },
+    {
+     "w": "el",
+     "t0": 1.52,
+     "t1": 1.64
+    },
+    {
+     "w": "reloj.",
+     "t0": 1.64,
+     "t1": 2.12
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S059/voz/s02.wav",
+   "dur": 2.46,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el panadero abre cuando se despierta el gato"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "panadero",
+     "t0": 0.16,
+     "t1": 0.6
+    },
+    {
+     "w": "abre",
+     "t0": 0.6,
+     "t1": 0.82
+    },
+    {
+     "w": "cuando",
+     "t0": 0.82,
+     "t1": 1.04
+    },
+    {
+     "w": "se",
+     "t0": 1.04,
+     "t1": 1.24
+    },
+    {
+     "w": "despierta",
+     "t0": 1.24,
+     "t1": 1.72
+    },
+    {
+     "w": "el",
+     "t0": 1.72,
+     "t1": 1.82
+    },
+    {
+     "w": "gato.",
+     "t0": 1.82,
+     "t1": 2.12
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S059/voz/s03.wav",
+   "dur": 2.62,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 1,
+    "oido": "la escuela termina cuando bostezas a la directora"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "escuela",
+     "t0": 0.14,
+     "t1": 0.38
+    },
+    {
+     "w": "termina",
+     "t0": 0.38,
+     "t1": 0.92
+    },
+    {
+     "w": "cuando",
+     "t0": 0.92,
+     "t1": 1.08
+    },
+    {
+     "w": "bosteza",
+     "t0": 1.08,
+     "t1": 1.82
+    },
+    {
+     "w": "la",
+     "t0": 1.82,
+     "t1": 1.86
+    },
+    {
+     "w": "directora.",
+     "t0": 1.86,
+     "t1": 2.38
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S059/voz/s04.wav",
+   "dur": 4.15,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.706,
+    "tomas": 1,
+    "oido": "queres saberla ahora preguntale a la gallina miente"
+   },
+   "palabras": [
+    {
+     "w": "¿Querés",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "saber",
+     "t0": 0.34,
+     "t1": 0.78
+    },
+    {
+     "w": "la",
+     "t0": 0.78,
+     "t1": 1.22
+    },
+    {
+     "w": "hora?",
+     "t0": 1.22,
+     "t1": 1.66
+    },
+    {
+     "w": "Preguntale",
+     "t0": 1.66,
+     "t1": 2.18
+    },
+    {
+     "w": "a",
+     "t0": 2.18,
+     "t1": 2.26
+    },
+    {
+     "w": "la",
+     "t0": 2.26,
+     "t1": 2.36
+    },
+    {
+     "w": "gallina.",
+     "t0": 2.36,
+     "t1": 2.84
+    },
+    {
+     "w": "Miente.",
+     "t0": 3.38,
+     "t1": 3.82
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S059/voz/s05.wav",
+   "dur": 2.32,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadie mira el reloj excepto yo"
+   },
+   "palabras": [
+    {
+     "w": "Nadie",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "mira",
+     "t0": 0.3,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.5,
+     "t1": 0.58
+    },
+    {
+     "w": "reloj…",
+     "t0": 0.58,
+     "t1": 1.32
+    },
+    {
+     "w": "excepto",
+     "t0": 1.36,
+     "t1": 1.78
+    },
+    {
+     "w": "yo.",
+     "t0": 1.78,
+     "t1": 1.9
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S059/voz/s06.wav",
+   "dur": 3.16,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.842,
+    "tomas": 1,
+    "oido": "anoche lo mirean las doce y sabes que hizo"
+   },
+   "palabras": [
+    {
+     "w": "Anoche",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "lo",
+     "t0": 0.4,
+     "t1": 0.54
+    },
+    {
+     "w": "miré",
+     "t0": 0.54,
+     "t1": 0.68
+    },
+    {
+     "w": "a",
+     "t0": 0.68,
+     "t1": 0.82
+    },
+    {
+     "w": "las",
+     "t0": 0.82,
+     "t1": 0.94
+    },
+    {
+     "w": "doce.",
+     "t0": 0.94,
+     "t1": 1.18
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.76,
+     "t1": 2.1
+    },
+    {
+     "w": "sabés",
+     "t0": 2.1,
+     "t1": 2.28
+    },
+    {
+     "w": "qué",
+     "t0": 2.28,
+     "t1": 2.48
+    },
+    {
+     "w": "hizo?",
+     "t0": 2.48,
+     "t1": 2.7
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S059/voz/s07.wav",
+   "dur": 0.87,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "me miro el"
+   },
+   "palabras": [
+    {
+     "w": "Me",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "miró",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "él.",
+     "t0": 0.4,
+     "t1": 0.58
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S059/voz/s08.wav",
+   "dur": 3.16,
+   "voz": "narrador_roblox",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y vos cuantas veces miraste el reloj hoy"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "vos…",
+     "t0": 0.14,
+     "t1": 0.34
+    },
+    {
+     "w": "¿cuántas",
+     "t0": 1.14,
+     "t1": 1.46
+    },
+    {
+     "w": "veces",
+     "t0": 1.46,
+     "t1": 1.64
+    },
+    {
+     "w": "miraste",
+     "t0": 1.64,
+     "t1": 2.1
+    },
+    {
+     "w": "el",
+     "t0": 2.1,
+     "t1": 2.22
+    },
+    {
+     "w": "reloj",
+     "t0": 2.22,
+     "t1": 2.62
+    },
+    {
+     "w": "hoy?",
+     "t0": 2.62,
+     "t1": 2.72
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s03",
+  "s04",
+  "s06",
+  "s08"
+ ],
+ "finished": "2026-12-26T11:23:03+0000",
+ "seconds": 15
 }

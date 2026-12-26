@@ -3,9 +3,25 @@
  "piezas": [
   "S057"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-26T08:28:00-03:00",
  "creado_por": "director",
- "nota": "S057 v2 (IG 12:30 y TikTok 13:00 del 28/12): la v1 (P052) tenía GATE PASS, pero la toma de s06 traía un balbuceo. Solo cambia esa frase."
+ "nota": "S057 v2 (IG 12:30 y TikTok 13:00 del 28/12): la v1 (P052) tenía GATE PASS, pero la toma de s06 traía un balbuceo. Solo cambia esa frase.",
+ "inicio": "2026-12-26T08:26:33-03:00",
+ "resultados": {
+  "S057": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_mini_movil.jpg",
+   "duracion": 37.76,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 235
+  }
+ },
+ "fin": "2026-12-26T08:30:28-03:00"
 }

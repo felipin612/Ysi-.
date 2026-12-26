@@ -72,5 +72,79 @@
     "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
    }
   ]
+ },
+ {
+  "id": "S057",
+  "fecha": "2026-12-26T08:29:59-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S057_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S057_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.243,
+   "bordes": 0.073,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "centro",
+   "paleta": "cuerpo",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Un bombón común se vuelve el mejor porque es el último'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en 'Queda *uno*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'trampa' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "centro (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'bombon'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('centro', 'cuerpo', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'centro' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.243 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.073 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
  }
 ]

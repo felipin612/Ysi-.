@@ -30,7 +30,64 @@
    "narracion": "En este pueblo nadie mira el *reloj*.",
    "id": "s01",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "este",
+     "t0": 0.16,
+     "t1": 0.34
+    },
+    {
+     "w": "pueblo",
+     "t0": 0.34,
+     "t1": 0.68
+    },
+    {
+     "w": "nadie",
+     "t0": 0.68,
+     "t1": 1.18
+    },
+    {
+     "w": "mira",
+     "t0": 1.18,
+     "t1": 1.52
+    },
+    {
+     "w": "el",
+     "t0": 1.52,
+     "t1": 1.64
+    },
+    {
+     "w": "reloj.",
+     "t0": 1.64,
+     "t1": 2.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en este pueblo nadie mira el reloj"
+   },
+   "audio": "media/S059/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 52,
+     "tipo": "golpe",
+     "w": "reloj"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -45,7 +102,65 @@
    "narracion": "El panadero abre cuando se *despierta* el gato.",
    "id": "s02",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "panadero",
+     "t0": 0.16,
+     "t1": 0.6
+    },
+    {
+     "w": "abre",
+     "t0": 0.6,
+     "t1": 0.82
+    },
+    {
+     "w": "cuando",
+     "t0": 0.82,
+     "t1": 1.04
+    },
+    {
+     "w": "se",
+     "t0": 1.04,
+     "t1": 1.24
+    },
+    {
+     "w": "despierta",
+     "t0": 1.24,
+     "t1": 1.72
+    },
+    {
+     "w": "el",
+     "t0": 1.72,
+     "t1": 1.82
+    },
+    {
+     "w": "gato.",
+     "t0": 1.82,
+     "t1": 2.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el panadero abre cuando se despierta el gato"
+   },
+   "audio": "media/S059/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 2.78,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "despierta"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -60,7 +175,59 @@
    "narracion": "La escuela termina cuando *bosteza* la directora.",
    "id": "s03",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "escuela",
+     "t0": 0.14,
+     "t1": 0.38
+    },
+    {
+     "w": "termina",
+     "t0": 0.38,
+     "t1": 0.92
+    },
+    {
+     "w": "cuando",
+     "t0": 0.92,
+     "t1": 1.08
+    },
+    {
+     "w": "bosteza",
+     "t0": 1.08,
+     "t1": 1.82
+    },
+    {
+     "w": "la",
+     "t0": 1.82,
+     "t1": 1.86
+    },
+    {
+     "w": "directora.",
+     "t0": 1.86,
+     "t1": 2.38
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 1,
+    "oido": "la escuela termina cuando bostezas a la directora"
+   },
+   "audio": "media/S059/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 2.94,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -75,7 +242,74 @@
    "narracion": "¿Querés saber la hora? Preguntale a la *gallina*. Miente.",
    "id": "s04",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "¿Querés",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "saber",
+     "t0": 0.34,
+     "t1": 0.78
+    },
+    {
+     "w": "la",
+     "t0": 0.78,
+     "t1": 1.22
+    },
+    {
+     "w": "hora?",
+     "t0": 1.22,
+     "t1": 1.66
+    },
+    {
+     "w": "Preguntale",
+     "t0": 1.66,
+     "t1": 2.18
+    },
+    {
+     "w": "a",
+     "t0": 2.18,
+     "t1": 2.26
+    },
+    {
+     "w": "la",
+     "t0": 2.26,
+     "t1": 2.36
+    },
+    {
+     "w": "gallina.",
+     "t0": 2.36,
+     "t1": 2.84
+    },
+    {
+     "w": "Miente.",
+     "t0": 3.38,
+     "t1": 3.82
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.706,
+    "tomas": 1,
+    "oido": "queres saberla ahora preguntale a la gallina miente"
+   },
+   "audio": "media/S059/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.47,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 74,
+     "tipo": "golpe",
+     "w": "gallina"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -91,7 +325,54 @@
    "narracion": "Nadie mira el reloj… excepto *yo*.",
    "id": "s05",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Nadie",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "mira",
+     "t0": 0.3,
+     "t1": 0.5
+    },
+    {
+     "w": "el",
+     "t0": 0.5,
+     "t1": 0.58
+    },
+    {
+     "w": "reloj…",
+     "t0": 0.58,
+     "t1": 1.32
+    },
+    {
+     "w": "excepto",
+     "t0": 1.36,
+     "t1": 1.78
+    },
+    {
+     "w": "yo.",
+     "t0": 1.78,
+     "t1": 1.9
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadie mira el reloj excepto yo"
+   },
+   "audio": "media/S059/voz/s05.wav",
+   "dur": 3.77,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "yo"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -103,7 +384,74 @@
    "narracion": "Anoche lo miré a las doce. ¿Y sabés qué hizo?",
    "id": "s06",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Anoche",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "lo",
+     "t0": 0.4,
+     "t1": 0.54
+    },
+    {
+     "w": "miré",
+     "t0": 0.54,
+     "t1": 0.68
+    },
+    {
+     "w": "a",
+     "t0": 0.68,
+     "t1": 0.82
+    },
+    {
+     "w": "las",
+     "t0": 0.82,
+     "t1": 0.94
+    },
+    {
+     "w": "doce.",
+     "t0": 0.94,
+     "t1": 1.18
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.76,
+     "t1": 2.1
+    },
+    {
+     "w": "sabés",
+     "t0": 2.1,
+     "t1": 2.28
+    },
+    {
+     "w": "qué",
+     "t0": 2.28,
+     "t1": 2.48
+    },
+    {
+     "w": "hizo?",
+     "t0": 2.48,
+     "t1": 2.7
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.842,
+    "tomas": 1,
+    "oido": "anoche lo mirean las doce y sabes que hizo"
+   },
+   "audio": "media/S059/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.48,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -123,7 +471,33 @@
    "narracion": "Me miró *él*.",
    "id": "s07",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Me",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "miró",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "él.",
+     "t0": 0.4,
+     "t1": 0.58
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "me miro el"
+   },
+   "audio": "media/S059/voz/s07.wav",
+   "dur": 1.97,
+   "acentos": []
   },
   {
    "tipo": "cierre",
@@ -144,7 +518,70 @@
    "narracion": "Y vos… ¿cuántas veces miraste el *reloj* hoy?",
    "id": "s08",
    "voz": "narrador_roblox",
-   "stickers": []
+   "stickers": [],
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "vos…",
+     "t0": 0.14,
+     "t1": 0.34
+    },
+    {
+     "w": "¿cuántas",
+     "t0": 1.14,
+     "t1": 1.46
+    },
+    {
+     "w": "veces",
+     "t0": 1.46,
+     "t1": 1.64
+    },
+    {
+     "w": "miraste",
+     "t0": 1.64,
+     "t1": 2.1
+    },
+    {
+     "w": "el",
+     "t0": 2.1,
+     "t1": 2.22
+    },
+    {
+     "w": "reloj",
+     "t0": 2.22,
+     "t1": 2.62
+    },
+    {
+     "w": "hoy?",
+     "t0": 2.62,
+     "t1": 2.72
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y vos cuantas veces miraste el reloj hoy"
+   },
+   "audio": "media/S059/voz/s08.wav",
+   "dur": 4.21,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "veces"
+    },
+    {
+     "f": 82,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 26.62,
+ "musica": "musica/pad_ambar.wav"
 }

@@ -453,13 +453,86 @@
    "stickers": [
     {
      "n": "bombon",
-     "en": "quinto"
+     "en": "quinto",
+     "a": 22
     }
    ],
    "fuente": "APS, 2012 (O'Brien y Ellsworth)",
    "narracion": "Sin aviso, al quinto lo eligió apenas el *veintidós* por ciento.",
    "id": "s06",
-   "pausa": 0.22
+   "pausa": 0.22,
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "aviso,",
+     "t0": 0.18,
+     "t1": 0.56
+    },
+    {
+     "w": "al",
+     "t0": 0.64,
+     "t1": 0.72
+    },
+    {
+     "w": "quinto",
+     "t0": 0.72,
+     "t1": 1.02
+    },
+    {
+     "w": "lo",
+     "t0": 1.02,
+     "t1": 1.2
+    },
+    {
+     "w": "eligió",
+     "t0": 1.2,
+     "t1": 1.56
+    },
+    {
+     "w": "apenas",
+     "t0": 1.56,
+     "t1": 1.74
+    },
+    {
+     "w": "el",
+     "t0": 1.74,
+     "t1": 1.98
+    },
+    {
+     "w": "veintidós",
+     "t0": 1.98,
+     "t1": 2.193
+    },
+    {
+     "w": "por",
+     "t0": 2.193,
+     "t1": 2.407
+    },
+    {
+     "w": "ciento.",
+     "t0": 2.407,
+     "t1": 2.62
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sin aviso al quinto lo eligio apenas el veintidos por ciento"
+   },
+   "audio": "media/S057/voz/s06.wav",
+   "dur": 3.4,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "veintidós"
+    }
+   ]
   },
   {
    "tipo": "barras",
@@ -926,6 +999,6 @@
    ]
   }
  ],
- "duracion_total": 38.43,
+ "duracion_total": 37.76,
  "musica": "musica/pad_ambar.wav"
 }
