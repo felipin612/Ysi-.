@@ -82,10 +82,11 @@
    "pose": "neutral",
    "iconos": [],
    "huss": [
-    2.6,
-    3.05,
-    3.5
+    2.4,
+    2.8,
+    3.2
    ],
+   "pausa": 1.35,
    "personaje_escala": 2.1,
    "narracion": "Nadie mira el reloj… excepto *yo*.",
    "id": "s05",
@@ -117,6 +118,7 @@
     "en": 0.05,
     "tam": 0.95
    },
+   "pausa": 0.5,
    "escenario": "pueblo_noche",
    "narracion": "Me miró *él*.",
    "id": "s07",
@@ -135,9 +137,10 @@
    },
    "escenario": "pueblo_noche",
    "huss": [
-    3.4,
-    3.85
+    3.3,
+    3.7
    ],
+   "pausa": 0.95,
    "narracion": "Y vos… ¿cuántas veces miraste el *reloj* hoy?",
    "id": "s08",
    "voz": "narrador_roblox",

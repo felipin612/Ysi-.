@@ -1,0 +1,40 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-26",
+ "frases": {
+  "s01": {
+   "text": "En este pueblo nadie mira el reloj.",
+   "generation_id": "bEXa4IPUWva10uvlaXg3"
+  },
+  "s02": {
+   "text": "El panadero abre cuando se despierta el gato.",
+   "generation_id": "N8JwgcsN9lj7OyTaRWZk"
+  },
+  "s03": {
+   "text": "La escuela termina cuando bosteza la directora.",
+   "generation_id": "x0jwKgmnax5feSLo4R7c"
+  },
+  "s04": {
+   "text": "¿Querés saber la hora? Preguntale a la gallina. Miente.",
+   "generation_id": "BOFcZbFlbmgEqIjTw5Wm"
+  },
+  "s05": {
+   "text": "Nadie mira el reloj… excepto yo.",
+   "generation_id": "VQPXAUj982NIjtiY6t7K"
+  },
+  "s06": {
+   "text": "Anoche lo miré a las doce. ¿Y sabés qué hizo?",
+   "generation_id": "tQbpl3ogBHxoscR9g0ly"
+  },
+  "s07": {
+   "text": "Me miró él.",
+   "generation_id": "lY3infpBVka2AohNWorC"
+  },
+  "s08": {
+   "text": "Y vos… ¿cuántas veces miraste el reloj hoy?",
+   "generation_id": "TnNImyP8ngeH6Lh6zmEQ"
+  }
+ }
+}

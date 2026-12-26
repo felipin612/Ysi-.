@@ -2170,6 +2170,30 @@
       "creada_por": "tendencias (t012)",
       "nota": "t012: primera semana de enero. Tema muy repetido: necesita un ángulo propio y un estudio abierto. Ningún dato verificado todavía.",
       "piezas": []
+    },
+    {
+      "id": "I098",
+      "categoria": "C",
+      "titulo_provisional": "En este pueblo nadie mira el reloj… excepto yo",
+      "serie": "pueblo_bloques",
+      "puntajes": {
+        "viral": 7,
+        "interes": 7,
+        "original": 8,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 5,
+        "serie": 8
+      },
+      "puntaje_total": 71.4,
+      "estado": "en_produccion",
+      "formato": "corto",
+      "creada": "2026-12-26",
+      "creada_por": "C005 (regla 1 de r021)",
+      "nota": "Ficción. Primera pieza del estilo pueblo de bloques, adicional a los 2 Shorts diarios.",
+      "piezas": [
+        "S059"
+      ]
     }
   ],
   "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

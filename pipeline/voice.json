@@ -405,7 +405,7 @@
       "estado": "aprobada"
     },
     "narrador_roblox": {
-      "descripcion": "Santiago - Latinamerican Spanish (biblioteca ElevenLabs, 15bJsujCI3tcDWeoZsQP): 'young Spanish/Latin mexican male, clear calm voice, social media'. Elegida por Jarvis el 25/12 (correo de Felipe 06:51 UTC) por la descripción de la ficha: el estilo Roblox 'In This Town' usa narrador plano, calmado, joven e inexpresivo (Clippie/Oakgen). NO se escuchó todavía: antes de la primera pieza generar UNA frase y compararla con la alternativa Rada (HJmys3t5KLr6DUWl0kSe, 'young relaxed male'); si no queda plana y natural, cambiar el voice_id acá. Solo para el estilo roblox-in-this-town; ritmo propio de la voz, sin acelerar ni recortar pausas.",
+      "descripcion": "Santiago - Latinamerican Spanish (biblioteca ElevenLabs, 15bJsujCI3tcDWeoZsQP): 'young Spanish/Latin mexican male, clear calm voice, social media'. Elegida por Jarvis el 25/12 (correo de Felipe 06:51 UTC) por la descripción de la ficha: el estilo Roblox 'In This Town' usa narrador plano, calmado, joven e inexpresivo (Clippie/Oakgen). 26/12: CONFIRMADA por medición, no a oído: la misma frase con las dos voces dio una variación de tono de 2,9 semitonos con Santiago y 6,1 con Rada (HJmys3t5KLr6DUWl0kSe), así que Santiago suena más plana. Se genera con stability 0,70 y style 0. Solo para el estilo roblox-in-this-town; ritmo propio de la voz, sin acelerar ni recortar pausas.",
       "elevenlabs": {
         "voice_id": "15bJsujCI3tcDWeoZsQP",
         "alternativa_voice_id": "HJmys3t5KLr6DUWl0kSe"

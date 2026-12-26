@@ -1,0 +1,56 @@
+{
+ "id": "S059",
+ "formato": "9:16",
+ "out_dir": "media/S059/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En este pueblo nadie mira el reloj.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s02",
+   "text": "El panadero abre cuando se despierta el gato.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s03",
+   "text": "La escuela termina cuando bosteza la directora.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s04",
+   "text": "¿Querés saber la hora? Preguntale a la gallina. Miente.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s05",
+   "text": "Nadie mira el reloj… excepto yo.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s06",
+   "text": "Anoche lo miré a las doce. ¿Y sabés qué hizo?",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s07",
+   "text": "Me miró él.",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s08",
+   "text": "Y vos… ¿cuántas veces miraste el reloj hoy?",
+   "voz": "narrador_roblox",
+   "exaggeration": 0.4
+  }
+ ],
+ "done": false
+}

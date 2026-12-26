@@ -863,12 +863,14 @@
    "fecha": "2026-12-29",
    "hora": "16:00",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S059",
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: primera pieza estilo pueblo de bloques (C005), ADICIONAL. Si no llega bien, se corre de día. No va a YouTube."
+   "nota": "26/12: S059 En este pueblo nadie mira el reloj (C005, ADICIONAL, ficción, voz Santiago). Pedido P054. Al quedar listo: mirar cuadros y programar IG y TikTok 16:00. No va a YouTube.",
+   "pedido": "P054",
+   "idea": "I098"
   },
   {
    "fecha": "2026-12-29",
