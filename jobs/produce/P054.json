@@ -3,12 +3,26 @@
  "piezas": [
   "S059"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-26T08:12:00-03:00",
  "creado_por": "director",
  "nota": "S059, primera pieza del estilo pueblo de bloques (C005), IG y TikTok 29/12 16:00. GUION OK, MINIATURA OK, 8 tomas del conector (Santiago), cuadros mirados antes de subir. | 26/12 08:33: segundo intento; R10 del GATE pide una sección Fuentes en la descripción y la historia es ficción: se agregó diciéndolo.",
- "inicio": "2026-12-26T08:22:41-03:00",
- "resultados": {},
- "error": "RuntimeError: GATE FAIL S059"
+ "inicio": "2026-12-26T08:34:28-03:00",
+ "resultados": {
+  "S059": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S059.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S059_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S059/S059.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S059/S059_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S059/S059_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S059/S059_mini_movil.jpg",
+   "duracion": 26.62,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 176
+  }
+ },
+ "error": "RuntimeError: GATE FAIL S059",
+ "fin": "2026-12-26T08:37:24-03:00"
 }

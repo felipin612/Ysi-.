@@ -3,9 +3,25 @@
  "piezas": [
   "S057"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-26T08:37:00-03:00",
  "creado_por": "director",
- "nota": "S057 v3 (IG 12:30 y TikTok 13:00 del 28/12): en la v2 (P055, GATE PASS) la tarjeta de barras tapaba los subtítulos de s07. Corregido en Scenes.jsx (Barras vertical), mirado en cuadros."
+ "nota": "S057 v3 (IG 12:30 y TikTok 13:00 del 28/12): en la v2 (P055, GATE PASS) la tarjeta de barras tapaba los subtítulos de s07. Corregido en Scenes.jsx (Barras vertical), mirado en cuadros.",
+ "inicio": "2026-12-26T08:37:24-03:00",
+ "resultados": {
+  "S057": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_mini_movil.jpg",
+   "duracion": 37.76,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 163
+  }
+ },
+ "fin": "2026-12-26T08:40:07-03:00"
 }

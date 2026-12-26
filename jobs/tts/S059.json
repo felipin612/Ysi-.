@@ -54,9 +54,7 @@
  ],
  "done": true,
  "motor": "chatterbox-multilingual",
- "motores": [
-  "elevenlabs-conector"
- ],
+ "motores": [],
  "voz": "clon-a-fiel",
  "results": [
   {
@@ -476,6 +474,6 @@
   "s06",
   "s08"
  ],
- "finished": "2026-12-26T11:23:03+0000",
- "seconds": 15
+ "finished": "2026-12-26T11:34:29+0000",
+ "seconds": 0
 }
