@@ -58,4 +58,26 @@ export const ESCENARIOS = {
     for (let i = 0; i < 6; i++) { const x = -W * 0.65 + i * W * 0.26, rr = 90 + r() * 90; cerca.add(pon(elipse(rr * 1.3, rr * 0.55, tono(T.cerca, 0.12), -70), x, piso), pon(elipse(rr * 0.3, rr * 0.1, tono(T.cerca, -0.3), -69.9), x, piso + rr * 0.28)); }
   },
 };
+// Playa de día: mar con olas, orilla mojada, arena y sombrilla (26/12, S058). La arena tapa el suelo del tema.
+ESCENARIOS.playa = ({ lejos, cerca, W, H, piso, AW }) => {
+  lejos.add(pon(rect(AW * 1.2, 330, '#2FA4D9', -85), 0, piso + 130), pon(rect(AW * 1.2, 10, '#1D7FB0', -84.9), 0, piso + 295));
+  for (let f = 0; f < 3; f++) for (let i = -4; i <= 4; i++) lejos.add(pon(trazo([[-46, 0], [-16, 14], [16, 14], [46, 0]], 9, '#BFEBFF', -84.5), i * 230 + (f % 2) * 110, piso + 235 - f * 66));
+  cerca.add(pon(rect(AW * 1.3, 40, '#FFFFFF', -58.5), 0, piso + 22), pon(rect(AW * 1.3, 46, '#D9A45B', -58.4), 0, piso - 4), pon(rect(AW * 1.3, H, '#F6CF87', -58.3), 0, piso - 20 - H / 2));
+  for (let i = 0; i < 26; i++) cerca.add(pon(elipse(13, 5, '#DDAA5C', -58.2), -AW * 0.5 + (i * 223) % AW, piso - 60 - (i * 131) % 420));
+  const som = new THREE.Group(), x = 0, y = 560; // sombrilla chica y lejana: no compite con el dibujo de la escena
+  som.add(pon(rect(26, 600, TINTA, -57.9), x, y - 290), pon(rect(12, 600, '#FFFFFF', -57.8), x, y - 290));
+  const gajo = (a0, a1, col) => poligono([[0, 0], ...Array.from({ length: 9 }, (_, k) => { const a = a0 + (a1 - a0) * k / 8; return [Math.cos(a) * 210, Math.sin(a) * 170]; })], col, -57.6);
+  som.add(pon(poligono([[-224, -10], ...Array.from({ length: 25 }, (_, k) => { const a = Math.PI * (1 - k / 24); return [Math.cos(a) * 224, Math.sin(a) * 184]; }), [224, -10]], TINTA, -57.7), x, y));
+  for (let k = 0; k < 6; k++) som.add(pon(gajo(Math.PI * k / 6, Math.PI * (k + 1) / 6, k % 2 ? '#FFFFFF' : '#E5484D'), x, y));
+  som.scale.set(0.42, 0.42, 1); som.position.set(0, piso - 16, 0); cerca.add(som);
+};
+// Desierto de día: dunas, cactus y arena (26/12, S058).
+ESCENARIOS.desierto = ({ lejos, cerca, W, H, piso, AW }) => {
+  const duna = (cx, w, h, col, z) => poligono([[cx - w, piso - 30], ...Array.from({ length: 21 }, (_, k) => { const u = k / 20; return [cx - w + 2 * w * u, piso - 10 + h * Math.sin(Math.PI * u) ** 1.6]; }), [cx + w, piso - 30]], col, z);
+  lejos.add(duna(-W * 0.4, 620, 330, '#E8A355', -85), duna(W * 0.45, 700, 260, '#EDB064', -84.8)); cerca.add(duna(0, 760, 130, '#F2BE73', -70));
+  cerca.add(pon(rect(AW * 1.3, H, '#F6CF87', -58.3), 0, piso + 6 - H / 2));
+  for (let i = 0; i < 26; i++) cerca.add(pon(elipse(13, 5, '#DDAA5C', -58.2), -AW * 0.5 + (i * 223) % AW, piso - 60 - (i * 131) % 420));
+  const brazo = [[[0, 0], [0, 250]], [[0, 90], [-66, 90], [-66, 170]], [[0, 130], [62, 130], [62, 205]]];
+  for (const [an, col, z] of [[64, TINTA, -57.9], [46, '#3FA45B', -57.8]]) for (const b of brazo) cerca.add(pon(trazo(b, an, col, z), 0, piso - 6));
+};
 ESCENARIOS.oficina = ESCENARIOS.interior;

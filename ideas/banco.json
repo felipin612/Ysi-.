@@ -1912,12 +1912,14 @@
         "serie": 8
       },
       "puntaje_total": 71.5,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-20",
       "creada_por": "director (ciclo Producción 20/12, t009)",
-      "nota": "t009: verano/playa. Calor específico y conductividad; cifras por verificar con fuente científica. Ningún dato verificado todavía.",
-      "piezas": []
+      "nota": "t009: verano/playa. Calor específico y conductividad; cifras por verificar con fuente científica. Ningún dato verificado todavía. | 26/12: S058, datos verificados.",
+      "piezas": [
+        "S058"
+      ]
     },
     {
       "id": "I087",
@@ -2093,12 +2095,15 @@
         "serie": 7
       },
       "puntaje_total": 74.3,
-      "estado": "banco",
+      "estado": "en_produccion",
       "formato": "corto",
       "creada": "2026-12-24",
       "creada_por": "tendencias (t011)",
-      "nota": "Candidata del 21/12 (21/25), cat. C. Ningún dato verificado todavía.",
-      "piezas": []
+      "nota": "Candidata del 21/12 (21/25), cat. C. Ningún dato verificado todavía. | 26/12: S057, datos verificados.",
+      "piezas": [
+        "S057"
+      ],
+      "prioridad": "viral"
     },
     {
       "id": "I095",
@@ -2120,6 +2125,50 @@
       "creada": "2026-12-24",
       "creada_por": "tendencias (t011)",
       "nota": "Cuerpo cotidiano. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I096",
+      "categoria": "E",
+      "titulo_provisional": "¿Por qué comemos doce uvas a medianoche en Año Nuevo?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 8,
+        "interes": 8,
+        "original": 7,
+        "narrativa": 8,
+        "facilidad": 7,
+        "competencia": 6,
+        "serie": 7
+      },
+      "puntaje_total": 74.5,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-26",
+      "creada_por": "tendencias (t012)",
+      "nota": "t012: publicar el 30 o 31/12 o descartar hasta diciembre próximo. Cat. E rinde menos en YouTube: pensar para IG/TikTok. Ningún dato verificado todavía.",
+      "piezas": []
+    },
+    {
+      "id": "I097",
+      "categoria": "C",
+      "titulo_provisional": "¿Por qué abandonás tus propósitos de Año Nuevo en enero?",
+      "serie": "datos",
+      "puntajes": {
+        "viral": 7,
+        "interes": 8,
+        "original": 5,
+        "narrativa": 7,
+        "facilidad": 8,
+        "competencia": 5,
+        "serie": 7
+      },
+      "puntaje_total": 68.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-26",
+      "creada_por": "tendencias (t012)",
+      "nota": "t012: primera semana de enero. Tema muy repetido: necesita un ángulo propio y un estudio abierto. Ningún dato verificado todavía.",
       "piezas": []
     }
   ],

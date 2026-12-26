@@ -815,12 +815,13 @@
    "fecha": "2026-12-28",
    "hora": "12:30",
    "tipo": "corto",
-   "pieza": null,
+   "pieza": "S057",
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 26/12, con Remotion (alternancia C001); no cat. A."
+   "nota": "26/12: S057 ¿Por qué el último bocado siempre parece el más rico? (I094 viral, cat. C, noche, Remotion, voz Marcos). Pedido P052. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 26/12, con Remotion (alternancia C001); no cat. A.",
+   "pedido": "P052"
   },
   {
    "fecha": "2026-12-28",
@@ -839,17 +840,51 @@
    "fecha": "2026-12-28",
    "hora": "19:30",
    "tipo": "corto",
+   "pieza": "S058",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "26/12: S058 ¿Por qué la arena te quema los pies y el mar no? (I086, cat. D, stickman, MOTOR 2D, voz Marcos). No es la pieza Roblox: esa va el 29/12 16:00 (C005). Pedido P053. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 26/12, con motor 2D (alternancia C001) o prueba Roblox (C005) si el módulo ya está.",
+   "pedido": "P053"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "12:30",
+   "tipo": "corto",
    "pieza": null,
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 26/12, con motor 2D (alternancia C001) o prueba Roblox (C005) si el módulo ya está."
+   "nota": "pendiente: Short nuevo, ciclo del 27/12, con Remotion (alternancia C001). Propuesta: I091 (cenar tarde, H) o I076 (pochoclo, D)."
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "16:00",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: primera pieza estilo pueblo de bloques (C005), ADICIONAL. Si no llega bien, se corre de día. No va a YouTube."
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: Short nuevo, ciclo del 27/12, con motor 2D (alternancia C001)."
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días.",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días.",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -883,7 +918,8 @@
     "fecha": "2026-12-26",
     "hora": "12:30",
     "pieza": "S050",
-    "estado": "pendiente"
+    "estado": "subido (privado, publish_at 12:30)",
+    "video_id": "kTUcvkDXo3k"
    },
    {
     "fecha": "2026-12-27",
@@ -930,23 +966,35 @@
    {
     "fecha": "2027-01-03",
     "hora": "12:30",
-    "pieza": "S047",
+    "pieza": "S057",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-04",
     "hora": "12:30",
-    "pieza": "S048",
+    "pieza": "S058",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-05",
     "hora": "12:30",
-    "pieza": "S033",
+    "pieza": "S047",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-06",
+    "hora": "12:30",
+    "pieza": "S048",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-07",
+    "hora": "12:30",
+    "pieza": "S033",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-08",
     "hora": "12:30",
     "pieza": "S025",
     "estado": "pendiente"
@@ -978,7 +1026,7 @@
     "fecha": "2026-12-25",
     "hora": "21:20",
     "pieza": "S030",
-    "estado": "programado"
+    "estado": "publicado"
    },
    {
     "fecha": "2026-12-26",

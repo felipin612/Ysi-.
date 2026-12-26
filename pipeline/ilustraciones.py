@@ -45,7 +45,7 @@ DICC = {
     "calculadora": ["calcul*", "matematic*", "suma", "porcentaje*", "multiplic*"],
     "alcancia": ["ahorr*", "alcancia*"],
     "tarjeta": ["tarjeta*", "cuotas", "deuda*"],
-    "precio": ["precio*", "inflacion*", "caro", "cara", "barato*", "costo*", "cuesta", "cuestan", "vale"],
+    "precio": ["precio*", "inflacion*", "caro", "barato*", "costo*", "cuesta", "cuestan", "vale"],
     # Historia
     "pergamino": ["ley", "leyes", "tratado*", "documento*", "decreto*", "constitucion*", "carta", "cartas", "escribio"],
     "mapa_antiguo": ["mapa*", "conquist*", "explorador*", "expedicion*", "ruta", "rutas", "continente*", "colonia*", "virreinato*"],
@@ -94,6 +94,7 @@ DICC = {
     "cafe": ["cafe", "cafeina", "desayuno*"],
     "mosquito": ["mosquito*"],
     "chicle": ["chicle*"],
+    "bombon": ["chocolate*", "bombon*"], "examen": ["examen*"], "ojotas": ["ojota*", "playa*"],
     "disco": ["disco", "discos", "melodia*"],
     "nota_musical": ["musica*", "cancion*", "tango*", "canta*", "sonido*", "ritmo"],
     "camara": ["foto", "fotos", "fotografi*", "camara*", "pelicula*", "cine"],

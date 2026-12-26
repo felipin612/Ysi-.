@@ -1,0 +1,206 @@
+{
+ "id": "S057",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "C",
+ "idea": "I094",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "remotion",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-26",
+  "notas": "Páginas abiertas el 26/12: comunicado de la APS (08/02/2012), NPR (14/02/2012) y Universidad de Michigan. Ed O'Brien y Phoebe Ellsworth, Psychological Science: 52 estudiantes; cinco chocolates de sabores distintos sacados al azar de una bolsa, sin saber cuántos eran; a un grupo siempre 'the next one', al otro 'the last one' en el quinto. Favorito el quinto: 64 % con aviso ('no matter which flavor it was') contra 22 % sin aviso. NPR: 'nearly three times'. Límites: una sola marca, muestra chica, estudiantes; la explicación (aprovechar lo que se termina) y lo de los exámenes son ideas del autor, no resultados medidos, y así se dicen."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "El *último* gana",
+   "pose": "sorpresa",
+   "objeto_grande": "bombon",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "El *último* bocado te hace trampa… ¡y te encanta!",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "52 estudiantes",
+    "*5 chocolates*"
+   ],
+   "pose": "explica",
+   "stickers": [
+    {
+     "n": "bombon",
+     "en": "chocolates"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "APS, 2012 (O'Brien y Ellsworth)",
+   "narracion": "Cincuenta y dos estudiantes y cinco *chocolates* sorpresa.",
+   "id": "s02"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "sostiene",
+    "ropa": 2,
+    "objeto": "bombon"
+   },
+   "b": {
+    "pose": "feliz",
+    "ropa": 4
+   },
+   "habla": "a",
+   "globo": "Acá va el *siguiente*",
+   "escenario": "laboratorio",
+   "stickers": [],
+   "fuente": "APS, 2012 (O'Brien y Ellsworth)",
+   "narracion": "A unos les decían: acá va el *siguiente*. Y otro, y otro…",
+   "id": "s03"
+  },
+  {
+   "tipo": "dialogo",
+   "a": {
+    "pose": "señala",
+    "ropa": 2,
+    "objeto": "bombon"
+   },
+   "b": {
+    "pose": "sorpresa",
+    "ropa": 0
+   },
+   "habla": "a",
+   "globo": "¡Este es el *último*!",
+   "escenario": "interior",
+   "stickers": [],
+   "fuente": "APS, 2012 (O'Brien y Ellsworth)",
+   "narracion": "A los demás, en el quinto: este es el *último*.",
+   "id": "s04"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Ganó el más *rico*?",
+   "pose": "sostiene",
+   "objeto": "trofeo",
+   "iconos": [],
+   "escenario": "abstracto",
+   "stickers": [
+    {
+     "n": "bombon",
+     "t": 0.4
+    }
+   ],
+   "narracion": "Los gustos iban mezclados al azar. ¿Ganó el más *rico*?",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 22,
+   "sufijo": "%",
+   "etiqueta": "eligió el quinto, sin aviso",
+   "iconos": [],
+   "escenario": "abstracto",
+   "stickers": [
+    {
+     "n": "bombon",
+     "en": "quinto"
+    }
+   ],
+   "fuente": "APS, 2012 (O'Brien y Ellsworth)",
+   "narracion": "Sin aviso, el quinto fue el favorito del *veintidós* por ciento.",
+   "id": "s06"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "El quinto, *favorito*",
+   "datos": [
+    {
+     "nombre": "Siguiente",
+     "valor": 22,
+     "etiqueta_valor": "22 %"
+    },
+    {
+     "nombre": "Último",
+     "valor": 64,
+     "etiqueta_valor": "64 %"
+    }
+   ],
+   "escenario": "abstracto",
+   "fuente": "APS, 2012 (O'Brien y Ellsworth)",
+   "narracion": "¿Y con el aviso? ¡*Sesenta y cuatro*! Casi el triple.",
+   "id": "s07"
+  },
+  {
+   "tipo": "personaje",
+   "tema": "ocaso",
+   "pose": "feliz",
+   "iconos": [],
+   "escenario": "campo",
+   "stickers": [
+    {
+     "n": "sol",
+     "en": "playa"
+    },
+    {
+     "n": "ojotas",
+     "en": "último"
+    }
+   ],
+   "fuente": "APS, 2012 (O'Brien y Ellsworth) · hipótesis",
+   "narracion": "Quizás lo *exprimís* porque se termina, como el último día de playa.",
+   "id": "s08"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y en un *examen*?",
+   "pose": "sostiene",
+   "objeto": "examen",
+   "expresion": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "stickers": [
+    {
+     "n": "lupa",
+     "en": "corrige"
+    }
+   ],
+   "narracion": "Y ahora lo inquietante: ¿le pasará a quien *corrige* exámenes?",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿El último,",
+    "*mejor nota*?"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "examen",
+     "en": "examen"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "APS, 2012 (O'Brien y Ellsworth) · no lo midieron",
+   "narracion": "El autor cree que el último examen podría llevarse *mejor* nota.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Quién se lo *queda*?",
+   "pose": "señala",
+   "iconos": [
+    "bombon"
+   ],
+   "escenario": "interior",
+   "narracion": "Probalo hoy: anunciá el *último* bocado en la mesa. ¿Quién se lo queda?",
+   "id": "s11"
+  }
+ ]
+}

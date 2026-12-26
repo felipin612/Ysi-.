@@ -1,0 +1,221 @@
+{
+ "fecha": "2026-12-26",
+ "ejecucion": "segunda corrida del sistema viral, ciclo Producción 26/12",
+ "investigacion": {
+  "analisis_propio": "data/aprendizaje/2026-12-25.md (104 publicaciones, 50 Shorts) e informe 25/12: E rinde menos en YouTube; pistas a favor de ganchos con pregunta y guion dinámico en TikTok. S050–S053 y S056 son cat. A: esta tanda prioriza otras categorías.",
+  "fuentes": [
+   "research/t012_2026-12-26.md",
+   "data/aprendizaje/2026-12-25.md",
+   "data/stats/2026-12-25.json"
+  ],
+  "limitacion": "Los puntajes son criterio editorial, no una medición. Solo están verificados los datos de las dos primeras del ranking que se produjeron (S057 y S058)."
+ },
+ "criterios": [
+  "curiosidad",
+  "atencion",
+  "interes_general",
+  "comentarios_compartidos",
+  "historia"
+ ],
+ "candidatas": [
+  {
+   "pregunta": "¿Por qué el último bocado siempre te parece el mejor?",
+   "tema": "psicología/comida",
+   "tipo": "situacion",
+   "categoria": "C",
+   "por_que": "Situación de todas las mesas en las fiestas; hay un experimento con cifra fuerte y se puede probar en casa.",
+   "puntajes": {
+    "curiosidad": 5,
+    "atencion": 5,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 23
+  },
+  {
+   "pregunta": "¿Por qué la arena te quema los pies y el mar no?",
+   "tema": "física/verano",
+   "tipo": "contradiccion",
+   "categoria": "D",
+   "por_que": "Temporada de playa en el sur; contradicción que todos vivieron; se dibuja fácil.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 5,
+    "interes_general": 5,
+    "comentarios_compartidos": 4,
+    "historia": 3
+   },
+   "total": 21
+  },
+  {
+   "pregunta": "¿Por qué comemos doce uvas a medianoche en Año Nuevo?",
+   "tema": "costumbres/fiestas",
+   "tipo": "pregunta",
+   "categoria": "E",
+   "por_que": "Temporada 31/12; en contra: la categoría E rinde menos en YouTube.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 4,
+    "interes_general": 4,
+    "comentarios_compartidos": 4,
+    "historia": 5
+   },
+   "total": 21
+  },
+  {
+   "pregunta": "¿Por qué abandonás tus propósitos de Año Nuevo en enero?",
+   "tema": "psicología/Año Nuevo",
+   "tipo": "problema",
+   "categoria": "C",
+   "por_que": "Temporada; muy de identificación; tema muy repetido en redes.",
+   "puntajes": {
+    "curiosidad": 3,
+    "atencion": 4,
+    "interes_general": 5,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 20
+  },
+  {
+   "pregunta": "¿Por qué en Argentina se cena tan tarde?",
+   "tema": "costumbres argentinas",
+   "tipo": "pregunta",
+   "categoria": "H",
+   "por_que": "H rinde en TikTok (pista); recién salió S055, también H.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 3,
+    "interes_general": 4,
+    "comentarios_compartidos": 5,
+    "historia": 3
+   },
+   "total": 19
+  },
+  {
+   "pregunta": "¿Por qué explota el pochoclo?",
+   "tema": "cocina",
+   "tipo": "curiosidad",
+   "categoria": "D",
+   "por_que": "Objeto cotidiano con explosión visual.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 4,
+    "interes_general": 4,
+    "comentarios_compartidos": 3,
+    "historia": 3
+   },
+   "total": 18
+  },
+  {
+   "pregunta": "¿Por qué las olas parecen llegar en grupos?",
+   "tema": "física/mar",
+   "tipo": "curiosidad",
+   "categoria": "D",
+   "por_que": "Verano; respuesta más técnica.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 3,
+    "interes_general": 4,
+    "comentarios_compartidos": 3,
+    "historia": 3
+   },
+   "total": 17
+  },
+  {
+   "pregunta": "¿Por qué el ventilador te refresca si no enfría el aire?",
+   "tema": "física/verano",
+   "tipo": "contradiccion",
+   "categoria": "D",
+   "por_que": "Contradicción de verano, parecida a la de la arena.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 3,
+    "interes_general": 5,
+    "comentarios_compartidos": 3,
+    "historia": 2
+   },
+   "total": 17
+  },
+  {
+   "pregunta": "¿Por qué el auto al sol se vuelve un horno?",
+   "tema": "autos/verano",
+   "tipo": "problema",
+   "categoria": "D",
+   "por_que": "Utilidad en verano; parecida a la de la arena.",
+   "puntajes": {
+    "curiosidad": 3,
+    "atencion": 4,
+    "interes_general": 5,
+    "comentarios_compartidos": 3,
+    "historia": 2
+   },
+   "total": 17
+  },
+  {
+   "pregunta": "¿Por qué las uñas de la mano crecen más rápido que las del pie?",
+   "tema": "cuerpo",
+   "tipo": "curiosidad",
+   "categoria": "A",
+   "por_que": "Cuerpo cotidiano; ya hay cinco piezas A seguidas.",
+   "puntajes": {
+    "curiosidad": 4,
+    "atencion": 3,
+    "interes_general": 5,
+    "comentarios_compartidos": 3,
+    "historia": 1
+   },
+   "total": 16
+  }
+ ],
+ "seleccion": {
+  "pregunta": "¿Por qué el último bocado siempre te parece el mejor?",
+  "total": 23,
+  "de": 25,
+  "elegida_por": "automático (mayor puntaje)",
+  "ranking": [
+   [
+    23,
+    "¿Por qué el último bocado siempre te parece el mejor?"
+   ],
+   [
+    21,
+    "¿Por qué la arena te quema los pies y el mar no?"
+   ],
+   [
+    21,
+    "¿Por qué comemos doce uvas a medianoche en Año Nuevo?"
+   ],
+   [
+    20,
+    "¿Por qué abandonás tus propósitos de Año Nuevo en enero?"
+   ],
+   [
+    19,
+    "¿Por qué en Argentina se cena tan tarde?"
+   ],
+   [
+    18,
+    "¿Por qué explota el pochoclo?"
+   ],
+   [
+    17,
+    "¿Por qué las olas parecen llegar en grupos?"
+   ],
+   [
+    17,
+    "¿Por qué el ventilador te refresca si no enfría el aire?"
+   ],
+   [
+    17,
+    "¿Por qué el auto al sol se vuelve un horno?"
+   ],
+   [
+    16,
+    "¿Por qué las uñas de la mano crecen más rápido que las del pie?"
+   ]
+  ],
+  "fecha": "2026-12-26T08:01:39-03:00"
+ }
+}

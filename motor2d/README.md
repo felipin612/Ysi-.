@@ -30,4 +30,6 @@ Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, nu
 
 25/12 (C005): estilo pueblo de bloques en `web/estilos/roblox.js`, con `"estilo_visual": "roblox"`. Campos: storyboard `protagonista` (`{semilla, ropa, piel, pantalon}`), escena `vecino` (mismo formato, otro personaje), `huss` (`[1.6, 2.1]`: segundos de cada respiración), `escenario: "pueblo_noche"`. Prueba: `pruebas/pueblo_bloques.json`.
 
+26/12: dibujos animados `pie_arena` (pie que salta), `corte_arena` (el calor queda arriba) y `pozo_arena` (palita que cava); escenarios `playa` y `desierto` (tapan el suelo del tema con arena; pedir `escenario_marca: true`); dibujos `bombon`, `examen`, `ojotas`.
+
 Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.

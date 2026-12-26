@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b1ee14fbee0e9daaef827a5",
  "programado": "2026-12-25T21:20:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/k46vxCvgHSw",
+ "estado": "publicado",
  "registrado": "2026-12-13T15:18:01-03:00",
  "sha256": "335d578f0a60d03f77da993c1804b70b4274d7a2fa9ab3a235b012a87e9bce28",
  "formato": "9:16",
@@ -30,7 +30,30 @@
   {
    "t": "2026-12-22T20:52:33-03:00",
    "programado": "2026-12-25T21:20:00-03:00"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "url": "https://www.youtube.com/shorts/k46vxCvgHSw"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "video_id": "k46vxCvgHSw"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "miniatura": "ok (Windsor 26/12)"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "etiquetas": "ok (Windsor 26/12)"
   }
  ],
- "nota": "21/12 tarde: el post falló el 20/12 19:22 ART por el límite diario de YouTube (publicación manual desde Buffer junto con S036); reprogramado una vez a su horario original 25/12 19:30"
+ "nota": "21/12 tarde: el post falló el 20/12 19:22 ART por el límite diario de YouTube (publicación manual desde Buffer junto con S036); reprogramado una vez a su horario original 25/12 19:30",
+ "video_id": "k46vxCvgHSw",
+ "miniatura": "ok (Windsor 26/12)",
+ "etiquetas": "ok (Windsor 26/12)"
 }

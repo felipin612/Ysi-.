@@ -1,0 +1,39 @@
+{
+ "id": "S050",
+ "plataforma": "youtube",
+ "post_id": "kTUcvkDXo3k",
+ "programado": "2026-12-26T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=kTUcvkDXo3k",
+ "estado": "programado",
+ "registrado": "2026-12-26T07:53:52-03:00",
+ "sha256": "75ffbc98910ac280b829290a1068fe073d18561254947d4b50ee22bd73bfa5ae",
+ "formato": "9:16",
+ "tema": "noche",
+ "categoria": "A",
+ "idea": "I087",
+ "titulo": "¿Por qué te despertás justo antes de que suene la alarma?",
+ "duracion": 34.79,
+ "largo_relacionado": null,
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-26T07:53:52-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-26T07:53:52-03:00",
+   "video_id": "kTUcvkDXo3k"
+  },
+  {
+   "t": "2026-12-26T07:53:52-03:00",
+   "etiquetas": "ok (en la subida por Windsor 26/12)"
+  },
+  {
+   "t": "2026-12-26T08:02:24-03:00",
+   "miniatura": "ok (Windsor 26/12, al subir)"
+  }
+ ],
+ "video_id": "kTUcvkDXo3k",
+ "etiquetas": "ok (en la subida por Windsor 26/12)",
+ "miniatura": "ok (Windsor 26/12, al subir)"
+}

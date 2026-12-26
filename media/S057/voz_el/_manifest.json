@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-26",
+ "frases": {
+  "s01": {
+   "text": "El último bocado te hace trampa… ¡y te encanta!",
+   "generation_id": "2PaMLpWZ5t2ahw3T0p9s"
+  },
+  "s02": {
+   "text": "Cincuenta y dos estudiantes y cinco chocolates sorpresa.",
+   "generation_id": "bspP3derbRGPiJRTAOwH"
+  },
+  "s03": {
+   "text": "A unos les decían: acá va el siguiente. Y otro, y otro…",
+   "generation_id": "8yzsYIxh7k7jOsRhu4YF"
+  },
+  "s04": {
+   "text": "A los demás, en el quinto: este es el último.",
+   "generation_id": "Xyum7YbX0AsDgeVHDoJ3"
+  },
+  "s05": {
+   "text": "Los gustos iban mezclados al azar. ¿Ganó el más rico?",
+   "generation_id": "rKzn3588qhpTs6rhN3Ec"
+  },
+  "s06": {
+   "text": "Sin aviso, el quinto fue el favorito del veintidós por ciento.",
+   "generation_id": "9TWhZ0fzxU6mYeO2lhk0"
+  },
+  "s07": {
+   "text": "¿Y con el aviso? ¡Sesenta y cuatro! Casi el triple.",
+   "generation_id": "ZlXuEKtM7qjzmq4wbWHF"
+  },
+  "s08": {
+   "text": "Quizás lo exprimís porque se termina, como el último día de playa.",
+   "generation_id": "fEmX6SGnMlGOEhXAe9cc"
+  },
+  "s09": {
+   "text": "Y ahora lo inquietante: ¿le pasará a quien corrige exámenes?",
+   "generation_id": "APcyXPSDFhIIuytdIC1l"
+  },
+  "s10": {
+   "text": "El autor cree que el último examen podría llevarse mejor nota.",
+   "generation_id": "LLxSnyh9uKP08ErFM2qy"
+  },
+  "s11": {
+   "text": "Probalo hoy: anunciá el último bocado en la mesa. ¿Quién se lo queda?",
+   "generation_id": "K0bsRzefkMKapBrnOyzV"
+  }
+ }
+}

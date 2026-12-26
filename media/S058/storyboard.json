@@ -1,0 +1,191 @@
+{
+ "id": "S058",
+ "formato": "9:16",
+ "tema": "stickman",
+ "estilo_visual": "cine",
+ "escenario": "playa",
+ "categoria": "D",
+ "idea": "I086",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-26",
+  "notas": "Páginas abiertas el 26/12. Oregon State University (Physics for Teachers): 1 caloría por gramo y grado para el agua, 0,2 para la arena (5 a 1, a igual masa); 'sand has a low thermal conductivity, so this energy stays at the surface… When you dig your feet into the sand it is cool below'. 13NewsNow: 0,84 contra 4,18 J/g°C (coincide). ABC57 (05/08/2020): día soleado de 80 °F, arena de 108 a 116 °F (42 a 46,7 °C); medición informal de una periodista. PubMed 36161490 (J Burn Care Res 2023): unas 75.000 mediciones, arena máxima 143 °F (61,7 °C) con 120 °F de aire (48,9 °C). Techno-Science (13/08/2025): la arena mojada cerca del agua está más fresca. Límites: hay más causas (evaporación, mezcla del agua, reflejo) que no entran en el video. No se dan tiempos de quemadura: no se encontró fuente abierta que los confirme."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¡La arena *quema*!",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pie_arena",
+    "en": 0.05,
+    "tam": 0.95
+   },
+   "escenario": "playa",
+   "narracion": "La arena te *cocina* los pies… y el mar, al lado, ni se entera.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y el *mar* no?",
+   "pose": "duda",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "narracion": "Mismo sol, misma playa. ¿Por qué una *quema* y el otro no?",
+   "id": "s02"
+  },
+  {
+   "tipo": "numero",
+   "valor": 5,
+   "prefijo": "×",
+   "etiqueta": "más calor pide el agua",
+   "iconos": [
+    "gota"
+   ],
+   "pose": "explica",
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "fuente": "Oregon State University",
+   "narracion": "Calentar agua pide unas *cinco* veces más calor que calentar arena.",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "pez"
+   ],
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "narracion": "El agua es ese amigo que no se *calienta* con nada.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [
+    "fuego"
+   ],
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "narracion": "¿Y la arena? ¡Esa se *enciende* por cualquier cosa!",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "El calor queda",
+    "*arriba*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "corte_arena",
+    "en": 0.15,
+    "tam": 1.08
+   },
+   "escenario": "laboratorio",
+   "fuente": "Oregon State University",
+   "narracion": "Y encima es egoísta: el calor se queda *arriba*, casi no baja.",
+   "id": "s06"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Mismo *día*",
+   "datos": [
+    {
+     "nombre": "Arena",
+     "valor": 47,
+     "etiqueta_valor": "47 °C"
+    },
+    {
+     "nombre": "Aire",
+     "valor": 27,
+     "etiqueta_valor": "27 °C"
+    }
+   ],
+   "pose": "sorpresa",
+   "escenario": "playa",
+   "escenario_marca": true,
+   "fuente": "ABC57 (EE. UU.), 2020",
+   "narracion": "¿Cuánto? Con veintisiete grados de aire, midieron casi *cuarenta y siete*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "numero",
+   "valor": 62,
+   "sufijo": " °C",
+   "etiqueta": "arena en el desierto",
+   "iconos": [
+    "termometro"
+   ],
+   "pose": "susto",
+   "escenario": "desierto",
+   "escenario_marca": true,
+   "stickers": [],
+   "fuente": "J. Burn Care Res., 2023",
+   "narracion": "¿Y en pleno *desierto*? Sesenta y dos. ¡Eso no es playa, es una sartén!",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Abajo está",
+    "*fresca*"
+   ],
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pozo_arena",
+    "en": 0.15,
+    "tam": 1.0
+   },
+   "escenario": "playa",
+   "escenario_marca": true,
+   "fuente": "Oregon State University",
+   "narracion": "Pero mirá lo que pasa abajo: cavás un poquito y está *fresca*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "iconos": [
+    "ojotas"
+   ],
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "fuente": "Techno-Science, 2025",
+   "narracion": "¿El camino de los sabios? La arena *mojada*, pegadita al mar.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Corrés o *aguantás*?",
+   "pose": "corre",
+   "iconos": [
+    "ojotas"
+   ],
+   "escenario": "playa",
+   "escenario_marca": true,
+   "stickers": [],
+   "narracion": "¿Y vos? ¿Cruzás la *arena* corriendo o te hacés el valiente?",
+   "id": "s11"
+  }
+ ]
+}

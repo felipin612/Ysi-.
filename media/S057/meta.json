@@ -1,0 +1,225 @@
+{
+ "id": "S057",
+ "idea": "I094",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Por qué el último bocado siempre parece el más rico?",
+ "descripcion": "¿El último bocado es más rico o te lo parece? En 2012, Ed O'Brien y Phoebe Ellsworth (Universidad de Michigan) les dieron cinco chocolates de sabores distintos, sacados al azar, a 52 estudiantes que no sabían cuántos iban a recibir. A un grupo le presentaban cada uno como \"el siguiente\"; al otro le avisaban que el quinto era \"el último\". Con el aviso, el 64 % eligió el quinto como favorito, sin importar el sabor; sin aviso, el 22 %. ¿Por qué? Los autores proponen que uno aprovecha más lo que está por terminar, o que espera que las cosas terminen bien. O'Brien también cree que podría pasar con el último examen que se corrige o el último candidato entrevistado, pero eso no lo midieron en este estudio. Es una muestra chica, de estudiantes y con una sola marca de chocolate.\n\nFuentes:\n- Association for Psychological Science (08/02/2012). https://www.psychologicalscience.org/news/releases/what-kind-of-chocolate-is-best-the-last-you-taste-says-a-new-study.html\n- NPR (14/02/2012), Why The Best Chocolate Is The One You Eat Last. https://www.npr.org/sections/thesalt/2012/02/14/146874769/why-the-best-chocolate-is-the-one-you-eat-last\n- Universidad de Michigan. https://news.umich.edu/?p=20177\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #psicologia #comida #datoscuriosos",
+ "etiquetas": [
+  "último bocado",
+  "psicología",
+  "chocolate",
+  "experimento",
+  "cerebro",
+  "comida",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "El último bocado no es más rico: alguien te avisó que era el último. Probalo hoy en la mesa y contame quién se lo quedó. #psicologia #comida #datoscuriosos",
+ "miniatura": {
+  "idea": "Un bombón común se vuelve el mejor porque es el último",
+  "texto": "Queda *uno*",
+  "etiqueta": "trampa",
+  "composicion": "centro",
+  "protagonista": "bombon",
+  "pose": "sorpresa",
+  "paleta": "cuerpo",
+  "patron": "liso",
+  "referencias": [
+   "vidIQ, estudio de miniaturas (julio 2026, 500 videos): 69 % muestra una cara, 72 % lleva texto y 56 % tiene alto contraste → cara con emoción + 3 palabras + contraste fuerte",
+   "vidIQ, tipos de miniatura (carwow, WhiteBoard Finance): objeto o cifra que llena el cuadro → un solo bombón gigante al medio, dibujo propio",
+   "NPR, nota del estudio: se apoya en el chocolate como imagen del tema → se toma el objeto, sin marca ni forma registrada"
+  ]
+ },
+ "gancho": {
+  "elegido": "El último bocado te hace trampa… ¡y te encanta!",
+  "alternativas": [
+   "¿Por qué el último bocado siempre parece el mejor?",
+   "Una sola palabra hizo ganar a un chocolate.",
+   "Si querés buena nota, que corrijan tu examen al final."
+  ],
+  "tipo": "afirmación sorprendente",
+  "evaluacion": [
+   {
+    "texto": "El último bocado te hace trampa… ¡y te encanta!",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué el último bocado siempre parece el mejor?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Una sola palabra hizo ganar a un chocolate.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Si querés buena nota, que corrijan tu examen al final.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "De la pregunta conocida se pasó a acusar al bocado: es corto, lleva humor y deja abierta la duda de cuál es la trampa. El consejo del examen se descartó porque convertía una idea del autor en promesa."
+ },
+ "guion_vivo": {
+  "tono": "amigo que descubrió un truco de mesa y lo quiere probar con vos",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como el último día de playa"
+  ],
+  "chistes": [
+   "te hace trampa… ¡y te encanta!"
+  ],
+  "giro": "lo inquietante: ¿le pasará a quien corrige exámenes?",
+  "remate": "anunciá el último bocado en la mesa. ¿Quién se lo queda?",
+  "curva": "gancho (trampa) → experimento → siguiente → último → ¿ganó el más rico? → 22 % → 64 % → por qué → giro (exámenes) → prueba en casa"
+ },
+ "remate_alternativas": [
+  "Y si te toca rendir… pedí turno al final.",
+  "Avisá siempre que es el último."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "experimento contado como partida: se ve la jugada antes que el resultado",
+  "preguntas_abiertas": [
+   "¿Ganó el más rico?",
+   "¿le pasará a quien corrige exámenes?"
+  ],
+  "revelaciones": [
+   "el quinto fue el favorito del veintidós por ciento",
+   "¡Sesenta y cuatro! Casi el triple"
+  ],
+  "dato_mas_fuerte_escena": 7,
+  "interrupcion": "s05: se espera que gane un sabor y gana una palabra"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre propone anunciar el último bocado, que es la primera frase"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "se puede probar en la mesa el mismo día",
+  "a_quien": "familia y amigos que pelean por el último pedazo"
+ },
+ "viral": {
+  "fase1": {
+   "descubrimiento": "data/viral/2026-12-26_descubrimiento.json",
+   "pregunta": "¿Por qué el último bocado siempre te parece el mejor?",
+   "tipo": "situacion"
+  },
+  "fase2": {
+   "enganche": "la primera frase acusa al bocado, sin saludo",
+   "sencillo": "un experimento, dos palabras, un resultado",
+   "pregunta": "cierra con una prueba en casa y su pregunta",
+   "pregunta_final": "¿Quién se lo queda?"
+  },
+  "fase3": {
+   "investigacion": [
+    {
+     "referencia": "Comunicado de la APS",
+     "fuente": "https://www.psychologicalscience.org/news/releases/what-kind-of-chocolate-is-best-the-last-you-taste-says-a-new-study.html",
+     "se_toma": "las dos frases del experimentador, como diálogo en globos"
+    },
+    {
+     "referencia": "Nota de NPR",
+     "fuente": "https://www.npr.org/sections/thesalt/2012/02/14/146874769/why-the-best-chocolate-is-the-one-you-eat-last",
+     "se_toma": "el contraste 22 contra 64, en barras"
+    },
+    {
+     "referencia": "Tipos de miniatura, vidIQ",
+     "fuente": "https://vidiq.com/blog/post/types-youtube-thumbnails/",
+     "se_toma": "un solo objeto claro y tres palabras como máximo"
+    }
+   ],
+   "uso": [
+    {
+     "escena": 1,
+     "recurso": "personaje con bombón en la mano",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 2,
+     "recurso": "bombón y cifras del experimento",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 3,
+     "recurso": "diálogo: el siguiente",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 4,
+     "recurso": "diálogo: el último",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 5,
+     "recurso": "trofeo en duda",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 6,
+     "recurso": "contador 22 %",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 7,
+     "recurso": "barras 22 contra 64",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 8,
+     "recurso": "personaje al sol",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 9,
+     "recurso": "examen dibujado",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 10,
+     "recurso": "examen con nota",
+     "herramienta": "remotion"
+    },
+    {
+     "escena": 11,
+     "recurso": "cierre con bombón",
+     "herramienta": "remotion"
+    }
+   ]
+  },
+  "fase5": {
+   "respuestas": {
+    "gancho_potente": true,
+    "primeros_segundos_curiosidad": true,
+    "mantiene_atencion": true,
+    "guion_facil": true,
+    "sin_partes_innecesarias": true,
+    "imagenes_acompanan": true,
+    "final_genera_interaccion": true
+   },
+   "ciclos": 2,
+   "ajustes": "Se sacó una escena sobre los sabores (quedó en la descripción) y se cambió el cierre: en lugar de pedir que etiqueten, propone una prueba en casa."
+  },
+  "hipotesis_aprendizaje": "cierre con desafío para probar en casa, en lugar de pedir etiqueta: medir comentarios"
+ }
+}

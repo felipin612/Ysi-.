@@ -149,7 +149,56 @@ function tostada() {
   } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada };
+// Pie descalzo que salta sobre la arena hirviendo, con ondas de calor (26/12, S058).
+function pie_arena() {
+  const g = new THREE.Group(), pie = new THREE.Group();
+  const piel = '#F2B48A';
+  const suelo = [[-240, -120], ...arco(0, -120, 240, 46, Math.PI, 0, 24), [240, -210], [-240, -210]];
+  g.add(poligono(suelo, '#FFC24B', 0), contorno(suelo, 12, 0.01));
+  for (const [x, y] of [[-170, -150], [-80, -170], [20, -145], [110, -175], [185, -150]]) { const k = circulo(8, '#D98E2B', 0.02, 16); k.position.set(x, y, 0.02); g.add(k); }
+  const forma = [[-70, 230], [-78, 60], [-104, 0], [-96, -52], [-40, -62], [70, -58], [168, -56], [190, -24], [160, 6], [92, 26], [40, 70], [34, 230]];
+  pie.add(poligono(forma, piel, 0.1), contorno(forma, 13, 0.11));
+  for (let i = 0; i < 4; i++) { const d = circulo(24 - i * 2, TINTA, 0.12, 24), q = circulo(17 - i * 2, piel, 0.13, 24); const x = 178 - i * 30, y = 2 + i * 9; d.position.set(x, y, 0.12); q.position.set(x, y, 0.13); pie.add(d, q); }
+  const pant = [[-92, 240], [56, 240], [50, 160], [-86, 160]]; pie.add(poligono(pant, '#3D8BFF', 0.14), contorno(pant, 12, 0.15));
+  const rojo = trazo([[-86, -50], [160, -44]], 20, '#E5484D', 0.12); pie.add(rojo); g.add(pie);
+  const ondas = [-190, -60, 90, 215].map((x) => { const v = trazo([[0, 0], [18, 28], [-14, 58], [14, 90]], 15, '#FF5A3D', 0.3); v.position.x = x; g.add(v); return v; });
+  return { g, ancho: 480, update(tl) {
+    const f = (tl % 0.62) / 0.62, h = Math.sin(f * Math.PI); pie.position.y = -52 + 92 * h; pie.rotation.z = 0.12 * Math.sin(tl * 10.1); const a = f < 0.12 || f > 0.9 ? 1 : 0; pie.scale.set(1 + 0.05 * a, 1 - 0.07 * a, 1);
+    ondas.forEach((v, i) => { const q = (tl / 1.0 + i / 4) % 1; v.position.y = -110 + 100 * q; const s = Math.sin(q * Math.PI); v.scale.set(s, s, 1); });
+  } };
+}
+
+// Corte de la arena: el sol pega arriba, la capa de arriba se pone roja y late; las flechas rebotan y abajo sigue azul (26/12, S058).
+const CAPAS_ARENA = ['#E5484D', '#FF9A3D', '#FFD27A', '#A9D8E8', '#5AB4F0'];
+function bloqueArena(g) {
+  const w = 230, alto = 66, y0 = 40; const capas = CAPAS_ARENA.map((c, i) => { const y = y0 - i * alto; const m = poligono([[-w, y], [w, y], [w, y - alto], [-w, y - alto]], c, 0.02); g.add(m); return m; });
+  g.add(contorno([[-w, y0], [w, y0], [w, y0 - alto * 5], [-w, y0 - alto * 5]], 13, 0.05));
+  for (let i = 0; i < 26; i++) { const k = circulo(5 + (i % 3) * 2, '#8A5A2B', 0.04, 12); k.material.opacity = 0.45; k.position.set(-205 + (i * 97) % 410, y0 - 20 - (i * 61) % 295, 0.04); g.add(k); }
+  return capas;
+}
+function corte_arena() {
+  const g = new THREE.Group(); const capas = bloqueArena(g);
+  const sol = new THREE.Group(); sol.add(circulo(70, TINTA, 0, 40), circulo(59, '#FFB020', 0.01, 40)); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; sol.add(trazo([[Math.cos(a) * 86, Math.sin(a) * 86], [Math.cos(a) * 112, Math.sin(a) * 112]], 14, '#FFB020', 0.02)); } sol.position.set(0, 290, 0); g.add(sol);
+  const fl = [-150, 0, 150].map((x) => { const k = new THREE.Group(); k.add(trazo([[0, 70], [0, 14]], 18, '#FFD23F', 0.3), poligono([[-28, 20], [28, 20], [0, -20]], '#FFD23F', 0.31)); k.position.x = x; g.add(k); return k; });
+  return { g, ancho: 480, update(tl) {
+    sol.rotation.z = tl * 0.5; const s = 1 + 0.05 * Math.sin(tl * 5); capas[0].scale.y = 1; capas[0].material.opacity = 0.78 + 0.22 * Math.sin(tl * 6); sol.scale.set(s, s, 1);
+    fl.forEach((k, i) => { const q = (tl / 0.9 + i / 3) % 1; k.position.y = q < 0.6 ? 170 - 145 * (q / 0.6) : 25 + 60 * Math.sin((q - 0.6) / 0.4 * Math.PI / 2); const v = q < 0.6 ? 1 : 1 - (q - 0.6) / 0.4; k.scale.set(v, v, 1); });
+  } };
+}
+
+// Palita que cava: la capa caliente se abre y aparece la arena fresca con destellos (26/12, S058).
+function pozo_arena() {
+  const g = new THREE.Group(); bloqueArena(g);
+  const pozo = new THREE.Group(); const hueco = [[-95, 6], [95, 6], [62, -150], [-62, -150]]; pozo.add(poligono(hueco, '#2B6FA8', 0.1), contorno(hueco, 11, 0.11)); const fondo = poligono([[-70, -112], [70, -112], [62, -150], [-62, -150]], '#8EE3FF', 0.12); pozo.add(fondo); pozo.position.y = 40; g.add(pozo);
+  const pala = new THREE.Group(); const hoja = [[-46, 0], [46, 0], [40, -80], [0, -118], [-40, -80]]; pala.add(trazo([[0, 0], [0, 150]], 34, TINTA, 0.2), trazo([[0, 0], [0, 150]], 18, '#FFD23F', 0.21), poligono(hoja, '#E5484D', 0.22), contorno(hoja, 11, 0.23), trazo([[-38, 158], [38, 158]], 36, TINTA, 0.22), trazo([[-38, 158], [38, 158]], 20, '#FFD23F', 0.23)); g.add(pala);
+  const chispas = [0, 1, 2].map((i) => { const c = new THREE.Group(); c.add(trazo([[0, -24], [0, 24]], 10, '#FFFFFF', 0.4), trazo([[-24, 0], [24, 0]], 10, '#FFFFFF', 0.4)); c.position.set([-40, 10, 45][i], [-70, -95, -60][i], 0.4); g.add(c); return c; });
+  return { g, ancho: 480, update(tl) {
+    const k = ease.out(prog(tl, 0.2, 1.5)); pozo.scale.set(Math.max(0.02, k), Math.max(0.02, k), 1); pala.position.set(110 + 30 * Math.sin(tl * 6), 130 + 50 * Math.sin(tl * 6), 0.2); pala.rotation.z = -0.5 + 0.22 * Math.sin(tl * 6);
+    chispas.forEach((c, i) => { const q = Math.max(0, Math.sin(tl * 4 + i * 2)) * (tl > 1.2 ? 1 : 0); c.scale.set(q, q, 1); });
+  } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

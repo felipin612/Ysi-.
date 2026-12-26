@@ -1,0 +1,74 @@
+{
+ "id": "S058",
+ "formato": "9:16",
+ "out_dir": "media/S058/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La arena te cocina los pies… y el mar, al lado, ni se entera.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Mismo sol, misma playa. ¿Por qué una quema y el otro no?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Calentar agua pide unas cinco veces más calor que calentar arena.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "El agua es ese amigo que no se calienta con nada.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Y la arena? ¡Esa se enciende por cualquier cosa!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Y encima es egoísta: el calor se queda arriba, casi no baja.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿Cuánto? Con veintisiete grados de aire, midieron casi cuarenta y siete.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¿Y en pleno desierto? Sesenta y dos. ¡Eso no es playa, es una sartén!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Pero mirá lo que pasa abajo: cavás un poquito y está fresca.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿El camino de los sabios? La arena mojada, pegadita al mar.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Y vos? ¿Cruzás la arena corriendo o te hacés el valiente?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

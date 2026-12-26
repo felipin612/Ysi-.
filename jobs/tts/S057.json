@@ -1,0 +1,74 @@
+{
+ "id": "S057",
+ "formato": "9:16",
+ "out_dir": "media/S057/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El último bocado te hace trampa… ¡y te encanta!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Cincuenta y dos estudiantes y cinco chocolates sorpresa.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "A unos les decían: acá va el siguiente. Y otro, y otro…",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "A los demás, en el quinto: este es el último.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Los gustos iban mezclados al azar. ¿Ganó el más rico?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Sin aviso, el quinto fue el favorito del veintidós por ciento.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿Y con el aviso? ¡Sesenta y cuatro! Casi el triple.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Quizás lo exprimís porque se termina, como el último día de playa.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Y ahora lo inquietante: ¿le pasará a quien corrige exámenes?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "El autor cree que el último examen podría llevarse mejor nota.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Probalo hoy: anunciá el último bocado en la mesa. ¿Quién se lo queda?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

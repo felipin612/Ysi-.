@@ -1,0 +1,125 @@
+{
+ "id": "S058",
+ "idea": "I086",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué la arena te quema los pies y el mar no?",
+ "descripcion": "Mismo sol, misma playa: la arena quema y el mar sigue fresco. Una causa es el calor específico: subir un grado un gramo de agua pide 1 caloría; un gramo de arena, unas 0,2, cinco veces menos. La otra es que la arena seca conduce mal el calor: la energía se queda en la superficie, y por eso, si cavás un poco, abajo está fresca. También ayudan la evaporación y que el agua reparte el calor. En una medición informal del canal ABC57 (EE. UU., 2020), con unos 27 °C de aire la arena llegó a casi 47 °C. En un estudio en el desierto, con unas 75.000 mediciones, el máximo de la arena fue de unos 62 °C, con 49 °C de aire. A esas temperaturas la piel se puede quemar: usá ojotas, sobre todo con chicos.\n\nFuentes:\n- Oregon State University, Exploring Physical Phenomena. https://open.oregonstate.education/physicsforteachers/?p=161\n- 13NewsNow, Why does sand get so hot at the beach? https://13newsnow.com/article/weather/why-does-sand-get-so-hot-at-the-beach/291-0d399c7b-6794-43f0-b723-592179b49eaf\n- ABC57 (05/08/2020). https://www.abc57.com/news/hot-sand-the-beach-youre-walking-might-be-hotter-than-you-think\n- Journal of Burn Care & Research (2023). https://pubmed.ncbi.nlm.nih.gov/36161490/\n- Techno-Science (13/08/2025). https://www.techno-science.net/es/actualidades/por-que-la-arena-a-veces-se-vuelve-tan-ardiente-27396\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #verano #playa #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué quema la arena",
+  "playa",
+  "verano",
+  "calor específico",
+  "física",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "La arena te cocina los pies y el mar ni se entera. ¿Cruzás corriendo o te hacés el valiente? #playa #verano #datoscuriosos",
+ "miniatura": {
+  "idea": "Los pies se cocinan en la arena como en un horno",
+  "texto": "Pies al *horno*",
+  "etiqueta": "verano",
+  "composicion": "reaccion",
+  "protagonista": "ojotas",
+  "pose": "susto",
+  "expresion": "sorpresa",
+  "paleta": "alerta",
+  "patron": "ondas",
+  "referencias": [
+   "vidIQ, estudio de miniaturas (julio 2026, 500 videos): 69 % muestra una cara, 72 % lleva texto y 56 % tiene alto contraste → cara con emoción + 3 palabras + contraste fuerte",
+   "Notas del tema vistas el 26/12 (ABC57, Palm Beach Post, Techno-Science): titulan con la temperatura de la arena → se toma la sensación (pies al horno) y la cifra queda para el video",
+   "vidIQ, tipos de miniatura: una sola idea y tres palabras como máximo → cara con susto y ojotas, dibujo propio"
+  ]
+ },
+ "gancho": {
+  "elegido": "La arena te cocina los pies… y el mar, al lado, ni se entera.",
+  "alternativas": [
+   "¿Por qué la arena quema y el agua no?",
+   "Hay arena a sesenta y dos grados.",
+   "Bajo tus pies quemados hay arena fresca."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "La arena te cocina los pies… y el mar, al lado, ni se entera.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué la arena quema y el agua no?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Hay arena a sesenta y dos grados.",
+    "frena": 4,
+    "curiosidad": 3,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Bajo tus pies quemados hay arena fresca.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "La pregunta escolar pasó a ser una escena que duele: el verbo cocina llega en el primer segundo y el mar queda como el que se hace el distraído."
+ },
+ "guion_vivo": {
+  "tono": "amigo que ya se quemó y vuelve con el truco",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "El agua es ese amigo que no se calienta con nada"
+  ],
+  "chistes": [
+   "¡Eso no es playa, es una sartén!",
+   "encima es egoísta"
+  ],
+  "giro": "lo que pasa abajo: cavás un poquito y está fresca",
+  "remate": "¿Cruzás la arena corriendo o te hacés el valiente?",
+  "curva": "gancho (te cocina) → contradicción → 5 veces → amigo tranquilo y arena que se enciende → calor arriba → 47 → 62 → giro (abajo fresca) → arena mojada → pregunta"
+ },
+ "remate_alternativas": [
+  "Y las ojotas, siempre del lado de la sombra.",
+  "El mar te espera: llegá entero."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "contradicción → dos causas → cifras que suben → salida inesperada",
+  "preguntas_abiertas": [
+   "¿Por qué una quema y el otro no?",
+   "¿Y en pleno desierto?"
+  ],
+  "revelaciones": [
+   "midieron casi cuarenta y siete",
+   "cavás un poquito y está fresca"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s09: después de 62 grados, un poco más abajo la arena está fresca"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la pregunta final vuelve a la arena que cocina los pies"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos corrieron alguna vez por la arena caliente",
+  "a_quien": "el grupo con el que vas a la playa"
+ },
+ "control_calidad": {}
+}

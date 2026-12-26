@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-26",
+ "frases": {
+  "s01": {
+   "text": "La arena te cocina los pies… y el mar, al lado, ni se entera.",
+   "generation_id": "RnVwGUPqneaGAg8f2fhM"
+  },
+  "s02": {
+   "text": "Mismo sol, misma playa. ¿Por qué una quema y el otro no?",
+   "generation_id": "qe6RoOhf5sbPUdUcXORR"
+  },
+  "s03": {
+   "text": "Calentar agua pide unas cinco veces más calor que calentar arena.",
+   "generation_id": "xKYJmjTZYd5TLkZNtftk"
+  },
+  "s04": {
+   "text": "El agua es ese amigo que no se calienta con nada.",
+   "generation_id": "YxGUIJjDTMCFCa6T90XH"
+  },
+  "s05": {
+   "text": "¿Y la arena? ¡Esa se enciende por cualquier cosa!",
+   "generation_id": "q86HEI4qvpD2xCSlVXJZ"
+  },
+  "s06": {
+   "text": "Y encima es egoísta: el calor se queda arriba, casi no baja.",
+   "generation_id": "FLEtu4610wNxv9RjcvyF"
+  },
+  "s07": {
+   "text": "¿Cuánto? Con veintisiete grados de aire, midieron casi cuarenta y siete.",
+   "generation_id": "A0AyJKPheuEZEtk2ECZa"
+  },
+  "s08": {
+   "text": "¿Y en pleno desierto? Sesenta y dos. ¡Eso no es playa, es una sartén!",
+   "generation_id": "5BrappGuXf3Bn18cob9F"
+  },
+  "s09": {
+   "text": "Pero mirá lo que pasa abajo: cavás un poquito y está fresca.",
+   "generation_id": "vhLHvXqhTucCKe7IOVVT"
+  },
+  "s10": {
+   "text": "¿El camino de los sabios? La arena mojada, pegadita al mar.",
+   "generation_id": "CMRsBP3F03i9jTMC3qTe"
+  },
+  "s11": {
+   "text": "¿Y vos? ¿Cruzás la arena corriendo o te hacés el valiente?",
+   "generation_id": "6HgonWPufo7MyTeb1s2E"
+  }
+ }
+}
