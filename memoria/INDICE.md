@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
 # Índice de memoria de Jarvis · 2026-12-26T20:33
-204 entradas vigentes de 215 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+207 entradas vigentes de 218 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -21,6 +21,7 @@
 ## edicion
 - M0057 [regla] Edición dinámica: retención al máximo (2026-12-12)
 - M0154 [regla] Videos en 2D con motor propio Blender + Three.js + Node.js (2026-12-20)
+- M0218 [regla] Roblox en 3D, prueba entre 3 estilos (2026-12-26)
 - M0210 [correccion] 'cara' ya no pone el sticker de precio (2026-12-26)
 - M0023 [preferencia] Estilo visual flat/stickman/noche (2026-12-10)
 - M0024 [preferencia] Ilustraciones y stickers temáticos (2026-12-10)
@@ -51,6 +52,7 @@
 ## miniaturas
 - M0026 [regla] Estándar obligatorio de miniaturas (3 reglas) (2026-12-10)
 - M0142 [regla] Miniaturas variadas, nada repetitivo (monetización) (2026-12-19)
+- M0217 [regla] Portadas con FORGEGUI (2026-12-26)
 - M0027 [preferencia] Portada = primer cuadro (2026-12-10)
 
 ## productora
@@ -66,6 +68,7 @@
 - M0165 [regla] Felipe no toma decisiones; decide el Gerente General (2026-12-22)
 - M0194 [regla] Una skill independiente por cada estilo de video (2026-12-25)
 - M0196 [regla] Usar las mejores herramientas de código en TODOS los estilos (2026-12-25)
+- M0216 [regla] Informes con 'Videos producidos' (MP4) (2026-12-26)
 - M0120 [correccion] Récord de calor de Buenos Aires: 43,3 °C (1957) (2026-12-17)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)
 

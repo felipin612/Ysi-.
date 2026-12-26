@@ -9,6 +9,9 @@ M0057 · regla · edicion · Edición dinámica: retención al máximo
 M0154 · regla · edicion · Videos en 2D con motor propio Blender + Three.js + Node.js
    Desde el 20/12 la imagen de cada video se hace EN 2D (no 3D) con motor2d/: Blender = arte 2D ortográfico y plano por capas; Three.js = escenas 2D con cámara ortográfica, stickman 2D con esqueleto, efectos y cámara viva; Node.js = filmación cuadro a cuadro con Chrome sin pantalla + ffmpeg. Todo lo demás del flujo sigue igual. Prohibido perspectiva/3D y bancos de imágenes. Reemplaza escenas 3D del 05/12. Fases y criterios en research/r019_motor_2d.md; Remotion de respaldo.
    fuente: chat 20/12 ~16:10 · registrada 2026-12-20T16:11
+M0218 · regla · edicion · Roblox en 3D, prueba entre 3 estilos
+   3D completo, preguntas + 'En este pueblo', ~1 min, gancho 5 s; no usar el audio exacto del huss (regla 7)
+   fuente: correo 26/12 20:16 · registrada 2026-12-26T20:33
 
 ## preferencia
 M0023 · preferencia · edicion · Estilo visual flat/stickman/noche

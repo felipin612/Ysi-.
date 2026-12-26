@@ -39,6 +39,9 @@ M0194 · regla · productora · Una skill independiente por cada estilo de video
 M0196 · regla · productora · Usar las mejores herramientas de código en TODOS los estilos
    Usar los programas que den mejor resultado; VS Code de escritorio no corre en la nube: editor+shell y Actions (Node, Python, Three.js, Remotion, Blender bpy, ffmpeg, Chrome sin pantalla).
    fuente: correo 25/12 07:47 UTC · registrada 2026-12-25T08:06
+M0216 · regla · productora · Informes con 'Videos producidos' (MP4)
+   Cada informe suma la sección 'Videos producidos' con los MP4 finales; Felipe viaja desde 27/12
+   fuente: correo 26/12 20:28 · registrada 2026-12-26T20:33
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días

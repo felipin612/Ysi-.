@@ -9,6 +9,9 @@ M0026 · regla · miniaturas · Estándar obligatorio de miniaturas (3 reglas)
 M0142 · regla · miniaturas · Miniaturas variadas, nada repetitivo (monetización)
    Feed de YouTube repetitivo pone en riesgo la monetización. Cada miniatura con composición distinta de las 2 anteriores (11 composiciones: nuevas titular, centro, reaccion, diagonal, archivo), paleta distinta de la anterior, máx. 2 de 4 con esquema texto a un lado + protagonista al otro; patrón de fondo variable. Todo largo publicado lleva miniatura propia (nunca cuadro automático). L007 al salir: media/miniaturas_yt/L007_mini_v2.jpg.
    fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
+M0217 · regla · miniaturas · Portadas con FORGEGUI
+   Portadas 16:9 y 9:16 con FORGEGUI (10.000 créditos); respaldo ElevenLabs/ChatGPT; máximo CTR; los 3 estilos
+   fuente: correo 26/12 20:28 · registrada 2026-12-26T20:33
 
 ## preferencia
 M0027 · preferencia · miniaturas · Portada = primer cuadro
