@@ -169,9 +169,10 @@ const Barras = ({s, t}) => {
   const {u, vertical} = useUnit();
   const max = Math.max(...s.datos.map((d) => d.valor));
   const colors = [t.accent, t.a2, t.a3, t.ok, '#9B6BFF'];
-  const H = (vertical ? 760 : 440) * u;
+  // 26/12: en vertical la tarjeta sube y baja de alto; antes tapaba los subtítulos (S057).
+  const H = (vertical ? 680 : 440) * u;
   return (
-    <AbsoluteFill style={{padding: `${80 * u}px ${110 * u}px ${170 * u}px`, justifyContent: 'center'}}>
+    <AbsoluteFill style={{padding: `${80 * u}px ${110 * u}px ${(vertical ? 370 : 170) * u}px`, justifyContent: 'center'}}>
       <Card t={t} u={u}>
         <div style={{fontFamily: FONT, fontWeight: 800, color: t.ink, fontSize: 58 * u, marginBottom: 30 * u}}><Rich text={s.titulo} accent={t.accent} /></div>
         <div style={{display: 'flex', alignItems: 'flex-end', gap: 36 * u, height: H}}>

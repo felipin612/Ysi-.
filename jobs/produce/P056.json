@@ -1,0 +1,11 @@
+{
+ "id": "P056",
+ "piezas": [
+  "S057"
+ ],
+ "estado": "pendiente",
+ "intentos": 0,
+ "creado": "2026-12-26T08:37:00-03:00",
+ "creado_por": "director",
+ "nota": "S057 v3 (IG 12:30 y TikTok 13:00 del 28/12): en la v2 (P055, GATE PASS) la tarjeta de barras tapaba los subtítulos de s07. Corregido en Scenes.jsx (Barras vertical), mirado en cuadros."
+}
