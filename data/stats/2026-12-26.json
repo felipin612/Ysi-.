@@ -1,0 +1,594 @@
+{
+ "fecha": "2026-12-26",
+ "actualizado": "2026-12-26T19:27:22-03:00",
+ "fuente": "Windsor.ai (youtube cuenta 133864; tiktok_organic; instagram), consulta del 26/12 ~19:45 ART. Rango: 01/12 a 25/12 (youtube llega hasta 24/12).",
+ "nota": "Snapshot armado a mano en esta sesión: las filas de TikTok e Instagram llegaron en el chat y no como archivo, así que pipeline/snapshot.py y aprendizaje.py NO corrieron hoy. El día 2 de 5 de la orden C003 queda pendiente.",
+ "youtube": {
+  "canal_diario_01_24dic": {
+   "2026-12-02": {
+    "vistas": 109,
+    "minutos_vistos": 8,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-03": {
+    "vistas": 1084,
+    "minutos_vistos": 210,
+    "suscriptores_ganados_por_video": 3,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-04": {
+    "vistas": 94,
+    "minutos_vistos": 8,
+    "suscriptores_ganados_por_video": 1,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-05": {
+    "vistas": 2614,
+    "minutos_vistos": 441,
+    "suscriptores_ganados_por_video": 2,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-06": {
+    "vistas": 2523,
+    "minutos_vistos": 326,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-07": {
+    "vistas": 1328,
+    "minutos_vistos": 252,
+    "suscriptores_ganados_por_video": 2,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-08": {
+    "vistas": 2322,
+    "minutos_vistos": 485,
+    "suscriptores_ganados_por_video": 3,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-09": {
+    "vistas": 446,
+    "minutos_vistos": 80,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-10": {
+    "vistas": 1755,
+    "minutos_vistos": 367,
+    "suscriptores_ganados_por_video": 2,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-11": {
+    "vistas": 1512,
+    "minutos_vistos": 639,
+    "suscriptores_ganados_por_video": 3,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-12": {
+    "vistas": 2858,
+    "minutos_vistos": 787,
+    "suscriptores_ganados_por_video": 1,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-13": {
+    "vistas": 2584,
+    "minutos_vistos": 554,
+    "suscriptores_ganados_por_video": 5,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-14": {
+    "vistas": 74,
+    "minutos_vistos": 23,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-15": {
+    "vistas": 964,
+    "minutos_vistos": 213,
+    "suscriptores_ganados_por_video": 1,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-16": {
+    "vistas": 146,
+    "minutos_vistos": 22,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-17": {
+    "vistas": 994,
+    "minutos_vistos": 278,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-18": {
+    "vistas": 20,
+    "minutos_vistos": 25,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-19": {
+    "vistas": 1063,
+    "minutos_vistos": 207,
+    "suscriptores_ganados_por_video": 1,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-20": {
+    "vistas": 1289,
+    "minutos_vistos": 255,
+    "suscriptores_ganados_por_video": 1,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-21": {
+    "vistas": 117,
+    "minutos_vistos": 43,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-22": {
+    "vistas": 2817,
+    "minutos_vistos": 825,
+    "suscriptores_ganados_por_video": 4,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-23": {
+    "vistas": 1664,
+    "minutos_vistos": 345,
+    "suscriptores_ganados_por_video": 0,
+    "suscriptores_perdidos_por_video": 0
+   },
+   "2026-12-24": {
+    "vistas": 2808,
+    "minutos_vistos": 628,
+    "suscriptores_ganados_por_video": 2,
+    "suscriptores_perdidos_por_video": 0
+   }
+  },
+  "por_video": [
+   {
+    "id": "9_1v1dILZ_I",
+    "titulo": "El animal que duerme con medio cerebro despierto",
+    "tipo": "shorts",
+    "publicado": "2026-12-08",
+    "vistas": 1535,
+    "minutos_vistos": 291,
+    "pct_visto_medio": 43.9
+   },
+   {
+    "id": "a_2a56aUQ0M",
+    "titulo": "Truco: el juego de cartas donde mentir y hacer señas vale",
+    "tipo": "shorts",
+    "publicado": "2026-12-22",
+    "vistas": 1528,
+    "minutos_vistos": 440,
+    "pct_visto_medio": 61.4
+   },
+   {
+    "id": "gNy9Wa1APDg",
+    "titulo": "¿Por qué se arrugan los dedos en el agua? No es por mojarse",
+    "tipo": "shorts",
+    "publicado": "2026-12-22",
+    "vistas": 1454,
+    "minutos_vistos": 369,
+    "pct_visto_medio": 57.8
+   },
+   {
+    "id": "GRqMSTVGt9Q",
+    "titulo": "La mujer que no siente miedo entró en pánico. ¿Qué pasó?",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 1398,
+    "minutos_vistos": 198,
+    "pct_visto_medio": 42.3
+   },
+   {
+    "id": "iBqY9tP8_n8",
+    "titulo": "Dormir 6 horas durante dos semanas: lo que le hace a tu cerebro",
+    "tipo": "shorts",
+    "publicado": "2026-12-07",
+    "vistas": 1372,
+    "minutos_vistos": 252,
+    "pct_visto_medio": 49.3
+   },
+   {
+    "id": "9n0mrDIO8f4",
+    "titulo": "Por qué en Argentina le decimos birome a la lapicera",
+    "tipo": "shorts",
+    "publicado": "2026-12-23",
+    "vistas": 1315,
+    "minutos_vistos": 253,
+    "pct_visto_medio": 37.9
+   },
+   {
+    "id": "ikTyFtYUP_g",
+    "titulo": "¿Hay que esperar una hora para nadar después de comer?",
+    "tipo": "shorts",
+    "publicado": "2026-12-20",
+    "vistas": 1293,
+    "minutos_vistos": 254,
+    "pct_visto_medio": 50.6
+   },
+   {
+    "id": "4kqi9sg4338",
+    "titulo": "Gemínidas: la lluvia de estrellas que viene de una roca",
+    "tipo": "shorts",
+    "publicado": "2026-12-12",
+    "vistas": 1231,
+    "minutos_vistos": 349,
+    "pct_visto_medio": 63.4
+   },
+   {
+    "id": "Xr8xw6bdAbU",
+    "titulo": "El primer crimen resuelto con huellas fue en Argentina",
+    "tipo": "shorts",
+    "publicado": "2026-12-13",
+    "vistas": 1221,
+    "minutos_vistos": 280,
+    "pct_visto_medio": 46.4
+   },
+   {
+    "id": "bxC1kr19LKo",
+    "titulo": "El tiburón que podría tener 400 años (y cómo lo saben)",
+    "tipo": "shorts",
+    "publicado": "2026-12-11",
+    "vistas": 1215,
+    "minutos_vistos": 574,
+    "pct_visto_medio": 77.1
+   },
+   {
+    "id": "0Vhj12No-50",
+    "titulo": "Pidió tocar una serpiente 15 veces: la mujer que no siente miedo",
+    "tipo": "shorts",
+    "publicado": "2026-12-06",
+    "vistas": 1182,
+    "minutos_vistos": 151,
+    "pct_visto_medio": 37.8
+   },
+   {
+    "id": "DhpYrCVrnnY",
+    "titulo": "¿Por qué tu teclado no está en orden alfabético?",
+    "tipo": "shorts",
+    "publicado": "2026-12-08",
+    "vistas": 1111,
+    "minutos_vistos": 245,
+    "pct_visto_medio": 56.0
+   },
+   {
+    "id": "6Ze-RyVKxdA",
+    "titulo": "Ushuaia, 21 de diciembre: el día en que el cielo no se oscurece",
+    "tipo": "shorts",
+    "publicado": "2026-12-19",
+    "vistas": 1092,
+    "minutos_vistos": 210,
+    "pct_visto_medio": 36.3
+   },
+   {
+    "id": "ysC1PWzit9Q",
+    "titulo": "La medialuna no nació en Viena en 1683: el mito y lo que sí se sabe",
+    "tipo": "shorts",
+    "publicado": "2026-12-15",
+    "vistas": 1072,
+    "minutos_vistos": 231,
+    "pct_visto_medio": 46.9
+   },
+   {
+    "id": "uj9XcuB1IXo",
+    "titulo": "267 millones de kilos de yerba: el mate en números",
+    "tipo": "shorts",
+    "publicado": "2026-12-06",
+    "vistas": 1071,
+    "minutos_vistos": 129,
+    "pct_visto_medio": 33.7
+   },
+   {
+    "id": "nTbTHZJXodg",
+    "titulo": "¿Por qué los aviones vuelan tan alto? Afuera hace -55 °C",
+    "tipo": "shorts",
+    "publicado": "2026-12-13",
+    "vistas": 1063,
+    "minutos_vistos": 199,
+    "pct_visto_medio": 44.8
+   },
+   {
+    "id": "QXVNS_EGHO0",
+    "titulo": "Tsutomu Yamaguchi: el hombre que sobrevivió a Hiroshima y Nagasaki",
+    "tipo": "shorts",
+    "publicado": "2026-12-17",
+    "vistas": 1059,
+    "minutos_vistos": 288,
+    "pct_visto_medio": 58.7
+   },
+   {
+    "id": "Q2aBMY0dsRk",
+    "titulo": "¿Por qué los flamencos son rosados? Nacen grises",
+    "tipo": "shorts",
+    "publicado": "2026-12-12",
+    "vistas": 1048,
+    "minutos_vistos": 208,
+    "pct_visto_medio": 43.7
+   },
+   {
+    "id": "np4HH6G_alo",
+    "titulo": "¿Por qué bostezamos y por qué se contagia? (no es por oxígeno)",
+    "tipo": "shorts",
+    "publicado": "2026-12-10",
+    "vistas": 1026,
+    "minutos_vistos": 266,
+    "pct_visto_medio": 52.1
+   },
+   {
+    "id": "hMbqWBUfG4g",
+    "titulo": "El chico que pasó 11 días sin dormir (y lo que le pasó después)",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 1018,
+    "minutos_vistos": 249,
+    "pct_visto_medio": 77.2
+   },
+   {
+    "id": "o0O_yHGRSYg",
+    "titulo": "¿Por qué no podés hacerte cosquillas a vos mismo?",
+    "tipo": "shorts",
+    "publicado": "2026-12-25",
+    "vistas": 1009,
+    "minutos_vistos": 239,
+    "pct_visto_medio": 45.0
+   },
+   {
+    "id": "0y744qES8m4",
+    "titulo": "El pan dulce no es argentino: nació en Milán",
+    "tipo": "shorts",
+    "publicado": "2026-12-24",
+    "vistas": 949,
+    "minutos_vistos": 224,
+    "pct_visto_medio": 39.1
+   },
+   {
+    "id": "tIeYCUdX4Vs",
+    "titulo": "La mujer que no puede sentir miedo",
+    "tipo": "shorts",
+    "publicado": "2026-12-03",
+    "vistas": 946,
+    "minutos_vistos": 223,
+    "pct_visto_medio": 59.0
+   },
+   {
+    "id": "XB2o_u2KXWk",
+    "titulo": "El vitel toné es piamontés y en Italia no es plato de Navidad",
+    "tipo": "shorts",
+    "publicado": "2026-12-24",
+    "vistas": 925,
+    "minutos_vistos": 155,
+    "pct_visto_medio": 46.6
+   },
+   {
+    "id": "v566DruehhU",
+    "titulo": "¿De dónde salió el aguinaldo? Nació con un decreto de 1945",
+    "tipo": "shorts",
+    "publicado": "2026-12-10",
+    "vistas": 924,
+    "minutos_vistos": 156,
+    "pct_visto_medio": 52.2
+   },
+   {
+    "id": "Qp1pZVqwY7c",
+    "titulo": "¿Por qué el cielo es azul? En Marte el atardecer es azul",
+    "tipo": "shorts",
+    "publicado": "2026-12-12",
+    "vistas": 890,
+    "minutos_vistos": 307,
+    "pct_visto_medio": 48.6
+   },
+   {
+    "id": "9I5YJ2A2dvs",
+    "titulo": "El país donde los precios se duplicaban cada 15 horas",
+    "tipo": "shorts",
+    "publicado": "2026-12-05",
+    "vistas": 351,
+    "minutos_vistos": 16,
+    "pct_visto_medio": 40.4
+   },
+   {
+    "id": "vk9ruvMFPb4",
+    "titulo": "El pulpo tiene tres corazones (y uno se detiene al nadar)",
+    "tipo": "shorts",
+    "publicado": "2026-12-09",
+    "vistas": 276,
+    "minutos_vistos": 47,
+    "pct_visto_medio": 44.8
+   },
+   {
+    "id": "JaNip9b93g4",
+    "titulo": "Este billete de 100 billones valía 33 dólares",
+    "tipo": "shorts",
+    "publicado": "2026-12-02",
+    "vistas": 218,
+    "minutos_vistos": 12,
+    "pct_visto_medio": 40.1
+   },
+   {
+    "id": "7fFd96pcXfk",
+    "titulo": "El hombre que sobrevivió a Hiroshima y a Nagasaki",
+    "tipo": "shorts",
+    "publicado": "2026-12-04",
+    "vistas": 170,
+    "minutos_vistos": 13,
+    "pct_visto_medio": 36.8
+   },
+   {
+    "id": "5K74HIgItPI",
+    "titulo": "Cuando los precios se duplicaban cada 3,7 días",
+    "tipo": "shorts",
+    "publicado": "2026-12-03",
+    "vistas": 120,
+    "minutos_vistos": 4,
+    "pct_visto_medio": 37.0
+   },
+   {
+    "id": "A7EoGLu7AHE",
+    "titulo": "¿Y si la IA hiciera todos los trabajos? Lo que dicen los datos",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-21",
+    "vistas": 74,
+    "minutos_vistos": 140,
+    "pct_visto_medio": 34.4
+   },
+   {
+    "id": "9MU4TUptA5c",
+    "titulo": "Cortés no conquistó solo a los aztecas: el dato que no te enseñaron",
+    "tipo": "shorts",
+    "publicado": "2026-12-10",
+    "vistas": 9,
+    "minutos_vistos": 0,
+    "pct_visto_medio": 55.2
+   },
+   {
+    "id": "6YOFVQ18tZU",
+    "titulo": "¿Y si pudieras leer las mentes durante un día?",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-14",
+    "vistas": 8,
+    "minutos_vistos": 12,
+    "pct_visto_medio": 17.1
+   },
+   {
+    "id": "Hb84iCpmfjI",
+    "titulo": "¿Y si los aztecas hubieran derrotado a Cortés? Lo que casi pasó",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-09",
+    "vistas": 4,
+    "minutos_vistos": 6,
+    "pct_visto_medio": 14.1
+   },
+   {
+    "id": "8HMc_wCXxco",
+    "titulo": "¿Y si Nokia hubiera dicho que sí? La decisión que hundió a un gigante",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-18",
+    "vistas": 4,
+    "minutos_vistos": 23,
+    "pct_visto_medio": 52.3
+   },
+   {
+    "id": "WZ3_Cw7ztqE",
+    "titulo": "¿Y si dejaras de dormir? Lo que le pasa a tu cerebro día por día",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-07",
+    "vistas": 3,
+    "minutos_vistos": 8,
+    "pct_visto_medio": 24.8
+   },
+   {
+    "id": "kNeqe7ctR50",
+    "titulo": "¿Y si pudieras vivir 500 años? Tu cuerpo, tu dinero y el mundo",
+    "tipo": "videoOnDemand",
+    "publicado": "2026-12-11",
+    "vistas": 1,
+    "minutos_vistos": 0,
+    "pct_visto_medio": 3.1
+   }
+  ],
+  "resumen_7d": {
+   "18_24dic": {
+    "vistas": 9778,
+    "minutos_vistos": 2328,
+    "pct_visto_medio": 48.0
+   },
+   "11_17dic": {
+    "vistas": 9132
+   }
+  },
+  "nota_suscriptores": "Windsor da suscriptores por video (31 ganados, 0 perdidos entre 01 y 24/12). El total de 30 viene del contador público de YouTube (diario de gerencia 25/12), no de Windsor."
+ },
+ "tiktok_organic": {
+  "seguidores_total_diario": {
+   "16/12": 3,
+   "25/12": 5,
+   "26/12": 6
+  },
+  "resumen_19_25dic": {
+   "publicaciones": 17,
+   "vistas_total": 6965,
+   "likes_total": 392,
+   "mediana_vistas": 410,
+   "mejor": "Sudor/olor (25/12) 684 vistas, 41 likes",
+   "peor": "Pan dulce (24/12) 47 vistas, 1 like"
+  },
+  "resumen_12_18dic": {
+   "publicaciones": 14,
+   "mediana_vistas": 565
+  },
+  "publicaciones": [
+   {
+    "video_id": "7722530866597039380",
+    "fecha": "2026-12-23",
+    "caption": "5:59. Abrís un ojo...",
+    "vistas": 535,
+    "likes": 28,
+    "tiempo_medio_s": 11.65
+   },
+   {
+    "video_id": "7722283189867187462",
+    "fecha": "2026-12-23",
+    "caption": "¿El mar salado? La culpa es de la lluvia...",
+    "vistas": 500,
+    "likes": 39,
+    "tiempo_medio_s": 15.51
+   },
+   {
+    "video_id": "7722902305988775188",
+    "fecha": "2026-12-24",
+    "caption": "El pan dulce de tu mesa nació en Milán...",
+    "vistas": 47,
+    "likes": 1,
+    "tiempo_medio_s": 5.87
+   },
+   {
+    "video_id": "7722654473998306580",
+    "fecha": "2026-12-24",
+    "caption": "43,3 °C en Buenos Aires...",
+    "vistas": 574,
+    "likes": 45,
+    "tiempo_medio_s": 11.77
+   },
+   {
+    "video_id": "7723273344031706389",
+    "fecha": "2026-12-25",
+    "caption": "Ese rojo del cielo en las fiestas es un metal...",
+    "vistas": 492,
+    "likes": 13,
+    "tiempo_medio_s": 7.74
+   },
+   {
+    "video_id": "7723025341949758772",
+    "fecha": "2026-12-25",
+    "caption": "Tu sudor no huele a nada...",
+    "vistas": 684,
+    "likes": 41,
+    "tiempo_medio_s": 10.45
+   }
+  ],
+  "nota": "Lista parcial (últimas 6 publicaciones). El total de 17 publicaciones 19-25/12 está en resumen_19_25dic."
+ },
+ "instagram": {
+  "resumen_19_25dic": {
+   "reels": 17,
+   "vistas_total": 5716,
+   "mediana_vistas": 145,
+   "mejor": "Truco (19/12) 1.327 vistas, 63 likes, 5 guardados",
+   "segundo": "Canción pegada (25/12) 1.315 vistas, 33 likes, 3 guardados",
+   "peor": "Pan dulce (24/12) 111 vistas"
+  },
+  "resumen_12_18dic": {
+   "reels": 14,
+   "mediana_vistas": 127
+  },
+  "seguidores": "no consultados en esta corrida (sin dato de hoy)"
+ },
+ "no_disponible": {
+  "youtube_25dic": "sin filas en Windsor (rezago de 1-2 días)",
+  "youtube_ctr": "Windsor no ofrece CTR de miniaturas",
+  "instagram_seguidores": "no pedidos en esta consulta; último dato del diario de gerencia: 1 el 24/12",
+  "tiktok_seguidores_netos_diarios": "followers_count viene en 0 en todas las filas; se usa el total diario"
+ }
+}

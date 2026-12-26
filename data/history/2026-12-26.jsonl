@@ -71,3 +71,7 @@
 {"t": "2026-12-26T15:15:38-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S050 publicado 12:30 por Windsor; S032 programado 21:30 en Buffer", "100"]}
 {"t": "2026-12-26T15:15:38-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S053 publicado 13:00; S054–S059 programados", "100"]}
 {"t": "2026-12-26T15:15:39-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S053 publicado 12:30; S054–S059 programados", "100"]}
+{"t": "2026-12-26T19:27:40-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Informe 26/12: estadísticas Windsor (YouTube, TikTok, Instagram), análisis, correo 20:00", "60"]}
+{"t": "2026-12-26T19:27:40-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe 26/12: sección Gerencia y revisión de órdenes C001 a C005", "60"]}
+{"t": "2026-12-26T20:00:42-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Informe 26/12 enviado 20:00 ART; estadísticas Windsor y data/stats/2026-12-26.json (armado a mano, snapshot.py pendiente)", "100"]}
+{"t": "2026-12-26T20:00:42-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe 26/12 enviado 20:00 ART; sección Gerencia y órdenes C001 a C005 revisadas", "100"]}

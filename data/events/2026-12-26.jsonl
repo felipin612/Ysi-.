@@ -7,3 +7,4 @@
 {"t": "2026-12-26T08:40:07-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P056 listo: S057", "solucion": ""}
 {"t": "2026-12-26T08:41:57-03:00", "nivel": "info", "origen": "produccion", "mensaje": "28/12 cubierto (S057 y S058) y S059, primera pieza del pueblo de bloques, programada el 29/12 16:00; S050 subido a YouTube para las 12:30", "solucion": ""}
 {"t": "2026-12-26T15:15:39-03:00", "nivel": "info", "origen": "vigilancia", "mensaje": "Ciclo 26/12 tarde: canales conectados, 0 posts con error en Buffer, S053 (IG/TT) y S050 (YT) publicados", "solucion": "Registrados como publicados; nada que reintentar"}
+{"t": "2026-12-26T20:00:42-03:00", "nivel": "aviso", "origen": "analista", "mensaje": "Windsor devolvió filas de TikTok e Instagram en el chat; snapshot.py y aprendizaje.py no corrieron el 26/12", "solucion": "Snapshot armado a mano y marcado como tal; mañana guardar las consultas en archivo antes de snapshot.py (C003 día 2 de 5)"}
