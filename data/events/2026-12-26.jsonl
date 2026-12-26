@@ -6,3 +6,4 @@
 {"t": "2026-12-26T08:37:24-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P054 listo: S059", "solucion": ""}
 {"t": "2026-12-26T08:40:07-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P056 listo: S057", "solucion": ""}
 {"t": "2026-12-26T08:41:57-03:00", "nivel": "info", "origen": "produccion", "mensaje": "28/12 cubierto (S057 y S058) y S059, primera pieza del pueblo de bloques, programada el 29/12 16:00; S050 subido a YouTube para las 12:30", "solucion": ""}
+{"t": "2026-12-26T15:15:39-03:00", "nivel": "info", "origen": "vigilancia", "mensaje": "Ciclo 26/12 tarde: canales conectados, 0 posts con error en Buffer, S053 (IG/TT) y S050 (YT) publicados", "solucion": "Registrados como publicados; nada que reintentar"}

@@ -4,7 +4,7 @@
  "post_id": "kTUcvkDXo3k",
  "programado": "2026-12-26T12:30:00-03:00",
  "url": "https://www.youtube.com/watch?v=kTUcvkDXo3k",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-26T07:53:52-03:00",
  "sha256": "75ffbc98910ac280b829290a1068fe073d18561254947d4b50ee22bd73bfa5ae",
  "formato": "9:16",
@@ -31,6 +31,10 @@
   {
    "t": "2026-12-26T08:02:24-03:00",
    "miniatura": "ok (Windsor 26/12, al subir)"
+  },
+  {
+   "t": "2026-12-26T15:15:11-03:00",
+   "estado": "publicado"
   }
  ],
  "video_id": "kTUcvkDXo3k",

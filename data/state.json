@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:41:57-03:00",
+ "actualizado": "2026-12-26T15:15:38-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S050 subido por Windsor (12:30) con miniatura; S030 con miniatura y etiquetas",
+   "tarea": "S050 publicado 12:30 por Windsor; S032 programado 21:30 en Buffer",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:41:57-03:00",
+   "ultima_actividad": "2026-12-26T15:15:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S046 publicado 13:06; S052 21:00 programado",
+   "tarea": "S053 publicado 13:00; S054–S059 programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T15:17:26-03:00",
+   "ultima_actividad": "2026-12-26T15:15:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S046 publicado 12:33; S052 19:30 programado",
+   "tarea": "S053 publicado 12:30; S054–S059 programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T15:17:26-03:00",
+   "ultima_actividad": "2026-12-26T15:15:38-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 25/12 tarde: 12 ejecuciones recientes de Producción OK (P047 superado por P050/P051), sin pedidos listos sin programar",
+   "tarea": "Vigilancia 26/12 tarde: Producción sin fallas reales (2 corridas canceladas por un pedido más nuevo, sus pedidos quedaron listos)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T15:17:26-03:00",
+   "ultima_actividad": "2026-12-26T15:15:38-03:00",
    "errores": [],
    "pendientes": []
   },
