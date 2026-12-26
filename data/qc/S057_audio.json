@@ -1,0 +1,132 @@
+{
+ "pieza": "S057",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.521,
+  "BAK": 4.126,
+  "OVRL": 3.294,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.562,
+   "BAK": 4.172,
+   "OVRL": 3.352,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
+  },
+  "limite_30dB": {
+   "SIG": 3.564,
+   "BAK": 4.173,
+   "OVRL": 3.354,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.6
+  },
+  "doble_pasada": {
+   "SIG": 3.566,
+   "BAK": 4.175,
+   "OVRL": 3.358,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.554,
+   "BAK": 4.177,
+   "OVRL": 3.35,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.556,
+   "BAK": 4.183,
+   "OVRL": 3.354,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.553,
+   "BAK": 4.182,
+   "OVRL": 3.352,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.546,
+  "BAK": 4.176,
+  "OVRL": 3.344,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.0,
+  "despues": -10.3,
+  "reduccion_db": 6.3,
+  "cuadros": 88
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.22,
+   "300-1000Hz": 41.92,
+   "1000-3000Hz": 34.79,
+   "3000-6000Hz": 30.64,
+   "6000-10000Hz": 20.16,
+   "10000-16000Hz": 8.57
+  },
+  "despues": {
+   "80-300Hz": 38.8,
+   "300-1000Hz": 41.45,
+   "1000-3000Hz": 34.23,
+   "3000-6000Hz": 30.11,
+   "6000-10000Hz": 19.61,
+   "10000-16000Hz": 7.14
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.53,
+   "6000-10000Hz": -0.55,
+   "10000-16000Hz": -1.43
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.9,
+  "correlacion_con_espectro_de_voz": 0.972
+ },
+ "whisper": {
+  "palabras_antes": 110,
+  "palabras_despues": 109,
+  "diferencia": 0.0137,
+  "antes": "El último bocado te hace trampa y te encanta. 52 estudiantes y 5 chocolates sorpresa. A unos les decían, acaba el siguiente y otro y otro. A los demás, en el quinto, este es el último. Los gustos iban mezclados al azar. Ganó el más rico? Sin aviso, el quinto fue la medieval favorito del 22%. Y con el aviso, 64, casi el triple. Quizás lo exprimís porque se termina como el último día de playa. Y aho",
+  "despues": "El último bocado te hace trampa y te encanta. 52 estudiantes y 5 chocolates sorpresa. A unos les decían, acaba el siguiente y otro y otro. A los demás, en el quinto, este es el último. Los gustos iban mezclados al azar. Ganó el más rico? Sin aviso, el quinto fue la medieval favorito del 22%. Y con el aviso, 64, casi el triple. Quizás lo exprimís porque se termina como el último día de playa. Y aho"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.7,
+  "final_lufs": -15.1,
+  "final_tp": -1.6
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 38.57,
+  "duracion_despues": 38.57,
+  "cuadros_antes": 1156,
+  "cuadros_despues": 1156,
+  "aac_kbps_antes": 107,
+  "aac_kbps_despues": 167,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

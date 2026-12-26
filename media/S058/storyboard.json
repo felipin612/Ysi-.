@@ -30,7 +30,98 @@
    },
    "escenario": "playa",
    "narracion": "La arena te *cocina* los pies… y el mar, al lado, ni se entera.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "arena",
+     "t0": 0.16,
+     "t1": 0.38
+    },
+    {
+     "w": "te",
+     "t0": 0.38,
+     "t1": 0.54
+    },
+    {
+     "w": "cocina",
+     "t0": 0.54,
+     "t1": 0.9
+    },
+    {
+     "w": "los",
+     "t0": 0.9,
+     "t1": 1.04
+    },
+    {
+     "w": "pies…",
+     "t0": 1.04,
+     "t1": 1.26
+    },
+    {
+     "w": "y",
+     "t0": 1.26,
+     "t1": 1.88
+    },
+    {
+     "w": "el",
+     "t0": 1.88,
+     "t1": 2.0
+    },
+    {
+     "w": "mar,",
+     "t0": 2.0,
+     "t1": 2.18
+    },
+    {
+     "w": "al",
+     "t0": 2.18,
+     "t1": 2.44
+    },
+    {
+     "w": "lado,",
+     "t0": 2.44,
+     "t1": 2.68
+    },
+    {
+     "w": "ni",
+     "t0": 2.68,
+     "t1": 3.04
+    },
+    {
+     "w": "se",
+     "t0": 3.04,
+     "t1": 3.18
+    },
+    {
+     "w": "entera.",
+     "t0": 3.18,
+     "t1": 3.48
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la arena te cocina los pies y el mar al lado ni se entera"
+   },
+   "audio": "media/S058/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 4.04,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -43,7 +134,85 @@
    "escenario_marca": true,
    "stickers": [],
    "narracion": "Mismo sol, misma playa. ¿Por qué una *quema* y el otro no?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Mismo",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "sol,",
+     "t0": 0.32,
+     "t1": 0.6
+    },
+    {
+     "w": "misma",
+     "t0": 0.86,
+     "t1": 1.04
+    },
+    {
+     "w": "playa.",
+     "t0": 1.04,
+     "t1": 1.56
+    },
+    {
+     "w": "¿Por",
+     "t0": 1.66,
+     "t1": 1.74
+    },
+    {
+     "w": "qué",
+     "t0": 1.74,
+     "t1": 1.84
+    },
+    {
+     "w": "una",
+     "t0": 1.84,
+     "t1": 1.96
+    },
+    {
+     "w": "quema",
+     "t0": 1.96,
+     "t1": 2.26
+    },
+    {
+     "w": "y",
+     "t0": 2.26,
+     "t1": 2.34
+    },
+    {
+     "w": "el",
+     "t0": 2.34,
+     "t1": 2.44
+    },
+    {
+     "w": "otro",
+     "t0": 2.44,
+     "t1": 2.54
+    },
+    {
+     "w": "no?",
+     "t0": 2.54,
+     "t1": 2.72
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mismo sol misma playa por que una quema y el otro no"
+   },
+   "audio": "media/S058/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.28,
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "golpe",
+     "w": "quema"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -59,7 +228,84 @@
    "stickers": [],
    "fuente": "Oregon State University",
    "narracion": "Calentar agua pide unas *cinco* veces más calor que calentar arena.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Calentar",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "agua",
+     "t0": 0.38,
+     "t1": 0.64
+    },
+    {
+     "w": "pide",
+     "t0": 0.64,
+     "t1": 0.98
+    },
+    {
+     "w": "unas",
+     "t0": 0.98,
+     "t1": 1.12
+    },
+    {
+     "w": "cinco",
+     "t0": 1.12,
+     "t1": 1.48
+    },
+    {
+     "w": "veces",
+     "t0": 1.48,
+     "t1": 1.84
+    },
+    {
+     "w": "más",
+     "t0": 1.84,
+     "t1": 2.06
+    },
+    {
+     "w": "calor",
+     "t0": 2.06,
+     "t1": 2.36
+    },
+    {
+     "w": "que",
+     "t0": 2.36,
+     "t1": 2.5
+    },
+    {
+     "w": "calentar",
+     "t0": 2.5,
+     "t1": 2.88
+    },
+    {
+     "w": "arena.",
+     "t0": 2.88,
+     "t1": 3.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "calentar agua pide unas cinco veces mas calor que calentar arena"
+   },
+   "audio": "media/S058/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.68,
+   "acentos": [
+    {
+     "f": 37,
+     "tipo": "golpe",
+     "w": "cinco"
+    },
+    {
+     "f": 89,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -71,7 +317,80 @@
    "escenario_marca": true,
    "stickers": [],
    "narracion": "El agua es ese amigo que no se *calienta* con nada.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "agua",
+     "t0": 0.14,
+     "t1": 0.4
+    },
+    {
+     "w": "es",
+     "t0": 0.4,
+     "t1": 0.66
+    },
+    {
+     "w": "ese",
+     "t0": 0.66,
+     "t1": 0.78
+    },
+    {
+     "w": "amigo",
+     "t0": 0.78,
+     "t1": 1.04
+    },
+    {
+     "w": "que",
+     "t0": 1.04,
+     "t1": 1.22
+    },
+    {
+     "w": "no",
+     "t0": 1.22,
+     "t1": 1.32
+    },
+    {
+     "w": "se",
+     "t0": 1.32,
+     "t1": 1.44
+    },
+    {
+     "w": "calienta",
+     "t0": 1.44,
+     "t1": 1.86
+    },
+    {
+     "w": "con",
+     "t0": 1.86,
+     "t1": 2.0
+    },
+    {
+     "w": "nada.",
+     "t0": 2.0,
+     "t1": 2.2
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el agua es ese amigo que no se calienta con nada"
+   },
+   "audio": "media/S058/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 2.76,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "calienta"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -83,7 +402,69 @@
    "escenario_marca": true,
    "stickers": [],
    "narracion": "¿Y la arena? ¡Esa se *enciende* por cualquier cosa!",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "la",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "arena?",
+     "t0": 0.32,
+     "t1": 0.54
+    },
+    {
+     "w": "¡Esa",
+     "t0": 0.74,
+     "t1": 0.96
+    },
+    {
+     "w": "se",
+     "t0": 0.96,
+     "t1": 1.06
+    },
+    {
+     "w": "enciende",
+     "t0": 1.06,
+     "t1": 1.46
+    },
+    {
+     "w": "por",
+     "t0": 1.46,
+     "t1": 1.64
+    },
+    {
+     "w": "cualquier",
+     "t0": 1.64,
+     "t1": 1.9
+    },
+    {
+     "w": "cosa!",
+     "t0": 1.9,
+     "t1": 2.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y la arena esa se enciende por cualquier cosa"
+   },
+   "audio": "media/S058/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 2.74,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -102,7 +483,93 @@
    "escenario": "laboratorio",
    "fuente": "Oregon State University",
    "narracion": "Y encima es egoísta: el calor se queda *arriba*, casi no baja.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "encima",
+     "t0": 0.14,
+     "t1": 0.46
+    },
+    {
+     "w": "es",
+     "t0": 0.46,
+     "t1": 0.68
+    },
+    {
+     "w": "egoísta:",
+     "t0": 0.68,
+     "t1": 1.16
+    },
+    {
+     "w": "el",
+     "t0": 1.48,
+     "t1": 1.6
+    },
+    {
+     "w": "calor",
+     "t0": 1.6,
+     "t1": 1.84
+    },
+    {
+     "w": "se",
+     "t0": 1.84,
+     "t1": 2.0
+    },
+    {
+     "w": "queda",
+     "t0": 2.0,
+     "t1": 2.2
+    },
+    {
+     "w": "arriba,",
+     "t0": 2.2,
+     "t1": 2.46
+    },
+    {
+     "w": "casi",
+     "t0": 2.66,
+     "t1": 2.8
+    },
+    {
+     "w": "no",
+     "t0": 2.8,
+     "t1": 2.98
+    },
+    {
+     "w": "baja.",
+     "t0": 2.98,
+     "t1": 3.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y encima es egoista el calor se queda arriba casi no baja"
+   },
+   "audio": "media/S058/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 4.08,
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "calor",
+     "a": 48
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 69,
+     "tipo": "golpe",
+     "w": "arriba"
+    }
+   ]
   },
   {
    "tipo": "barras",
@@ -124,7 +591,84 @@
    "escenario_marca": true,
    "fuente": "ABC57 (EE. UU.), 2020",
    "narracion": "¿Cuánto? Con veintisiete grados de aire, midieron casi *cuarenta y siete*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¿Cuánto?",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "Con",
+     "t0": 0.8,
+     "t1": 1.04
+    },
+    {
+     "w": "veintisiete",
+     "t0": 1.04,
+     "t1": 1.44
+    },
+    {
+     "w": "grados",
+     "t0": 1.44,
+     "t1": 1.9
+    },
+    {
+     "w": "de",
+     "t0": 1.9,
+     "t1": 1.98
+    },
+    {
+     "w": "aire,",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "midieron",
+     "t0": 2.2,
+     "t1": 2.64
+    },
+    {
+     "w": "casi",
+     "t0": 2.64,
+     "t1": 2.84
+    },
+    {
+     "w": "cuarenta",
+     "t0": 2.84,
+     "t1": 3.04
+    },
+    {
+     "w": "y",
+     "t0": 3.04,
+     "t1": 3.24
+    },
+    {
+     "w": "siete.",
+     "t0": 3.24,
+     "t1": 3.44
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto con veintisiete grados de aire midieron casi cuarenta y siete"
+   },
+   "audio": "media/S058/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 88,
+     "tipo": "golpe",
+     "w": "cuarenta"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -140,7 +684,98 @@
    "stickers": [],
    "fuente": "J. Burn Care Res., 2023",
    "narracion": "¿Y en pleno *desierto*? Sesenta y dos. ¡Eso no es playa, es una sartén!",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "en",
+     "t0": 0.16,
+     "t1": 0.28
+    },
+    {
+     "w": "pleno",
+     "t0": 0.28,
+     "t1": 0.54
+    },
+    {
+     "w": "desierto?",
+     "t0": 0.54,
+     "t1": 1.0
+    },
+    {
+     "w": "Sesenta",
+     "t0": 1.48,
+     "t1": 1.66
+    },
+    {
+     "w": "y",
+     "t0": 1.66,
+     "t1": 1.84
+    },
+    {
+     "w": "dos.",
+     "t0": 1.84,
+     "t1": 2.02
+    },
+    {
+     "w": "¡Eso",
+     "t0": 2.74,
+     "t1": 2.96
+    },
+    {
+     "w": "no",
+     "t0": 2.96,
+     "t1": 3.12
+    },
+    {
+     "w": "es",
+     "t0": 3.12,
+     "t1": 3.24
+    },
+    {
+     "w": "playa,",
+     "t0": 3.24,
+     "t1": 3.6
+    },
+    {
+     "w": "es",
+     "t0": 3.66,
+     "t1": 3.78
+    },
+    {
+     "w": "una",
+     "t0": 3.78,
+     "t1": 4.06
+    },
+    {
+     "w": "sartén!",
+     "t0": 4.06,
+     "t1": 4.34
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 1,
+    "oido": "y en pleno desierto sesenta y dos eso no es playa es un asarten"
+   },
+   "audio": "media/S058/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 4.9,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 116,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -159,7 +794,89 @@
    "escenario_marca": true,
    "fuente": "Oregon State University",
    "narracion": "Pero mirá lo que pasa abajo: cavás un poquito y está *fresca*.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "mirá",
+     "t0": 0.2,
+     "t1": 0.4
+    },
+    {
+     "w": "lo",
+     "t0": 0.4,
+     "t1": 0.56
+    },
+    {
+     "w": "que",
+     "t0": 0.56,
+     "t1": 0.66
+    },
+    {
+     "w": "pasa",
+     "t0": 0.66,
+     "t1": 0.88
+    },
+    {
+     "w": "abajo:",
+     "t0": 0.88,
+     "t1": 1.18
+    },
+    {
+     "w": "cavás",
+     "t0": 1.18,
+     "t1": 1.86
+    },
+    {
+     "w": "un",
+     "t0": 1.86,
+     "t1": 1.98
+    },
+    {
+     "w": "poquito",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "y",
+     "t0": 2.2,
+     "t1": 2.4
+    },
+    {
+     "w": "está",
+     "t0": 2.4,
+     "t1": 2.56
+    },
+    {
+     "w": "fresca.",
+     "t0": 2.56,
+     "t1": 2.94
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "pero mira lo que pasa abajo cabas un poquito y esta fresca"
+   },
+   "audio": "media/S058/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.5,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 80,
+     "tipo": "golpe",
+     "w": "fresca"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -172,7 +889,80 @@
    "stickers": [],
    "fuente": "Techno-Science, 2025",
    "narracion": "¿El camino de los sabios? La arena *mojada*, pegadita al mar.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "camino",
+     "t0": 0.16,
+     "t1": 0.42
+    },
+    {
+     "w": "de",
+     "t0": 0.42,
+     "t1": 0.6
+    },
+    {
+     "w": "los",
+     "t0": 0.6,
+     "t1": 0.7
+    },
+    {
+     "w": "sabios?",
+     "t0": 0.7,
+     "t1": 1.1
+    },
+    {
+     "w": "La",
+     "t0": 1.36,
+     "t1": 1.52
+    },
+    {
+     "w": "arena",
+     "t0": 1.52,
+     "t1": 1.68
+    },
+    {
+     "w": "mojada,",
+     "t0": 1.68,
+     "t1": 2.12
+    },
+    {
+     "w": "pegadita",
+     "t0": 2.12,
+     "t1": 2.56
+    },
+    {
+     "w": "al",
+     "t0": 2.56,
+     "t1": 2.66
+    },
+    {
+     "w": "mar.",
+     "t0": 2.66,
+     "t1": 2.8
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el camino de los sabios la arena mojada pegadita al mar"
+   },
+   "audio": "media/S058/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.36,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "mojada"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -185,7 +975,82 @@
    "escenario_marca": true,
    "stickers": [],
    "narracion": "¿Y vos? ¿Cruzás la *arena* corriendo o te hacés el valiente?",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "vos?",
+     "t0": 0.14,
+     "t1": 0.3
+    },
+    {
+     "w": "¿Cruzás",
+     "t0": 0.88,
+     "t1": 1.32
+    },
+    {
+     "w": "la",
+     "t0": 1.32,
+     "t1": 1.48
+    },
+    {
+     "w": "arena",
+     "t0": 1.48,
+     "t1": 1.66
+    },
+    {
+     "w": "corriendo",
+     "t0": 1.66,
+     "t1": 2.14
+    },
+    {
+     "w": "o",
+     "t0": 2.14,
+     "t1": 2.28
+    },
+    {
+     "w": "te",
+     "t0": 2.28,
+     "t1": 2.38
+    },
+    {
+     "w": "hacés",
+     "t0": 2.38,
+     "t1": 2.58
+    },
+    {
+     "w": "el",
+     "t0": 2.58,
+     "t1": 2.72
+    },
+    {
+     "w": "valiente?",
+     "t0": 2.72,
+     "t1": 3.04
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y vos cruzas la arena corriendo o te haces el valiente"
+   },
+   "audio": "media/S058/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.6,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "arena"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 40.44,
+ "musica": "musica/pad_ambar.wav"
 }

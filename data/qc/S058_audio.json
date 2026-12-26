@@ -1,0 +1,132 @@
+{
+ "pieza": "S058",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.439,
+  "BAK": 4.131,
+  "OVRL": 3.232,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.517,
+   "BAK": 4.207,
+   "OVRL": 3.34,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.8
+  },
+  "limite_30dB": {
+   "SIG": 3.516,
+   "BAK": 4.207,
+   "OVRL": 3.34,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.7
+  },
+  "doble_pasada": {
+   "SIG": 3.542,
+   "BAK": 4.207,
+   "OVRL": 3.362,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.3
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.515,
+   "BAK": 4.209,
+   "OVRL": 3.34,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.6
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.54,
+   "BAK": 4.213,
+   "OVRL": 3.363,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.9
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.538,
+   "BAK": 4.213,
+   "OVRL": 3.361,
+   "tramos": 4,
+   "soplido_reduccion_db": 10.0
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.534,
+  "BAK": 4.218,
+  "OVRL": 3.36,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.9,
+  "despues": -13.7,
+  "reduccion_db": 8.8,
+  "cuadros": 74
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.02,
+   "300-1000Hz": 41.66,
+   "1000-3000Hz": 35.46,
+   "3000-6000Hz": 30.5,
+   "6000-10000Hz": 21.7,
+   "10000-16000Hz": 9.68
+  },
+  "despues": {
+   "80-300Hz": 38.6,
+   "300-1000Hz": 41.16,
+   "1000-3000Hz": 34.91,
+   "3000-6000Hz": 29.96,
+   "6000-10000Hz": 21.22,
+   "10000-16000Hz": 8.54
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.54,
+   "6000-10000Hz": -0.48,
+   "10000-16000Hz": -1.14
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.979
+ },
+ "whisper": {
+  "palabras_antes": 125,
+  "palabras_despues": 125,
+  "diferencia": 0.016,
+  "antes": "La arena te cocina los pies, y el mar al lado ni se entera. Mismo sol, misma playa, ¿por qué una quema y el otro no? Calentar agua pide unas cinco veces más calor que calentar arena. El agua es ese amigo que no se calienta con nada. Y la arena, esa se enciende por cualquier cosa. Y encima es egoísta, el calor se queda arriba, casi no baja. ¿Cuánto? Con 27 grados de aire, me dieron casi 47. ¿Y en p",
+  "despues": "La arena te cocina los pies, y el mar al lado ni se entera. Mismo sol, misma playa, ¿por qué una quema y el otro no? Calentar agua pide unas 5 veces más calor que calentar arena. El agua es ese amigo que no se calienta con nada. Y la arena, esa se enciende por cualquier cosa. Y encima es egoísta, el calor se queda arriba, casi no baja. ¿Cuánto? Con 27 grados de aire, me dieron casi 47. ¿Y en pleno"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.0,
+  "final_lufs": -15.3,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 40.6,
+  "duracion_despues": 40.533,
+  "cuadros_antes": 1215,
+  "cuadros_despues": 1215,
+  "aac_kbps_antes": 106,
+  "aac_kbps_despues": 168,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

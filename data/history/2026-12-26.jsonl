@@ -5,3 +5,23 @@
 {"t": "2026-12-26T08:04:18-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S057 y S058: 10 páginas abiertas", "100"]}
 {"t": "2026-12-26T08:04:18-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S057 noche Remotion, S058 stickman motor 2D", "100"]}
 {"t": "2026-12-26T08:04:18-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Playa, desierto, pie_arena, corte_arena, pozo_arena y 3 dibujos", "100"]}
+{"t": "2026-12-26T08:07:58-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S057", "10"]}
+{"t": "2026-12-26T08:08:30-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S057"]}
+{"t": "2026-12-26T08:08:30-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S057 (38s)", "40"]}
+{"t": "2026-12-26T08:10:58-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S057 (remotion)"]}
+{"t": "2026-12-26T08:10:59-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S057", "50"]}
+{"t": "2026-12-26T08:11:22-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S057 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-26T08:12:25-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S057: aplicada"]}
+{"t": "2026-12-26T08:12:32-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S057 (primer cuadro del video)"]}
+{"t": "2026-12-26T08:12:32-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S057", "50"]}
+{"t": "2026-12-26T08:12:40-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S057: GATE PASS"]}
+{"t": "2026-12-26T08:13:29-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S058", "10"]}
+{"t": "2026-12-26T08:13:55-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S058"]}
+{"t": "2026-12-26T08:13:56-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S058 (40s)", "40"]}
+{"t": "2026-12-26T08:17:09-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S058 (motor2d)"]}
+{"t": "2026-12-26T08:17:09-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S058", "50"]}
+{"t": "2026-12-26T08:17:35-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S058 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-26T08:18:15-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S058: aplicada"]}
+{"t": "2026-12-26T08:18:22-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S058 (primer cuadro del video)"]}
+{"t": "2026-12-26T08:18:22-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S058", "50"]}
+{"t": "2026-12-26T08:18:30-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S058: GATE PASS"]}

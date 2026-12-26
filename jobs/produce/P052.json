@@ -3,9 +3,25 @@
  "piezas": [
   "S057"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-26T08:06:00-03:00",
  "creado_por": "director",
- "nota": "S057 (IG 12:30 y TikTok 13:00 del 28/12, Remotion). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros y portada mirados antes de subir."
+ "nota": "S057 (IG 12:30 y TikTok 13:00 del 28/12, Remotion). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros y portada mirados antes de subir.",
+ "inicio": "2026-12-26T08:07:58-03:00",
+ "resultados": {
+  "S057": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S057_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S057/S057_mini_movil.jpg",
+   "duracion": 38.43,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 331
+  }
+ },
+ "fin": "2026-12-26T08:13:28-03:00"
 }
