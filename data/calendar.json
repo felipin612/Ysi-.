@@ -863,14 +863,15 @@
    "fecha": "2026-12-29",
    "hora": "16:00",
    "tipo": "corto",
-   "pieza": "S059",
+   "pieza": null,
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "26/12 08:41: listo (P054, GATE PASS, audio aceptado, 17 cuadros revisados). IG (6b2fa7ee2b0a8710743b8f99) y TikTok (6b2fa7ee73b72b98a416b9ce) 16:00 programados. | 26/12: S059 En este pueblo nadie mira el reloj (C005, ADICIONAL, ficción, voz Santiago). Pedido P054. Al quedar listo: mirar cuadros y programar IG y TikTok 16:00. No va a YouTube.",
+   "nota": "26/12 Gerente General: lugar sin pieza. S059 se retiró de Buffer por orden de Felipe (nunca se publicó) y se rehace en 3D con otro ID (C006). Es un lugar adicional: no es un hueco. | 26/12 08:41: listo (P054, GATE PASS, audio aceptado, 17 cuadros revisados). IG (6b2fa7ee2b0a8710743b8f99) y TikTok (6b2fa7ee73b72b98a416b9ce) 16:00 programados. | 26/12: S059 En este pueblo nadie mira el reloj (C005, ADICIONAL, ficción, voz Santiago). Pedido P054. Al quedar listo: mirar cuadros y programar IG y TikTok 16:00. No va a YouTube.",
    "pedido": "P054",
-   "idea": "I098"
+   "idea": "I098",
+   "estado": "retirado"
   },
   {
    "fecha": "2026-12-29",

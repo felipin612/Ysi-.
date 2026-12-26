@@ -4,14 +4,17 @@
   "estado": "pendiente",
   "prioridad": 1,
   "urgente": true,
-  "titulo": "Roblox 3D con preguntas + 'En este pueblo' (≈1 min), rehacer S059, seguir con el otro estilo nuevo; informe con MP4; portadas con FORGEGUI",
+  "titulo": "Roblox 3D de casi 1 minuto, más piezas del otro estilo nuevo, informe con MP4 y portadas de alto CTR",
   "decision": "Órdenes de Felipe (correos 26/12 23:16 y 23:28 UTC). Los dos pedidos de S059 se sacaron de Buffer el 26/12 (programados, nunca publicados).",
   "que_hacer": [
-    "Roblox: mantener el formato de preguntas combinado con 'En este pueblo…' y similares; narrativa más dinámica; ≈ 60 s; gancho de los primeros 5 s impactante e intrigante. Hecho COMPLETAMENTE en 3D (estética Roblox viral en TikTok): excepción autorizada por Felipe a la regla 'no 3D' del 20/12, solo para este estilo (Blender bpy + Three.js + Node). Investigar referencias actuales (visual, animación, cámara, narración) y anotarlas en research/r022. Rehacer S059 desde cero con estas pautas. Actualizar skills/roblox-in-this-town.",
-    "Sonido 'HUSS': Felipe pidió usar exactamente el audio del video de referencia. No se hace: es audio de otro creador (regla 7). Se mide su forma (duración, espectro, ritmo) y se sintetiza uno propio equivalente. Ver respuesta a Felipe.",
-    "Roblox es PRUEBA: 3 estilos en comparación (Roblox, el nuevo formato de referencia, y los Shorts de curiosidades) para ver cuál consigue más vistas. No concentrar la producción en Roblox: producir más piezas del OTRO estilo nuevo (el segundo formato de referencia que mandó Felipe; identificar cuál es en skills/ y r021) en paralelo.",
-    "Informes (desde el de hoy y los siguientes): sección 'Videos producidos' con los MP4 finales de todo lo creado en el período, abribles en el celular. Gmail admite adjuntos hasta 25 MB: adjuntar los MP4 que entren y, para el resto, enlace directo de descarga (release p-<ID> del repo). Actualizar pipeline/INFORME.md.",
-    "Portadas y miniaturas (16:9 y 9:16) de los 3 estilos: usar FORGEGUI (10.000 créditos de Felipe). Si se agotan, ElevenLabs (créditos de su suscripción) o ChatGPT hasta su límite de imágenes. Todas pensadas para el mayor CTR: investigar a fondo (composición, contraste, color, luz, expresión, jerarquía, tipografía, texto, curiosidad), referencias de YouTube/TikTok/IG, cada portada con identidad propia. Seguir miniatura_check y la regla de variedad. FORGEGUI no figura entre las herramientas conectadas de esta tarea: el ciclo de Producción debe comprobar si tiene conector; si no, usar el respaldo y avisar en el informe."
+    "ORDEN DEL DÍA. Primero los 2 Shorts del 29/12 (C001). Después las etapas A, B, C y D, en ese orden. Si no alcanza el tiempo, se avanza lo que se pueda y se anota; ningún Short diario se pierde por esta orden.",
+    "A. INFORME CON MP4 (27/12 a la mañana, antes del informe de las 20:00). Agregar a pipeline/INFORME.md la sección 'Videos producidos': todo lo producido desde el informe anterior, con título, estilo, duración y enlace directo al MP4 del release p-<ID>. Adjuntar además los que entren: la suma de archivos no puede pasar de 17 MB, porque al enviarlos crecen cerca de un tercio y el tope es 25 MB. Hoy cada Short pesa de 7 a 13 MB: entra 1, a veces 2. El primer informe incluye también S057, S058 y S059 (esta última marcada 'retirada, no se publica'). Los largos (L009 pesa 99 MB) van solo con enlace. Comprobar cada enlace antes de enviar con una descarga parcial (curl -L -r 0-99; debe dar 206): con curl -I da 401 aunque el enlace funcione. GitHub entrega el archivo como descarga, así que el informe debe decir 'tocar, descargar y abrir'; el adjunto es el que se ve directo.",
+    "B. SONIDO HUSS (27/12). El adjunto del 26/12 es SOLO el sonido: una grabación de 3,2 s de un TikTok de efectos, sin nada del estilo visual. Rehacer huss() en pipeline/sfx_sinteticos.py con las medidas de 'medidas_huss'. El actual es aire de 0,36 s sin tono; el de referencia tiene una 'u' con voz y después una 's'. No usar ni guardar en el repo el audio de referencia.",
+    "C. ROBLOX 3D. (1) Módulo nuevo motor2d/web/estilos/bloques3d.js con Three.js en perspectiva: personajes y pueblo de cajas propios, luz de sol, sombras suaves, plástico mate y cámara que siempre se mueve despacio. Se elige Three.js porque el motor ya filma con él en Actions; Blender queda de respaldo. (2) Prueba de 6 a 8 s con el gancho y medir segundos por cuadro: un minuto son unos 1.700 cuadros y el trabajo no puede pasar de 300 minutos. Si no entra, bajar sombras antes que resolución. (3) Mirar la prueba; si parece 2D o vacía, corregir antes de seguir. (4) Recién ahí rehacer la idea del reloj con otro ID (no pisar S059).",
+    "GUION DE LA PIEZA 3D: 52 a 57 s (R02 admite hasta 59 s; no se toca rules.json). Seg. 0-2: la regla absurda dicha y escrita, con algo imposible ya pasando en cuadro. Seg. 2-5: la pregunta que abre la duda. Después 3 a 5 ejemplos que suben, el 'huss' al romper la regla, giro, remate y pregunta final. Plano nuevo cada 1 a 3 s, subtítulos grandes palabra por palabra lejos del borde inferior y caras hacia la cámara. Voz Santiago a su ritmo. Sin fecha en el calendario hasta tener GATE PASS y cuadros mirados; después, Instagram y TikTok a las 16:00, adicional, máximo 1 cada 2 días.",
+    "OTRO ESTILO NUEVO. Se toma como 'el otro formato de referencia' el de @proyecto_atom (correos del 13 y 14/12) hecho con motor2d y estilo cine: es la única otra referencia de formato que consta en CLAUDE.md. Es una interpretación. Desde el 30/12, 3 de cada 4 Shorts diarios van en ese estilo (ver C001). Los tres grupos a comparar son: bloques 3D, motor2d cine y Remotion.",
+    "D. PORTADAS. FORGEGUI no se puede usar desde las tareas: no hay conector en la sesión y su web pide iniciar sesión. Rige el respaldo que Felipe autorizó: imagen con ElevenLabs (creative_generate_image; estimado hoy 190 créditos por imagen con gpt-image-2.5-sunburst). Tope: 2 imágenes por pieza y 800 créditos por día, y nunca si peligra la reserva de voz de los Shorts. La imagen va SIN texto; el texto lo pone Miniatura.jsx y todo pasa miniatura_check.py. Empezar con 1 pieza, comparar a 168 px con la portada de siempre y usar la que se lea mejor. En el informe, decir con qué se hizo cada portada.",
+    "Actualizar skills/roblox-in-this-town (vía skills/_generar.py) y escribir research/r022 con lo aprendido en C."
   ],
   "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
   "avance": [
@@ -19,6 +22,29 @@
       "fecha": "2026-12-26",
       "que": "Orden recibida. S059 (IG y TikTok, programada 29/12) retirada de Buffer.",
       "falta": "Todo lo demás."
+    },
+    {
+      "fecha": "2026-12-26",
+      "que": "Control del Gerente General 20:41: orden reescrita en etapas para que se pueda ejecutar mañana. Bajé y medí el adjunto (es solo el sonido, no una guía visual), comprobé el peso y los enlaces de los MP4, pedí el costo de una imagen sin generarla y saqué S059 del calendario.",
+      "falta": "Etapas A a D. Lo primero mañana, después de los Shorts: el informe con MP4."
     }
-  ]
+  ],
+  "medidas_huss": {
+    "origen": "Medido por el Gerente General el 26/12 sobre el adjunto de Felipe; solo medidas, sin guardar el audio.",
+    "golpes_por_grupo": 3,
+    "separacion_entre_golpes_s": 0.2,
+    "duracion_del_grupo_s": 0.55,
+    "pausa_entre_grupos_s": 0.4,
+    "cada_golpe": "0,10 s de 'u' con voz: el tono sube de unos 340-400 Hz a unos 450 Hz y vuelve a bajar, con armónicos; después 0,10 s de 's' de aire, con la energía centrada en 5 a 10 kHz y unos 14 dB más baja"
+  },
+  "evidencia": "DATO: Felipe pidió estos cambios el 26/12; el adjunto se bajó y se midió hoy; los MP4 de S056 a S059 pesan de 7 a 13 MB y L009 99 MB. GUÍA DE TERCEROS (Townrule y Blox Dev Guides; una vende una herramienta y la otra cobra por afiliados; sin mediciones): regla en la primera frase, planos de 1 a 3 s, cámara lenta en todos los planos, subtítulos grandes. HIPÓTESIS: que el 3D y el nuevo 'huss' consigan más vistas; no hay datos propios.",
+  "fuentes": [
+    "https://townrule.com/guides/how-to-make-roblox-style-story-videos/",
+    "https://bloxdevguides.com/guides/in-this-town-roblox-video/",
+    "https://www.forgegui.com/"
+  ],
+  "metrica": "Mediana de vistas y segundos vistos en Instagram y TikTok por estilo (bloques 3D, motor2d cine, Remotion), con al menos 5 piezas por grupo publicadas en las mismas semanas",
+  "linea_base": "20 al 26/12 (Windsor, 26/12): TikTok 343 vistas y 10,4 s de mediana (n = 13); Instagram 140 vistas y 10,8 s (n = 13)",
+  "criterio": "Con 5 piezas por grupo, el estilo de mayor mediana gana lugar en el calendario. Para revertir: dejar de producir bloques 3D, volver a la alternancia de C001 y a las portadas de Miniatura.jsx; nada de lo publicado se toca.",
+  "resultado": null
 }

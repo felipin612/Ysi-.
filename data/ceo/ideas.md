@@ -55,3 +55,8 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 
 ## 8. Duración de los Shorts (25/12): no cambiar
 - [OverseerOS](https://www.overseeros.com/blog/best-youtube-shorts-length) midió 16.537 videos de 1.137 canales (sep–oct 2026, muestra no aleatoria, vende herramientas). Dentro de un mismo canal, los de 16 a 30 s le ganan a los de 31 a 60 s en el 57 % de los casos, con una ventaja de 1,09 veces. Es poco para tocar los 30–45 s actuales.
+
+## 9. Preguntas en el gancho de TikTok (26/12): ya no es solo pista, falta aislarla
+- **Dato propio (Windsor, 26/12):** los Shorts que empiezan con pregunta se ven 11,7 s contra 6,3 s del resto (n = 7 y 32), y llegan al final 7,4 % contra 4,7 %.
+- **Cuidado:** casi todos son posteriores al 18/12, cuando también cambiaron el estilo visual y los guiones. No se puede atribuir a la pregunta sola.
+- **Prueba:** 5 y 5 en la misma semana, cuando cierre C001. Actualiza el punto 4.

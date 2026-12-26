@@ -8,7 +8,7 @@ Orden de Felipe (chat 22/12/2026): el Gerente General investiga todos los días 
 3. **Gerente General:** al día siguiente comprueba que se haya tomado; cuando hay muestra suficiente (≥ 5 piezas por grupo) la cierra con `resultado`.
 
 ## Estados
-`pendiente` → `en_curso` → `implementada` → `funciona` | `revertida`. También `rechazada` (Producción explica por qué en `avance`: choca con una regla, no es viable o falta un dato).
+`pendiente` → `en_curso` → `implementada` → `funciona` | `revertida`. `cancelada`: el Gerente General la cerró sin medirla (la reemplaza otra orden); el motivo queda en `resultado`. También `rechazada` (Producción explica por qué en `avance`: choca con una regla, no es viable o falta un dato).
 
 ## Límites
 - Mandan siempre las "Reglas que nunca se rompen" de CLAUDE.md: costo cero, GATE PASS, nada inventado, nada borrado, nada copiado.

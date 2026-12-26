@@ -1,7 +1,7 @@
 {
   "id": "C005",
   "fecha": "2026-12-25",
-  "estado": "en_curso",
+  "estado": "cancelada",
   "prioridad": 1,
   "urgente": false,
   "titulo": "Estilo Roblox 'In This Town': módulo de motor 2D, voz confirmada y primera pieza de prueba",
@@ -38,7 +38,12 @@
       "fecha": "2026-12-26",
       "que": "S059 lista (P054, segundo intento) y programada el 29/12 a las 16:00 en IG y TikTok. El primer intento falló en R10: el GATE pide una sección Fuentes también en la ficción; se escribió que es historia original, sin tocar rules.json.",
       "falta": "Medir contra los Shorts normales de esos días. Decidir la segunda regla del pueblo. Nadie escuchó la voz a oído."
+    },
+    {
+      "fecha": "2026-12-26",
+      "que": "Control del Gerente General 20:41: cerrada para que no se contradiga con C006 (15-30 s en 2D contra 1 minuto en 3D).",
+      "falta": "Nada. Sigue en C006."
     }
   ],
-  "resultado": null
+  "resultado": "Cancelada el 26/12 y reemplazada por C006: Felipe no aprobó el resultado 2D (S059, nunca publicada) y pidió 3D de un minuto. No hay datos de audiencia: no se sabe si el estilo funciona. Se conservan la voz Santiago, la idea del reloj, las reglas de propiedad intelectual y el módulo roblox.js, que no se usa en piezas nuevas."
 }
