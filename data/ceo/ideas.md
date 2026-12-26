@@ -44,3 +44,14 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 ## Actualización del punto 3 · Monetización (24/12): confirmado
 - El nivel de 500 suscriptores pide 3 millones de vistas **calificadas** de Shorts en 90 días y 3 subidas públicas en ese plazo ([YouTube](https://support.google.com/youtube/answer/13429240)). YouTube define las calificadas como vistas con interés ("engaged views") de Shorts públicos ([blog oficial, 12/08/2026](https://blog.youtube/news-and-events/youtube-monetization-qualified-watch-hours-shorts-views/)).
 - Llevamos 13.361 (0,45 %), no 26.666. Desde hoy el tablero usa ese número.
+
+## 7. Que los guiones no suenen todos iguales (25/12) · primera de la fila cuando se cierren órdenes
+- **Dato propio:** desde S044, los 13 Shorts terminan con una pregunta o un pedido de escribir, etiquetar o mandarlo. De los 12 que van de S045 a S056, 9 usan "ojo" como giro. `guion_check.py` empuja a eso: "pero ojo" está entre los conectores que recomienda.
+- **Dato externo:** YouTube no monetiza lo que "looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel", y mira el canal entero ([Tubefilter, 13/07/2026](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/); [TechCrunch, 20/07/2026](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/)). No publica un límite. La página oficial no se pudo abrir.
+- **Hipótesis:** variar giros y cierres baja ese riesgo y cansa menos. No hay prueba de que hoy nos quite vistas: la política habla de cobrar, no de recomendar.
+- **Qué hacer:** `guion_check.py` compara cada guion con los 6 anteriores y falla si repite el mismo giro ("ojo", "resulta que", "lo más loco") en más de 2. Rotar 4 cierres sin perder la pregunta final que pidió Felipe: elegir entre dos opciones, contar una experiencia, adivinar un dato, desafío para probar en casa.
+- **Métrica:** repeticiones por cada 6 guiones, y comentarios cada 1.000 vistas.
+- **Por qué no salió como orden:** hay 5 abiertas y no es urgente; faltan 470 suscriptores para poder pedir la monetización.
+
+## 8. Duración de los Shorts (25/12): no cambiar
+- [OverseerOS](https://www.overseeros.com/blog/best-youtube-shorts-length) midió 16.537 videos de 1.137 canales (sep–oct 2026, muestra no aleatoria, vende herramientas). Dentro de un mismo canal, los de 16 a 30 s le ganan a los de 31 a 60 s en el 57 % de los casos, con una ventaja de 1,09 veces. Es poco para tocar los 30–45 s actuales.

@@ -13,7 +13,8 @@
     "Control: snapshot.py termina con error si falta una de las 3 listas o si aprendizaje.py cruza menos de 30 Shorts. Con el archivo modelo cruza 47.",
     "Escribir en CLAUDE.md, ciclo de las 19:30, que el snapshot se arma con ese comando y que aprendizaje.py corre después. No borrar ni reescribir los snapshots viejos.",
     "En pipeline/INFORME.md, sección F: antes de informar una falla, revisar data/ceo/ y meta.largo_relacionado. El informe del 23/12 marcó dos fallas que no lo son: S040 y S041 están en borrador por decisión del 22/12 (temas repetidos) y NO se reprograman; las leyendas de delfines (S012) y tiburón (S019) sí tienen su largo (L003 y L005) y NO se tocan.",
-    "Agregado 24/12: el ciclo de Producción de la mañana revisa si existe data/stats/<ayer>.json. Si falta, arma el snapshot con --fecha <ayer> y corre aprendizaje.py sobre ese archivo, y lo dice en un evento. Para el 24/12 los datos ya están guardados: data/ceo/datos/2026-12-24_por_pieza.json (no hace falta volver a pedirlos)."
+    "Agregado 24/12: el ciclo de Producción de la mañana revisa si existe data/stats/<ayer>.json. Si falta, arma el snapshot con --fecha <ayer> y corre aprendizaje.py sobre ese archivo, y lo dice en un evento. Para el 24/12 los datos ya están guardados: data/ceo/datos/2026-12-24_por_pieza.json (no hace falta volver a pedirlos).",
+    "Agregado 25/12: pedir además a Windsor el conector youtube_public (cuenta @YSI-123-r1o), dos consultas separadas porque no se pueden mezclar: (a) video, video_title, published_at, video_length, video_view_count, video_like_count, video_comment_count; (b) subscriber_count, view_count, video_count. Guardarlo en el snapshot como youtube_publico, con hora de consulta, por medio de --resumen (no reemplaza youtube.por_video ni cambia lo que lee aprendizaje.py). En el informe, usar ese contador para las vistas de los Shorts de los últimos 3 días y para los suscriptores, y decir que es el contador público."
   ],
   "evidencia": "DATO: el último análisis automático es data/aprendizaje/2026-12-20.md. Los snapshots del 22 y 23/12 no traen las listas por publicación que lee aprendizaje.py; el evento del 23/12 20:00 confirma que no corrió. DATO: con los mismos campos pedidos a Windsor el 23/12 a la noche, el análisis volvió a correr sin tocar el código: 93 publicaciones de 47 Shorts (data/ceo/datos/2026-12-23_aprendizaje.md). HIPÓTESIS: con el formato fijo por código, el ciclo de las 19:30 deja de cambiarlo de un día a otro.",
   "metrica": "Días seguidos con data/aprendizaje/<fecha>.md generado",
@@ -29,6 +30,11 @@
       "fecha": "2026-12-24",
       "que": "Control del Gerente General 20:41: snapshot.py funciona con filas reales de Windsor (SNAPSHOT OK: 99 publicaciones de 49 Shorts) y aprendizaje.py corre con su salida. El ciclo de las 19:23 no llegó a usarlo: su sesión falló al arrancar con ACCESS_DENIED a los 10 segundos. No es una falla de esta orden. Guardé el snapshot y el análisis en data/ceo/datos/.",
       "falta": "La cuenta de 5 días seguidos empieza el 25/12."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "Control del Gerente General 20:41: día 1 de 5 cumplido. data/stats/2026-12-25.json con SNAPSHOT OK y data/aprendizaje/2026-12-25.md generado (104 publicaciones de 50 Shorts). Hallazgo: el dato privado de YouTube viene atrasado. A la noche no traía S044, S028 ni S045, y mostraba 363 vistas para S035 cuando el contador público decía 927. Probé youtube_public: responde y es gratis con la conexión actual.",
+      "falta": "4 días seguidos más (26 al 29/12) y sumar el contador público."
     }
   ],
   "resultado": null

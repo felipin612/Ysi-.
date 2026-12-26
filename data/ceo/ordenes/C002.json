@@ -54,6 +54,11 @@
       "fecha": "2026-12-25",
       "que": "S045 subido por Windsor (s1jwoXDEGOQ), privado con publish_at 25/12 12:30 ART, con etiquetas. S044 salió 24/12 12:30 y S028 21:10 por Buffer sin rechazo. S028 con miniatura y etiquetas.",
       "falta": "S045: poner miniatura al salir (rama publicar ya no la tiene; usar el release p-S045 S045_mini.jpg) y comprobar que salió. A la noche, S030 21:20. 26/12: S050 por Windsor."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "Control del Gerente General 20:41: S045 salió 12:30 por Windsor. Contador público de YouTube (Windsor youtube_public, 25/12 ~20:50): S037 1.525, S034 1.468, S029 1.313, S028 1.031, S045 977, S044 951, S035 927. S030 salió 21:20 por Buffer, sin rechazo. Van 8 Shorts en 4 días; los 7 anteriores tienen mediana 1.031 y de 8 horas a 3 días publicados. El límite del criterio (25 % menos que la mediana previa de 1.061) es 796.",
+      "falta": "26/12: S050 por Windsor 12:30 y S032 por Buffer 21:30. Medir el 29/12 con el contador público, porque el dato privado por video llega con 1 o 2 días de atraso."
     }
   ],
   "resultado": null

@@ -30,6 +30,11 @@
       "fecha": "2026-12-25",
       "que": "L009 con Luca listo (P049): GATE PASS, audio aceptado, 13:59, 56 cuadros revisados, 105 de 105 frases del conector. Archivo cambiado en Buffer (asset 6b2e76581f019993af9601ff), sale 28/12 21:50. Whisper oye la última palabra de las 105 frases; 32 quedaron marcadas solo por pausas o cifras.",
       "falta": "Que salga el 28/12 y ponerle miniatura y etiquetas. Nadie lo escuchó a oído."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "Control del Gerente General 20:41: tomada a la mañana y cumplida en lo que depende de Producción. S054 y L009 están en Buffer con los archivos nuevos (26/12 19:30 y 21:00; 28/12 21:50), con GATE PASS y audio aceptado según el registro de Producción.",
+      "falta": "Se cierra cuando salgan las dos piezas, el 28/12 a la noche."
     }
   ],
   "resultado": null

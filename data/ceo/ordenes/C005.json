@@ -11,10 +11,11 @@
     "Agregar a motor2d el módulo web/estilos/roblox.js: personaje de cajas (3 tonos planos por cara), casas y árboles de caja, cámara ortográfica fija, subtítulos palabra por palabra, efecto 'huss'. Misma interfaz que render.mjs; storyboard con estilo_visual 'roblox' y motor 'motor2d'. Probar con un storyboard de prueba antes de producir.",
     "Confirmar la voz: generar UNA frase con narrador_roblox (Santiago 15bJsujCI3tcDWeoZsQP) y, si no queda plana y natural, probar Rada (HJmys3t5KLr6DUWl0kSe); fijar el ganador en pipeline/voice.json. Una generación por frase, respetando account_get_usage y la reserva de Shorts.",
     "Elegir 1 regla del banco inicial (r021) o una propia, escribir guion con GATE de guion, producir 1 pieza de 15-30 s con GATE PASS y revisar hoja_control. Publicar solo con GATE PASS y audio aceptado.",
-    "Si el video de referencia de Felipe (correo 25/12 02:09 UTC) llega al repo, medirlo con estudio_estilo.yml y ajustar la skill."
+    "Si el video de referencia de Felipe (correo 25/12 02:09 UTC) llega al repo, medirlo con estudio_estilo.yml y ajustar la skill.",
+    "Decisión 25/12: las piezas de este estilo son ADICIONALES y no ocupan un lugar de los 2 Shorts diarios de curiosidades. El 28/12 19:30 queda para un Short de curiosidades con motor2d (C001). La primera pieza Roblox va el 29/12 a las 16:00 en Instagram y TikTok; si no llega bien, se corre de día. No va a YouTube hasta tener 5 piezas medidas, para no ocupar el cupo de C002. Actualizar la nota del 28/12 19:30 en data/calendar.json."
   ],
   "evidencia": "DATO: el formato 'In This Town' (origen 13/11/2026, TikTok) es una tendencia con la fórmula regla → escalada → excepción → remate (fuentes de terceros en r021). HIPOTESIS: puede traer vistas nuevas; no hay datos propios todavía.",
-  "metrica": "Retención y vistas de las piezas Roblox contra los Shorts normales (≥ 5 piezas por grupo)",
+  "metrica": "Retención y vistas de las piezas Roblox contra los Shorts normales (≥ 5 piezas por grupo). Medir en Instagram y TikTok, contra los Shorts normales de las mismas semanas.",
   "linea_base": "Shorts de datos curiosos actuales (data/stats)",
   "criterio": "Funciona si, con ≥ 5 piezas, supera la mediana de vistas o retención de los Shorts normales. Para revertir: dejar de producir el estilo; no se toca nada de lo demás.",
   "avance": [
@@ -22,6 +23,11 @@
       "fecha": "2026-12-25",
       "que": "Módulo motor2d/web/estilos/roblox.js hecho y probado en fotogramas (motor2d/pruebas/pueblo_bloques.json, sin voz, no se publica): personaje de cajas con cara plana y lip-sync, vecinos con otra ropa/piel, pueblo de día y de noche con 3 capas, y respiración 'huss' (campo de escena huss: [segundos]). Se activa con estilo_visual 'roblox' y motor 'motor2d'. Los estilos anteriores siguen igual (S056 mirado después del cambio).",
       "falta": "Una frase de prueba con narrador_roblox, dibujar un reloj de pueblo y 2 o 3 objetos de bloques, sonido 'huss' propio, y escribir y producir la primera pieza. Lugar previsto: 28/12 19:30. El video de referencia de Felipe sigue sin poder bajarse."
+    },
+    {
+      "fecha": "2026-12-25",
+      "que": "Control del Gerente General 20:41: orden tomada el mismo día. Comprobado que existe motor2d/web/estilos y la prueba pueblo_bloques.json. Decidido el lugar de la primera pieza (ver que_hacer).",
+      "falta": "Frase de prueba de la voz, objetos de bloques, sonido propio y primera pieza."
     }
   ],
   "resultado": null
