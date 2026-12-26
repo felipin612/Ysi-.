@@ -28,6 +28,11 @@
       "fecha": "2026-12-25",
       "que": "Control del Gerente General 20:41: orden tomada el mismo día. Comprobado que existe motor2d/web/estilos y la prueba pueblo_bloques.json. Decidido el lugar de la primera pieza (ver que_hacer).",
       "falta": "Frase de prueba de la voz, objetos de bloques, sonido propio y primera pieza."
+    },
+    {
+      "fecha": "2026-12-26",
+      "que": "Voz confirmada por medición (Santiago, más plana que Rada). Sonido huss propio sintetizado, gallina y reloj con ojo. Primera pieza escrita (S059, el reloj), 8 tomas generadas y pedido P054. Si motor2d falla, el pedido falla: este estilo no sale con Remotion.",
+      "falta": "Mirar cuadros al quedar listo y programar 29/12 16:00 en IG y TikTok. Nadie escuchó la voz a oído. El video de referencia sigue sin llegar."
     }
   ],
   "resultado": null
