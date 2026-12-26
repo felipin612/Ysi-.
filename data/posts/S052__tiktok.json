@@ -4,7 +4,7 @@
  "post_id": "6b2bb0fab55a186b85659804",
  "programado": "2026-12-25T21:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-23T08:31:13-03:00",
  "sha256": "c4306d6eb891eb86f7afb7c366a3ca84f363f6a8670cac6f786fbffa5fd7f92e",
  "formato": "9:16",
@@ -22,7 +22,16 @@
   {
    "t": "2026-12-25T08:38:07-03:00",
    "version": "voz a su ritmo, sin atempo (25/12)"
+  },
+  {
+   "t": "2026-12-26T08:02:48-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-26T08:02:48-03:00",
+   "publicado": "2026-12-25T21:03:34-03:00"
   }
  ],
- "version": "voz a su ritmo, sin atempo (25/12)"
+ "version": "voz a su ritmo, sin atempo (25/12)",
+ "publicado": "2026-12-25T21:03:34-03:00"
 }
