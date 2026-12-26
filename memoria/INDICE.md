@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-26T08:04
-196 entradas vigentes de 206 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-26T08:41
+204 entradas vigentes de 215 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -21,6 +21,7 @@
 ## edicion
 - M0057 [regla] Edición dinámica: retención al máximo (2026-12-12)
 - M0154 [regla] Videos en 2D con motor propio Blender + Three.js + Node.js (2026-12-20)
+- M0210 [correccion] 'cara' ya no pone el sticker de precio (2026-12-26)
 - M0023 [preferencia] Estilo visual flat/stickman/noche (2026-12-10)
 - M0024 [preferencia] Ilustraciones y stickers temáticos (2026-12-10)
 - M0059 [preferencia, hipótesis] Swish suave solo en barridos (a confirmar) (2026-12-12)
@@ -84,7 +85,6 @@
 - M0189 [regla] Respetar el ritmo de cada voz de ElevenLabs (2026-12-24)
 - M0191 [regla] Ritmo de voz respetado en todas las voces y videos (2026-12-24)
 - M0192 [regla] Voz del largo: Luca (2026-12-24)
-- M0195 [regla] Voz distinta para el estilo Roblox (2026-12-25)
 - M0089 [preferencia] Método: bajar audios del conector vía Actions (2026-12-14)
 
 ## youtube

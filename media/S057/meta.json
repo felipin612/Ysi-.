@@ -217,9 +217,18 @@
     "imagenes_acompanan": true,
     "final_genera_interaccion": true
    },
-   "ciclos": 2,
-   "ajustes": "Se sacó una escena sobre los sabores (quedó en la descripción) y se cambió el cierre: en lugar de pedir que etiqueten, propone una prueba en casa."
+   "ciclos": 4,
+   "ajustes": "v1: portada cortada y objeto tapado por la cabeza. v2: balbuceo en s06. v3: tarjeta de barras sobre los subtítulos. Todo corregido."
   },
   "hipotesis_aprendizaje": "cierre con desafío para probar en casa, en lugar de pedir etiqueta: medir comentarios"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: un bombón gigante y \"Queda uno\"; se corrigió el texto cortado.",
+  "voz": "Sí: 11 tomas de Marcos; s06 se rehízo por un balbuceo. Whisper duda en s03 (junta \"A unos\"). Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: bombón, dos diálogos, 22 %, barras 22 contra 64, examen.",
+  "recursos": "Alcanzan; s05, s08 y s09 tienen bastante fondo vacío.",
+  "ritmo": "Sí: 11 escenas en 37,8 s.",
+  "profesional": "Sí, en la v3: 20 cuadros revisados; la tarjeta de barras ya no tapa los subtítulos.",
+  "ganas_de_compartir": "Sí: se puede probar en la mesa."
  }
 }

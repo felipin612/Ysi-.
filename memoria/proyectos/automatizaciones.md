@@ -12,6 +12,11 @@ M0032 · preferencia · automatizaciones · Herramientas libres sin pedir permis
    Blender, Node.js, Three.js, Remotion, ffmpeg y librerías npm/pip se usan sin pedir autorización, en Actions o la nube, con costo cero y todo pasa por GATE.
    fuente: correo 03/12 · registrada 2026-12-10T18:54
 
+## conocimiento
+M0215 · conocimiento · automatizaciones · GATE R10 y la ficción
+   R10 exige la palabra Fuentes en la descripción. En piezas de ficción (pueblo de bloques) se escribe 'Fuentes: historia original de ¿Y SI...?, sin datos del mundo real.' No se toca rules.json.
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:32
+
 ## error
 M0036 · error · automatizaciones · Video de más de 100 MB no se pudo subir (P008/L003)
    qué: Producir y publicar L003

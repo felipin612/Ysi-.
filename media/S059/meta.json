@@ -116,5 +116,13 @@
   "motivo": "todos miran la hora sin darse cuenta",
   "a_quien": "el amigo que mira la hora cada cinco minutos"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: \"No lo mires\" y el reloj.",
+  "voz": "Sí: 8 tomas de Santiago, planas. Whisper confunde s03, s04 y s06 con frases que suenan igual. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: gato, gallina, reloj que abre un ojo.",
+  "recursos": "Sí; en s03 el libro representa a la escuela.",
+  "ritmo": "Sí: 8 escenas en 26,6 s; 5 respiraciones propias.",
+  "profesional": "Sí: 17 cuadros revisados; los brazos abiertos salen un poco del cuadro en s02 a s04.",
+  "ganas_de_compartir": "Por ver: es la primera pieza de este estilo."
+ }
 }

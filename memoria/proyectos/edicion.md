@@ -26,6 +26,11 @@ M0063 · puntual · edicion · Pedir a Felipe el canal de referencia de edición
    El correo del 12/12 dejó vacío '[PEGAR AQUÍ NOMBRE O CANAL]'. Pedido en la respuesta; cuando lo mande, analizar ritmo/transiciones/subtítulos/SFX y adaptar sin copiar (r012).
    fuente: correo 12/12 20:56 · registrada 2026-12-12T21:12
 
+## correccion
+M0210 · correccion · edicion · 'cara' ya no pone el sticker de precio
+   ilustraciones.py ponía una etiqueta de precio cuando la voz decía 'cara' en el sentido de rostro (pasó en S056). Se sacó 'cara' del diccionario; para precio quedan caro, cuesta, vale.
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
+
 ## decision
 M0060 · decision · edicion · SFX nuevos se mezclan después de la limpieza de voz
    capa_sfx.py corre después de limpiar_voz en produce.py: si los SFX estuvieran en el render, DeepFilterNet los trataría como ruido y efectos_fit no los conoce. Tiempos únicos en storyboard (acentos, sticker.a) para que imagen y sonido coincidan.
@@ -49,6 +54,13 @@ M0062 · error · edicion · El texto del gancho quedaba cortado a la izquierda 
    solución: Con acentos (edición dinámica) el gancho solo empuja a 1,03; la cámara de Video.jsx hace impacto y golpes con paralaje
    la próxima: Probar fotogramas 16:9 a los 2-4 s del gancho cuando se toque la cámara
    fuente: ciclo Correo 13/12 · registrada 2026-12-12T21:12
+M0213 · error · edicion · La tarjeta blanca tapaba los subtítulos; GATE PASS no lo detecta
+   qué: Escena barras de Remotion en 9:16 (S057)
+   falló: La tarjeta blanca tapaba los subtítulos; GATE PASS no lo detecta
+   causa: Tarjeta centrada de 1.300 px de alto que llega a la línea de subtítulos
+   solución: Barras vertical más baja y corrida hacia arriba en Scenes.jsx
+   la próxima: En los cuadros previos mirar barras y tarjetas altas con subtítulo de 2 palabras o más
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:32
 
 ## metodo
 M0061 · metodo · edicion · Cámara con paralaje para no cortar textos
@@ -57,6 +69,9 @@ M0061 · metodo · edicion · Cámara con paralaje para no cortar textos
 M0177 · metodo · edicion · Motor 2D: mirar fotogramas en la nube antes del pedido
    En la sesión: cd motor2d && npm ci; CHROME_BIN=/usr/bin/google-chrome node motor2d/render.mjs <storyboard> /tmp/x.mp4 --stills=carpeta@1,2.5 (segundos). Igual en render/ con --still=png@seg (hay que poner dur). Evita gastar un pedido por un texto tapado. Tipos nuevos lista (≤4) y barras (≤3); animados disco y chicle.
    fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
+M0208 · metodo · edicion · Escenarios playa y desierto, y 6 dibujos nuevos
+   motor2d: escenario playa/desierto con escenario_marca true (si no, aparece el pasto del tema); dibujos animados pie_arena, corte_arena, pozo_arena, reloj_ojo; dibujos bombon, examen, ojotas, gallina. En Remotion, un objeto en la mano con pose sorpresa queda tapado por la cabeza: usar objeto_grande.
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0022 [reemplazada → M0059] Sin whoosh de transición

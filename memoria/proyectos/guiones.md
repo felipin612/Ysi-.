@@ -45,6 +45,9 @@ M0098 · decision · guiones · Primeros Shorts con estilo cine (S036-S039)
 M0178 · decision · guiones · viral.py acepta la siguiente del ranking
    El control exigía siempre la n.º 1 del descubrimiento, aunque ya tuviera pieza. Ahora acepta la siguiente solo si todas las de mayor puntaje total ya tienen pieza; en empate exige fase1.desempate. Sigue la orden del 21/12 (se pasa a la siguiente del ranking).
    fuente: ciclo Producción 23/12 · registrada 2026-12-23T08:08
+M0207 · decision · guiones [HIPÓTESIS] · Variar giros y cierres: S057 y S058 sin 'ojo'
+   Desde el 26/12 (punto 7 de data/ceo/ideas.md): evitar 'pero ojo' como giro y rotar cierres. S057 cierra con desafío en casa, S058 con elegir entre dos opciones. guion_check avisa 'pocos conectores' pero no frena: es a propósito.
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
 
 ## metodo
 M0041 · metodo · guiones · R15 detecta 'en el canal' aunque sea un lugar

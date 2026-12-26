@@ -33,6 +33,11 @@
       "fecha": "2026-12-26",
       "que": "Voz confirmada por medición (Santiago, más plana que Rada). Sonido huss propio sintetizado, gallina y reloj con ojo. Primera pieza escrita (S059, el reloj), 8 tomas generadas y pedido P054. Si motor2d falla, el pedido falla: este estilo no sale con Remotion.",
       "falta": "Mirar cuadros al quedar listo y programar 29/12 16:00 en IG y TikTok. Nadie escuchó la voz a oído. El video de referencia sigue sin llegar."
+    },
+    {
+      "fecha": "2026-12-26",
+      "que": "S059 lista (P054, segundo intento) y programada el 29/12 a las 16:00 en IG y TikTok. El primer intento falló en R10: el GATE pide una sección Fuentes también en la ficción; se escribió que es historia original, sin tocar rules.json.",
+      "falta": "Medir contra los Shorts normales de esos días. Decidir la segunda regla del pueblo. Nadie escuchó la voz a oído."
     }
   ],
   "resultado": null

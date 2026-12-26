@@ -30,9 +30,6 @@ M0191 · regla · voces · Ritmo de voz respetado en todas las voces y videos
 M0192 · regla · voces · Voz del largo: Luca
    Felipe no recuerda la voz nueva y delegó (utiliza la que mejor quede); L009 usa Luca - Surprising Facts (tPj27q4aRdkqwcZ2tKGY), no Nestor ni Jacob.
    fuente: correo 25/12 01:41 · registrada 2026-12-24T23:02
-M0195 · regla · voces · Voz distinta para el estilo Roblox
-   Perfil narrador_roblox = Santiago 15bJsujCI3tcDWeoZsQP (alt. Rada HJmys3t5KLr6DUWl0kSe), elegido por ficha sin escuchar; confirmar con 1 frase antes de la primera pieza.
-   fuente: correo 25/12 06:51 UTC · registrada 2026-12-25T08:06
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions
@@ -65,6 +62,9 @@ M0021 · decision · voces · Búsqueda de voces de GitHub cancelada
 M0071 · decision · voces · No clonar la voz de @proyecto_atom
    Felipe pidió usar sus voces de referencia; su web no nombra la voz y clonar audio de sus reels es copiar a otro creador (regla 7). Ofrecido: seguir con Nahuel o voz latina neutra de la biblioteca pública de ElevenLabs (preview gratis + Chatterbox) con muestras. Narrador sigue Nahuel hasta respuesta.
    fuente: correo 13/12 14:45 · registrada 2026-12-13T15:37
+M0211 · decision · voces · Voz del estilo pueblo de bloques: Santiago
+   Confirmada por medición, no a oído: misma frase, variación de tono 2,9 semitonos (Santiago) contra 6,1 (Rada). stability 0,70, style 0, speed 1,0. Primera pieza S059, 29/12 16:00 IG y TikTok.
+   fuente: ciclo Producción 26/12, orden C005 · registrada 2026-12-26T08:11
 
 ## error
 M0034 · error · voces · Zumbido de 12 kHz en las voces argentinas
@@ -102,6 +102,13 @@ M0198 · error · voces · Los Shorts salían acelerados y con finales cortados
    solución: tempo 1,0, speed 1,0 y corte por energía en tts.py (limites_sonido)
    la próxima: No tocar tempo; con la voz a su ritmo, frases de Short de hasta 75 caracteres
    fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+M0214 · error · voces · La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
+   qué: Toma s06 de S057 con el conector
+   falló: La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
+   causa: Alucinación de eleven_multilingual_v2; tts.py acepta la toma del conector aunque Whisper dude
+   solución: Frase con otro texto, una sola toma nueva (31 créditos)
+   la próxima: Leer 'oido' de verificacion_voz en cada frase antes de programar; si aparecen palabras que no están en el guion, reescribir la frase y generar una toma
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:32
 
 ## metodo
 M0080 · metodo · voces · tts.py: ElevenLabs con tope y respaldo Chatterbox
@@ -131,4 +138,5 @@ M0200 · metodo · voces · Muchas frases por el conector: listas de 17
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi
+- M0195 [reemplazada → M0211] Voz distinta para el estilo Roblox
 - M0017 [reemplazada → M0079] Narrador principal: Nahuel

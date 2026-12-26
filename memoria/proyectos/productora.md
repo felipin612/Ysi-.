@@ -138,4 +138,7 @@ M0185 · metodo · productora · Revisar un largo antes de producir: render/stil
 M0201 · metodo · productora · Estilo pueblo de bloques en motor2d
    motor2d/web/estilos/roblox.js con estilo_visual roblox; prueba motor2d/pruebas/pueblo_bloques.json. Falta probar la voz, sonido huss propio y la primera pieza (C005).
    fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+M0212 · metodo · productora · Clon de la tarea arranca en HEAD suelto
+   Al empezar: git checkout main && git merge --ff-only origin/main. Usar git pull --rebase antes de cada push: el ciclo de correo corre al mismo tiempo (26/12 cambió personaje.js a mitad del ciclo y hubo que volver a mirar los cuadros).
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
 

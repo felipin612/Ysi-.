@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-26T08:39:55-03:00",
+ "actualizado": "2026-12-26T08:41:57-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 26/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-26T07:53:11-03:00",
+   "estado": "completado",
+   "tarea": "S050 a YouTube 12:30; S057 y S058 programados el 28/12 y S059 (bloques) el 29/12; t012; ElevenLabs 16.573 de 124.532; motor 2D en fase 2 (5 de 5 piezas motor2d, 4 de 5 Remotion)",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-26T08:41:57-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S045 publicado 12:30 (Windsor), miniatura puesta por Windsor; S030 21:20 programado en Buffer",
+   "tarea": "S050 subido por Windsor (12:30) con miniatura; S030 con miniatura y etiquetas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T15:17:26-03:00",
+   "ultima_actividad": "2026-12-26T08:41:57-03:00",
    "errores": [],
    "pendientes": []
   },

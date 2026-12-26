@@ -65,3 +65,5 @@
 {"t": "2026-12-26T08:39:49-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S057 (primer cuadro del video)"]}
 {"t": "2026-12-26T08:39:50-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S057", "50"]}
 {"t": "2026-12-26T08:39:55-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S057: GATE PASS"]}
+{"t": "2026-12-26T08:41:57-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S050 a YouTube 12:30; S057 y S058 programados el 28/12 y S059 (bloques) el 29/12; t012; ElevenLabs 16.573 de 124.532; motor 2D en fase 2 (5 de 5 piezas motor2d, 4 de 5 Remotion)", "100"]}
+{"t": "2026-12-26T08:41:57-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S050 subido por Windsor (12:30) con miniatura; S030 con miniatura y etiquetas", "100"]}

@@ -37,6 +37,13 @@ M0148 · error · miniaturas · variedad_esquema imposible de cumplir tras 3 cl�
    solución: miniatura_check.py solo falla variedad_esquema si la pieza nueva también es clásica (la regla de Felipe sigue: máx. 2 de 4 cuando se elige)
    la próxima: Una regla de ventana tiene que poder cumplirse eligiendo bien la pieza nueva; si no, es un error del control, no de la pieza
    fuente: ciclo Producción 20/12 · registrada 2026-12-20T08:12
+M0209 · error · miniaturas · La cinta cortaba el texto a los lados y el acento blanco no se leía sobre amaril
+   qué: Portada 9:16 con composición centro (S057)
+   falló: La cinta cortaba el texto a los lados y el acento blanco no se leía sobre amarillo; miniatura_check no lo detecta
+   causa: La cinta mide más que el cuadro y el texto no tenía ancho máximo
+   solución: Ancho máximo 0,84 W y acento rojo en Miniatura.jsx
+   la próxima: Mirar la portada con stills.mjs antes de subir el pedido
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
 
 ## metodo
 M0040 · metodo · miniaturas · Probar diseños de miniatura en la nube sin Actions

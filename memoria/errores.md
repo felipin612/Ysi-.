@@ -2,6 +2,34 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0214 · error · voces · La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
+   qué: Toma s06 de S057 con el conector
+   falló: La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
+   causa: Alucinación de eleven_multilingual_v2; tts.py acepta la toma del conector aunque Whisper dude
+   solución: Frase con otro texto, una sola toma nueva (31 créditos)
+   la próxima: Leer 'oido' de verificacion_voz en cada frase antes de programar; si aparecen palabras que no están en el guion, reescribir la frase y generar una toma
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:32
+
+M0213 · error · edicion · La tarjeta blanca tapaba los subtítulos; GATE PASS no lo detecta
+   qué: Escena barras de Remotion en 9:16 (S057)
+   falló: La tarjeta blanca tapaba los subtítulos; GATE PASS no lo detecta
+   causa: Tarjeta centrada de 1.300 px de alto que llega a la línea de subtítulos
+   solución: Barras vertical más baja y corrida hacia arriba en Scenes.jsx
+   la próxima: En los cuadros previos mirar barras y tarjetas altas con subtítulo de 2 palabras o más
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:32
+
+M0210 · correccion · edicion · 'cara' ya no pone el sticker de precio
+   ilustraciones.py ponía una etiqueta de precio cuando la voz decía 'cara' en el sentido de rostro (pasó en S056). Se sacó 'cara' del diccionario; para precio quedan caro, cuesta, vale.
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
+
+M0209 · error · miniaturas · La cinta cortaba el texto a los lados y el acento blanco no se leía sobre amaril
+   qué: Portada 9:16 con composición centro (S057)
+   falló: La cinta cortaba el texto a los lados y el acento blanco no se leía sobre amarillo; miniatura_check no lo detecta
+   causa: La cinta mide más que el cuadro y el texto no tenía ancho máximo
+   solución: Ancho máximo 0,84 W y acento rojo en Miniatura.jsx
+   la próxima: Mirar la portada con stills.mjs antes de subir el pedido
+   fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
+
 M0206 · correccion · diseno · Brazos del personaje mal formados: corregidos
    Arreglados en motor2d/web/personaje.js: hombros a los costados, codo leve, brazos más gruesos. Rige para toda producción nueva.
    fuente: correo 26/12 00:19 ART · registrada 2026-12-26T08:03
