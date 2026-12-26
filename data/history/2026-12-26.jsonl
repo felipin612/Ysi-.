@@ -1,1 +1,7 @@
 {"t": "2026-12-26T07:53:12-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 26/12", "5"]}
+{"t": "2026-12-26T08:04:17-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t012 (26/12); próxima entre el 28 y el 31/12", "100"]}
+{"t": "2026-12-26T08:04:17-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S057 (último bocado, I094) y S058 (arena, I086)", "100"]}
+{"t": "2026-12-26T08:04:17-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S057 y S058: GUION OK, cierres nuevos", "100"]}
+{"t": "2026-12-26T08:04:18-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S057 y S058: 10 páginas abiertas", "100"]}
+{"t": "2026-12-26T08:04:18-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S057 noche Remotion, S058 stickman motor 2D", "100"]}
+{"t": "2026-12-26T08:04:18-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Playa, desierto, pie_arena, corte_arena, pozo_arena y 3 dibujos", "100"]}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T07:53:11-03:00",
+ "actualizado": "2026-12-26T08:04:18-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -11,49 +11,49 @@
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t011 (24/12); próxima entre el 26 y el 29/12",
+   "tarea": "t012 (26/12); próxima entre el 28 y el 31/12",
    "progreso": 100,
-   "ultima_actividad": "2026-12-24T08:17:12-03:00",
+   "ultima_actividad": "2026-12-26T08:04:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S055 (che, I092) y S056 (caras en objetos, I089)",
+   "tarea": "S057 (último bocado, I094) y S058 (arena, I086)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T08:40:04-03:00",
+   "ultima_actividad": "2026-12-26T08:04:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S055 y S056: GUION OK",
+   "tarea": "S057 y S058: GUION OK, cierres nuevos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T08:40:04-03:00",
+   "ultima_actividad": "2026-12-26T08:04:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "Che y pareidolia: 9 páginas abiertas",
+   "tarea": "S057 y S058: 10 páginas abiertas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T08:40:05-03:00",
+   "ultima_actividad": "2026-12-26T08:04:17-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S055 ocaso Remotion, S056 flat motor 2D",
+   "tarea": "S057 noche Remotion, S058 stickman motor 2D",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T08:40:05-03:00",
+   "ultima_actividad": "2026-12-26T08:04:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Dibujos enchufe, nube y tostada; módulo pueblo de bloques (C005)",
+   "tarea": "Playa, desierto, pie_arena, corte_arena, pozo_arena y 3 dibujos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-25T08:40:05-03:00",
+   "ultima_actividad": "2026-12-26T08:04:18-03:00",
    "errores": [],
    "pendientes": []
   },

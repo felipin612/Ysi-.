@@ -63,9 +63,22 @@ def swish():
 
 
 
+def huss():
+    # Respiración propia del estilo pueblo de bloques (26/12, C005): "h" grave de aire que cierra en "s". Sintetizada, no sale de ningún audio ajeno.
+    x = t(0.36)
+    esp = np.fft.rfft(np.random.default_rng(2612).standard_normal(len(x)))
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    banda = lambda c, a: np.fft.irfft(esp * np.exp(-0.5 * ((f - c) / a) ** 2), len(x))
+    h, s = banda(900, 420) + 0.5 * banda(1900, 500), banda(5200, 1100)
+    k = np.clip((x - 0.14) / 0.12, 0, 1)
+    env = np.minimum(1, x / 0.05) * np.exp(-np.maximum(0, x - 0.2) * 14)
+    return (h / np.abs(h).max() * (1 - k) + 0.6 * s / np.abs(s).max() * k) * env
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     guardar("ding", ding(), 0.7)
     guardar("impacto", impacto(), 0.9)
     guardar("swish", swish(), 0.6)
+    guardar("huss", huss(), 0.7)
     print("ok", sorted(p.name for p in OUT.glob("*.wav")))

@@ -12,6 +12,7 @@ Tiempos: los mismos que usa Video.jsx, leídos del storyboard (pipeline/ritmo.py
 - sticker con "a" (aparece un dibujo)   -> pop.wav       pico ≈ -21 dBFS (se omite si cae a < 0,25 s de otro efecto)
 - barrido de transición (cada 3 escenas, el mismo que dibuja Video.jsx) -> swish.wav pico ≈ -24 dBFS
   (swish corto y suave, distinto del whoosh retirado el 06/12; se apaga con "swish": false en el storyboard)
+- "huss" de la escena (estilo pueblo de bloques) -> huss.wav pico ≈ -19 dBFS
 Todo se apaga con "sfx": false o "ritmo": false. Después de sumar: limitador a -3 dBFS (R04 pide pico ≤ -1 dB; con -1,9 el AAC dejó S038 en -0,9 dBFS el 15/12).
 
 Uso: python pipeline/capa_sfx.py out/<ID>.mp4 media/<ID>/storyboard.json [informe.json]
@@ -23,7 +24,7 @@ FPS = 30
 PORTADA = 2          # cuadros de portada que produce.py antepone al video
 SR = 48000
 SFX = pathlib.Path(__file__).resolve().parents[1] / "render/public/sfx"
-PICO_DB = {"impacto": -15.0, "ding": -21.0, "pop": -21.0, "swish": -24.0}
+PICO_DB = {"impacto": -15.0, "ding": -21.0, "pop": -21.0, "swish": -24.0, "huss": -19.0}
 SEPARACION_POP = 0.25
 SEPARACION_DING = 6.0
 
@@ -48,6 +49,8 @@ def eventos(sb):
                 ev.append(("impacto", (PORTADA + start + a["f"]) / FPS))
             elif a["tipo"] == "golpe":
                 ev.append(("ding", (PORTADA + start + a["f"]) / FPS))
+        for q in s.get("huss") or []:   # 26/12: respiración del estilo pueblo de bloques, en el mismo instante que la nubecita
+            ev.append(("huss", (PORTADA + start) / FPS + q))
         # 16/12 (Felipe: "no quiero que cada vez que aparezcan los recursos visuales haya un sonidito que aturda"):
         # los dibujos aparecen en silencio salvo con "sfx_stickers": true; el swish de barrido queda apagado salvo "swish": true.
         for st in (s.get("stickers") or []) if sb.get("sfx_stickers") is True else []:

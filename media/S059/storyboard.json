@@ -1,0 +1,147 @@
+{
+ "id": "S059",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "roblox",
+ "categoria": "C",
+ "idea": "I098",
+ "verificado": true,
+ "emocion": 0.4,
+ "ilustraciones": false,
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "protagonista": {
+  "ropa": "#FF6B4A"
+ },
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-26",
+  "notas": "FICCIÓN: el pueblo, los vecinos y la regla son inventados por la productora. No hay ningún dato del mundo real que verificar; se aclara en la descripción y en la leyenda."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Nadie mira el *reloj*",
+   "pose": "neutral",
+   "iconos": [
+    "reloj"
+   ],
+   "narracion": "En este pueblo nadie mira el *reloj*.",
+   "id": "s01",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "gato"
+   ],
+   "vecino": {
+    "semilla": "panadero",
+    "ropa": "#F4F4F8"
+   },
+   "narracion": "El panadero abre cuando se *despierta* el gato.",
+   "id": "s02",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "libro"
+   ],
+   "vecino": {
+    "semilla": "directora",
+    "ropa": "#9B6BFF"
+   },
+   "narracion": "La escuela termina cuando *bosteza* la directora.",
+   "id": "s03",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "gallina"
+   ],
+   "vecino": {
+    "semilla": "vecino",
+    "ropa": "#2FBF8F"
+   },
+   "narracion": "¿Querés saber la hora? Preguntale a la *gallina*. Miente.",
+   "id": "s04",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "personaje",
+   "pose": "neutral",
+   "iconos": [],
+   "huss": [
+    2.6,
+    3.05,
+    3.5
+   ],
+   "personaje_escala": 2.1,
+   "narracion": "Nadie mira el reloj… excepto *yo*.",
+   "id": "s05",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "pueblo_noche",
+   "narracion": "Anoche lo miré a las doce. ¿Y sabés qué hizo?",
+   "id": "s06",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Me miró",
+    "*él*"
+   ],
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "reloj_ojo",
+    "en": 0.05,
+    "tam": 0.95
+   },
+   "escenario": "pueblo_noche",
+   "narracion": "Me miró *él*.",
+   "id": "s07",
+   "voz": "narrador_roblox",
+   "stickers": []
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuántas *veces*?",
+   "pose": "neutral",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "reloj_ojo",
+    "en": 0.1,
+    "tam": 0.85
+   },
+   "escenario": "pueblo_noche",
+   "huss": [
+    3.4,
+    3.85
+   ],
+   "narracion": "Y vos… ¿cuántas veces miraste el *reloj* hoy?",
+   "id": "s08",
+   "voz": "narrador_roblox",
+   "stickers": []
+  }
+ ]
+}

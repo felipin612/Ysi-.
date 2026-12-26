@@ -198,7 +198,18 @@ function pozo_arena() {
   } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena };
+// Reloj que abre un ojo y te busca con la mirada (26/12, S059).
+function reloj_ojo() {
+  const g = new THREE.Group();
+  g.add(circulo(206, TINTA, 0, 64), circulo(192, '#3D8BFF', 0.01, 64), circulo(160, TINTA, 0.02, 64), circulo(150, '#FFFFFF', 0.03, 64));
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.add(trazo([[Math.cos(a) * 122, Math.sin(a) * 122], [Math.cos(a) * 138, Math.sin(a) * 138]], i % 3 ? 7 : 13, TINTA, 0.04)); }
+  const agujas = new THREE.Group(); agujas.add(trazo([[0, 0], [0, 104]], 13, TINTA, 0.05), trazo([[0, 0], [0, 66]], 18, TINTA, 0.05)); g.add(agujas); // las doce
+  const ojo = new THREE.Group(), forma = [...arco(0, -62, 128, 124, Math.PI * 0.84, Math.PI * 0.16, 20).map(([x, y]) => [x, y]), ...arco(0, 62, 128, 124, -Math.PI * 0.16, -Math.PI * 0.84, 20)];
+  ojo.add(poligono(forma, '#FFFFFF', 0.1), contorno(forma, 14, 0.14)); const iris = new THREE.Group(); iris.add(circulo(44, TINTA, 0.11, 40), circulo(36, '#E5484D', 0.12, 40), circulo(17, TINTA, 0.125, 30)); const br = circulo(8, '#FFFFFF', 0.13, 20); br.position.set(12, 13, 0.13); iris.add(br); ojo.add(iris); g.add(ojo);
+  return { g, ancho: 420, update(tl) { const k = ease.out(prog(tl, 0.35, 0.35)); const b = tl > 1 && tl % 1.7 < 0.12 ? 0.1 : 1; ojo.scale.set(1, Math.max(0.02, k * b), 1); ojo.visible = tl > 0.35; agujas.visible = tl < 0.45; iris.position.x = tl < 0.8 ? 0 : 34 * Math.sin((tl - 0.8) * 2.6); g.rotation.z = 0.04 * Math.sin(tl * 5); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

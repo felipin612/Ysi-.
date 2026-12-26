@@ -273,6 +273,8 @@ def renderizar(pieza, sbp, mp4, motor):
                 return "motor2d"
             print(f"[motor2d] {pieza}: falló el intento {intento} (código {r.returncode})", flush=True)
         state("event", "aviso", "automatizaciones", f"{pieza}: motor2d falló 2 veces; sale con Remotion", "Revisar el log de produce.yml ([página] / [motor2d])")
+    if json.loads(pathlib.Path(sbp).read_text()).get("estilo_visual") == "roblox":
+        raise RuntimeError(f"{pieza}: el estilo pueblo de bloques solo existe en motor2d; no se reemplaza por Remotion")
     run("node", "render.mjs", str(sbp), str(mp4), cwd=ROOT / "render")
     return "remotion"
 

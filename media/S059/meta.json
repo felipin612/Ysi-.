@@ -1,0 +1,120 @@
+{
+ "id": "S059",
+ "idea": "I098",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "serie": "pueblo_bloques",
+ "titulo": "En este pueblo nadie mira el reloj… excepto yo",
+ "descripcion": "En este pueblo la hora la deciden un gato, una directora con sueño y una gallina que miente. Hasta que alguien miró el reloj.\n\nHistoria de ficción de ¿Y SI...?: el pueblo y sus reglas son inventados. Personajes y dibujos propios.\n\nNarración con voz sintética.\n\n#shorts #enestepueblo #humor #historias",
+ "etiquetas": [
+  "en este pueblo",
+  "historia corta",
+  "humor absurdo",
+  "ficción",
+  "animación",
+  "bloques"
+ ],
+ "categoria_youtube": "24",
+ "leyenda": "En este pueblo nadie mira el reloj… excepto yo. ¿Cuántas veces lo miraste hoy? Historia inventada. #enestepueblo #humor #historias",
+ "miniatura": {
+  "idea": "Un pueblo donde mirar el reloj está mal visto",
+  "texto": "*No* lo mires",
+  "etiqueta": "ficción",
+  "composicion": "titular",
+  "protagonista": "reloj",
+  "pose": "susto",
+  "paleta": "misterio",
+  "patron": "puntos",
+  "referencias": [
+   "vidIQ, estudio de miniaturas (julio 2026, 500 videos): el 72 % lleva texto → tres palabras enormes y un solo objeto",
+   "Fórmula del formato descripta en r021 (fuentes de terceros): la regla se lee en el primer cuadro → prohibición corta, texto propio"
+  ]
+ },
+ "gancho": {
+  "elegido": "En este pueblo nadie mira el reloj.",
+  "alternativas": [
+   "¿Qué pasa si mirás el reloj en este pueblo?",
+   "Acá la hora la decide un gato.",
+   "Anoche miré el reloj y el reloj me miró a mí."
+  ],
+  "tipo": "situación difícil de creer",
+  "evaluacion": [
+   {
+    "texto": "En este pueblo nadie mira el reloj.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Qué pasa si mirás el reloj en este pueblo?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Acá la hora la decide un gato.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Anoche miré el reloj y el reloj me miró a mí.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "La regla se dice entera en siete palabras y deja abierta la duda de por qué; el reloj que mira se guarda para el final."
+ },
+ "guion_vivo": {
+  "tono": "vecino que no se inmuta mientras cuenta algo rarísimo",
+  "herramientas": [
+   "segunda_persona",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [],
+  "chistes": [
+   "Preguntale a la gallina. Miente",
+   "cuando bosteza la directora"
+  ],
+  "giro": "Me miró él",
+  "remate": "¿cuántas veces miraste el reloj hoy?",
+  "curva": "regla → gato → directora → gallina → excepto yo → medianoche → el reloj mira → pregunta"
+ },
+ "remate_alternativas": [
+  "Ahora duermo de espaldas.",
+  "El gato ya lo sabía."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "regla absurda → tres ejemplos → excepción → consecuencia",
+  "preguntas_abiertas": [
+   "¿Querés saber la hora?",
+   "¿Y sabés qué hizo?"
+  ],
+  "revelaciones": [
+   "Nadie mira el reloj… excepto yo",
+   "Me miró él"
+  ],
+  "dato_mas_fuerte_escena": 7,
+  "interrupcion": "s07: el que mira no es el personaje, es el reloj"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la pregunta final vuelve al reloj de la primera frase"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos miran la hora sin darse cuenta",
+  "a_quien": "el amigo que mira la hora cada cinco minutos"
+ },
+ "control_calidad": {}
+}
