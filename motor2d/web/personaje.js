@@ -6,8 +6,10 @@ import { TINTA, rng, ease, clamp, prog, mix, circulo, elipse, trazo, retrazar, r
 
 const L = { torso: 165, brazo: 74, antebrazo: 72, muslo: 88, pierna: 86, cabeza: 74, cuello: 14, cadera: 176 };
 const ANCHO = 17;
-const AN = { pierna: 30, brazo: 26, torso: 86 }; // contorno de tinta
-const FI = { pierna: 19, brazo: 15, torso: 74 }; // relleno de color // trazo de miembros a escala 1 (≈ 7 px de contorno equivalente a 1080 px)
+const HOMBRO = { x: 30, y: 12 }; // hombros a los costados del torso, un poco más abajo del cuello
+const DOBLEZ_I = -1, DOBLEZ_D = 1; // sentido del codo (hacia afuera y abajo)
+const AN = { pierna: 30, brazo: 34, torso: 86 }; // contorno de tinta
+const FI = { pierna: 19, brazo: 22, torso: 74 }; // relleno de color // trazo de miembros a escala 1 (≈ 7 px de contorno equivalente a 1080 px)
 
 // Poses: manos relativas al hombro, pies relativos a la cadera (x hacia la derecha de la pantalla, y hacia arriba).
 export const POSES = {
@@ -17,10 +19,10 @@ export const POSES = {
   piensa:    { mi: [-14, -70], md: [14, 52], pi: [-30, -172], pd: [36, -172], incl: 3, cab: 9, agacha: 0, mirada: [-5, 7], boca: 0, ojos: 1 },
   mira_arriba: { mi: [-40, -124], md: [100, 92], pi: [-34, -172], pd: [34, -172], incl: 4, cab: -4, agacha: 0, mirada: [2, 9], boca: 0.15, ojos: 1.05 },
   sorpresa:  { mi: [-112, 52], md: [112, 52], pi: [-40, -170], pd: [40, -170], incl: 0, cab: 0, agacha: 0, mirada: [0, 4], boca: 0.75, ojos: 1.3 },
-  susto:     { mi: [-70, 118], md: [70, 118], pi: [-52, -160], pd: [52, -160], incl: 7, cab: -5, agacha: 16, mirada: [0, 6], boca: 1, ojos: 1.4 },
-  festejo:   { mi: [-66, 142], md: [66, 142], pi: [-40, -170], pd: [40, -170], incl: 0, cab: 0, agacha: 0, mirada: [0, 2], boca: 0.6, ojos: 1 },
-  duda:      { mi: [-118, -42], md: [118, -42], pi: [-36, -172], pd: [36, -172], incl: 0, cab: -11, agacha: 0, mirada: [-6, 0], boca: 0, ojos: 1 },
-  sostiene:  { mi: [-46, -40], md: [46, -40], pi: [-34, -172], pd: [34, -172], incl: 0, cab: 6, agacha: 0, mirada: [0, -6], boca: 0, ojos: 1 },
+  susto:     { mi: [-84, 96], md: [84, 96], pi: [-52, -160], pd: [52, -160], incl: 7, cab: -5, agacha: 16, mirada: [0, 6], boca: 1, ojos: 1.4 },
+  festejo:   { mi: [-100, 128], md: [100, 128], pi: [-40, -170], pd: [40, -170], incl: 0, cab: 0, agacha: 0, mirada: [0, 2], boca: 0.6, ojos: 1 },
+  duda:      { mi: [-100, -62], md: [100, -62], pi: [-36, -172], pd: [36, -172], incl: 0, cab: -11, agacha: 0, mirada: [-6, 0], boca: 0, ojos: 1 },
+  sostiene:  { mi: [-62, -66], md: [62, -66], pi: [-34, -172], pd: [34, -172], incl: 0, cab: 6, agacha: 0, mirada: [0, -6], boca: 0, ojos: 1 },
   camina:    { mi: [-38, -128], md: [38, -128], pi: [-34, -172], pd: [34, -172], incl: -2, cab: 0, agacha: 0, mirada: [6, 0], boca: 0, ojos: 1, ciclo: 1 },
   triste_:   { mi: [-30, -134], md: [30, -134], pi: [-30, -172], pd: [30, -172], incl: 5, cab: 14, agacha: 8, mirada: [0, -7], boca: 0, ojos: 0.8 },
   corre:     { mi: [-38, -110], md: [38, -110], pi: [-34, -168], pd: [34, -168], incl: -9, cab: 0, agacha: 6, mirada: [8, 0], boca: 0.3, ojos: 1.1, ciclo: 2 },
@@ -41,7 +43,7 @@ function mezclarPose(a, b, k) {
 // IK de 2 huesos: codo/rodilla a partir del origen, el objetivo y el sentido del doblez.
 function ik(ax, ay, tx, ty, l1, l2, doblez) {
   let dx = tx - ax, dy = ty - ay; let d = Math.hypot(dx, dy);
-  const max = (l1 + l2) * 0.999;
+  const max = (l1 + l2) * 0.96; // nunca el brazo clavado y recto: queda un codo leve
   if (d > max) { tx = ax + dx / d * max; ty = ay + dy / d * max; dx = tx - ax; dy = ty - ay; d = max; }
   d = Math.max(d, 1e-3);
   const a = Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
@@ -73,14 +75,14 @@ export class Personaje {
       piernaI: trazo([[0, 0], [0, 1]], AN.pierna, TINTA, 1), piernaD: trazo([[0, 0], [0, 1]], AN.pierna, TINTA, 1),
       torso: trazo([[0, 0], [0, 1]], AN.torso, TINTA, 2),
       brazoI: trazo([[0, 0], [0, 1]], AN.brazo, TINTA, 4), brazoD: trazo([[0, 0], [0, 1]], AN.brazo, TINTA, 4),
-      manoI: circulo(16, TINTA, 4.1, 24), manoD: circulo(16, TINTA, 4.1, 24),
+      manoI: circulo(20, TINTA, 4.1, 24), manoD: circulo(20, TINTA, 4.1, 24),
       pieI: elipse(25, 14, TINTA, 1.1), pieD: elipse(25, 14, TINTA, 1.1),
     };
     this.f = {
       piernaI: trazo([[0, 0], [0, 1]], FI.pierna, PANT, 1.05), piernaD: trazo([[0, 0], [0, 1]], FI.pierna, PANT, 1.05),
       torso: trazo([[0, 0], [0, 1]], FI.torso, this.color, 2.05),
       brazoI: trazo([[0, 0], [0, 1]], FI.brazo, this.piel, 4.05), brazoD: trazo([[0, 0], [0, 1]], FI.brazo, this.piel, 4.05),
-      manoI: circulo(11.5, this.piel, 4.15, 24), manoD: circulo(11.5, this.piel, 4.15, 24),
+      manoI: circulo(15, this.piel, 4.15, 24), manoD: circulo(15, this.piel, 4.15, 24),
       pieI: elipse(19.5, 9, ZAP, 1.15), pieD: elipse(19.5, 9, ZAP, 1.15),
     };
     for (const k of Object.keys(this.m)) this.g.add(this.m[k]);
@@ -192,11 +194,14 @@ export class Personaje {
       pd = [hip[0] + 10 - Math.sin(f) * a, pd[1] + Math.max(0, -Math.cos(f)) * 26];
       mi = [hom[0] - 30 - Math.sin(f) * a * 0.8, mi[1]]; md = [hom[0] + 30 + Math.sin(f) * a * 0.8, md[1]];
     }
-    const [codoI] = ik(hom[0], hom[1], mi[0], mi[1], L.brazo, L.antebrazo, -1);
-    const [codoD] = ik(hom[0], hom[1], md[0], md[1], L.brazo, L.antebrazo, 1);
+    // Hombros a los costados del torso (antes los brazos nacían del centro del cuello y se veían mal formados, 26/12).
+    const hI = [hom[0] - HOMBRO.x * Math.cos(incl), hom[1] - HOMBRO.y - HOMBRO.x * Math.sin(incl) * -1];
+    const hD = [hom[0] + HOMBRO.x * Math.cos(incl), hom[1] - HOMBRO.y + HOMBRO.x * Math.sin(incl) * -1];
+    const [codoI] = ik(hI[0], hI[1], mi[0], mi[1], L.brazo, L.antebrazo, DOBLEZ_I);
+    const [codoD] = ik(hD[0], hD[1], md[0], md[1], L.brazo, L.antebrazo, DOBLEZ_D);
     const [rodI] = ik(hip[0], hip[1], pi[0], pi[1], L.muslo, L.pierna, -1);
     const [rodD] = ik(hip[0], hip[1], pd[0], pd[1], L.muslo, L.pierna, 1);
-    const pts = { brazoI: [hom, codoI, mi], brazoD: [hom, codoD, md], piernaI: [hip, rodI, pi], piernaD: [hip, rodD, pd], torso: [hip, cuello] };
+    const pts = { brazoI: [hI, codoI, mi], brazoD: [hD, codoD, md], piernaI: [hip, rodI, pi], piernaD: [hip, rodD, pd], torso: [hip, cuello] };
     for (const [k, v] of Object.entries(pts)) {
       const tipo = k.startsWith('pierna') ? 'pierna' : k.startsWith('brazo') ? 'brazo' : 'torso';
       retrazar(this.m[k], v, AN[tipo]); retrazar(this.f[k], v, FI[tipo]); retrazar(this.h[k], v, AN[tipo] + 14);
