@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T08:18:17-03:00",
+ "actualizado": "2026-12-27T08:26:39-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -19,41 +19,41 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S057 (último bocado, I094) y S058 (arena, I086)",
+   "tarea": "S060 (cenar tarde, I091) y S061 (uñas, I095); I099 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:17-03:00",
+   "ultima_actividad": "2026-12-27T08:26:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S057 y S058: GUION OK, cierres nuevos",
+   "tarea": "S060, S061 y S062: GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:17-03:00",
+   "ultima_actividad": "2026-12-27T08:26:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S057 y S058: 10 páginas abiertas",
+   "tarea": "S060 y S061: 11 páginas abiertas; S062 es ficción",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:17-03:00",
+   "ultima_actividad": "2026-12-27T08:26:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S057 noche Remotion, S058 stickman motor 2D",
+   "tarea": "S060 noche Remotion, S061 flat motor 2D, S062 bloques 3D",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:18-03:00",
+   "ultima_actividad": "2026-12-27T08:26:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
-   "estado": "completado",
-   "tarea": "Playa, desierto, pie_arena, corte_arena, pozo_arena y 3 dibujos",
+   "estado": "trabajando",
+   "tarea": "Estilo bloques3d: S062 en producción (P059)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:18-03:00",
+   "ultima_actividad": "2026-12-27T08:26:39-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S050 publicado 12:30 por Windsor; S032 programado 21:30 en Buffer",
+   "tarea": "S051 programado 12:30 por Windsor; S032 publicado con miniatura y etiquetas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T15:15:38-03:00",
+   "ultima_actividad": "2026-12-27T08:26:39-03:00",
    "errores": [],
    "pendientes": []
   },

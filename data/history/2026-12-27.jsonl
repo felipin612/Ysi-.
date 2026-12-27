@@ -19,3 +19,9 @@
 {"t": "2026-12-27T08:18:10-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S061 (primer cuadro del video)"]}
 {"t": "2026-12-27T08:18:10-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S061", "50"]}
 {"t": "2026-12-27T08:18:17-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S061: GATE PASS"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S060 (cenar tarde, I091) y S061 (uñas, I095); I099 al banco", "100"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S060, S061 y S062: GUION OK", "100"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S060 y S061: 11 páginas abiertas; S062 es ficción", "100"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S060 noche Remotion, S061 flat motor 2D, S062 bloques 3D", "100"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "animacion", "accion": "set", "datos": ["trabajando", "Estilo bloques3d: S062 en producción (P059)", "100"]}
+{"t": "2026-12-27T08:26:39-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S051 programado 12:30 por Windsor; S032 publicado con miniatura y etiquetas", "100"]}

@@ -2194,6 +2194,19 @@
       "piezas": [
         "S059"
       ]
+    },
+    {
+      "id": "I099",
+      "categoria": "C",
+      "titulo_provisional": "En este pueblo está prohibido decir tu nombre de noche",
+      "serie": "pueblo_bloques",
+      "puntajes": null,
+      "puntaje_total": 70.0,
+      "estado": "banco",
+      "formato": "corto",
+      "creada": "2026-12-27",
+      "creada_por": "director (C006)",
+      "nota": "Ficción para el pueblo de bloques en 3D: reutiliza plaza, torre y elenco de S062. Producir solo después de publicar S062; máximo 1 cada 2 días."
     }
   ],
   "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

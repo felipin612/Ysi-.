@@ -115,6 +115,13 @@ M0202 · error · productora · P047 quedó en fallo sin probar el arreglo
    solución: Pedido nuevo con la versión corregida (P051) y la pieza que nunca corrió aparte (P050)
    la próxima: Un pedido por pieza; si hay otra ejecución en cola, corregir con un pedido nuevo y no reabrir el viejo
    fuente: ciclo Producción 25/12 · registrada 2026-12-25T11:12
+M0224 · error · productora · Un comentario // agregado en medio de una línea larga anuló el resto de la línea
+   qué: Corregir los párpados del reloj (bloques3d.js) y subir el pedido P059
+   falló: Un comentario // agregado en medio de una línea larga anuló el resto de la línea; se subió el pedido antes de mirar los cuadros
+   causa: El motor tiene varias instrucciones por línea y el still se miró después del push
+   solución: Comentario /* */, corrida cancelada antes de filmar y pedido vuelto a subir
+   la próxima: En archivos de líneas largas usar /* */, y mirar los cuadros ANTES del push que dispara la producción
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -144,4 +151,16 @@ M0201 · metodo · productora · Estilo pueblo de bloques en motor2d
 M0212 · metodo · productora · Clon de la tarea arranca en HEAD suelto
    Al empezar: git checkout main && git merge --ff-only origin/main. Usar git pull --rebase antes de cada push: el ciclo de correo corre al mismo tiempo (26/12 cambió personaje.js a mitad del ciclo y hubo que volver a mirar los cuadros).
    fuente: ciclo Producción 26/12 · registrada 2026-12-26T08:11
+M0220 · metodo · productora · Roblox 3D: estilo bloques3d en motor2d
+   estilo_visual bloques3d (motor2d/web/estilos/bloques3d.js, Three.js en perspectiva). Cada escena se describe con datos: cam, mira, fov, actores, noche, ojo, respira, apagon. 57,5 s = 15 min de filmación con 2 páginas. Ejemplo: media/S062/storyboard.json. Detalle: research/r022_bloques_3d.md.
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+M0221 · metodo · productora · ElevenLabs: listas de frases y tiempos de palabra
+   Una lista de texto por pieza + un nodo tts conectado (creative_add_flow_node devuelve error de esquema, pero crea el nodo: buscarlo con creative_get_flow por label) y creative_run_flow_nodes genera todas las frases de una vez. El estado trae los tiempos de cada palabra en media[].words: sirven para calcular la duración y sincronizar gestos antes de producir.
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+M0222 · metodo · productora · Portada con arte propio (imagen)
+   meta.miniatura.imagen = portadas/<ID> usa render/public/portadas/<ID>_v.jpg y _h.jpg a cuadro completo, sin texto; Miniatura.jsx pone el texto. Para piezas 3D, sacar un cuadro del motor: cero créditos.
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+M0223 · metodo · productora · Buffer: subir el video antes de crear el post
+   create_post ya no acepta URL: primero upload_asset con la URL de la rama publicar, después assets [{video:{id, metadata:{thumbnailOffset:0}}}].
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
 

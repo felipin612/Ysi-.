@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0224 · error · productora · Un comentario // agregado en medio de una línea larga anuló el resto de la línea
+   qué: Corregir los párpados del reloj (bloques3d.js) y subir el pedido P059
+   falló: Un comentario // agregado en medio de una línea larga anuló el resto de la línea; se subió el pedido antes de mirar los cuadros
+   causa: El motor tiene varias instrucciones por línea y el still se miró después del push
+   solución: Comentario /* */, corrida cancelada antes de filmar y pedido vuelto a subir
+   la próxima: En archivos de líneas largas usar /* */, y mirar los cuadros ANTES del push que dispara la producción
+   fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+
 M0214 · error · voces · La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
    qué: Toma s06 de S057 con el conector
    falló: La voz metió un balbuceo después de 'fue'; el pedido salió listo igual
