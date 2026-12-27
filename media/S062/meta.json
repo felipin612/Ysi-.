@@ -118,5 +118,14 @@
   "tipo": "emocion",
   "motivo": "un final que te mira a vos",
   "a_quien": "el amigo que mira la hora cada cinco minutos"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: ojo gigante, personaje asustado y \"No lo mires\" (arte propio del motor 3D).",
+  "voz": "16 tomas de Santiago; Whisper oyó \"bostezas a la\" por \"bosteza la\". Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: cada frase tiene su plano.",
+  "recursos": "Sí: pueblo 3D completo, 8 personajes, torre que respira.",
+  "ritmo": "16 planos en 55,7 s, cámara siempre en movimiento, 3 huss de Felipe.",
+  "profesional": "Sí: el video entero se miró en 48 cuadros y la versión final en 33.",
+  "ganas_de_compartir": "Por ver: es la primera pieza en 3D."
  }
 }

@@ -45,3 +45,7 @@
 {"t": "2026-12-27T09:40:20-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S062 (primer cuadro del video)"]}
 {"t": "2026-12-27T09:40:20-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S062", "50"]}
 {"t": "2026-12-27T09:40:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S062: GATE PASS"]}
+{"t": "2026-12-27T09:43:16-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "Estilo bloques3d terminado; S062 programada 29/12 16:00", "100"]}
+{"t": "2026-12-27T09:43:16-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S060, S061 y S062 programados 29/12", "100"]}
+{"t": "2026-12-27T09:43:17-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S060, S061 y S062 programados 29/12", "100"]}
+{"t": "2026-12-27T09:43:17-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "29/12 cubierto (S060, S061) + S062 en 3D; S051 en YouTube 12:30. ElevenLabs: 17.593 de 124.532 del mes. Motor 2D en fase 2: 6 piezas, 3 de cada 4 desde el 30/12", "100"]}

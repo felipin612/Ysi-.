@@ -120,5 +120,14 @@
   "tipo": "identificacion",
   "motivo": "cada casa defiende su horario",
   "a_quien": "el que siempre llega tarde a la mesa"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: reloj enorme y \"La hora miente\".",
+  "voz": "11 tomas de Martin completas; Whisper escribe \"se nasa\" y \"se nas\" por \"cenás\". Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: horarios enfrentados, mate, auto, mapa, 1970, reloj contra mapa.",
+  "recursos": "Justos: las dos comparaciones quedan algo vacías.",
+  "ritmo": "11 escenas en 49,4 s; tres escenas pasan de 5 s porque Martin es más lento.",
+  "profesional": "22 cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: cada casa defiende su horario."
  }
 }

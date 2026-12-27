@@ -120,5 +120,14 @@
   "tipo": "dificil_de_creer",
   "motivo": "nadie cree que alguien haya medido una uña 35 años",
   "a_quien": "el amigo más obsesivo"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: pulgar enorme y \"35 años de uña\"; no se ve la uña en el dibujo.",
+  "voz": "11 tomas de Marcos completas; Whisper pasó a cifras la de s07. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: uña con marca que sube, barras 3,5 contra 1,6, dedos que teclean, corazón.",
+  "recursos": "Sí: 2 dibujos animados nuevos.",
+  "ritmo": "11 escenas en 39 s.",
+  "profesional": "22 cuadros revisados, brazos bien, sin textos cortados.",
+  "ganas_de_compartir": "Sí: 35 años midiéndose una uña es difícil de creer."
  }
 }
