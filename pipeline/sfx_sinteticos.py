@@ -10,6 +10,7 @@ import numpy as np
 SR = 48000
 OUT = pathlib.Path(__file__).resolve().parents[1] / "render/public/sfx"
 rng = np.random.default_rng(612)
+HUSS_FELIPE = pathlib.Path(__file__).resolve().parents[1] / "brand/sfx/huss_felipe.wav"
 
 
 def t(seg):
@@ -80,5 +81,6 @@ if __name__ == "__main__":
     guardar("ding", ding(), 0.7)
     guardar("impacto", impacto(), 0.9)
     guardar("swish", swish(), 0.6)
-    guardar("huss", huss(), 0.7)
+    if not (HUSS_FELIPE).exists():   # 27/12: el "huss" es de Felipe y se usa tal cual (brand/sfx/huss_felipe.wav); la síntesis queda solo de respaldo
+        guardar("huss", huss(), 0.7)
     print("ok", sorted(p.name for p in OUT.glob("*.wav")))
