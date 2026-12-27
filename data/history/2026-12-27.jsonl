@@ -25,3 +25,13 @@
 {"t": "2026-12-27T08:26:39-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S060 noche Remotion, S061 flat motor 2D, S062 bloques 3D", "100"]}
 {"t": "2026-12-27T08:26:39-03:00", "trabajador": "animacion", "accion": "set", "datos": ["trabajando", "Estilo bloques3d: S062 en producción (P059)", "100"]}
 {"t": "2026-12-27T08:26:39-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S051 programado 12:30 por Windsor; S032 publicado con miniatura y etiquetas", "100"]}
+{"t": "2026-12-27T08:29:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S062", "10"]}
+{"t": "2026-12-27T08:30:07-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S062"]}
+{"t": "2026-12-27T08:30:08-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S062 (54s)", "40"]}
+{"t": "2026-12-27T08:57:31-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S062 (motor2d)"]}
+{"t": "2026-12-27T08:57:31-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S062", "50"]}
+{"t": "2026-12-27T08:58:47-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S062 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-27T09:00:00-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S062: aplicada"]}
+{"t": "2026-12-27T09:00:08-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S062 (primer cuadro del video)"]}
+{"t": "2026-12-27T09:00:08-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S062", "50"]}
+{"t": "2026-12-27T09:00:25-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "S062: GATE FAIL", "100", "S062 no pasó el control (ver data/qc/S062.json)"]}

@@ -3,9 +3,12 @@
  "piezas": [
   "S062"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-27T08:25:13-03:00",
  "creado_por": "director",
- "nota": "S062, primera pieza del pueblo de bloques en 3D real (C006 etapa C), IG y TikTok 29/12 16:00, adicional. GUION OK, MINIATURA OK, 16 tomas del conector (Santiago), huss de Felipe tal cual, video entero filmado y mirado en la sesión antes de subir (15 min). | 27/12 08:27: se canceló la primera corrida a mano, antes de filmar, para corregir los párpados del reloj."
+ "nota": "S062, primera pieza del pueblo de bloques en 3D real (C006 etapa C), IG y TikTok 29/12 16:00, adicional. GUION OK, MINIATURA OK, 16 tomas del conector (Santiago), huss de Felipe tal cual, video entero filmado y mirado en la sesión antes de subir (15 min). | 27/12 08:27: se canceló la primera corrida a mano, antes de filmar, para corregir los párpados del reloj.",
+ "inicio": "2026-12-27T08:29:21-03:00",
+ "resultados": {},
+ "error": "RuntimeError: GATE FAIL S062"
 }
