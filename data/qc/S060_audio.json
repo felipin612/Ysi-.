@@ -1,0 +1,132 @@
+{
+ "pieza": "S060",
+ "variante_elegida": "df_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.313,
+  "BAK": 4.007,
+  "OVRL": 3.059,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.391,
+   "BAK": 4.088,
+   "OVRL": 3.156,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.9
+  },
+  "limite_30dB": {
+   "SIG": 3.392,
+   "BAK": 4.088,
+   "OVRL": 3.157,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.8
+  },
+  "doble_pasada": {
+   "SIG": 3.381,
+   "BAK": 4.097,
+   "OVRL": 3.15,
+   "tramos": 5,
+   "soplido_reduccion_db": 3.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.381,
+   "BAK": 4.102,
+   "OVRL": 3.153,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.372,
+   "BAK": 4.105,
+   "OVRL": 3.147,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.8
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.367,
+   "BAK": 4.11,
+   "OVRL": 3.145,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.377,
+  "BAK": 4.107,
+  "OVRL": 3.152,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.1,
+  "despues": -5.6,
+  "reduccion_db": 4.5,
+  "cuadros": 184
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.69,
+   "300-1000Hz": 43.34,
+   "1000-3000Hz": 34.04,
+   "3000-6000Hz": 19.55,
+   "6000-10000Hz": 8.13,
+   "10000-16000Hz": 1.8
+  },
+  "despues": {
+   "80-300Hz": 38.53,
+   "300-1000Hz": 43.12,
+   "1000-3000Hz": 33.79,
+   "3000-6000Hz": 19.24,
+   "6000-10000Hz": 7.05,
+   "10000-16000Hz": -2.06
+  },
+  "cambio_db": {
+   "80-300Hz": -0.16,
+   "300-1000Hz": -0.22,
+   "1000-3000Hz": -0.25,
+   "3000-6000Hz": -0.31,
+   "6000-10000Hz": -1.08,
+   "10000-16000Hz": -3.86
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -31.6,
+  "correlacion_con_espectro_de_voz": 0.937
+ },
+ "whisper": {
+  "palabras_antes": 126,
+  "palabras_despues": 126,
+  "diferencia": 0.0,
+  "antes": "Cenas a las nueve, el reloj argentino te está mintiendo. Estados Unidos cena a las seis, acá, a esa hora, recién hay mate. Primera pista, la merienda. Con tantas facturas, ¿quién tiene hambre? Segunda, el trabajo. Muchos vuelven a casa cerca de las ocho. Y la tercera, esa no la ve nadie. Y la llevas en la muñeca. El mapa, a casi todo el país le toca una hora menos. Y ahí, en 1970, la dejaron así p",
+  "despues": "Cenas a las nueve, el reloj argentino te está mintiendo. Estados Unidos cena a las seis, acá, a esa hora, recién hay mate. Primera pista, la merienda. Con tantas facturas, ¿quién tiene hambre? Segunda, el trabajo. Muchos vuelven a casa cerca de las ocho. Y la tercera, esa no la ve nadie. Y la llevas en la muñeca. El mapa, a casi todo el país le toca una hora menos. Y ahí, en 1970, la dejaron así p"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.5,
+  "final_lufs": -15.1,
+  "final_tp": -2.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 49.493,
+  "duracion_despues": 49.493,
+  "cuadros_antes": 1484,
+  "cuadros_despues": 1484,
+  "aac_kbps_antes": 90,
+  "aac_kbps_despues": 138,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

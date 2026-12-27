@@ -70,5 +70,777 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S061/voz/s01.wav",
+   "dur": 2.89,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un medico se midio la una durante treinta y cinco anos"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "médico",
+     "t0": 0.14,
+     "t1": 0.42
+    },
+    {
+     "w": "se",
+     "t0": 0.42,
+     "t1": 0.64
+    },
+    {
+     "w": "midió",
+     "t0": 0.64,
+     "t1": 0.9
+    },
+    {
+     "w": "la",
+     "t0": 0.9,
+     "t1": 1.0
+    },
+    {
+     "w": "uña",
+     "t0": 1.0,
+     "t1": 1.26
+    },
+    {
+     "w": "durante",
+     "t0": 1.26,
+     "t1": 1.52
+    },
+    {
+     "w": "treinta",
+     "t0": 1.52,
+     "t1": 1.687
+    },
+    {
+     "w": "y",
+     "t0": 1.687,
+     "t1": 1.853
+    },
+    {
+     "w": "cinco",
+     "t0": 1.853,
+     "t1": 2.02
+    },
+    {
+     "w": "años.",
+     "t0": 2.02,
+     "t1": 2.62
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S061/voz/s02.wav",
+   "dur": 2.87,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "siempre la misma y vos no terminas ni una dieta"
+   },
+   "palabras": [
+    {
+     "w": "¡Siempre",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "la",
+     "t0": 0.44,
+     "t1": 0.54
+    },
+    {
+     "w": "misma!",
+     "t0": 0.54,
+     "t1": 0.8
+    },
+    {
+     "w": "Y",
+     "t0": 1.3,
+     "t1": 1.5
+    },
+    {
+     "w": "vos",
+     "t0": 1.5,
+     "t1": 1.62
+    },
+    {
+     "w": "no",
+     "t0": 1.62,
+     "t1": 1.74
+    },
+    {
+     "w": "terminás",
+     "t0": 1.74,
+     "t1": 2.14
+    },
+    {
+     "w": "ni",
+     "t0": 2.14,
+     "t1": 2.28
+    },
+    {
+     "w": "una",
+     "t0": 2.28,
+     "t1": 2.4
+    },
+    {
+     "w": "dieta.",
+     "t0": 2.4,
+     "t1": 2.56
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S061/voz/s03.wav",
+   "dur": 3.36,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.96,
+    "tomas": 1,
+    "oido": "le hacia una marquita con una lima y a que esperar que subiera"
+   },
+   "palabras": [
+    {
+     "w": "Le",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "hacía",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "una",
+     "t0": 0.4,
+     "t1": 0.56
+    },
+    {
+     "w": "marquita",
+     "t0": 0.56,
+     "t1": 0.98
+    },
+    {
+     "w": "con",
+     "t0": 0.98,
+     "t1": 1.14
+    },
+    {
+     "w": "una",
+     "t0": 1.14,
+     "t1": 1.28
+    },
+    {
+     "w": "lima…",
+     "t0": 1.28,
+     "t1": 2.0
+    },
+    {
+     "w": "y",
+     "t0": 2.0,
+     "t1": 2.22
+    },
+    {
+     "w": "a",
+     "t0": 2.22,
+     "t1": 2.32
+    },
+    {
+     "w": "esperar",
+     "t0": 2.38,
+     "t1": 2.64
+    },
+    {
+     "w": "que",
+     "t0": 2.64,
+     "t1": 2.8
+    },
+    {
+     "w": "subiera.",
+     "t0": 2.8,
+     "t1": 3.12
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S061/voz/s04.wav",
+   "dur": 2.88,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a los treinta y dos crecia apenas un pelito por dia"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "los",
+     "t0": 0.14,
+     "t1": 0.24
+    },
+    {
+     "w": "treinta",
+     "t0": 0.24,
+     "t1": 0.393
+    },
+    {
+     "w": "y",
+     "t0": 0.393,
+     "t1": 0.547
+    },
+    {
+     "w": "dos,",
+     "t0": 0.547,
+     "t1": 0.7
+    },
+    {
+     "w": "crecía",
+     "t0": 0.7,
+     "t1": 1.5
+    },
+    {
+     "w": "apenas",
+     "t0": 1.5,
+     "t1": 1.72
+    },
+    {
+     "w": "un",
+     "t0": 1.72,
+     "t1": 1.98
+    },
+    {
+     "w": "pelito",
+     "t0": 1.98,
+     "t1": 2.3
+    },
+    {
+     "w": "por",
+     "t0": 2.3,
+     "t1": 2.44
+    },
+    {
+     "w": "día.",
+     "t0": 2.44,
+     "t1": 2.64
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S061/voz/s05.wav",
+   "dur": 2.97,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a los sesenta y siete iba casi un cuarto mas lenta"
+   },
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "los",
+     "t0": 0.14,
+     "t1": 0.22
+    },
+    {
+     "w": "sesenta",
+     "t0": 0.22,
+     "t1": 0.44
+    },
+    {
+     "w": "y",
+     "t0": 0.44,
+     "t1": 0.66
+    },
+    {
+     "w": "siete,",
+     "t0": 0.66,
+     "t1": 0.88
+    },
+    {
+     "w": "iba",
+     "t0": 0.88,
+     "t1": 1.36
+    },
+    {
+     "w": "casi",
+     "t0": 1.36,
+     "t1": 1.62
+    },
+    {
+     "w": "un",
+     "t0": 1.62,
+     "t1": 1.78
+    },
+    {
+     "w": "cuarto",
+     "t0": 1.78,
+     "t1": 2.0
+    },
+    {
+     "w": "más",
+     "t0": 2.0,
+     "t1": 2.22
+    },
+    {
+     "w": "lenta.",
+     "t0": 2.22,
+     "t1": 2.56
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S061/voz/s06.wav",
+   "dur": 3.31,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y las de tus pies esas directamente viven de vacaciones"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "las",
+     "t0": 0.14,
+     "t1": 0.28
+    },
+    {
+     "w": "de",
+     "t0": 0.28,
+     "t1": 0.42
+    },
+    {
+     "w": "tus",
+     "t0": 0.42,
+     "t1": 0.54
+    },
+    {
+     "w": "pies?",
+     "t0": 0.54,
+     "t1": 0.82
+    },
+    {
+     "w": "Esas",
+     "t0": 1.28,
+     "t1": 1.58
+    },
+    {
+     "w": "directamente",
+     "t0": 1.58,
+     "t1": 2.08
+    },
+    {
+     "w": "viven",
+     "t0": 2.08,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.58
+    },
+    {
+     "w": "vacaciones.",
+     "t0": 2.58,
+     "t1": 3.02
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S061/voz/s07.wav",
+   "dur": 3.85,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 1,
+    "oido": "la mano tres cinco mm por mes el pie ni la mitad"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "mano,",
+     "t0": 0.16,
+     "t1": 0.42
+    },
+    {
+     "w": "tres",
+     "t0": 0.76,
+     "t1": 0.98
+    },
+    {
+     "w": "milímetros",
+     "t0": 0.98,
+     "t1": 1.16
+    },
+    {
+     "w": "y",
+     "t0": 1.16,
+     "t1": 1.34
+    },
+    {
+     "w": "medio",
+     "t0": 1.34,
+     "t1": 1.52
+    },
+    {
+     "w": "por",
+     "t0": 1.52,
+     "t1": 2.1
+    },
+    {
+     "w": "mes.",
+     "t0": 2.1,
+     "t1": 2.34
+    },
+    {
+     "w": "El",
+     "t0": 2.52,
+     "t1": 2.62
+    },
+    {
+     "w": "pie,",
+     "t0": 2.62,
+     "t1": 2.84
+    },
+    {
+     "w": "¡ni",
+     "t0": 3.08,
+     "t1": 3.22
+    },
+    {
+     "w": "la",
+     "t0": 3.22,
+     "t1": 3.34
+    },
+    {
+     "w": "mitad!",
+     "t0": 3.34,
+     "t1": 3.5
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S061/voz/s08.wav",
+   "dur": 3.69,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "primer sospechoso los golpecitos con las manos tocas todo"
+   },
+   "palabras": [
+    {
+     "w": "Primer",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "sospechoso:",
+     "t0": 0.36,
+     "t1": 0.94
+    },
+    {
+     "w": "los",
+     "t0": 1.28,
+     "t1": 1.38
+    },
+    {
+     "w": "golpecitos.",
+     "t0": 1.38,
+     "t1": 1.9
+    },
+    {
+     "w": "Con",
+     "t0": 2.24,
+     "t1": 2.44
+    },
+    {
+     "w": "las",
+     "t0": 2.44,
+     "t1": 2.6
+    },
+    {
+     "w": "manos",
+     "t0": 2.6,
+     "t1": 2.8
+    },
+    {
+     "w": "tocás",
+     "t0": 2.8,
+     "t1": 3.2
+    },
+    {
+     "w": "todo.",
+     "t0": 3.2,
+     "t1": 3.42
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S061/voz/s09.wav",
+   "dur": 2.74,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "segundo la sangre que llegaria mejor a tus manos"
+   },
+   "palabras": [
+    {
+     "w": "Segundo:",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "la",
+     "t0": 0.74,
+     "t1": 0.86
+    },
+    {
+     "w": "sangre,",
+     "t0": 0.86,
+     "t1": 1.14
+    },
+    {
+     "w": "que",
+     "t0": 1.14,
+     "t1": 1.38
+    },
+    {
+     "w": "llegaría",
+     "t0": 1.38,
+     "t1": 1.7
+    },
+    {
+     "w": "mejor",
+     "t0": 1.7,
+     "t1": 2.0
+    },
+    {
+     "w": "a",
+     "t0": 2.0,
+     "t1": 2.14
+    },
+    {
+     "w": "tus",
+     "t0": 2.14,
+     "t1": 2.22
+    },
+    {
+     "w": "manos.",
+     "t0": 2.22,
+     "t1": 2.46
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S061/voz/s10.wav",
+   "dur": 2.8,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y quien fue resulta que todavia no se sabe"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "quién",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "fue?",
+     "t0": 0.26,
+     "t1": 0.52
+    },
+    {
+     "w": "Resulta",
+     "t0": 0.74,
+     "t1": 1.1
+    },
+    {
+     "w": "que",
+     "t0": 1.1,
+     "t1": 1.18
+    },
+    {
+     "w": "todavía…",
+     "t0": 1.18,
+     "t1": 1.6
+    },
+    {
+     "w": "no",
+     "t0": 1.6,
+     "t1": 2.2
+    },
+    {
+     "w": "se",
+     "t0": 2.2,
+     "t1": 2.32
+    },
+    {
+     "w": "sabe.",
+     "t0": 2.32,
+     "t1": 2.56
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S061/voz/s11.wav",
+   "dur": 3.75,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ahora vos sin ser medico cual es la una mas lenta de tu mano"
+   },
+   "palabras": [
+    {
+     "w": "Ahora",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "vos,",
+     "t0": 0.26,
+     "t1": 0.56
+    },
+    {
+     "w": "sin",
+     "t0": 0.88,
+     "t1": 1.0
+    },
+    {
+     "w": "ser",
+     "t0": 1.0,
+     "t1": 1.2
+    },
+    {
+     "w": "médico:",
+     "t0": 1.2,
+     "t1": 1.58
+    },
+    {
+     "w": "¿cuál",
+     "t0": 2.0,
+     "t1": 2.18
+    },
+    {
+     "w": "es",
+     "t0": 2.18,
+     "t1": 2.24
+    },
+    {
+     "w": "la",
+     "t0": 2.24,
+     "t1": 2.36
+    },
+    {
+     "w": "uña",
+     "t0": 2.36,
+     "t1": 2.58
+    },
+    {
+     "w": "más",
+     "t0": 2.58,
+     "t1": 2.76
+    },
+    {
+     "w": "lenta",
+     "t0": 2.76,
+     "t1": 3.08
+    },
+    {
+     "w": "de",
+     "t0": 3.08,
+     "t1": 3.2
+    },
+    {
+     "w": "tu",
+     "t0": 3.2,
+     "t1": 3.3
+    },
+    {
+     "w": "mano?",
+     "t0": 3.3,
+     "t1": 3.5
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s07"
+ ],
+ "finished": "2026-12-27T11:14:18+0000",
+ "seconds": 16
 }

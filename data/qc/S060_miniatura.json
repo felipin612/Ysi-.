@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S060",
+  "fecha": "2026-12-27T08:13:33-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S060_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S060_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.276,
+   "bordes": 0.09,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "diagonal",
+   "paleta": "argentina",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El reloj argentino marca una hora que no le corresponde'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'La hora *miente*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'Argentina' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "diagonal (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'reloj'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('diagonal', 'argentina', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'diagonal' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.276 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.090 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

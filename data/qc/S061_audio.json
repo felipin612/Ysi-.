@@ -1,0 +1,132 @@
+{
+ "pieza": "S061",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.468,
+  "BAK": 4.09,
+  "OVRL": 3.245,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.523,
+   "BAK": 4.161,
+   "OVRL": 3.318,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.52,
+   "BAK": 4.159,
+   "OVRL": 3.314,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.531,
+   "BAK": 4.177,
+   "OVRL": 3.332,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.528,
+   "BAK": 4.168,
+   "OVRL": 3.323,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.6
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.548,
+   "BAK": 4.192,
+   "OVRL": 3.352,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.0
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.542,
+   "BAK": 4.193,
+   "OVRL": 3.348,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.0
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.539,
+  "BAK": 4.192,
+  "OVRL": 3.344,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.8,
+  "despues": -8.8,
+  "reduccion_db": 7.0,
+  "cuadros": 100
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.36,
+   "300-1000Hz": 41.66,
+   "1000-3000Hz": 35.01,
+   "3000-6000Hz": 30.08,
+   "6000-10000Hz": 21.41,
+   "10000-16000Hz": 8.28
+  },
+  "despues": {
+   "80-300Hz": 38.91,
+   "300-1000Hz": 41.17,
+   "1000-3000Hz": 34.46,
+   "3000-6000Hz": 29.54,
+   "6000-10000Hz": 20.93,
+   "10000-16000Hz": 6.73
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.54,
+   "6000-10000Hz": -0.48,
+   "10000-16000Hz": -1.55
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.7,
+  "correlacion_con_espectro_de_voz": 0.98
+ },
+ "whisper": {
+  "palabras_antes": 114,
+  "palabras_despues": 113,
+  "diferencia": 0.022,
+  "antes": "Un médico se midió la uña durante 35 años. Siempre la misma. Y vos no terminás ni una dieta. Le hacía una marquita con una lima. Y a que esperar que subiera. A los 32 crecía apenas un pelito por día. A los 67 iba casi un cuarto más lenta. Y las de tus pies, esas directamente viven de vacaciones. La mano, 3 milímetros y medio por mes, el pie, ni la mitad. Primer sospechoso, los golpecitos. Con las ",
+  "despues": "Un médico se midió la uña durante 35 años. Siempre la misma. Y vos no terminás ni una dieta. Le hacía una marquita con una lima. Y a que esperar que subiera. A los 32 crecía apenas un pelito por día. A los 67 iba casi un cuarto más lenta. Y las de tus pies, esas directamente viven de vacaciones. La mano, 3,5 mm por mes, el pie, ni la mitad. Primer sospechoso los golpecitos. Con las manos tocas tod"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.8,
+  "final_lufs": -15.0,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 39.061,
+  "duracion_despues": 39.061,
+  "cuadros_antes": 1171,
+  "cuadros_despues": 1171,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

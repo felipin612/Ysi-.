@@ -25,7 +25,78 @@
    "iconos": [],
    "escenario": "ciudad",
    "narracion": "¿Cenás a las *nueve*? El reloj argentino te está mintiendo.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "¿Cenás",
+     "t0": 0,
+     "t1": 0.25
+    },
+    {
+     "w": "a",
+     "t0": 0.25,
+     "t1": 0.5
+    },
+    {
+     "w": "las",
+     "t0": 0.5,
+     "t1": 0.6
+    },
+    {
+     "w": "nueve?",
+     "t0": 0.6,
+     "t1": 0.96
+    },
+    {
+     "w": "El",
+     "t0": 1.52,
+     "t1": 1.62
+    },
+    {
+     "w": "reloj",
+     "t0": 1.62,
+     "t1": 1.92
+    },
+    {
+     "w": "argentino",
+     "t0": 1.92,
+     "t1": 2.44
+    },
+    {
+     "w": "te",
+     "t0": 2.44,
+     "t1": 2.56
+    },
+    {
+     "w": "está",
+     "t0": 2.56,
+     "t1": 2.7
+    },
+    {
+     "w": "mintiendo.",
+     "t0": 2.7,
+     "t1": 3.1
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.8,
+    "tomas": 1,
+    "oido": "se nasa las nueve el reloj argentino te esta mintiendo"
+   },
+   "audio": "media/S060/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.85,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -45,7 +116,98 @@
    },
    "fuente": "Billiken, 2025",
    "narracion": "Estados Unidos cena a las seis. ¿Acá? A esa hora, recién hay *mate*.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Estados",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "Unidos",
+     "t0": 0.38,
+     "t1": 0.72
+    },
+    {
+     "w": "cena",
+     "t0": 0.72,
+     "t1": 1.06
+    },
+    {
+     "w": "a",
+     "t0": 1.06,
+     "t1": 1.2
+    },
+    {
+     "w": "las",
+     "t0": 1.2,
+     "t1": 1.28
+    },
+    {
+     "w": "seis.",
+     "t0": 1.28,
+     "t1": 1.56
+    },
+    {
+     "w": "¿Acá?",
+     "t0": 2.32,
+     "t1": 2.88
+    },
+    {
+     "w": "A",
+     "t0": 2.92,
+     "t1": 3.12
+    },
+    {
+     "w": "esa",
+     "t0": 3.12,
+     "t1": 3.32
+    },
+    {
+     "w": "hora,",
+     "t0": 3.32,
+     "t1": 3.64
+    },
+    {
+     "w": "recién",
+     "t0": 4.08,
+     "t1": 4.4
+    },
+    {
+     "w": "hay",
+     "t0": 4.4,
+     "t1": 4.48
+    },
+    {
+     "w": "mate.",
+     "t0": 4.48,
+     "t1": 4.74
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "estados unidos cena a las seis aca a esa hora recien hay mate"
+   },
+   "audio": "media/S060/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 5.47,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 97,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 137,
+     "tipo": "golpe",
+     "w": "mate"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -58,13 +220,90 @@
    "stickers": [
     {
      "n": "pan",
-     "en": "facturas"
+     "en": "facturas",
+     "a": 86
     }
    ],
    "escenario": "interior",
    "fuente": "Billiken, 2025",
    "narracion": "Primera pista: la *merienda*. Con tantas facturas, ¿quién tiene hambre?",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Primera",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "pista:",
+     "t0": 0.38,
+     "t1": 0.68
+    },
+    {
+     "w": "la",
+     "t0": 1.28,
+     "t1": 1.42
+    },
+    {
+     "w": "merienda.",
+     "t0": 1.42,
+     "t1": 1.86
+    },
+    {
+     "w": "Con",
+     "t0": 2.38,
+     "t1": 2.58
+    },
+    {
+     "w": "tantas",
+     "t0": 2.58,
+     "t1": 2.88
+    },
+    {
+     "w": "facturas,",
+     "t0": 2.88,
+     "t1": 3.36
+    },
+    {
+     "w": "¿quién",
+     "t0": 3.82,
+     "t1": 4.16
+    },
+    {
+     "w": "tiene",
+     "t0": 4.16,
+     "t1": 4.46
+    },
+    {
+     "w": "hambre?",
+     "t0": 4.46,
+     "t1": 4.72
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "primera pista la merienda con tantas facturas quien tiene hambre"
+   },
+   "audio": "media/S060/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 5.46,
+   "acentos": [
+    {
+     "f": 41,
+     "tipo": "golpe",
+     "w": "la"
+    },
+    {
+     "f": 89,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 137,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -76,13 +315,91 @@
    "stickers": [
     {
      "n": "auto",
-     "en": "vuelven"
+     "en": "vuelven",
+     "a": 74
     }
    ],
    "escenario": "ciudad",
    "fuente": "Billiken, 2025",
    "narracion": "Segunda: el *trabajo*. Muchos vuelven a casa cerca de las ocho.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Segunda:",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "el",
+     "t0": 1.08,
+     "t1": 1.22
+    },
+    {
+     "w": "trabajo.",
+     "t0": 1.22,
+     "t1": 1.56
+    },
+    {
+     "w": "Muchos",
+     "t0": 2.14,
+     "t1": 2.48
+    },
+    {
+     "w": "vuelven",
+     "t0": 2.48,
+     "t1": 2.76
+    },
+    {
+     "w": "a",
+     "t0": 2.76,
+     "t1": 2.86
+    },
+    {
+     "w": "casa",
+     "t0": 2.86,
+     "t1": 3.04
+    },
+    {
+     "w": "cerca",
+     "t0": 3.04,
+     "t1": 3.32
+    },
+    {
+     "w": "de",
+     "t0": 3.32,
+     "t1": 3.5
+    },
+    {
+     "w": "las",
+     "t0": 3.5,
+     "t1": 3.6
+    },
+    {
+     "w": "ocho.",
+     "t0": 3.6,
+     "t1": 3.84
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "segunda el trabajo muchos vuelven a casa cerca de las ocho"
+   },
+   "audio": "media/S060/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 4.55,
+   "acentos": [
+    {
+     "f": 40,
+     "tipo": "golpe",
+     "w": "trabajo"
+    },
+    {
+     "f": 94,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -94,7 +411,99 @@
    "stickers": [],
    "escenario": "interior",
    "narracion": "¿Y la tercera? Esa no la ve nadie… ¡y la llevás en la *muñeca*!",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "la",
+     "t0": 0.16,
+     "t1": 0.24
+    },
+    {
+     "w": "tercera?",
+     "t0": 0.24,
+     "t1": 0.66
+    },
+    {
+     "w": "Esa",
+     "t0": 0.9,
+     "t1": 1.12
+    },
+    {
+     "w": "no",
+     "t0": 1.12,
+     "t1": 1.3
+    },
+    {
+     "w": "la",
+     "t0": 1.3,
+     "t1": 1.4
+    },
+    {
+     "w": "ve",
+     "t0": 1.4,
+     "t1": 1.52
+    },
+    {
+     "w": "nadie…",
+     "t0": 1.52,
+     "t1": 1.78
+    },
+    {
+     "w": "¡y",
+     "t0": 2.22,
+     "t1": 2.62
+    },
+    {
+     "w": "la",
+     "t0": 2.62,
+     "t1": 2.72
+    },
+    {
+     "w": "llevás",
+     "t0": 2.72,
+     "t1": 2.98
+    },
+    {
+     "w": "en",
+     "t0": 2.98,
+     "t1": 3.08
+    },
+    {
+     "w": "la",
+     "t0": 3.08,
+     "t1": 3.16
+    },
+    {
+     "w": "muñeca!",
+     "t0": 3.16,
+     "t1": 3.62
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y la tercera esa no la ve nadie y la llevas en la muneca"
+   },
+   "audio": "media/S060/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 4.27,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 98,
+     "tipo": "golpe",
+     "w": "muñeca"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -107,13 +516,96 @@
    "stickers": [
     {
      "n": "mapa_arg",
-     "en": "mapa"
+     "en": "mapa",
+     "a": 6
     }
    ],
    "escenario": "laboratorio",
    "fuente": "UADE, informe sobre huso horario",
    "narracion": "¿El mapa? A casi todo el país le toca *una hora* menos.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¿El",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "mapa?",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "A",
+     "t0": 0.4,
+     "t1": 1.26
+    },
+    {
+     "w": "casi",
+     "t0": 1.26,
+     "t1": 1.46
+    },
+    {
+     "w": "todo",
+     "t0": 1.46,
+     "t1": 1.7
+    },
+    {
+     "w": "el",
+     "t0": 1.7,
+     "t1": 1.84
+    },
+    {
+     "w": "país",
+     "t0": 1.84,
+     "t1": 2.06
+    },
+    {
+     "w": "le",
+     "t0": 2.06,
+     "t1": 2.22
+    },
+    {
+     "w": "toca",
+     "t0": 2.22,
+     "t1": 2.46
+    },
+    {
+     "w": "una",
+     "t0": 2.46,
+     "t1": 2.78
+    },
+    {
+     "w": "hora",
+     "t0": 2.78,
+     "t1": 3.04
+    },
+    {
+     "w": "menos.",
+     "t0": 3.04,
+     "t1": 3.26
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el mapa a casi todo el pais le toca una hora menos"
+   },
+   "audio": "media/S060/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 4.13,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 77,
+     "tipo": "golpe",
+     "w": "una"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -126,13 +618,96 @@
    "stickers": [
     {
      "n": "bombilla",
-     "en": "electricidad"
+     "en": "electricidad",
+     "a": 116
     }
    ],
    "escenario": "antiguo",
    "fuente": "UADE, informe sobre huso horario",
    "narracion": "Y ahí, en mil novecientos setenta, la dejaron así por la *electricidad*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "ahí,",
+     "t0": 0.14,
+     "t1": 0.3
+    },
+    {
+     "w": "en",
+     "t0": 0.74,
+     "t1": 1.04
+    },
+    {
+     "w": "mil",
+     "t0": 1.04,
+     "t1": 1.373
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.373,
+     "t1": 1.707
+    },
+    {
+     "w": "setenta,",
+     "t0": 1.707,
+     "t1": 2.04
+    },
+    {
+     "w": "la",
+     "t0": 2.6,
+     "t1": 2.84
+    },
+    {
+     "w": "dejaron",
+     "t0": 2.84,
+     "t1": 3.3
+    },
+    {
+     "w": "así",
+     "t0": 3.3,
+     "t1": 3.54
+    },
+    {
+     "w": "por",
+     "t0": 3.54,
+     "t1": 3.74
+    },
+    {
+     "w": "la",
+     "t0": 3.74,
+     "t1": 3.86
+    },
+    {
+     "w": "electricidad.",
+     "t0": 3.86,
+     "t1": 4.62
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y ahi en mil novecientos setenta la dejaron asi por la electricidad"
+   },
+   "audio": "media/S060/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 5.38,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 119,
+     "tipo": "golpe",
+     "w": "electricidad"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -152,7 +727,94 @@
    },
    "fuente": "UADE, informe sobre huso horario",
    "narracion": "O sea: tu reloj dice nueve… ¡y al mapa le dan las *ocho*!",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "sea:",
+     "t0": 0.14,
+     "t1": 0.38
+    },
+    {
+     "w": "tu",
+     "t0": 1.02,
+     "t1": 1.2
+    },
+    {
+     "w": "reloj",
+     "t0": 1.2,
+     "t1": 1.56
+    },
+    {
+     "w": "dice",
+     "t0": 1.56,
+     "t1": 1.76
+    },
+    {
+     "w": "nueve…",
+     "t0": 1.76,
+     "t1": 1.96
+    },
+    {
+     "w": "¡y",
+     "t0": 1.96,
+     "t1": 2.66
+    },
+    {
+     "w": "al",
+     "t0": 2.66,
+     "t1": 2.76
+    },
+    {
+     "w": "mapa",
+     "t0": 2.76,
+     "t1": 2.92
+    },
+    {
+     "w": "le",
+     "t0": 2.92,
+     "t1": 3.12
+    },
+    {
+     "w": "dan",
+     "t0": 3.12,
+     "t1": 3.26
+    },
+    {
+     "w": "las",
+     "t0": 3.26,
+     "t1": 3.4
+    },
+    {
+     "w": "ocho!",
+     "t0": 3.4,
+     "t1": 3.64
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.88,
+    "tomas": 1,
+    "oido": "o sea tu reloj diecinueve y al mapa le dan las ocho"
+   },
+   "audio": "media/S060/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 4.5,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 105,
+     "tipo": "golpe",
+     "w": "ocho"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -165,13 +827,82 @@
    "stickers": [
     {
      "n": "sol",
-     "en": "hora"
+     "en": "hora",
+     "a": 25
     }
    ],
    "escenario": "campo",
    "fuente": "Golombek (CONICET), La Capital, 2025",
    "narracion": "¡Vivís con la misma hora que la punta de *Brasil*!",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "¡Vivís",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "con",
+     "t0": 0.4,
+     "t1": 0.52
+    },
+    {
+     "w": "la",
+     "t0": 0.52,
+     "t1": 0.62
+    },
+    {
+     "w": "misma",
+     "t0": 0.62,
+     "t1": 0.82
+    },
+    {
+     "w": "hora",
+     "t0": 0.82,
+     "t1": 1.14
+    },
+    {
+     "w": "que",
+     "t0": 1.14,
+     "t1": 1.48
+    },
+    {
+     "w": "la",
+     "t0": 1.48,
+     "t1": 1.6
+    },
+    {
+     "w": "punta",
+     "t0": 1.6,
+     "t1": 1.9
+    },
+    {
+     "w": "de",
+     "t0": 1.9,
+     "t1": 2.0
+    },
+    {
+     "w": "Brasil!",
+     "t0": 2.0,
+     "t1": 2.4
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "vivis con la misma hora que la punta de brasil"
+   },
+   "audio": "media/S060/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.25,
+   "acentos": [
+    {
+     "f": 63,
+     "tipo": "golpe",
+     "w": "Brasil"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -184,7 +915,75 @@
    "stickers": [],
    "escenario": "interior",
    "narracion": "¿Cuánto pesa cada pista? Eso todavía no lo *midió* nadie.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "pesa",
+     "t0": 0.32,
+     "t1": 0.56
+    },
+    {
+     "w": "cada",
+     "t0": 0.56,
+     "t1": 0.68
+    },
+    {
+     "w": "pista?",
+     "t0": 0.68,
+     "t1": 0.96
+    },
+    {
+     "w": "Eso",
+     "t0": 1.46,
+     "t1": 1.66
+    },
+    {
+     "w": "todavía",
+     "t0": 1.66,
+     "t1": 2.02
+    },
+    {
+     "w": "no",
+     "t0": 2.02,
+     "t1": 2.22
+    },
+    {
+     "w": "lo",
+     "t0": 2.22,
+     "t1": 2.3
+    },
+    {
+     "w": "midió",
+     "t0": 2.3,
+     "t1": 2.58
+    },
+    {
+     "w": "nadie.",
+     "t0": 2.58,
+     "t1": 2.82
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto pesa cada pista eso todavia no lo midio nadie"
+   },
+   "audio": "media/S060/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.57,
+   "acentos": [
+    {
+     "f": 72,
+     "tipo": "golpe",
+     "w": "midió"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -194,7 +993,96 @@
    "iconos": [],
    "escenario": "interior",
    "narracion": "Che, ¿y vos a qué hora *cenás*? El más tardío lava los platos.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Che,",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "¿y",
+     "t0": 0.78,
+     "t1": 0.92
+    },
+    {
+     "w": "vos",
+     "t0": 0.92,
+     "t1": 1.04
+    },
+    {
+     "w": "a",
+     "t0": 1.04,
+     "t1": 1.16
+    },
+    {
+     "w": "qué",
+     "t0": 1.16,
+     "t1": 1.28
+    },
+    {
+     "w": "hora",
+     "t0": 1.28,
+     "t1": 1.42
+    },
+    {
+     "w": "cenás?",
+     "t0": 1.42,
+     "t1": 2.66
+    },
+    {
+     "w": "El",
+     "t0": 2.66,
+     "t1": 2.84
+    },
+    {
+     "w": "más",
+     "t0": 2.84,
+     "t1": 2.98
+    },
+    {
+     "w": "tardío",
+     "t0": 2.98,
+     "t1": 3.38
+    },
+    {
+     "w": "lava",
+     "t0": 3.38,
+     "t1": 3.52
+    },
+    {
+     "w": "los",
+     "t0": 3.52,
+     "t1": 3.72
+    },
+    {
+     "w": "platos.",
+     "t0": 3.72,
+     "t1": 4.16
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "che y vos a que hora se nas el mas tardio lava los platos"
+   },
+   "audio": "media/S060/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 4.92,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "cenás"
+    },
+    {
+     "f": 104,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 49.35,
+ "musica": "musica/pad_ambar.wav"
 }

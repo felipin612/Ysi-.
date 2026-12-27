@@ -3,9 +3,25 @@
  "piezas": [
   "S060"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-27T08:05:46-03:00",
  "creado_por": "director",
- "nota": "S060 (IG 12:30 y TikTok 13:00 del 29/12, Remotion, voz Martin). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros y portada mirados antes de subir."
+ "nota": "S060 (IG 12:30 y TikTok 13:00 del 29/12, Remotion, voz Martin). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros y portada mirados antes de subir.",
+ "inicio": "2026-12-27T08:09:21-03:00",
+ "resultados": {
+  "S060": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S060.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S060_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S060/S060.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S060/S060_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S060/S060_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S060/S060_mini_movil.jpg",
+   "duracion": 49.35,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 279
+  }
+ },
+ "fin": "2026-12-27T08:14:00-03:00"
 }

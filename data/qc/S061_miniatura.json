@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S061",
+  "fecha": "2026-12-27T08:18:10-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S061_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S061_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.273,
+   "bordes": 0.095,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "zoom",
+   "paleta": "cuerpo",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Alguien se midió una uña durante 35 años'"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "palabras",
+    "detalle": "4 palabras en '35 años de *uña*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'real' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['35', 'anos']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "zoom (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'pulgar'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('zoom', 'cuerpo', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'zoom' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.273 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.095 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]
