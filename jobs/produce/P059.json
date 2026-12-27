@@ -3,11 +3,25 @@
  "piezas": [
   "S062"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2026-12-27T08:25:13-03:00",
  "creado_por": "director",
  "nota": "S062, primera pieza del pueblo de bloques en 3D real (C006 etapa C), IG y TikTok 29/12 16:00, adicional. GUION OK, MINIATURA OK, 16 tomas del conector (Santiago), huss de Felipe tal cual, video entero filmado y mirado en la sesión antes de subir (15 min). | 27/12 08:27: se canceló la primera corrida a mano, antes de filmar, para corregir los párpados del reloj. | 09:05: segundo y último intento; R11 rechazó tres escenas con pausa de 0,12 s (ahora 0,22) y los \"huss\" tienen más aire.",
- "inicio": "2026-12-27T08:29:21-03:00",
- "resultados": {}
+ "inicio": "2026-12-27T09:04:42-03:00",
+ "resultados": {
+  "S062": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S062.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S062_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S062/S062.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S062/S062_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S062/S062_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S062/S062_mini_movil.jpg",
+   "duracion": 55.65,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 2188
+  }
+ },
+ "fin": "2026-12-27T09:41:10-03:00"
 }

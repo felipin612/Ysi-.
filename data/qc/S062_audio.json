@@ -2,91 +2,91 @@
  "pieza": "S062",
  "variante_elegida": "doble_pasada",
  "dnsmos_antes": {
-  "SIG": 3.354,
-  "BAK": 3.842,
-  "OVRL": 3.024,
-  "tramos": 5
+  "SIG": 3.4,
+  "BAK": 3.864,
+  "OVRL": 3.06,
+  "tramos": 6
  },
  "dnsmos_variantes": {
   "sin_limite": {
-   "SIG": 3.488,
-   "BAK": 4.011,
-   "OVRL": 3.198,
-   "tramos": 5,
-   "soplido_reduccion_db": 5.5
+   "SIG": 3.525,
+   "BAK": 4.049,
+   "OVRL": 3.245,
+   "tramos": 6,
+   "soplido_reduccion_db": 5.2
   },
   "limite_30dB": {
-   "SIG": 3.486,
-   "BAK": 4.001,
-   "OVRL": 3.192,
-   "tramos": 5,
-   "soplido_reduccion_db": 5.3
+   "SIG": 3.527,
+   "BAK": 4.052,
+   "OVRL": 3.248,
+   "tramos": 6,
+   "soplido_reduccion_db": 5.1
   },
   "doble_pasada": {
-   "SIG": 3.502,
-   "BAK": 4.048,
-   "OVRL": 3.232,
-   "tramos": 5,
-   "soplido_reduccion_db": 6.2
+   "SIG": 3.528,
+   "BAK": 4.064,
+   "OVRL": 3.256,
+   "tramos": 6,
+   "soplido_reduccion_db": 5.9
   },
   "df_compuerta_p30_f2.5": {
-   "SIG": 3.487,
-   "BAK": 4.009,
-   "OVRL": 3.195,
-   "tramos": 5,
-   "soplido_reduccion_db": 8.0
+   "SIG": 3.514,
+   "BAK": 4.028,
+   "OVRL": 3.224,
+   "tramos": 6,
+   "soplido_reduccion_db": 7.5
   },
   "doble_compuerta_p30_f2.5": {
-   "SIG": 3.495,
-   "BAK": 4.039,
-   "OVRL": 3.221,
-   "tramos": 5,
-   "soplido_reduccion_db": 8.3
+   "SIG": 3.525,
+   "BAK": 4.058,
+   "OVRL": 3.249,
+   "tramos": 6,
+   "soplido_reduccion_db": 7.9
   },
   "doble_compuerta_p30_f4.0": {
-   "SIG": 3.491,
-   "BAK": 4.041,
-   "OVRL": 3.218,
-   "tramos": 5,
-   "soplido_reduccion_db": 8.8
+   "SIG": 3.521,
+   "BAK": 4.055,
+   "OVRL": 3.244,
+   "tramos": 6,
+   "soplido_reduccion_db": 8.3
   }
  },
  "dnsmos_final": {
-  "SIG": 3.508,
-  "BAK": 4.053,
-  "OVRL": 3.239,
-  "tramos": 5
+  "SIG": 3.522,
+  "BAK": 4.06,
+  "OVRL": 3.249,
+  "tramos": 6
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
   "antes": -3.5,
-  "despues": -9.7,
-  "reduccion_db": 6.2,
-  "cuadros": 290
+  "despues": -9.5,
+  "reduccion_db": 6.0,
+  "cuadros": 289
  },
  "voz_por_banda_dbfs": {
   "antes": {
-   "80-300Hz": 40.42,
+   "80-300Hz": 40.41,
    "300-1000Hz": 41.93,
-   "1000-3000Hz": 32.66,
-   "3000-6000Hz": 25.97,
-   "6000-10000Hz": 22.94,
-   "10000-16000Hz": 9.6
+   "1000-3000Hz": 32.63,
+   "3000-6000Hz": 26.05,
+   "6000-10000Hz": 22.65,
+   "10000-16000Hz": 8.85
   },
   "despues": {
    "80-300Hz": 39.94,
    "300-1000Hz": 41.42,
-   "1000-3000Hz": 32.15,
-   "3000-6000Hz": 25.51,
-   "6000-10000Hz": 22.62,
-   "10000-16000Hz": 8.65
+   "1000-3000Hz": 32.12,
+   "3000-6000Hz": 25.59,
+   "6000-10000Hz": 22.34,
+   "10000-16000Hz": 7.8
   },
   "cambio_db": {
-   "80-300Hz": -0.48,
+   "80-300Hz": -0.47,
    "300-1000Hz": -0.51,
    "1000-3000Hz": -0.51,
    "3000-6000Hz": -0.46,
-   "6000-10000Hz": -0.32,
-   "10000-16000Hz": -0.95
+   "6000-10000Hz": -0.31,
+   "10000-16000Hz": -1.05
   }
  },
  "quitado": {
@@ -94,17 +94,17 @@
   "correlacion_con_espectro_de_voz": 0.981
  },
  "whisper": {
-  "palabras_antes": 123,
-  "palabras_despues": 123,
-  "diferencia": 0.0325,
-  "antes": "En este pueblo está prohibido mirar el reloj. ¿Por qué? Nadie te lo quiere contar. ¿Cuándo abre el panadero? ¿Cuándo se despierta el gato? ¿Cuándo termina la escuela? ¿Cuándo bostes a la directora? ¿Y el colectivo? ¿Pasa cuando el chofer extraña a su mamá? Todos viven así. Todos, excepto yo. Anoche pasé por la torre y estaba respirando. ¿Vos qué harías? yo hice lo peor subí con cada escalón sonaba",
-  "despues": "En este pueblo está prohibido mirar el reloj. ¿Por qué? Nadie te lo quiere contar. ¿Cuando abre el panadero? ¿Cuando se despierta el gato? ¿Cuando termina la escuela? ¿Cuando bostes a la directora? ¿Y el colectivo? ¿Pasa cuando el chofer extraña a su mamá? Todos viven así. Todos, excepto yo. Anoche pasé por la torre y estaba respirando. ¿Vos qué harías? yo hice lo peor subí con cada escalón sonaba"
+  "palabras_antes": 124,
+  "palabras_despues": 124,
+  "diferencia": 0.0403,
+  "antes": "En este pueblo está prohibido mirar el reloj. ¿Por qué? Nadie te lo quiere contar. ¿Cuando abre el panadero? ¿Cuando se despierta el gato? ¿Cuando termina la escuela? ¿Cuando bostes a la directora? ¿Y el colectivo? ¿Pasa cuando el chofer extraña a su mamá? Todos viven así. Todos excepto yo. Anoche pasé por la torre y estaba respirando. ¿Vos qué harías? yo hice lo peor subí con cada escalón sonaba ",
+  "despues": "En este pueblo está prohibido mirar el reloj. ¿Por qué? Nadie te lo quiere contar. ¿Cuándo abre el panadero? ¿Cuándo se despierta el gato? ¿Cuándo termina la escuela? ¿Cuándo bostezas a la directora? ¿Y el colectivo? ¿Pasa cuando el chofer extraña a su mamá? Todos viven así. Todos excepto yo. Anoche pasé por la torre y estaba respirando. ¿Vos qué harías? yo hice lo peor subí con cada escalón sonab"
  },
  "sonoridad": {
   "original_lufs": -15.0,
-  "original_tp": -1.7,
+  "original_tp": -1.8,
   "final_lufs": -15.0,
-  "final_tp": -1.8
+  "final_tp": -1.7
  },
  "efectos": {
   "whoosh": 0,
@@ -119,12 +119,12 @@
   "whoosh_residuo_max_pct": null
  },
  "formato": {
-  "duracion_antes": 54.549,
-  "duracion_despues": 54.549,
-  "cuadros_antes": 1635,
-  "cuadros_despues": 1635,
-  "aac_kbps_antes": 101,
-  "aac_kbps_despues": 157,
+  "duracion_antes": 55.744,
+  "duracion_despues": 55.744,
+  "cuadros_antes": 1672,
+  "cuadros_despues": 1672,
+  "aac_kbps_antes": 99,
+  "aac_kbps_despues": 155,
   "video_md5_igual": true
  },
  "aceptada": true,
