@@ -15,6 +15,11 @@ M0143 · preferencia · publicacion · Publicaciones manuales de Felipe en Buffe
    Felipe a veces publica videos a mano desde Buffer. No tratarlo como falla ni alerta, no duplicar.
    fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
 
+## puntual
+M0225 · puntual · publicacion · Pausa Roblox incluye lo ya programado (S062 a borrador)
+   S062 (Roblox 3D) pasado a borrador en IG y TikTok el 27/12 tarde: la pausa de Roblox en Buffer incluye lo ya programado antes de la orden. Reprogramar solo cuando Felipe elija la voz.
+   fuente: correo 27/12 13:06 · registrada 2026-12-27T15:16
+
 ## correccion
 M0166 · correccion · publicacion · El límite de YouTube es del plan gratis de Buffer: 1 por día
    Buffer gratis permite 1 publicación de YouTube por canal cada 24 h (el error lo dice y la ayuda lo confirma). No es un límite de YouTube ni falta verificar el teléfono. Windsor gratis suma 1 subida por día. Combinación: Buffer 19:30 + Windsor 12:30 (C002). Corrige M0101, M0108 y M0109.
