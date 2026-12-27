@@ -30,6 +30,9 @@ M0191 · regla · voces · Ritmo de voz respetado en todas las voces y videos
 M0192 · regla · voces · Voz del largo: Luca
    Felipe no recuerda la voz nueva y delegó (utiliza la que mejor quede); L009 usa Luca - Surprising Facts (tPj27q4aRdkqwcZ2tKGY), no Nestor ni Jacob.
    fuente: correo 25/12 01:41 · registrada 2026-12-24T23:02
+M0219 · regla · voces · HUSS es de Felipe, usarlo tal cual
+   El sonido HUSS HUSS HUSS es creación de Felipe; usarlo tal cual (brand/sfx/huss_felipe.wav), no sintetizar otro.
+   fuente: correo 26/12 21:14 · registrada 2026-12-26T21:32
 
 ## preferencia
 M0089 · preferencia · voces · Método: bajar audios del conector vía Actions

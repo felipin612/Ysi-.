@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
 # Índice de memoria de Jarvis · 2026-12-26T21:32
-207 entradas vigentes de 218 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+208 entradas vigentes de 219 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -88,6 +88,7 @@
 - M0189 [regla] Respetar el ritmo de cada voz de ElevenLabs (2026-12-24)
 - M0191 [regla] Ritmo de voz respetado en todas las voces y videos (2026-12-24)
 - M0192 [regla] Voz del largo: Luca (2026-12-24)
+- M0219 [regla] HUSS es de Felipe, usarlo tal cual (2026-12-26)
 - M0089 [preferencia] Método: bajar audios del conector vía Actions (2026-12-14)
 
 ## youtube
