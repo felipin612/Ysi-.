@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-27T15:16:31-03:00",
+ "actualizado": "2026-12-27T20:01:22-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "29/12 cubierto (S060, S061) + S062 en 3D; S051 en YouTube 12:30. ElevenLabs: 17.593 de 124.532 del mes. Motor 2D en fase 2: 6 piezas, 3 de cada 4 desde el 30/12",
+   "tarea": "Informe 27/12 enviado 20:01 ART con 3 avisos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T09:43:17-03:00",
+   "ultima_actividad": "2026-12-27T20:01:22-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Informe 26/12 enviado 20:00 ART; estadísticas Windsor y data/stats/2026-12-26.json (armado a mano, snapshot.py pendiente)",
+   "tarea": "Snapshot parcial 27/12 (TikTok e Instagram); YouTube sin datos por cupo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T20:00:42-03:00",
+   "ultima_actividad": "2026-12-27T20:01:22-03:00",
    "errores": [],
    "pendientes": []
   },

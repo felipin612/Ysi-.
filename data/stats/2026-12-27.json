@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-27",
+  "actualizado": "2026-12-27T19:25:00-03:00 (aprox., hora de la consulta a Windsor)",
+  "nota": "Snapshot PARCIAL. pipeline/snapshot.py no corrió: falta la lista de YouTube. TikTok e Instagram se leyeron de Windsor; los resúmenes son cálculos del Analista sobre esas filas, no de snapshot.py.",
+  "youtube": {
+    "estado": "sin datos hoy",
+    "motivo": "Windsor: cupo diario de la API de YouTube agotado (se reinicia 00:00 hora del Pacífico = 05:00 ART). youtube_public responde pero la conexión apunta a @YSI-123-r1o, no al canal UC7VI2pBAazr3BtPdbBitQLw."
+  },
+  "tiktok_organic": {
+    "publicaciones_ventana_30d": 46,
+    "fecha_publicacion_desde": "2026-12-06",
+    "fecha_publicacion_hasta": "2026-12-27",
+    "vistas_total": 18853,
+    "vistas_mediana": 393,
+    "mejores": [
+      {"video_id": "7718820366059080981", "fecha": "2026-12-13", "texto": "1892, Necochea: huella (Vucetich)", "vistas": 740},
+      {"video_id": "7723025341949758772", "fecha": "2026-12-25", "texto": "Tu sudor no huele a nada", "vistas": 685},
+      {"video_id": "7720056834085621013", "fecha": "2026-12-17", "texto": "birome", "vistas": 640}
+    ],
+    "peores": [
+      {"video_id": "7722902305988775188", "fecha": "2026-12-24", "texto": "pan dulce", "vistas": 47},
+      {"video_id": "7717335981048810759", "fecha": "2026-12-09", "texto": "pulpo", "vistas": 103},
+      {"video_id": "7723644491965484340", "fecha": "2026-12-26", "texto": "mosquitos", "vistas": 153}
+    ]
+  },
+  "instagram": {
+    "publicaciones_ventana_30d": 48,
+    "fecha_publicacion_desde": "2026-12-05",
+    "fecha_publicacion_hasta": "2026-12-27",
+    "alcance_tipico": "100 a 150 por reel",
+    "mejores": [
+      {"media_id": "17929718352453482", "fecha": "2026-12-19", "texto": "truco", "vistas": 1327, "alcance": 1039},
+      {"media_id": "17962486515315352", "fecha": "2026-12-25", "texto": "canción pegada", "vistas": 1322, "alcance": 1121},
+      {"media_id": "17870667417680389", "fecha": "2026-12-13", "texto": "Vucetich", "vistas": 1263, "alcance": 1031}
+    ]
+  }
+}

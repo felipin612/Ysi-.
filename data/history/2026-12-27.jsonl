@@ -53,3 +53,7 @@
 {"t": "2026-12-27T15:16:30-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)", "100"]}
 {"t": "2026-12-27T15:16:31-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)", "100"]}
 {"t": "2026-12-27T15:16:31-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)", "100"]}
+{"t": "2026-12-27T19:26:42-03:00", "trabajador": "analista", "accion": "set", "datos": ["trabajando", "Snapshot 27/12: TikTok e Instagram leídos; YouTube sin datos (cupo Windsor agotado)", "60"]}
+{"t": "2026-12-27T19:26:43-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Informe 27/12 y envío 20:00 ART", "80"]}
+{"t": "2026-12-27T20:01:22-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Snapshot parcial 27/12 (TikTok e Instagram); YouTube sin datos por cupo", "100"]}
+{"t": "2026-12-27T20:01:22-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe 27/12 enviado 20:01 ART con 3 avisos", "100"]}
