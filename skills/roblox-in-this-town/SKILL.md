@@ -8,16 +8,15 @@ description: Roblox · "In This Town" / "Huss Huss Huss" (estilo nuevo, orden 25
 **Cuándo se usa:** Short/Reel/TikTok de 15-75 s con estética de bloques tipo Roblox y la fórmula de la regla absurda del pueblo. Es un formato ADICIONAL: no reemplaza la estrategia actual (Felipe, 25/12). Se prueba en pequeño y se escala si los datos lo justifican.
 
 ## 1. Identidad visual
-- Mundo de bloques de juguete: personajes de cajas (cabeza, torso, brazos y piernas como cubos) con cara de calcomanía 2D simple; casas de caja, árboles low-poly redondos, texturas planas, cámara casi fija, luz plana.
-- Personaje principal único, cara neutra (el chiste es el tono inexpresivo). Cada video elige su propia ropa/colores (gorra, buzo); no se usa el avatar, logo ni assets de Roblox ni los de @larpniverse (regla 7): todo es diseño propio.
-- Motor: `motor2d/` con cámara ORTOGRÁFICA. Excepción documentada: para ESTE estilo se permiten cajas con sombreado plano de 3 tonos fijos por cara (arriba claro, frente medio, costado oscuro), sin luces dinámicas, sin perspectiva y sin renders 3D de Blender; así se respeta el "no 3D" del 20/12 y se logra el look de bloques. Si el motor aún no lo tiene, queda como tarea de la orden C005.
-- Paleta por video: 1 color dominante, 1 de apoyo, 1 acento; fondo de pueblo simple (cielo plano, 3 capas con paralaje). Nada de saturar la pantalla.
+- 27/12 (orden de Felipe 26/12, C006): COMPLETAMENTE EN 3D. `"estilo_visual": "bloques3d"` + `"motor": "motor2d"` → `motor2d/web/estilos/bloques3d.js`: Three.js en perspectiva, sol con sombras suaves, plástico mate, cámara que siempre se mueve. Es la única excepción al "no 3D" del 20/12. El 2D viejo (`roblox`) no se usa más.
+- Pueblo propio y fijo: plaza de baldosas, torre con un reloj que es un ojo, panadería, escuela, casas, colectivo, faroles, interior de la torre con escalera. De día es gracioso; de noche es misterioso.
+- Elenco propio: `prota` (buzo coral con "?" y gorra amarilla), `panadero`, `directora`, `chofer`, `vecino1` a `vecino4`. Cajas de bordes redondos y cabeza grande. Nada de avatares, logos ni recursos de Roblox ni de otros creadores (regla 7).
 
 ## 2. Guion y narrativa
-- Estructura de 4 tiempos (fuentes de la tendencia: Clippie, Oakgen, Virlo; son herramientas de terceros, tomar como guía y no como dato): (1) REGLA absurda del pueblo ("En este pueblo…", 2-3 s); (2) ESCALADA con 3 ejemplos cada vez más raros (6-12 s); (3) EXCEPCIÓN con el "huss" de respiración y el "…excepto yo" (3-5 s); (4) REMATE o giro (2-4 s). Versión historia de 45-75 s con giro final y gancho de "parte 2" cuando sirva.
-- Lo fijo es la frase de apertura, el look y el ritmo; lo que cambia es la regla. Cada video inventa su propia regla (original: no repetir la de otro creador).
-- Todo es FICCIÓN o humor: se dice en la descripción. Si una escena afirma un dato real del mundo, lleva `fuente` y pasa verificación (regla 1). Sin burlas a personas reales ni a tragedias.
-- Español neutro. Adaptación de la frase de apertura al español ("En este pueblo…") y probar variantes locales de la excepción; registrar cuál rinde mejor.
+- 52 a 57 s (tope del control: 59 s) con preguntas dentro de la historia: "En este pueblo…" + regla (0-3 s) → "¿Por qué?" → 3 preguntas con respuesta absurda → "Todos… excepto yo" → la noche → subida → lo prohibido → consecuencia → giro → pregunta al espectador.
+- Santiago dice unos 13 caracteres por segundo: 17 frases y unos 680 caracteres dan 57 s con tres "huss". Calcular la duración con los tiempos de palabra del conector ANTES de subir el pedido.
+- Cada video inventa su propia regla (original). Todo es FICCIÓN y se dice en la descripción. Un dato real del mundo lleva `fuente` y verificación. Sin burlas a personas ni a tragedias.
+- Frases cortas, pero con preguntas y exclamaciones intercaladas: `guion_check.py` falla con 2 o más tramos de 3 frases planas.
 
 ## 3. Hooks
 - El gancho ES la regla: la frase de apertura se oye Y se lee en el primer cuadro, sin intro ni logo. Cortar a la cara del personaje en "excepto yo".
@@ -25,16 +24,16 @@ description: Roblox · "In This Town" / "Huss Huss Huss" (estilo nuevo, orden 25
 - Loop: el último cuadro vuelve al primero (la regla se repite o se invierte) para que el video se vea dos veces.
 
 ## 4. Edición (ritmo, transiciones, cortes, efectos, subtítulos, música, SFX, voz)
-- Cortes duros cada 2-3 s (uno por ejemplo nuevo); corte seco en "excepto yo"; cierre en la cara del personaje.
-- Subtítulos palabra por palabra, 1-3 palabras en pantalla, negrita con contorno (el "HUSS" cae en cada golpe de ritmo).
-- Respiración "huss": efecto propio (respiración grabada/sintetizada de nuestra autoría o libre de derechos); no se usa el audio de otro creador ni la canción de la tendencia sin licencia (regla 7; la música comercial se descarta). Música de fondo propia o libre de derechos, baja bajo la voz; SFX con propósito.
-- Primer cuadro = portada; miniatura con la cara del personaje y 2-3 palabras.
+- Un plano distinto por frase (2 a 5 s) y cámara en movimiento en todos: acercarse a la cara, subir la escalera, picado sobre el pueblo, entrar en el ojo.
+- Cada escena describe su plano con datos: `cam`, `mira`, `fov`, `actores`, `noche`, `ojo`, `respira`, `apagon`, `gato`, `colectivo` (lista completa al principio de `bloques3d.js`; ejemplo entero en `media/S062/storyboard.json`).
+- "HUSS": es el audio de Felipe, TAL CUAL (`brand/sfx/huss_felipe.wav`, orden 27/12). Trae dos grupos de tres golpes en 1,8 s: UN solo tiempo en `s.huss`, puesto cuando termina la frase, y `pausa` de 0,8 a 1,1 en esa escena. El personaje y la torre se inflan en los seis golpes.
+- Título en pantalla solo en el gancho y en el cierre; el resto, subtítulos palabra por palabra.
 
 ## 5. Producción (herramientas, proceso, recursos)
-- Flujo estándar de la productora (banco → guion → verificación → storyboard + meta → pedido `jobs/produce/P###.json` → GATE → Buffer) con `"estilo_visual": "roblox"` y `"motor": "motor2d"` cuando el motor tenga el módulo `motor2d/web/estilos/roblox.js` (tarea C005). Mientras no exista, NO se publica en este estilo.
-- Voz: perfil propio `narrador_roblox` en `pipeline/voice.json` (ver `research/r021_estilo_roblox.md`): voz joven, plana y tranquila, dicción inexpresiva; NO usa Marcos/Martin/Luca. Provisional hasta escuchar muestras; la fijó Jarvis sin intervención de Felipe.
-- Idea/tendencia autónomas: el ciclo de tendencias (cada 2-5 días) busca qué reglas/formatos rinden y propone reglas nuevas al banco con `prioridad` según puntaje; Felipe no aporta ideas.
-- Prueba controlada: máx. 1 pieza Roblox por día hasta tener ≥ 5 para comparar contra los Shorts normales (retención, vistas, compartidos).
+- Flujo estándar. Antes del pedido: `node motor2d/render.mjs <sb> x --stills=carpeta@…` con dos cuadros por escena y mirarlos. Filmar cuesta unos 0,53 s por cuadro con 2 páginas en paralelo (57,5 s de video = 15 min, medido el 27/12).
+- Portada con arte propio: un cuadro del mismo motor SIN texto en `render/public/portadas/<ID>_v.jpg` (9:16) y `_h.jpg` (16:9), y `"imagen": "portadas/<ID>"` en `meta.miniatura`; el texto lo pone `Miniatura.jsx`. Cero créditos.
+- Voz: `narrador_roblox` = Santiago (stability 0,70, style 0), a su ritmo.
+- Prueba: máximo 1 pieza cada 2 días, Instagram y TikTok 16:00, adicional a los 2 Shorts diarios. No concentrar todo en este estilo (Felipe 26/12): se comparan los tres por vistas.
 
 ## 6. Optimización por plataforma (YouTube Shorts / TikTok / Instagram Reels)
 - Vertical 9:16, 1080×1920. YouTube Shorts (≤ 60-75 s según plataforma), Reels y TikTok con el mismo archivo; títulos cortos con la regla; hashtags de la tendencia en español y `#shorts`.
