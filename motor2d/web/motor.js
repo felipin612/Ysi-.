@@ -5,6 +5,7 @@ import { THEMES } from '/render/src/themes.js'; // paleta única del canal (no s
 import { ease, prog, pulso, liberar, mix } from './dibujo.js';
 import { crearFondo, PISO } from './fondo.js';
 import { PersonajeBloques, crearPueblo, crearHuss } from './estilos/roblox.js';
+import { crearMundo3D } from './estilos/bloques3d.js';
 import { Personaje, resolverPose } from './personaje.js';
 import { crearLuna, crearEfectos } from './efectos.js';
 import { crearTextos } from './textos.js';
@@ -13,7 +14,7 @@ import { crearAnimado, hayAnimado } from './animados.js';
 
 THREE.ColorManagement.enabled = false; // colores planos exactos (#hex = píxel)
 
-let W, H, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral';
+let W, H, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral', mundo3D = null;
 const OBJETOS = { luna: crearLuna };
 // Tipos de escena del SCHEMA que el motor sabe dibujar. Si un storyboard trae otro, render.mjs corta y produce.py usa Remotion.
 const TIPOS = new Set(['gancho', 'titulo', 'pregunta', 'texto', 'personaje', 'escenario', 'numero', 'comparacion', 'planeta', 'cierre', 'lista', 'barras', undefined]);
@@ -55,8 +56,9 @@ window.cargar = async (storyboard, assets = []) => {
   scene = new THREE.Scene();
   camara = new THREE.OrthographicCamera(-W / 2, W / 2, H / 2, -H / 2, -1000, 1000); camara.position.z = 500;
   const capa = document.getElementById('capa'); capa.style.width = W + 'px'; capa.style.height = H + 'px';
-  if (sb.estilo_visual === 'cine' || sb.estilo_visual === 'roblox') capa.classList.add('cine');
+  if (sb.estilo_visual === 'cine' || sb.estilo_visual === 'roblox' || sb.estilo_visual === 'bloques3d') capa.classList.add('cine');
   textos = crearTextos(capa, W, H);
+  if (sb.estilo_visual === 'bloques3d') { await document.fonts.load('80px Anton'); mundo3D = crearMundo3D({ W, H, sb, renderer }); } // C006: 3D real, solo este estilo
   const lead = sb.respiro ?? 0.15;
   let t0 = 0;
   linea = sb.escenas.map((s, i) => { const dur = Math.max(0.5, s.dur || 4); const pal = palabrasDe(s, dur, lead); const e = { s, i, t0, dur, lead, palabras: pal, claves: clavesDe(s, pal) }; t0 += dur; return e; });
@@ -158,6 +160,11 @@ window.renderAt = async (t) => {
   let idx = linea.findIndex((e) => t >= e.t0 && t < e.t0 + e.dur);
   if (idx < 0) idx = linea.length - 1;
   const e = linea[idx];
+  if (mundo3D) {
+    if (idx !== actual) { textos.escena(e.s, THEMES[e.s.tema || sb.tema] || THEMES.flat, e.palabras, e.claves); actual = idx; }
+    mundo3D.render(e, t - e.t0, t); textos.update(t - e.t0, t - e.t0 - e.lead);
+    return idx;
+  }
   if (idx !== actual) {
     if (esc) { scene.remove(esc.raiz); liberar(esc.raiz); }
     if (idx !== actual + 1) ultimaPose = 'neutral';

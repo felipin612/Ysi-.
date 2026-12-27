@@ -67,12 +67,18 @@
    "id": "s03"
   },
   {
-   "tipo": "personaje",
-   "pose": "camina",
-   "iconos": [
-    "auto"
+   "tipo": "texto",
+   "lineas": [
+    "Pista 2:",
+    "*el trabajo*"
    ],
-   "stickers": [],
+   "pose": "triste",
+   "stickers": [
+    {
+     "n": "auto",
+     "en": "vuelven"
+    }
+   ],
    "escenario": "ciudad",
    "fuente": "Billiken, 2025",
    "narracion": "Segunda: el *trabajo*. Muchos vuelven a casa cerca de las ocho.",
@@ -149,21 +155,29 @@
    "id": "s08"
   },
   {
-   "tipo": "personaje",
+   "tipo": "texto",
    "tema": "ocaso",
-   "pose": "festejo",
-   "iconos": [
-    "bandera"
+   "lineas": [
+    "¡Hora de",
+    "la punta de *Brasil*!"
    ],
-   "stickers": [],
+   "pose": "feliz",
+   "stickers": [
+    {
+     "n": "sol",
+     "en": "hora"
+    }
+   ],
    "escenario": "campo",
    "fuente": "Golombek (CONICET), La Capital, 2025",
    "narracion": "¡Vivís con la misma hora que la punta de *Brasil*!",
    "id": "s09"
   },
   {
-   "tipo": "personaje",
-   "pose": "duda",
+   "tipo": "pregunta",
+   "texto": "¿Cuál *pesa* más?",
+   "etiqueta": "sin medir",
+   "pose": "piensa",
    "iconos": [
     "balanza"
    ],
