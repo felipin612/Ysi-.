@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b2cff69f3f624c49fd8addb",
  "programado": "2026-12-26T19:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/Dhbbj_RyTy-/",
+ "estado": "publicado",
  "registrado": "2026-12-24T08:18:15-03:00",
  "sha256": "aaca7686596df13863b3ad73e150a52b286a70802c8cadf91b720fd6d7b72152",
  "formato": "9:16",
@@ -22,6 +22,14 @@
   {
    "t": "2026-12-25T08:38:07-03:00",
    "version": "voz a su ritmo, sin atempo (25/12)"
+  },
+  {
+   "t": "2026-12-27T15:16:17-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-27T15:16:17-03:00",
+   "url": "https://www.instagram.com/reel/Dhbbj_RyTy-/"
   }
  ],
  "version": "voz a su ritmo, sin atempo (25/12)"

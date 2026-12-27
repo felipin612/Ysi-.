@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b2cff6a2880381f195119d2",
  "programado": "2026-12-26T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7723767588710321428",
+ "estado": "publicado",
  "registrado": "2026-12-24T08:18:15-03:00",
  "sha256": "aaca7686596df13863b3ad73e150a52b286a70802c8cadf91b720fd6d7b72152",
  "formato": "9:16",
@@ -22,6 +22,14 @@
   {
    "t": "2026-12-25T08:38:07-03:00",
    "version": "voz a su ritmo, sin atempo (25/12)"
+  },
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7723767588710321428"
   }
  ],
  "version": "voz a su ritmo, sin atempo (25/12)"

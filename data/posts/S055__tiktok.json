@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b2e79ab9150bd720a44a5fb",
  "programado": "2026-12-27T13:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7724015530989866247",
+ "estado": "publicado",
  "registrado": "2026-12-25T11:12:17-03:00",
  "sha256": "df8765fddaaffa6b714e65b2349239dad091faac46226a37c1aed872d8d5c9f8",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I092",
  "titulo": "¿De dónde sale la palabra \"che\"? Tres pistas y ningún ganador",
  "duracion": 54.59,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7724015530989866247"
+  }
+ ]
 }

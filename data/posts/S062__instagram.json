@@ -4,7 +4,7 @@
  "post_id": "6b3107c23e18cd5004ac4fe4",
  "programado": "2026-12-29T16:00:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "borrador",
  "registrado": "2026-12-27T09:43:16-03:00",
  "sha256": "a940f88fb38ae3b588c5e0565841be655e55e842d9f8bb5d2caac289baed39b4",
  "formato": "9:16",
@@ -13,5 +13,16 @@
  "idea": "I098",
  "titulo": "En este pueblo está prohibido mirar el reloj",
  "duracion": 55.65,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "estado": "borrador"
+  },
+  {
+   "t": "2026-12-27T15:16:18-03:00",
+   "nota": "27/12 15:16 ART: pasado a borrador en Buffer (orden de Felipe 27/12: Roblox en pausa hasta que elija las voces)"
+  }
+ ],
+ "nota": "27/12 15:16 ART: pasado a borrador en Buffer (orden de Felipe 27/12: Roblox en pausa hasta que elija las voces)"
 }
