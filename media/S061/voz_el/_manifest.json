@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-27",
+ "frases": {
+  "s01": {
+   "text": "Un médico se midió la uña durante treinta y cinco años.",
+   "generation_id": "CtKVlePtCpP3L9Pw7pZU"
+  },
+  "s02": {
+   "text": "¡Siempre la misma! Y vos no terminás ni una dieta.",
+   "generation_id": "IT6YDbXCUfggi9pe2RhO"
+  },
+  "s03": {
+   "text": "Le hacía una marquita con una lima… y a esperar que subiera.",
+   "generation_id": "aNN163KxWNumChiKQMXk"
+  },
+  "s04": {
+   "text": "A los treinta y dos, crecía apenas un pelito por día.",
+   "generation_id": "2UZs4dXNTXqB4j36y5sU"
+  },
+  "s05": {
+   "text": "A los sesenta y siete, iba casi un cuarto más lenta.",
+   "generation_id": "KWF2xi6fbi1DqezPd3iZ"
+  },
+  "s06": {
+   "text": "¿Y las de tus pies? Esas directamente viven de vacaciones.",
+   "generation_id": "XhAKN0qQEWhBN5vChsPE"
+  },
+  "s07": {
+   "text": "La mano, tres milímetros y medio por mes. El pie, ¡ni la mitad!",
+   "generation_id": "vXQWvJNnPTb5eBRAYmr5"
+  },
+  "s08": {
+   "text": "Primer sospechoso: los golpecitos. Con las manos tocás todo.",
+   "generation_id": "p0mslGYwzzh5pn1mgGh6"
+  },
+  "s09": {
+   "text": "Segundo: la sangre, que llegaría mejor a tus manos.",
+   "generation_id": "9zXqh3Iqh9F6NiyW1Vk9"
+  },
+  "s10": {
+   "text": "¿Y quién fue? Resulta que todavía… no se sabe.",
+   "generation_id": "WOQH4YZxR71VDXk7Km7u"
+  },
+  "s11": {
+   "text": "Ahora vos, sin ser médico: ¿cuál es la uña más lenta de tu mano?",
+   "generation_id": "FKrKQZd2ukxqmRz6p92H"
+  }
+ }
+}
