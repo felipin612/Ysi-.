@@ -14,7 +14,10 @@
     "Buffer: entre una publicación de YouTube y la siguiente tienen que pasar 24 h REALES desde la hora de salida (sentAt), no desde la programada. Programar cada una 10 min más tarde que la anterior (plan en data/calendar.json, youtube_buffer). No volver a poner todas a las 19:30. L009 va el 28/12 a las 21:50.",
     "S034 salió el 22/12 a las 20:50 (gNy9Wa1APDg): ponerle miniatura y etiquetas.",
     "Limpiar la contradicción de CLAUDE.md: el punto 'Límite de YouTube, datos del 11/12' (máx. 2 previas, Windsor después de las 19:45) y el horario fijo de Buffer 19:30 quedan reemplazados por esta orden.",
-    "Nunca S040, S041, S010 ni S038: repetidas o vencidas. Después del plan, seguir con S042, S043, S049 y las nuevas."
+    "Nunca S040, S041, S010 ni S038: repetidas o vencidas. Después del plan, seguir con S042, S043, S049 y las nuevas.",
+    "Agregado 27/12 (a) S050 (kTUcvkDXo3k) quedó en 32 vistas a 32 horas de salir; S051 hizo 1.142 en 8 horas. El 28/12, con el cupo de YouTube renovado (05:00 ART), leer con Composio YOUTUBE_GET_VIDEO_DETAILS_BATCH (parts: status, contentDetails, processingDetails, statistics) y anotar acá privacidad, restricciones, procesamiento y vistas. Si no está público, corregir la privacidad. Si está todo normal, dejarlo: no borrarlo ni volver a subirlo.",
+    "Agregado 27/12 (b) El plan youtube_buffer termina el 29/12 (S039 22:00) y desde el 30/12 YouTube quedaría con 1 Short por día. Pasar a Buffer piezas ya producidas y sacarlas de youtube_segunda_via para que no salgan dos veces. El 30/12 no hay Buffer, así se vuelve a un horario más temprano: 31/12 18:00 S047; 01/01 18:10 S048; 02/01 18:20 S033; 03/01 18:30 S025; 04/01 18:40 el largo; 05/01 18:50 S042; 06/01 19:00 S043; 07/01 19:10 S049. Si alguna sale con demora, correr las siguientes para respetar las 24 h reales. Antes de programar, comprobar GATE PASS y audio aceptado, y usar _v4/_v3 si existe. Actualizar data/calendar.json.",
+    "Agregado 27/12 (c) TEMA DEL LARGO DEL 04/01, decidido: '¿Y si la Luna tapara el Sol y no se moviera más?' (cat. D). Entrada: el eclipse anular del 06/02/2027, que cruza la Argentina. Agregarlo al banco. Guion 28 y 29/12, voz y pedido el 30/12, tope 02/01 18:00. Verificar cada dato con NASA, EclipseWise u otra fuente primaria. Distinguir siempre lo real (el eclipse de febrero) de lo hipotético, y decir que nunca se mira el Sol sin anteojos ISO 12312-2. Cuidado con las cifras: magnitud 0,928 es diámetro; superficie tapada, 86 %. No usar '93 % del Sol tapado'. Si el 30/12 no hay guion verificado, usar I018 (¿Qué pasaría si el Sol se apagara?)."
   ],
   "evidencia": "DATO: del 5 al 13/12 hubo unas 2.000 vistas por día; del 14 al 19/12, unas 545 con 1 Short o menos por día. DATO: el 22/12 Buffer rechazó S034 a las 19:30, 23 h 25 min después de L007 (salió 21/12 20:04). Reprogramado a las 20:50, ya pasadas las 24 h, salió aunque S037 se había publicado ese día por Windsor. DATO: la ayuda de Buffer dice que los límites son por período de 24 h, no por día calendario, y que solo cuentan lo enviado por Buffer: https://support.buffer.com/articles/daily-posting-limits-kJ0JtpsdvD . ACLARACIÓN: esa página general no menciona un tope de 1 para YouTube en el plan gratis (habla de 10 sin verificar); el tope de 1 se apoya en los rechazos reales y en la página de Shorts citada el 22/12, que hoy no se pudo volver a abrir. HIPÓTESIS: 2 Shorts diarios recuperan las vistas de principios de mes.",
   "metrica": "Shorts publicados por semana en YouTube y vistas diarias del canal",
@@ -74,6 +77,11 @@
       "fecha": "2026-12-27",
       "que": "S051 subido por Windsor (MBFfAZF7MHQ), privado con publish_at 27/12 12:30 ART, con etiquetas y miniatura. S032 (y8ZhwpGk8qM) salió 26/12 21:31 por Buffer sin rechazo y recibió miniatura y etiquetas.",
       "falta": "Comprobar 13:30 que S051 salió y a la noche que Buffer publica S026 (21:40). 28/12: S046 por Windsor. Largo del 04/01 ya anotado en el calendario, sin tema: pedido antes del 02/01 18:00."
+    },
+    {
+      "fecha": "2026-12-27",
+      "que": "Control del Gerente General 20:41: S051 salió 12:30 por Windsor y S032 el 26/12 21:31 por Buffer. Van 11 Shorts en 6 días (22 al 27/12) sin rechazos; S026 está programado para hoy 21:40 y sería el 12.º. Mediana de los 11: 1.065 vistas (contador público, 27/12 ~20:45; límite 796). S050 sigue en 32: ya no es un dato viejo. No se pudo ver la causa: el cupo de YouTube está agotado en Windsor y en Composio.",
+      "falta": "28/12: S050, S046 12:30 y L009 21:50. Con S026 publicado se cumplen los dos criterios; se cierra en el control del 28 o 29/12."
     }
   ],
   "resultado": null

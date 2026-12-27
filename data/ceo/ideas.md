@@ -60,3 +60,20 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 - **Dato propio (Windsor, 26/12):** los Shorts que empiezan con pregunta se ven 11,7 s contra 6,3 s del resto (n = 7 y 32), y llegan al final 7,4 % contra 4,7 %.
 - **Cuidado:** casi todos son posteriores al 18/12, cuando también cambiaron el estilo visual y los guiones. No se puede atribuir a la pregunta sola.
 - **Prueba:** 5 y 5 en la misma semana, cuando cierre C001. Actualiza el punto 4.
+
+## Actualización del punto 2 · Instagram (27/12, 49 reels)
+- **Dato propio (Windsor, 27/12):** 7 reels tienen menos de 35 % de salto a los 3 s y más de 13 s vistos. Hicieron 1.327, 1.322, 1.263, 699, 218, 174 y 140 vistas (los de 218 y 140 tienen un día o menos). De los otros 42, ninguno pasó de 341 y la mediana es 129.
+- **Cuidado:** los cortes se eligieron mirando los datos y más vistas también pueden cambiar esos promedios. Es la mejor pista que tenemos, no una causa.
+- **Prueba:** la misma del punto 2 (5 historias o mitos con desenlace contra 5 explicaciones). Primera de la fila junto con el punto 7 cuando se cierre C002.
+
+## Actualización del punto 5 · Techo de 1.500 vistas en YouTube (27/12)
+- **Dato propio:** 37 Shorts, mediana 1.063, máximo 1.535 (contador público).
+- **Qué dice YouTube:** Todd Sherman, responsable de Shorts, explica que cada Short se prueba con un "público semilla" y sigue o se frena según la respuesta. Lo cita [OnlineMarketing.de, 31/08/2026](https://onlinemarketing.de/social-media-marketing/warum-so-viele-shorts-nach-1-000-views-stagnieren), que no vende herramientas. YouTube no da umbrales ni una solución.
+- **Hipótesis:** nuestros Shorts pasan la prueba inicial y no la segunda. Lo que hay que mover es cuánta gente se queda, no la cantidad de videos.
+- **Descartado como dato:** el "muro de 2.000 vistas" y el 70 % mínimo de permanencia. [Cut.Pro](https://cut.pro/en/blog/youtube-shorts-stuck-low-views-2026), que vende una herramienta, aclara que no son oficiales.
+- **Shorts casi en cero:** [OverseerOS](https://www.overseeros.com/blog/youtube-shorts-0-views) (vende herramientas, muestra no aleatoria) siguió 232 Shorts con menos de 100 vistas; 27 horas después, 155 habían pasado las 100. Aconseja revisar visibilidad y restricciones antes de tocar nada. Se aplica a S050.
+
+## 10. Eclipse anular del 6 de febrero de 2027 (27/12)
+- **Dato:** cruza Chubut, Río Negro, el sudeste de La Pampa y parte de Buenos Aires (Esquel, Las Grutas, Viedma, Bahía Blanca, Tandil, Mar del Plata); en el resto del país es parcial. En Argentina empieza cerca de las 10:21 y termina cerca de las 14:42 ([La Nación, 18/12/2026](https://lanacion.com.ar/sociedad/eclipse-solar-anular-de-2027-las-localidades-argentinas-desde-donde-se-podra-ver-el-anillo-de-fuego-nid18122026)). Dura como máximo unos 7 min 53 s ([EclipseWise](https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Feb06Aprime.html)).
+- **Uso:** el largo del 04/01 (C002) y 2 o 3 Shorts entre el 25/01 y el 05/02: por qué queda un anillo, qué se ve en tu ciudad, por qué no se mira sin protección. Verificar cada dato otra vez.
+- **Hipótesis:** un hecho regional con fecha atrae más interés que un tema sin fecha. Nuestros Shorts de astronomía no lo prueban: Gemínidas hizo 1.231 y Ushuaia 1.094, dentro de lo normal.
