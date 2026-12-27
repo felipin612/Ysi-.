@@ -1,0 +1,58 @@
+{
+ "id": "S061",
+ "fecha": "2026-12-27T07:57:38-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [
+  "HOOK: 1.ª frase de 11 palabras; ideal ≤ 10 para que entre en 1–2 s"
+ ],
+ "medidas": {
+  "escenas_con_voz": 11,
+  "frases": 18,
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 5,
+  "preguntas_exclamaciones": 5,
+  "conectores": 2,
+  "palabras_por_frase": [
+   11,
+   3,
+   7,
+   7,
+   5,
+   11,
+   11,
+   5,
+   5,
+   8,
+   5,
+   4,
+   5,
+   9,
+   3,
+   3,
+   3,
+   14
+  ],
+  "tramos_planos": 0,
+  "estrategia": {
+   "gancho_candidatos": 4,
+   "gancho_puntaje": 18,
+   "gancho_palabras_1a_frase": 11,
+   "dato_mas_fuerte_pos": 0.64,
+   "loop_palabras_compartidas": [
+    "medico"
+   ]
+  }
+ },
+ "guia": [
+  "research/r016_guiones_dinamicos.md",
+  "research/r017_estrategia_viral.md"
+ ]
+}

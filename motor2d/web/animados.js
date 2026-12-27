@@ -209,7 +209,32 @@ function reloj_ojo() {
   return { g, ancho: 420, update(tl) { const k = ease.out(prog(tl, 0.35, 0.35)); const b = tl > 1 && tl % 1.7 < 0.12 ? 0.1 : 1; ojo.scale.set(1, Math.max(0.02, k * b), 1); ojo.visible = tl > 0.35; agujas.visible = tl < 0.45; iris.position.x = tl < 0.8 ? 0 : 34 * Math.sin((tl - 0.8) * 2.6); g.rotation.z = 0.04 * Math.sin(tl * 5); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo };
+// Uña con una marquita de lima que sube con el crecimiento, al lado de una regla (27/12, S061).
+function unia_marca() {
+  const g = new THREE.Group();
+  const dedo = [...arco(0, 40, 128, 150, Math.PI, 0, 24), [128, -270], [-128, -270]];
+  g.add(poligono(dedo, '#FFD0A8', 0), contorno(dedo, 13, 0.01), trazo(arco(0, -190, 70, 16, Math.PI, Math.PI * 2, 12), 8, '#D99A6C', 0.02));
+  const unia = (alto) => [...arco(0, alto, 86, 40, Math.PI, 0, 18), [82, -70], ...arco(0, -70, 82, 46, 0, -Math.PI, 18)];
+  const cr = new THREE.Group(); g.add(cr); // la uña se rehace al crecer
+  const regla = new THREE.Group(); const R = [[176, -130], [250, -130], [250, 290], [176, 290]]; regla.add(poligono(R, '#FFD23F', 0.1), contorno(R, 11, 0.11));
+  for (let i = 0; i < 10; i++) regla.add(trazo([[178, -110 + i * 42], [i % 2 ? 200 : 218, -110 + i * 42]], 8, TINTA, 0.12)); g.add(regla);
+  const marca = new THREE.Group(); marca.add(trazo([[-58, 0], [58, 0]], 20, TINTA, 0.3), trazo([[-58, 0], [58, 0]], 9, '#E5484D', 0.31), trazo([[92, 0], [160, 0]], 8, '#E5484D', 0.31)); g.add(marca);
+  const base = unia(150), n = new THREE.Group(); n.add(poligono(base, '#FF9FB0', 0.03), contorno(base, 11, 0.05)); const punta = [...arco(0, 150, 86, 40, Math.PI, 0, 18), ...arco(0, 128, 84, 26, 0, Math.PI, 18)]; n.add(poligono(punta, '#FFFFFF', 0.04)); const luna = elipse(48, 24, '#FFE3E8', 0.035); luna.position.set(0, -84, 0.035); n.add(luna); cr.add(n);
+  return { g, ancho: 480, update(tl) { const k = (tl / 2.6) % 1, q = ease.inOut(Math.min(1, k * 1.15)); marca.position.y = -60 + 165 * q; n.scale.y = 1 + 0.12 * q; n.position.y = 70 * 0.12 * q; const a = k > 0.92 ? (1 - k) / 0.08 : Math.min(1, k * 10); marca.scale.set(Math.max(0.02, a), 1, 1); g.rotation.z = 0.03 * Math.sin(tl * 2); } };
+}
+
+// Tres dedos que teclean por turnos, con rayitas de golpe (27/12, S061).
+function dedo_teclea() {
+  const g = new THREE.Group(); const mesa = [[-250, -210], [250, -210], [250, -270], [-250, -270]]; g.add(poligono(mesa, '#8A5A3B', 0), contorno(mesa, 12, 0.01));
+  const dedos = [-155, 0, 155].map((x) => {
+    const d = new THREE.Group(), f = [...arco(0, 0, 58, 62, 0, -Math.PI, 18), [-58, 250], [58, 250]]; d.add(poligono(f, '#FFD0A8', 0.1), contorno(f, 12, 0.11));
+    const u = [...arco(0, -4, 36, 38, 0, -Math.PI, 14), ...arco(0, 62, 36, 20, Math.PI, 0, 14)]; d.add(poligono(u, '#FF9FB0', 0.12), contorno(u, 8, 0.13), trazo([[-34, 130], [34, 130]], 7, '#D99A6C', 0.12)); d.position.x = x; g.add(d);
+    const r = new THREE.Group(); for (const a of [-0.9, 0.9]) r.add(trazo([[Math.sin(a) * 74, 6], [Math.sin(a) * 112, 40]], 12, '#FFB020', 0.2)); r.position.set(x, -200, 0.2); g.add(r); return { d, r };
+  });
+  return { g, ancho: 500, update(tl) { dedos.forEach(({ d, r }, i) => { const f = ((tl / 0.72) + i / 3) % 1, alto = Math.sin(Math.min(1, f / 0.7) * Math.PI); d.position.y = -146 + 95 * alto; const v = f > 0.7 && f < 0.95 ? 1 : 0; r.visible = !!v; }); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

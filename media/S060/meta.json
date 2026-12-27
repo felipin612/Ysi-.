@@ -1,0 +1,124 @@
+{
+ "id": "S060",
+ "idea": "I091",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Por qué en Argentina se cena tan tarde? Mirá tu reloj",
+ "descripcion": "En Argentina muchas familias cenan a las 21 o más tarde; en Estados Unidos, entre las 17:30 y las 19. Hay tres pistas. La merienda corre el hambre. Muchos vuelven del trabajo cerca de las 20. Y la hora oficial: por su ubicación, a la mayor parte del país le corresponde UTC-4, pero desde 1970 rige UTC-3, elegida por la demanda de energía eléctrica. Es la misma hora que la punta de Brasil, como explica el cronobiólogo Diego Golombek (CONICET). Límite importante: no encontramos ningún estudio que mida cuánto pesa cada causa, y los horarios de cena salen de una nota periodística, no de una encuesta.\n\nFuentes:\n- Billiken (28/09/2025), ¿Por qué se cena tan tarde en este país? https://billiken.lat/mi-pais/costumbres-argentinas-por-que-se-cena-tan-tarde-en-este-pais/\n- UADE, Centro de Investigaciones Sociales, informe sobre el huso horario. https://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf\n- La Capital (08/08/2025), entrevista a Diego Golombek. https://www.lacapital.com.ar/informacion-general/argentina-vive-el-horario-incorrecto-un-cientifico-del-conicet-analizo-relojes-y-costumbres-n10211415.html\n- Argentina.gob.ar (09/01/2018), encuesta Crono Argentina. https://www.argentina.gob.ar/node/53061\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #argentina #cena #husohorario #datoscuriosos",
+ "etiquetas": [
+  "por qué se cena tarde en Argentina",
+  "cena",
+  "huso horario",
+  "costumbres argentinas",
+  "Argentina",
+  "merienda",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Cenás a las nueve y el mapa dice que son las ocho. ¿A qué hora se cena en tu casa? El más tardío lava los platos. #argentina #cena #datoscuriosos",
+ "miniatura": {
+  "idea": "El reloj argentino marca una hora que no le corresponde",
+  "texto": "Reloj *mentiroso*",
+  "etiqueta": "Argentina",
+  "composicion": "diagonal",
+  "protagonista": "reloj",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "argentina",
+  "patron": "puntos",
+  "referencias": [
+   "Notas del tema vistas el 27/12 (Billiken, La Capital): titulan con la pregunta y muestran mesa o mapa → se toma el objeto acusado, el reloj, solo y enorme",
+   "vidIQ, estudio de miniaturas (julio 2026): cara, texto corto y contraste alto → 2 palabras y un objeto",
+   "La Capital: \"el horario incorrecto\" → se toma la idea del error, con otras palabras"
+  ]
+ },
+ "gancho": {
+  "elegido": "¿Cenás a las nueve? El reloj argentino te está mintiendo.",
+  "alternativas": [
+   "En Argentina la merienda le ganó a la cena.",
+   "Tu cena de las nueve es a las ocho.",
+   "Un país entero vive con la hora de Brasil."
+  ],
+  "tipo": "pregunta",
+  "evaluacion": [
+   {
+    "texto": "¿Cenás a las nueve? El reloj argentino te está mintiendo.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "En Argentina la merienda le ganó a la cena.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu cena de las nueve es a las ocho.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Un país entero vive con la hora de Brasil.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "\"¿Por qué cenamos tarde?\" era una pregunta de manual; ahora acusa a algo que tenés puesto y la respuesta llega recién en la segunda mitad."
+ },
+ "guion_vivo": {
+  "tono": "amigo que descubrió que le corrieron el reloj a todo el país",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "A esa hora, recién hay mate"
+  ],
+  "chistes": [
+   "¿quién tiene hambre?",
+   "El más tardío lava los platos"
+  ],
+  "giro": "Esa no la ve nadie… ¡y la llevás en la muñeca!",
+  "remate": "¿y vos a qué hora cenás? El más tardío lava los platos.",
+  "curva": "gancho (el reloj miente) → comparación → merienda → trabajo → giro (la muñeca) → mapa → 1970 → nueve contra ocho → Brasil → lo que no se sabe → pregunta"
+ },
+ "remate_alternativas": [
+  "Y si te retan por cenar tarde, mostrales el mapa.",
+  "La próxima vez que tengas hambre a las ocho, tenías razón."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "acusación → dos pistas conocidas → la escondida → límite honesto",
+  "preguntas_abiertas": [
+   "¿Y la tercera?",
+   "¿Cuánto pesa cada pista?"
+  ],
+  "revelaciones": [
+   "a casi todo el país le toca una hora menos",
+   "tu reloj dice nueve… y al mapa le dan las ocho"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s05: después de dos pistas cotidianas, la tercera está en tu muñeca"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la pregunta final por la hora de tu cena vuelve a la primera frase"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "cada casa defiende su horario",
+  "a_quien": "el que siempre llega tarde a la mesa"
+ }
+}

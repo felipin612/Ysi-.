@@ -1,0 +1,187 @@
+{
+ "id": "S061",
+ "formato": "9:16",
+ "tema": "flat",
+ "estilo_visual": "cine",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I095",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-27",
+  "notas": "Páginas abiertas el 27/12. PubMed 19744178 (Yaemsiri y otros, J Eur Acad Dermatol Venereol 2010; 22 adultos jóvenes de EE. UU.): 3,47 mm/mes en la mano contra 1,62 en el pie (P < 0,01); la uña del meñique creció más lento que las otras de la mano. Resumen de Bean (Arch Intern Med 1980;140:73-76, vía Scilit): uña del pulgar izquierdo, 0,123 mm por día a los 32 años y 0,095 a los 67 (22,8 % menos, cálculo propio); 35 años de observación. Hektoen International (2018): marcaba con tinta indeleble o una lima. Gizmodo (2015): la razón 'isn't 100% clear'; circulación y uso como hipótesis. Clinical Correlations (2014): uso y fuerzas sobre la uña. Irish Times (2011): 'a little fuzzy'. Límites: Hektoen habla de 37 años y el artículo original de 35; no se abrió el texto completo de Bean; las dos explicaciones son hipótesis y así se dicen."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "35 años *midiendo*",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "unia_marca",
+    "en": 0.05,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Bean, Arch. Intern. Med., 1980",
+   "narracion": "Un médico se midió la *uña* durante treinta y cinco años.",
+   "id": "s01"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "calendario"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¡Siempre la misma! Y vos no terminás ni una *dieta*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una marca",
+    "y a *esperar*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "unia_marca",
+    "en": 0.1,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Hektoen International, 2018",
+   "narracion": "Le hacía una marquita con una lima… y a *esperar* que subiera.",
+   "id": "s03"
+  },
+  {
+   "tipo": "numero",
+   "valor": 0.12,
+   "decimales": 2,
+   "sufijo": " mm",
+   "etiqueta": "por día, a los 32 años",
+   "pose": "explica",
+   "iconos": [
+    "lupa"
+   ],
+   "stickers": [],
+   "escenario": "laboratorio",
+   "fuente": "Bean, Arch. Intern. Med., 1980",
+   "narracion": "A los treinta y dos, crecía apenas un *pelito* por día.",
+   "id": "s04"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "reloj_arena"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Bean, Arch. Intern. Med., 1980",
+   "narracion": "A los sesenta y siete, iba casi un cuarto más *lenta*.",
+   "id": "s05"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y las del *pie*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "ojotas"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¿Y las de tus pies? Esas directamente viven de *vacaciones*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Milímetros por *mes*",
+   "datos": [
+    {
+     "nombre": "Mano",
+     "valor": 3.47,
+     "etiqueta_valor": "3,5 mm"
+    },
+    {
+     "nombre": "Pie",
+     "valor": 1.62,
+     "etiqueta_valor": "1,6 mm"
+    }
+   ],
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "fuente": "Yaemsiri y otros, 2010 (22 adultos)",
+   "narracion": "La mano, tres milímetros y medio por mes. El pie, ¡ni la *mitad*!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sospechoso 1:",
+    "los *golpecitos*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "dedo_teclea",
+    "en": 0.1,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Clinical Correlations, 2014 · hipótesis",
+   "narracion": "Primer sospechoso: los *golpecitos*. Con las manos tocás todo.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Sospechoso 2:",
+    "la *sangre*"
+   ],
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "corazon",
+    "en": 0.1,
+    "tam": 0.8
+   },
+   "escenario": "laboratorio",
+   "fuente": "Gizmodo, 2015 · hipótesis",
+   "narracion": "Segundo: la *sangre*, que llegaría mejor a tus manos.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "pregunta"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Gizmodo, 2015",
+   "narracion": "¿Y quién fue? Resulta que todavía… *no se sabe*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuál es la más *lenta*?",
+   "pose": "señala",
+   "iconos": [
+    "pulgar"
+   ],
+   "escenario": "interior",
+   "narracion": "Ahora vos, sin ser *médico*: ¿cuál es la uña más lenta de tu mano?",
+   "id": "s11"
+  }
+ ]
+}

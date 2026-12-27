@@ -1,0 +1,10 @@
+{
+ "id": "S060",
+ "fecha": "2026-12-27T07:56:39-03:00",
+ "ok": false,
+ "fallas": [
+  "fase1.pregunta no coincide con la elegida automáticamente ni es la siguiente del ranking (la elige el puntaje, no a mano)",
+  "guion de ~30 s: duración 50 s fuera de 25-45 s"
+ ],
+ "avisos": []
+}

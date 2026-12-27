@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-27",
+ "frases": {
+  "s01": {
+   "text": "¿Cenás a las nueve? El reloj argentino te está mintiendo.",
+   "generation_id": "w5nIVO1KY4PaERSCEWwj"
+  },
+  "s02": {
+   "text": "Estados Unidos cena a las seis. ¿Acá? A esa hora, recién hay mate.",
+   "generation_id": "Xz4VIEM9rfV2O2hUn6zK"
+  },
+  "s03": {
+   "text": "Primera pista: la merienda. Con tantas facturas, ¿quién tiene hambre?",
+   "generation_id": "eA1V4CUruee2sMH5rpmN"
+  },
+  "s04": {
+   "text": "Segunda: el trabajo. Muchos vuelven a casa cerca de las ocho.",
+   "generation_id": "pWdBv7eAdhEmCIsqSDy1"
+  },
+  "s05": {
+   "text": "¿Y la tercera? Esa no la ve nadie… ¡y la llevás en la muñeca!",
+   "generation_id": "GPOoJZ7aURRDPyeYpqmt"
+  },
+  "s06": {
+   "text": "¿El mapa? A casi todo el país le toca una hora menos.",
+   "generation_id": "EcCdDkU03b5aAgF10Mth"
+  },
+  "s07": {
+   "text": "Y ahí, en mil novecientos setenta, la dejaron así por la electricidad.",
+   "generation_id": "Jt7P35xENab2AOntE6Lw"
+  },
+  "s08": {
+   "text": "O sea: tu reloj dice nueve… ¡y al mapa le dan las ocho!",
+   "generation_id": "qEg78cMoOx8xgcRTqcpW"
+  },
+  "s09": {
+   "text": "¡Vivís con la misma hora que la punta de Brasil!",
+   "generation_id": "DbXWg588L9HzTKOIBMS5"
+  },
+  "s10": {
+   "text": "¿Cuánto pesa cada pista? Eso todavía no lo midió nadie.",
+   "generation_id": "B6ovQMb2rwsYiAXJ5lfw"
+  },
+  "s11": {
+   "text": "Che, ¿y vos a qué hora cenás? El más tardío lava los platos.",
+   "generation_id": "cq0h4yh37xnQFos07ybG"
+  }
+ }
+}

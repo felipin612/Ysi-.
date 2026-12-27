@@ -1,0 +1,186 @@
+{
+ "id": "S060",
+ "formato": "9:16",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "escenario": "ciudad",
+ "categoria": "H",
+ "idea": "I091",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "remotion",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-27",
+  "notas": "Páginas abiertas el 27/12. Billiken (28/09/2025): en Argentina muchas familias se sientan 'a las 21 o incluso más tarde'; EE. UU. 'entre las 17:30 y 19:00'; merienda como 'puente'; muchos vuelven a casa 'cerca de las 20' (nota periodística sin estudio citado). UADE, informe del Centro de Investigaciones Sociales: 'adoptó el GMT -3 en 1970, pero la mayor parte del territorio corresponde al GMT -4'; decreto 1.215/1970 por la demanda de energía eléctrica. La Capital (08/08/2025), Diego Golombek (CONICET): le corresponde menos 4 y usa 'el mismo que la punta de Brasil'. argentina.gob.ar (09/01/2018), Golombek: coincide. Límites: no se encontró ningún estudio que mida la hora de la cena ni cuánto pesa cada causa, y el video lo dice; el país ya había usado UTC-3 por períodos antes de 1970 (UADE)."
+ },
+ "respiro": 0.1,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Tu reloj *miente*",
+   "pose": "sorpresa",
+   "objeto_grande": "reloj",
+   "iconos": [],
+   "escenario": "ciudad",
+   "narracion": "¿Cenás a las *nueve*? El reloj argentino te está mintiendo.",
+   "id": "s01"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "EE. UU.",
+    "puntos": [
+     "17:30 a 19"
+    ],
+    "icono": "plato"
+   },
+   "b": {
+    "titulo": "Argentina",
+    "puntos": [
+     "21 o más"
+    ],
+    "icono": "parrilla"
+   },
+   "fuente": "Billiken, 2025",
+   "narracion": "Estados Unidos cena a las seis. ¿Acá? A esa hora, recién hay *mate*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pista 1:",
+    "*la merienda*"
+   ],
+   "pose": "sostiene",
+   "objeto": "mate",
+   "stickers": [
+    {
+     "n": "pan",
+     "en": "facturas"
+    }
+   ],
+   "escenario": "interior",
+   "fuente": "Billiken, 2025",
+   "narracion": "Primera pista: la *merienda*. Con tantas facturas, ¿quién tiene hambre?",
+   "id": "s03"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "camina",
+   "iconos": [
+    "auto"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "Billiken, 2025",
+   "narracion": "Segunda: el *trabajo*. Muchos vuelven a casa cerca de las ocho.",
+   "id": "s04"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y la *tercera*?",
+   "pose": "señala",
+   "iconos": [
+    "lupa"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¿Y la tercera? Esa no la ve nadie… ¡y la llevás en la *muñeca*!",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Por mapa,",
+    "*una hora* menos"
+   ],
+   "pose": "explica",
+   "stickers": [
+    {
+     "n": "mapa_arg",
+     "en": "mapa"
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "UADE, informe sobre huso horario",
+   "narracion": "¿El mapa? A casi todo el país le toca *una hora* menos.",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "1970",
+    "*hora fija*"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "bombilla",
+     "en": "electricidad"
+    }
+   ],
+   "escenario": "antiguo",
+   "fuente": "UADE, informe sobre huso horario",
+   "narracion": "Y ahí, en mil novecientos setenta, la dejaron así por la *electricidad*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Tu reloj",
+    "puntos": [
+     "las 21"
+    ],
+    "icono": "reloj"
+   },
+   "b": {
+    "titulo": "El mapa",
+    "puntos": [
+     "las 20"
+    ],
+    "icono": "sol"
+   },
+   "fuente": "UADE, informe sobre huso horario",
+   "narracion": "O sea: tu reloj dice nueve… ¡y al mapa le dan las *ocho*!",
+   "id": "s08"
+  },
+  {
+   "tipo": "personaje",
+   "tema": "ocaso",
+   "pose": "festejo",
+   "iconos": [
+    "bandera"
+   ],
+   "stickers": [],
+   "escenario": "campo",
+   "fuente": "Golombek (CONICET), La Capital, 2025",
+   "narracion": "¡Vivís con la misma hora que la punta de *Brasil*!",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "balanza"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¿Cuánto pesa cada pista? Eso todavía no lo *midió* nadie.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿A qué hora *cenan*?",
+   "pose": "sostiene",
+   "objeto": "plato",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Che, ¿y vos a qué hora *cenás*? El más tardío lava los platos.",
+   "id": "s11"
+  }
+ ]
+}

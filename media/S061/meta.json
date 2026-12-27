@@ -1,0 +1,124 @@
+{
+ "id": "S061",
+ "idea": "I095",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "Se midió la uña durante 35 años: ¿por qué las del pie son tan lentas?",
+ "descripcion": "El médico William Bean siguió el crecimiento de la uña de su pulgar izquierdo durante 35 años. A los 32 crecía 0,123 mm por día; a los 67, 0,095: casi un cuarto menos. En otro estudio, con 22 adultos jóvenes de EE. UU., las uñas de la mano crecieron 3,47 mm por mes y las del pie 1,62. ¿Por qué? Hay dos hipótesis: el uso y los golpecitos de todos los días, y la llegada de sangre. Ninguna está demostrada. ¿La más lenta de la mano, según ese estudio? La del meñique.\n\nFuentes:\n- Yaemsiri y otros (2010), Growth rate of human fingernails and toenails. https://pubmed.ncbi.nlm.nih.gov/19744178/\n- Bean, W. (1980), Nail growth. Thirty-five years of observation. https://scilit.com/publications/86689253e10147b29b04dc46eb03827e\n- Hektoen International (2018), Consider the nails of the hand. https://hekint.org/2018/04/23/consider-the-nails-of-the-hand-how-they-grow-2/\n- Clinical Correlations (2014), Why do toenails grow more slowly than fingernails? https://www.clinicalcorrelations.org/2014/11/14/why-do-toenails-grow-more-slowly-than-fingernails/\n- Gizmodo (2015). https://gizmodo.com/why-do-fingernails-grow-so-much-faster-than-toenails-1695886809\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #cuerpohumano #uñas #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué crecen las uñas",
+  "uñas",
+  "uñas del pie",
+  "cuerpo humano",
+  "William Bean",
+  "ciencia",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "35 años midiéndose la misma uña… y el misterio sigue. ¿Cuál es la más lenta de tu mano? Arriesgá en comentarios. #cuerpohumano #uñas #datoscuriosos",
+ "miniatura": {
+  "idea": "Alguien se midió una uña durante 35 años",
+  "texto": "35 años *midiendo*",
+  "etiqueta": "una uña",
+  "composicion": "zoom",
+  "protagonista": "pulgar",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "cuerpo",
+  "patron": "cuadricula",
+  "referencias": [
+   "Gizmodo y Clinical Correlations (vistas el 27/12): titulan con la comparación mano/pie → se deja para el video y la portada muestra el experimento absurdo",
+   "vidIQ, estudio de miniaturas (julio 2026): texto corto y contraste alto → 3 palabras y un solo objeto",
+   "Hektoen International: la uña marcada con lima → se toma la idea de la regla de medir, con cuadrícula"
+  ]
+ },
+ "gancho": {
+  "elegido": "Un médico se midió la uña durante treinta y cinco años.",
+  "alternativas": [
+   "¿Por qué las uñas del pie crecen tan lento?",
+   "Tus uñas de la mano le ganan por el doble al pie.",
+   "Una de tus uñas crece más lento que todas."
+  ],
+  "tipo": "situación difícil de creer",
+  "evaluacion": [
+   {
+    "texto": "Un médico se midió la uña durante treinta y cinco años.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "¿Por qué las uñas del pie crecen tan lento?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tus uñas de la mano le ganan por el doble al pie.",
+    "frena": 3,
+    "curiosidad": 3,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Una de tus uñas crece más lento que todas.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "La pregunta de manual pasó a ser una persona con una obsesión: se entiende en dos segundos y pide saber para qué."
+ },
+ "guion_vivo": {
+  "tono": "amigo fascinado con un científico testarudo",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "Esas directamente viven de vacaciones"
+  ],
+  "chistes": [
+   "Y vos no terminás ni una dieta",
+   "Esas directamente viven de vacaciones"
+  ],
+  "giro": "Resulta que todavía… no se sabe",
+  "remate": "sin ser médico: ¿cuál es la uña más lenta de tu mano?",
+  "curva": "gancho (35 años) → humor → marca → por día → a los 67 → pie de vacaciones → menos de la mitad → dos sospechosos → giro (no se sabe) → adivinanza"
+ },
+ "remate_alternativas": [
+  "Si te cortaste las uñas hoy, ya empezó la carrera.",
+  "Mañana vas a tener un pelito más de uña."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "historia real → comparación → dos sospechosos → caso abierto",
+  "preguntas_abiertas": [
+   "¿Y las de tus pies?",
+   "¿Y quién fue?"
+  ],
+  "revelaciones": [
+   "El pie, ¡ni la mitad!",
+   "Resulta que todavía… no se sabe"
+  ],
+  "dato_mas_fuerte_escena": 7,
+  "interrupcion": "s10: después de dos sospechosos, el caso queda abierto"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la adivinanza te pone en el lugar del médico del principio"
+ },
+ "compartible": {
+  "tipo": "dificil_de_creer",
+  "motivo": "nadie cree que alguien haya medido una uña 35 años",
+  "a_quien": "el amigo más obsesivo"
+ }
+}

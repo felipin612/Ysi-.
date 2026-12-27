@@ -1,0 +1,74 @@
+{
+ "id": "S061",
+ "formato": "9:16",
+ "out_dir": "media/S061/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Un médico se midió la uña durante treinta y cinco años.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¡Siempre la misma! Y vos no terminás ni una dieta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Le hacía una marquita con una lima… y a esperar que subiera.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "A los treinta y dos, crecía apenas un pelito por día.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "A los sesenta y siete, iba casi un cuarto más lenta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Y las de tus pies? Esas directamente viven de vacaciones.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "La mano, tres milímetros y medio por mes. El pie, ¡ni la mitad!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Primer sospechoso: los golpecitos. Con las manos tocás todo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Segundo: la sangre, que llegaría mejor a tus manos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿Y quién fue? Resulta que todavía… no se sabe.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Ahora vos, sin ser médico: ¿cuál es la uña más lenta de tu mano?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}
