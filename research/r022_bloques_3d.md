@@ -15,5 +15,7 @@ Felipe pidió el 26/12 que el estilo Roblox sea completamente en 3D, dure casi u
 - El audio del "huss" de Felipe trae dos grupos de tres golpes en 1,8 s. Con tres "huss" se van unos 3 s del minuto.
 - El conector de ElevenLabs entrega los tiempos de cada palabra: sirven para sincronizar los gestos antes de producir.
 
+- Filmar cuesta 27 min en Actions y 15 en la sesión. Primer intento rechazado por R11: ninguna escena puede llevar `pausa` menor de 0,22 s.
+
 ## Qué falta saber
 - Si el 3D rinde más. Hace falta comparar 5 piezas por estilo (C006). Hoy no hay ningún dato propio.

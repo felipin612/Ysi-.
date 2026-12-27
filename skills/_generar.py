@@ -59,10 +59,10 @@ ESTILOS["roblox-in-this-town"] = dict(
     edicion="""\
 - Un plano distinto por frase (2 a 5 s) y cámara en movimiento en todos: acercarse a la cara, subir la escalera, picado sobre el pueblo, entrar en el ojo.
 - Cada escena describe su plano con datos: `cam`, `mira`, `fov`, `actores`, `noche`, `ojo`, `respira`, `apagon`, `gato`, `colectivo` (lista completa al principio de `bloques3d.js`; ejemplo entero en `media/S062/storyboard.json`).
-- "HUSS": es el audio de Felipe, TAL CUAL (`brand/sfx/huss_felipe.wav`, orden 27/12). Trae dos grupos de tres golpes en 1,8 s: UN solo tiempo en `s.huss`, puesto cuando termina la frase, y `pausa` de 0,8 a 1,1 en esa escena. El personaje y la torre se inflan en los seis golpes.
+- "HUSS": es el audio de Felipe, TAL CUAL (`brand/sfx/huss_felipe.wav`, orden 27/12). Trae dos grupos de tres golpes en 1,8 s: UN solo tiempo en `s.huss`, puesto cuando termina la frase, y `pausa` de 1,1 a 1,4 en esa escena (en las demás, nunca menos de 0,22: R11 del GATE falla). El personaje y la torre se inflan en los seis golpes.
 - Título en pantalla solo en el gancho y en el cierre; el resto, subtítulos palabra por palabra.""",
     produccion="""\
-- Flujo estándar. Antes del pedido: `node motor2d/render.mjs <sb> x --stills=carpeta@…` con dos cuadros por escena y mirarlos. Filmar cuesta unos 0,53 s por cuadro con 2 páginas en paralelo (57,5 s de video = 15 min, medido el 27/12).
+- Flujo estándar. Antes del pedido: `node motor2d/render.mjs <sb> x --stills=carpeta@…` con dos cuadros por escena y mirarlos. Filmar cuesta unos 0,53 s por cuadro con 2 páginas en paralelo (57,5 s = 15 min en la sesión y 27 min en Actions, medido el 27/12).
 - Portada con arte propio: un cuadro del mismo motor SIN texto en `render/public/portadas/<ID>_v.jpg` (9:16) y `_h.jpg` (16:9), y `"imagen": "portadas/<ID>"` en `meta.miniatura`; el texto lo pone `Miniatura.jsx`. Cero créditos.
 - Voz: `narrador_roblox` = Santiago (stability 0,70, style 0), a su ritmo.
 - Prueba: máximo 1 pieza cada 2 días, Instagram y TikTok 16:00, adicional a los 2 Shorts diarios. No concentrar todo en este estilo (Felipe 26/12): se comparan los tres por vistas.""",

@@ -334,7 +334,7 @@
    "gato": {
     "despierta": 2.9
    },
-   "pausa": 0.12,
+   "pausa": 0.22,
    "actores": [
     {
      "p": "panadero",
@@ -405,7 +405,7 @@
     "oido": "cuando abre el panadero cuando se despierta el gato"
    },
    "audio": "media/S062/voz/s03.wav",
-   "dur": 4.35,
+   "dur": 4.45,
    "acentos": [
     {
      "f": 61,
@@ -454,7 +454,7 @@
     0,
     -2
    ],
-   "pausa": 0.12,
+   "pausa": 0.22,
    "actores": [
     {
      "p": "directora",
@@ -546,7 +546,7 @@
     "oido": "cuando termina la escuela cuando bostezas a la directora"
    },
    "audio": "media/S062/voz/s04.wav",
-   "dur": 3.33,
+   "dur": 3.43,
    "acentos": [
     {
      "f": 50,
@@ -591,7 +591,7 @@
     0,
     4
    ],
-   "pausa": 0.12,
+   "pausa": 0.22,
    "colectivo": {
     "en": [
      0.8,
@@ -692,7 +692,7 @@
     "oido": "y el colectivo pasa cuando el chofer extrana a su mama"
    },
    "audio": "media/S062/voz/s05.wav",
-   "dur": 4.52,
+   "dur": 4.62,
    "acentos": [
     {
      "f": 56,
@@ -741,7 +741,7 @@
     0,
     2
    ],
-   "pausa": 1.1,
+   "pausa": 1.4,
    "huss": [
     2.85
    ],
@@ -844,7 +844,7 @@
     "oido": "todos viven asi todos excepto yo"
    },
    "audio": "media/S062/voz/s06.wav",
-   "dur": 4.03,
+   "dur": 4.33,
    "acentos": [
     {
      "f": 71,
@@ -892,7 +892,7 @@
     0,
     -14
    ],
-   "pausa": 1.1,
+   "pausa": 1.4,
    "huss": [
     3.3
    ],
@@ -958,7 +958,7 @@
     "oido": "anoche pase por la torre y estaba respirando"
    },
    "audio": "media/S062/voz/s07.wav",
-   "dur": 4.5,
+   "dur": 4.8,
    "acentos": [
     {
      "f": 71,
@@ -1354,7 +1354,7 @@
     30,
     -12
    ],
-   "pausa": 0.8,
+   "pausa": 1.1,
    "huss": [
     2.5
    ],
@@ -1430,7 +1430,7 @@
     "oido": "lo mire y el reloj me miro a mi"
    },
    "audio": "media/S062/voz/s12.wav",
-   "dur": 3.41,
+   "dur": 3.71,
    "acentos": [
     {
      "f": 63,
@@ -2086,6 +2086,6 @@
    ]
   }
  ],
- "duracion_total": 54.45,
+ "duracion_total": 55.65,
  "musica": "musica/pad_ambar.wav"
 }
