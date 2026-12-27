@@ -1,0 +1,68 @@
+{
+ "id": "S062",
+ "fecha": "2026-12-27T08:09:32-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [
+  "pocos conectores de charla (1); usar 'y ahí…', 'pero ojo…', 'resulta que…'"
+ ],
+ "medidas": {
+  "escenas_con_voz": 16,
+  "frases": 28,
+  "herramientas": [
+   "segunda_persona",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 5,
+  "preguntas_exclamaciones": 9,
+  "conectores": 1,
+  "palabras_por_frase": [
+   8,
+   2,
+   5,
+   4,
+   5,
+   4,
+   4,
+   3,
+   8,
+   3,
+   1,
+   2,
+   5,
+   3,
+   3,
+   5,
+   6,
+   4,
+   4,
+   2,
+   7,
+   6,
+   3,
+   4,
+   9,
+   4,
+   6,
+   3
+  ],
+  "tramos_planos": 0,
+  "estrategia": {
+   "gancho_candidatos": 4,
+   "gancho_puntaje": 18,
+   "gancho_palabras_1a_frase": 8,
+   "dato_mas_fuerte_pos": 0.69,
+   "loop_palabras_compartidas": [
+    "esta"
+   ]
+  }
+ },
+ "guia": [
+  "research/r016_guiones_dinamicos.md",
+  "research/r017_estrategia_viral.md"
+ ]
+}

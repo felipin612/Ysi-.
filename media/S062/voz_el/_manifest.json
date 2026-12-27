@@ -1,0 +1,76 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-27",
+ "frases": {
+  "s01": {
+   "text": "En este pueblo está prohibido mirar el reloj.",
+   "generation_id": "9JcQBZ9jvmkhVvjqKY8J"
+  },
+  "s02": {
+   "text": "¿Por qué? Nadie te lo quiere contar.",
+   "generation_id": "HycvYFFmHj1Q44W3w8O7"
+  },
+  "s03": {
+   "text": "¿Cuándo abre el panadero? Cuando se despierta el gato.",
+   "generation_id": "zaRc7MLVw7oNOnQHEe01"
+  },
+  "s04": {
+   "text": "¿Cuándo termina la escuela? Cuando bosteza la directora.",
+   "generation_id": "EsuBwJTdLoBAy8x81NdQ"
+  },
+  "s05": {
+   "text": "¿Y el colectivo? Pasa cuando el chofer extraña a su mamá.",
+   "generation_id": "gBRBwmEUbaxbDEIGX3VO"
+  },
+  "s06": {
+   "text": "Todos viven así. Todos… excepto yo.",
+   "generation_id": "f2atwUb72FpUmQlio3FJ"
+  },
+  "s07": {
+   "text": "Anoche pasé por la torre… ¡y estaba respirando!",
+   "generation_id": "T75DRR2QkfbFX98DZQoD"
+  },
+  "s08": {
+   "text": "¿Vos qué harías? Yo hice lo peor: subí.",
+   "generation_id": "4uChBtvyLBCMTE8qNOQE"
+  },
+  "s09": {
+   "text": "Con cada escalón, sonaba más cerca.",
+   "generation_id": "1F6zAITq7lCwMUEQszxS"
+  },
+  "s10": {
+   "text": "Arriba estaba el reloj… con un ojo cerrado.",
+   "generation_id": "Jf172xtZ8MulCK8rPfKn"
+  },
+  "s11": {
+   "text": "¿Y si lo miraba un segundito?",
+   "generation_id": "mgbUZVcP2mBbAQJPYfvJ"
+  },
+  "s12": {
+   "text": "Lo miré. Y el reloj me miró a mí.",
+   "generation_id": "FHGDlj6IA8jdVLIpEzsV"
+  },
+  "s13": {
+   "text": "Abajo se apagaron todas las luces.",
+   "generation_id": "V1rmkMk8ZNO0dZVWyTpO"
+  },
+  "s14": {
+   "text": "¿Y los vecinos? Todos mirando para arriba.",
+   "generation_id": "KGPmZgQ5U3jyRv4qERKR"
+  },
+  "s15": {
+   "text": "Y ahí entendí la regla: ¡no era para cuidarnos!",
+   "generation_id": "0PY8l0pqbn0G88FDQ8V9"
+  },
+  "s16": {
+   "text": "Era para no despertarlo.",
+   "generation_id": "BQpcOncEYwxPqZF59SR6"
+  },
+  "s17": {
+   "text": "Ahora te está mirando a vos. ¿Qué hora tenés?",
+   "generation_id": "UlLa5KIM2vxreIPSl5YK"
+  }
+ }
+}

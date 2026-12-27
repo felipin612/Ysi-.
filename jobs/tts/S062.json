@@ -1,0 +1,104 @@
+{
+ "id": "S062",
+ "formato": "9:16",
+ "out_dir": "media/S062/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "En este pueblo está prohibido mirar el reloj.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s02",
+   "text": "¿Por qué? Nadie te lo quiere contar.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s03",
+   "text": "¿Cuándo abre el panadero? Cuando se despierta el gato.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s04",
+   "text": "¿Cuándo termina la escuela? Cuando bosteza la directora.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s05",
+   "text": "¿Y el colectivo? Pasa cuando el chofer extraña a su mamá.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s06",
+   "text": "Todos viven así. Todos… excepto yo.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s07",
+   "text": "Anoche pasé por la torre… ¡y estaba respirando!",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s08",
+   "text": "¿Vos qué harías? Yo hice lo peor: subí.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s09",
+   "text": "Con cada escalón, sonaba más cerca.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s10",
+   "text": "Arriba estaba el reloj… con un ojo cerrado.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s12",
+   "text": "Lo miré. Y el reloj me miró a mí.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s13",
+   "text": "Abajo se apagaron todas las luces.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s14",
+   "text": "¿Y los vecinos? Todos mirando para arriba.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s15",
+   "text": "Y ahí entendí la regla: ¡no era para cuidarnos!",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s16",
+   "text": "Era para no despertarlo.",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  },
+  {
+   "name": "s17",
+   "text": "Ahora te está mirando a vos. ¿Qué hora tenés?",
+   "voz": "narrador",
+   "exaggeration": 0.4
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,122 @@
+{
+ "id": "S062",
+ "idea": "I098",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "serie": "pueblo_bloques",
+ "titulo": "En este pueblo está prohibido mirar el reloj",
+ "descripcion": "¿Por qué nadie mira el reloj de la torre? El panadero, la directora y el chofer viven sin saber la hora. Hasta que alguien sube a mirar.\n\nHistoria de ficción de ¿Y SI...?: el pueblo y sus reglas son inventados. Personajes y escenarios 3D propios.\n\nFuentes: historia original de ¿Y SI...?, sin datos del mundo real.\n\nNarración con voz sintética.\n\n#shorts #enestepueblo #historias #animacion3d",
+ "etiquetas": [
+  "en este pueblo",
+  "historia corta",
+  "misterio",
+  "ficción",
+  "animación 3D",
+  "bloques"
+ ],
+ "categoria_youtube": "24",
+ "leyenda": "En este pueblo está prohibido mirar el reloj. Yo subí igual. ¿Qué hora tenés vos? Historia inventada. #enestepueblo #historias #misterio",
+ "miniatura": {
+  "idea": "El reloj de la torre es un ojo abierto y alguien lo despertó",
+  "texto": "*No* lo mires",
+  "etiqueta": "ficción",
+  "composicion": "titular",
+  "protagonista": "reloj",
+  "pose": "susto",
+  "paleta": "alerta",
+  "patron": "liso",
+  "imagen": "portadas/S062",
+  "referencias": [
+   "vidIQ, estudio de miniaturas (julio 2026, 500 videos): cara, texto corto y contraste alto → ojo enorme, personaje asustado y tres palabras",
+   "Fórmula del formato descripta en r021 y r022 (fuentes de terceros): la regla se lee en el primer cuadro → prohibición corta, texto propio",
+   "Arte propio: cuadro del motor 3D de la productora, sin imágenes generadas ni ajenas"
+  ]
+ },
+ "gancho": {
+  "elegido": "En este pueblo está prohibido mirar el reloj.",
+  "alternativas": [
+   "¿Qué pasa si mirás el reloj de este pueblo?",
+   "Acá la hora la decide un gato.",
+   "La torre del reloj respira."
+  ],
+  "tipo": "situación difícil de creer",
+  "evaluacion": [
+   {
+    "texto": "En este pueblo está prohibido mirar el reloj.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Qué pasa si mirás el reloj de este pueblo?",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Acá la hora la decide un gato.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "La torre del reloj respira.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "\"Nadie mira\" pasó a \"está prohibido\", y desde el primer cuadro los vecinos caminan con los ojos tapados debajo del reloj."
+ },
+ "guion_vivo": {
+  "tono": "vecino que cuenta en voz baja algo que no debería contar",
+  "herramientas": [
+   "segunda_persona",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [],
+  "chistes": [
+   "Pasa cuando el chofer extraña a su mamá",
+   "Cuando se despierta el gato"
+  ],
+  "giro": "no era para cuidarnos",
+  "remate": "Ahora te está mirando a vos. ¿Qué hora tenés?",
+  "curva": "regla → por qué → gato → directora → colectivo → excepto yo → la torre respira → subida → ojo cerrado → me miró → apagón → vecinos → giro → ojo → pregunta"
+ },
+ "remate_alternativas": [
+  "Si te preguntan la hora, no contestes.",
+  "El gato ya lo sabía."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "regla absurda → tres preguntas con respuesta rara → excepción → misterio → giro",
+  "preguntas_abiertas": [
+   "¿Por qué?",
+   "¿Vos qué harías?"
+  ],
+  "revelaciones": [
+   "y estaba respirando",
+   "Era para no despertarlo"
+  ],
+  "dato_mas_fuerte_escena": 11,
+  "interrupcion": "s07: la historia graciosa pasa a la noche y la torre respira"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la pregunta final por la hora vuelve al reloj prohibido de la primera frase"
+ },
+ "compartible": {
+  "tipo": "emocion",
+  "motivo": "un final que te mira a vos",
+  "a_quien": "el amigo que mira la hora cada cinco minutos"
+ }
+}

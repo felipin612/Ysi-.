@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useVideoConfig} from 'remotion';
 import {FONT} from './themes.js';
 import {Stickman} from './Stickman.jsx';
 import {Icono} from './Iconos.jsx';
@@ -16,6 +16,7 @@ import {Icono} from './Iconos.jsx';
 //   paleta: espacio | historia | dinero | naturaleza | cuerpo | tecnologia | argentina | misterio | alerta | sol
 //   fondo: "liso" (por defecto, degradé simple con halo detrás del protagonista) | "escenario" (deja ver el escenario del tema, atenuado)
 //   pose: emoción del personaje (personaje: protagonista; heroe/zoom: personaje chico que reacciona, opcional)
+//   imagen: "portadas/S062" (27/12, C006): arte propio SIN texto a cuadro completo, render/public/<imagen>_v.jpg (9:16) y _h.jpg (16:9); reemplaza fondo y protagonista
 //   lado: "derecha" (protagonista a la derecha, por defecto) | "izquierda"; separador (versus): "vs" | "flecha"
 // Control automático: pipeline/miniatura_check.py (reglas + vista en celular). Detalle: research/r010_miniaturas.md
 // ---------------------------------------------------------------------------------------------
@@ -292,6 +293,15 @@ export const Miniatura = ({s, t}) => {
     </>;
   }
 
+  if (s.imagen) {
+    return (
+      <AbsoluteFill style={{overflow: 'hidden', background: p.bg}}>
+        <Img src={staticFile(`${s.imagen}_${V ? 'v' : 'h'}.jpg`)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover'}} />
+        <AbsoluteFill style={{background: V ? 'linear-gradient(180deg, rgba(10,6,30,0.55) 0%, transparent 32%)' : `linear-gradient(${izq ? 270 : 90}deg, rgba(10,6,30,0.6) 0%, transparent 55%)`}} />
+        {capa(V ? {left: W * 0.05, top: H * 0.06} : {[izq ? 'right' : 'left']: W * 0.04, top: H * 0.5, transform: 'translateY(-50%)'}, <Titular s={s} p={p} ink={ink} w={V ? W * 0.9 : W * 0.46} max={V ? 230 : 230} align={V ? 'center' : 'left'} />)}
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <Fondo p={p} cx={comp === 'titular' || comp === 'centro' || comp === 'reaccion' ? 50 : cx} cy={comp === 'titular' || comp === 'reaccion' ? 90 : cy}
