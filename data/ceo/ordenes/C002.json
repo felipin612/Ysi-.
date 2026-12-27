@@ -69,6 +69,11 @@
       "fecha": "2026-12-26",
       "que": "Control del Gerente General 20:41: S050 salió 12:30 por Windsor. Van 9 Shorts en 5 días (22 al 26/12) sin rechazos; S032 estaba programado para hoy 21:30 y al momento del control no había salido. Mediana de los 8 anteriores: 1.115 vistas (contador público; límite 796). S050 figura con 32 vistas en una copia guardada de Windsor cuya hora no se conoce: no se sabe si arrancó lento o si el dato es viejo.",
       "falta": "27/12: comprobar que salió S032 y volver a mirar S050; si sigue por debajo de 100, revisar en YouTube que esté público y sin restricciones (no resubir). 27/12 12:30 S051 por Windsor. Medir el 29/12. Largo del lunes 04/01: no figura en el calendario; el pedido debe estar subido antes del 02/01 18:00."
+    },
+    {
+      "fecha": "2026-12-27",
+      "que": "S051 subido por Windsor (MBFfAZF7MHQ), privado con publish_at 27/12 12:30 ART, con etiquetas y miniatura. S032 (y8ZhwpGk8qM) salió 26/12 21:31 por Buffer sin rechazo y recibió miniatura y etiquetas.",
+      "falta": "Comprobar 13:30 que S051 salió y a la noche que Buffer publica S026 (21:40). 28/12: S046 por Windsor. Largo del 04/01 ya anotado en el calendario, sin tema: pedido antes del 02/01 18:00."
     }
   ],
   "resultado": null

@@ -1,7 +1,7 @@
 {
   "id": "C006",
   "fecha": "2026-12-26",
-  "estado": "pendiente",
+  "estado": "en_curso",
   "prioridad": 1,
   "urgente": true,
   "titulo": "Roblox 3D de casi 1 minuto, más piezas del otro estilo nuevo, informe con MP4 y portadas de alto CTR",
@@ -32,6 +32,11 @@
       "fecha": "2026-12-27",
       "que": "Felipe aclaró que el HUSS es suyo; guardado brand/sfx/huss_felipe.wav y puesto como render/public/sfx/huss.wav.",
       "falta": "Usarlo en la pieza 3D (un tiempo por grupo en s.huss) y verificar en la mezcla."
+    },
+    {
+      "fecha": "2026-12-27",
+      "que": "A: sección Videos producidos en pipeline/INFORME.md y pipeline/videos_informe.py, que comprueba cada enlace (206) y propone los adjuntos. B: huss de Felipe usado tal cual en S062, un tiempo por grupo. C: módulo motor2d/web/estilos/bloques3d.js (Three.js, perspectiva, sombras), video de 57,5 s filmado y mirado en la sesión (0,53 s por cuadro con 2 páginas) y pedido P059 (S062). D: Miniatura.jsx acepta arte propio a cuadro completo; la portada de S062 es un cuadro del motor 3D, sin créditos.",
+      "falta": "A: que el informe de hoy la use. C: GATE PASS y cuadros de S062, después programar 29/12 16:00. D: la prueba con imagen de ElevenLabs no se hizo; va con una pieza del 30/12."
     }
   ],
   "medidas_huss": {
