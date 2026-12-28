@@ -999,7 +999,7 @@
     "fecha": "2026-12-28",
     "hora": "12:30",
     "pieza": "S046",
-    "estado": "programado",
+    "estado": "publicado",
     "video_id": "KfDNmOeP-S4"
    },
    {
@@ -1175,5 +1175,6 @@
     "estado": "pendiente"
    }
   ]
- }
+ },
+ "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2."
 }

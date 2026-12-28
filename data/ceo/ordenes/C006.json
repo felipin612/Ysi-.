@@ -17,7 +17,8 @@
   "Actualizar skills/roblox-in-this-town (vía skills/_generar.py) y escribir research/r022 con lo aprendido en C.",
   "Agregado 27/12, ADJUNTOS DEL INFORME: el correo de hoy salió sin el MP4 (pesa 10 KB), aunque el informe del repo dice que S061 iba adjunto. La herramienta de Gmail acepta archivos por referencia: en attachments[].content va sha256:<hash en minúsculas>:<ruta absoluta del archivo>, más filename y mimeType video/mp4. No pegar base64. Guardar la copia en la carpeta de trabajo, no en /tmp, y sin subirla al repo. Todavía no se probó. Comprobar después de enviar que el mensaje pese varios MB; si falla, van los enlaces y el informe lo dice.",
   "Agregado 27/12, VOCES ROBLOX: a las 14:03 ART Felipe confirmó por correo que las tres voces son suyas y pidió clonarlas en ElevenLabs. El conector no recibe audio y a las 14:32 se le mandó el enlace para que las suba él, porque ahí se confirma el derecho a usarlas. No saltear ese paso clonándolas por otra vía ni insistirle por correo. Cuando responda 'listas': una muestra por voz en ese hilo y esperar su elección. Actualizar la orden del 27/12 en CLAUDE.md, que todavía dice que solo se buscan voces parecidas.",
-  "Mientras dure la pausa, el tiempo de Roblox va al estilo motor2d cine y al largo del 04/01 (C002)."
+  "Mientras dure la pausa, el tiempo de Roblox va al estilo motor2d cine y al largo del 04/01 (C002).",
+  "Agregado 28/12, hacer PRIMERO el 29/12, ADJUNTOS: segunda noche sin MP4 (el correo pesa 7 KB). Causa: el método quedó escrito solo en esta orden y el ciclo del informe lee pipeline/INFORME.md, que no lo explica. Producción copia estos pasos a INFORME.md, en 'Videos producidos': (a) correr `python data/ceo/datos/adjunto_informe.py <ID> <ID>` con las piezas a adjuntar, la prioritaria primero; baja los MP4, respeta 17 MB e imprime la lista; (b) pasar esa lista tal cual en `attachments` de la herramienta de envío de Gmail; (c) después de enviar, leer el mensaje con METADATA_ONLY: sizeEstimate debe superar 5.000.000; (d) si falla, no mandar un segundo correo: dejar un evento con el error exacto. El script se probó hoy con S063 (11,3 MB, huella comprobada). El envío no se probó, porque el control no manda correos. En el informe del 29/12 adjuntar S063 si no hay una pieza más nueva que entre."
  ],
  "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
  "avance": [
@@ -50,6 +51,11 @@
    "fecha": "2026-12-28",
    "que": "D: portada de S064 con una imagen de ElevenLabs sin texto (gpt-image-2.5-sunburst, 95 créditos), bajada con voz_conector.yml (entrada nueva `imagenes`) y texto puesto por Miniatura.jsx. Comparada a 168 px con la portada de siempre: se lee mejor el protagonista, así que se usa. S063 lleva portada propia. CLAUDE.md actualizado: las voces de Roblox son de Felipe.",
    "falta": "Comparar resultados con más piezas. Adjunto del informe de esta noche. Voces de Roblox: sin respuesta de Felipe todavía."
+  },
+  {
+   "fecha": "2026-12-28",
+   "que": "Control del Gerente General 20:41: D tomada a la mañana: S064 lleva portada con imagen de ElevenLabs (95 créditos). El adjunto del informe falló otra vez; causa encontrada y script preparado en data/ceo/datos/adjunto_informe.py. Felipe no respondió sobre las voces de Roblox: S062 sigue en borrador.",
+   "falta": "Pasos del adjunto a INFORME.md y prueba real en el informe del 29/12. Voces, a la espera de Felipe."
   }
  ],
  "medidas_huss": {

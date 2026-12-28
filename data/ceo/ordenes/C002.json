@@ -1,7 +1,7 @@
 {
  "id": "C002",
  "fecha": "2026-12-22",
- "estado": "en_curso",
+ "estado": "funciona",
  "prioridad": 0,
  "urgente": true,
  "titulo": "Volver a 2 Shorts diarios en YouTube: Buffer a la noche + Windsor 12:30",
@@ -87,7 +87,19 @@
    "fecha": "2026-12-28",
    "que": "S046 subido por Windsor (KfDNmOeP-S4), privado con publish_at 28/12 12:30, con miniatura y etiquetas. S026 salió 27/12 21:40 por Buffer (NmWJGCPr5WI) y recibió miniatura y etiquetas: van 12 Shorts. (a) S050 leído en YouTube: público, procesado, sin restricciones de región ni de contenido, 32 vistas; se deja como está. S051: 1.236 vistas. (b) S047, S048, S033 y S025 programados en Buffer del 31/12 18:00 al 03/01 18:30 y sacados del plan de Windsor. (c) L010 (I100): fuentes abiertas, cálculos y escaleta en research/r023.",
    "falta": "Comprobar que S046 salió a las 12:30 y L009 a las 21:50. 29/12: S052 por Windsor y guion de L010. Desde el 04/01 pasar S042, S043 y S049 a Buffer."
+  },
+  {
+   "fecha": "2026-12-28",
+   "que": "Control del Gerente General 20:41: S026 salió el 27/12 21:40 y S046 el 28/12 12:30. Son 13 Shorts del 22 al 28/12, sin rechazos. Mediana de los 13: 1.062 vistas (contador público, 28/12 ~20:50; límite 796).",
+   "falta": "Nada para medir. El plan de publicación sigue en data/calendar.json."
   }
  ],
- "resultado": null
+ "resultado": {
+  "fecha": "2026-12-28",
+  "estado": "funciona",
+  "dato": "13 Shorts en 7 días contra 4 en la semana de base, sin rechazos. Mediana por Short 1.062 contra 1.063,5 antes de la orden: no cayó.",
+  "limite": "Suma videos, no hace que cada uno rinda más. El máximo sigue cerca de 1.540.",
+  "queda_como_rutina": "2 Shorts por día en YouTube (el lunes, 1 Short y el largo): Windsor 12:30 y Buffer con 24 h reales entre salidas. Reglas y plan en data/calendar.json (youtube_regla, youtube_segunda_via, youtube_buffer). El largo L010 sigue pendiente en data/calendar.json.",
+  "revertir": "Dejar de subir por Windsor a las 12:30 y publicar solo el de Buffer. No se borra nada."
+ }
 }
