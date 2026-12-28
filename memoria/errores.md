@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0228 · error · productora · Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull c
+   qué: Corregir la portada de S063 con el pedido P060 ya en marcha
+   falló: Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull con autostash dejó marcas de conflicto en P060.json y se subieron
+   causa: cancelar produce.yml dispara rescatar, que escribe el pedido y relanza; se hizo commit sin mirar el resultado del pull
+   solución: Cancelar las dos corridas, dejar P060 en cancelado y subir P061 limpio
+   la próxima: Mirar las portadas ANTES de subir el pedido. Si hay que cancelar, esperar a que termine, traer main, dejar ese pedido en cancelado y crear uno nuevo. Tras un pull con autostash, buscar marcas de conflicto antes del commit
+   fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
+
 M0224 · error · productora · Un comentario // agregado en medio de una línea larga anuló el resto de la línea
    qué: Corregir los párpados del reloj (bloques3d.js) y subir el pedido P059
    falló: Un comentario // agregado en medio de una línea larga anuló el resto de la línea; se subió el pedido antes de mirar los cuadros

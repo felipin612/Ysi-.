@@ -138,6 +138,9 @@ M0149 · metodo · voces · voz_conector: usar media[].url del estado del flow
 M0200 · metodo · voces · Muchas frases por el conector: listas de 17
    creative_add_flow_list_node (texto, hasta 17 frases) + creative_add_flow_node tts con connect_from (devuelve error de esquema pero crea el nodo; ver ids con creative_get_flow) + creative_run_flow_nodes de a una lista cada 25 s. Con 51 da 429 y no cobra. Un solo creative_get_flow_run_status con todas las sesiones alimenta voz_entradas.py. L009: 105 frases, 6.014 créditos.
    fuente: ciclo Producción 25/12 · registrada 2026-12-25T08:40
+M0227 · metodo · voces · Voces de Shorts con listas
+   creative_add_flow_list_node (11 frases) + creative_add_flow_node tts con connect_from (devuelve error de esquema pero el nodo queda; el id sale con creative_get_flow label_contains) + creative_run_flow_nodes: 22 frases de 2 Shorts en 2 corridas, sin 429.
+   fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0079 [reemplazada → M0113] Narrador Marcos; temas argentinos Juanchi

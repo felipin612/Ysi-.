@@ -2211,6 +2211,96 @@
    "creada": "2026-12-27",
    "creada_por": "director (C006)",
    "nota": "Ficción para el pueblo de bloques en 3D: reutiliza plaza, torre y elenco de S062. Producir solo después de publicar S062; máximo 1 cada 2 días."
+  },
+  {
+   "id": "I100",
+   "categoria": "D",
+   "titulo_provisional": "¿Y si la Luna tapara el Sol y no se moviera más?",
+   "serie": "y_si",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 9,
+    "narrativa": 9,
+    "facilidad": 6,
+    "competencia": 7,
+    "serie": 9
+   },
+   "puntaje_total": 81.0,
+   "estado": "en_produccion",
+   "formato": "largo",
+   "creada": "2026-12-28",
+   "creada_por": "gerencia (C002)",
+   "nota": "C002 (c): entrada con el eclipse anular del 06/02/2027. Fuentes y escaleta en research/r023_largo_eclipse.md.",
+   "piezas": [
+    "L010"
+   ]
+  },
+  {
+   "id": "I101",
+   "categoria": "E",
+   "titulo_provisional": "¿Por qué el año empieza el 1 de enero y no en marzo?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 76.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-28",
+   "creada_por": "tendencias (t013)",
+   "nota": "t013: sale el 31/12 o 01/01. Pista: los nombres septiembre a diciembre cuentan desde marzo. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I102",
+   "categoria": "A",
+   "titulo_provisional": "¿Es cierto que comer chocolate da granitos?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 6,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 70.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-28",
+   "creada_por": "tendencias (t013)",
+   "nota": "t013: mito cotidiano con desenlace. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I103",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el eclipse de febrero deja un anillo y no tapa todo?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 6,
+    "serie": 8
+   },
+   "puntaje_total": 75.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-28",
+   "creada_por": "tendencias (t013)",
+   "nota": "Punto 10 de data/ceo/ideas.md: entre el 25/01 y el 05/02. Datos ya reunidos en research/r023.",
+   "piezas": []
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

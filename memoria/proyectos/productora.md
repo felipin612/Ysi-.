@@ -68,6 +68,9 @@ M0124 · conocimiento · productora [HIPÓTESIS] · Datos argentinos rinden más
 M0186 · conocimiento · productora · Largo de 10 min = unas 2.200 palabras
    L006 y L007: 3,27 palabras por segundo con pausas. Para pasar los 600 s de R02 con margen, 2.150 a 2.400 palabras (unas 100 escenas).
    fuente: ciclo Producción 24/12 · registrada 2026-12-24T08:18
+M0229 · conocimiento · productora [HIPÓTESIS] · t013: 36-42 s y cierre corto
+   Una cuenta en español (unos 100 videos, sin control): 5 de 10 explicaciones de 36-42 s pasaron 5.000 vistas en YouTube, 0 de 15 de más de 50 s; el cierre largo tras la última revelación pierde casi a todos. Mirarlo con datos propios.
+   fuente: t013, Truco Studio 16/12/2026 · registrada 2026-12-28T08:16
 
 ## decision
 M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
@@ -122,6 +125,13 @@ M0224 · error · productora · Un comentario // agregado en medio de una línea
    solución: Comentario /* */, corrida cancelada antes de filmar y pedido vuelto a subir
    la próxima: En archivos de líneas largas usar /* */, y mirar los cuadros ANTES del push que dispara la producción
    fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+M0228 · error · productora · Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull c
+   qué: Corregir la portada de S063 con el pedido P060 ya en marcha
+   falló: Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull con autostash dejó marcas de conflicto en P060.json y se subieron
+   causa: cancelar produce.yml dispara rescatar, que escribe el pedido y relanza; se hizo commit sin mirar el resultado del pull
+   solución: Cancelar las dos corridas, dejar P060 en cancelado y subir P061 limpio
+   la próxima: Mirar las portadas ANTES de subir el pedido. Si hay que cancelar, esperar a que termine, traer main, dejar ese pedido en cancelado y crear uno nuevo. Tras un pull con autostash, buscar marcas de conflicto antes del commit
+   fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -163,4 +173,7 @@ M0222 · metodo · productora · Portada con arte propio (imagen)
 M0223 · metodo · productora · Buffer: subir el video antes de crear el post
    create_post ya no acepta URL: primero upload_asset con la URL de la rama publicar, después assets [{video:{id, metadata:{thumbnailOffset:0}}}].
    fuente: ciclo Producción 27/12 · registrada 2026-12-27T08:26
+M0226 · metodo · productora · Imágenes de ElevenLabs para portadas
+   creative_generate_image (gpt-image-2.5-sunburst, 9:16, sin texto) = 95 créditos. Desde la nube no se puede bajar: voz_conector.yml tiene la entrada imagenes (ID=sesion/generacion/firma de preview_content.webp, mismo Expires que las frases). Recortar a <ID>_v.jpg y <ID>_h.jpg en render/public/portadas y poner miniatura.imagen.
+   fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
 

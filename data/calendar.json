@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-25T08:40:00-03:00",
+ "actualizado": "2026-12-28T08:20:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -892,15 +892,41 @@
    "fecha": "2026-12-30",
    "hora": "12:30",
    "tipo": "corto",
+   "pieza": "S063",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "28/12: S063 doce uvas (cat. E, neon/archivo, MOTOR 2D, voz Marcos). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (desde hoy 3 de cada 4 con motor 2D, C001). Propuesta: I096 (doce uvas: sale el 30 o el 31/12, o se descarta).",
+   "idea": "I096",
+   "pedido": "P061"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S064",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "28/12: S064 ventilador (cat. D, ocaso, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs, C006 D). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (C001). Propuesta: I074 (ventilador).",
+   "idea": "I074",
+   "pedido": "P061"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "12:30",
+   "tipo": "corto",
    "pieza": null,
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (desde hoy 3 de cada 4 con motor 2D, C001). Propuesta: I096 (doce uvas: sale el 30 o el 31/12, o se descarta)."
+   "nota": "pendiente: Short nuevo, ciclo del 29/12, motor 2D cine. Propuesta: I101 (por qué el año arranca el 1 de enero)."
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "19:30",
    "tipo": "corto",
    "pieza": null,
@@ -908,22 +934,24 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (C001). Propuesta: I074 (ventilador)."
+   "nota": "pendiente: Short nuevo, ciclo del 29/12, motor 2D cine o Remotion (C001: 3 de cada 4 con motor 2D; S063 y S064 van con motor 2D, así que 1 de los 2 del 31/12 puede ir con Remotion). Propuesta: I076 (pochoclo) o I072 (vidrio empañado)."
   },
   {
    "fecha": "2027-01-04",
    "hora": "18:00",
    "tipo": "largo",
-   "pieza": null,
+   "pieza": "L010",
    "plataformas": [
     "youtube"
    ],
-   "nota": "pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002)."
+   "nota": "28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
+   "idea": "I100",
+   "hora_real": "18:40"
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días.",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días. 28/12 Producción: S047, S048, S033 y S025 pasan a Buffer (31/12 al 03/01, C002 b); S063 y S064 entran el 07 y 08/01.",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -964,14 +992,15 @@
     "fecha": "2026-12-27",
     "hora": "12:30",
     "pieza": "S051",
-    "estado": "programado",
+    "estado": "publicado",
     "video_id": "MBFfAZF7MHQ"
    },
    {
     "fecha": "2026-12-28",
     "hora": "12:30",
     "pieza": "S046",
-    "estado": "pendiente"
+    "estado": "programado",
+    "video_id": "KfDNmOeP-S4"
    },
    {
     "fecha": "2026-12-29",
@@ -1030,25 +1059,13 @@
    {
     "fecha": "2027-01-07",
     "hora": "12:30",
-    "pieza": "S047",
+    "pieza": "S063",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-08",
     "hora": "12:30",
-    "pieza": "S048",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-09",
-    "hora": "12:30",
-    "pieza": "S033",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-10",
-    "hora": "12:30",
-    "pieza": "S025",
+    "pieza": "S064",
     "estado": "pendiente"
    }
   ]
@@ -1090,7 +1107,7 @@
     "fecha": "2026-12-27",
     "hora": "21:40",
     "pieza": "S026",
-    "estado": "programado"
+    "estado": "publicado"
    },
    {
     "fecha": "2026-12-28",
@@ -1104,6 +1121,58 @@
     "hora": "22:00",
     "pieza": "S039",
     "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-31",
+    "hora": "18:00",
+    "pieza": "S047",
+    "estado": "programado",
+    "post_id": "6b3244d5c2d107f903612ecc"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "18:10",
+    "pieza": "S048",
+    "estado": "programado",
+    "post_id": "6b3244d6f9cc51f51ed2f0c5"
+   },
+   {
+    "fecha": "2027-01-02",
+    "hora": "18:20",
+    "pieza": "S033",
+    "estado": "programado",
+    "post_id": "6b3244d7c62895d0de69ef3c"
+   },
+   {
+    "fecha": "2027-01-03",
+    "hora": "18:30",
+    "pieza": "S025",
+    "estado": "programado",
+    "post_id": "6b3244d8c62895d0de69f00a"
+   },
+   {
+    "fecha": "2027-01-04",
+    "hora": "18:40",
+    "pieza": "L010",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-05",
+    "hora": "18:50",
+    "pieza": "S042",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-06",
+    "hora": "19:00",
+    "pieza": "S043",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-07",
+    "hora": "19:10",
+    "pieza": "S049",
+    "estado": "pendiente"
    }
   ]
  }

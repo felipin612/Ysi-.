@@ -1,68 +1,73 @@
 {
-  "id": "C006",
-  "fecha": "2026-12-26",
-  "estado": "en_curso",
-  "prioridad": 1,
-  "urgente": true,
-  "titulo": "Roblox 3D de casi 1 minuto, más piezas del otro estilo nuevo, informe con MP4 y portadas de alto CTR",
-  "decision": "Órdenes de Felipe (correos 26/12 23:16 y 23:28 UTC). Los dos pedidos de S059 se sacaron de Buffer el 26/12 (programados, nunca publicados).",
-  "que_hacer": [
-    "ORDEN DEL DÍA. Primero los 2 Shorts del 29/12 (C001). Después las etapas A, B, C y D, en ese orden. Si no alcanza el tiempo, se avanza lo que se pueda y se anota; ningún Short diario se pierde por esta orden.",
-    "A. INFORME CON MP4 (27/12 a la mañana, antes del informe de las 20:00). Agregar a pipeline/INFORME.md la sección 'Videos producidos': todo lo producido desde el informe anterior, con título, estilo, duración y enlace directo al MP4 del release p-<ID>. Adjuntar además los que entren: la suma de archivos no puede pasar de 17 MB, porque al enviarlos crecen cerca de un tercio y el tope es 25 MB. Hoy cada Short pesa de 7 a 13 MB: entra 1, a veces 2. El primer informe incluye también S057, S058 y S059 (esta última marcada 'retirada, no se publica'). Los largos (L009 pesa 99 MB) van solo con enlace. Comprobar cada enlace antes de enviar con una descarga parcial (curl -L -r 0-99; debe dar 206): con curl -I da 401 aunque el enlace funcione. GitHub entrega el archivo como descarga, así que el informe debe decir 'tocar, descargar y abrir'; el adjunto es el que se ve directo.",
-    "B. SONIDO HUSS (REEMPLAZADA 27/12 por correo 00:14 UTC): Felipe dice que el 'HUSS HUSS HUSS' lo hizo él y pide usarlo TAL CUAL. Ya no se sintetiza: se usa brand/sfx/huss_felipe.wav (2,3 s recortados del adjunto, sin tocar el sonido) copiado a render/public/sfx/huss.wav. Es un golpe de 3 'huss' seguidos: en el storyboard poner UN solo tiempo en s.huss por grupo (capa_sfx lo dispara una vez por tiempo). Las 'medidas_huss' quedan solo como dato.",
-    "EN PAUSA (Felipe, 27/12 13:06 ART). El módulo y S062 ya están hechos y quedan en borrador. No producir ni programar más piezas de este estilo hasta que él elija las voces. C. ROBLOX 3D. (1) Módulo nuevo motor2d/web/estilos/bloques3d.js con Three.js en perspectiva: personajes y pueblo de cajas propios, luz de sol, sombras suaves, plástico mate y cámara que siempre se mueve despacio. Se elige Three.js porque el motor ya filma con él en Actions; Blender queda de respaldo. (2) Prueba de 6 a 8 s con el gancho y medir segundos por cuadro: un minuto son unos 1.700 cuadros y el trabajo no puede pasar de 300 minutos. Si no entra, bajar sombras antes que resolución. (3) Mirar la prueba; si parece 2D o vacía, corregir antes de seguir. (4) Recién ahí rehacer la idea del reloj con otro ID (no pisar S059).",
-    "GUION DE LA PIEZA 3D: 52 a 57 s (R02 admite hasta 59 s; no se toca rules.json). Seg. 0-2: la regla absurda dicha y escrita, con algo imposible ya pasando en cuadro. Seg. 2-5: la pregunta que abre la duda. Después 3 a 5 ejemplos que suben, el 'huss' al romper la regla, giro, remate y pregunta final. Plano nuevo cada 1 a 3 s, subtítulos grandes palabra por palabra lejos del borde inferior y caras hacia la cámara. Voz Santiago a su ritmo. Sin fecha en el calendario hasta tener GATE PASS y cuadros mirados; después, Instagram y TikTok a las 16:00, adicional, máximo 1 cada 2 días.",
-    "OTRO ESTILO NUEVO. Se toma como 'el otro formato de referencia' el de @proyecto_atom (correos del 13 y 14/12) hecho con motor2d y estilo cine: es la única otra referencia de formato que consta en CLAUDE.md. Es una interpretación. Desde el 30/12, 3 de cada 4 Shorts diarios van en ese estilo (ver C001). Los tres grupos a comparar son: bloques 3D, motor2d cine y Remotion.",
-    "D. PORTADAS. FORGEGUI no se puede usar desde las tareas: no hay conector en la sesión y su web pide iniciar sesión. Rige el respaldo que Felipe autorizó: imagen con ElevenLabs (creative_generate_image; estimado hoy 190 créditos por imagen con gpt-image-2.5-sunburst). Tope: 2 imágenes por pieza y 800 créditos por día, y nunca si peligra la reserva de voz de los Shorts. La imagen va SIN texto; el texto lo pone Miniatura.jsx y todo pasa miniatura_check.py. Empezar con 1 pieza, comparar a 168 px con la portada de siempre y usar la que se lea mejor. En el informe, decir con qué se hizo cada portada.",
-    "Actualizar skills/roblox-in-this-town (vía skills/_generar.py) y escribir research/r022 con lo aprendido en C.",
-    "Agregado 27/12, ADJUNTOS DEL INFORME: el correo de hoy salió sin el MP4 (pesa 10 KB), aunque el informe del repo dice que S061 iba adjunto. La herramienta de Gmail acepta archivos por referencia: en attachments[].content va sha256:<hash en minúsculas>:<ruta absoluta del archivo>, más filename y mimeType video/mp4. No pegar base64. Guardar la copia en la carpeta de trabajo, no en /tmp, y sin subirla al repo. Todavía no se probó. Comprobar después de enviar que el mensaje pese varios MB; si falla, van los enlaces y el informe lo dice.",
-    "Agregado 27/12, VOCES ROBLOX: a las 14:03 ART Felipe confirmó por correo que las tres voces son suyas y pidió clonarlas en ElevenLabs. El conector no recibe audio y a las 14:32 se le mandó el enlace para que las suba él, porque ahí se confirma el derecho a usarlas. No saltear ese paso clonándolas por otra vía ni insistirle por correo. Cuando responda 'listas': una muestra por voz en ese hilo y esperar su elección. Actualizar la orden del 27/12 en CLAUDE.md, que todavía dice que solo se buscan voces parecidas.",
-    "Mientras dure la pausa, el tiempo de Roblox va al estilo motor2d cine y al largo del 04/01 (C002)."
-  ],
-  "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
-  "avance": [
-    {
-      "fecha": "2026-12-26",
-      "que": "Orden recibida. S059 (IG y TikTok, programada 29/12) retirada de Buffer.",
-      "falta": "Todo lo demás."
-    },
-    {
-      "fecha": "2026-12-26",
-      "que": "Control del Gerente General 20:41: orden reescrita en etapas para que se pueda ejecutar mañana. Bajé y medí el adjunto (es solo el sonido, no una guía visual), comprobé el peso y los enlaces de los MP4, pedí el costo de una imagen sin generarla y saqué S059 del calendario.",
-      "falta": "Etapas A a D. Lo primero mañana, después de los Shorts: el informe con MP4."
-    },
-    {
-      "fecha": "2026-12-27",
-      "que": "Felipe aclaró que el HUSS es suyo; guardado brand/sfx/huss_felipe.wav y puesto como render/public/sfx/huss.wav.",
-      "falta": "Usarlo en la pieza 3D (un tiempo por grupo en s.huss) y verificar en la mezcla."
-    },
-    {
-      "fecha": "2026-12-27",
-      "que": "A: sección Videos producidos en pipeline/INFORME.md y pipeline/videos_informe.py, que comprueba cada enlace (206) y propone los adjuntos. B: huss de Felipe usado tal cual en S062, un tiempo por grupo. C: módulo motor2d/web/estilos/bloques3d.js (Three.js, perspectiva, sombras), video de 57,5 s filmado y mirado en la sesión (0,53 s por cuadro con 2 páginas) y pedido P059 (S062). D: Miniatura.jsx acepta arte propio a cuadro completo; la portada de S062 es un cuadro del motor 3D, sin créditos. | 09:42: P059 con GATE PASS en el segundo intento; S062 (55,7 s) programada en IG y TikTok el 29/12 16:00. Filmar en Actions tardó 27 min.",
-      "falta": "A: que el informe de hoy use la sección (S062 pesa 28 MB: adjuntar una copia liviana). D: la prueba con imagen de ElevenLabs no se hizo; va con una pieza del 30/12. Medir los tres estilos con 5 piezas cada uno."
-    },
-    {
-      "fecha": "2026-12-27",
-      "que": "Control del Gerente General 20:41: A, B y C tomadas a la mañana y comprobadas: sección de videos en el informe, huss de Felipe en S062 y módulo 3D con GATE PASS. S062 está en borrador en Instagram y TikTok, como pidió Felipe. El adjunto del informe falló.",
-      "falta": "Adjunto del informe del 28/12; portada de prueba con ElevenLabs en una pieza del 30/12; voces, a la espera de que Felipe las suba."
-    }
-  ],
-  "medidas_huss": {
-    "origen": "Medido por el Gerente General el 26/12 sobre el adjunto de Felipe; solo medidas, sin guardar el audio.",
-    "golpes_por_grupo": 3,
-    "separacion_entre_golpes_s": 0.2,
-    "duracion_del_grupo_s": 0.55,
-    "pausa_entre_grupos_s": 0.4,
-    "cada_golpe": "0,10 s de 'u' con voz: el tono sube de unos 340-400 Hz a unos 450 Hz y vuelve a bajar, con armónicos; después 0,10 s de 's' de aire, con la energía centrada en 5 a 10 kHz y unos 14 dB más baja"
+ "id": "C006",
+ "fecha": "2026-12-26",
+ "estado": "en_curso",
+ "prioridad": 1,
+ "urgente": true,
+ "titulo": "Roblox 3D de casi 1 minuto, más piezas del otro estilo nuevo, informe con MP4 y portadas de alto CTR",
+ "decision": "Órdenes de Felipe (correos 26/12 23:16 y 23:28 UTC). Los dos pedidos de S059 se sacaron de Buffer el 26/12 (programados, nunca publicados).",
+ "que_hacer": [
+  "ORDEN DEL DÍA. Primero los 2 Shorts del 29/12 (C001). Después las etapas A, B, C y D, en ese orden. Si no alcanza el tiempo, se avanza lo que se pueda y se anota; ningún Short diario se pierde por esta orden.",
+  "A. INFORME CON MP4 (27/12 a la mañana, antes del informe de las 20:00). Agregar a pipeline/INFORME.md la sección 'Videos producidos': todo lo producido desde el informe anterior, con título, estilo, duración y enlace directo al MP4 del release p-<ID>. Adjuntar además los que entren: la suma de archivos no puede pasar de 17 MB, porque al enviarlos crecen cerca de un tercio y el tope es 25 MB. Hoy cada Short pesa de 7 a 13 MB: entra 1, a veces 2. El primer informe incluye también S057, S058 y S059 (esta última marcada 'retirada, no se publica'). Los largos (L009 pesa 99 MB) van solo con enlace. Comprobar cada enlace antes de enviar con una descarga parcial (curl -L -r 0-99; debe dar 206): con curl -I da 401 aunque el enlace funcione. GitHub entrega el archivo como descarga, así que el informe debe decir 'tocar, descargar y abrir'; el adjunto es el que se ve directo.",
+  "B. SONIDO HUSS (REEMPLAZADA 27/12 por correo 00:14 UTC): Felipe dice que el 'HUSS HUSS HUSS' lo hizo él y pide usarlo TAL CUAL. Ya no se sintetiza: se usa brand/sfx/huss_felipe.wav (2,3 s recortados del adjunto, sin tocar el sonido) copiado a render/public/sfx/huss.wav. Es un golpe de 3 'huss' seguidos: en el storyboard poner UN solo tiempo en s.huss por grupo (capa_sfx lo dispara una vez por tiempo). Las 'medidas_huss' quedan solo como dato.",
+  "EN PAUSA (Felipe, 27/12 13:06 ART). El módulo y S062 ya están hechos y quedan en borrador. No producir ni programar más piezas de este estilo hasta que él elija las voces. C. ROBLOX 3D. (1) Módulo nuevo motor2d/web/estilos/bloques3d.js con Three.js en perspectiva: personajes y pueblo de cajas propios, luz de sol, sombras suaves, plástico mate y cámara que siempre se mueve despacio. Se elige Three.js porque el motor ya filma con él en Actions; Blender queda de respaldo. (2) Prueba de 6 a 8 s con el gancho y medir segundos por cuadro: un minuto son unos 1.700 cuadros y el trabajo no puede pasar de 300 minutos. Si no entra, bajar sombras antes que resolución. (3) Mirar la prueba; si parece 2D o vacía, corregir antes de seguir. (4) Recién ahí rehacer la idea del reloj con otro ID (no pisar S059).",
+  "GUION DE LA PIEZA 3D: 52 a 57 s (R02 admite hasta 59 s; no se toca rules.json). Seg. 0-2: la regla absurda dicha y escrita, con algo imposible ya pasando en cuadro. Seg. 2-5: la pregunta que abre la duda. Después 3 a 5 ejemplos que suben, el 'huss' al romper la regla, giro, remate y pregunta final. Plano nuevo cada 1 a 3 s, subtítulos grandes palabra por palabra lejos del borde inferior y caras hacia la cámara. Voz Santiago a su ritmo. Sin fecha en el calendario hasta tener GATE PASS y cuadros mirados; después, Instagram y TikTok a las 16:00, adicional, máximo 1 cada 2 días.",
+  "OTRO ESTILO NUEVO. Se toma como 'el otro formato de referencia' el de @proyecto_atom (correos del 13 y 14/12) hecho con motor2d y estilo cine: es la única otra referencia de formato que consta en CLAUDE.md. Es una interpretación. Desde el 30/12, 3 de cada 4 Shorts diarios van en ese estilo (ver C001). Los tres grupos a comparar son: bloques 3D, motor2d cine y Remotion.",
+  "D. PORTADAS. FORGEGUI no se puede usar desde las tareas: no hay conector en la sesión y su web pide iniciar sesión. Rige el respaldo que Felipe autorizó: imagen con ElevenLabs (creative_generate_image; estimado hoy 190 créditos por imagen con gpt-image-2.5-sunburst). Tope: 2 imágenes por pieza y 800 créditos por día, y nunca si peligra la reserva de voz de los Shorts. La imagen va SIN texto; el texto lo pone Miniatura.jsx y todo pasa miniatura_check.py. Empezar con 1 pieza, comparar a 168 px con la portada de siempre y usar la que se lea mejor. En el informe, decir con qué se hizo cada portada.",
+  "Actualizar skills/roblox-in-this-town (vía skills/_generar.py) y escribir research/r022 con lo aprendido en C.",
+  "Agregado 27/12, ADJUNTOS DEL INFORME: el correo de hoy salió sin el MP4 (pesa 10 KB), aunque el informe del repo dice que S061 iba adjunto. La herramienta de Gmail acepta archivos por referencia: en attachments[].content va sha256:<hash en minúsculas>:<ruta absoluta del archivo>, más filename y mimeType video/mp4. No pegar base64. Guardar la copia en la carpeta de trabajo, no en /tmp, y sin subirla al repo. Todavía no se probó. Comprobar después de enviar que el mensaje pese varios MB; si falla, van los enlaces y el informe lo dice.",
+  "Agregado 27/12, VOCES ROBLOX: a las 14:03 ART Felipe confirmó por correo que las tres voces son suyas y pidió clonarlas en ElevenLabs. El conector no recibe audio y a las 14:32 se le mandó el enlace para que las suba él, porque ahí se confirma el derecho a usarlas. No saltear ese paso clonándolas por otra vía ni insistirle por correo. Cuando responda 'listas': una muestra por voz en ese hilo y esperar su elección. Actualizar la orden del 27/12 en CLAUDE.md, que todavía dice que solo se buscan voces parecidas.",
+  "Mientras dure la pausa, el tiempo de Roblox va al estilo motor2d cine y al largo del 04/01 (C002)."
+ ],
+ "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
+ "avance": [
+  {
+   "fecha": "2026-12-26",
+   "que": "Orden recibida. S059 (IG y TikTok, programada 29/12) retirada de Buffer.",
+   "falta": "Todo lo demás."
   },
-  "evidencia": "DATO: Felipe pidió estos cambios el 26/12; el adjunto se bajó y se midió hoy; los MP4 de S056 a S059 pesan de 7 a 13 MB y L009 99 MB. GUÍA DE TERCEROS (Townrule y Blox Dev Guides; una vende una herramienta y la otra cobra por afiliados; sin mediciones): regla en la primera frase, planos de 1 a 3 s, cámara lenta en todos los planos, subtítulos grandes. HIPÓTESIS: que el 3D y el nuevo 'huss' consigan más vistas; no hay datos propios.",
-  "fuentes": [
-    "https://townrule.com/guides/how-to-make-roblox-style-story-videos/",
-    "https://bloxdevguides.com/guides/in-this-town-roblox-video/",
-    "https://www.forgegui.com/"
-  ],
-  "metrica": "Mediana de vistas y segundos vistos en Instagram y TikTok por estilo (bloques 3D, motor2d cine, Remotion), con al menos 5 piezas por grupo publicadas en las mismas semanas",
-  "linea_base": "20 al 26/12 (Windsor, 26/12): TikTok 343 vistas y 10,4 s de mediana (n = 13); Instagram 140 vistas y 10,8 s (n = 13)",
-  "criterio": "Con 5 piezas por grupo, el estilo de mayor mediana gana lugar en el calendario. Para revertir: dejar de producir bloques 3D, volver a la alternancia de C001 y a las portadas de Miniatura.jsx; nada de lo publicado se toca.",
-  "resultado": null
+  {
+   "fecha": "2026-12-26",
+   "que": "Control del Gerente General 20:41: orden reescrita en etapas para que se pueda ejecutar mañana. Bajé y medí el adjunto (es solo el sonido, no una guía visual), comprobé el peso y los enlaces de los MP4, pedí el costo de una imagen sin generarla y saqué S059 del calendario.",
+   "falta": "Etapas A a D. Lo primero mañana, después de los Shorts: el informe con MP4."
+  },
+  {
+   "fecha": "2026-12-27",
+   "que": "Felipe aclaró que el HUSS es suyo; guardado brand/sfx/huss_felipe.wav y puesto como render/public/sfx/huss.wav.",
+   "falta": "Usarlo en la pieza 3D (un tiempo por grupo en s.huss) y verificar en la mezcla."
+  },
+  {
+   "fecha": "2026-12-27",
+   "que": "A: sección Videos producidos en pipeline/INFORME.md y pipeline/videos_informe.py, que comprueba cada enlace (206) y propone los adjuntos. B: huss de Felipe usado tal cual en S062, un tiempo por grupo. C: módulo motor2d/web/estilos/bloques3d.js (Three.js, perspectiva, sombras), video de 57,5 s filmado y mirado en la sesión (0,53 s por cuadro con 2 páginas) y pedido P059 (S062). D: Miniatura.jsx acepta arte propio a cuadro completo; la portada de S062 es un cuadro del motor 3D, sin créditos. | 09:42: P059 con GATE PASS en el segundo intento; S062 (55,7 s) programada en IG y TikTok el 29/12 16:00. Filmar en Actions tardó 27 min.",
+   "falta": "A: que el informe de hoy use la sección (S062 pesa 28 MB: adjuntar una copia liviana). D: la prueba con imagen de ElevenLabs no se hizo; va con una pieza del 30/12. Medir los tres estilos con 5 piezas cada uno."
+  },
+  {
+   "fecha": "2026-12-27",
+   "que": "Control del Gerente General 20:41: A, B y C tomadas a la mañana y comprobadas: sección de videos en el informe, huss de Felipe en S062 y módulo 3D con GATE PASS. S062 está en borrador en Instagram y TikTok, como pidió Felipe. El adjunto del informe falló.",
+   "falta": "Adjunto del informe del 28/12; portada de prueba con ElevenLabs en una pieza del 30/12; voces, a la espera de que Felipe las suba."
+  },
+  {
+   "fecha": "2026-12-28",
+   "que": "D: portada de S064 con una imagen de ElevenLabs sin texto (gpt-image-2.5-sunburst, 95 créditos), bajada con voz_conector.yml (entrada nueva `imagenes`) y texto puesto por Miniatura.jsx. Comparada a 168 px con la portada de siempre: se lee mejor el protagonista, así que se usa. S063 lleva portada propia. CLAUDE.md actualizado: las voces de Roblox son de Felipe.",
+   "falta": "Comparar resultados con más piezas. Adjunto del informe de esta noche. Voces de Roblox: sin respuesta de Felipe todavía."
+  }
+ ],
+ "medidas_huss": {
+  "origen": "Medido por el Gerente General el 26/12 sobre el adjunto de Felipe; solo medidas, sin guardar el audio.",
+  "golpes_por_grupo": 3,
+  "separacion_entre_golpes_s": 0.2,
+  "duracion_del_grupo_s": 0.55,
+  "pausa_entre_grupos_s": 0.4,
+  "cada_golpe": "0,10 s de 'u' con voz: el tono sube de unos 340-400 Hz a unos 450 Hz y vuelve a bajar, con armónicos; después 0,10 s de 's' de aire, con la energía centrada en 5 a 10 kHz y unos 14 dB más baja"
+ },
+ "evidencia": "DATO: Felipe pidió estos cambios el 26/12; el adjunto se bajó y se midió hoy; los MP4 de S056 a S059 pesan de 7 a 13 MB y L009 99 MB. GUÍA DE TERCEROS (Townrule y Blox Dev Guides; una vende una herramienta y la otra cobra por afiliados; sin mediciones): regla en la primera frase, planos de 1 a 3 s, cámara lenta en todos los planos, subtítulos grandes. HIPÓTESIS: que el 3D y el nuevo 'huss' consigan más vistas; no hay datos propios.",
+ "fuentes": [
+  "https://townrule.com/guides/how-to-make-roblox-style-story-videos/",
+  "https://bloxdevguides.com/guides/in-this-town-roblox-video/",
+  "https://www.forgegui.com/"
+ ],
+ "metrica": "Mediana de vistas y segundos vistos en Instagram y TikTok por estilo (bloques 3D, motor2d cine, Remotion), con al menos 5 piezas por grupo publicadas en las mismas semanas",
+ "linea_base": "20 al 26/12 (Windsor, 26/12): TikTok 343 vistas y 10,4 s de mediana (n = 13); Instagram 140 vistas y 10,8 s (n = 13)",
+ "criterio": "Con 5 piezas por grupo, el estilo de mayor mediana gana lugar en el calendario. Para revertir: dejar de producir bloques 3D, volver a la alternancia de C001 y a las portadas de Miniatura.jsx; nada de lo publicado se toca.",
+ "resultado": null
 }

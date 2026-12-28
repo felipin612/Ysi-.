@@ -5,3 +5,9 @@
 {"t": "2026-12-28T08:10:57-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S063 (motor2d)"]}
 {"t": "2026-12-28T08:10:57-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S063", "50"]}
 {"t": "2026-12-28T08:11:37-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S063 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-28T08:16:58-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t013 (28/12); próxima entre el 30/12 y el 02/01", "100"]}
+{"t": "2026-12-28T08:16:58-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S063 (uvas), S064 (ventilador), I100-I103 al banco", "100"]}
+{"t": "2026-12-28T08:16:58-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S063 y S064: GUION OK; escaleta de L010", "100"]}
+{"t": "2026-12-28T08:16:59-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S063, S064 y fuentes de L010 abiertas", "100"]}
+{"t": "2026-12-28T08:16:59-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S063 neon/archivo y S064 ocaso, motor 2D; portada de S064 con arte propio", "100"]}
+{"t": "2026-12-28T08:16:59-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "10 dibujos animados nuevos (uvas, campanario, ventilador…)", "100"]}

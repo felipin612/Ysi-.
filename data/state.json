@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:11:37-03:00",
+ "actualizado": "2026-12-28T08:16:59-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -11,49 +11,49 @@
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t012 (26/12); próxima entre el 28 y el 31/12",
+   "tarea": "t013 (28/12); próxima entre el 30/12 y el 02/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-26T08:04:17-03:00",
+   "ultima_actividad": "2026-12-28T08:16:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S060 (cenar tarde, I091) y S061 (uñas, I095); I099 al banco",
+   "tarea": "S063 (uvas), S064 (ventilador), I100-I103 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T08:26:38-03:00",
+   "ultima_actividad": "2026-12-28T08:16:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S060, S061 y S062: GUION OK",
+   "tarea": "S063 y S064: GUION OK; escaleta de L010",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T08:26:39-03:00",
+   "ultima_actividad": "2026-12-28T08:16:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S060 y S061: 11 páginas abiertas; S062 es ficción",
+   "tarea": "S063, S064 y fuentes de L010 abiertas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T08:26:39-03:00",
+   "ultima_actividad": "2026-12-28T08:16:58-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S060 noche Remotion, S061 flat motor 2D, S062 bloques 3D",
+   "tarea": "S063 neon/archivo y S064 ocaso, motor 2D; portada de S064 con arte propio",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T08:26:39-03:00",
+   "ultima_actividad": "2026-12-28T08:16:59-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "Estilo bloques3d terminado; S062 programada 29/12 16:00",
+   "tarea": "10 dibujos animados nuevos (uvas, campanario, ventilador…)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T09:43:16-03:00",
+   "ultima_actividad": "2026-12-28T08:16:59-03:00",
    "errores": [],
    "pendientes": []
   },
