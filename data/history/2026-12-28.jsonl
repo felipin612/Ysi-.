@@ -31,3 +31,4 @@
 {"t": "2026-12-28T08:29:05-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S064 (primer cuadro del video)"]}
 {"t": "2026-12-28T08:29:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S064", "50"]}
 {"t": "2026-12-28T08:29:12-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S064: GATE PASS"]}
+{"t": "2026-12-28T08:30:42-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "30/12 cubierto (S063 y S064), S046 en YouTube, fuentes del largo L010. ElevenLabs: 18.319 de 124.532 este mes. Motor 2D: fase 2, paso 1 (8 piezas con motor 2D y 5 con Remotion)", "100"]}

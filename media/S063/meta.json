@@ -122,5 +122,14 @@
   "tipo": "dato_sorprendente",
   "motivo": "todos van a tener las uvas en la mesa al día siguiente",
   "a_quien": "el grupo de la familia"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: racimo y '¿Una burla?'; portada corregida antes de producir.",
+  "voz": "11 tomas de Marcos; Whisper partió mal 'sobró cosecha' en s10. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: uvas que caen, brindis, campanario, diario, cajón. La moneda del duro lleva un signo $.",
+  "recursos": "Sí: 5 dibujos animados nuevos.",
+  "ritmo": "11 escenas en 37 s.",
+  "profesional": "22 cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: todos tienen las uvas en la mesa al día siguiente."
  }
 }

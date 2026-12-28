@@ -1,97 +1,102 @@
 {
-  "id": "C001",
-  "fecha": "2026-12-22",
-  "estado": "en_curso",
-  "prioridad": 1,
-  "titulo": "El motor 2D pasa a ser el motor principal, en cuanto apruebe el Short piloto",
-  "decision": "Felipe quiere que sea el principal y dejó la decisión a criterio del Gerente General (chat 22/12). Decisión: sí, por etapas, sin arriesgar los 2 Shorts diarios.",
-  "que_hacer": [
-    "Adelantar la fase 1 de research/r019: es la tarea principal de cada ciclo una vez cubiertos los Shorts del día.",
-    "Corregir en el piloto lo visto en la prueba de la Luna: el título tapa el borde de la Luna; brazos y piernas negros se pierden sobre fondos oscuros (contorno claro o color propio); hay un solo escenario (hacen falta al menos 2 distintos en el piloto).",
-    "Hacer el piloto con el storyboard de un Short real y compararlo con Remotion según los criterios de r019. Si pasa, sale con el motor 2D.",
-    "Fase 2 en dos pasos: primero 1 de los 2 Shorts diarios con motor2d y el otro con Remotion hasta juntar 5 piezas de cada uno; después, si se cumple el criterio, todos los Shorts nuevos.",
-    "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático."
-  ],
-  "evidencia": "Prueba fase 0 revisada el 22/12 (release motor2d-prueba: MP4 de 13,1 s y 6 fotogramas): personaje e identidad propios, escenas llenas y cambios visuales claros. Todavía no hay datos de audiencia: que mejore la retención es una hipótesis.",
-  "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
-  "linea_base": "48,5 % visto medio simple (25 Shorts, Windsor, informe del 21/12/2026)",
-  "criterio": "Pasa a todos los Shorts si el % visto no cae más de 10 % respecto de Remotion. Si cae más, se vuelve a Remotion y se corrige antes de insistir.",
-  "avance": [
-    {
-      "fecha": "2026-12-22",
-      "que": "Fase 1 cumplida. Motor con 10 tipos de escena, 113 dibujos propios, 4 escenarios nuevos por capas y contorno claro en el personaje (corrige lo visto en la Luna: el título va arriba, los miembros se ven sobre fondo oscuro, 6 escenarios). Piloto S051 (sudor): GATE PASS, audio aceptado, 204 s de filmación en Actions, mirado cuadro a cuadro y comparado con Remotion (research/motor2d/S051_piloto_motor2d_arriba_remotion_abajo.jpg). Sale con motor2d en IG y TikTok el 24/12. produce.py: 2 intentos y respaldo automático a Remotion; meta.motor guarda el motor real.",
-      "falta": "Fase 2, paso 1: alternar motores hasta 5 y 5 (van S051 motor2d y S050 remotion). La métrica es de YouTube y el plan de C002 no los sube antes del 29/12: si el Gerente General quiere el dato antes, adelantar S051 y S050 en youtube_segunda_via. Faltan los tipos barras, linea, lista, iconos, linea_tiempo, dialogo, cita y mapa, y arte de Blender para más temas."
-    },
-    {
-      "fecha": "2026-12-22",
-      "que": "Ajuste pedido por Felipe (correo 14:01 ART): personaje a color, fondo limpio, 1 dibujito por escena y dibujos animados (diafragma, corazón). Mirado en fotogramas. S051 v4 pedido P041.",
-      "falta": "Más dibujos animados según lo que pidan los guiones."
-    },
-    {
-      "fecha": "2026-12-22",
-      "que": "Control del Gerente General: P041 listo con GATE PASS y audio aceptado, y S051 v4 puesto en Buffer (IG y TikTok 24/12), según registro de Producción y sha comprobado. Decisión: adelantar en YouTube S050 (Remotion, 26/12) y S051 (motor2d, 27/12) para empezar a medir.",
-      "falta": "Fase 2, paso 1: el Short del 25/12 19:30 (IG y TikTok) se hace con motor2d y el siguiente con Remotion, hasta 5 y 5. Sin conclusiones antes."
-    },
-    {
-      "fecha": "2026-12-23",
-      "que": "Fase 2, paso 1: S052 (canción pegajosa) escrito para motor2d y S053 (mosquitos) para Remotion, pedido P042. El motor suma los tipos lista y barras (probados en fotogramas), 2 dibujos animados (disco rayado y globo de chicle) y 4 dibujos nuevos. S052 v2 (P043) y S053 (P042): GATE PASS, revisados en cuadros y programados en IG y TikTok (25/12 19:30 y 26/12 12:30).",
-      "falta": "Sumados en YouTube al final de la segunda vía (02 y 03/01): si el Gerente General quiere medir antes, adelantarlos. Llegar a 5 y 5 (con P042: 2 motor2d, 2 Remotion). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
-    },
-    {
-      "fecha": "2026-12-23",
-      "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S052 motor2d y S053 Remotion programados en IG y TikTok, meta.motor correcto). S052 y S053 adelantados en YouTube al 29 y 30/12 (data/calendar.json, youtube_segunda_via). Todavía no hay ninguna pieza de motor2d publicada: sin conclusiones.",
-      "falta": "Seguir la alternancia: 26/12 19:30 motor2d, 27/12 12:30 Remotion, 27/12 19:30 motor2d. Cada par nuevo entra a la segunda vía de YouTube justo después de S053, antes de S047."
-    },
-    {
-      "fecha": "2026-12-24",
-      "que": "S054 (vacaciones, cat. C) hecho con motor2d: GATE PASS, audio aceptado, 20 cuadros revisados y programado en IG (26/12 19:30) y TikTok (21:00). Dos dibujos animados nuevos: reloj_volando y calendario_volando. En YouTube entra el 31/12, después de S053.",
-      "falta": "Van 3 motor2d (S051, S052, S054) y 2 Remotion (S050, S053). 27/12: 12:30 Remotion y 19:30 motor2d. Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
-    },
-    {
-      "fecha": "2026-12-24",
-      "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S054 motor2d programado, meta.motor correcto). S051, la primera pieza con motor 2D, salió en Instagram (19:32) y TikTok (21:03). Van 3 motor2d y 2 Remotion producidas; en YouTube, ninguna de las 5 salió todavía: sin conclusiones.",
-      "falta": "27/12: 12:30 Remotion y 19:30 motor2d. Aviso para medir: desde el 25/12 cambia el recorte de voz (tts.py, cola 0,24 s) en toda pieza nueva. Mantener la alternancia para que afecte por igual a los dos motores, y anotar en meta cuáles usan el recorte nuevo."
-    },
-    {
-      "fecha": "2026-12-25",
-      "que": "S056 (caras en objetos, cat. A) para motor2d y S055 (che, cat. H) para Remotion, pedido P047. Tres dibujos animados nuevos: enchufe, nube_cara y tostada.",
-      "falta": "Con P047 van 4 motor2d (S051, S052, S054, S056) y 3 Remotion (S050, S053, S055). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
-    },
-    {
-      "fecha": "2026-12-25",
-      "que": "S055 (Remotion, P051) y S056 (motor2d, P050) con GATE PASS, programados en IG y TikTok para el 27/12.",
-      "falta": "4 motor2d y 3 Remotion producidos. 28/12: 12:30 Remotion y 19:30 motor2d."
-    },
-    {
-      "fecha": "2026-12-25",
-      "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S056 motor2d y S055 Remotion programados para el 27/12, meta.motor correcto). Van 4 motor2d y 3 Remotion producidas; en YouTube todavía no salió ninguna: sin conclusiones.",
-      "falta": "Seguir la alternancia: 28/12 12:30 Remotion y 19:30 motor2d. Las piezas de estilo Roblox (C005) NO cuentan para esta comparación. S050 y S051 tienen la voz acelerada anterior (tempo 1,12) y desde S052 la voz va a su ritmo: anotarlo al medir."
-    },
-    {
-      "fecha": "2026-12-26",
-      "que": "S057 (último bocado, cat. C) para Remotion, pedido P052, y S058 (arena, cat. D) para motor2d, pedido P053. Motor 2D: escenarios playa y desierto y 3 dibujos animados. S058 es la primera pieza con los brazos corregidos (orden de Felipe del 26/12).",
-      "falta": "Con estas van 5 motor2d (S051, S052, S054, S056, S058) y 4 Remotion (S050, S053, S055, S057). 29/12: 12:30 Remotion y 19:30 motor2d."
-    },
-    {
-      "fecha": "2026-12-26",
-      "que": "S057 (Remotion, P056) y S058 (motor2d, P053) con GATE PASS, programados en IG y TikTok para el 28/12.",
-      "falta": "5 motor2d y 4 Remotion producidos. En YouTube entran el 03 y 04/01."
-    },
-    {
-      "fecha": "2026-12-26",
-      "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S057 Remotion y S058 motor2d programados el 28/12). En YouTube solo salió S050 (Remotion), hoy 12:30: sin conclusiones. Decisión: el 29/12 se completan 5 y 5; desde el 30/12, 3 de cada 4 Shorts diarios van con motor2d y 1 con Remotion como control, porque Felipe pidió más piezas del otro estilo nuevo (C006). No es el cierre de la orden.",
-      "falta": "29/12: 12:30 Remotion y 19:30 motor2d. Desde el 30/12, proporción 3 a 1. Medir en YouTube recién con 5 por grupo; mientras tanto, anotar Instagram y TikTok."
-    },
-    {
-      "fecha": "2026-12-27",
-      "que": "S060 (cenar tarde, cat. H, Remotion, P057) y S061 (uñas, cat. A, motor 2D, P058) con GATE PASS, programados en IG y TikTok para el 29/12. Motor 2D: dibujos animados unia_marca y dedo_teclea.",
-      "falta": "Van 6 motor2d (S051, S052, S054, S056, S058, S061) y 5 Remotion (S050, S053, S055, S057, S060). Desde el 30/12, 3 de cada 4 con motor 2D. En YouTube entran el 05 y 06/01."
-    },
-    {
-      "fecha": "2026-12-27",
-      "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S060 Remotion y S061 motor2d programados para el 29/12). Producidas: 6 con motor2d y 5 con Remotion. En YouTube salieron solo dos: S050 (Remotion) 32 vistas y S051 (motor2d) 1.142 (contador público, 27/12 ~20:45). No se compara: es 1 contra 1 y S050 tiene un problema aparte (ver C002).",
-      "falta": "Desde el 30/12, 3 de cada 4 con motor2d. En YouTube, S052 (motor2d) sale el 29/12 y S053 (Remotion) el 30/12."
-    }
-  ],
-  "resultado": null
+ "id": "C001",
+ "fecha": "2026-12-22",
+ "estado": "en_curso",
+ "prioridad": 1,
+ "titulo": "El motor 2D pasa a ser el motor principal, en cuanto apruebe el Short piloto",
+ "decision": "Felipe quiere que sea el principal y dejó la decisión a criterio del Gerente General (chat 22/12). Decisión: sí, por etapas, sin arriesgar los 2 Shorts diarios.",
+ "que_hacer": [
+  "Adelantar la fase 1 de research/r019: es la tarea principal de cada ciclo una vez cubiertos los Shorts del día.",
+  "Corregir en el piloto lo visto en la prueba de la Luna: el título tapa el borde de la Luna; brazos y piernas negros se pierden sobre fondos oscuros (contorno claro o color propio); hay un solo escenario (hacen falta al menos 2 distintos en el piloto).",
+  "Hacer el piloto con el storyboard de un Short real y compararlo con Remotion según los criterios de r019. Si pasa, sale con el motor 2D.",
+  "Fase 2 en dos pasos: primero 1 de los 2 Shorts diarios con motor2d y el otro con Remotion hasta juntar 5 piezas de cada uno; después, si se cumple el criterio, todos los Shorts nuevos.",
+  "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático."
+ ],
+ "evidencia": "Prueba fase 0 revisada el 22/12 (release motor2d-prueba: MP4 de 13,1 s y 6 fotogramas): personaje e identidad propios, escenas llenas y cambios visuales claros. Todavía no hay datos de audiencia: que mejore la retención es una hipótesis.",
+ "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
+ "linea_base": "48,5 % visto medio simple (25 Shorts, Windsor, informe del 21/12/2026)",
+ "criterio": "Pasa a todos los Shorts si el % visto no cae más de 10 % respecto de Remotion. Si cae más, se vuelve a Remotion y se corrige antes de insistir.",
+ "avance": [
+  {
+   "fecha": "2026-12-22",
+   "que": "Fase 1 cumplida. Motor con 10 tipos de escena, 113 dibujos propios, 4 escenarios nuevos por capas y contorno claro en el personaje (corrige lo visto en la Luna: el título va arriba, los miembros se ven sobre fondo oscuro, 6 escenarios). Piloto S051 (sudor): GATE PASS, audio aceptado, 204 s de filmación en Actions, mirado cuadro a cuadro y comparado con Remotion (research/motor2d/S051_piloto_motor2d_arriba_remotion_abajo.jpg). Sale con motor2d en IG y TikTok el 24/12. produce.py: 2 intentos y respaldo automático a Remotion; meta.motor guarda el motor real.",
+   "falta": "Fase 2, paso 1: alternar motores hasta 5 y 5 (van S051 motor2d y S050 remotion). La métrica es de YouTube y el plan de C002 no los sube antes del 29/12: si el Gerente General quiere el dato antes, adelantar S051 y S050 en youtube_segunda_via. Faltan los tipos barras, linea, lista, iconos, linea_tiempo, dialogo, cita y mapa, y arte de Blender para más temas."
+  },
+  {
+   "fecha": "2026-12-22",
+   "que": "Ajuste pedido por Felipe (correo 14:01 ART): personaje a color, fondo limpio, 1 dibujito por escena y dibujos animados (diafragma, corazón). Mirado en fotogramas. S051 v4 pedido P041.",
+   "falta": "Más dibujos animados según lo que pidan los guiones."
+  },
+  {
+   "fecha": "2026-12-22",
+   "que": "Control del Gerente General: P041 listo con GATE PASS y audio aceptado, y S051 v4 puesto en Buffer (IG y TikTok 24/12), según registro de Producción y sha comprobado. Decisión: adelantar en YouTube S050 (Remotion, 26/12) y S051 (motor2d, 27/12) para empezar a medir.",
+   "falta": "Fase 2, paso 1: el Short del 25/12 19:30 (IG y TikTok) se hace con motor2d y el siguiente con Remotion, hasta 5 y 5. Sin conclusiones antes."
+  },
+  {
+   "fecha": "2026-12-23",
+   "que": "Fase 2, paso 1: S052 (canción pegajosa) escrito para motor2d y S053 (mosquitos) para Remotion, pedido P042. El motor suma los tipos lista y barras (probados en fotogramas), 2 dibujos animados (disco rayado y globo de chicle) y 4 dibujos nuevos. S052 v2 (P043) y S053 (P042): GATE PASS, revisados en cuadros y programados en IG y TikTok (25/12 19:30 y 26/12 12:30).",
+   "falta": "Sumados en YouTube al final de la segunda vía (02 y 03/01): si el Gerente General quiere medir antes, adelantarlos. Llegar a 5 y 5 (con P042: 2 motor2d, 2 Remotion). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+  },
+  {
+   "fecha": "2026-12-23",
+   "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S052 motor2d y S053 Remotion programados en IG y TikTok, meta.motor correcto). S052 y S053 adelantados en YouTube al 29 y 30/12 (data/calendar.json, youtube_segunda_via). Todavía no hay ninguna pieza de motor2d publicada: sin conclusiones.",
+   "falta": "Seguir la alternancia: 26/12 19:30 motor2d, 27/12 12:30 Remotion, 27/12 19:30 motor2d. Cada par nuevo entra a la segunda vía de YouTube justo después de S053, antes de S047."
+  },
+  {
+   "fecha": "2026-12-24",
+   "que": "S054 (vacaciones, cat. C) hecho con motor2d: GATE PASS, audio aceptado, 20 cuadros revisados y programado en IG (26/12 19:30) y TikTok (21:00). Dos dibujos animados nuevos: reloj_volando y calendario_volando. En YouTube entra el 31/12, después de S053.",
+   "falta": "Van 3 motor2d (S051, S052, S054) y 2 Remotion (S050, S053). 27/12: 12:30 Remotion y 19:30 motor2d. Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+  },
+  {
+   "fecha": "2026-12-24",
+   "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S054 motor2d programado, meta.motor correcto). S051, la primera pieza con motor 2D, salió en Instagram (19:32) y TikTok (21:03). Van 3 motor2d y 2 Remotion producidas; en YouTube, ninguna de las 5 salió todavía: sin conclusiones.",
+   "falta": "27/12: 12:30 Remotion y 19:30 motor2d. Aviso para medir: desde el 25/12 cambia el recorte de voz (tts.py, cola 0,24 s) en toda pieza nueva. Mantener la alternancia para que afecte por igual a los dos motores, y anotar en meta cuáles usan el recorte nuevo."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "S056 (caras en objetos, cat. A) para motor2d y S055 (che, cat. H) para Remotion, pedido P047. Tres dibujos animados nuevos: enchufe, nube_cara y tostada.",
+   "falta": "Con P047 van 4 motor2d (S051, S052, S054, S056) y 3 Remotion (S050, S053, S055). Faltan los tipos linea, iconos, linea_tiempo, dialogo, cita y mapa."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "S055 (Remotion, P051) y S056 (motor2d, P050) con GATE PASS, programados en IG y TikTok para el 27/12.",
+   "falta": "4 motor2d y 3 Remotion producidos. 28/12: 12:30 Remotion y 19:30 motor2d."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Control del Gerente General 20:41: orden tomada a la mañana y avance comprobado (S056 motor2d y S055 Remotion programados para el 27/12, meta.motor correcto). Van 4 motor2d y 3 Remotion producidas; en YouTube todavía no salió ninguna: sin conclusiones.",
+   "falta": "Seguir la alternancia: 28/12 12:30 Remotion y 19:30 motor2d. Las piezas de estilo Roblox (C005) NO cuentan para esta comparación. S050 y S051 tienen la voz acelerada anterior (tempo 1,12) y desde S052 la voz va a su ritmo: anotarlo al medir."
+  },
+  {
+   "fecha": "2026-12-26",
+   "que": "S057 (último bocado, cat. C) para Remotion, pedido P052, y S058 (arena, cat. D) para motor2d, pedido P053. Motor 2D: escenarios playa y desierto y 3 dibujos animados. S058 es la primera pieza con los brazos corregidos (orden de Felipe del 26/12).",
+   "falta": "Con estas van 5 motor2d (S051, S052, S054, S056, S058) y 4 Remotion (S050, S053, S055, S057). 29/12: 12:30 Remotion y 19:30 motor2d."
+  },
+  {
+   "fecha": "2026-12-26",
+   "que": "S057 (Remotion, P056) y S058 (motor2d, P053) con GATE PASS, programados en IG y TikTok para el 28/12.",
+   "falta": "5 motor2d y 4 Remotion producidos. En YouTube entran el 03 y 04/01."
+  },
+  {
+   "fecha": "2026-12-26",
+   "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S057 Remotion y S058 motor2d programados el 28/12). En YouTube solo salió S050 (Remotion), hoy 12:30: sin conclusiones. Decisión: el 29/12 se completan 5 y 5; desde el 30/12, 3 de cada 4 Shorts diarios van con motor2d y 1 con Remotion como control, porque Felipe pidió más piezas del otro estilo nuevo (C006). No es el cierre de la orden.",
+   "falta": "29/12: 12:30 Remotion y 19:30 motor2d. Desde el 30/12, proporción 3 a 1. Medir en YouTube recién con 5 por grupo; mientras tanto, anotar Instagram y TikTok."
+  },
+  {
+   "fecha": "2026-12-27",
+   "que": "S060 (cenar tarde, cat. H, Remotion, P057) y S061 (uñas, cat. A, motor 2D, P058) con GATE PASS, programados en IG y TikTok para el 29/12. Motor 2D: dibujos animados unia_marca y dedo_teclea.",
+   "falta": "Van 6 motor2d (S051, S052, S054, S056, S058, S061) y 5 Remotion (S050, S053, S055, S057, S060). Desde el 30/12, 3 de cada 4 con motor 2D. En YouTube entran el 05 y 06/01."
+  },
+  {
+   "fecha": "2026-12-27",
+   "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S060 Remotion y S061 motor2d programados para el 29/12). Producidas: 6 con motor2d y 5 con Remotion. En YouTube salieron solo dos: S050 (Remotion) 32 vistas y S051 (motor2d) 1.142 (contador público, 27/12 ~20:45). No se compara: es 1 contra 1 y S050 tiene un problema aparte (ver C002).",
+   "falta": "Desde el 30/12, 3 de cada 4 con motor2d. En YouTube, S052 (motor2d) sale el 29/12 y S053 (Remotion) el 30/12."
+  },
+  {
+   "fecha": "2026-12-28",
+   "que": "S063 (uvas, cat. E) y S064 (ventilador, cat. D), las dos con motor 2D (P061), GATE PASS, programadas en IG y TikTok para el 30/12. 10 dibujos animados nuevos.",
+   "falta": "Van 8 con motor 2D y 5 con Remotion. En YouTube entran el 07 y 08/01; S052 sale mañana y S053 el 30/12."
+  }
+ ],
+ "resultado": null
 }

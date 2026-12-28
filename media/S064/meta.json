@@ -120,5 +120,14 @@
   "tipo": "util",
   "motivo": "sirve esta noche y cuida a los abuelos",
   "a_quien": "el que deja el ventilador prendido todo el día"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: arte de ElevenLabs con ventilador malvado y 'Tira calor'; a 168 px se lee mejor que la portada de siempre.",
+  "voz": "11 tomas de Marcos; Whisper oyó 'en fría' en s07. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: ventilador, termómetro quieto, piel con sudor, silla vacía, ventilador caliente.",
+  "recursos": "Sí: 5 dibujos animados nuevos.",
+  "ritmo": "11 escenas en 38 s.",
+  "profesional": "22 cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: sirve esta noche y cuida a los mayores."
  }
 }

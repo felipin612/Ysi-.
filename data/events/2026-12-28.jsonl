@@ -1,2 +1,4 @@
 {"t": "2026-12-28T08:12:32-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P060: tiempo agotado en Actions", "solucion": "Se reintenta solo reutilizando la voz"}
 {"t": "2026-12-28T08:29:23-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P061 listo: S063, S064", "solucion": ""}
+{"t": "2026-12-28T08:30:42-03:00", "nivel": "info", "origen": "produccion", "mensaje": "30/12 cubierto (S063 y S064, motor 2D); S046 subido a YouTube para las 12:30; YouTube por Buffer programado del 31/12 al 03/01; snapshot del 27/12 completado", "solucion": ""}
+{"t": "2026-12-28T08:30:42-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "P060 cancelado por el director para corregir la portada de S063; en el camino se subió un pedido con marcas de conflicto", "solucion": "P061 lo reemplazó y salió bien; lección en la memoria"}
