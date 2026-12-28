@@ -1,8 +1,12 @@
 {
  "id": "P060",
+ "creado": "2026-12-28T08:03:39-03:00",
+ "creado_por": "director",
  "piezas": [
-  "S063"
+  "S063",
+  "S064"
  ],
+<<<<<<< Updated upstream
  "estado": "reintentar",
  "intentos": 1,
  "creado": "2026-12-28T08:03:39-03:00",
@@ -10,4 +14,9 @@
  "nota": "S063 (IG 12:30 y TikTok 13:00 del 30/12, MOTOR 2D, voz Marcos). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros mirados antes de subir.",
  "inicio": "2026-12-28T08:06:43-03:00",
  "error": "Tiempo agotado en Actions (5 h); la voz hecha quedó en el release voz-<ID>"
+=======
+ "estado": "pendiente",
+ "intentos": 0,
+ "nota": "S063 (uvas, 30/12 12:30/13:00) y S064 (ventilador, 30/12 19:30/21:00). MOTOR 2D, voz Marcos. GUION OK, MINIATURA OK, 22 tomas del conector, cuadros y portadas mirados antes de subir. La primera corrida se canceló para corregir la portada de S063 (no es un intento fallido)."
+>>>>>>> Stashed changes
 }

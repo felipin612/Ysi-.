@@ -231,7 +231,7 @@ export const Miniatura = ({s, t}) => {
           <div style={{width: '100%', height: fw * 0.9, background: `radial-gradient(circle, ${p.halo} 0%, ${p.bg2} 45%, ${p.bg} 100%)`, display: 'flex',
             alignItems: 'center', justifyContent: 'center', filter: 'sepia(0.35) contrast(1.1)'}}><Prota nombre={prota} size={fw * 0.78} ink={ink} /></div>
         </div>)}
-      {s.sello && capa(V ? {right: W * 0.05, top: H * 0.38} : {[izq ? 'right' : 'left']: W * (0.05 + 0) + fw * 0.7, top: H * 0.66},
+      {s.sello && capa(V ? {right: W * 0.05, top: H * 0.38} : {[izq ? 'right' : 'left']: W * (0.05 + 0) + fw * 0.04, top: H * 0.72},
         <div style={{border: `10px solid #C0392B`, color: '#C0392B', borderRadius: 18, fontFamily: FONT, fontWeight: 900, fontSize: base * 0.075,
           padding: `${base * 0.005}px ${base * 0.025}px`, transform: 'rotate(-14deg)', opacity: 0.9, textTransform: 'uppercase', background: 'rgba(251,247,238,0.6)'}}>{s.sello}</div>)}
     </>;

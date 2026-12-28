@@ -22,6 +22,7 @@
   "idea": "El ventilador no enfría: tira calor",
   "texto": "Tira *calor*",
   "composicion": "heroe",
+  "imagen": "portadas/S064",
   "protagonista": "ventilador",
   "pose": "susto",
   "expresion": "cansado",

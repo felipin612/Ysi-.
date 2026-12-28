@@ -4,7 +4,7 @@
  "categoria": "E",
  "largo_relacionado": null,
  "motor": "motor2d",
- "titulo": "¿Por qué comemos 12 uvas en Año Nuevo? Quizás empezó como una burla",
+ "titulo": "¿Por qué comemos 12 uvas en Año Nuevo? La pista está en Madrid, 1882",
  "descripcion": "Una versión muy difundida cuenta que las doce uvas nacieron como una protesta en broma. En 1882, el alcalde de Madrid José Abascal cobraba un duro a quienes salieran a festejar la noche de Reyes. Las familias ricas despedían el año con champán y uvas, a la moda francesa, y vecinos de Madrid se juntaron en la Puerta del Sol a imitarlas, una uva por campanada. Ojo: de cómo fue esa primera noche no hay una prueba firme, y las fuentes no coinciden en cuándo aparece por primera vez en la prensa (1882, 1892 o 1894). Lo que sí quedó escrito: el 1 de enero de 1896, La Correspondencia de España contó que los ministros recibieron el año comiendo uvas. Y en 1909, tras una gran cosecha, los productores las vendieron como \"uvas de la suerte\" y la costumbre creció.\n\nFuentes:\n- The Diplomat in Spain (31/12/2024), Historia de las doce uvas. https://thediplomatinspain.com/2024/12/31/historia-de-las-doce-uvas-entre-el-esnobismo-aristocratico-y-la-satira-popular\n- National Geographic Latinoamérica (27/12/2024). https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja\n- Que.es (03/12/2026), dos versiones y una es una burla. https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/\n- Público (30/12/2022). https://www.publico.es/culturas/recetas/sorprendente-origen-tradicion-comer-uvas-nochevieja.html\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #añonuevo #12uvas #historia #datoscuriosos",
  "etiquetas": [
   "12 uvas",
@@ -20,10 +20,10 @@
  "leyenda": "Las doce uvas quizás empezaron como una cargada a los ricos. ¿Qué deseo va con tu primera uva? Escribilo antes de las doce. #añonuevo #12uvas #datoscuriosos",
  "miniatura": {
   "idea": "Las uvas de Año Nuevo pudieron nacer como una burla",
-  "texto": "Era una *burla*",
+  "texto": "¿Una *burla*?",
   "etiqueta": "1882",
   "composicion": "archivo",
-  "sello": "BURLA",
+  "sello": "MADRID",
   "protagonista": "uvas",
   "pose": "sorpresa",
   "expresion": "sorpresa",
@@ -32,7 +32,7 @@
   "referencias": [
    "Que.es (03/12/2026): titula con 'una es una burla' → se toma la palabra que sorprende, no el diseño",
    "Directo al Paladar y National Geographic: foto de racimo con reloj → se evita el reloj y queda un solo racimo enorme",
-   "vidIQ, estudio de miniaturas (julio 2026): texto corto y contraste alto → 3 palabras"
+   "vidIQ, estudio de miniaturas (julio 2026): texto corto y contraste alto → 2 palabras"
   ]
  },
  "gancho": {
