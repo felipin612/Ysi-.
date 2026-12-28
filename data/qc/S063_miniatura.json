@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S063",
+  "fecha": "2026-12-28T08:23:43-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S063_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S063_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.234,
+   "bordes": 0.133,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "archivo",
+   "paleta": "historia",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Las uvas de Año Nuevo pudieron nacer como una burla'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¿Una *burla*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta '1882' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "archivo (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'uvas'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('archivo', 'historia', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'archivo' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.234 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.133 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

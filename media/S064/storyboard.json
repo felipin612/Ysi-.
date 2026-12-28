@@ -30,7 +30,69 @@
    },
    "escenario": "interior",
    "fuente": "TechRadar, 2024",
-   "narracion": "Tu ventilador no *enfría* el aire: lo calienta."
+   "narracion": "Tu ventilador no *enfría* el aire: lo calienta.",
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Tu",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "ventilador",
+     "t0": 0.14,
+     "t1": 0.6
+    },
+    {
+     "w": "no",
+     "t0": 0.6,
+     "t1": 0.8
+    },
+    {
+     "w": "enfría",
+     "t0": 0.8,
+     "t1": 1.2
+    },
+    {
+     "w": "el",
+     "t0": 1.2,
+     "t1": 1.32
+    },
+    {
+     "w": "aire:",
+     "t0": 1.32,
+     "t1": 1.52
+    },
+    {
+     "w": "lo",
+     "t0": 1.72,
+     "t1": 1.78
+    },
+    {
+     "w": "calienta.",
+     "t0": 1.78,
+     "t1": 2.2
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "tu ventilador no enfria el aire lo calienta"
+   },
+   "audio": "media/S064/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 56,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -41,7 +103,85 @@
    "stickers": [],
    "escenario": "interior",
    "fuente": "TechRadar, 2024",
-   "narracion": "Es el *motor*, que larga un poquito de calor a la pieza."
+   "narracion": "Es el *motor*, que larga un poquito de calor a la pieza.",
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "el",
+     "t0": 0.18,
+     "t1": 0.3
+    },
+    {
+     "w": "motor,",
+     "t0": 0.3,
+     "t1": 0.58
+    },
+    {
+     "w": "que",
+     "t0": 0.58,
+     "t1": 1.02
+    },
+    {
+     "w": "larga",
+     "t0": 1.02,
+     "t1": 1.28
+    },
+    {
+     "w": "un",
+     "t0": 1.28,
+     "t1": 1.4
+    },
+    {
+     "w": "poquito",
+     "t0": 1.4,
+     "t1": 1.68
+    },
+    {
+     "w": "de",
+     "t0": 1.68,
+     "t1": 1.9
+    },
+    {
+     "w": "calor",
+     "t0": 1.9,
+     "t1": 2.06
+    },
+    {
+     "w": "a",
+     "t0": 2.06,
+     "t1": 2.18
+    },
+    {
+     "w": "la",
+     "t0": 2.18,
+     "t1": 2.24
+    },
+    {
+     "w": "pieza.",
+     "t0": 2.24,
+     "t1": 2.56
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es el motor que larga un poquito de calor a la pieza"
+   },
+   "audio": "media/S064/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.12,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -58,7 +198,75 @@
    },
    "escenario": "laboratorio",
    "fuente": "TechRadar, 2024",
-   "narracion": "El termómetro no *baja*. ¿Y entonces por qué te alivia?"
+   "narracion": "El termómetro no *baja*. ¿Y entonces por qué te alivia?",
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "termómetro",
+     "t0": 0.18,
+     "t1": 0.68
+    },
+    {
+     "w": "no",
+     "t0": 0.68,
+     "t1": 0.84
+    },
+    {
+     "w": "baja.",
+     "t0": 0.84,
+     "t1": 1.1
+    },
+    {
+     "w": "¿Y",
+     "t0": 1.1,
+     "t1": 1.38
+    },
+    {
+     "w": "entonces",
+     "t0": 1.38,
+     "t1": 1.6
+    },
+    {
+     "w": "por",
+     "t0": 1.6,
+     "t1": 1.88
+    },
+    {
+     "w": "qué",
+     "t0": 1.88,
+     "t1": 2.0
+    },
+    {
+     "w": "te",
+     "t0": 2.0,
+     "t1": 2.12
+    },
+    {
+     "w": "alivia?",
+     "t0": 2.12,
+     "t1": 2.34
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el termometro no baja y entonces por que te alivia"
+   },
+   "audio": "media/S064/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 2.92,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -76,7 +284,103 @@
    },
    "escenario": "laboratorio",
    "fuente": "TechRadar, 2024",
-   "narracion": "Por tu *sudor*. El viento lo seca rápido y se lleva tu calor."
+   "narracion": "Por tu *sudor*. El viento lo seca rápido y se lleva tu calor.",
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "tu",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "sudor.",
+     "t0": 0.34,
+     "t1": 0.72
+    },
+    {
+     "w": "El",
+     "t0": 1.04,
+     "t1": 1.28
+    },
+    {
+     "w": "viento",
+     "t0": 1.28,
+     "t1": 1.54
+    },
+    {
+     "w": "lo",
+     "t0": 1.54,
+     "t1": 1.68
+    },
+    {
+     "w": "seca",
+     "t0": 1.68,
+     "t1": 1.94
+    },
+    {
+     "w": "rápido",
+     "t0": 1.94,
+     "t1": 2.22
+    },
+    {
+     "w": "y",
+     "t0": 2.22,
+     "t1": 2.4
+    },
+    {
+     "w": "se",
+     "t0": 2.4,
+     "t1": 2.52
+    },
+    {
+     "w": "lleva",
+     "t0": 2.52,
+     "t1": 2.7
+    },
+    {
+     "w": "tu",
+     "t0": 2.7,
+     "t1": 2.82
+    },
+    {
+     "w": "calor.",
+     "t0": 2.82,
+     "t1": 2.98
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por tu sudor el viento lo seca rapido y se lleva tu calor"
+   },
+   "audio": "media/S064/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.57,
+   "stickers": [
+    {
+     "n": "termometro",
+     "en": "calor",
+     "a": 83
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 88,
+     "tipo": "golpe",
+     "w": "calor"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -86,7 +390,85 @@
    ],
    "stickers": [],
    "escenario": "campo",
-   "narracion": "Igual que salir de la *pileta* con brisa: ¡tiritás en pleno enero!"
+   "narracion": "Igual que salir de la *pileta* con brisa: ¡tiritás en pleno enero!",
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Igual",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "que",
+     "t0": 0.28,
+     "t1": 0.38
+    },
+    {
+     "w": "salir",
+     "t0": 0.38,
+     "t1": 0.58
+    },
+    {
+     "w": "de",
+     "t0": 0.58,
+     "t1": 0.76
+    },
+    {
+     "w": "la",
+     "t0": 0.76,
+     "t1": 0.88
+    },
+    {
+     "w": "pileta",
+     "t0": 0.88,
+     "t1": 1.26
+    },
+    {
+     "w": "con",
+     "t0": 1.26,
+     "t1": 1.42
+    },
+    {
+     "w": "brisa:",
+     "t0": 1.42,
+     "t1": 1.86
+    },
+    {
+     "w": "¡tiritás",
+     "t0": 2.26,
+     "t1": 2.74
+    },
+    {
+     "w": "en",
+     "t0": 2.74,
+     "t1": 2.88
+    },
+    {
+     "w": "pleno",
+     "t0": 2.88,
+     "t1": 3.14
+    },
+    {
+     "w": "enero!",
+     "t0": 3.14,
+     "t1": 3.36
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "igual que salir de la pileta con brisa tiritas en pleno enero"
+   },
+   "audio": "media/S064/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 3.94,
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -99,7 +481,85 @@
     "tam": 0.95
    },
    "escenario": "interior",
-   "narracion": "¿Lo dejás prendido y te vas? Estás refrescando a la *silla*."
+   "narracion": "¿Lo dejás prendido y te vas? Estás refrescando a la *silla*.",
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "dejás",
+     "t0": 0.16,
+     "t1": 0.44
+    },
+    {
+     "w": "prendido",
+     "t0": 0.44,
+     "t1": 0.9
+    },
+    {
+     "w": "y",
+     "t0": 0.9,
+     "t1": 0.98
+    },
+    {
+     "w": "te",
+     "t0": 0.98,
+     "t1": 1.06
+    },
+    {
+     "w": "vas?",
+     "t0": 1.06,
+     "t1": 1.26
+    },
+    {
+     "w": "Estás",
+     "t0": 1.66,
+     "t1": 1.92
+    },
+    {
+     "w": "refrescando",
+     "t0": 1.92,
+     "t1": 2.5
+    },
+    {
+     "w": "a",
+     "t0": 2.5,
+     "t1": 2.62
+    },
+    {
+     "w": "la",
+     "t0": 2.62,
+     "t1": 2.66
+    },
+    {
+     "w": "silla.",
+     "t0": 2.66,
+     "t1": 2.94
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lo dejas prendido y te vas estas refrescando a la silla"
+   },
+   "audio": "media/S064/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.5,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 83,
+     "tipo": "golpe",
+     "w": "silla"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -114,7 +574,70 @@
    "stickers": [],
    "escenario": "interior",
    "fuente": "Departamento de Energía de EE. UU.",
-   "narracion": "En serio: enfría *personas*, no habitaciones. Si salís, apagalo."
+   "narracion": "En serio: enfría *personas*, no habitaciones. Si salís, apagalo.",
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "serio:",
+     "t0": 0.18,
+     "t1": 0.42
+    },
+    {
+     "w": "enfría",
+     "t0": 0.42,
+     "t1": 0.84
+    },
+    {
+     "w": "personas,",
+     "t0": 0.84,
+     "t1": 1.16
+    },
+    {
+     "w": "no",
+     "t0": 1.38,
+     "t1": 1.46
+    },
+    {
+     "w": "habitaciones.",
+     "t0": 1.46,
+     "t1": 1.96
+    },
+    {
+     "w": "Si",
+     "t0": 2.16,
+     "t1": 2.32
+    },
+    {
+     "w": "salís,",
+     "t0": 2.32,
+     "t1": 2.64
+    },
+    {
+     "w": "apagalo.",
+     "t0": 2.82,
+     "t1": 3.16
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.842,
+    "tomas": 1,
+    "oido": "en serio en fria personas no habitaciones si salis apagalo"
+   },
+   "audio": "media/S064/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 3.72,
+   "acentos": [
+    {
+     "f": 68,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -124,7 +647,91 @@
    ],
    "stickers": [],
    "escenario": "ciudad",
-   "narracion": "Y lo más loco: con mucho calor, se da *vuelta* en tu contra."
+   "narracion": "Y lo más loco: con mucho calor, se da *vuelta* en tu contra.",
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "lo",
+     "t0": 0.12,
+     "t1": 0.22
+    },
+    {
+     "w": "más",
+     "t0": 0.22,
+     "t1": 0.38
+    },
+    {
+     "w": "loco:",
+     "t0": 0.38,
+     "t1": 0.66
+    },
+    {
+     "w": "con",
+     "t0": 0.76,
+     "t1": 0.88
+    },
+    {
+     "w": "mucho",
+     "t0": 0.88,
+     "t1": 1.12
+    },
+    {
+     "w": "calor,",
+     "t0": 1.12,
+     "t1": 1.4
+    },
+    {
+     "w": "se",
+     "t0": 1.4,
+     "t1": 1.58
+    },
+    {
+     "w": "da",
+     "t0": 1.58,
+     "t1": 1.68
+    },
+    {
+     "w": "vuelta",
+     "t0": 1.68,
+     "t1": 1.88
+    },
+    {
+     "w": "en",
+     "t0": 1.88,
+     "t1": 2.08
+    },
+    {
+     "w": "tu",
+     "t0": 2.08,
+     "t1": 2.16
+    },
+    {
+     "w": "contra.",
+     "t0": 2.16,
+     "t1": 2.42
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y lo mas loco con mucho calor se da vuelta en tu contra"
+   },
+   "audio": "media/S064/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 2.99,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "vuelta"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -141,7 +748,80 @@
    },
    "escenario": "ciudad",
    "fuente": "OMS, 2024",
-   "narracion": "Con más de *cuarenta* grados, ese aire te calienta a vos."
+   "narracion": "Con más de *cuarenta* grados, ese aire te calienta a vos.",
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "más",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "de",
+     "t0": 0.32,
+     "t1": 0.44
+    },
+    {
+     "w": "cuarenta",
+     "t0": 0.44,
+     "t1": 0.74
+    },
+    {
+     "w": "grados,",
+     "t0": 0.74,
+     "t1": 1.22
+    },
+    {
+     "w": "ese",
+     "t0": 1.34,
+     "t1": 1.54
+    },
+    {
+     "w": "aire",
+     "t0": 1.54,
+     "t1": 1.74
+    },
+    {
+     "w": "te",
+     "t0": 1.74,
+     "t1": 1.9
+    },
+    {
+     "w": "calienta",
+     "t0": 1.9,
+     "t1": 2.32
+    },
+    {
+     "w": "a",
+     "t0": 2.32,
+     "t1": 2.38
+    },
+    {
+     "w": "vos.",
+     "t0": 2.38,
+     "t1": 2.48
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con mas de cuarenta grados ese aire te calienta a vos"
+   },
+   "audio": "media/S064/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.04,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -156,7 +836,81 @@
    "stickers": [],
    "escenario": "interior",
    "fuente": "OMS, 2024",
-   "narracion": "Ahí, agua y un lugar *fresco*. Y llamá a tus abuelos."
+   "narracion": "Ahí, agua y un lugar *fresco*. Y llamá a tus abuelos.",
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Ahí,",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "agua",
+     "t0": 0.6,
+     "t1": 0.9
+    },
+    {
+     "w": "y",
+     "t0": 0.9,
+     "t1": 1.12
+    },
+    {
+     "w": "un",
+     "t0": 1.12,
+     "t1": 1.22
+    },
+    {
+     "w": "lugar",
+     "t0": 1.22,
+     "t1": 1.4
+    },
+    {
+     "w": "fresco.",
+     "t0": 1.4,
+     "t1": 1.88
+    },
+    {
+     "w": "Y",
+     "t0": 1.88,
+     "t1": 2.04
+    },
+    {
+     "w": "llamá",
+     "t0": 2.04,
+     "t1": 2.34
+    },
+    {
+     "w": "a",
+     "t0": 2.34,
+     "t1": 2.44
+    },
+    {
+     "w": "tus",
+     "t0": 2.44,
+     "t1": 2.52
+    },
+    {
+     "w": "abuelos.",
+     "t0": 2.52,
+     "t1": 2.9
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "ahi agua y un lugar fresco y llamada a tus abuelos"
+   },
+   "audio": "media/S064/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.46,
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "fresco"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -166,7 +920,102 @@
     "ventilador"
    ],
    "escenario": "interior",
-   "narracion": "Hacé la prueba: soplate un brazo seco y otro *mojado*. ¿Cuál se enfría más?"
+   "narracion": "Hacé la prueba: soplate un brazo seco y otro *mojado*. ¿Cuál se enfría más?",
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Hacé",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "la",
+     "t0": 0.24,
+     "t1": 0.36
+    },
+    {
+     "w": "prueba:",
+     "t0": 0.36,
+     "t1": 0.6
+    },
+    {
+     "w": "soplate",
+     "t0": 1.24,
+     "t1": 1.72
+    },
+    {
+     "w": "un",
+     "t0": 1.72,
+     "t1": 1.84
+    },
+    {
+     "w": "brazo",
+     "t0": 1.84,
+     "t1": 2.12
+    },
+    {
+     "w": "seco",
+     "t0": 2.12,
+     "t1": 2.6
+    },
+    {
+     "w": "y",
+     "t0": 2.6,
+     "t1": 2.74
+    },
+    {
+     "w": "otro",
+     "t0": 2.74,
+     "t1": 2.92
+    },
+    {
+     "w": "mojado.",
+     "t0": 2.92,
+     "t1": 3.4
+    },
+    {
+     "w": "¿Cuál",
+     "t0": 3.7,
+     "t1": 3.88
+    },
+    {
+     "w": "se",
+     "t0": 3.88,
+     "t1": 3.98
+    },
+    {
+     "w": "enfría",
+     "t0": 3.98,
+     "t1": 4.24
+    },
+    {
+     "w": "más?",
+     "t0": 4.24,
+     "t1": 4.4
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hace la prueba soplate un brazo seco y otro mojado cual se enfria mas"
+   },
+   "audio": "media/S064/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 4.97,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 91,
+     "tipo": "golpe",
+     "w": "mojado"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 38.23,
+ "musica": "musica/pad_ambar.wav"
 }

@@ -4,9 +4,37 @@
   "S063",
   "S064"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-28T08:15:21-03:00",
  "creado_por": "director",
- "nota": "S063 (uvas, 30/12 12:30 IG y 13:00 TikTok) y S064 (ventilador, 30/12 19:30 IG y 21:00 TikTok). MOTOR 2D, voz Marcos. GUION OK, MINIATURA OK, 22 tomas del conector, cuadros y portadas mirados antes de subir."
+ "nota": "S063 (uvas, 30/12 12:30 IG y 13:00 TikTok) y S064 (ventilador, 30/12 19:30 IG y 21:00 TikTok). MOTOR 2D, voz Marcos. GUION OK, MINIATURA OK, 22 tomas del conector, cuadros y portadas mirados antes de subir.",
+ "inicio": "2026-12-28T08:18:49-03:00",
+ "resultados": {
+  "S063": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S063.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S063_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S063/S063.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S063/S063_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S063/S063_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S063/S063_mini_movil.jpg",
+   "duracion": 37.36,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 334
+  },
+  "S064": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S064.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S064_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S064/S064.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S064/S064_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S064/S064_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S064/S064_mini_movil.jpg",
+   "duracion": 38.23,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 300
+  }
+ },
+ "fin": "2026-12-28T08:29:23-03:00"
 }

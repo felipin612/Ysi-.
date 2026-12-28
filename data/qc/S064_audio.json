@@ -1,0 +1,132 @@
+{
+ "pieza": "S064",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.477,
+  "BAK": 4.136,
+  "OVRL": 3.27,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.542,
+   "BAK": 4.15,
+   "OVRL": 3.334,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.9
+  },
+  "limite_30dB": {
+   "SIG": 3.541,
+   "BAK": 4.141,
+   "OVRL": 3.328,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.8
+  },
+  "doble_pasada": {
+   "SIG": 3.56,
+   "BAK": 4.17,
+   "OVRL": 3.36,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.3
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.559,
+   "BAK": 4.17,
+   "OVRL": 3.357,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.6
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.566,
+   "BAK": 4.179,
+   "OVRL": 3.367,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.9
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.566,
+   "BAK": 4.178,
+   "OVRL": 3.366,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.8
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.557,
+  "BAK": 4.181,
+  "OVRL": 3.36,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -3.2,
+  "despues": -11.1,
+  "reduccion_db": 7.9,
+  "cuadros": 108
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.12,
+   "300-1000Hz": 42.17,
+   "1000-3000Hz": 35.15,
+   "3000-6000Hz": 29.14,
+   "6000-10000Hz": 20.88,
+   "10000-16000Hz": 8.14
+  },
+  "despues": {
+   "80-300Hz": 38.68,
+   "300-1000Hz": 41.67,
+   "1000-3000Hz": 34.6,
+   "3000-6000Hz": 28.6,
+   "6000-10000Hz": 20.39,
+   "10000-16000Hz": 6.47
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.54,
+   "6000-10000Hz": -0.49,
+   "10000-16000Hz": -1.67
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.8,
+  "correlacion_con_espectro_de_voz": 0.983
+ },
+ "whisper": {
+  "palabras_antes": 124,
+  "palabras_despues": 124,
+  "diferencia": 0.0161,
+  "antes": "Tu ventilador no enfria el aire, lo calienta. Es el motor, que larga un poquito de calor a la pieza. El termómetro no baja y entonces por qué te alivia. Por tu sudor, el viento lo secas rápido y se lleva tu calor. Igual que salir de la pileta con brisa, tiritas en pleno enero, lo dejás prendido y te vas, estás refrescando a la silla. En serio, enfria personas, no habitaciones. Si salís, apagalo. Y",
+  "despues": "Tu ventilador no enfria el aire, lo calienta. Es el motor, que larga un poquito de calor a la pieza. El termómetro no baja y entonces por qué te alivia. Por tu sudor, el viento lo secas rápido y se lleva tu calor. Igual que salir de la pileta con brisa, tiritas en pleno enero, lo dejas prendido y te vas, estás refrescando a la silla. En serio, enfria personas, no habitaciones, si salís apagalo. Y "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.3,
+  "final_lufs": -15.0,
+  "final_tp": -1.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 38.4,
+  "duracion_despues": 38.336,
+  "cuadros_antes": 1149,
+  "cuadros_despues": 1149,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 172,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

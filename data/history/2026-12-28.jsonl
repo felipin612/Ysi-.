@@ -11,3 +11,23 @@
 {"t": "2026-12-28T08:16:59-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S063, S064 y fuentes de L010 abiertas", "100"]}
 {"t": "2026-12-28T08:16:59-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S063 neon/archivo y S064 ocaso, motor 2D; portada de S064 con arte propio", "100"]}
 {"t": "2026-12-28T08:16:59-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "10 dibujos animados nuevos (uvas, campanario, ventilador…)", "100"]}
+{"t": "2026-12-28T08:18:50-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S063", "10"]}
+{"t": "2026-12-28T08:18:54-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S063"]}
+{"t": "2026-12-28T08:18:56-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S063 (37s)", "40"]}
+{"t": "2026-12-28T08:21:56-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S063 (motor2d)"]}
+{"t": "2026-12-28T08:21:56-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S063", "50"]}
+{"t": "2026-12-28T08:22:32-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S063 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-28T08:23:36-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S063: aplicada"]}
+{"t": "2026-12-28T08:23:43-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S063 (primer cuadro del video)"]}
+{"t": "2026-12-28T08:23:43-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S063", "50"]}
+{"t": "2026-12-28T08:23:50-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S063: GATE PASS"]}
+{"t": "2026-12-28T08:24:24-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S064", "10"]}
+{"t": "2026-12-28T08:24:51-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S064"]}
+{"t": "2026-12-28T08:24:52-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S064 (38s)", "40"]}
+{"t": "2026-12-28T08:27:44-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S064 (motor2d)"]}
+{"t": "2026-12-28T08:27:44-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S064", "50"]}
+{"t": "2026-12-28T08:28:08-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S064 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-28T08:28:59-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S064: aplicada"]}
+{"t": "2026-12-28T08:29:05-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S064 (primer cuadro del video)"]}
+{"t": "2026-12-28T08:29:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S064", "50"]}
+{"t": "2026-12-28T08:29:12-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S064: GATE PASS"]}

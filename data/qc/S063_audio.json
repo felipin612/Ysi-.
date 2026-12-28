@@ -1,0 +1,132 @@
+{
+ "pieza": "S063",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.518,
+  "BAK": 4.14,
+  "OVRL": 3.313,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.578,
+   "BAK": 4.173,
+   "OVRL": 3.383,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.4
+  },
+  "limite_30dB": {
+   "SIG": 3.576,
+   "BAK": 4.173,
+   "OVRL": 3.38,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.3
+  },
+  "doble_pasada": {
+   "SIG": 3.591,
+   "BAK": 4.183,
+   "OVRL": 3.398,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.8
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.584,
+   "BAK": 4.181,
+   "OVRL": 3.391,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.591,
+   "BAK": 4.19,
+   "OVRL": 3.401,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.588,
+   "BAK": 4.19,
+   "OVRL": 3.397,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.4
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.586,
+  "BAK": 4.193,
+  "OVRL": 3.397,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -1.1,
+  "despues": -8.5,
+  "reduccion_db": 7.4,
+  "cuadros": 64
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.15,
+   "300-1000Hz": 41.94,
+   "1000-3000Hz": 34.58,
+   "3000-6000Hz": 30.35,
+   "6000-10000Hz": 21.03,
+   "10000-16000Hz": 10.54
+  },
+  "despues": {
+   "80-300Hz": 38.75,
+   "300-1000Hz": 41.47,
+   "1000-3000Hz": 34.02,
+   "3000-6000Hz": 29.83,
+   "6000-10000Hz": 20.51,
+   "10000-16000Hz": 9.57
+  },
+  "cambio_db": {
+   "80-300Hz": -0.4,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -0.52,
+   "10000-16000Hz": -0.97
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.9,
+  "correlacion_con_espectro_de_voz": 0.984
+ },
+ "whisper": {
+  "palabras_antes": 113,
+  "palabras_despues": 113,
+  "diferencia": 0.0,
+  "antes": "Las doce uvas de año nuevo quizás nacieron como una burla. Madrid, 1882. El alcalde cobra la fiesta. Un duro por salir la noche de reyes. Imagínate la bronca. Mientras los ricos brindaban con champán y uvas a la francesa. Y la gente que hizo se plantó en la plaza con su racimo. Una uva por campanada con cara de marques. Como cuando imitas a tu jefe en la cena de fin de año. Años después un diario ",
+  "despues": "Las doce uvas de año nuevo quizás nacieron como una burla. Madrid, 1882. El alcalde cobra la fiesta. Un duro por salir la noche de reyes. Imagínate la bronca. Mientras los ricos brindaban con champán y uvas a la francesa. Y la gente que hizo se plantó en la plaza con su racimo. Una uva por campanada con cara de marques. Como cuando imitas a tu jefe en la cena de fin de año. Años después un diario "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.7,
+  "final_lufs": -15.0,
+  "final_tp": -1.8
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 37.461,
+  "duracion_despues": 37.461,
+  "cuadros_antes": 1123,
+  "cuadros_despues": 1123,
+  "aac_kbps_antes": 111,
+  "aac_kbps_despues": 172,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
