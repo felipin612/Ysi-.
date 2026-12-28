@@ -4,7 +4,7 @@
  "post_id": "KfDNmOeP-S4",
  "programado": "2026-12-28T12:30:00-03:00",
  "url": "https://www.youtube.com/watch?v=KfDNmOeP-S4",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-28T08:00:26-03:00",
  "sha256": "5f1d5a4189ce8f33dff9e498bc2f6fcaaf773639560c2824b304afed7bda2113",
  "formato": "9:16",
@@ -27,8 +27,17 @@
   {
    "t": "2026-12-28T08:00:26-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-28T15:16:10-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-28T15:16:10-03:00",
+   "video_id": "KfDNmOeP-S4"
   }
  ],
  "miniatura": "ok",
- "etiquetas": "ok"
+ "etiquetas": "ok",
+ "video_id": "KfDNmOeP-S4"
 }

@@ -3,7 +3,7 @@
  "plataforma": "instagram",
  "post_id": "6b2baef0ea1d4f2684ab9106",
  "programado": "2026-12-26T12:30:00-03:00",
- "url": null,
+ "url": "https://www.instagram.com/reel/DharlVKKNTz/",
  "estado": "publicado",
  "registrado": "2026-12-23T08:22:32-03:00",
  "sha256": "b1a52a004073d8d8494d5f43f863999708359e3ab1e8c65fd72e79423ea2300e",
@@ -26,6 +26,10 @@
   {
    "t": "2026-12-26T15:15:11-03:00",
    "estado": "publicado"
+  },
+  {
+   "t": "2026-12-28T15:16:10-03:00",
+   "url": "https://www.instagram.com/reel/DharlVKKNTz/"
   }
  ],
  "version": "voz a su ritmo, sin atempo (25/12)"

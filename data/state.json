@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:30:42-03:00",
+ "actualizado": "2026-12-28T15:16:29-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)",
+   "tarea": "28/12 15:15: S046 publicado (Windsor, KfDNmOeP-S4); L009 programado 21:50; sin enlaces de largo pendientes",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T15:16:30-03:00",
+   "ultima_actividad": "2026-12-28T15:16:28-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)",
+   "tarea": "28/12 15:15: S056 y S057 publicados; S058 21:00 programado; 3 canales conectados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T15:16:31-03:00",
+   "ultima_actividad": "2026-12-28T15:16:28-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)",
+   "tarea": "28/12 15:15: S056 y S057 publicados; S058 19:30 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T15:16:31-03:00",
+   "ultima_actividad": "2026-12-28T15:16:29-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 27/12 tarde: canales OK, sin fallas; S062 a borrador (pausa Roblox)",
+   "tarea": "28/12 15:15: Actions sin fallas (P061 OK; P060 cancelado a propósito); pedidos listos ya programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T15:16:30-03:00",
+   "ultima_actividad": "2026-12-28T15:16:28-03:00",
    "errores": [],
    "pendientes": []
   },

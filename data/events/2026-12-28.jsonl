@@ -2,3 +2,4 @@
 {"t": "2026-12-28T08:29:23-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P061 listo: S063, S064", "solucion": ""}
 {"t": "2026-12-28T08:30:42-03:00", "nivel": "info", "origen": "produccion", "mensaje": "30/12 cubierto (S063 y S064, motor 2D); S046 subido a YouTube para las 12:30; YouTube por Buffer programado del 31/12 al 03/01; snapshot del 27/12 completado", "solucion": ""}
 {"t": "2026-12-28T08:30:42-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "P060 cancelado por el director para corregir la portada de S063; en el camino se subió un pedido con marcas de conflicto", "solucion": "P061 lo reemplazó y salió bien; lección en la memoria"}
+{"t": "2026-12-28T15:16:29-03:00", "nivel": "info", "origen": "automatizaciones", "mensaje": "Vigilancia 28/12 tarde: 0 workflows fallidos, 0 posts con error en Buffer, 3 canales conectados", "solucion": "S046/S056/S057 marcados publicados con URL; URLs faltantes de S052/S053 completadas"}

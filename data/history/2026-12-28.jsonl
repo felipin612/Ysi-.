@@ -32,3 +32,7 @@
 {"t": "2026-12-28T08:29:05-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S064", "50"]}
 {"t": "2026-12-28T08:29:12-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S064: GATE PASS"]}
 {"t": "2026-12-28T08:30:42-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "30/12 cubierto (S063 y S064), S046 en YouTube, fuentes del largo L010. ElevenLabs: 18.319 de 124.532 este mes. Motor 2D: fase 2, paso 1 (8 piezas con motor 2D y 5 con Remotion)", "100"]}
+{"t": "2026-12-28T15:16:28-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "28/12 15:15: Actions sin fallas (P061 OK; P060 cancelado a propósito); pedidos listos ya programados", "100"]}
+{"t": "2026-12-28T15:16:28-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "28/12 15:15: S046 publicado (Windsor, KfDNmOeP-S4); L009 programado 21:50; sin enlaces de largo pendientes", "100"]}
+{"t": "2026-12-28T15:16:29-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "28/12 15:15: S056 y S057 publicados; S058 21:00 programado; 3 canales conectados", "100"]}
+{"t": "2026-12-28T15:16:29-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "28/12 15:15: S056 y S057 publicados; S058 19:30 programado", "100"]}
