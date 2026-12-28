@@ -36,3 +36,5 @@
 {"t": "2026-12-28T15:16:28-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "28/12 15:15: S046 publicado (Windsor, KfDNmOeP-S4); L009 programado 21:50; sin enlaces de largo pendientes", "100"]}
 {"t": "2026-12-28T15:16:29-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "28/12 15:15: S056 y S057 publicados; S058 21:00 programado; 3 canales conectados", "100"]}
 {"t": "2026-12-28T15:16:29-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "28/12 15:15: S056 y S057 publicados; S058 19:30 programado", "100"]}
+{"t": "2026-12-28T19:59:19-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Snapshot 28/12 completo (SNAPSHOT OK) y aprendizaje; informe enviado 20:00 ART", "100"]}
+{"t": "2026-12-28T19:59:20-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 28/12 enviado 20:00 ART", "100"]}

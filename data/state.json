@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-28T15:16:29-03:00",
+ "actualizado": "2026-12-28T19:59:19-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "30/12 cubierto (S063 y S064), S046 en YouTube, fuentes del largo L010. ElevenLabs: 18.319 de 124.532 este mes. Motor 2D: fase 2, paso 1 (8 piezas con motor 2D y 5 con Remotion)",
+   "tarea": "Informe diario 28/12 enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:30:42-03:00",
+   "ultima_actividad": "2026-12-28T19:59:19-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Snapshot parcial 27/12 (TikTok e Instagram); YouTube sin datos por cupo",
+   "tarea": "Snapshot 28/12 completo (SNAPSHOT OK) y aprendizaje; informe enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T20:01:22-03:00",
+   "ultima_actividad": "2026-12-28T19:59:19-03:00",
    "errores": [],
    "pendientes": []
   },
