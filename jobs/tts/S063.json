@@ -1,0 +1,74 @@
+{
+ "id": "S063",
+ "formato": "9:16",
+ "out_dir": "media/S063/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Las doce uvas de Año Nuevo quizás nacieron como una burla.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Madrid, mil ochocientos ochenta y dos. El alcalde cobra la fiesta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "¡Un duro por salir la noche de Reyes! Imaginate la bronca.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Mientras, los ricos brindaban con champán y uvas, a la francesa.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Y la gente qué hizo? Se plantó en la plaza con su racimo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Una uva por campanada, con cara de marqués.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Como cuando imitás a tu jefe en la cena de fin de año.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Años después, un diario cuenta quién más se sumó…",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¡Los ministros! Recibieron el año comiendo uvas, igual que vos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "En mil novecientos nueve sobró cosecha: la vendieron como suerte.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Y acá estamos, con doce uvas. ¿Qué deseo pedís con la primera?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

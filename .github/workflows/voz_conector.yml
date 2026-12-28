@@ -9,6 +9,7 @@ on:
       frases: {description: 'ID/frase=sesion/generacion/firma separados por espacios', required: true}
       expira: {description: 'Expires de las URLs firmadas', required: true}
       workspace: {description: 'Workspace del contenido', required: true}
+      imagenes: {description: '28/12 (C006 D): arte de portada SIN texto, ID=sesion/generacion/firma (firma de preview_content.webp), va a render/public/portadas/<ID>_src.*', required: false, default: ''}
 concurrency: {group: voz-conector, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -18,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Bajar frases
-        env: {FRASES: '${{ inputs.frases }}', EXP: '${{ inputs.expira }}', WS: '${{ inputs.workspace }}'}
+        env: {FRASES: '${{ inputs.frases }}', EXP: '${{ inputs.expira }}', WS: '${{ inputs.workspace }}', IMGS: '${{ inputs.imagenes }}'}
         run: |
           fallas=0
           for par in $FRASES; do
@@ -30,6 +31,12 @@ jobs:
             ok=0
             for i in 1 2; do curl -fsSL -o "media/$pieza/voz_el/$frase.mp3" "$url" && ok=1 && break; sleep 3; done
             if [ $ok = 1 ] && [ "$(stat -c%s "media/$pieza/voz_el/$frase.mp3")" -gt 4000 ]; then echo "OK $dst"; else echo "FALLO $dst"; rm -f "media/$pieza/voz_el/$frase.mp3"; fallas=$((fallas+1)); fi
+          done
+          for par in $IMGS; do
+            dst="${par%%=*}"; v="${par#*=}"; ses="${v%%/*}"; rest="${v#*/}"; gen="${rest%%/*}"; sig="${rest#*/}"
+            mkdir -p render/public/portadas
+            url="https://elevenlabsusercontent.com/database/workspace/$WS/content_generation/$ses/$gen/preview_content.webp?Expires=$EXP&KeyName=assets-cdn-key-1&Signature=$sig"
+            if curl -fsSL -o "render/public/portadas/${dst}_src.webp" "$url"; then echo "OK imagen $dst"; git add "render/public/portadas/${dst}_src.webp"; else echo "FALLO imagen $dst"; fallas=$((fallas+1)); fi
           done
           echo "fallas: $fallas"
           git config user.name "ysi-productora[bot]"; git config user.email "ysi-productora@users.noreply.github.com"

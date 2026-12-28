@@ -234,7 +234,108 @@ function dedo_teclea() {
   return { g, ancho: 500, update(tl) { dedos.forEach(({ d, r }, i) => { const f = ((tl / 0.72) + i / 3) % 1, alto = Math.sin(Math.min(1, f / 0.7) * Math.PI); d.position.y = -146 + 95 * alto; const v = f > 0.7 && f < 0.95 ? 1 : 0; r.visible = !!v; }); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea };
+// ---- 28/12 · S063 (doce uvas) y S064 (ventilador) ----
+const caja4 = (x0, y0, x1, y1, col, z, borde = 11) => { const p = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; const k = new THREE.Group(); k.add(poligono(p, col, z), contorno(p, borde, z + 0.005)); return k; };
+function uva(r, col = '#8E4FD6') { const k = new THREE.Group(); const b = circulo(r * 0.26, '#FFFFFF', 0.02, 16); b.position.set(-r * 0.32, r * 0.36, 0.02); b.material.opacity = 0.8; k.add(circulo(r + 8, TINTA, 0, 36), circulo(r, col, 0.01, 36), b); return k; }
+
+// Racimo de doce uvas: laten y se van de a una, como con las campanadas; después vuelve entero.
+function racimo_uvas() {
+  const g = new THREE.Group();
+  g.add(trazo([[0, 130], [-6, 185], [26, 230]], 26, TINTA, 0), trazo([[0, 130], [-6, 185], [26, 230]], 13, '#8A5A2B', 0.01));
+  const hoja = [[6, 170], [60, 226], [140, 226], [186, 176], [140, 138], [62, 134]]; g.add(poligono(hoja, '#4FBF5B', 0.02), contorno(hoja, 11, 0.03), trazo([[20, 172], [150, 182]], 8, '#2E8B3D', 0.04));
+  const pos = [[-126, 96], [-42, 108], [42, 108], [126, 96], [-84, 28], [0, 34], [84, 28], [-42, -44], [42, -44], [-78, -104], [78, -104], [0, -116]];
+  const us = pos.map(([x, y], i) => { const u = uva(46); u.position.set(x, y, 0.1 + i * 0.03); g.add(u); return { u, x, y }; });
+  return { g, ancho: 440, update(tl) {
+    const T = 4.6, f = tl % T; g.rotation.z = 0.05 * Math.sin(tl * 2.2);
+    us.forEach(({ u, x, y }, i) => { const t = f - 0.9 - i * 0.26; let s = 1 + 0.04 * Math.sin(tl * 5 + i); u.position.set(x, y, 0.1 + i * 0.03); if (t > 0 && f < T - 0.35) { const q = Math.min(1, t / 0.34); u.position.y = y + 210 * Math.sin(q * Math.PI * 0.75) ; s = 1 - q; } else if (f >= T - 0.35) s = (f - T + 0.35) / 0.35; u.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); });
+  } };
+}
+
+// Torre con reloj en las doce y campana que se balancea, con ondas de sonido.
+function campanario() {
+  const g = new THREE.Group();
+  g.add(caja4(-120, -260, 120, 60, '#E9C48E', 0)); const techo = [[-150, 200], [150, 200], [0, 300]]; g.add(poligono(techo, '#C0392B', 0.2), contorno(techo, 12, 0.21));
+  g.add(caja4(-140, 50, 140, 84, '#C98F55', 0.1), caja4(-122, 84, -92, 200, '#E9C48E', 0.1), caja4(92, 84, 122, 200, '#E9C48E', 0.1));
+  g.add(circulo(94, TINTA, 0.12, 48), circulo(82, '#FFFFFF', 0.13, 48)); const rel = new THREE.Group();
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; rel.add(trazo([[Math.cos(a) * 62, Math.sin(a) * 62], [Math.cos(a) * 73, Math.sin(a) * 73]], i % 3 ? 5 : 9, TINTA, 0.14)); }
+  const m = new THREE.Group(); m.add(trazo([[0, 0], [0, 58]], 9, '#E5484D', 0.16)); rel.add(m, trazo([[0, 0], [0, 38]], 13, TINTA, 0.15), circulo(10, TINTA, 0.17, 16)); g.children.slice(-2).forEach((c) => { c.position.y = -70; }); rel.position.set(0, -70, 0); g.add(rel);
+  const c = new THREE.Group(); const cp = [[-20, 0], [20, 0], [34, -52], [56, -86], [-56, -86], [-34, -52]]; const bad = circulo(13, TINTA, 0.29, 20); bad.position.set(0, -96, 0.29); c.add(bad, poligono(cp, '#FFC93C', 0.3), contorno(cp, 11, 0.31)); c.position.set(0, 196, 0.3); g.add(c);
+  const ondas = [-1, 1].flatMap((s) => [0, 1].map((k) => { const o = trazo(arco(0, 0, 60 + k * 44, 60 + k * 44, s > 0 ? -0.6 : Math.PI - 0.6, s > 0 ? 0.6 : Math.PI + 0.6, 12), 13, '#FFC93C', 0.4); o.position.set(s * 96, 140, 0.4); g.add(o); return { o, k }; }));
+  return { g, ancho: 380, update(tl) { c.rotation.z = 0.42 * Math.sin(tl * 6.2); m.rotation.z = Math.max(0, 0.5 - tl * 0.7); const f = (tl * 6.2 / Math.PI) % 1; ondas.forEach(({ o, k }) => { const v = Math.max(0, Math.sin(Math.min(1, Math.max(0, f * 1.4 - k * 0.3)) * Math.PI)); o.scale.set(0.9 + 0.1 * v, 0.9 + 0.1 * v, 1); o.material.opacity = v; }); } };
+}
+
+// Dos copas de champán que chocan y salpican burbujas.
+function brindis() {
+  const g = new THREE.Group();
+  const copa = (s) => { const c = new THREE.Group(); const v = [[-52, 170], [52, 170], [40, 20], [0, -26], [-40, 20]], l = [[-47, 110], [47, 110], [36, 24], [0, -14], [-36, 24]]; c.add(trazo([[0, -26], [0, -150]], 25, TINTA, 0), trazo([[0, -26], [0, -150]], 9, '#D8F1FF', 0.01), trazo([[-52, -156], [52, -156]], 26, TINTA, 0), trazo([[-52, -156], [52, -156]], 10, '#D8F1FF', 0.01), poligono(v, '#E8F7FF', 0.02), poligono(l, '#FFD23F', 0.03), contorno(v, 12, 0.05)); const bs = [0, 1, 2, 3].map((i) => { const b = circulo(7, '#FFFFFF', 0.04, 14); c.add(b); return { b, i }; }); g.add(c); return { c, s, bs }; };
+  const cs = [copa(-1), copa(1)]; cs[1].c.position.z = 0.1;
+  const ch = [0, 1, 2, 3, 4].map((i) => { const k = circulo(13, i % 2 ? '#FFD23F' : '#FFFFFF', 0.4, 18); g.add(k); return k; });
+  return { g, ancho: 420, update(tl) {
+    const T = 1.5, f = (tl % T) / T, j = f < 0.35 ? ease.inOut(f / 0.35) : 1 - ease.inOut((f - 0.35) / 0.65);
+    cs.forEach(({ c, s, bs }) => { c.position.x = s * (134 - 62 * j); c.rotation.z = -s * -0.05 + s * 0.24 * j; bs.forEach(({ b, i }) => { const q = (tl / 1.1 + i / 4) % 1; b.position.set((i - 1.5) * 15, 14 + 88 * q, 0.04); }); });
+    const q = f > 0.33 ? (f - 0.33) / 0.67 : 0; ch.forEach((k, i) => { const a = Math.PI * (0.2 + 0.15 * i); k.position.set(Math.cos(a) * 190 * q, 170 + Math.sin(a) * 150 * q - 120 * q * q, 0.4); const s = q > 0 ? 1 - q : 0.001; k.scale.set(s, s, 1); });
+  } };
+}
+
+// Diario viejo que entra girando y muestra a tres señores de galera comiendo uvas. Sin titulares falsos: solo rayitas.
+function diario_viejo() {
+  const g = new THREE.Group(), d = new THREE.Group();
+  d.add(caja4(-190, -250, 190, 250, '#F4E7CF', 0, 13)); d.add(poligono([[-160, 170], [160, 170], [160, 222], [-160, 222]], '#2A1C10', 0.02), poligono([[-60, 186], [60, 186], [60, 206], [-60, 206]], '#F4E7CF', 0.03));
+  d.add(caja4(-160, -80, 160, 145, '#E2CC9E', 0.02, 8)); for (let i = 0; i < 5; i++) for (const x of [-160, 12]) d.add(trazo([[x + 6, -112 - i * 27], [x + (i === 4 ? 90 : 142), -112 - i * 27]], 10, '#A08A63', 0.03));
+  const sr = [-100, 0, 100].map((x, i) => { const s = new THREE.Group(); s.add(poligono([[-44, -76], [44, -76], [30, -14], [-30, -14]], '#2C3E50', 0.05), circulo(37, TINTA, 0.06, 30), circulo(29, '#F2C7A5', 0.07, 30), caja4(-26, 26, 26, 78, '#2A1C10', 0.08, 5), trazo([[-42, 27], [42, 27]], 13, '#2A1C10', 0.09), trazo([[-15, -8], [0, -3], [15, -8]], 9, '#5A3A22', 0.1)); for (const q of [-11, 11]) { const o = circulo(4, TINTA, 0.1, 12); o.position.set(q, 9, 0.1); s.add(o); } const u = uva(12); u.position.z = 0.12; s.add(u); s.position.set(x, 0, 0); d.add(s); return { s, u, i }; });
+  g.add(d);
+  return { g, ancho: 420, update(tl) { const k = ease.out(prog(tl, 0, 0.55)); d.rotation.z = -0.06 + (1 - k) * 7; d.scale.set(0.2 + 0.8 * k, 0.2 + 0.8 * k, 1); sr.forEach(({ s, u, i }) => { const f = (tl / 0.9 + i / 3) % 1; s.position.y = 4 * Math.sin(tl * 6 + i * 2); u.position.set(26 * (1 - f), -50 + 38 * f, 0.12); const e = f > 0.85 ? (1 - f) / 0.15 : 1; u.scale.set(e, e, 1); }); } };
+}
+
+// Cajón que se desborda de uvas.
+function cajon_uvas() {
+  const g = new THREE.Group(); const pos = [[-150, 0], [-90, 10], [-30, 4], [30, 10], [90, 4], [150, 0], [-120, 62], [-60, 70], [0, 72], [60, 70], [120, 62], [-80, 124], [-25, 132], [35, 132], [85, 124]];
+  pos.forEach(([x, y], i) => { const u = uva(38, i % 3 ? '#8E4FD6' : '#A96BEB'); u.position.set(x, y, i * 0.02); g.add(u); });
+  for (const y of [-30, -108, -186]) g.add(caja4(-215, y - 33, 215, y + 33, '#D99A55', 0.5)); for (const x of [-196, 196]) g.add(caja4(x - 24, -224, x + 24, 8, '#B9713A', 0.6));
+  const caen = [0, 1, 2, 3].map((i) => { const u = uva(36); g.add(u); return { u, i }; });
+  return { g, ancho: 480, update(tl) { caen.forEach(({ u, i }) => { const q = (tl / 1.25 + i / 4) % 1, s = i % 2 ? 1 : -1; u.position.set(s * (70 + 190 * q), 150 + 150 * Math.sin(q * Math.PI * 0.55) - 480 * q * q, 0.8); u.rotation.z = -s * q * 5; const e = Math.min(1, q * 6, (1 - q) * 6); u.scale.set(Math.max(0.001, e), Math.max(0.001, e), 1); }); } };
+}
+
+// Ventilador de pie con cara: aspas que giran y viento. calor=true: el aire sale rojo y la cara transpira.
+function ventiladorBase(calor) {
+  const g = new THREE.Group(), cab = new THREE.Group(), as = new THREE.Group();
+  g.add(trazo([[0, -120], [0, -236]], 40, TINTA, 0), trazo([[0, -120], [0, -236]], 20, '#9AA3B5', 0.01), caja4(-105, -270, 105, -226, calor ? '#E5484D' : '#3D8BFF', 0.02));
+  cab.add(circulo(186, TINTA, 0.1, 64), circulo(172, calor ? '#FFE3D0' : '#E9F6FF', 0.11, 64)); const pa = [[0, 0], [-58, 50], [-62, 118], [-14, 156], [40, 134], [46, 66]];
+  for (let i = 0; i < 4; i++) { const a = new THREE.Group(); a.add(poligono(pa, calor ? '#FF7A3D' : '#38B6FF', 0.12), contorno(pa, 9, 0.125)); a.rotation.z = i * Math.PI / 2; as.add(a); } cab.add(as);
+  for (const r of [160, 112]) { const k = trazo(arco(0, 0, r, r, 0, Math.PI * 2, 48), 5, TINTA, 0.14); k.material.opacity = 0.45; cab.add(k); }
+  cab.add(circulo(70, TINTA, 0.15, 40), circulo(59, '#FFD23F', 0.16, 40)); const ojos = [-22, 22].map((x) => { const o = elipse(8, 12, TINTA, 0.17); o.position.set(x, 12, 0.17); cab.add(o); return o; }); cab.add(trazo(calor ? arco(0, -34, 24, 14, 0.2, Math.PI - 0.2, 12) : arco(0, -8, 26, 20, Math.PI * 1.12, Math.PI * 1.88, 12), 8, TINTA, 0.17)); g.add(cab);
+  const v = [0, 1, 2, 3, 4].map((i) => { const pts = Array.from({ length: 13 }, (_, k) => [k * 14 - 84, 15 * Math.sin(k * 1.05)]); const o = new THREE.Group(); o.add(trazo(pts, 24, TINTA, 0.3), trazo(pts, 13, calor ? '#FF4B2B' : '#FFFFFF', 0.31)); g.add(o); return { o, i }; });
+  return { g, ancho: 470, update(tl) { as.rotation.z = -tl * 17; cab.rotation.z = 0.07 * Math.sin(tl * 2.4) + (calor ? 0.02 * Math.sin(tl * 40) : 0); const b = tl % 2.2 > 2.05 ? 0.12 : 1; ojos.forEach((o) => { o.scale.y = 12 * b; }); v.forEach(({ o, i }) => { const q = (tl / 0.95 + i / 5) % 1, a = -0.9 + i * 0.45 + Math.PI * (i % 2); o.position.set(Math.cos(a) * (150 + 130 * q), Math.sin(a) * (120 + 90 * q), 0.3); const s = Math.sin(q * Math.PI) * 0.8; o.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); } };
+}
+const ventilador = () => ventiladorBase(false), ventilador_calor = () => ventiladorBase(true);
+
+// Termómetro clavado: el viento pasa y la columna no se mueve.
+function termometro_quieto() {
+  const g = new THREE.Group(); const tubo = [...arco(0, 210, 48, 48, 0, Math.PI, 18), [-48, -150], [48, -150]]; const bul = (r, c, z) => { const k = circulo(r, c, z, 44); k.position.set(0, -190, z); return k; };
+  g.add(contorno(tubo, 24, 0), bul(98, TINTA, 0.01), poligono(tubo, '#FFFFFF', 0.02), bul(85, '#FFFFFF', 0.02), bul(66, '#E5484D', 0.03), poligono([[-20, -180], [20, -180], [20, 90], [-20, 90]], '#E5484D', 0.03)); for (let i = 0; i < 8; i++) g.add(trazo([[62, -90 + i * 42], [i % 2 ? 84 : 104, -90 + i * 42]], 10, TINTA, 0.03));
+  const marca = new THREE.Group(); marca.add(poligono([[-64, 90], [-112, 120], [-112, 60]], '#FFD23F', 0.1), contorno([[-64, 90], [-112, 120], [-112, 60]], 9, 0.11)); g.add(marca);
+  const v = [0, 1, 2].map((i) => { const pts = Array.from({ length: 15 }, (_, k) => [k * 15 - 105, 14 * Math.sin(k)]); const o = new THREE.Group(); o.add(trazo(pts, 22, TINTA, 0.3), trazo(pts, 12, '#8EE3FF', 0.31)); g.add(o); return { o, i }; });
+  return { g, ancho: 400, update(tl) { marca.position.x = -8 * Math.abs(Math.sin(tl * 5)); v.forEach(({ o, i }) => { const q = (tl / 1.1 + i / 3) % 1; o.position.set(-250 + 500 * q, 170 - i * 125, 0.3); const s = Math.sin(q * Math.PI); o.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); } };
+}
+
+// Piel en corte: las gotas de sudor salen del poro y el viento las seca llevándose el calor (flechas rojas).
+function piel_sudor() {
+  const g = new THREE.Group(); g.add(caja4(-235, -250, 235, -150, '#D9707F', 0), caja4(-235, -155, 235, -20, '#FFC9A3', 0.02)); for (const x of [-140, 0, 140]) g.add(trazo([[x, -205], [x - 16, -160], [x + 14, -110], [x, -24]], 22, TINTA, 0.05), trazo([[x, -205], [x - 16, -160], [x + 14, -110], [x, -24]], 11, '#38B6FF', 0.06));
+  const go = [-140, 0, 140].map((x, i) => { const k = new THREE.Group(); const p = [[0, 52], [30, 4], [24, -24], [0, -34], [-24, -24], [-30, 4]]; k.add(poligono(p, '#38B6FF', 0.1), contorno(p, 9, 0.11)); g.add(k); return { k, x, i }; });
+  const fl = [-140, 0, 140].map((x, i) => { const k = new THREE.Group(); k.add(trazo([[0, 0], [0, 78]], 30, TINTA, 0.2), poligono([[-42, 70], [42, 70], [0, 126]], TINTA, 0.2), trazo([[0, 4], [0, 74]], 15, '#FF5A3D', 0.21), poligono([[-25, 78], [25, 78], [0, 110]], '#FF5A3D', 0.21)); g.add(k); return { k, x, i }; });
+  const v = [0, 1].map((i) => { const pts = Array.from({ length: 19 }, (_, k) => [k * 15 - 135, 15 * Math.sin(k * 0.9)]); const o = trazo(pts, 15, '#FFFFFF', 0.3); g.add(o); return { o, i }; });
+  return { g, ancho: 480, update(tl) { go.forEach(({ k, x, i }) => { const f = (tl / 1.5 + i / 3) % 1, s = f < 0.4 ? ease.out(f / 0.4) : Math.max(0.001, 1 - (f - 0.4) / 0.35); k.position.set(x + (f > 0.4 ? (f - 0.4) * 60 : 0), 14, 0.1); k.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); fl.forEach(({ k, x, i }) => { const f = (tl / 1.5 + i / 3) % 1, q = f > 0.45 ? (f - 0.45) / 0.55 : 0; k.position.set(x, 50 + 130 * q, 0.2); const s = Math.sin(q * Math.PI); k.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); v.forEach(({ o, i }) => { const q = (tl / 0.9 + i / 2) % 1; o.position.set(-180 + 360 * q, 96 + i * 100, 0.3); o.material.opacity = 0.9 * Math.sin(q * Math.PI); }); } };
+}
+
+// Silla vacía a la que se le vuela la remera colgada: el ventilador trabaja para nadie.
+function silla_sola() {
+  const g = new THREE.Group(); const m = (p) => g.add(trazo(p, 36, TINTA, 0), trazo(p, 17, '#C98A3B', 0.01)); m([[-90, 230], [-90, -240]]); m([[110, -20], [110, -240]]); m([[-90, 215], [-60, 215]]); g.add(caja4(-120, -40, 140, 8, '#E5A95A', 0.02), caja4(-112, 90, -66, 235, '#E5A95A', 0.02));
+  const ojos = new THREE.Group(); const zz = [0, 1, 2].map((i) => { const k = new THREE.Group(); const p = [[-26, 26], [26, 26], [-26, -26], [26, -26]]; k.add(trazo(p, 24, TINTA, 0.3), trazo(p, 11, '#FFFFFF', 0.31)); g.add(k); return { k, i }; }); g.add(ojos);
+  const v = [0, 1, 2].map((i) => { const pts = Array.from({ length: 15 }, (_, k) => [k * 15 - 105, 14 * Math.sin(k)]); const o = new THREE.Group(); o.add(trazo(pts, 22, TINTA, 0.2), trazo(pts, 12, '#8EE3FF', 0.21)); g.add(o); return { o, i }; });
+  return { g, ancho: 420, update(tl) { g.rotation.z = 0.025 * Math.sin(tl * 7); zz.forEach(({ k, i }) => { const q = (tl / 2 + i / 3) % 1; k.position.set(20 + 130 * q, 70 + 190 * q, 0.3); const s = (0.5 + 0.7 * q) * Math.min(1, (1 - q) * 5); k.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); v.forEach(({ o, i }) => { const q = (tl / 1.0 + i / 3) % 1; o.position.set(230 - 460 * q, 150 - i * 110, 0.2); const s = Math.sin(q * Math.PI); o.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

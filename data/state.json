@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-27T20:01:22-03:00",
+ "actualizado": "2026-12-28T07:52:04-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe 27/12 enviado 20:01 ART con 3 avisos",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-27T20:01:22-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 28/12",
+   "progreso": 5,
+   "ultima_actividad": "2026-12-28T07:52:04-03:00",
    "errores": [],
    "pendientes": []
   },

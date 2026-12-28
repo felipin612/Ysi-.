@@ -1,0 +1,34 @@
+{
+ "id": "S046",
+ "plataforma": "youtube",
+ "post_id": "KfDNmOeP-S4",
+ "programado": "2026-12-28T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=KfDNmOeP-S4",
+ "estado": "programado",
+ "registrado": "2026-12-28T08:00:26-03:00",
+ "sha256": "5f1d5a4189ce8f33dff9e498bc2f6fcaaf773639560c2824b304afed7bda2113",
+ "formato": "9:16",
+ "tema": "neon",
+ "categoria": "D",
+ "idea": "I081",
+ "titulo": "¿Por qué los fuegos artificiales tienen colores? Es química",
+ "duracion": 46.18,
+ "largo_relacionado": null,
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-28T08:00:26-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-28T08:00:26-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-28T08:00:26-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}

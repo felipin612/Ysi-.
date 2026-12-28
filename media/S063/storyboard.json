@@ -1,0 +1,182 @@
+{
+ "id": "S063",
+ "tema": "neon",
+ "escenario": "ciudad",
+ "categoria": "E",
+ "idea": "I096",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-28",
+  "notas": "Páginas abiertas el 28/12. The Diplomat in Spain (31/12/2024): bando de 1882 del alcalde José Abascal, 'el pago de un duro' a quien participara la noche del 5 de enero en la recepción de los Reyes; protesta satírica en la Puerta del Sol comiendo uvas al ritmo de las campanadas; El Imparcial 1894: 'La costumbre ha sido importada de Francia'; La Correspondencia de España, 1/1/1896: 'saludaron los ministros la llegada del nuevo año comiendo ricas uvas y bebiendo Champagne' (la misma nota la cita Wikipedia, p. 3). National Geographic Latinoamérica (27/12/2024): burla de 1882 y 'uvas de la suerte' de la buena cosecha de 1909. Que.es (03/12/2026): de la burla no hay una prueba firme, por eso el guion dice 'quizás'. Las fuentes no coinciden en la primera mención escrita (1882, 1892 o 1894) y así se dice en la descripción. No se abrió la hemeroteca original."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Una *burla*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "racimo_uvas",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "ciudad",
+   "fuente": "Que.es, 2026 · versión sin prueba firme",
+   "narracion": "Las doce *uvas* de Año Nuevo quizás nacieron como una burla."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Madrid,",
+    "*1882*"
+   ],
+   "pose": "señala",
+   "iconos": [
+    "pergamino"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "The Diplomat in Spain, 2024",
+   "narracion": "Madrid, mil ochocientos ochenta y dos. El alcalde cobra la *fiesta*."
+  },
+  {
+   "tipo": "numero",
+   "tema": "archivo",
+   "valor": 1,
+   "sufijo": " duro",
+   "etiqueta": "por salir la noche de Reyes",
+   "pose": "susto",
+   "iconos": [
+    "moneda"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "The Diplomat in Spain, 2024",
+   "narracion": "¡Un *duro* por salir la noche de Reyes! Imaginate la bronca."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Los ricos,",
+    "a la *francesa*"
+   ],
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "brindis",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "The Diplomat in Spain, 2024 · El Imparcial, 1894",
+   "narracion": "Mientras, los ricos brindaban con champán y uvas, a la *francesa*."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y la *gente*?",
+   "pose": "piensa",
+   "iconos": [
+    "personas"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "The Diplomat in Spain, 2024",
+   "narracion": "¿Y la gente qué hizo? Se plantó en la *plaza* con su racimo."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Una uva por",
+    "*campanada*"
+   ],
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "campanario",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "ciudad",
+   "fuente": "The Diplomat in Spain, 2024 · National Geographic, 2024",
+   "narracion": "Una uva por *campanada*, con cara de marqués."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "corona"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "Como cuando imitás a tu *jefe* en la cena de fin de año."
+  },
+  {
+   "tipo": "pregunta",
+   "tema": "archivo",
+   "texto": "Diario de *1896*",
+   "pose": "mira_arriba",
+   "iconos": [
+    "lupa"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "La Correspondencia de España, 1/1/1896",
+   "narracion": "Años después, un diario cuenta quién más se *sumó*…"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "¡Los",
+    "*ministros*!"
+   ],
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "diario_viejo",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "La Correspondencia de España, 1/1/1896",
+   "narracion": "¡Los *ministros*! Recibieron el año comiendo uvas, igual que vos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "1909: uvas",
+    "de la *suerte*"
+   ],
+   "pose": "sostiene",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cajon_uvas",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "campo",
+   "fuente": "National Geographic, 2024",
+   "narracion": "En mil novecientos nueve sobró cosecha: la vendieron como *suerte*."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Qué *pedís*?",
+   "pose": "festejo",
+   "iconos": [
+    "uvas"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Y acá estamos, con doce uvas. ¿Qué *deseo* pedís con la primera?"
+  }
+ ]
+}

@@ -94,6 +94,7 @@ DICC = {
     "cafe": ["cafe", "cafeina", "desayuno*"],
     "mosquito": ["mosquito*"],
     "chicle": ["chicle*"],
+    "uvas": ["uva*", "racimo*"], "ventilador": ["ventilador*"],
     "bombon": ["chocolate*", "bombon*"], "examen": ["examen*"], "gallina": ["gallina*", "gallinero*"], "ojotas": ["ojota*", "playa*"],
     "disco": ["disco", "discos", "melodia*"],
     "nota_musical": ["musica*", "cancion*", "tango*", "canta*", "sonido*", "ritmo"],

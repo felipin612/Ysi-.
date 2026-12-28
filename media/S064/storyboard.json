@@ -1,0 +1,172 @@
+{
+ "id": "S064",
+ "tema": "ocaso",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I074",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-28",
+  "notas": "Páginas abiertas el 28/12. TechRadar (12/08/2024): los ventiladores no bajan la temperatura de la pieza y pueden subirla un poco por el calor del motor; el aire sobre la piel favorece la evaporación del sudor. Energy Vanguard: parte de la electricidad pasa a calor en la habitación; evaporación del sudor. energy.gov: 'be certain to turn off ceiling fans when you leave a room'. OMS (Q&A, 11/10/2024): 'Use electric fans only when temperatures are below 40 °C. In temperatures above 40 °C fans will heat the body'; por encima de 35 °C puede no prevenir la enfermedad por calor; agua, 2-3 horas en un lugar fresco y controlar a mayores de 65. PubMed 38580427 (Lancet Planet Health 2024): no recomienda confiar en el ventilador por encima de 35 °C. La comparación con la pileta es de sentido común (misma evaporación), sin cifra. Ninguna fuente da cuántos grados calienta el motor: el guion dice 'un poquito'."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "No *enfría* el aire",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "ventilador",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "interior",
+   "fuente": "TechRadar, 2024",
+   "narracion": "Tu ventilador no *enfría* el aire: lo calienta."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [
+    "rayo"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "TechRadar, 2024",
+   "narracion": "Es el *motor*, que larga un poquito de calor a la pieza."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El termómetro",
+    "no *baja*"
+   ],
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "termometro_quieto",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "TechRadar, 2024",
+   "narracion": "El termómetro no *baja*. ¿Y entonces por qué te alivia?"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Se lleva",
+    "tu *calor*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "piel_sudor",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "TechRadar, 2024",
+   "narracion": "Por tu *sudor*. El viento lo seca rápido y se lleva tu calor."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "gota"
+   ],
+   "stickers": [],
+   "escenario": "campo",
+   "narracion": "Igual que salir de la *pileta* con brisa: ¡tiritás en pleno enero!"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si te *vas*?",
+   "pose": "piensa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "silla_sola",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "narracion": "¿Lo dejás prendido y te vas? Estás refrescando a la *silla*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Enfría *personas*,",
+    "no piezas"
+   ],
+   "pose": "señala",
+   "iconos": [
+    "personas"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Departamento de Energía de EE. UU.",
+   "narracion": "En serio: enfría *personas*, no habitaciones. Si salís, apagalo."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "mira_arriba",
+   "iconos": [
+    "sol"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "narracion": "Y lo más loco: con mucho calor, se da *vuelta* en tu contra."
+  },
+  {
+   "tipo": "numero",
+   "valor": 40,
+   "prefijo": "+",
+   "sufijo": " °C",
+   "etiqueta": "el ventilador te calienta",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "ventilador_calor",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "ciudad",
+   "fuente": "OMS, 2024",
+   "narracion": "Con más de *cuarenta* grados, ese aire te calienta a vos."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Agua y un",
+    "lugar *fresco*"
+   ],
+   "pose": "explica",
+   "iconos": [
+    "telefono"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "OMS, 2024",
+   "narracion": "Ahí, agua y un lugar *fresco*. Y llamá a tus abuelos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Seco o *mojado*?",
+   "pose": "duda",
+   "iconos": [
+    "ventilador"
+   ],
+   "escenario": "interior",
+   "narracion": "Hacé la prueba: soplate un brazo seco y otro *mojado*. ¿Cuál se enfría más?"
+  }
+ ]
+}

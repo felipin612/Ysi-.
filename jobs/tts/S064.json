@@ -1,0 +1,74 @@
+{
+ "id": "S064",
+ "formato": "9:16",
+ "out_dir": "media/S064/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tu ventilador no enfría el aire: lo calienta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Es el motor, que larga un poquito de calor a la pieza.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "El termómetro no baja. ¿Y entonces por qué te alivia?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Por tu sudor. El viento lo seca rápido y se lleva tu calor.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Igual que salir de la pileta con brisa: ¡tiritás en pleno enero!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Lo dejás prendido y te vas? Estás refrescando a la silla.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "En serio: enfría personas, no habitaciones. Si salís, apagalo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Y lo más loco: con mucho calor, se da vuelta en tu contra.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Con más de cuarenta grados, ese aire te calienta a vos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Ahí, agua y un lugar fresco. Y llamá a tus abuelos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Hacé la prueba: soplate un brazo seco y otro mojado. ¿Cuál se enfría más?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

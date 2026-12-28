@@ -1,0 +1,123 @@
+{
+ "id": "S064",
+ "idea": "I074",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "Tu ventilador no enfría el aire: ¿por qué igual te refresca?",
+ "descripcion": "Un ventilador no baja la temperatura de la pieza: el motor hasta le suma un poquito de calor. Lo que hace es mover el aire sobre tu piel, y así el sudor se evapora más rápido y se lleva calor de tu cuerpo. Por eso refresca personas, no habitaciones, y conviene apagarlo al salir. Tiene un límite: la Organización Mundial de la Salud indica usarlo solo con menos de 40 °C, porque por encima el aire calienta el cuerpo, y avisa que desde los 35 °C puede no alcanzar para prevenir un golpe de calor. En esos días: agua, pasar 2 o 3 horas en un lugar fresco y estar atentos a las personas mayores de 65 años.\n\nFuentes:\n- OMS (11/10/2024), Heatwaves: how to stay cool. https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool\n- TechRadar (12/08/2024), Can fans cool a room? https://www.techradar.com/home/air-quality/can-fans-cool-a-room\n- Departamento de Energía de EE. UU., Fans for cooling. https://www.energy.gov/energysaver/articles/fans-cooling\n- Energy Vanguard, Turn off those ceiling fans. https://www.energyvanguard.com/blog/turn-off-those-ceiling-fans/\n- The Lancet Planetary Health (2024), revisión sobre ventiladores y olas de calor. https://pubmed.ncbi.nlm.nih.gov/38580427/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #ventilador #calor #verano #datoscuriosos",
+ "etiquetas": [
+  "ventilador",
+  "por qué refresca el ventilador",
+  "calor",
+  "verano",
+  "ola de calor",
+  "ciencia",
+  "hogar",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Tu ventilador no enfría la pieza: te enfría a vos. Y con más de 40 °C se da vuelta. ¿Brazo seco o mojado? Probalo y contame. #ventilador #verano #datoscuriosos",
+ "miniatura": {
+  "idea": "El ventilador no enfría: tira calor",
+  "texto": "Tira *calor*",
+  "composicion": "heroe",
+  "protagonista": "ventilador",
+  "pose": "susto",
+  "expresion": "cansado",
+  "paleta": "alerta",
+  "patron": "ondas",
+  "referencias": [
+   "TechRadar: foto de ventilador blanco sobre fondo frío → se invierte: aire rojo",
+   "Popular Science y Hunker (vistas en la búsqueda del 28/12): titulan con la contradicción 'no enfría' → se toma la contradicción en 2 palabras",
+   "vidIQ, estudio de miniaturas (julio 2026): un protagonista grande y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Tu ventilador no enfría el aire: lo calienta.",
+  "alternativas": [
+   "¿Por qué el ventilador refresca si no enfría?",
+   "Dejar el ventilador prendido solo refresca a la silla.",
+   "Con más de cuarenta grados, el ventilador te calienta."
+  ],
+  "tipo": "contradicción",
+  "evaluacion": [
+   {
+    "texto": "Tu ventilador no enfría el aire: lo calienta.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué el ventilador refresca si no enfría?",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Dejar el ventilador prendido solo refresca a la silla.",
+    "frena": 4,
+    "curiosidad": 3,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Con más de cuarenta grados, el ventilador te calienta.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "No alcanza con decir que no enfría: decir que calienta da vuelta lo que todos creen y es cierto por el motor."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te arruina una certeza de la casa",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "Igual que salir de la pileta con brisa"
+  ],
+  "chistes": [
+   "Estás refrescando a la silla"
+  ],
+  "giro": "con mucho calor, se da vuelta en tu contra",
+  "remate": "soplate un brazo seco y otro mojado",
+  "curva": "contradicción → motor → termómetro quieto → sudor → pileta → silla → se da vuelta → 40 grados → cuidado → experimento"
+ },
+ "remate_alternativas": [
+  "Hoy a la noche, mirá a quién refresca tu ventilador.",
+  "Si no hay nadie, la silla te lo agradece."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "contradicción → mecanismo → uso en casa → límite peligroso → experimento",
+  "preguntas_abiertas": [
+   "¿Y entonces por qué te alivia?",
+   "¿Lo dejás prendido y te vas?"
+  ],
+  "revelaciones": [
+   "El viento lo seca rápido y se lleva tu calor",
+   "Con más de cuarenta grados, ese aire te calienta"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s08: el aliado del verano se da vuelta"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el experimento vuelve a la pregunta de qué enfría de verdad"
+ },
+ "compartible": {
+  "tipo": "util",
+  "motivo": "sirve esta noche y cuida a los abuelos",
+  "a_quien": "el que deja el ventilador prendido todo el día"
+ }
+}
