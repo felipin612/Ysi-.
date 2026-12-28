@@ -3,9 +3,11 @@
  "piezas": [
   "S063"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2026-12-28T08:03:39-03:00",
  "creado_por": "director",
- "nota": "S063 (IG 12:30 y TikTok 13:00 del 30/12, MOTOR 2D, voz Marcos). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros mirados antes de subir."
+ "nota": "S063 (IG 12:30 y TikTok 13:00 del 30/12, MOTOR 2D, voz Marcos). GUION OK, MINIATURA OK, 11 tomas del conector, cuadros mirados antes de subir.",
+ "inicio": "2026-12-28T08:06:43-03:00",
+ "error": "Tiempo agotado en Actions (5 h); la voz hecha quedó en el release voz-<ID>"
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T07:52:04-03:00",
+ "actualizado": "2026-12-28T08:11:37-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -66,26 +66,26 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Limpieza de audio S062: aplicada",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-27T09:40:12-03:00",
+   "estado": "trabajando",
+   "tarea": "Limpieza de audio S063 (DeepFilterNet3)",
+   "progreso": 55,
+   "ultima_actividad": "2026-12-28T08:11:37-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S062 (motor2d)",
+   "tarea": "Render S063 (motor2d)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-27T09:37:35-03:00",
+   "ultima_actividad": "2026-12-28T08:10:57-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
-   "estado": "completado",
-   "tarea": "Portada S062 (primer cuadro del video)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-27T09:40:20-03:00",
+   "estado": "trabajando",
+   "tarea": "Portada y miniatura S063",
+   "progreso": 50,
+   "ultima_actividad": "2026-12-28T08:10:57-03:00",
    "errores": [],
    "pendientes": []
   },

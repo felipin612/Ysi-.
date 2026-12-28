@@ -1,1 +1,7 @@
 {"t": "2026-12-28T07:52:04-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 28/12", "5"]}
+{"t": "2026-12-28T08:06:43-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S063", "10"]}
+{"t": "2026-12-28T08:07:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S063"]}
+{"t": "2026-12-28T08:07:21-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S063 (37s)", "40"]}
+{"t": "2026-12-28T08:10:57-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S063 (motor2d)"]}
+{"t": "2026-12-28T08:10:57-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S063", "50"]}
+{"t": "2026-12-28T08:11:37-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S063 (DeepFilterNet3)", "55"]}
