@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-28",
+ "frases": {
+  "s01": {
+   "text": "Tu ventilador no enfría el aire: lo calienta.",
+   "generation_id": "r2pbgTLgmziYNiCjQauj"
+  },
+  "s02": {
+   "text": "Es el motor, que larga un poquito de calor a la pieza.",
+   "generation_id": "5elV4pLdeREG9Sbp3FIY"
+  },
+  "s03": {
+   "text": "El termómetro no baja. ¿Y entonces por qué te alivia?",
+   "generation_id": "41o2WK3fEmWmjvau8Iih"
+  },
+  "s04": {
+   "text": "Por tu sudor. El viento lo seca rápido y se lleva tu calor.",
+   "generation_id": "xm92butvtc3aj8y4DINB"
+  },
+  "s05": {
+   "text": "Igual que salir de la pileta con brisa: ¡tiritás en pleno enero!",
+   "generation_id": "6Thf2OSAkyUS1g5Tx4fX"
+  },
+  "s06": {
+   "text": "¿Lo dejás prendido y te vas? Estás refrescando a la silla.",
+   "generation_id": "x1xSJ85gFb1vPKaCyMZu"
+  },
+  "s07": {
+   "text": "En serio: enfría personas, no habitaciones. Si salís, apagalo.",
+   "generation_id": "vuTNPJRb4bhCniaRwRY4"
+  },
+  "s08": {
+   "text": "Y lo más loco: con mucho calor, se da vuelta en tu contra.",
+   "generation_id": "skhaHNa6u7duD9nzkLWm"
+  },
+  "s09": {
+   "text": "Con más de cuarenta grados, ese aire te calienta a vos.",
+   "generation_id": "XMYsFVlp5B7ORykDlV5y"
+  },
+  "s10": {
+   "text": "Ahí, agua y un lugar fresco. Y llamá a tus abuelos.",
+   "generation_id": "zZFPokY6mjvQJ2J2ItRQ"
+  },
+  "s11": {
+   "text": "Hacé la prueba: soplate un brazo seco y otro mojado. ¿Cuál se enfría más?",
+   "generation_id": "uVHmj6YkNqWhryjtBXAO"
+  }
+ }
+}

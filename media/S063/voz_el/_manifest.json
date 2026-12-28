@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-28",
+ "frases": {
+  "s01": {
+   "text": "Las doce uvas de Año Nuevo quizás nacieron como una burla.",
+   "generation_id": "BMUKfzHEjcoukRx45C0l"
+  },
+  "s02": {
+   "text": "Madrid, mil ochocientos ochenta y dos. El alcalde cobra la fiesta.",
+   "generation_id": "VYSU000ansrYnITJYBhw"
+  },
+  "s03": {
+   "text": "¡Un duro por salir la noche de Reyes! Imaginate la bronca.",
+   "generation_id": "kAWvdc1xxKQZIRWx690a"
+  },
+  "s04": {
+   "text": "Mientras, los ricos brindaban con champán y uvas, a la francesa.",
+   "generation_id": "gzd5opZa4IYkCwmFae8h"
+  },
+  "s05": {
+   "text": "¿Y la gente qué hizo? Se plantó en la plaza con su racimo.",
+   "generation_id": "NsoXh0Vm0gAVxpYM7O1T"
+  },
+  "s06": {
+   "text": "Una uva por campanada, con cara de marqués.",
+   "generation_id": "zDyA6ZnBqkmRyouDqKJV"
+  },
+  "s07": {
+   "text": "Como cuando imitás a tu jefe en la cena de fin de año.",
+   "generation_id": "ObOlQdBzVVKLoSZWWI3X"
+  },
+  "s08": {
+   "text": "Años después, un diario cuenta quién más se sumó…",
+   "generation_id": "3cwdjgecP9gcDCWNw15K"
+  },
+  "s09": {
+   "text": "¡Los ministros! Recibieron el año comiendo uvas, igual que vos.",
+   "generation_id": "ivhOMsGpjwq6IBk3seQH"
+  },
+  "s10": {
+   "text": "En mil novecientos nueve sobró cosecha: la vendieron como suerte.",
+   "generation_id": "do8Q6lV5Y1RruLIJ3Ch0"
+  },
+  "s11": {
+   "text": "Y acá estamos, con doce uvas. ¿Qué deseo pedís con la primera?",
+   "generation_id": "U2WZcVxcrXDyWnsHiLsz"
+  }
+ }
+}
