@@ -31,7 +31,73 @@
    "escenario": "interior",
    "fuente": "Scientific American, 2015",
    "narracion": "El *pop* del pochoclo no es la cáscara rompiéndose.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "pop",
+     "t0": 0.18,
+     "t1": 0.36
+    },
+    {
+     "w": "del",
+     "t0": 0.36,
+     "t1": 0.52
+    },
+    {
+     "w": "pochoclo",
+     "t0": 0.52,
+     "t1": 1.02
+    },
+    {
+     "w": "no",
+     "t0": 1.02,
+     "t1": 1.22
+    },
+    {
+     "w": "es",
+     "t0": 1.22,
+     "t1": 1.38
+    },
+    {
+     "w": "la",
+     "t0": 1.38,
+     "t1": 1.5
+    },
+    {
+     "w": "cáscara",
+     "t0": 1.5,
+     "t1": 1.88
+    },
+    {
+     "w": "rompiéndose.",
+     "t0": 1.88,
+     "t1": 2.44
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el pop del pochoclo no es la cascara rompiendose"
+   },
+   "audio": "media/S066/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -43,7 +109,69 @@
    "stickers": [],
    "escenario": "interior",
    "narracion": "¿Y entonces qué *suena*? Fijate adentro de un grano.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "entonces",
+     "t0": 0.14,
+     "t1": 0.42
+    },
+    {
+     "w": "qué",
+     "t0": 0.62,
+     "t1": 0.7
+    },
+    {
+     "w": "suena?",
+     "t0": 0.7,
+     "t1": 0.98
+    },
+    {
+     "w": "Fijate",
+     "t0": 1.44,
+     "t1": 1.86
+    },
+    {
+     "w": "adentro",
+     "t0": 1.86,
+     "t1": 2.24
+    },
+    {
+     "w": "de",
+     "t0": 2.24,
+     "t1": 2.3
+    },
+    {
+     "w": "un",
+     "t0": 2.3,
+     "t1": 2.38
+    },
+    {
+     "w": "grano.",
+     "t0": 2.38,
+     "t1": 2.66
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y entonces que suena fijate adentro de un grano"
+   },
+   "audio": "media/S066/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.22,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -62,7 +190,82 @@
    "escenario": "laboratorio",
    "fuente": "Virot y Ponomarenko, 2015",
    "narracion": "Hay una gotita de *agua*, encerrada en una cáscara durísima.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Hay",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "una",
+     "t0": 0.18,
+     "t1": 0.32
+    },
+    {
+     "w": "gotita",
+     "t0": 0.32,
+     "t1": 0.66
+    },
+    {
+     "w": "de",
+     "t0": 0.66,
+     "t1": 0.8
+    },
+    {
+     "w": "agua,",
+     "t0": 0.8,
+     "t1": 1.04
+    },
+    {
+     "w": "encerrada",
+     "t0": 1.04,
+     "t1": 1.64
+    },
+    {
+     "w": "en",
+     "t0": 1.64,
+     "t1": 1.76
+    },
+    {
+     "w": "una",
+     "t0": 1.76,
+     "t1": 1.88
+    },
+    {
+     "w": "cáscara",
+     "t0": 1.88,
+     "t1": 2.32
+    },
+    {
+     "w": "durísima.",
+     "t0": 2.32,
+     "t1": 2.78
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hay una gotita de agua encerrada en una cascara durisima"
+   },
+   "audio": "media/S066/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.34,
+   "stickers": [
+    {
+     "n": "gota",
+     "en": "agua",
+     "a": 24
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -81,7 +284,89 @@
    "escenario": "laboratorio",
    "fuente": "Virot y Ponomarenko, 2015",
    "narracion": "La calentás, se hace *vapor* y empuja. ¡No tiene por dónde salir!",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "calentás,",
+     "t0": 0.16,
+     "t1": 0.62
+    },
+    {
+     "w": "se",
+     "t0": 0.62,
+     "t1": 0.8
+    },
+    {
+     "w": "hace",
+     "t0": 0.8,
+     "t1": 1.18
+    },
+    {
+     "w": "vapor",
+     "t0": 1.18,
+     "t1": 1.44
+    },
+    {
+     "w": "y",
+     "t0": 1.44,
+     "t1": 1.6
+    },
+    {
+     "w": "empuja.",
+     "t0": 1.6,
+     "t1": 2.02
+    },
+    {
+     "w": "¡No",
+     "t0": 2.24,
+     "t1": 2.34
+    },
+    {
+     "w": "tiene",
+     "t0": 2.34,
+     "t1": 2.54
+    },
+    {
+     "w": "por",
+     "t0": 2.54,
+     "t1": 2.76
+    },
+    {
+     "w": "dónde",
+     "t0": 2.76,
+     "t1": 2.94
+    },
+    {
+     "w": "salir!",
+     "t0": 2.94,
+     "t1": 3.24
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "la calentad se hace vapor y empuja no tiene por donde salir"
+   },
+   "audio": "media/S066/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.89,
+   "acentos": [
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "vapor"
+    },
+    {
+     "f": 91,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -96,7 +381,69 @@
    "escenario": "interior",
    "fuente": "Virot y Ponomarenko, 2015",
    "narracion": "A unos *ciento ochenta* grados, la cáscara se rinde.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "unos",
+     "t0": 0.14,
+     "t1": 0.32
+    },
+    {
+     "w": "ciento",
+     "t0": 0.32,
+     "t1": 0.57
+    },
+    {
+     "w": "ochenta",
+     "t0": 0.57,
+     "t1": 0.82
+    },
+    {
+     "w": "grados,",
+     "t0": 0.82,
+     "t1": 1.4
+    },
+    {
+     "w": "la",
+     "t0": 1.4,
+     "t1": 1.52
+    },
+    {
+     "w": "cáscara",
+     "t0": 1.52,
+     "t1": 1.9
+    },
+    {
+     "w": "se",
+     "t0": 1.9,
+     "t1": 2.02
+    },
+    {
+     "w": "rinde.",
+     "t0": 2.02,
+     "t1": 2.3
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a unos ciento ochenta grados la cascara se rinde"
+   },
+   "audio": "media/S066/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 2.86,
+   "acentos": [
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -111,7 +458,74 @@
    "escenario": "laboratorio",
    "fuente": "Virot y Ponomarenko, 2015 · estimación",
    "narracion": "Adentro, unas diez *atmósferas*: ¡una olla a presión tamaño uña!",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "Adentro,",
+     "t0": 0,
+     "t1": 0.52
+    },
+    {
+     "w": "unas",
+     "t0": 0.52,
+     "t1": 0.82
+    },
+    {
+     "w": "diez",
+     "t0": 0.82,
+     "t1": 1.08
+    },
+    {
+     "w": "atmósferas:",
+     "t0": 1.08,
+     "t1": 1.84
+    },
+    {
+     "w": "¡una",
+     "t0": 2.12,
+     "t1": 2.44
+    },
+    {
+     "w": "olla",
+     "t0": 2.44,
+     "t1": 2.68
+    },
+    {
+     "w": "a",
+     "t0": 2.68,
+     "t1": 2.88
+    },
+    {
+     "w": "presión",
+     "t0": 2.88,
+     "t1": 3.26
+    },
+    {
+     "w": "tamaño",
+     "t0": 3.26,
+     "t1": 3.74
+    },
+    {
+     "w": "uña!",
+     "t0": 3.74,
+     "t1": 4.02
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "adentro unas diez atmosferas una olla a presion tamano una"
+   },
+   "audio": "media/S066/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 4.58,
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -137,7 +551,84 @@
    "escenario": "interior",
    "fuente": "Virot y Ponomarenko, 2015",
    "narracion": "¡Zas! Se infla al *doble* y queda ocho veces menos denso.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "¡Zas!",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "Se",
+     "t0": 0.66,
+     "t1": 0.92
+    },
+    {
+     "w": "infla",
+     "t0": 0.92,
+     "t1": 1.2
+    },
+    {
+     "w": "al",
+     "t0": 1.2,
+     "t1": 1.3
+    },
+    {
+     "w": "doble",
+     "t0": 1.3,
+     "t1": 1.56
+    },
+    {
+     "w": "y",
+     "t0": 1.56,
+     "t1": 1.68
+    },
+    {
+     "w": "queda",
+     "t0": 1.68,
+     "t1": 1.88
+    },
+    {
+     "w": "ocho",
+     "t0": 1.88,
+     "t1": 2.04
+    },
+    {
+     "w": "veces",
+     "t0": 2.04,
+     "t1": 2.32
+    },
+    {
+     "w": "menos",
+     "t0": 2.32,
+     "t1": 2.52
+    },
+    {
+     "w": "denso.",
+     "t0": 2.52,
+     "t1": 2.9
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "zas se infla al doble y queda ocho veces menos denso"
+   },
+   "audio": "media/S066/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 3.96,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "doble"
+    },
+    {
+     "f": 79,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -153,7 +644,70 @@
    "escenario": "interior",
    "fuente": "Virot y Ponomarenko, 2015",
    "narracion": "¿Y por qué *salta*? Porque le sale una pata.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "por",
+     "t0": 0.14,
+     "t1": 0.3
+    },
+    {
+     "w": "qué",
+     "t0": 0.3,
+     "t1": 0.42
+    },
+    {
+     "w": "salta?",
+     "t0": 0.42,
+     "t1": 0.74
+    },
+    {
+     "w": "Porque",
+     "t0": 0.74,
+     "t1": 1.04
+    },
+    {
+     "w": "le",
+     "t0": 1.04,
+     "t1": 1.14
+    },
+    {
+     "w": "sale",
+     "t0": 1.14,
+     "t1": 1.3
+    },
+    {
+     "w": "una",
+     "t0": 1.3,
+     "t1": 1.46
+    },
+    {
+     "w": "pata.",
+     "t0": 1.46,
+     "t1": 1.8
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.842,
+    "tomas": 1,
+    "oido": "y por que salta por que le sale una pata"
+   },
+   "audio": "media/S066/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 2.5,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "pata"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -171,7 +725,99 @@
    "escenario": "laboratorio",
    "fuente": "Virot y Ponomarenko, 2015 · Scientific American",
    "narracion": "Es de almidón: se aplasta contra la olla y lo lanza, como un *resorte*.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "de",
+     "t0": 0.14,
+     "t1": 0.24
+    },
+    {
+     "w": "almidón:",
+     "t0": 0.24,
+     "t1": 0.66
+    },
+    {
+     "w": "se",
+     "t0": 0.96,
+     "t1": 1.2
+    },
+    {
+     "w": "aplasta",
+     "t0": 1.2,
+     "t1": 1.58
+    },
+    {
+     "w": "contra",
+     "t0": 1.58,
+     "t1": 1.82
+    },
+    {
+     "w": "la",
+     "t0": 1.82,
+     "t1": 1.98
+    },
+    {
+     "w": "olla",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "y",
+     "t0": 2.2,
+     "t1": 2.4
+    },
+    {
+     "w": "lo",
+     "t0": 2.4,
+     "t1": 2.5
+    },
+    {
+     "w": "lanza,",
+     "t0": 2.5,
+     "t1": 2.82
+    },
+    {
+     "w": "como",
+     "t0": 2.82,
+     "t1": 3.06
+    },
+    {
+     "w": "un",
+     "t0": 3.06,
+     "t1": 3.24
+    },
+    {
+     "w": "resorte.",
+     "t0": 3.24,
+     "t1": 3.64
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es de almidon se aplasta contra la olla y lo lanza como un resorte"
+   },
+   "audio": "media/S066/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 4.22,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 100,
+     "tipo": "golpe",
+     "w": "resorte"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -185,7 +831,84 @@
    "escenario": "interior",
    "fuente": "IFLScience, 2015",
    "narracion": "Gira más de una *vuelta* en el aire. Un gimnasta, ni eso.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Gira",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "más",
+     "t0": 0.26,
+     "t1": 0.42
+    },
+    {
+     "w": "de",
+     "t0": 0.42,
+     "t1": 0.54
+    },
+    {
+     "w": "una",
+     "t0": 0.54,
+     "t1": 0.66
+    },
+    {
+     "w": "vuelta",
+     "t0": 0.66,
+     "t1": 0.92
+    },
+    {
+     "w": "en",
+     "t0": 0.92,
+     "t1": 1.1
+    },
+    {
+     "w": "el",
+     "t0": 1.1,
+     "t1": 1.18
+    },
+    {
+     "w": "aire.",
+     "t0": 1.18,
+     "t1": 1.38
+    },
+    {
+     "w": "Un",
+     "t0": 1.62,
+     "t1": 1.72
+    },
+    {
+     "w": "gimnasta,",
+     "t0": 1.72,
+     "t1": 2.18
+    },
+    {
+     "w": "ni",
+     "t0": 2.26,
+     "t1": 2.38
+    },
+    {
+     "w": "eso.",
+     "t0": 2.38,
+     "t1": 2.54
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "gira mas de una vuelta en el aire un gimnasta ni eso"
+   },
+   "audio": "media/S066/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.16,
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -203,7 +926,90 @@
    "escenario": "interior",
    "fuente": "Virot y Ponomarenko, 2015 · hipótesis de los autores",
    "narracion": "¿Y el pop? Creen que es el *vapor*, que se escapa de golpe.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "el",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "pop?",
+     "t0": 0.26,
+     "t1": 0.46
+    },
+    {
+     "w": "Creen",
+     "t0": 1.0,
+     "t1": 1.3
+    },
+    {
+     "w": "que",
+     "t0": 1.3,
+     "t1": 1.38
+    },
+    {
+     "w": "es",
+     "t0": 1.38,
+     "t1": 1.48
+    },
+    {
+     "w": "el",
+     "t0": 1.48,
+     "t1": 1.58
+    },
+    {
+     "w": "vapor,",
+     "t0": 1.58,
+     "t1": 1.76
+    },
+    {
+     "w": "que",
+     "t0": 1.76,
+     "t1": 2.0
+    },
+    {
+     "w": "se",
+     "t0": 2.0,
+     "t1": 2.1
+    },
+    {
+     "w": "escapa",
+     "t0": 2.1,
+     "t1": 2.44
+    },
+    {
+     "w": "de",
+     "t0": 2.44,
+     "t1": 2.5
+    },
+    {
+     "w": "golpe.",
+     "t0": 2.5,
+     "t1": 2.68
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el pop creen que es el vapor que se escapa de golpe"
+   },
+   "audio": "media/S066/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.27,
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "golpe",
+     "w": "vapor"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -217,7 +1023,86 @@
    },
    "escenario": "interior",
    "narracion": "Cuando tu *pochoclo* haga pop, saludá al vapor. ¿Dulce o salado?",
-   "id": "s12"
+   "id": "s12",
+   "palabras": [
+    {
+     "w": "Cuando",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "tu",
+     "t0": 0.22,
+     "t1": 0.38
+    },
+    {
+     "w": "pochoclo",
+     "t0": 0.38,
+     "t1": 0.88
+    },
+    {
+     "w": "haga",
+     "t0": 0.88,
+     "t1": 1.04
+    },
+    {
+     "w": "pop,",
+     "t0": 1.04,
+     "t1": 1.3
+    },
+    {
+     "w": "saludá",
+     "t0": 1.3,
+     "t1": 2.02
+    },
+    {
+     "w": "al",
+     "t0": 2.02,
+     "t1": 2.12
+    },
+    {
+     "w": "vapor.",
+     "t0": 2.12,
+     "t1": 2.34
+    },
+    {
+     "w": "¿Dulce",
+     "t0": 2.78,
+     "t1": 3.12
+    },
+    {
+     "w": "o",
+     "t0": 3.12,
+     "t1": 3.2
+    },
+    {
+     "w": "salado?",
+     "t0": 3.2,
+     "t1": 3.54
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.783,
+    "tomas": 1,
+    "oido": "cuando tu pochoque lo haga pop saludad al vapor dulce o salado"
+   },
+   "audio": "media/S066/voz/s12.wav",
+   "pausa": 0.22,
+   "dur": 4.1,
+   "acentos": [
+    {
+     "f": 64,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 99,
+     "tipo": "golpe",
+     "w": "salado"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 42.1,
+ "musica": "musica/pad_ambar.wav"
 }

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S065",
+  "fecha": "2026-12-29T08:20:58-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S065_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S065_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.305,
+   "bordes": 0.09,
+   "alto_letra_168px": 23.5
+  },
+  "diseno": {
+   "composicion": "centro",
+   "paleta": "dinero",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'El mes doce se llama diez'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¿Mes *diez*?' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "etiqueta",
+    "detalle": "etiqueta 'diciembre' (≤ 2 palabras, ≤ 14 caracteres)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['diez']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "centro (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'calendario'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('centro', 'dinero', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'centro' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.305 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.090 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 23.5 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

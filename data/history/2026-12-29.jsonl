@@ -1,0 +1,20 @@
+{"t": "2026-12-29T08:15:46-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S065", "10"]}
+{"t": "2026-12-29T08:16:18-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S065"]}
+{"t": "2026-12-29T08:16:19-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S065 (39s)", "40"]}
+{"t": "2026-12-29T08:19:27-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S065 (motor2d)"]}
+{"t": "2026-12-29T08:19:27-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S065", "50"]}
+{"t": "2026-12-29T08:19:59-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S065 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-29T08:20:52-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S065: aplicada"]}
+{"t": "2026-12-29T08:20:58-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S065 (primer cuadro del video)"]}
+{"t": "2026-12-29T08:20:59-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S065", "50"]}
+{"t": "2026-12-29T08:21:06-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S065: GATE PASS"]}
+{"t": "2026-12-29T08:21:38-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S066", "10"]}
+{"t": "2026-12-29T08:22:07-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S066"]}
+{"t": "2026-12-29T08:22:07-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S066 (42s)", "40"]}
+{"t": "2026-12-29T08:25:19-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S066 (motor2d)"]}
+{"t": "2026-12-29T08:25:19-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S066", "50"]}
+{"t": "2026-12-29T08:25:45-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S066 (DeepFilterNet3)", "55"]}
+{"t": "2026-12-29T08:26:27-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S066: aplicada"]}
+{"t": "2026-12-29T08:26:33-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S066 (primer cuadro del video)"]}
+{"t": "2026-12-29T08:26:33-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S066", "50"]}
+{"t": "2026-12-29T08:26:42-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S066: GATE PASS"]}

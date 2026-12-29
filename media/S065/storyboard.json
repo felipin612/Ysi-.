@@ -29,7 +29,73 @@
    "escenario": "ciudad",
    "fuente": "History",
    "narracion": "Diciembre quiere decir *diez*. ¡Y es el mes doce!",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Diciembre",
+     "t0": 0,
+     "t1": 0.52
+    },
+    {
+     "w": "quiere",
+     "t0": 0.52,
+     "t1": 0.72
+    },
+    {
+     "w": "decir",
+     "t0": 0.72,
+     "t1": 1.04
+    },
+    {
+     "w": "diez.",
+     "t0": 1.04,
+     "t1": 1.32
+    },
+    {
+     "w": "¡Y",
+     "t0": 1.32,
+     "t1": 1.9
+    },
+    {
+     "w": "es",
+     "t0": 1.9,
+     "t1": 2.04
+    },
+    {
+     "w": "el",
+     "t0": 2.04,
+     "t1": 2.14
+    },
+    {
+     "w": "mes",
+     "t0": 2.14,
+     "t1": 2.26
+    },
+    {
+     "w": "doce!",
+     "t0": 2.26,
+     "t1": 2.62
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "diciembre quiere decir diez y es el mes doce"
+   },
+   "audio": "media/S065/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.39,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 60,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -45,7 +111,74 @@
    "escenario": "interior",
    "fuente": "History",
    "narracion": "Septiembre es siete, octubre es ocho… ¿Quién contó *mal*?",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "Septiembre",
+     "t0": 0,
+     "t1": 0.54
+    },
+    {
+     "w": "es",
+     "t0": 0.54,
+     "t1": 0.54
+    },
+    {
+     "w": "siete,",
+     "t0": 0.54,
+     "t1": 0.92
+    },
+    {
+     "w": "octubre",
+     "t0": 1.3,
+     "t1": 1.7
+    },
+    {
+     "w": "es",
+     "t0": 1.7,
+     "t1": 1.7
+    },
+    {
+     "w": "ocho…",
+     "t0": 1.7,
+     "t1": 1.92
+    },
+    {
+     "w": "¿Quién",
+     "t0": 2.4,
+     "t1": 2.7
+    },
+    {
+     "w": "contó",
+     "t0": 2.7,
+     "t1": 3.02
+    },
+    {
+     "w": "mal?",
+     "t0": 3.02,
+     "t1": 3.14
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.875,
+    "tomas": 1,
+    "oido": "septiembre siete octubre ocho quien conto mal"
+   },
+   "audio": "media/S065/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.7,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 94,
+     "tipo": "golpe",
+     "w": "mal"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -62,7 +195,79 @@
    "escenario": "antiguo",
    "fuente": "History",
    "narracion": "Nadie. En la Roma antigua, el año arrancaba en *marzo*.",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Nadie.",
+     "t0": 0,
+     "t1": 0.42
+    },
+    {
+     "w": "En",
+     "t0": 0.78,
+     "t1": 1.0
+    },
+    {
+     "w": "la",
+     "t0": 1.0,
+     "t1": 1.08
+    },
+    {
+     "w": "Roma",
+     "t0": 1.08,
+     "t1": 1.26
+    },
+    {
+     "w": "antigua,",
+     "t0": 1.26,
+     "t1": 1.84
+    },
+    {
+     "w": "el",
+     "t0": 1.92,
+     "t1": 2.02
+    },
+    {
+     "w": "año",
+     "t0": 2.02,
+     "t1": 2.16
+    },
+    {
+     "w": "arrancaba",
+     "t0": 2.16,
+     "t1": 2.58
+    },
+    {
+     "w": "en",
+     "t0": 2.58,
+     "t1": 2.68
+    },
+    {
+     "w": "marzo.",
+     "t0": 2.68,
+     "t1": 3.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nadie en la roma antigua el ano arrancaba en marzo"
+   },
+   "audio": "media/S065/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.56,
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 83,
+     "tipo": "golpe",
+     "w": "marzo"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -81,7 +286,87 @@
    "escenario": "antiguo",
    "fuente": "Univ. de Chicago, Encyclopaedia Romana",
    "narracion": "Marzo, por *Marte*, dios de la guerra: ahí salían a pelear.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Marzo,",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "por",
+     "t0": 0.44,
+     "t1": 0.62
+    },
+    {
+     "w": "Marte,",
+     "t0": 0.62,
+     "t1": 1.08
+    },
+    {
+     "w": "dios",
+     "t0": 1.12,
+     "t1": 1.24
+    },
+    {
+     "w": "de",
+     "t0": 1.24,
+     "t1": 1.4
+    },
+    {
+     "w": "la",
+     "t0": 1.4,
+     "t1": 1.5
+    },
+    {
+     "w": "guerra:",
+     "t0": 1.5,
+     "t1": 1.74
+    },
+    {
+     "w": "ahí",
+     "t0": 1.88,
+     "t1": 1.98
+    },
+    {
+     "w": "salían",
+     "t0": 1.98,
+     "t1": 2.34
+    },
+    {
+     "w": "a",
+     "t0": 2.34,
+     "t1": 2.4
+    },
+    {
+     "w": "pelear.",
+     "t0": 2.4,
+     "t1": 2.7
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "marzo por marte dios de la guerra ahi salian a pelear"
+   },
+   "audio": "media/S065/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.27,
+   "stickers": [
+    {
+     "n": "planeta",
+     "en": "Marte",
+     "a": 19
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -96,7 +381,97 @@
    "escenario": "ciudad",
    "fuente": "Univ. de Chicago, Encyclopaedia Romana · versión discutida",
    "narracion": "¿Y quién lo mudó a *enero*? Según la historia más contada, una guerra.",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "quién",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "lo",
+     "t0": 0.3,
+     "t1": 0.46
+    },
+    {
+     "w": "mudó",
+     "t0": 0.46,
+     "t1": 0.76
+    },
+    {
+     "w": "a",
+     "t0": 0.76,
+     "t1": 0.86
+    },
+    {
+     "w": "enero?",
+     "t0": 0.86,
+     "t1": 1.18
+    },
+    {
+     "w": "Según",
+     "t0": 1.48,
+     "t1": 1.86
+    },
+    {
+     "w": "la",
+     "t0": 1.86,
+     "t1": 1.96
+    },
+    {
+     "w": "historia",
+     "t0": 1.96,
+     "t1": 2.2
+    },
+    {
+     "w": "más",
+     "t0": 2.2,
+     "t1": 2.44
+    },
+    {
+     "w": "contada,",
+     "t0": 2.44,
+     "t1": 2.98
+    },
+    {
+     "w": "una",
+     "t0": 3.14,
+     "t1": 3.24
+    },
+    {
+     "w": "guerra.",
+     "t0": 3.24,
+     "t1": 3.46
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y quien lo mudo a enero segun la historia mas contada una guerra"
+   },
+   "audio": "media/S065/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 4.11,
+   "stickers": [
+    {
+     "n": "espada",
+     "en": "guerra",
+     "a": 97
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -114,7 +489,79 @@
    "escenario": "antiguo",
    "fuente": "Univ. de Chicago, Encyclopaedia Romana",
    "narracion": "¡Se rebela Hispania! Resulta que Roma necesita un jefe *ya*.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¡Se",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "rebela",
+     "t0": 0.16,
+     "t1": 0.56
+    },
+    {
+     "w": "Hispania!",
+     "t0": 0.56,
+     "t1": 0.96
+    },
+    {
+     "w": "Resulta",
+     "t0": 1.36,
+     "t1": 1.74
+    },
+    {
+     "w": "que",
+     "t0": 1.74,
+     "t1": 1.82
+    },
+    {
+     "w": "Roma",
+     "t0": 1.82,
+     "t1": 2.0
+    },
+    {
+     "w": "necesita",
+     "t0": 2.0,
+     "t1": 2.44
+    },
+    {
+     "w": "un",
+     "t0": 2.44,
+     "t1": 2.62
+    },
+    {
+     "w": "jefe",
+     "t0": 2.62,
+     "t1": 2.88
+    },
+    {
+     "w": "ya.",
+     "t0": 2.88,
+     "t1": 3.04
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.857,
+    "tomas": 1,
+    "oido": "se revela a hispania resulta que roma necesita un jefe ya"
+   },
+   "audio": "media/S065/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.6,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "ya"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -131,7 +578,75 @@
    "escenario": "antiguo",
    "fuente": "Univ. de Chicago, Encyclopaedia Romana",
    "narracion": "Pero el cónsul nuevo recién asumía el quince de *marzo*.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "el",
+     "t0": 0.2,
+     "t1": 0.32
+    },
+    {
+     "w": "cónsul",
+     "t0": 0.32,
+     "t1": 0.66
+    },
+    {
+     "w": "nuevo",
+     "t0": 0.66,
+     "t1": 0.96
+    },
+    {
+     "w": "recién",
+     "t0": 0.96,
+     "t1": 1.32
+    },
+    {
+     "w": "asumía",
+     "t0": 1.32,
+     "t1": 1.7
+    },
+    {
+     "w": "el",
+     "t0": 1.7,
+     "t1": 1.82
+    },
+    {
+     "w": "quince",
+     "t0": 1.82,
+     "t1": 2.04
+    },
+    {
+     "w": "de",
+     "t0": 2.04,
+     "t1": 2.26
+    },
+    {
+     "w": "marzo.",
+     "t0": 2.26,
+     "t1": 2.56
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero el consul nuevo recien asumia el quince de marzo"
+   },
+   "audio": "media/S065/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 3.12,
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "golpe",
+     "w": "marzo"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -144,7 +659,97 @@
    },
    "escenario": "campo",
    "narracion": "Imaginate: se te incendia la casa y el bombero empieza en *marzo*.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Imaginate:",
+     "t0": 0,
+     "t1": 0.54
+    },
+    {
+     "w": "se",
+     "t0": 0.8,
+     "t1": 0.9
+    },
+    {
+     "w": "te",
+     "t0": 0.9,
+     "t1": 1.0
+    },
+    {
+     "w": "incendia",
+     "t0": 1.0,
+     "t1": 1.34
+    },
+    {
+     "w": "la",
+     "t0": 1.34,
+     "t1": 1.42
+    },
+    {
+     "w": "casa",
+     "t0": 1.42,
+     "t1": 1.68
+    },
+    {
+     "w": "y",
+     "t0": 1.68,
+     "t1": 2.08
+    },
+    {
+     "w": "el",
+     "t0": 2.08,
+     "t1": 2.18
+    },
+    {
+     "w": "bombero",
+     "t0": 2.18,
+     "t1": 2.5
+    },
+    {
+     "w": "empieza",
+     "t0": 2.5,
+     "t1": 2.74
+    },
+    {
+     "w": "en",
+     "t0": 2.74,
+     "t1": 2.88
+    },
+    {
+     "w": "marzo.",
+     "t0": 2.88,
+     "t1": 3.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "imaginate se te incendia la casa y el bombero empieza en marzo"
+   },
+   "audio": "media/S065/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 3.74,
+   "stickers": [
+    {
+     "n": "casa",
+     "en": "casa",
+     "a": 43
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 89,
+     "tipo": "golpe",
+     "w": "marzo"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -160,7 +765,75 @@
    "escenario": "antiguo",
    "fuente": "Univ. de Chicago, Encyclopaedia Romana",
    "narracion": "¿Qué hizo el Senado? ¡Adelantó el *año*! Primero de enero.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "hizo",
+     "t0": 0.18,
+     "t1": 0.36
+    },
+    {
+     "w": "el",
+     "t0": 0.36,
+     "t1": 0.48
+    },
+    {
+     "w": "Senado?",
+     "t0": 0.48,
+     "t1": 0.86
+    },
+    {
+     "w": "¡Adelantó",
+     "t0": 1.1,
+     "t1": 1.5
+    },
+    {
+     "w": "el",
+     "t0": 1.5,
+     "t1": 1.6
+    },
+    {
+     "w": "año!",
+     "t0": 1.6,
+     "t1": 1.8
+    },
+    {
+     "w": "Primero",
+     "t0": 1.8,
+     "t1": 2.2
+    },
+    {
+     "w": "de",
+     "t0": 2.2,
+     "t1": 2.42
+    },
+    {
+     "w": "enero.",
+     "t0": 2.42,
+     "t1": 2.66
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.9,
+    "tomas": 1,
+    "oido": "que hizo el senado adelanto el ano uno de enero"
+   },
+   "audio": "media/S065/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.22,
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "año"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -176,7 +849,85 @@
    "escenario": "interior",
    "fuente": "History",
    "narracion": "Mudaron el comienzo, pero nadie les cambió el *nombre* a los meses.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Mudaron",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "el",
+     "t0": 0.38,
+     "t1": 0.5
+    },
+    {
+     "w": "comienzo,",
+     "t0": 0.5,
+     "t1": 1.0
+    },
+    {
+     "w": "pero",
+     "t0": 1.12,
+     "t1": 1.22
+    },
+    {
+     "w": "nadie",
+     "t0": 1.22,
+     "t1": 1.46
+    },
+    {
+     "w": "les",
+     "t0": 1.46,
+     "t1": 1.64
+    },
+    {
+     "w": "cambió",
+     "t0": 1.64,
+     "t1": 1.94
+    },
+    {
+     "w": "el",
+     "t0": 1.94,
+     "t1": 2.02
+    },
+    {
+     "w": "nombre",
+     "t0": 2.02,
+     "t1": 2.24
+    },
+    {
+     "w": "a",
+     "t0": 2.24,
+     "t1": 2.38
+    },
+    {
+     "w": "los",
+     "t0": 2.38,
+     "t1": 2.5
+    },
+    {
+     "w": "meses.",
+     "t0": 2.5,
+     "t1": 2.72
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mudaron el comienzo pero nadie les cambio el nombre a los meses"
+   },
+   "audio": "media/S065/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 3.35,
+   "acentos": [
+    {
+     "f": 64,
+     "tipo": "golpe",
+     "w": "nombre"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -188,7 +939,96 @@
    "stickers": [],
    "escenario": "ciudad",
    "narracion": "Por eso brindás al final del mes *diez*. ¿Vos cuándo arrancarías el año?",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Por",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "eso",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "brindás",
+     "t0": 0.34,
+     "t1": 0.8
+    },
+    {
+     "w": "al",
+     "t0": 0.8,
+     "t1": 0.96
+    },
+    {
+     "w": "final",
+     "t0": 0.96,
+     "t1": 1.16
+    },
+    {
+     "w": "del",
+     "t0": 1.16,
+     "t1": 1.38
+    },
+    {
+     "w": "mes",
+     "t0": 1.38,
+     "t1": 1.54
+    },
+    {
+     "w": "diez.",
+     "t0": 1.54,
+     "t1": 1.78
+    },
+    {
+     "w": "¿Vos",
+     "t0": 2.2,
+     "t1": 2.56
+    },
+    {
+     "w": "cuándo",
+     "t0": 2.56,
+     "t1": 2.78
+    },
+    {
+     "w": "arrancarías",
+     "t0": 2.78,
+     "t1": 3.32
+    },
+    {
+     "w": "el",
+     "t0": 3.32,
+     "t1": 3.44
+    },
+    {
+     "w": "año?",
+     "t0": 3.44,
+     "t1": 3.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por eso brindas al final del mes diez vos cuando arrancarias el ano"
+   },
+   "audio": "media/S065/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 4.16,
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "diez"
+    },
+    {
+     "f": 106,
+     "tipo": "encuadre"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 39.22,
+ "musica": "musica/pad_ambar.wav"
 }

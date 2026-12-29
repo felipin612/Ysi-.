@@ -1,0 +1,132 @@
+{
+ "pieza": "S066",
+ "variante_elegida": "doble_compuerta_p30_f4.0",
+ "dnsmos_antes": {
+  "SIG": 3.468,
+  "BAK": 4.067,
+  "OVRL": 3.232,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.564,
+   "BAK": 4.173,
+   "OVRL": 3.368,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.0
+  },
+  "limite_30dB": {
+   "SIG": 3.568,
+   "BAK": 4.173,
+   "OVRL": 3.371,
+   "tramos": 4,
+   "soplido_reduccion_db": 0.9
+  },
+  "doble_pasada": {
+   "SIG": 3.584,
+   "BAK": 4.184,
+   "OVRL": 3.391,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.4
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.56,
+   "BAK": 4.173,
+   "OVRL": 3.363,
+   "tramos": 4,
+   "soplido_reduccion_db": 4.9
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.576,
+   "BAK": 4.187,
+   "OVRL": 3.383,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.2
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.576,
+   "BAK": 4.186,
+   "OVRL": 3.383,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.1
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.566,
+  "BAK": 4.187,
+  "OVRL": 3.374,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.0,
+  "despues": -8.2,
+  "reduccion_db": 6.2,
+  "cuadros": 107
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.0,
+   "300-1000Hz": 42.26,
+   "1000-3000Hz": 35.23,
+   "3000-6000Hz": 29.67,
+   "6000-10000Hz": 19.51,
+   "10000-16000Hz": 7.67
+  },
+  "despues": {
+   "80-300Hz": 38.58,
+   "300-1000Hz": 41.76,
+   "1000-3000Hz": 34.65,
+   "3000-6000Hz": 29.11,
+   "6000-10000Hz": 18.93,
+   "10000-16000Hz": 5.62
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.5,
+   "1000-3000Hz": -0.58,
+   "3000-6000Hz": -0.56,
+   "6000-10000Hz": -0.58,
+   "10000-16000Hz": -2.05
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.5,
+  "correlacion_con_espectro_de_voz": 0.982
+ },
+ "whisper": {
+  "palabras_antes": 129,
+  "palabras_despues": 130,
+  "diferencia": 0.0502,
+  "antes": "El pop del pochoclo no es la cáscara rompiéndose, y entonces que suena? Fíjate adentro de un grano. Hay una gotita de agua encerrada en una cáscara durísima. La calentaz se hace vapor y empuja, no tiene por dónde salir. A unos 180 grados la cáscara se rinde, adentro unas 10 atmósferas, una olla a presión tamaño uña. Zás se infla al doble y queda 8 veces menos denso. ¿Y por qué salta? Porque le sal",
+  "despues": "El pop del pochoclo no es la cáscara rompiéndose, y entonces ¿qué suena? Fíjate adentro de un grano. Hay una gotita de agua encerrada en una cáscara durísima. La calentaz se hace vapor y empuja, no tiene por dónde salir. A unos 180 grados la cáscara se rinde. Adentro unas 10 atmósferas, una olla a presión tamaño uña. Zas, se infla al doble y queda ocho veces menos denso. ¿Y por qué salta? ¿Por qué"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.5,
+  "final_lufs": -15.0,
+  "final_tp": -1.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 42.197,
+  "duracion_despues": 42.197,
+  "cuadros_antes": 1265,
+  "cuadros_despues": 1265,
+  "aac_kbps_antes": 105,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
