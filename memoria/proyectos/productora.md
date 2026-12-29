@@ -132,6 +132,20 @@ M0228 · error · productora · Se canceló la corrida, el workflow marcó reint
    solución: Cancelar las dos corridas, dejar P060 en cancelado y subir P061 limpio
    la próxima: Mirar las portadas ANTES de subir el pedido. Si hay que cancelar, esperar a que termine, traer main, dejar ese pedido en cancelado y crear uno nuevo. Tras un pull con autostash, buscar marcas de conflicto antes del commit
    fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
+M0230 · error · productora · Buffer dejó de publicar en YouTube con el plan gratis
+   qué: Publicar L009 en YouTube por Buffer el 28/12 21:50
+   falló: Rechazado por límite diario, aunque habían pasado 24 h 10 min; el 29/12 respondió que la publicación automática en YouTube no está disponible en el plan gratis por ahora
+   causa: Cambio del plan gratis de Buffer; no lo confirmó ninguna página abierta
+   solución: Subida privada por Composio con publishAt (pipeline/composio_youtube.py) y posts de Buffer a borrador
+   la próxima: No reprogramar YouTube en Buffer; tener siempre 1 pieza subida por adelantado por Composio
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+M0231 · error · productora · Windsor pausó las lecturas
+   qué: Pedir a Windsor las filas de YouTube de la mañana
+   falló: Lecturas pausadas: 4 cuentas conectadas y el plan gratis incluye 1
+   causa: Cambio de límite del plan gratis de Windsor
+   solución: YouTube por la API y Analytics con Composio; Instagram y TikTok por métricas de Buffer; pipeline/filas_sin_windsor.py
+   la próxima: No desconectar cuentas ni pagar; las acciones de Windsor siguen andando
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -176,4 +190,13 @@ M0223 · metodo · productora · Buffer: subir el video antes de crear el post
 M0226 · metodo · productora · Imágenes de ElevenLabs para portadas
    creative_generate_image (gpt-image-2.5-sunburst, 9:16, sin texto) = 95 créditos. Desde la nube no se puede bajar: voz_conector.yml tiene la entrada imagenes (ID=sesion/generacion/firma de preview_content.webp, mismo Expires que las frases). Recortar a <ID>_v.jpg y <ID>_h.jpg en render/public/portadas y poner miniatura.imagen.
    fuente: ciclo Producción 28/12 · registrada 2026-12-28T08:16
+M0232 · metodo · productora · YouTube por Composio con hora de salida
+   YOUTUBE_MULTIPART_UPLOAD_VIDEO en privado y PUT videos?part=status con publishAt y containsSyntheticMedia por proxy_execute. Funcionó con 95 MB (L009) y dos Shorts. Comparar el sha256 del release con el del GATE PASS antes de subir.
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+M0233 · metodo · productora · Portada vertical desde una imagen horizontal de ElevenLabs
+   gpt-image-2.5-sunburst devuelve 1280x720 y la vista previa es 1024x576. Pedir fondo de rayos de dos colores lisos, recortar al personaje y redibujar los rayos en 1080x1920. Para 16:9, correr el personaje a la derecha: el texto va a la izquierda.
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+M0234 · metodo · productora · Guion largo: evitar tramos planos
+   guion_check falla con 2 tramos de 3 frases que terminan en punto y tienen largo parecido. En un largo de 90 escenas salieron 25. Unir 'Capítulo dos:' con el título, y alternar preguntas y exclamaciones desde el primer borrador.
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
 

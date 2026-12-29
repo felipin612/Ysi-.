@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T08:26:41-03:00",
+ "actualizado": "2026-12-29T08:28:46-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Informe diario 28/12 enviado 20:00 ART",
+   "tarea": "31/12 cubierto; L009 reprogramado hoy 18:00 por Composio; guion de L010 listo. ElevenLabs 19.068 de 124.532. Motor 2D: fase 2 (C001), 10 piezas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T19:59:19-03:00",
+   "ultima_actividad": "2026-12-29T08:28:46-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,41 +19,41 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S063 (uvas), S064 (ventilador), I100-I103 al banco",
+   "tarea": "S065 (año nuevo), S066 (pochoclo); I104-I106 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:58-03:00",
+   "ultima_actividad": "2026-12-29T08:28:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S063 y S064: GUION OK; escaleta de L010",
+   "tarea": "S065, S066 y L010 (largo del 04/01): GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:58-03:00",
+   "ultima_actividad": "2026-12-29T08:28:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S063, S064 y fuentes de L010 abiertas",
+   "tarea": "S065, S066 y L010 con fuentes abiertas; cálculos propios de L010 marcados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:58-03:00",
+   "ultima_actividad": "2026-12-29T08:28:44-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S063 neon/archivo y S064 ocaso, motor 2D; portada de S064 con arte propio",
+   "tarea": "S065 noche/archivo y S066 stickman/rayosx, motor 2D; portada de S066 con arte de ElevenLabs",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:59-03:00",
+   "ultima_actividad": "2026-12-29T08:28:45-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "10 dibujos animados nuevos (uvas, campanario, ventilador…)",
+   "tarea": "9 dibujos animados nuevos; sin nubes bajo techo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:59-03:00",
+   "ultima_actividad": "2026-12-29T08:28:45-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "28/12 15:15: S046 publicado (Windsor, KfDNmOeP-S4); L009 programado 21:50; sin enlaces de largo pendientes",
+   "tarea": "S052 12:30 (Windsor) y L009 18:00 (Composio) programados; S039 30/12 y S047 31/12 ya subidos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T15:16:28-03:00",
+   "ultima_actividad": "2026-12-29T08:28:45-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "28/12 15:15: S056 y S057 publicados; S058 21:00 programado; 3 canales conectados",
+   "tarea": "31/12 programado: S065 13:00 y S066 21:00",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T15:16:28-03:00",
+   "ultima_actividad": "2026-12-29T08:28:45-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "28/12 15:15: S056 y S057 publicados; S058 19:30 programado",
+   "tarea": "31/12 programado: S065 12:30 y S066 19:30",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T15:16:29-03:00",
+   "ultima_actividad": "2026-12-29T08:28:45-03:00",
    "errores": [],
    "pendientes": []
   },

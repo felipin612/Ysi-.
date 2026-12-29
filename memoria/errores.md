@@ -2,6 +2,22 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0231 · error · productora · Windsor pausó las lecturas
+   qué: Pedir a Windsor las filas de YouTube de la mañana
+   falló: Lecturas pausadas: 4 cuentas conectadas y el plan gratis incluye 1
+   causa: Cambio de límite del plan gratis de Windsor
+   solución: YouTube por la API y Analytics con Composio; Instagram y TikTok por métricas de Buffer; pipeline/filas_sin_windsor.py
+   la próxima: No desconectar cuentas ni pagar; las acciones de Windsor siguen andando
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+
+M0230 · error · productora · Buffer dejó de publicar en YouTube con el plan gratis
+   qué: Publicar L009 en YouTube por Buffer el 28/12 21:50
+   falló: Rechazado por límite diario, aunque habían pasado 24 h 10 min; el 29/12 respondió que la publicación automática en YouTube no está disponible en el plan gratis por ahora
+   causa: Cambio del plan gratis de Buffer; no lo confirmó ninguna página abierta
+   solución: Subida privada por Composio con publishAt (pipeline/composio_youtube.py) y posts de Buffer a borrador
+   la próxima: No reprogramar YouTube en Buffer; tener siempre 1 pieza subida por adelantado por Composio
+   fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+
 M0228 · error · productora · Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull c
    qué: Corregir la portada de S063 con el pedido P060 ya en marcha
    falló: Se canceló la corrida, el workflow marcó reintentar y se relanzó solo; un pull con autostash dejó marcas de conflicto en P060.json y se subieron

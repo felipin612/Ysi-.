@@ -120,5 +120,13 @@
   "motivo": "nadie espera que un pochoclo tenga pata",
   "a_quien": "el que se come el pochoclo antes de la película"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: pochoclo asustado de ElevenLabs y '¿Quién hace pop?'.",
+  "voz": "12 tomas de Marcos; Whisper oyó 'pochoque lo haga pop' en s12. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: grano por dentro, vapor que empuja, pata que salta, vapor que sale.",
+  "recursos": "Sí: 6 dibujos animados nuevos.",
+  "ritmo": "12 escenas en 42 s.",
+  "profesional": "Cuadros revisados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: nadie espera que un pochoclo tenga pata."
+ }
 }
