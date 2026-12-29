@@ -10,7 +10,8 @@
   "Corregir en el piloto lo visto en la prueba de la Luna: el título tapa el borde de la Luna; brazos y piernas negros se pierden sobre fondos oscuros (contorno claro o color propio); hay un solo escenario (hacen falta al menos 2 distintos en el piloto).",
   "Hacer el piloto con el storyboard de un Short real y compararlo con Remotion según los criterios de r019. Si pasa, sale con el motor 2D.",
   "Fase 2 en dos pasos: primero 1 de los 2 Shorts diarios con motor2d y el otro con Remotion hasta juntar 5 piezas de cada uno; después, si se cumple el criterio, todos los Shorts nuevos.",
-  "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático."
+  "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático.",
+  "Agregado 29/12: para comparar motores no cuentan los Shorts frenados (menos de 100 vistas a las 48 h), porque casi nadie los vio; se informan aparte. Hoy son S050 (Remotion) y, si no se recupera, S052 (motor2d). El nuevo orden de salida en YouTube está en C007."
  ],
  "evidencia": "Prueba fase 0 revisada el 22/12 (release motor2d-prueba: MP4 de 13,1 s y 6 fotogramas): personaje e identidad propios, escenas llenas y cambios visuales claros. Todavía no hay datos de audiencia: que mejore la retención es una hipótesis.",
  "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
@@ -106,6 +107,11 @@
    "fecha": "2026-12-29",
    "que": "S065 (año nuevo) y S066 (pochoclo) con motor 2D, pedido P062 para el 31/12; 9 dibujos animados nuevos. S052 (motor 2D) sale hoy 12:30 en YouTube. Arreglo: bajo techo ya no aparecen nubes delante de la pared.",
    "falta": "Van 10 con motor 2D y 5 con Remotion. Uno de los dos del 01/01 va con Remotion."
+  },
+  {
+   "fecha": "2026-12-29",
+   "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S065 y S066 con motor2d, programadas en Instagram y TikTok para el 31/12). Producidas: 10 con motor2d y 5 con Remotion. En YouTube salieron S051 (1.239 vistas), S050 (32) y S052 (24 a las 8 horas).",
+   "falta": "Sin comparación posible. Con el orden de C007, 5 y 5 válidas en YouTube el 07/01 si ninguna se frena; medir desde el 09/01."
   }
  ],
  "resultado": null

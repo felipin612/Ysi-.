@@ -1,0 +1,30 @@
+{
+ "id": "C007",
+ "fecha": "2026-12-29",
+ "estado": "pendiente",
+ "prioridad": 0,
+ "urgente": true,
+ "titulo": "Corrección: Shorts de YouTube que se frenan en menos de 100 vistas; cambiar la vía de subida y adelantar los de Año Nuevo",
+ "decision": "Es una corrección urgente, por eso va aunque haya 3 órdenes abiertas. S050 quedó en 32 vistas y S052 va por 24 a las 8 horas; otros Shorts a esa altura ya tenían unas 900 a 1.100. Los tres Shorts frenados del canal se subieron por Windsor; ninguno de los 29 de Buffer. No está probado que Windsor sea la causa, pero cambiar de vía es gratis y reversible. Además, las doce uvas y el año nuevo estaban previstos en YouTube para el 07 y 09/01, ya vencidos.",
+ "que_hacer": [
+  "HACER PRIMERO el 30/12, antes de subir nada: el Short de las 12:30 (S053) se sube por Composio con pipeline/composio_youtube.py, `subir(\"S053\", <sha256 del último PASS>, \"2026-12-30T12:30:00-03:00\")`, y NO por Windsor. Miniatura por Windsor, como L009. Primero los datos de la mañana, después las subidas.",
+  "Desde el 30/12, los dos Shorts de cada día van por Composio, hasta juntar 10 publicados por esa vía (cuentan S039 y S047, ya subidos). Cupo: hoy alcanzó para 3 subidas; hacen falta 2 por día. S039 (30/12 18:00) y S047 (31/12 18:00) ya están subidos: el 30/12 subir S053 y, si queda cupo, S063 o S048.",
+  "Respaldo: si Composio da quotaExceeded para el Short de las 12:30, ese día se sube por Windsor, se anota la vía y no se pierde el lugar. Antes de repetir una subida con error, mirar la lista de videos: puede haber subido. Nunca subir la misma pieza por las dos vías.",
+  "Nuevo orden de las 12:30 en YouTube (pasarlo a youtube_segunda_via en data/calendar.json): 30/12 S053, 31/12 S063 (doce uvas), 01/01 S065 (por qué el año empieza en enero), 02/01 S055, 03/01 S057, 04/01 S054, 05/01 S060, 06/01 S056, 07/01 la pieza Remotion que se produce el 30/12 para el 01/01, 08/01 S058, 09/01 S061, 10/01 S064, 11/01 S066. Las 18:00 no cambian. Si S063 no puede salir el 31/12, no se publica después: pierde sentido.",
+  "Regla nueva: una pieza atada a una fecha sale en YouTube el mismo día que en Instagram y TikTok, o antes de esa fecha.",
+  "S050 y S052: no borrar, no volver a subir y no cambiarles título ni miniatura. El 30/12 a la mañana mirar otra vez las vistas de S052 y, con YOUTUBE_QUERY_ANALYTICS, sus países (dimensions country, filters video==CM3YZJ_rx_8). En S050, 27 de las 32 vistas vinieron de Alemania; en S051 los primeros países fueron Colombia, Argentina y Perú.",
+  "Anotar en data/posts la vía de cada subida y, en el informe, las vistas de cada Short a las 24 h con su vía. Actualizar CLAUDE.md (orden 'YouTube sale por Composio') con la vía nueva."
+ ],
+ "evidencia": "DATO (contador público de YouTube, 29/12 ~20:45, 40 Shorts): por Windsor 3 de 11 quedaron bajo 100 vistas (S050 con 32, S052 con 24 a las 8 h, y el de Cortés del 10/12 con 9); por Buffer, 0 de 29 (el menor, 120). Si la vía no importara, una diferencia así o mayor saldría por azar cerca del 2 % de las veces, pero el corte de 100 se eligió mirando los datos y S052 todavía puede subir. DATO: S050 y S052 figuran públicos, procesados y no marcados para niños. DATO: S050 se vio al 54 %, así que el problema no parece el video, aunque son solo 21 vistas con interés. DATO: YouTube reconoció el 21/12 una falla con Shorts en 0 vistas y caídas de vistas e impresiones; el título de su hilo oficial dice 'FIXED' (no pudimos leer el contenido ni la fecha del arreglo) y hay creadores que la reportan desde el 1 y 2/12. HIPÓTESIS A: la vía de Windsor influye. HIPÓTESIS B: es la falla de YouTube, que nos tocó al azar. La prueba ayuda a separarlas.",
+ "fuentes": [
+  "https://support.google.com/youtube/thread/482113939?hl=en",
+  "https://www.buzzincontent.com/news/youtube-shorts-showing-0-views-youtube-confirms-glitch-and-says-a-fix-is-coming-12932544",
+  "https://slicecut.io/blog/youtube-shorts-0-views-youtube-calls-the-bug-fixed-but-judge-those/",
+  "data/ceo/datos/2026-12-29_filas_pub.json"
+ ],
+ "metrica": "Shorts de YouTube con menos de 100 vistas a las 48 h de salir, según la vía de subida",
+ "linea_base": "Windsor 3 de 11 (27 %); Buffer 0 de 29",
+ "criterio": "Con 10 Shorts subidos por Composio y al menos 48 h cada uno: 0 o 1 frenados, funciona y Composio queda como vía fija; 3 o más, la vía no era la causa y se vuelve a repartir entre Windsor y Composio; 2, seguir hasta 20. Para revertir: volver a subir el Short de las 12:30 por Windsor, como en youtube_segunda_via.",
+ "avance": [],
+ "resultado": null
+}

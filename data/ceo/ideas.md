@@ -89,3 +89,12 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 
 ## Actualización del punto 7 · Guiones iguales (28/12)
 - **Dato propio:** "ojo" aparecía en los guiones de S052 a S056. De los ocho siguientes (S057 a S064), solo en S062. Ese giro ya se corrigió sin orden. Los 13 siguen cerrando con una pregunta o un pedido al público, como pidió Felipe.
+
+## 12. Decirle a YouTube que los videos están en español (29/12) · en espera de C007
+- **Dato propio (YouTube Analytics, 29/12):** 27 de las 32 vistas de S050, frenado, vinieron de Alemania. En S051, que funcionó, los primeros países fueron Colombia, Argentina y Perú. `composio_youtube.py` no envía el idioma del video ni del audio.
+- **Hipótesis:** sin idioma declarado, YouTube a veces prueba el Short con público que no habla español. Es un solo caso: S052 todavía no tiene países y otros Shorts sin idioma declarado por nosotros funcionaron.
+- **Prueba:** agregar `defaultLanguage` y `defaultAudioLanguage` en español a las subidas. No va ahora para no mezclarla con el cambio de vía de C007.
+
+## Actualización del punto 9 · Preguntas en TikTok (29/12)
+- **Dato propio (corregido el error de los 'sin dato'):** los Shorts que empiezan con pregunta tienen menos vistas en TikTok (mediana 255,5 contra 458; n = 8 y 37), aunque se miran más segundos (10,3 contra 6,2). Contradice la idea de que la pregunta conviene siempre.
+- **Cuidado:** casi todos son recientes y todavía suman vistas. Refuerza que haga falta la prueba de 5 y 5 en la misma semana.
