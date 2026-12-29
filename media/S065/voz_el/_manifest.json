@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-29",
+ "frases": {
+  "s01": {
+   "text": "Diciembre quiere decir diez. ¡Y es el mes doce!",
+   "generation_id": "UzPo454ZROmU8HXWaXnh"
+  },
+  "s02": {
+   "text": "Septiembre es siete, octubre es ocho… ¿Quién contó mal?",
+   "generation_id": "Kq7uKAXlhXSklQMeoj9N"
+  },
+  "s03": {
+   "text": "Nadie. En la Roma antigua, el año arrancaba en marzo.",
+   "generation_id": "NNkBRrnK6aKxU8KbTBRB"
+  },
+  "s04": {
+   "text": "Marzo, por Marte, dios de la guerra: ahí salían a pelear.",
+   "generation_id": "YpPSaNev9FfXx2tNkGNO"
+  },
+  "s05": {
+   "text": "¿Y quién lo mudó a enero? Según la historia más contada, una guerra.",
+   "generation_id": "L3RVDSXdyPVDcGvpUjXW"
+  },
+  "s06": {
+   "text": "¡Se rebela Hispania! Resulta que Roma necesita un jefe ya.",
+   "generation_id": "cud97YGtOoo2tfp95aVJ"
+  },
+  "s07": {
+   "text": "Pero el cónsul nuevo recién asumía el quince de marzo.",
+   "generation_id": "PzRg2lfzWrlyTdodLjLO"
+  },
+  "s08": {
+   "text": "Imaginate: se te incendia la casa y el bombero empieza en marzo.",
+   "generation_id": "V8NUjYPtZIRu6xPUd30N"
+  },
+  "s09": {
+   "text": "¿Qué hizo el Senado? ¡Adelantó el año! Primero de enero.",
+   "generation_id": "sbSopbakDStAp9Xcewbb"
+  },
+  "s10": {
+   "text": "Mudaron el comienzo, pero nadie les cambió el nombre a los meses.",
+   "generation_id": "YJ5BEODyVGLXVtnxjayd"
+  },
+  "s11": {
+   "text": "Por eso brindás al final del mes diez. ¿Vos cuándo arrancarías el año?",
+   "generation_id": "9k305xagfoMWIcOKXxIJ"
+  }
+ }
+}

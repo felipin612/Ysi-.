@@ -47,7 +47,7 @@ export async function crearFondo({ W, H, tema: T, escenario = 'campo', semilla =
       e.position.set((r() - 0.5) * AW, piso + r() * (H * 0.75 + 200), -95);
       e.userData.f = r() * 6; capaE.add(e); estrellas.push(e);
     }
-  } else {
+  } else if (!['interior', 'oficina', 'laboratorio'].includes(escenario)) { /* 29/12: bajo techo no hay sol ni nubes delante de la pared */
     const sol = circulo(120, T.sol, -96); sol.position.set(W * 0.28, H * 0.3, -96); mk(0.06).add(sol);
     const nubes = mk(0.15);
     for (let i = 0; i < 4; i++) {

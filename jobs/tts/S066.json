@@ -1,0 +1,80 @@
+{
+ "id": "S066",
+ "formato": "9:16",
+ "out_dir": "media/S066/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El pop del pochoclo no es la cáscara rompiéndose.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Y entonces qué suena? Fijate adentro de un grano.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Hay una gotita de agua, encerrada en una cáscara durísima.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "La calentás, se hace vapor y empuja. ¡No tiene por dónde salir!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "A unos ciento ochenta grados, la cáscara se rinde.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Adentro, unas diez atmósferas: ¡una olla a presión tamaño uña!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¡Zas! Se infla al doble y queda ocho veces menos denso.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¿Y por qué salta? Porque le sale una pata.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Es de almidón: se aplasta contra la olla y lo lanza, como un resorte.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Gira más de una vuelta en el aire. Un gimnasta, ni eso.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Y el pop? Creen que es el vapor, que se escapa de golpe.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "Cuando tu pochoclo haga pop, saludá al vapor. ¿Dulce o salado?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

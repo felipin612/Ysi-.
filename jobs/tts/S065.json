@@ -1,0 +1,74 @@
+{
+ "id": "S065",
+ "formato": "9:16",
+ "out_dir": "media/S065/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Diciembre quiere decir diez. ¡Y es el mes doce!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "Septiembre es siete, octubre es ocho… ¿Quién contó mal?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Nadie. En la Roma antigua, el año arrancaba en marzo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Marzo, por Marte, dios de la guerra: ahí salían a pelear.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Y quién lo mudó a enero? Según la historia más contada, una guerra.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¡Se rebela Hispania! Resulta que Roma necesita un jefe ya.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Pero el cónsul nuevo recién asumía el quince de marzo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Imaginate: se te incendia la casa y el bombero empieza en marzo.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Qué hizo el Senado? ¡Adelantó el año! Primero de enero.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Mudaron el comienzo, pero nadie les cambió el nombre a los meses.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Por eso brindás al final del mes diez. ¿Vos cuándo arrancarías el año?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

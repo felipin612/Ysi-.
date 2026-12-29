@@ -1,0 +1,223 @@
+{
+ "id": "S066",
+ "tema": "stickman",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I076",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-29",
+  "notas": "Páginas abiertas el 29/12. Virot y Ponomarenko, J. R. Soc. Interface 2015 (PMC4345489): el agua del grano hierve y la cáscara se rompe por la presión del vapor; a 180 °C estallaron 48 de 50; presión estimada de unos 10 bar; 'becomes two times larger and eight times less dense'; salta con una pata de almidón que se comprime contra el suelo; proponen que el pop lo causa la salida del vapor; 'the most part of fractures... are not correlated to any sound'. Scientific American: 'the kernel's splitting is not the source of the sound'; la pata se comprime y suelta como un resorte. IFLScience: gira unos 490 grados, un gimnasta unos 300. El origen del sonido es una propuesta: el guion dice 'creen'. Olla a presión y uña: comparaciones propias."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Qué hace *pop*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pochoclo_infla",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Scientific American, 2015",
+   "narracion": "El *pop* del pochoclo no es la cáscara rompiéndose.",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué *suena*?",
+   "pose": "piensa",
+   "iconos": [
+    "lupa"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¿Y entonces qué *suena*? Fijate adentro de un grano.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Agua",
+    "*encerrada*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "grano_corte",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Virot y Ponomarenko, 2015",
+   "narracion": "Hay una gotita de *agua*, encerrada en una cáscara durísima.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "El vapor",
+    "*empuja*"
+   ],
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "grano_vapor",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "laboratorio",
+   "fuente": "Virot y Ponomarenko, 2015",
+   "narracion": "La calentás, se hace *vapor* y empuja. ¡No tiene por dónde salir!",
+   "id": "s04"
+  },
+  {
+   "tipo": "numero",
+   "valor": 180,
+   "sufijo": " °C",
+   "etiqueta": "estallan casi todos",
+   "pose": "mira_arriba",
+   "iconos": [
+    "termometro"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Virot y Ponomarenko, 2015",
+   "narracion": "A unos *ciento ochenta* grados, la cáscara se rinde.",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 10,
+   "prefijo": "~",
+   "etiqueta": "atmósferas de presión",
+   "pose": "sorpresa",
+   "iconos": [
+    "pulgar"
+   ],
+   "stickers": [],
+   "escenario": "laboratorio",
+   "fuente": "Virot y Ponomarenko, 2015 · estimación",
+   "narracion": "Adentro, unas diez *atmósferas*: ¡una olla a presión tamaño uña!",
+   "id": "s06"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Tamaño",
+    "puntos": [
+     "el doble"
+    ]
+   },
+   "b": {
+    "titulo": "Densidad",
+    "puntos": [
+     "8 veces menos"
+    ]
+   },
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pochoclo_infla",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "interior",
+   "fuente": "Virot y Ponomarenko, 2015",
+   "narracion": "¡Zas! Se infla al *doble* y queda ocho veces menos denso.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¡Le sale",
+    "una *pata*!"
+   ],
+   "pose": "duda",
+   "iconos": [
+    "zapatilla"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Virot y Ponomarenko, 2015",
+   "narracion": "¿Y por qué *salta*? Porque le sale una pata.",
+   "id": "s08"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Pata de almidón:",
+    "un *resorte*"
+   ],
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pata_salta",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "laboratorio",
+   "fuente": "Virot y Ponomarenko, 2015 · Scientific American",
+   "narracion": "Es de almidón: se aplasta contra la olla y lo lanza, como un *resorte*.",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pochoclo_gira",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "interior",
+   "fuente": "IFLScience, 2015",
+   "narracion": "Gira más de una *vuelta* en el aire. Un gimnasta, ni eso.",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Es el *vapor*",
+    "que se escapa"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "vapor_pop",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "interior",
+   "fuente": "Virot y Ponomarenko, 2015 · hipótesis de los autores",
+   "narracion": "¿Y el pop? Creen que es el *vapor*, que se escapa de golpe.",
+   "id": "s11"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Dulce o *salado*?",
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pochoclo_infla",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "interior",
+   "narracion": "Cuando tu *pochoclo* haga pop, saludá al vapor. ¿Dulce o salado?",
+   "id": "s12"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-29",
+ "frases": {
+  "s01": {
+   "text": "El pop del pochoclo no es la cáscara rompiéndose.",
+   "generation_id": "jS05KRTEinOMTmNGK8bQ"
+  },
+  "s02": {
+   "text": "¿Y entonces qué suena? Fijate adentro de un grano.",
+   "generation_id": "k31lrj3d4FC5m4aOjMjh"
+  },
+  "s03": {
+   "text": "Hay una gotita de agua, encerrada en una cáscara durísima.",
+   "generation_id": "TSA7IEV5iavHPP38zqQr"
+  },
+  "s04": {
+   "text": "La calentás, se hace vapor y empuja. ¡No tiene por dónde salir!",
+   "generation_id": "Rx9sZwbj84RZkJmaLjHf"
+  },
+  "s05": {
+   "text": "A unos ciento ochenta grados, la cáscara se rinde.",
+   "generation_id": "pTkka8N2GmVdbqL7Oob9"
+  },
+  "s06": {
+   "text": "Adentro, unas diez atmósferas: ¡una olla a presión tamaño uña!",
+   "generation_id": "hyEfIzGphSUeD4pm6QPX"
+  },
+  "s07": {
+   "text": "¡Zas! Se infla al doble y queda ocho veces menos denso.",
+   "generation_id": "JVgznOGBzLqzKzctefzi"
+  },
+  "s08": {
+   "text": "¿Y por qué salta? Porque le sale una pata.",
+   "generation_id": "zlSdChWxoxQMnaMmLt9R"
+  },
+  "s09": {
+   "text": "Es de almidón: se aplasta contra la olla y lo lanza, como un resorte.",
+   "generation_id": "svKHlQBgoFMKbWCEwHxI"
+  },
+  "s10": {
+   "text": "Gira más de una vuelta en el aire. Un gimnasta, ni eso.",
+   "generation_id": "M5AGwuBbfaJtq4oDpkxW"
+  },
+  "s11": {
+   "text": "¿Y el pop? Creen que es el vapor, que se escapa de golpe.",
+   "generation_id": "eMm5XxCe7gpNuAgY2zj8"
+  },
+  "s12": {
+   "text": "Cuando tu pochoclo haga pop, saludá al vapor. ¿Dulce o salado?",
+   "generation_id": "ykFKEtRdZVurjFhYkDWI"
+  }
+ }
+}

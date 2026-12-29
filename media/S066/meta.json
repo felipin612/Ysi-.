@@ -1,0 +1,124 @@
+{
+ "id": "S066",
+ "idea": "I076",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué explota el pochoclo? El pop no es lo que creés",
+ "descripcion": "Adentro de cada grano de maíz pisingallo hay agua encerrada. Al calentarlo se hace vapor y empuja la cáscara hasta romperla: en un estudio de Emmanuel Virot y Alexandre Ponomarenko (2015), 48 de 50 granos estallaron a 180 °C, con una presión que los autores estiman en unas 10 atmósferas. El pochoclo queda el doble de grande y unas ocho veces menos denso. Salta porque le sale una pata de almidón que se aplasta contra la olla y se suelta como un resorte, y gira más de una vuelta (unos 490 grados). ¿Y el pop? No coincide con la rotura de la cáscara: los autores proponen que lo hace el vapor al escaparse de golpe. Es una propuesta de ese estudio, no un tema cerrado.\n\nPochoclo, palomitas, canchita, cabritas o pipoca: el mismo grano.\n\nFuentes:\n- Virot y Ponomarenko (2015), Popcorn: critical temperature, jump and sound, J. R. Soc. Interface. https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489\n- Scientific American (2015), Popcorn Physics 101. https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/\n- IFLScience (2015), Why Does Popcorn Pop? https://www.iflscience.com/why-does-popcorn-pop-27216\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #pochoclo #palomitas #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué explota el pochoclo",
+  "palomitas de maíz",
+  "pochoclo",
+  "ciencia en la cocina",
+  "física",
+  "vapor",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "Ese pop no es la cáscara rompiéndose. Y sí: al pochoclo le sale una pata. ¿Dulce o salado? Etiquetá al que se come la mitad antes de la peli. #pochoclo #palomitas #datoscuriosos",
+ "miniatura": {
+  "idea": "El pochoclo grita y no es la cáscara",
+  "texto": "¿Quién hace *pop*?",
+  "composicion": "titular",
+  "imagen": "portadas/S066",
+  "protagonista": "exclamacion",
+  "pose": "susto",
+  "paleta": "espacio",
+  "patron": "rayos",
+  "referencias": [
+   "Physics Today y CBS News (vistas en la búsqueda del 29/12): cuadros reales de cámara rápida → se toma el instante del estallido, dibujado y con cara",
+   "IFLScience: titula con la pregunta → pregunta más corta y sobre el sonido",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "El pop del pochoclo no es la cáscara rompiéndose.",
+  "tipo": "contradicción",
+  "alternativas": [
+   "¿Por qué explota el pochoclo?",
+   "Al pochoclo le sale una pata y salta.",
+   "Cada grano de maíz es una olla a presión."
+  ],
+  "evaluacion": [
+   {
+    "texto": "El pop del pochoclo no es la cáscara rompiéndose.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué explota el pochoclo?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 4
+   },
+   {
+    "texto": "Al pochoclo le sale una pata y salta.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Cada grano de maíz es una olla a presión.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "No pregunta lo de siempre (por qué explota): niega lo que todos creen sobre un sonido que cualquiera puede escuchar en la cabeza."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te mete adentro del grano",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "una olla a presión tamaño uña",
+   "lo lanza, como un resorte"
+  ],
+  "chistes": [
+   "Un gimnasta, ni eso"
+  ],
+  "giro": "le sale una pata",
+  "remate": "saludá al vapor",
+  "curva": "sonido que no es → adentro del grano → vapor → 180 grados → olla enana → doble de tamaño → pata → voltereta → vapor → dulce o salado"
+ },
+ "remate_alternativas": [
+  "Hoy a la noche, escuchá al vapor.",
+  "Mirá la olla de vidrio: vas a ver la pata."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "creencia falsa → viaje al interior → presión que sube → salto absurdo → respuesta del sonido",
+  "preguntas_abiertas": [
+   "¿Y entonces qué suena?",
+   "¿Y por qué salta?"
+  ],
+  "revelaciones": [
+   "Porque le sale una pata",
+   "Creen que es el vapor, que se escapa de golpe"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s08: a un pochoclo le sale una pata"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última frase vuelve al pop del principio, ya con otro dueño"
+ },
+ "compartible": {
+  "tipo": "dificil_de_creer",
+  "motivo": "nadie espera que un pochoclo tenga pata",
+  "a_quien": "el que se come el pochoclo antes de la película"
+ },
+ "control_calidad": {}
+}

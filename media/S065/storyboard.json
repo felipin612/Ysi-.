@@ -1,0 +1,194 @@
+{
+ "id": "S065",
+ "tema": "noche",
+ "escenario": "ciudad",
+ "categoria": "E",
+ "idea": "I101",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "comparar_motor": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-29",
+  "notas": "Páginas abiertas el 29/12. History: los romanos celebraron el comienzo del año en marzo durante siglos; septiembre y diciembre significan séptimo y décimo mes; en 153 a. C. los cargos pasan a empezar el 1 de enero. Encyclopaedia Romana (Univ. de Chicago): marzo por Marte, comienzo de la temporada de campañas; desde 222 a. C. los cónsules asumían el 15 de marzo; por la rebelión en Hispania el Senado decretó el 1 de enero como comienzo del nuevo año civil. DESACUERDO: Xataka cita a Jörg Rüpke, para quien enero ya era el primer mes y solo cambió el año de los cónsules; History habla de una decisión administrativa. Por eso el guion dice 'según la historia más contada' y la descripción lo aclara. La casa en llamas es una comparación propia."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Diciembre = *10*?",
+   "pose": "sorpresa",
+   "iconos": [
+    "calendario"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "History",
+   "narracion": "Diciembre quiere decir *diez*. ¡Y es el mes doce!",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "7, 8, 9, 10…",
+    "¿contaron *mal*?"
+   ],
+   "pose": "duda",
+   "iconos": [
+    "calculadora"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "History",
+   "narracion": "Septiembre es siete, octubre es ocho… ¿Quién contó *mal*?",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Empezaba",
+    "en *marzo*"
+   ],
+   "pose": "señala",
+   "iconos": [
+    "columna"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "History",
+   "narracion": "Nadie. En la Roma antigua, el año arrancaba en *marzo*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Marzo,",
+    "por *Marte*"
+   ],
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "casco_romano",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "antiguo",
+   "fuente": "Univ. de Chicago, Encyclopaedia Romana",
+   "narracion": "Marzo, por *Marte*, dios de la guerra: ahí salían a pelear.",
+   "id": "s04"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién lo *mudó*?",
+   "pose": "piensa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mes_mudanza",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "ciudad",
+   "fuente": "Univ. de Chicago, Encyclopaedia Romana · versión discutida",
+   "narracion": "¿Y quién lo mudó a *enero*? Según la historia más contada, una guerra.",
+   "id": "s05"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Hispania",
+    "se *rebela*"
+   ],
+   "pose": "susto",
+   "iconos": [
+    "espada",
+    "escudo"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "Univ. de Chicago, Encyclopaedia Romana",
+   "narracion": "¡Se rebela Hispania! Resulta que Roma necesita un jefe *ya*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Asumía el",
+    "15 de *marzo*"
+   ],
+   "pose": "mira_arriba",
+   "iconos": [
+    "pergamino"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "Univ. de Chicago, Encyclopaedia Romana",
+   "narracion": "Pero el cónsul nuevo recién asumía el quince de *marzo*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "casa_fuego",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "campo",
+   "narracion": "Imaginate: se te incendia la casa y el bombero empieza en *marzo*.",
+   "id": "s08"
+  },
+  {
+   "tipo": "numero",
+   "tema": "archivo",
+   "valor": 153,
+   "sufijo": " a. C.",
+   "etiqueta": "el año civil pasa al 1 de enero",
+   "pose": "festejo",
+   "iconos": [
+    "trofeo"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "Univ. de Chicago, Encyclopaedia Romana",
+   "narracion": "¿Qué hizo el Senado? ¡Adelantó el *año*! Primero de enero.",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los *nombres*",
+    "quedaron viejos"
+   ],
+   "pose": "explica",
+   "iconos": [
+    "libro"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "History",
+   "narracion": "Mudaron el comienzo, pero nadie les cambió el *nombre* a los meses.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cuándo *empieza*?",
+   "pose": "festejo",
+   "iconos": [
+    "regalo"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "narracion": "Por eso brindás al final del mes *diez*. ¿Vos cuándo arrancarías el año?",
+   "id": "s11"
+  }
+ ]
+}

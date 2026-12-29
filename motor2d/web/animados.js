@@ -335,7 +335,93 @@ function silla_sola() {
   return { g, ancho: 420, update(tl) { g.rotation.z = 0.025 * Math.sin(tl * 7); zz.forEach(({ k, i }) => { const q = (tl / 2 + i / 3) % 1; k.position.set(20 + 130 * q, 70 + 190 * q, 0.3); const s = (0.5 + 0.7 * q) * Math.min(1, (1 - q) * 5); k.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); v.forEach(({ o, i }) => { const q = (tl / 1.0 + i / 3) % 1; o.position.set(230 - 460 * q, 150 - i * 110, 0.2); const s = Math.sin(q * Math.PI); o.scale.set(Math.max(0.001, s), Math.max(0.001, s), 1); }); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola };
+// Cara simple (ojos que parpadean y boca) para los objetos con vida.
+const cara = (y, tam = 1, boca = 'feliz') => {
+  const k = new THREE.Group(); const oj = [-1, 1].map((s) => { const o = new THREE.Group(); o.add(elipse(20 * tam, 26 * tam, TINTA, 0.5), circulo(7 * tam, '#FFFFFF', 0.51, 14)); o.children[1].position.set(6 * tam, 9 * tam, 0.51); o.position.set(s * 46 * tam, y, 0.5); k.add(o); return o; });
+  if (boca === 'susto') { const b = elipse(18 * tam, 24 * tam, TINTA, 0.5); b.position.set(0, y - 58 * tam, 0.5); k.add(b); } else k.add(trazo(arco(0, y - 38 * tam, 28 * tam, 22 * tam, Math.PI * 1.1, Math.PI * 1.9, 12), 10 * tam, TINTA, 0.5));
+  return { k, parpadeo(tl) { const f = tl % 2.3; const s = f > 2.15 ? 0.12 : 1; oj.forEach((o) => { o.scale.y = s; }); } };
+};
+
+// La hoja de Año Nuevo se muda: calendario con patitas y valija, caminando.
+function mes_mudanza() {
+  const g = new THREE.Group(), cu = new THREE.Group();
+  cu.add(caja4(-130, -120, 130, 190, '#FFFFFF', 0.1), caja4(-130, 110, 130, 190, '#E5484D', 0.12)); for (const x of [-70, 70]) cu.add(trazo([[x, 165], [x, 225]], 26, TINTA, 0.14), trazo([[x, 170], [x, 220]], 11, '#C9CED6', 0.15));
+  const c = cara(30); cu.add(c.k);
+  const pata = [-1, 1].map((s) => { const p = new THREE.Group(); p.add(trazo([[0, 0], [0, -92], [34, -92]], 30, TINTA, 0), trazo([[0, 0], [0, -90], [30, -90]], 13, '#FFD23F', 0.01)); p.position.set(s * 52, -118, 0); g.add(p); return { p, s }; });
+  const v = new THREE.Group(); v.add(trazo([[-34, 4], [-34, 40], [34, 40], [34, 4]], 16, TINTA, 0.3), caja4(-88, -106, 88, 6, '#B9713A', 0.31), caja4(-52, -106, -30, 6, '#7A4520', 0.33, 6), caja4(30, -106, 52, 6, '#7A4520', 0.33, 6)); v.position.set(196, -40, 0.3); g.add(cu, v);
+  return { g, ancho: 520, update(tl) { const f = tl * 7; pata.forEach(({ p, s }) => { p.rotation.z = 0.5 * Math.sin(f) * s; }); cu.position.y = 9 * Math.abs(Math.sin(f)); cu.rotation.z = 0.04 * Math.sin(f); v.rotation.z = 0.16 * Math.sin(f + 0.6); v.position.y = -40 + 8 * Math.abs(Math.sin(f)); c.parpadeo(tl); } };
+}
+
+// Casco de legionario con penacho que flamea y ojos que miran a los lados.
+function casco_romano() {
+  const g = new THREE.Group(); const pen = [...Array(9)].map((_, i) => { const a = Math.PI * (0.12 + 0.76 * i / 8); const o = new THREE.Group(); o.add(trazo([[0, 0], [0, 92]], 62, TINTA, 0), trazo([[0, 4], [0, 88]], 42, i % 2 ? '#E5484D' : '#C22F35', 0.01)); o.position.set(Math.cos(a) * 168, 40 + Math.sin(a) * 168, i * 0.002); g.add(o); return { o, a, i }; });
+  const cas = [...arco(0, 40, 180, 180, 0, Math.PI, 30), [-180, -60], [180, -60]]; g.add(poligono(cas, '#E9B949', 0.1), contorno(cas, 14, 0.11), caja4(-180, -70, 180, -14, '#C98F2C', 0.13));
+  const hueco = [[-120, -76], [120, -76], [104, -210], [-104, -210]]; g.add(poligono(hueco, '#F2C7A5', 0.05), contorno(hueco, 12, 0.06));
+  for (const s of [-1, 1]) { const m = [[s * 178, -70], [s * 104, -70], [s * 66, -214], [s * 118, -240], [s * 164, -190]]; g.add(poligono(m, '#E9B949', 0.2), contorno(m, 12, 0.21)); }
+  const oj = [-1, 1].map((s) => { const o = new THREE.Group(); o.add(elipse(26, 24, '#FFFFFF', 0.15), circulo(12, TINTA, 0.16, 18)); o.position.set(s * 42, -108, 0.15); g.add(o); return o; }); const bo = trazo([[-26, -172], [26, -172]], 11, TINTA, 0.16); g.add(bo);
+  return { g, ancho: 480, update(tl) { pen.forEach(({ o, a, i }) => { o.rotation.z = a - Math.PI / 2 + 0.13 * Math.sin(tl * 6 - i * 0.7); }); oj.forEach((o) => { o.children[1].position.x = 10 * Math.sin(tl * 2.4); }); g.rotation.z = 0.03 * Math.sin(tl * 2.4); } };
+}
+
+// Casa con fuego en el techo y las ventanas (exagerado, cartoon).
+function casa_fuego() {
+  const g = new THREE.Group(); const te = [[-210, 40], [210, 40], [0, 200]];
+  const llama = (x, y, e, i) => { const k = new THREE.Group(); const p = [[-58, 0], [-70, 60], [-34, 110], [-20, 70], [4, 180], [34, 84], [50, 116], [70, 56], [56, 0]]; const q = p.map(([a, b]) => [a * 0.55, b * 0.55]); k.add(poligono(p, '#FF6B2C', 0), contorno(p, 12, 0.01), poligono(q, '#FFD23F', 0.02)); k.position.set(x, y, 0.3); g.add(k); return { k, e, i }; };
+  g.add(caja4(-160, -240, 160, 44, '#FFE3B0', 0), poligono(te, '#C0392B', 0.1), contorno(te, 14, 0.11), caja4(-44, -240, 44, -90, '#8A5A2B', 0.12), caja4(-132, -70, -60, 6, '#2A2638', 0.12), caja4(60, -70, 132, 6, '#2A2638', 0.12));
+  const L = [llama(-96, 96, 0.9, 0), llama(20, 150, 1.15, 1), llama(120, 84, 0.8, 2), llama(-96, -66, 0.5, 3), llama(96, -66, 0.5, 4)];
+  return { g, ancho: 460, update(tl) { L.forEach(({ k, e, i }) => { k.scale.set(e * (1 + 0.1 * Math.sin(tl * 13 + i * 2)), e * (1 + 0.22 * Math.sin(tl * 11 + i * 1.7)), 1); }); } };
+}
+
+const GRANO = [[0, 215], [-74, 178], [-138, 92], [-166, -20], [-140, -128], [-76, -196], [0, -216], [76, -196], [140, -128], [166, -20], [138, 92], [74, 178]];
+const suave = (p, n = 5) => { const c = new THREE.CatmullRomCurve3(p.map(([x, y]) => new THREE.Vector3(x, y, 0)), true); return c.getPoints(p.length * n).slice(0, -1).map((v) => [v.x, v.y]); };
+const nubePts = (r, bultos, amp, n = 72) => Array.from({ length: n }, (_, i) => { const a = i / n * Math.PI * 2; const q = r * (1 + amp * Math.abs(Math.sin(a * bultos / 2))); return [Math.cos(a) * q, Math.sin(a) * q]; });
+const pocho = (r) => { const k = new THREE.Group(); const p = nubePts(r, 7, 0.32); k.add(poligono(p, '#FFF6DC', 0), contorno(p, 12, 0.02)); for (const [a, q] of [[0.5, 0.45], [2.3, 0.5], [4.1, 0.42]]) k.add(trazo(arco(Math.cos(a) * r * q, Math.sin(a) * r * q, r * 0.3, r * 0.26, a - 1.1, a + 1.1, 12), 11, '#E8C77A', 0.03)); return k; };
+
+// Grano de maíz cortado al medio: cáscara gruesa, almidón y la gota de agua que tiembla adentro.
+function grano_corte() {
+  const g = new THREE.Group(); const p = suave(GRANO), q = p.map(([x, y]) => [x * 0.8, y * 0.82]); g.add(poligono(p, '#E39A1E', 0), contorno(p, 14, 0.01), poligono(q, '#FFF1C2', 0.02), contorno(q, 7, 0.03));
+  const go = new THREE.Group(); const d = suave([[0, 92], [34, 22], [44, -22], [0, -58], [-44, -22], [-34, 22]]); go.add(poligono(d, '#38B6FF', 0.1), contorno(d, 11, 0.11)); const br = elipse(9, 16, '#FFFFFF', 0.12); br.position.set(-16, -8, 0.12); go.add(br); g.add(go);
+  return { g, ancho: 400, update(tl) { go.scale.set(1 + 0.07 * Math.sin(tl * 5), 1 - 0.07 * Math.sin(tl * 5), 1); go.position.set(5 * Math.sin(tl * 2.2), -20 + 8 * Math.sin(tl * 3), 0.1); g.rotation.z = 0.04 * Math.sin(tl * 1.8); } };
+}
+
+// Lo mismo, pero el agua ya es vapor: burbujas que chocan contra la cáscara y flechas que empujan hacia afuera.
+function grano_vapor() {
+  const g = new THREE.Group(), cu = new THREE.Group(); const p = suave(GRANO), q = p.map(([x, y]) => [x * 0.8, y * 0.82]); cu.add(poligono(p, '#E0661E', 0), contorno(p, 14, 0.01), poligono(q, '#FFE0A8', 0.02), contorno(q, 7, 0.03)); g.add(cu);
+  const b = [...Array(9)].map((_, i) => { const o = new THREE.Group(); const r = 15 + (i * 7) % 16; o.add(circulo(r + 6, TINTA, 0.1, 24), circulo(r, '#BFE9FF', 0.11, 24)); cu.add(o); return { o, i }; });
+  const fl = [0.35, 1.3, 1.85, 2.8, 3.9, 5.5].map((a) => { const o = new THREE.Group(); o.add(trazo([[0, 0], [54, 0]], 28, TINTA, 0.2), poligono([[46, 36], [46, -36], [98, 0]], TINTA, 0.2), trazo([[3, 0], [52, 0]], 13, '#FF3B30', 0.21), poligono([[53, 21], [53, -21], [84, 0]], '#FF3B30', 0.21)); o.rotation.z = a; g.add(o); return { o, a }; });
+  return { g, ancho: 560, update(tl) { b.forEach(({ o, i }) => { const a = i * 2.4 + tl * (1.6 + (i % 3) * 0.7), r = 26 + 66 * Math.abs(Math.sin(tl * 2.3 + i)); o.position.set(Math.cos(a) * r, Math.sin(a) * r * 1.25, 0.1); }); const s = 1 + 0.035 * Math.sin(tl * 30); cu.scale.set(s, s, 1); cu.position.x = 4 * Math.sin(tl * 41); fl.forEach(({ o, a }) => { const d = 1 + 0.12 * Math.abs(Math.sin(tl * 5)); o.position.set(Math.cos(a) * 178 * d, Math.sin(a) * 214 * d, 0.2); }); } };
+}
+
+// El grano se infla en pochoclo: tiembla, estalla y queda la nube blanca con un pedacito de cáscara.
+function pochoclo_infla() {
+  const g = new THREE.Group(); const gr = new THREE.Group(); const p = suave(GRANO).map(([x, y]) => [x * 0.62, y * 0.62]); gr.add(poligono(p, '#F2AE2E', 0), contorno(p, 13, 0.01)); const po = pocho(170); const casca = poligono(suave(GRANO).map(([x, y]) => [x * 0.24, y * 0.16 - 60]), '#D98A17', 0.05); po.add(casca); const c = cara(26, 1); po.add(c.k); g.add(gr, po);
+  const ray = [...Array(8)].map((_, i) => { const a = i / 8 * Math.PI * 2 + 0.2; const o = trazo([[Math.cos(a) * 236, Math.sin(a) * 236], [Math.cos(a) * 292, Math.sin(a) * 292]], 18, '#FFD23F', 0.4); g.add(o); return o; });
+  return { g, ancho: 520, update(tl) { const t0 = 0.75; const k = prog(tl, t0, 0.32); gr.visible = k < 0.25; gr.position.x = 7 * Math.sin(tl * 50) * Math.min(1, tl / t0); const s = Math.max(0.001, ease.back(k)); po.visible = k > 0; po.scale.set(s * (1 + 0.02 * Math.sin(tl * 5)), s, 1); po.rotation.z = 0.05 * Math.sin(tl * 3); const r = prog(tl, t0, 0.5); ray.forEach((o) => { o.scale.set(0.7 + 0.45 * r, 0.7 + 0.45 * r, 1); o.material.opacity = r > 0 ? 1 - r : 0; }); c.parpadeo(tl); } };
+}
+
+// La pata de almidón se aplasta contra la olla y lo lanza: salto con más de una vuelta.
+function pata_salta() {
+  const g = new THREE.Group(); g.add(caja4(-250, -262, 250, -226, '#5B6472', 0)); const t = new THREE.Group(); const po = pocho(98); po.position.y = 200; const pata = new THREE.Group(); pata.add(trazo([[0, 0], [0, 170]], 74, TINTA, -0.02), trazo([[0, 6], [0, 170]], 48, '#E9B949', -0.01)); t.add(pata, po); g.add(t); const c = cara(14, 0.75, 'susto'); po.add(c.k);
+  const im = [-1, 1].map((s) => { const o = trazo([[s * 78, -206], [s * 146, -170]], 16, '#FFD23F', 0.3); g.add(o); return o; });
+  return { g, ancho: 520, update(tl) { const T = 1.5, f = (tl % T) / T; let y = 0, sq = 1, rot = 0; if (f < 0.26) sq = 1 - 0.42 * ease.out(f / 0.26); else if (f < 0.86) { const q = (f - 0.26) / 0.6; y = 150 * 4 * q * (1 - q); sq = 1 + 0.12 * (1 - q); rot = -Math.PI * 2 * q; } else sq = 1 - 0.2 * Math.sin((f - 0.86) / 0.14 * Math.PI);
+    pata.scale.set(1 + (1 - sq) * 0.9, Math.max(0.2, sq * 1.2 - 0.2), 1); po.position.y = 40 + 160 * Math.max(0.2, sq * 1.2 - 0.2); const cy = 130; t.rotation.z = rot; t.position.set(Math.sin(rot) * cy, -226 + y + cy - Math.cos(rot) * cy, 0.1); im.forEach((o) => { o.material.opacity = f > 0.24 && f < 0.42 ? 1 - (f - 0.24) / 0.18 : 0; }); } };
+}
+
+// El vapor se escapa de golpe por la grieta y hace sonar el pop: chorro, nubecitas y ondas de sonido.
+function vapor_pop() {
+  const g = new THREE.Group(); const p = suave(GRANO).map(([x, y]) => [x * 0.86, y * 0.8 - 70]); g.add(poligono(p, '#F2AE2E', 0), contorno(p, 14, 0.01)); const gri = [[-46, 104], [-18, 62], [8, 88], [26, 48], [50, 98]]; g.add(poligono(gri.concat([[40, 122], [-36, 122]]), '#FFF6DC', 0.05), trazo(gri, 12, TINTA, 0.06)); const c = cara(-60, 1, 'susto'); g.add(c.k);
+  const nb = [...Array(6)].map((_, i) => { const o = new THREE.Group(); const q = nubePts(44, 6, 0.25, 48); o.add(poligono(q, '#FFFFFF', 0.2), contorno(q, 10, 0.21)); g.add(o); return { o, i }; });
+  const on = [-1, 1].flatMap((s) => [0, 1, 2].map((k) => { const o = trazo(arco(s * 60, 150, 90 + k * 46, 90 + k * 46, s > 0 ? -0.55 : Math.PI - 0.55, s > 0 ? 0.55 : Math.PI + 0.55, 14), 15, '#FFD23F', 0.3); g.add(o); return { o, k }; }));
+  return { g, ancho: 560, update(tl) { nb.forEach(({ o, i }) => { const f = (tl / 1.1 + i / 6) % 1; o.position.set((i % 2 ? 1 : -1) * 46 * f * (1 + (i % 3) * 0.4), 96 + 210 * f, 0.2); const s = Math.max(0.001, (0.45 + 0.75 * f) * Math.min(1, (1 - f) * 4)); o.scale.set(s, s, 1); }); on.forEach(({ o, k }) => { const f = (tl * 1.5) % 1; o.material.opacity = Math.max(0, Math.sin(Math.min(1, Math.max(0, f * 1.6 - k * 0.22)) * Math.PI)); }); g.position.y = 0; c.parpadeo(tl); } };
+}
+
+// Pochoclo gimnasta: da vueltas en el aire con vincha roja y estelas de giro.
+function pochoclo_gira() {
+  const g = new THREE.Group(), t = new THREE.Group(); const po = pocho(150); t.add(po); const vin = [[-132, 74], [132, 74], [138, 112], [-138, 112]]; t.add(poligono(vin, '#E5484D', 0.2), contorno(vin, 11, 0.21)); const c = cara(20, 1); t.add(c.k); t.add(trazo([[-26, -146], [-30, -214]], 50, TINTA, -0.02), trazo([[-26, -146], [-30, -208]], 28, '#FFF1C2', -0.01)); g.add(t);
+  const es = [0, 1, 2].map((i) => { const a = i * Math.PI * 2 / 3; const o = trazo(arco(0, 0, 250, 250, a, a + 1.25, 18), 18, '#FFD23F', 0.3); g.add(o); return o; });
+  return { g, ancho: 560, update(tl) { const T = 1.6, f = (tl % T) / T; const q = ease.inOut(f); t.rotation.z = -Math.PI * 2 * 1.36 * q * (f < 1 ? 1 : 0); t.position.y = 70 * Math.sin(f * Math.PI) - 30; es.forEach((o) => { o.rotation.z = t.rotation.z * 0.8; o.material.opacity = Math.sin(f * Math.PI); o.position.y = t.position.y; }); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola, mes_mudanza, casco_romano, casa_fuego, grano_corte, grano_vapor, pochoclo_infla, pata_salta, vapor_pop, pochoclo_gira };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

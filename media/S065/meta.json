@@ -1,0 +1,126 @@
+{
+ "id": "S065",
+ "idea": "I101",
+ "categoria": "E",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "Diciembre significa diez: ¿por qué el año empieza en enero?",
+ "descripcion": "Septiembre, octubre, noviembre y diciembre quieren decir séptimo, octavo, noveno y décimo mes. La cuenta cierra si el año empieza en marzo, como en la Roma antigua: marzo, por Marte, era el comienzo de la temporada de guerra. Desde el 222 a. C. los cónsules asumían el 15 de marzo. Según la historia más contada, en el 153 a. C. una rebelión en Hispania obligó a adelantar todo: el Senado puso el comienzo del año civil el 1 de enero para que el cónsul pudiera salir antes. Los nombres de los meses no se tocaron.\n\nOjo, hay discusión: algunos historiadores, como Jörg Rüpke, sostienen que enero ya era el primer mes y que lo que cambió fue solo el año de los cónsules. Después, en la Edad Media, varios lugares volvieron a festejar en otras fechas, como el 25 de marzo.\n\nFuentes:\n- History, por qué el año nuevo era en marzo. https://www.history.com/articles/new-year-march-ancient-rome\n- Encyclopaedia Romana (Universidad de Chicago), los cónsules y el año. https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/consuls.html\n- Xataka, la discusión sobre Segeda y Numancia. https://www.xataka.com/magnet/no-enero-no-es-el-primer-mes-del-ano-por-culpa-de-segeda-y-numancia\n- Meteored, el 25 de marzo en la Edad Media. https://www.meteored.com.ar/noticias/actualidad/por-que-el-ano-nuevo-se-celebra-el-1-de-enero-si-durante-siglos-se-celebro-el-25-de-marzo.html\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #añonuevo #historia #roma #datoscuriosos",
+ "etiquetas": [
+  "por qué el año empieza en enero",
+  "diciembre significa diez",
+  "año nuevo",
+  "calendario romano",
+  "historia",
+  "Roma antigua",
+  "meses del año",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Diciembre quiere decir diez y es el mes doce. La culpa, según cuentan, es de una guerra apurada. ¿Vos cuándo arrancarías el año? #añonuevo #historia #datoscuriosos",
+ "miniatura": {
+  "idea": "El mes doce se llama diez",
+  "texto": "¿Mes *diez*?",
+  "etiqueta": "diciembre",
+  "composicion": "centro",
+  "protagonista": "calendario",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "dinero",
+  "patron": "rayos",
+  "referencias": [
+   "History y National Geographic (vistas en la búsqueda del 29/12): titulan con marzo → se deja marzo para el video y la portada muestra la cuenta que no cierra",
+   "Meteored: foto de fuegos artificiales → se evita lo festivo genérico y queda un calendario solo",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Diciembre quiere decir diez.",
+  "tipo": "contradicción",
+  "alternativas": [
+   "¿Por qué el año empieza en enero y no en marzo?",
+   "El año nuevo se mudó por una guerra.",
+   "Hace siglos, hoy no terminaba nada."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Diciembre quiere decir diez.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué el año empieza en enero y no en marzo?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "El año nuevo se mudó por una guerra.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Hace siglos, hoy no terminaba nada.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "En vez de preguntar por enero, se muestra el error que está a la vista en la palabra: se comprueba contando con los dedos."
+ },
+ "guion_vivo": {
+  "tono": "amigo que encuentra un error en el almanaque",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "se te incendia la casa y el bombero empieza en marzo"
+  ],
+  "chistes": [
+   "¿Quién contó mal?"
+  ],
+  "giro": "Adelantó el año",
+  "remate": "brindás al final del mes diez",
+  "curva": "palabra que no cierra → Roma en marzo → guerra → cónsul que no llega → bombero → mudan el año → nombres viejos → brindis"
+ },
+ "remate_alternativas": [
+  "Contá con los dedos antes de brindar.",
+  "El calendario tiene un error de hace dos mil años."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "error a la vista → origen → problema urgente → solución absurda → consecuencia hoy",
+  "preguntas_abiertas": [
+   "¿Quién contó mal?",
+   "¿Y quién lo mudó a enero?"
+  ],
+  "revelaciones": [
+   "En la Roma antigua, el año arrancaba en marzo",
+   "¡Adelantó el año! Primero de enero"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s08: de los cónsules a tu casa incendiada"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el final vuelve al mes diez del principio"
+ },
+ "compartible": {
+  "tipo": "dato_sorprendente",
+  "motivo": "se cuenta en la mesa de fin de año y se comprueba con los dedos",
+  "a_quien": "el que brinda a las doce"
+ },
+ "control_calidad": {}
+}
