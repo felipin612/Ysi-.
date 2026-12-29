@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-29T15:15
-223 entradas vigentes de 234 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-29T19:27
+224 entradas vigentes de 235 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -33,6 +33,7 @@
 - M0162 [correccion] Windsor limita a 30 días de historia (2026-12-21)
 - M0183 [correccion] Windsor YouTube: 22 y 23/12 llegan con retraso; seguidores diarios de IG y TikTok no entregados (2026-12-23)
 - M0205 [correccion] Largos de YouTube fuera de la consulta diaria (2026-12-25)
+- M0235 [correccion] Stats sin Windsor (2026-12-29)
 - M0030 [preferencia] Conclusiones con datos suficientes (2026-12-10)
 
 ## guiones

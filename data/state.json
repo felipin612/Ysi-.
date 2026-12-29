@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T15:14:55-03:00",
+ "actualizado": "2026-12-29T19:26:48-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "31/12 cubierto; L009 reprogramado hoy 18:00 por Composio; guion de L010 listo. ElevenLabs 19.068 de 124.532. Motor 2D: fase 2 (C001), 10 piezas",
+   "tarea": "Informe 29/12 enviado 20:00 ART; P062 cerrado (S065, S066)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:46-03:00",
+   "ultima_actividad": "2026-12-29T19:26:48-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Snapshot 28/12 completo (SNAPSHOT OK) y aprendizaje; informe enviado 20:00 ART",
+   "tarea": "Snapshot 29/12 SNAPSHOT OK sin Windsor (YouTube Composio mañana, TikTok e IG Buffer); aprendizaje y informe",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T19:59:19-03:00",
+   "ultima_actividad": "2026-12-29T19:26:48-03:00",
    "errores": [],
    "pendientes": []
   },

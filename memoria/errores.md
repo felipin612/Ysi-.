@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0235 · correccion · estadisticas · Stats sin Windsor
+   Windsor pausó las lecturas (plan gratis, 4 cuentas). Estadísticas por Composio (YouTube, datos de la mañana) y Buffer (TikTok/IG) con pipeline/filas_sin_windsor.py. El script toma un solo bloque de edges: combinar TikTok e IG en uno antes de correrlo.
+   fuente: ciclo informe 29/12 19:30 ART · registrada 2026-12-29T19:27
+
 M0231 · error · productora · Windsor pausó las lecturas
    qué: Pedir a Windsor las filas de YouTube de la mañana
    falló: Lecturas pausadas: 4 cuentas conectadas y el plan gratis incluye 1

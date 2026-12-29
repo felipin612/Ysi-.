@@ -23,6 +23,9 @@ M0183 · correccion · estadisticas · Windsor YouTube: 22 y 23/12 llegan con re
 M0205 · correccion · estadisticas · Largos de YouTube fuera de la consulta diaria
    dos largos (02 y 04/12) no vinieron en la consulta por video del 25/12; la consulta de hoy trae 6 largos. no reusar cifras de informes anteriores; decirlo como sin datos.
    fuente: ciclo informe 25/12 19:30 ART · registrada 2026-12-25T19:29
+M0235 · correccion · estadisticas · Stats sin Windsor
+   Windsor pausó las lecturas (plan gratis, 4 cuentas). Estadísticas por Composio (YouTube, datos de la mañana) y Buffer (TikTok/IG) con pipeline/filas_sin_windsor.py. El script toma un solo bloque de edges: combinar TikTok e IG en uno antes de correrlo.
+   fuente: ciclo informe 29/12 19:30 ART · registrada 2026-12-29T19:27
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
