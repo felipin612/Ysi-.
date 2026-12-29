@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:28:46-03:00",
+ "actualizado": "2026-12-29T15:14:55-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S052 12:30 (Windsor) y L009 18:00 (Composio) programados; S039 30/12 y S047 31/12 ya subidos",
+   "tarea": "29/12 tarde: vigilancia sin fallas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:45-03:00",
+   "ultima_actividad": "2026-12-29T15:14:54-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "31/12 programado: S065 13:00 y S066 21:00",
+   "tarea": "29/12 tarde: vigilancia sin fallas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:45-03:00",
+   "ultima_actividad": "2026-12-29T15:14:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "31/12 programado: S065 12:30 y S066 19:30",
+   "tarea": "29/12 tarde: vigilancia sin fallas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:45-03:00",
+   "ultima_actividad": "2026-12-29T15:14:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "28/12 15:15: Actions sin fallas (P061 OK; P060 cancelado a propósito); pedidos listos ya programados",
+   "tarea": "29/12 tarde: vigilancia sin fallas nuevas",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T15:16:28-03:00",
+   "ultima_actividad": "2026-12-29T15:14:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -176,6 +176,14 @@
      "error": "S062 no pasó el control (ver data/qc/S062.json)"
     }
    ],
+   "pendientes": []
+  },
+  "publicacion": {
+   "estado": "completado",
+   "tarea": "29/12 tarde: S058 y S060 publicados en IG/TT, S052 en YouTube (Windsor); 10 programados en Buffer sin errores; L009 sale 18:00 por Composio",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-29T15:14:54-03:00",
+   "errores": [],
    "pendientes": []
   }
  }
