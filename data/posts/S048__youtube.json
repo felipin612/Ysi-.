@@ -4,7 +4,7 @@
  "post_id": "6b3244d6f9cc51f51ed2f0c5",
  "programado": "2027-01-01T18:10:00-03:00",
  "url": null,
- "estado": "programado",
+ "estado": "borrador (Buffer sin YouTube automático; sale por Composio)",
  "registrado": "2026-12-28T08:16:02-03:00",
  "sha256": "4a70561b890e7e1a9a312e2cca3ce6583e5b82afb566d71ae5e8f24f6e32cb20",
  "formato": "9:16",
@@ -13,5 +13,11 @@
  "idea": "I082",
  "titulo": "¿Por qué se te pone la piel de gallina? Es un abrigo que perdiste",
  "duracion": 54.38,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-29T08:24:09-03:00",
+   "estado": "borrador (Buffer sin YouTube automático; sale por Composio)"
+  }
+ ]
 }

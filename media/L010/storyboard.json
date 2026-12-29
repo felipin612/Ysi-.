@@ -1,0 +1,1206 @@
+{
+ "id": "L010",
+ "formato": "16:9",
+ "tema": "ocaso",
+ "estilo_visual": "cine",
+ "escenario": "espacio",
+ "categoria": "D",
+ "idea": "I100",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "brillo",
+ "pop_escena": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-29",
+  "notas": "Fuentes abiertas el 28/12 (research/r023) y el 29/12: NASA Sun-Earth Day 2006 (sombra de 170 millas como máximo), NOAA (mareas vivas), PMC3712431 (corales y luz de luna), PMC6053018 (Arabidopsis, 21 días de oscuridad, ninguna se recuperó; Haberlea, 30 días), PMC7222787 (zoológico: 13 de 17 grupos), Univ. de Reading 2016 (viento, eclipse parcial de 2015), Global News 2018 (abejas, Candace Galen), IceCube (Polo Sur: 6 meses, -82,8 grados el 23/6/1982), Univ. de Arizona 2020 (6 grados menos, hace unos 20.000 años), arXiv 2602.04797 que cita a Meeus 1982 (375 años). CÁLCULOS PROPIOS, dichos en pantalla: caída 27,32/(4*raiz de 2)=4,8 días; L1: 0,13 contra 0,53 grados, 6 %; túnel: 270 km / 1.670 km/h = 9,7 min; penumbra: unos 6.850 km / 1.670 = 4,1 h; luz robada (1.737/6.371)^2 = 7,4 %; temperatura 255-288 K x (1-0,926^0,25) = 4,9 a 5,5 grados, sin retroalimentaciones; franja: la sombra sigue el punto subsolar, latitudes de hasta 23,4 grados. NO se dice 93 % (es diámetro). Lo de los corales va como 'podrían'."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¡Se *quedó*!",
+   "etiqueta": "mediodía",
+   "pose": "susto",
+   "iconos": [
+    "luna",
+    "sol"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Mediodía. La Luna tapa el *Sol*… y no se mueve más.",
+   "id": "s01"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "No vuelve",
+    "la *luz*"
+   ],
+   "pose": "mira_arriba",
+   "escenario": "campo",
+   "objeto": "luna",
+   "narracion": "Los pájaros se callan, los perros miran para arriba. Y tú esperas que vuelva la luz… pero no *vuelve*.",
+   "id": "s02"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuánto *aguantas*?",
+   "pose": "piensa",
+   "iconos": [
+    "reloj",
+    "sol"
+   ],
+   "escenario": "ciudad",
+   "narracion": "¿Cuánto aguantaríamos? ¿Un día? ¿Un mes? ¿Y si te digo que la respuesta empieza con un eclipse de *verdad*?",
+   "id": "s03"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "¿Y si la Luna no se *moviera*?",
+   "sub": "tapando el Sol",
+   "iconos": [
+    "luna",
+    "sol"
+   ],
+   "narracion": "Hoy le ponemos el freno a la Luna: ¿y si tapara el Sol y no se *moviera* más?",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Quién *frenó*",
+    "un eclipse?"
+   ],
+   "pose": "señala",
+   "escenario": "espacio",
+   "objeto": "pregunta",
+   "narracion": "Guárdate esta duda, que la contestamos al final: hay gente que ya logró que un eclipse *no se fuera*. ¿Cómo hizo?",
+   "id": "s05"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "1 · El anillo de *febrero*",
+   "sub": "esto sí va a pasar",
+   "iconos": [
+    "sol",
+    "calendario"
+   ],
+   "narracion": "Capítulo uno: el anillo de *febrero*.",
+   "id": "s06"
+  },
+  {
+   "tipo": "numero",
+   "valor": 6,
+   "etiqueta": "de 2027: eclipse anular de Sol",
+   "iconos": [
+    "sol",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "sufijo": " de febrero",
+   "fuente": "EclipseWise (Espenak)",
+   "narracion": "Esto no es un experimento mental. El seis de *febrero* de dos mil veintisiete, la Luna se va a poner delante del Sol. ¡Y se va a ver desde Sudamérica!",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un *anillo*",
+    "de fuego"
+   ],
+   "pose": "festejo",
+   "escenario": "campo",
+   "objeto": "sol",
+   "fuente": "Argentina.travel, oficial",
+   "narracion": "Desde el sur de la Argentina, el Sol se va a convertir en un *anillo* de fuego. Esquel, Las Grutas, Viedma, Bahía Blanca, Mar del Plata.",
+   "id": "s08"
+  },
+  {
+   "tipo": "numero",
+   "valor": 473,
+   "etiqueta": "7 min 53 s de anillo, como máximo",
+   "iconos": [
+    "reloj"
+   ],
+   "escenario": "espacio",
+   "sufijo": " segundos",
+   "fuente": "EclipseWise (Espenak)",
+   "narracion": "¿Y cuánto dura? En el mejor punto del recorrido, siete minutos y *cincuenta y tres* segundos. Casi lo que tardas en hervir unos fideos.",
+   "id": "s09"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Por qué un *anillo*?",
+   "pose": "piensa",
+   "iconos": [
+    "luna",
+    "pregunta"
+   ],
+   "escenario": "espacio",
+   "narracion": "Un momento. ¿Por qué un *anillo*? Si la Luna se pone justo delante, ¿por qué no tapa todo?",
+   "id": "s10"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Más lejos,",
+    "más *chica*"
+   ],
+   "pose": "explica",
+   "escenario": "espacio",
+   "objeto": "luna",
+   "fuente": "EclipseWise (Espenak)",
+   "narracion": "Porque la Luna no está siempre a la misma distancia. Ese día va a estar *lejos*, así que se ve un poquito más chica que el Sol.",
+   "id": "s11"
+  },
+  {
+   "tipo": "numero",
+   "valor": 86,
+   "etiqueta": "de la superficie del Sol, tapada",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "espacio",
+   "sufijo": " %",
+   "fuente": "EclipseWise (Espenak)",
+   "narracion": "Le va a tapar el ochenta y seis por ciento de la superficie. Suena a casi todo, ¿no? Pero ese *borde* que sobra brilla muchísimo.",
+   "id": "s12"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [
+    "ojo",
+    "alerta"
+   ],
+   "globo": "¡*ISO* 12312-2!",
+   "escenario": "campo",
+   "fuente": "Argentina.travel, oficial",
+   "narracion": "Y acá va lo más importante del video: ese borde te puede *quemar* los ojos. Nunca lo mires sin anteojos para eclipses, de los que dicen ISO doce mil trescientos doce, guion dos.",
+   "id": "s13"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Los comunes:",
+    "*no* sirven"
+   ],
+   "pose": "señala",
+   "escenario": "campo",
+   "objeto": "cruz",
+   "fuente": "Argentina.travel, oficial",
+   "narracion": "Los anteojos de sol comunes *no* sirven. Una radiografía vieja tampoco. ¿Trato? Bien, seguimos.",
+   "id": "s14"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "La gran *casualidad*",
+   "a": {
+    "titulo": "El Sol",
+    "puntos": [
+     "400 veces más ancho"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "El Sol",
+    "puntos": [
+     "400 veces más lejos"
+    ],
+    "icono": "telescopio"
+   },
+   "escenario": "espacio",
+   "fuente": "NASA, Eclipses: Geometry",
+   "narracion": "Ahora, la casualidad más linda del cielo. El Sol es unas *cuatrocientas* veces más ancho que la Luna. ¡Y está unas cuatrocientas veces más lejos!",
+   "id": "s15"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "pulgar"
+   ],
+   "globo": "¡Tapé un *edificio*!",
+   "escenario": "ciudad",
+   "narracion": "Haz la prueba: con el pulgar puedes tapar un edificio. No porque tu pulgar sea enorme, sino porque está *cerca*. La Luna es el pulgar.",
+   "id": "s16"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Alguien aprieta *pausa*",
+   "pose": "duda",
+   "iconos": [
+    "luna",
+    "alerta"
+   ],
+   "escenario": "espacio",
+   "narracion": "Bueno. Ya la tenemos ahí, justo delante. Ahora alguien aprieta *pausa*. ¿Qué pasa?",
+   "id": "s17"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "2 · No sabe *frenar*",
+   "sub": "primer problema",
+   "iconos": [
+    "luna",
+    "alerta"
+   ],
+   "narracion": "Capítulo dos: ¡la Luna no sabe *frenar*!",
+   "id": "s18"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La Luna está",
+    "*cayendo*"
+   ],
+   "pose": "sorpresa",
+   "escenario": "espacio",
+   "objeto": "luna",
+   "narracion": "Primer problema, y es grande: la Luna no está colgada del cielo. ¡Está *cayendo*, todo el tiempo!",
+   "id": "s19"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "pelota",
+    "globo"
+   ],
+   "globo": "¡Le *erró*!",
+   "escenario": "campo",
+   "narracion": "Cae hacia nosotros, pero va tan rápido de costado que siempre le *erra*. Como si tiraras una pelota tan fuerte que nunca tocara el piso.",
+   "id": "s20"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Se queda *quieta*?",
+   "pose": "susto",
+   "iconos": [
+    "luna",
+    "globo"
+   ],
+   "escenario": "espacio",
+   "narracion": "Entonces, si la frenas en seco… ¿se queda quietita tapando el Sol? No. Se *viene*.",
+   "id": "s21"
+  },
+  {
+   "tipo": "numero",
+   "valor": 4.8,
+   "etiqueta": "días de caída, si se frena en seco",
+   "iconos": [
+    "luna",
+    "calendario"
+   ],
+   "escenario": "espacio",
+   "decimales": 1,
+   "sufijo": " días",
+   "fuente": "Cálculo propio: 27,3 días ÷ (4 × √2)",
+   "narracion": "¿Cuánto tardaría en llegar? La cuenta da menos de cinco *días*. Cuatro coma ocho, para ser exactos.",
+   "id": "s22"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El plan es",
+    "*pésimo*"
+   ],
+   "pose": "duda",
+   "escenario": "laboratorio",
+   "objeto": "calculadora",
+   "fuente": "Cálculo propio",
+   "narracion": "Es un cálculo nuestro, con la Tierra y la Luna solas y sin nada más alrededor. Pero alcanza para entender el *plan*: el plan es pésimo.",
+   "id": "s23"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [
+    "calendario",
+    "casa"
+   ],
+   "globo": "¡*Descartado*!",
+   "escenario": "interior",
+   "narracion": "Lunes, eclipse. Viernes, la Luna en la *sala*. ¡Descartado!",
+   "id": "s24"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "3 · Dónde *estacionarla*",
+   "sub": "segundo intento",
+   "iconos": [
+    "cohete",
+    "luna"
+   ],
+   "narracion": "Capítulo tres: un lugar para *estacionar*.",
+   "id": "s25"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Hay un lugar *fijo*?",
+   "pose": "piensa",
+   "iconos": [
+    "globo",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "narracion": "A ver, pensemos. ¿No hay ningún lugar en el espacio donde algo pueda quedarse siempre entre la Tierra y el *Sol*?",
+   "id": "s26"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "El punto",
+    "*L1*"
+   ],
+   "pose": "festejo",
+   "escenario": "espacio",
+   "objeto": "estrella",
+   "fuente": "ESA",
+   "narracion": "¡Sí, lo hay! Se llama *L uno*. Es un punto donde la gravedad del Sol y la de la Tierra se reparten el trabajo.",
+   "id": "s27"
+  },
+  {
+   "tipo": "numero",
+   "valor": 1.5,
+   "etiqueta": "millones de km, hacia el Sol",
+   "iconos": [
+    "cohete",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "decimales": 1,
+   "fuente": "ESA",
+   "narracion": "¿Dónde queda? A un millón y medio de *kilómetros* de aquí, en dirección al Sol. Y no es teoría: ya hay una nave que vive ahí, la sonda SOHO.",
+   "id": "s28"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "luna",
+    "auto"
+   ],
+   "globo": "¡Listo, *estacionada*!",
+   "escenario": "espacio",
+   "narracion": "Perfecto. Mudamos la Luna a L uno, la estacionamos, ponemos las *balizas*… ¿y ahora sí tenemos noche eterna?",
+   "id": "s29"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un *lunar*",
+    "en el Sol"
+   ],
+   "pose": "duda",
+   "escenario": "campo",
+   "objeto": "sol",
+   "fuente": "Cálculo propio",
+   "narracion": "Mmm… no. Miras para arriba y el Sol está *igual*. Con un lunar en el medio.",
+   "id": "s30"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Vista desde *aquí*",
+   "a": {
+    "titulo": "El Sol",
+    "puntos": [
+     "0,53 grados"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "La Luna en L1",
+    "puntos": [
+     "0,13 grados"
+    ],
+    "icono": "luna"
+   },
+   "escenario": "espacio",
+   "fuente": "Cálculo propio con distancias medias",
+   "narracion": "Es que L uno está casi *cuatro* veces más lejos que la Luna de hoy. Desde ahí se vería como un cuarto del ancho del Sol.",
+   "id": "s31"
+  },
+  {
+   "tipo": "numero",
+   "valor": 6,
+   "etiqueta": "del Sol tapado desde L1",
+   "iconos": [
+    "sol"
+   ],
+   "escenario": "espacio",
+   "sufijo": " %",
+   "fuente": "Cálculo propio",
+   "narracion": "¿Cuánto Sol taparía? Un *seis* por ciento. ¡Ni te enterarías!",
+   "id": "s32"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Hay que hacer",
+    "*trampa*"
+   ],
+   "pose": "piensa",
+   "escenario": "espacio",
+   "objeto": "estrella",
+   "narracion": "O sea: si la dejamos cerca, se cae. Si la mandamos lejos, no tapa nada. El universo no colabora, así que vamos a hacer *trampa*.",
+   "id": "s33"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "4 · Con un poco de *magia*",
+   "sub": "aquí empieza lo imposible",
+   "iconos": [
+    "estrella",
+    "luna"
+   ],
+   "narracion": "Capítulo cuatro: ¡con un poco de *magia*!",
+   "id": "s34"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "estrella",
+    "luna"
+   ],
+   "globo": "*Permiso* mágico",
+   "escenario": "espacio",
+   "narracion": "Desde aquí, permiso mágico. La Luna se queda cerca, siempre entre la Tierra y el Sol, y *no se cae*. Es imposible. Pero las consecuencias las calculamos en serio.",
+   "id": "s35"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Todo a *oscuras*?",
+   "pose": "duda",
+   "iconos": [
+    "globo",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Qué imaginas? ¿Todo el planeta a oscuras? Ahí viene la *sorpresa*.",
+   "id": "s36"
+  },
+  {
+   "tipo": "numero",
+   "valor": 270,
+   "etiqueta": "de ancho, como máximo",
+   "iconos": [
+    "luna",
+    "globo"
+   ],
+   "escenario": "espacio",
+   "sufijo": " km",
+   "prefijo": "~",
+   "fuente": "NASA, Sun-Earth Day",
+   "narracion": "La sombra de la Luna es chiquita. Según la NASA, la parte de oscuridad total mide como mucho unos *doscientos setenta* kilómetros de ancho.",
+   "id": "s37"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [
+    "mosquito",
+    "pelota"
+   ],
+   "globo": "¿Una *mosca*?",
+   "escenario": "campo",
+   "narracion": "En un planeta entero, es como la sombra de una *mosca* sobre una pelota de playa. Los demás ven el Sol mordido, o ni se enteran.",
+   "id": "s38"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y la *Tierra*?",
+   "pose": "señala",
+   "iconos": [
+    "globo",
+    "reloj"
+   ],
+   "escenario": "espacio",
+   "narracion": "Pero espera. La Luna está quieta… ¿y la *Tierra*? La Tierra sigue girando.",
+   "id": "s39"
+  },
+  {
+   "tipo": "planeta",
+   "escenario": "espacio",
+   "texto": "Pasas *por debajo*",
+   "luna": true,
+   "fuente": "Cálculo propio",
+   "narracion": "Así que la sombra no se queda sobre nadie. Cada lugar *pasa* por debajo, como un auto por un túnel, y sale del otro lado.",
+   "id": "s40"
+  },
+  {
+   "tipo": "numero",
+   "valor": 10,
+   "etiqueta": "de oscuridad total, en el ecuador",
+   "iconos": [
+    "reloj",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "sufijo": " minutos",
+   "prefijo": "~",
+   "fuente": "Cálculo propio: 270 km ÷ 1.670 km/h",
+   "narracion": "¿Cuánto dura el túnel? En el ecuador, unos *diez* minutos. Doscientos setenta kilómetros, a la velocidad a la que gira el suelo.",
+   "id": "s41"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Todos los días,",
+    "al *mediodía*"
+   ],
+   "pose": "susto",
+   "escenario": "ciudad",
+   "objeto": "reloj",
+   "fuente": "Cálculo propio",
+   "narracion": "¿Y sabes a qué hora? Siempre a la *misma*. Cuando el Sol está en lo más alto. ¡Todos los días, al mediodía, diez minutos de noche!",
+   "id": "s42"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [
+    "plato",
+    "luna"
+   ],
+   "globo": "Ah, el *eclipse*…",
+   "escenario": "ciudad",
+   "narracion": "Sales a almorzar y se hace de noche. Mañana, *otra vez*. Pasado, otra vez. Al mes, ya nadie levanta la cabeza.",
+   "id": "s43"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Unas *4 horas*",
+    "con menos luz"
+   ],
+   "pose": "explica",
+   "escenario": "ciudad",
+   "objeto": "sol",
+   "fuente": "Cálculo propio, penumbra en el ecuador",
+   "narracion": "Y no solo eso. Antes y después, el Sol se ve *mordido*. Sumando todo, unas cuatro horas por día con menos luz.",
+   "id": "s44"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Solo en los *trópicos*",
+   "pose": "señala",
+   "iconos": [
+    "globo",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Y dónde tocaría? Solo en la franja de los *trópicos*. La sombra subiría y bajaría con las estaciones, siguiendo al Sol.",
+   "id": "s45"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "¿Quién la *ve*?",
+   "items": [
+    "Colombia",
+    "Panamá",
+    "Norte de Brasil"
+   ],
+   "iconos_items": [
+    "sol",
+    "sol",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "fuente": "Cálculo propio: latitudes de hasta 23,4°",
+   "narracion": "Verías la noche del mediodía en el norte de Brasil, en Colombia o en Panamá, según la época del año. En Buenos Aires o en Madrid, *nunca*.",
+   "id": "s46"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "5 · El *frío* que no se va",
+   "sub": "la cuenta que asusta",
+   "iconos": [
+    "hielo",
+    "termometro"
+   ],
+   "narracion": "Capítulo cinco: el *frío* que no se va.",
+   "id": "s47"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿No es *grave*?",
+   "pose": "duda",
+   "iconos": [
+    "calculadora"
+   ],
+   "escenario": "laboratorio",
+   "narracion": "Diez minutos por día. No parece grave, ¿no? Pero ¿y si hacemos la *cuenta* completa?",
+   "id": "s48"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "En minutos,",
+    "*baja*"
+   ],
+   "pose": "señala",
+   "escenario": "campo",
+   "objeto": "termometro",
+   "fuente": "Science News Explores",
+   "narracion": "Empecemos por lo que ya se midió. En un eclipse real, la temperatura *baja*. ¡Y rápido!",
+   "id": "s49"
+  },
+  {
+   "tipo": "barras",
+   "escenario": "campo",
+   "titulo": "Cuánto *bajó* (°C)",
+   "datos": [
+    {
+     "nombre": "Lusaka 2001",
+     "valor": 8.3,
+     "etiqueta_valor": "8,3"
+    },
+    {
+     "nombre": "Nebraska 2017",
+     "valor": 5,
+     "etiqueta_valor": "5"
+    },
+    {
+     "nombre": "Kentucky 2017",
+     "valor": 4.4,
+     "etiqueta_valor": "4,4"
+    }
+   ],
+   "fuente": "Science News Explores",
+   "narracion": "En dos mil uno, en Lusaka, Zambia, bajó más de *ocho* grados. En dos mil diecisiete, cinco en Nebraska y más de cuatro en Kentucky.",
+   "id": "s50"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cambia",
+    "el *viento*"
+   ],
+   "pose": "mira_arriba",
+   "escenario": "campo",
+   "objeto": "nube",
+   "fuente": "Universidad de Reading, 2016",
+   "narracion": "Hasta el *viento* cambia. ¿Quién lo vio? Un equipo de la Universidad de Reading, en dos mil quince: soplaba más despacio y giraba de dirección.",
+   "id": "s51"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si *vuelve* siempre?",
+   "pose": "piensa",
+   "iconos": [
+    "calendario",
+    "luna"
+   ],
+   "escenario": "ciudad",
+   "narracion": "Eso, con un eclipse que se va. ¿Y con uno que *vuelve* todos los días, para siempre?",
+   "id": "s52"
+  },
+  {
+   "tipo": "numero",
+   "valor": 7,
+   "etiqueta": "menos de luz solar, todo el año",
+   "iconos": [
+    "sol",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "sufijo": " %",
+   "prefijo": "~",
+   "fuente": "Cálculo propio: (1.737 ÷ 6.371)²",
+   "narracion": "La Luna mide bastante más de un cuarto del ancho de la Tierra. Puesta ahí, le roba al planeta el *siete* por ciento de toda la luz que recibe.",
+   "id": "s53"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "La cuenta *simple*",
+   "a": {
+    "titulo": "Luz",
+    "puntos": [
+     "7 % menos"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "Temperatura",
+    "puntos": [
+     "unos 5 °C menos"
+    ],
+    "icono": "termometro"
+   },
+   "escenario": "laboratorio",
+   "fuente": "Cálculo propio (equilibrio radiativo, sin efectos en cadena)",
+   "narracion": "Con la cuenta más simple, un siete por ciento menos de luz son unos *cinco* grados menos de promedio. ¿Poquito? Agárrate.",
+   "id": "s54"
+  },
+  {
+   "tipo": "numero",
+   "valor": 6,
+   "etiqueta": "menos que hoy, hace unos 20.000 años",
+   "iconos": [
+    "hielo"
+   ],
+   "escenario": "campo",
+   "sufijo": " °C",
+   "fuente": "Tierney, Nature (2020), Univ. de Arizona",
+   "narracion": "En la última edad de hielo, el planeta estaba en promedio unos *seis* grados más frío que hoy. Seis. Nosotros ya vamos cinco.",
+   "id": "s55"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [
+    "hielo",
+    "fuego"
+   ],
+   "globo": "¡Traigan *abrigo*!",
+   "escenario": "campo",
+   "narracion": "Así que no hacía falta apagar el Sol. Alcanzaba con *taparlo* un ratito, todos los días, justo en el lugar que más calienta.",
+   "id": "s56"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "La cuenta",
+    "es la *fácil*"
+   ],
+   "pose": "explica",
+   "escenario": "laboratorio",
+   "objeto": "calculadora",
+   "fuente": "Cálculo propio",
+   "narracion": "Cuidado: es la cuenta fácil. No incluye nubes, océanos ni hielo que refleja más luz. La respuesta *real* podría ser distinta. Nadie hizo este experimento, por suerte.",
+   "id": "s57"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y si fuera *total*?",
+   "pose": "susto",
+   "iconos": [
+    "globo",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Y si la sombra fuera gigante y nos tapara a *todos*? Ahí ya no hablamos de un eclipse. ¡Hablamos de quedarnos sin Sol!",
+   "id": "s58"
+  },
+  {
+   "tipo": "numero",
+   "valor": 500,
+   "etiqueta": "8 min 20 s: lo que tarda la luz del Sol",
+   "iconos": [
+    "sol",
+    "reloj"
+   ],
+   "escenario": "espacio",
+   "sufijo": " segundos",
+   "fuente": "Live Science",
+   "narracion": "Tardaríamos ocho minutos y *veinte* segundos en enterarnos. Es lo que demora la luz en llegar hasta aquí. ¡Los últimos ocho minutos de sol, gratis!",
+   "id": "s59"
+  },
+  {
+   "tipo": "barras",
+   "escenario": "campo",
+   "titulo": "Media del planeta *sin Sol* (°C bajo cero)",
+   "datos": [
+    {
+     "nombre": "Una semana",
+     "valor": 18,
+     "etiqueta_valor": "-18"
+    },
+    {
+     "nombre": "Un año",
+     "valor": 73,
+     "etiqueta_valor": "-73"
+    }
+   ],
+   "fuente": "Popular Science (2013)",
+   "narracion": "Después, el frío. Según Popular Science, la media del planeta caería por debajo de *dieciocho* bajo cero en una semana. Y a unos setenta y tres bajo cero en un año.",
+   "id": "s60"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [
+    "reloj",
+    "luna"
+   ],
+   "globo": "*Puntual*",
+   "escenario": "ciudad",
+   "narracion": "Pero ese es otro desastre. El nuestro es más *elegante*: una sombra chiquita, puntual, que vuelve todos los días a la misma hora.",
+   "id": "s61"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "6 · Los que *no entienden*",
+   "sub": "animales y plantas",
+   "iconos": [
+    "pajaro",
+    "perro"
+   ],
+   "narracion": "Capítulo seis: los que *no entienden* nada.",
+   "id": "s62"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Miraron",
+    "el *zoológico*"
+   ],
+   "pose": "mira_arriba",
+   "escenario": "campo",
+   "objeto": "lupa",
+   "fuente": "Hartstone-Rose et al., Animals (2020)",
+   "narracion": "¿Y los animales? En dos mil diecisiete, un grupo de científicos hizo algo genial: durante un eclipse total, no miraron el cielo. Miraron el *zoológico*.",
+   "id": "s63"
+  },
+  {
+   "tipo": "numero",
+   "valor": 13,
+   "etiqueta": "de 17 especies cambiaron su conducta",
+   "iconos": [
+    "gallina",
+    "pajaro"
+   ],
+   "escenario": "campo",
+   "fuente": "Hartstone-Rose et al., Animals (2020)",
+   "narracion": "De diecisiete especies, *trece* cambiaron lo que estaban haciendo. ¿Lo más común? Creer que se hacía de noche.",
+   "id": "s64"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "corre",
+   "iconos": [
+    "reloj",
+    "luna"
+   ],
+   "globo": "¿*Rápido*?",
+   "escenario": "campo",
+   "fuente": "Hartstone-Rose et al., Animals (2020)",
+   "narracion": "Las jirafas dejaron de comer y se *amontonaron* al fondo. ¿Y las tortugas gigantes? Al revés: se pusieron a caminar más rápido que nunca.",
+   "id": "s65"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Un solo",
+    "*zumbido*"
+   ],
+   "pose": "sorpresa",
+   "escenario": "campo",
+   "objeto": "pajaro",
+   "fuente": "Univ. de Missouri, en Global News (2018)",
+   "narracion": "Las *abejas* fueron las más drásticas. Con micrófonos en once lugares, en plena oscuridad se escuchó un solo zumbido. Uno.",
+   "id": "s66"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿*Turno* cortado?",
+   "pose": "duda",
+   "iconos": [
+    "reloj",
+    "luna"
+   ],
+   "escenario": "campo",
+   "narracion": "Ahora imagina ese apagón todos los mediodías. ¿Qué hace una abeja a la que le *apagan* la luz a mitad del turno?",
+   "id": "s67"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "¿Se",
+    "*acostumbran*?"
+   ],
+   "pose": "piensa",
+   "escenario": "campo",
+   "objeto": "pregunta",
+   "narracion": "No lo sabemos. ¿Se *acostumbran*? Quizás. Lo que sí está medido es lo que pasa cuando la luz falta mucho tiempo.",
+   "id": "s68"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Sin *luz*,",
+    "sin reservas"
+   ],
+   "pose": "triste",
+   "escenario": "laboratorio",
+   "objeto": "arbol",
+   "fuente": "Estudio en PubMed Central, PMC6053018",
+   "narracion": "En un estudio, plantas comunes de laboratorio pasaron *tres semanas* a oscuras. Al volver la luz, ninguna se recuperó. Se habían quedado sin reservas.",
+   "id": "s69"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "arbol",
+    "trofeo"
+   ],
+   "globo": "¡*30 días*!",
+   "escenario": "laboratorio",
+   "fuente": "Estudio en PubMed Central, PMC6053018",
+   "narracion": "Pero otra, una planta rara que se llama Haberlea, aguantó *treinta* días de oscuridad y siguió como si nada. Mi heroína.",
+   "id": "s70"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Polo Sur:",
+    "*6 meses* de noche"
+   ],
+   "pose": "señala",
+   "escenario": "campo",
+   "objeto": "hielo",
+   "fuente": "IceCube, Univ. de Wisconsin",
+   "narracion": "Y hay un lugar que vive algo parecido todos los años. En el *Polo Sur*, el Sol se pone en marzo y no vuelve a salir hasta seis meses después.",
+   "id": "s71"
+  },
+  {
+   "tipo": "numero",
+   "valor": -82.8,
+   "etiqueta": "récord en el Polo Sur, 23/6/1982",
+   "iconos": [
+    "hielo",
+    "termometro"
+   ],
+   "escenario": "campo",
+   "decimales": 1,
+   "sufijo": " °C",
+   "fuente": "IceCube, Univ. de Wisconsin",
+   "narracion": "Ahí, en plena noche, en junio de mil novecientos ochenta y dos, midieron *ochenta y dos* grados bajo cero. Y hay gente que pasa el invierno ahí, por trabajo.",
+   "id": "s72"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "7 · La noche sin *Luna*",
+   "sub": "lo que nadie ve venir",
+   "iconos": [
+    "luna",
+    "estrella"
+   ],
+   "narracion": "Capítulo siete: la noche sin *Luna*.",
+   "id": "s73"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué ves de *noche*?",
+   "pose": "mira_arriba",
+   "iconos": [
+    "luna",
+    "pregunta"
+   ],
+   "escenario": "espacio",
+   "narracion": "Falta lo más triste. Si la Luna está siempre del lado del Sol… ¿qué ves de *noche*?",
+   "id": "s74"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Nunca más",
+    "Luna *llena*"
+   ],
+   "pose": "triste",
+   "escenario": "campo",
+   "objeto": "luna",
+   "fuente": "Cálculo propio",
+   "narracion": "Nada. Nunca más una Luna *llena*. Siempre Luna nueva, la que no se ve. Los lobos, sin público.",
+   "id": "s75"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Corales",
+    "sin *cita*"
+   ],
+   "pose": "sorpresa",
+   "escenario": "campo",
+   "objeto": "almeja",
+   "fuente": "Proc. R. Soc. B (2013)",
+   "narracion": "Hay *cientos* de especies de corales que sueltan sus huevos pocas noches después de la Luna llena, todas a la vez. ¿Sin esa señal? Podrían perder la cita.",
+   "id": "s76"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Mareas *grandes*",
+    "todos los días"
+   ],
+   "pose": "explica",
+   "escenario": "campo",
+   "objeto": "gota",
+   "fuente": "NOAA",
+   "narracion": "¿Y el mar? Cuando el Sol y la Luna tiran para el mismo lado, las mareas son más *grandes*. Hoy pasa dos veces por mes. Con la Luna clavada, sería todos los días.",
+   "id": "s77"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [
+    "casa",
+    "gota"
+   ],
+   "globo": "¡Mi *casa*!",
+   "escenario": "campo",
+   "narracion": "Los surfistas, felices. El que tiene la casa en la *orilla*, no tanto.",
+   "id": "s78"
+  },
+  {
+   "tipo": "titulo",
+   "texto": "8 · Los que *frenaron* un eclipse",
+   "sub": "la duda del principio",
+   "iconos": [
+    "avion",
+    "sol"
+   ],
+   "narracion": "Capítulo ocho: los que *frenaron* un eclipse.",
+   "id": "s79"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿*Cómo* hicieron?",
+   "pose": "señala",
+   "iconos": [
+    "avion",
+    "luna"
+   ],
+   "escenario": "espacio",
+   "narracion": "¿Te acuerdas de la duda del principio? Gente que logró que un eclipse *no se fuera*. ¡Es verdad! Y no tocaron la Luna.",
+   "id": "s80"
+  },
+  {
+   "tipo": "numero",
+   "valor": 1973,
+   "etiqueta": "el Concorde persigue la sombra",
+   "iconos": [
+    "avion"
+   ],
+   "escenario": "antiguo",
+   "tema": "archivo",
+   "fuente": "Live Science",
+   "narracion": "Mil novecientos setenta y tres. Un grupo de científicos se sube a un *Concorde*, el avión de pasajeros más rápido, y sale a perseguir la sombra.",
+   "id": "s81"
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "El *mismo* eclipse",
+   "a": {
+    "titulo": "En tierra",
+    "puntos": [
+     "7 minutos"
+    ],
+    "icono": "reloj"
+   },
+   "b": {
+    "titulo": "En el Concorde",
+    "puntos": [
+     "74 minutos"
+    ],
+    "icono": "avion"
+   },
+   "escenario": "antiguo",
+   "fuente": "Live Science",
+   "narracion": "En tierra, ese eclipse duraba unos siete minutos. ¿Arriba del avión? *Setenta y cuatro*. ¡Más de una hora de noche al mediodía!",
+   "id": "s82"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Corrieron",
+    "*con ella*"
+   ],
+   "pose": "corre",
+   "escenario": "espacio",
+   "objeto": "avion",
+   "fuente": "Live Science",
+   "narracion": "No podían frenar la Luna. Así que hicieron lo contrario: ¡corrieron *con ella*!",
+   "id": "s83"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Lo *raro*?",
+   "pose": "piensa",
+   "iconos": [
+    "luna",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "narracion": "Y eso te deja la verdadera *rareza* de esta historia. No es que la Luna se mueva. Es que hoy encaje tan justo.",
+   "id": "s84"
+  },
+  {
+   "tipo": "numero",
+   "valor": 3.8,
+   "etiqueta": "se aleja la Luna, por año",
+   "iconos": [
+    "luna"
+   ],
+   "escenario": "espacio",
+   "decimales": 1,
+   "sufijo": " cm",
+   "fuente": "NASA",
+   "narracion": "¿Sabías que la Luna se aleja? Unos tres coma *ocho* centímetros por año, más o menos lo que crecen tus uñas.",
+   "id": "s85"
+  },
+  {
+   "tipo": "numero",
+   "valor": 650,
+   "etiqueta": "de años para el último eclipse total",
+   "iconos": [
+    "luna",
+    "sol"
+   ],
+   "escenario": "espacio",
+   "sufijo": " millones",
+   "prefijo": "~",
+   "fuente": "NASA",
+   "narracion": "En unos *seiscientos cincuenta* millones de años va a estar tan lejos que ya no podrá tapar el Sol entero. El último eclipse total de la historia.",
+   "id": "s86"
+  },
+  {
+   "tipo": "numero",
+   "valor": 375,
+   "etiqueta": "en promedio, en el mismo lugar",
+   "iconos": [
+    "calendario",
+    "luna"
+   ],
+   "escenario": "ciudad",
+   "sufijo": " años",
+   "prefijo": "~",
+   "fuente": "Meeus, 1982",
+   "narracion": "¿Y si te quedas parado en un lugar? Un eclipse total te pasa por encima una vez cada unos *trescientos setenta y cinco* años. En promedio.",
+   "id": "s87"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [
+    "estrella",
+    "luna"
+   ],
+   "globo": "Qué *suerte*",
+   "escenario": "campo",
+   "narracion": "O sea: nadie tiene que clavar la Luna en el cielo. Nos tocó vivir justo en la época en que tapa y *se va*. Las dos cosas son una suerte.",
+   "id": "s88"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Gracias por",
+    "*moverte*"
+   ],
+   "pose": "festejo",
+   "escenario": "campo",
+   "objeto": "luna",
+   "narracion": "Así que el seis de febrero, anteojos puestos, mira el anillo. Y cuando la Luna se *mueva*… dale las gracias.",
+   "id": "s89"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿*Dónde* estarías?",
+   "narracion": "Si la Luna tapara el Sol una hora más, solo para ti, ¿dónde te gustaría *estar*? Te leo en los comentarios.",
+   "id": "s90"
+  }
+ ]
+}

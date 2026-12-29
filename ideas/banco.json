@@ -1680,12 +1680,14 @@
     "serie": 8
    },
    "puntaje_total": 68.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-16",
    "creada_por": "director/tendencias (t007)",
    "nota": "t007: objetos/cocina cotidiana (r013). Vapor dentro del grano y temperatura de estallido; verificar con fuente científica. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S066"
+   ]
   },
   {
    "id": "I077",
@@ -2251,12 +2253,14 @@
     "serie": 8
    },
    "puntaje_total": 76.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-28",
    "creada_por": "tendencias (t013)",
    "nota": "t013: sale el 31/12 o 01/01. Pista: los nombres septiembre a diciembre cuentan desde marzo. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S065"
+   ]
   },
   {
    "id": "I102",
@@ -2300,6 +2304,72 @@
    "creada": "2026-12-28",
    "creada_por": "tendencias (t013)",
    "nota": "Punto 10 de data/ceo/ideas.md: entre el 25/01 y el 05/02. Datos ya reunidos en research/r023.",
+   "piezas": []
+  },
+  {
+   "id": "I104",
+   "categoria": "D",
+   "titulo_provisional": "¿Para qué sirve el agujerito de la tapa de la birome?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 71.4,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-29",
+   "creada_por": "director (punto 11 de data/ceo/ideas.md)",
+   "nota": "Objeto a la vista. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I105",
+   "categoria": "D",
+   "titulo_provisional": "¿Para qué es el bolsillo chiquito del jean?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 71.4,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-29",
+   "creada_por": "director (punto 11 de data/ceo/ideas.md)",
+   "nota": "Objeto a la vista. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I106",
+   "categoria": "D",
+   "titulo_provisional": "El agujerito de la ventanilla del avión: ¿para qué está?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 71.4,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-29",
+   "creada_por": "director (punto 11 de data/ceo/ideas.md)",
+   "nota": "Objeto a la vista. Ningún dato verificado todavía.",
    "piezas": []
   }
  ],

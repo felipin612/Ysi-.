@@ -1,0 +1,43 @@
+{
+ "id": "S052",
+ "plataforma": "youtube",
+ "post_id": "CM3YZJ_rx_8",
+ "programado": "2026-12-29T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=CM3YZJ_rx_8",
+ "estado": "programado",
+ "registrado": "2026-12-29T08:23:39-03:00",
+ "sha256": "c4306d6eb891eb86f7afb7c366a3ca84f363f6a8670cac6f786fbffa5fd7f92e",
+ "formato": "9:16",
+ "tema": "neon",
+ "categoria": "A",
+ "idea": "I088",
+ "titulo": "¿Por qué se te pega una canción? El truco del chicle",
+ "duracion": 39.68,
+ "largo_relacionado": null,
+ "via": "windsor",
+ "cambios": [
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "via": "windsor"
+  },
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-29T08:24:09-03:00",
+   "video_id": "CM3YZJ_rx_8"
+  },
+  {
+   "t": "2026-12-29T08:24:09-03:00",
+   "url": "https://www.youtube.com/watch?v=CM3YZJ_rx_8"
+  }
+ ],
+ "miniatura": "ok",
+ "etiquetas": "ok",
+ "video_id": "CM3YZJ_rx_8"
+}

@@ -3,7 +3,7 @@
  "plataforma": "youtube",
  "post_id": "6b3244d5c2d107f903612ecc",
  "programado": "2026-12-31T18:00:00-03:00",
- "url": null,
+ "url": "https://www.youtube.com/watch?v=QLzgHvusDKA",
  "estado": "programado",
  "registrado": "2026-12-28T08:16:02-03:00",
  "sha256": "b3bf09bfe96deb2c74fd9f658f2193bd21f765bb5af6407213f9797270e99328",
@@ -13,5 +13,35 @@
  "idea": "I079",
  "titulo": "¿Por qué duele la cabeza al tomar algo muy frío? No es el cerebro",
  "duracion": 46.48,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "video_id": "QLzgHvusDKA",
+ "cambios": [
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "video_id": "QLzgHvusDKA"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "url": "https://www.youtube.com/watch?v=QLzgHvusDKA"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "programado": "2026-12-31T18:00:00-03:00"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
 }

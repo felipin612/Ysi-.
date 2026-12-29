@@ -2,8 +2,8 @@
  "id": "S039",
  "plataforma": "youtube",
  "post_id": "6b281b8c544619e1602a634d",
- "programado": "2026-12-29T22:00:00-03:00",
- "url": null,
+ "programado": "2026-12-30T18:00:00-03:00",
+ "url": "https://www.youtube.com/watch?v=-XifwdCSEcY",
  "estado": "programado",
  "registrado": "2026-12-20T15:16:55-03:00",
  "sha256": "b027fe6d28c72f7b5e2c0dd95d6c293a455e040b17104c822e7d5ec1755868e7",
@@ -18,6 +18,50 @@
   {
    "t": "2026-12-22T20:52:33-03:00",
    "programado": "2026-12-29T22:00:00-03:00"
+  },
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "programado": ""
+  },
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-29T08:23:39-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "video_id": "-XifwdCSEcY"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "url": "https://www.youtube.com/watch?v=-XifwdCSEcY"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "programado": "2026-12-30T18:00:00-03:00"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-29T08:23:40-03:00",
+   "etiquetas": "ok"
   }
- ]
+ ],
+ "video_id": "-XifwdCSEcY",
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
 }

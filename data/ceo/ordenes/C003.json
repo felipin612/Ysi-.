@@ -60,6 +60,11 @@
    "fecha": "2026-12-28",
    "que": "Control del Gerente General 20:41: día 1 de 5 cumplido. data/stats/2026-12-28.json con 42 videos de YouTube, 46 de TikTok y 49 de Instagram; data/aprendizaje/2026-12-28.md cruza 55 Shorts.",
    "falta": "4 días seguidos (29/12 al 01/01) y sumar el contador público."
+  },
+  {
+   "fecha": "2026-12-29",
+   "que": "Windsor pausó las lecturas (plan gratis: 1 cuenta; hay 4). Creado pipeline/filas_sin_windsor.py: YouTube por Composio (API y Analytics) e Instagram y TikTok por las métricas de Buffer. Probado: SNAPSHOT OK, 121 publicaciones de 55 Shorts. El contador público ya sale en pub.json. Pasos en INFORME.md, sección B. Filas de la mañana en data/stats/filas/2026-12-29_yt.json y _pub.json.",
+   "falta": "Que el ciclo de las 19:30 lo use: día 2 de 5. Se pierden 'visto completo' en TikTok y 'salto a los 3 s' en Instagram."
   }
  ],
  "resultado": null

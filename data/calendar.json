@@ -918,15 +918,41 @@
    "fecha": "2026-12-31",
    "hora": "12:30",
    "tipo": "corto",
+   "pieza": "S065",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "29/12: S065 año nuevo (cat. E, noche/archivo, MOTOR 2D, voz Marcos). Pedido P062. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine. Propuesta: I101 (por qué el año arranca el 1 de enero).",
+   "idea": "I101",
+   "pedido": "P062"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S066",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "29/12: S066 pochoclo (cat. D, stickman/rayosx, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs). Pedido P062. Los dos del 31/12 van con motor 2D: uno del 01/01 va con Remotion para respetar 3 de cada 4. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine o Remotion (C001: 3 de cada 4 con motor 2D; S063 y S064 van con motor 2D, así que 1 de los 2 del 31/12 puede ir con Remotion). Propuesta: I076 (pochoclo) o I072 (vidrio empañado).",
+   "idea": "I076",
+   "pedido": "P062"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "12:30",
+   "tipo": "corto",
    "pieza": null,
    "plataformas": [
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 29/12, motor 2D cine. Propuesta: I101 (por qué el año arranca el 1 de enero)."
+   "nota": "pendiente: Short nuevo, ciclo del 30/12, Remotion (C001: 3 de cada 4 con motor 2D). Propuesta: I084 (auto al sol)."
   },
   {
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "hora": "19:30",
    "tipo": "corto",
    "pieza": null,
@@ -934,7 +960,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 29/12, motor 2D cine o Remotion (C001: 3 de cada 4 con motor 2D; S063 y S064 van con motor 2D, así que 1 de los 2 del 31/12 puede ir con Remotion). Propuesta: I076 (pochoclo) o I072 (vidrio empañado)."
+   "nota": "pendiente: Short nuevo, ciclo del 30/12, motor 2D cine. Propuesta: I104 (agujerito de la tapa de la birome) o I102 (chocolate y granitos)."
   },
   {
    "fecha": "2027-01-04",
@@ -944,9 +970,9 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
+   "nota": "29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
    "idea": "I100",
-   "hora_real": "18:40"
+   "hora_real": "18:00"
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
@@ -1006,7 +1032,8 @@
     "fecha": "2026-12-29",
     "hora": "12:30",
     "pieza": "S052",
-    "estado": "pendiente"
+    "estado": "programado",
+    "video_id": "CM3YZJ_rx_8"
    },
    {
     "fecha": "2026-12-30",
@@ -1067,11 +1094,23 @@
     "hora": "12:30",
     "pieza": "S064",
     "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-09",
+    "hora": "12:30",
+    "pieza": "S065",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-10",
+    "hora": "12:30",
+    "pieza": "S066",
+    "estado": "pendiente"
    }
   ]
  },
  "youtube_buffer": {
-  "nota": "22/12 Gerente General. Una publicación de YouTube por Buffer cada 24 h REALES desde la salida anterior: programar cada una 10 min más tarde que la del día previo. Un día sin publicación por Buffer permite volver a las 19:30.",
+  "nota": "22/12 Gerente General. Una publicación de YouTube por Buffer cada 24 h REALES desde la salida anterior: programar cada una 10 min más tarde que la del día previo. Un día sin publicación por Buffer permite volver a las 19:30. 29/12 Producción: EN PAUSA. Buffer rechazó L009 (28/12 21:50) y hoy responde que la publicación automática en YouTube no está disponible en el plan gratis. Los posts de YouTube quedaron en borrador para que no se dupliquen. No reactivarlos.",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -1113,68 +1152,137 @@
     "fecha": "2026-12-28",
     "hora": "21:50",
     "pieza": "L009",
-    "estado": "programado",
-    "post_id": "6b2d61a1a2e9933895fbfa90"
+    "estado": "rechazado por Buffer; sale por Composio",
+    "post_id": "6b2d61a1a2e9933895fbfa90",
+    "nota": "ver youtube_composio"
    },
    {
     "fecha": "2026-12-29",
     "hora": "22:00",
     "pieza": "S039",
-    "estado": "programado"
+    "estado": "pasa a youtube_composio (borrador en Buffer)"
    },
    {
     "fecha": "2026-12-31",
     "hora": "18:00",
     "pieza": "S047",
-    "estado": "programado",
+    "estado": "pasa a youtube_composio (borrador en Buffer)",
     "post_id": "6b3244d5c2d107f903612ecc"
    },
    {
     "fecha": "2027-01-01",
     "hora": "18:10",
     "pieza": "S048",
-    "estado": "programado",
+    "estado": "pasa a youtube_composio (borrador en Buffer)",
     "post_id": "6b3244d6f9cc51f51ed2f0c5"
    },
    {
     "fecha": "2027-01-02",
     "hora": "18:20",
     "pieza": "S033",
-    "estado": "programado",
+    "estado": "pasa a youtube_composio (borrador en Buffer)",
     "post_id": "6b3244d7c62895d0de69ef3c"
    },
    {
     "fecha": "2027-01-03",
     "hora": "18:30",
     "pieza": "S025",
-    "estado": "programado",
+    "estado": "pasa a youtube_composio (borrador en Buffer)",
     "post_id": "6b3244d8c62895d0de69f00a"
    },
    {
     "fecha": "2027-01-04",
     "hora": "18:40",
     "pieza": "L010",
-    "estado": "pendiente"
+    "estado": "pasa a youtube_composio"
    },
    {
     "fecha": "2027-01-05",
     "hora": "18:50",
     "pieza": "S042",
-    "estado": "pendiente"
+    "estado": "pasa a youtube_composio"
    },
    {
     "fecha": "2027-01-06",
     "hora": "19:00",
     "pieza": "S043",
-    "estado": "pendiente"
+    "estado": "pasa a youtube_composio"
    },
    {
     "fecha": "2027-01-07",
     "hora": "19:10",
     "pieza": "S049",
-    "estado": "pendiente"
+    "estado": "pasa a youtube_composio"
    }
   ]
  },
- "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2."
+ "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2. | 29/12 Producción: el punto (2) queda reemplazado por youtube_composio (ver nota).",
+ "youtube_composio": {
+  "nota": "29/12 Producción. Reemplaza a youtube_buffer. Subida privada + publishAt con pipeline/composio_youtube.py; miniatura con Windsor. Cada mañana subir la pieza de 2 días después (así siempre hay una de reserva ya subida). El Short de las 12:30 sigue por Windsor (youtube_segunda_via). Si Composio da quotaExceeded, probar al día siguiente después de las 05:00 ART.",
+  "plan": [
+   {
+    "fecha": "2026-12-29",
+    "hora": "18:00",
+    "pieza": "L009",
+    "estado": "programado",
+    "video_id": "4HzeUVph96U"
+   },
+   {
+    "fecha": "2026-12-30",
+    "hora": "18:00",
+    "pieza": "S039",
+    "estado": "programado",
+    "video_id": "-XifwdCSEcY"
+   },
+   {
+    "fecha": "2026-12-31",
+    "hora": "18:00",
+    "pieza": "S047",
+    "estado": "programado",
+    "video_id": "QLzgHvusDKA"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "18:00",
+    "pieza": "S048",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-02",
+    "hora": "18:00",
+    "pieza": "S033",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-03",
+    "hora": "18:00",
+    "pieza": "S025",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-04",
+    "hora": "18:00",
+    "pieza": "L010",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-05",
+    "hora": "18:00",
+    "pieza": "S042",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-06",
+    "hora": "18:00",
+    "pieza": "S043",
+    "estado": "pendiente"
+   },
+   {
+    "fecha": "2027-01-07",
+    "hora": "18:00",
+    "pieza": "S049",
+    "estado": "pendiente"
+   }
+  ]
+ }
 }
