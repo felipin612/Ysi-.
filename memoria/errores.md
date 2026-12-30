@@ -2,6 +2,18 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0244 · correccion · estadisticas · Fuente del snapshot con rótulo fijo Windsor
+   snapshot.py escribe 'Windsor get_data' como fuente fija aunque los datos vengan de Composio/Buffer. Corregido a mano en data/stats/2026-12-30.json. Al armar snapshots sin Windsor, revisar el campo fuente.
+   fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02
+
+M0243 · error · estadisticas · Adjunto de S067 no enviado a Gmail
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02
+
 M0241 · correccion · productora · Un año no va en escena numero
    La escena numero escribe 1973 como 1.973 (separador de miles). Los años van en escena texto.
    fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48

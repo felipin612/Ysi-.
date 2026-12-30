@@ -26,6 +26,9 @@ M0205 · correccion · estadisticas · Largos de YouTube fuera de la consulta di
 M0235 · correccion · estadisticas · Stats sin Windsor
    Windsor pausó las lecturas (plan gratis, 4 cuentas). Estadísticas por Composio (YouTube, datos de la mañana) y Buffer (TikTok/IG) con pipeline/filas_sin_windsor.py. El script toma un solo bloque de edges: combinar TikTok e IG en uno antes de correrlo.
    fuente: ciclo informe 29/12 19:30 ART · registrada 2026-12-29T19:27
+M0244 · correccion · estadisticas · Fuente del snapshot con rótulo fijo Windsor
+   snapshot.py escribe 'Windsor get_data' como fuente fija aunque los datos vengan de Composio/Buffer. Corregido a mano en data/stats/2026-12-30.json. Al armar snapshots sin Windsor, revisar el campo fuente.
+   fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
@@ -137,6 +140,13 @@ M0204 · error · estadisticas · Informe del 24/12 no enviado: ACCESS_DENIED de
    solución: None
    la próxima: None
    fuente: diario de gerencia 24/12 21:xx ART · registrada 2026-12-25T19:29
+M0243 · error · estadisticas · Adjunto de S067 no enviado a Gmail
+   qué: None
+   falló: None
+   causa: None
+   solución: None
+   la próxima: None
+   fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02
 
 ## metodo
 M0056 · metodo · estadisticas · Windsor get_data en segundo plano: esperar con Bash y leer notificaciones
