@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b30f457e1a66c0620b82536",
  "programado": "2026-12-29T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.tiktok.com/@y.si521/video/7724881028271328564",
+ "estado": "publicado",
  "registrado": "2026-12-27T08:25:19-03:00",
  "sha256": "4bd97b79ed3fbd0f2e6c8367a0afce9c3d8a175a9d112b4b0f9312ae38f68c1c",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I095",
  "titulo": "Se midió la uña durante 35 años: ¿por qué las del pie son tan lentas?",
  "duracion": 38.96,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-30T15:17:01-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-30T15:17:01-03:00",
+   "url": "https://www.tiktok.com/@y.si521/video/7724881028271328564"
+  }
+ ]
 }

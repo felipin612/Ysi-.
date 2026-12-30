@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b3248505e47106afe6785ab",
  "programado": "2026-12-30T12:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/Dhk-4NIho7m/",
+ "estado": "publicado",
  "registrado": "2026-12-28T08:30:42-03:00",
  "sha256": "b046635276f325fad34f18669d3e09ebcbac35b6162012139676bb96a3859fad",
  "formato": "9:16",
@@ -13,5 +13,15 @@
  "idea": "I096",
  "titulo": "¿Por qué comemos 12 uvas en Año Nuevo? La pista está en Madrid, 1882",
  "duracion": 37.36,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2026-12-30T15:17:01-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-30T15:17:01-03:00",
+   "url": "https://www.instagram.com/reel/Dhk-4NIho7m/"
+  }
+ ]
 }

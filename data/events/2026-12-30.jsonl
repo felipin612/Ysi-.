@@ -3,3 +3,5 @@
 {"t": "2026-12-30T08:24:59-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P063 listo: S067, S068", "solucion": ""}
 {"t": "2026-12-30T09:42:56-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P064 listo: L010", "solucion": ""}
 {"t": "2026-12-30T09:52:36-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P065 listo: S067", "solucion": ""}
+{"t": "2026-12-30T15:17:17-03:00", "nivel": "info", "origen": "youtube", "mensaje": "S053 publicado 30/12 12:30 por Composio (xMLYbIB9yE4): primero de los 10 de la prueba C007", "solucion": "Registrado; S039 sale 18:00 por Composio"}
+{"t": "2026-12-30T15:17:17-03:00", "nivel": "info", "origen": "publicacion", "mensaje": "Vigilancia 30/12 tarde: S063 (IG/TikTok 30/12) y S061 (IG/TikTok 29/12) publicados y registrados; 0 fallas nuevas en Buffer; 3 canales conectados; Actions sin fallas", "solucion": ""}
