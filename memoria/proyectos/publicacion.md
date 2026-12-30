@@ -98,6 +98,9 @@ M0180 · metodo · publicacion · Windsor: revisar miniatura y etiquetas del Sho
 M0188 · metodo · publicacion · Shorts subidos por Windsor: miniatura y etiquetas al salir
    La subida por Windsor (C002) no deja miniatura ni etiquetas puestas: al salir (12:30) el ciclo de vigilancia controla data/posts/<ID>__youtube.json y, si faltan, las pone con Composio o, con quotaExceeded, Windsor update_video_thumbnail/update_video_details (cuenta 133864). 24/12: S044 y etiquetas faltantes de S034.
    fuente: ciclo vigilancia 24/12 · registrada 2026-12-24T15:18
+M0242 · metodo · publicacion · URL de un post enviado: get_post, no list_posts
+   list_posts no trae externalLink; para registrar la url de IG/TikTok publicados hay que pedir get_post de cada uno. Los Shorts subidos por Composio aparecen en el canal de YouTube de Buffer como via network al salir.
+   fuente: ciclo Vigilancia 30/12 tarde · registrada 2026-12-30T15:17
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0029 [reemplazada → M0166] Límite diario de YouTube en Buffer
