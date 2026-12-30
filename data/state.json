@@ -1,59 +1,59 @@
 {
- "actualizado": "2026-12-29T19:26:48-03:00",
+ "actualizado": "2026-12-30T08:10:39-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe 29/12 enviado 20:00 ART; P062 cerrado (S065, S066)",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-29T19:26:48-03:00",
+   "estado": "trabajando",
+   "tarea": "P063 y P064 en producción",
+   "progreso": 70,
+   "ultima_actividad": "2026-12-30T08:10:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
    "estado": "completado",
-   "tarea": "t013 (28/12); próxima entre el 30/12 y el 02/01",
+   "tarea": "t014 (30/12); próxima entre el 01 y el 04/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-28T08:16:58-03:00",
+   "ultima_actividad": "2026-12-30T08:10:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S065 (año nuevo), S066 (pochoclo); I104-I106 al banco",
+   "tarea": "S067 (auto al sol), S068 (tapa de la birome); I107-I109 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:44-03:00",
+   "ultima_actividad": "2026-12-30T08:10:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S065, S066 y L010 (largo del 04/01): GUION OK",
+   "tarea": "S067 y S068: GUION OK; L010 con dibujos grandes",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:44-03:00",
+   "ultima_actividad": "2026-12-30T08:10:38-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S065, S066 y L010 con fuentes abiertas; cálculos propios de L010 marcados",
+   "tarea": "S067 y S068 con fuentes abiertas y límites anotados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:44-03:00",
+   "ultima_actividad": "2026-12-30T08:10:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S065 noche/archivo y S066 stickman/rayosx, motor 2D; portada de S066 con arte de ElevenLabs",
+   "tarea": "S067 flat/Remotion, S068 neon/motor 2D; miniatura nueva de L010 (eclipse con cara)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:45-03:00",
+   "ultima_actividad": "2026-12-30T08:10:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "9 dibujos animados nuevos; sin nubes bajo techo",
+   "tarea": "6 dibujos animados de la birome y 10 dibujos nuevos; stickers grandes en Remotion",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T08:28:45-03:00",
+   "ultima_actividad": "2026-12-30T08:10:39-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -91,9 +91,9 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "29/12 tarde: vigilancia sin fallas nuevas",
+   "tarea": "S053, S063, S065 y S048 subidos por Composio con hora de salida",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T15:14:54-03:00",
+   "ultima_actividad": "2026-12-30T08:10:39-03:00",
    "errores": [],
    "pendientes": []
   },

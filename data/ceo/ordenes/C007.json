@@ -1,7 +1,7 @@
 {
  "id": "C007",
  "fecha": "2026-12-29",
- "estado": "pendiente",
+ "estado": "en_curso",
  "prioridad": 0,
  "urgente": true,
  "titulo": "Corrección: Shorts de YouTube que se frenan en menos de 100 vistas; cambiar la vía de subida y adelantar los de Año Nuevo",
@@ -25,6 +25,12 @@
  "metrica": "Shorts de YouTube con menos de 100 vistas a las 48 h de salir, según la vía de subida",
  "linea_base": "Windsor 3 de 11 (27 %); Buffer 0 de 29",
  "criterio": "Con 10 Shorts subidos por Composio y al menos 48 h cada uno: 0 o 1 frenados, funciona y Composio queda como vía fija; 3 o más, la vía no era la causa y se vuelve a repartir entre Windsor y Composio; 2, seguir hasta 20. Para revertir: volver a subir el Short de las 12:30 por Windsor, como en youtube_segunda_via.",
- "avance": [],
+ "avance": [
+  {
+   "fecha": "2026-12-30",
+   "que": "S053 (30/12 12:30), S063 (31/12 12:30), S065 (01/01 12:30) y S048 (01/01 18:00) subidos por Composio, privados con hora de salida, contenido sintético marcado, sha del último PASS comprobado y miniatura puesta por Windsor. Entraron los datos y 4 subidas en el cupo. Calendario con el orden nuevo y CLAUDE.md actualizado. S052: 30 vistas unas 19 horas después de salir (S050: 32): sigue frenado. Países de S052: YouTube Analytics no devolvió filas todavía. S046 (Windsor, 28/12) tiene 1.192: la vía sola no frena siempre.",
+   "falta": "Llegar a 10 Shorts publicados por Composio con 48 h (cuentan S039 y S047). Mañana subir S055 (02/01 12:30) y S033 (02/01 18:00). Volver a pedir los países de S052."
+  }
+ ],
  "resultado": null
 }

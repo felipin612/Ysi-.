@@ -1,6 +1,6 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-29T19:27
+# Índice de memoria de Jarvis · 2026-12-30T08:10
 224 entradas vigentes de 235 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones

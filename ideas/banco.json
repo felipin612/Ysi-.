@@ -2375,6 +2375,72 @@
    "creada_por": "director (punto 11 de data/ceo/ideas.md)",
    "nota": "Objeto a la vista. Ningún dato verificado todavía.",
    "piezas": []
+  },
+  {
+   "id": "I107",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué la hebilla del cinturón quema y la tela del asiento no?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 7,
+    "facilidad": 8,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 74.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-30",
+   "creada_por": "tendencias (t014)",
+   "nota": "Salió de la verificación de S067. Ningún dato verificado todavía. Esperar: ya hay mucho calor en la serie.",
+   "piezas": []
+  },
+  {
+   "id": "I108",
+   "categoria": "D",
+   "titulo_provisional": "¿Para qué es la flechita junto al surtidor en el tablero del auto?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-30",
+   "creada_por": "tendencias (t014)",
+   "nota": "Objeto a la vista (punto 11 de data/ceo/ideas.md). Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I109",
+   "categoria": "H",
+   "titulo_provisional": "¿Es cierto que cada mate que te ceban quiere decir algo?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 7,
+    "interes": 8,
+    "original": 7,
+    "narrativa": 8,
+    "facilidad": 6,
+    "competencia": 7,
+    "serie": 8
+   },
+   "puntaje_total": 73.5,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-30",
+   "creada_por": "tendencias (t014)",
+   "nota": "Para no llegar a enero sin H (la última es S060, 29/12). Exige fuente abierta; si solo hay folclore, contarlo así.",
+   "piezas": []
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

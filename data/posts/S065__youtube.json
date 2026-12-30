@@ -1,0 +1,39 @@
+{
+ "id": "S065",
+ "plataforma": "youtube",
+ "post_id": "q4QxAvLBDCY",
+ "programado": "2027-01-01T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=q4QxAvLBDCY",
+ "estado": "programado",
+ "registrado": "2026-12-30T08:10:27-03:00",
+ "sha256": "5c6868a153145e5bb8a3896b7c52001c4480c1c3d2b7ce1aa1f3585f03cc920f",
+ "formato": "9:16",
+ "tema": "noche",
+ "categoria": "E",
+ "idea": "I101",
+ "titulo": "Diciembre significa diez: ¿por qué el año empieza en enero?",
+ "duracion": 39.22,
+ "largo_relacionado": null,
+ "video_id": "q4QxAvLBDCY",
+ "cambios": [
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "video_id": "q4QxAvLBDCY"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}

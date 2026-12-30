@@ -1,0 +1,39 @@
+{
+ "id": "S053",
+ "plataforma": "youtube",
+ "post_id": "xMLYbIB9yE4",
+ "programado": "2026-12-30T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=xMLYbIB9yE4",
+ "estado": "programado",
+ "registrado": "2026-12-30T08:10:27-03:00",
+ "sha256": "b1a52a004073d8d8494d5f43f863999708359e3ab1e8c65fd72e79423ea2300e",
+ "formato": "9:16",
+ "tema": "flat",
+ "categoria": "A",
+ "idea": "I075",
+ "titulo": "¿Por qué los mosquitos te pican más a vos? No es la sangre",
+ "duracion": 43.07,
+ "largo_relacionado": null,
+ "video_id": "xMLYbIB9yE4",
+ "cambios": [
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "video_id": "xMLYbIB9yE4"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}

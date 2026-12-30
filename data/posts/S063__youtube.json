@@ -1,0 +1,39 @@
+{
+ "id": "S063",
+ "plataforma": "youtube",
+ "post_id": "Cv-np-6NpX8",
+ "programado": "2026-12-31T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=Cv-np-6NpX8",
+ "estado": "programado",
+ "registrado": "2026-12-30T08:10:27-03:00",
+ "sha256": "b046635276f325fad34f18669d3e09ebcbac35b6162012139676bb96a3859fad",
+ "formato": "9:16",
+ "tema": "neon",
+ "categoria": "E",
+ "idea": "I096",
+ "titulo": "¿Por qué comemos 12 uvas en Año Nuevo? La pista está en Madrid, 1882",
+ "duracion": 37.36,
+ "largo_relacionado": null,
+ "video_id": "Cv-np-6NpX8",
+ "cambios": [
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "video_id": "Cv-np-6NpX8"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}

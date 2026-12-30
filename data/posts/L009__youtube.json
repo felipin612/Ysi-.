@@ -4,7 +4,7 @@
  "post_id": "6b2d61a1a2e9933895fbfa90",
  "programado": "2026-12-29T18:00:00-03:00",
  "url": "https://www.youtube.com/watch?v=4HzeUVph96U",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-24T15:17:11-03:00",
  "sha256": "b138cbe3d5f659e8d7bdbfce36ac933d7a0c231e68ddfe0b462bb1c08227537f",
  "formato": "16:9",
@@ -46,11 +46,20 @@
   {
    "t": "2026-12-29T08:23:39-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-30T08:10:27-03:00",
+   "publicado": "2026-12-29T18:00:19-03:00"
   }
  ],
  "version": "voz de Luca a su ritmo (25/12)",
  "video_id": "4HzeUVph96U",
  "via": "composio",
  "miniatura": "ok",
- "etiquetas": "ok"
+ "etiquetas": "ok",
+ "publicado": "2026-12-29T18:00:19-03:00"
 }
