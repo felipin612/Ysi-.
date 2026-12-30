@@ -1,6 +1,6 @@
 {
  "id": "S067",
- "fecha": "2026-12-30T08:02:51-03:00",
+ "fecha": "2026-12-30T09:44:45-03:00",
  "ok": true,
  "fallas": [],
  "avisos": [
@@ -8,7 +8,7 @@
  ],
  "medidas": {
   "escenas_con_voz": 11,
-  "frases": 20,
+  "frases": 21,
   "herramientas": [
    "segunda_persona",
    "comparacion",
@@ -38,7 +38,8 @@
    12,
    4,
    4,
-   12,
+   7,
+   3,
    6,
    8
   ],
