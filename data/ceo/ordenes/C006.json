@@ -19,7 +19,9 @@
   "Agregado 27/12, VOCES ROBLOX: a las 14:03 ART Felipe confirmó por correo que las tres voces son suyas y pidió clonarlas en ElevenLabs. El conector no recibe audio y a las 14:32 se le mandó el enlace para que las suba él, porque ahí se confirma el derecho a usarlas. No saltear ese paso clonándolas por otra vía ni insistirle por correo. Cuando responda 'listas': una muestra por voz en ese hilo y esperar su elección. Actualizar la orden del 27/12 en CLAUDE.md, que todavía dice que solo se buscan voces parecidas.",
   "Mientras dure la pausa, el tiempo de Roblox va al estilo motor2d cine y al largo del 04/01 (C002).",
   "Agregado 28/12, hacer PRIMERO el 29/12, ADJUNTOS: segunda noche sin MP4 (el correo pesa 7 KB). Causa: el método quedó escrito solo en esta orden y el ciclo del informe lee pipeline/INFORME.md, que no lo explica. Producción copia estos pasos a INFORME.md, en 'Videos producidos': (a) correr `python data/ceo/datos/adjunto_informe.py <ID> <ID>` con las piezas a adjuntar, la prioritaria primero; baja los MP4, respeta 17 MB e imprime la lista; (b) pasar esa lista tal cual en `attachments` de la herramienta de envío de Gmail; (c) después de enviar, leer el mensaje con METADATA_ONLY: sizeEstimate debe superar 5.000.000; (d) si falla, no mandar un segundo correo: dejar un evento con el error exacto. El script se probó hoy con S063 (11,3 MB, huella comprobada). El envío no se probó, porque el control no manda correos. En el informe del 29/12 adjuntar S063 si no hay una pieza más nueva que entre.",
-  "Agregado 29/12: el adjunto funcionó con una copia liviana de 720p (S065, 2,6 MB). La comprobación después de enviar pasa a ser que el mensaje liste el .mp4 en attachments, no que pese más de 5 MB. Mandar copia liviana de TODAS las piezas del día mientras la suma no pase de 17 MB: hoy S066 fue solo con enlace y su copia liviana habría entrado."
+  "Agregado 29/12: el adjunto funcionó con una copia liviana de 720p (S065, 2,6 MB). La comprobación después de enviar pasa a ser que el mensaje liste el .mp4 en attachments, no que pese más de 5 MB. Mandar copia liviana de TODAS las piezas del día mientras la suma no pase de 17 MB: hoy S066 fue solo con enlace y su copia liviana habría entrado.",
+  "Agregado 30/12, ADJUNTO: hoy falló con el original de S067 (16,2 MB); el 29/12 había funcionado una copia de 2,6 MB. data/ceo/datos/adjunto_informe.py ahora hace siempre la copia liviana de 720p, con tope de 10 MB en total, y deja los largos solo con enlace. En pipeline/INFORME.md, 'Videos producidos': cambiar el tope de 17 MB por 10, sacar el paso manual de ffmpeg y reemplazar la comprobación de sizeEstimate por que el mensaje enviado liste los .mp4 en attachments. Mandar todas las piezas del día. El informe del 31/12 suma S067 y S068, que Felipe recibió solo con enlace.",
+  "Agregado 30/12: el informe del repo se escribe DESPUÉS de comprobar el envío. El de hoy dice que S067 va adjunto y el correo salió sin él; el correo sí lo aclaró."
  ],
  "limites": "Costo cero: solo créditos ya incluidos en las suscripciones de Felipe (FORGEGUI, ElevenLabs, ChatGPT); nada de comprar créditos extra ni planes. GATE PASS y datos con fuente siguen mandando.",
  "avance": [
@@ -67,6 +69,11 @@
    "fecha": "2026-12-29",
    "que": "Control del Gerente General 20:41: el adjunto del informe funcionó por primera vez: el correo de las 20:01 lleva S065_liviano.mp4 (mensaje de 3,6 MB). S066 lleva portada con imagen de ElevenLabs. Felipe no respondió sobre las voces: S062 sigue en borrador y no se le insiste.",
    "falta": "Copia liviana de todas las piezas del día. Voces de Roblox, a la espera de Felipe."
+  },
+  {
+   "fecha": "2026-12-30",
+   "que": "Control del Gerente General 20:41: el correo de las 20:00 salió sin MP4 (15 KB). El script de adjuntos quedó corregido y probado con S067 y S068: dos copias de 720p, 5,2 MB en total. El envío no se probó, porque el control no manda correos. Que el tamaño fuera la causa es una hipótesis. Felipe no escribió en los últimos 3 días: S062 sigue en borrador.",
+   "falta": "Actualizar INFORME.md y comprobar el adjunto en el informe del 31/12. Voces de Roblox, a la espera de Felipe."
   }
  ],
  "medidas_huss": {

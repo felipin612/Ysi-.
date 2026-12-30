@@ -98,3 +98,13 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 ## Actualización del punto 9 · Preguntas en TikTok (29/12)
 - **Dato propio (corregido el error de los 'sin dato'):** los Shorts que empiezan con pregunta tienen menos vistas en TikTok (mediana 255,5 contra 458; n = 8 y 37), aunque se miran más segundos (10,3 contra 6,2). Contradice la idea de que la pregunta conviene siempre.
 - **Cuidado:** casi todos son recientes y todavía suman vistas. Refuerza que haga falta la prueba de 5 y 5 en la misma semana.
+
+## Actualización del punto 9 · Pregunta o afirmación en la primera frase (30/12): pasa a C007
+- **Dato propio (contador público, 30/12 ~20:45):** en YouTube, 4 de los 7 Shorts que empiezan con pregunta tienen menos de 200 vistas, contra 2 de los 35 que empiezan afirmando. En TikTok la pregunta da más segundos vistos; en Instagram S052 hizo 1.322.
+- **Qué se hace:** la prueba de 5 y 5 queda en espera. C007 pide empezar afirmando y usa S048, S042 y S060 como contraste.
+- **Dato externo:** no encontramos una medición confiable. [ScaleReach](https://www.scalereach.ai/blog/how-to-write-a-hook-for-short-videos/) admite que nadie publica datos controlados sobre fórmulas de gancho. [PreAlgo](https://prealgo.com/blog/hook-archetypes-2026) dice que la pregunta es el tipo de menor rendimiento, sin dar cifras. [OverseerOS](https://www.overseeros.com/blog/youtube-shorts-hooks-study) solo estudió videos de más de un millón de vistas: el 23,4 % de sus Shorts abre con pregunta, así que no es un formato perdido. Los tres venden herramientas.
+
+## 13. Temas argentinos que la gente busca (30/12)
+- **Dato propio (YouTube Analytics, diciembre):** la búsqueda trajo 1.524 vistas, cerca del 4 %. Entre los términos: "vitel tone", "truco", "quien creo el aguinaldo en argentina", "ushuaia" y "el niño". Argentina es el primer país, con 8.351 vistas y 53,7 % visto; México tiene 5.568 y 43,7 %.
+- **Hipótesis:** un tema argentino con fecha o costumbre suma vistas por búsqueda después de los primeros días. Los números por término son muy chicos (16 vistas el mayor).
+- **Uso:** al elegir las piezas H, escribir el título con las palabras que se buscan. No alcanza para una orden.
