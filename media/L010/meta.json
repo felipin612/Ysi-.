@@ -22,16 +22,15 @@
  "miniatura": {
   "idea": "La Luna se quedó clavada delante del Sol",
   "texto": "¡No se *va*!",
-  "etiqueta": "mediodía",
-  "composicion": "reaccion",
-  "protagonista": "luna",
+  "composicion": "heroe",
+  "protagonista": "eclipse_anillo",
   "pose": "susto",
   "expresion": "susto",
   "paleta": "misterio",
-  "patron": "liso",
+  "patron": "rayos",
   "referencias": [
-   "Notas del eclipse vistas el 28 y 29/12 (La Nación, Infobae, Argentina.travel): foto del anillo → se evita la foto y se muestra la cara de quien ve que no termina",
-   "L009 usó el planeta en el centro y texto en cinta → acá primer plano de una cara, otra paleta y sin rayos"
+   "Notas del eclipse vistas el 28 y 29/12 (La Nación, Infobae, Argentina.travel): foto del anillo → se toma el anillo, dibujado y con cara",
+   "L009 usó el planeta en el centro y texto en cinta → acá el eclipse con cara, enorme y a un lado, sobre violeta"
   ]
  },
  "gancho": {

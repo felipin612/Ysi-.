@@ -1,6 +1,6 @@
 {
  "id": "L010",
- "fecha": "2026-12-29T08:23:23-03:00",
+ "fecha": "2026-12-30T08:04:15-03:00",
  "ok": true,
  "fallas": [],
  "avisos": [
@@ -267,7 +267,7 @@
    "gancho_candidatos": 4,
    "gancho_puntaje": 19,
    "gancho_palabras_1a_frase": 1,
-   "dato_mas_fuerte_pos": 0.64,
+   "dato_mas_fuerte_pos": 0.59,
    "loop_palabras_compartidas": [
     "luna"
    ]

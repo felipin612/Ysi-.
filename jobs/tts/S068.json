@@ -1,0 +1,74 @@
+{
+ "id": "S068",
+ "formato": "9:16",
+ "out_dir": "media/S068/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Ese agujerito de la tapa te puede salvar la vida.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿En serio, un agujerito? Fijate en la birome que tenés cerca.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Morder la tapa en pleno examen es un clásico. ¿Y si se te va?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Sin agujero, puede tapar el paso del aire como un corcho.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Con agujero, sigue pasando un hilito de aire. ¡Uf!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Cuánto? La norma pide, como mínimo, ocho litros por minuto.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "En mil novecientos noventa, una norma británica pidió tapas más seguras.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Pero no hace magia: solo te da tiempo para llegar a la guardia.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Y el otro? Porque la birome tiene dos. Mirá al costado.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Ese es por la tinta: entra aire, empareja la presión y la tinta baja.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Un agujerito para la tinta y otro para vos. ¿Mordés la tapa? Confesá.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

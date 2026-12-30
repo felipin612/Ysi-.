@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-30",
+ "frases": {
+  "s01": {
+   "text": "Tu auto se vuelve un horno… ¡aunque el día esté lindo!",
+   "generation_id": "SLGmJMnMJ3kU3m13q9t9"
+  },
+  "s02": {
+   "text": "¿La culpa es del aire de afuera? No. El que lo prende es el sol.",
+   "generation_id": "nPDwm2DtslGbXW5KONLD"
+  },
+  "s03": {
+   "text": "La luz cruza el vidrio como si nada y pega en el tablero.",
+   "generation_id": "QcDnKQ7c9BfcPpU7dHWi"
+  },
+  "s04": {
+   "text": "El tablero calienta el aire. ¿Y ese aire? Queda encerrado.",
+   "generation_id": "xIzEVFPMjEZ880pUCpuJ"
+  },
+  "s05": {
+   "text": "¿Cuánto sube? Unos veintidós grados en una hora.",
+   "generation_id": "Scwka8Enh4W0I5c5nkc0"
+  },
+  "s06": {
+   "text": "Y casi todo pasa rápido: el ochenta por ciento, en media hora.",
+   "generation_id": "UFcVOSD7cmXTxb7hAQkV"
+  },
+  "s07": {
+   "text": "¿Y si dejás la ventanilla un poco abierta? No cambia casi nada.",
+   "generation_id": "MRb4A7pQvklIqdUUTb8O"
+  },
+  "s08": {
+   "text": "En pleno verano de Arizona, el tablero promedió sesenta y nueve grados.",
+   "generation_id": "mmS3JHLYwEjZSHDmEr3U"
+  },
+  "s09": {
+   "text": "¿Y a la sombra? ¡Unos veinte grados menos!",
+   "generation_id": "8uxk61rHy3B2Q7QMxgoF"
+  },
+  "s10": {
+   "text": "Por eso, nunca dejes a un chico ni a una mascota adentro.",
+   "generation_id": "SwgJXW7y8SNCI2MIh8Z3"
+  },
+  "s11": {
+   "text": "El horno lo prende el sol. ¿Vos: sombra lejos o sol en la puerta?",
+   "generation_id": "d8M8dEij1Rn0QSEsXzmq"
+  }
+ }
+}

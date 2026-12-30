@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-30",
+ "frases": {
+  "s01": {
+   "text": "Ese agujerito de la tapa te puede salvar la vida.",
+   "generation_id": "4QMv1XZXZXotvWPzhmsL"
+  },
+  "s02": {
+   "text": "¿En serio, un agujerito? Fijate en la birome que tenés cerca.",
+   "generation_id": "uv6ayhkUd23rgB47MFMi"
+  },
+  "s03": {
+   "text": "Morder la tapa en pleno examen es un clásico. ¿Y si se te va?",
+   "generation_id": "3jh4PXoU9eAwU5IrKv0g"
+  },
+  "s04": {
+   "text": "Sin agujero, puede tapar el paso del aire como un corcho.",
+   "generation_id": "ruTGqNfe1L0xJzt1hMcq"
+  },
+  "s05": {
+   "text": "Con agujero, sigue pasando un hilito de aire. ¡Uf!",
+   "generation_id": "isVSLhkYhAFaPMGJ4XQF"
+  },
+  "s06": {
+   "text": "¿Cuánto? La norma pide, como mínimo, ocho litros por minuto.",
+   "generation_id": "R4V711t9PFAoyRiOnyTX"
+  },
+  "s07": {
+   "text": "En mil novecientos noventa, una norma británica pidió tapas más seguras.",
+   "generation_id": "ge7oLzS0NMlMAskddS24"
+  },
+  "s08": {
+   "text": "Pero no hace magia: solo te da tiempo para llegar a la guardia.",
+   "generation_id": "t6wp0SVnONLwhqdLdPpn"
+  },
+  "s09": {
+   "text": "¿Y el otro? Porque la birome tiene dos. Mirá al costado.",
+   "generation_id": "MdRWiXFZoOV4zfxjXb1P"
+  },
+  "s10": {
+   "text": "Ese es por la tinta: entra aire, empareja la presión y la tinta baja.",
+   "generation_id": "wzvFvBix5WVPIKJAGEwm"
+  },
+  "s11": {
+   "text": "Un agujerito para la tinta y otro para vos. ¿Mordés la tapa? Confesá.",
+   "generation_id": "DbiYqEOjMjeFSvhYmqBj"
+  }
+ }
+}

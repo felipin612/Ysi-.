@@ -1,0 +1,195 @@
+{
+ "id": "S068",
+ "tema": "neon",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I104",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-30",
+  "notas": "Páginas abiertas el 30/12. Snopes (24/04/2024, veredicto verdadero): Bic dice que sus tapas ventiladas cumplen ISO 11540; BS 7272 adoptada en el Reino Unido en 1990; ISO 11540 desde 1993, para reducir el riesgo de asfixia; el agujero del cuerpo deja pasar aire para equilibrar la presión y que salga la tinta. Mental Floss (25/05/2018): la norma pide un paso mínimo de 8 litros de aire por minuto y 'it's not foolproof'. Gear Patrol (2024): 'only good for buying time until one can seek medical attention'. Make Tech Easier (28/10/2026) reproduce la ficha de Bic: 'Reduces asphyxiation hazard by inhalation'. Límites: Bic también dice que la tapa ventilada deja circular aire alrededor de la punta; las fuentes no coinciden en el año en que Bic empezó, y no se dice; las normas aceptan también tapas grandes sin agujero. No se abrieron la norma ni la ficha de Bic: se citan por medio de esas notas."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Para qué *está*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "birome_tapa",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "interior",
+   "fuente": "Ficha de Bic y Snopes, 2024",
+   "narracion": "Ese *agujerito* de la tapa te puede salvar la vida.",
+   "id": "s01"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "tapa_mordida",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "interior",
+   "narracion": "¿En serio, un *agujerito*? Fijate en la birome que tenés cerca.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Todos la",
+    "*mordemos*"
+   ],
+   "pose": "explica",
+   "iconos": [
+    "examen"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "Morder la tapa en pleno examen es un *clásico*. ¿Y si se te va?",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Sin agujero:",
+    "un *corcho*"
+   ],
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "aire_tapado",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Ficha de Bic y Snopes, 2024",
+   "narracion": "Sin agujero, puede tapar el paso del aire como un *corcho*.",
+   "id": "s04"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Con agujero:",
+    "*pasa* aire"
+   ],
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "aire_pasa",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Gear Patrol · Mental Floss, 2018",
+   "narracion": "Con agujero, sigue pasando un *hilito* de aire. ¡Uf!",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 8,
+   "sufijo": " litros",
+   "etiqueta": "de aire por minuto, mínimo",
+   "pose": "mira_arriba",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "aire_pasa",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "laboratorio",
+   "fuente": "ISO 11540 · Mental Floss, 2018",
+   "narracion": "¿Cuánto? La norma pide, como mínimo, *ocho litros* por minuto.",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Reino Unido,",
+    "*1990*"
+   ],
+   "pose": "señala",
+   "iconos": [
+    "pergamino"
+   ],
+   "stickers": [],
+   "escenario": "antiguo",
+   "fuente": "Snopes, 2024 · norma BS 7272",
+   "narracion": "En mil novecientos *noventa*, una norma británica pidió tapas más seguras.",
+   "id": "s07"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [
+    "reloj"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Gear Patrol, 2024",
+   "narracion": "Pero no hace magia: solo te da *tiempo* para llegar a la guardia.",
+   "id": "s08"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Y el *otro*?",
+   "pose": "piensa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "birome_costado",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "interior",
+   "narracion": "¿Y el otro? Porque la birome tiene *dos*. Mirá al costado.",
+   "id": "s09"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Entra aire,",
+    "*baja* tinta"
+   ],
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "birome_tinta",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Ficha de Bic y Snopes, 2024",
+   "narracion": "Ese es por la *tinta*: entra aire, empareja la presión y la tinta baja.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿La *mordés*?",
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "birome_tapa",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "interior",
+   "narracion": "Un agujerito para la tinta y otro para *vos*. ¿Mordés la tapa? Confesá.",
+   "id": "s11"
+  }
+ ]
+}

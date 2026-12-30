@@ -1,0 +1,199 @@
+{
+ "id": "S067",
+ "tema": "flat",
+ "escenario": "ciudad",
+ "categoria": "D",
+ "idea": "I084",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "remotion",
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-30",
+  "notas": "Páginas abiertas el 30/12. Stanford Medicine (05/07/2005, estudio en Pediatrics): días soleados de 72 a 96 °F; el interior sube 40 °F (unos 22 °C) de promedio en una hora sin importar la temperatura de afuera; 80 % en la primera media hora; una ventanilla apenas abierta tuvo 'an insignificant effect'; 'ambient temperature doesn't matter; it's whether it's sunny out'. ScienceDaily/ASU (24/05/2018, Vanos y otros, Temperature): tablero 157 °F al sol (69,4 °C) y 118 °F a la sombra (47,8 °C) tras una hora, promedios, tres días de verano con más de 100 °F en Tempe. NWS St. Louis: la luz de onda corta atraviesa el vidrio, calienta tablero y asientos y estos calientan el aire atrapado. Límite: los 22 °C son un promedio; el resumen de PubMed no se pudo abrir."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¡Un *horno*!",
+   "pose": "sorpresa",
+   "objeto_grande": "auto_horno",
+   "iconos": [],
+   "escenario": "ciudad",
+   "fuente": "Stanford (McLaren, Null y Quinn), 2005",
+   "narracion": "Tu auto se vuelve un *horno*… ¡aunque el día esté lindo!",
+   "id": "s01"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién lo *prende*?",
+   "pose": "piensa",
+   "iconos": [
+    "sol"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "Stanford (McLaren, Null y Quinn), 2005",
+   "narracion": "¿La culpa es del aire de afuera? *No*. El que lo prende es el sol.",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "La luz",
+    "*entra*"
+   ],
+   "pose": "señala",
+   "stickers": [
+    {
+     "n": "tablero_sol",
+     "t": 0.25,
+     "grande": true
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Servicio Meteorológico de EE. UU.",
+   "narracion": "La luz cruza el vidrio como si nada y pega en el *tablero*.",
+   "id": "s03"
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "El calor",
+    "*no sale*"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "auto_horno",
+     "t": 0.25,
+     "grande": true
+    }
+   ],
+   "escenario": "laboratorio",
+   "fuente": "Servicio Meteorológico de EE. UU.",
+   "narracion": "El tablero calienta el aire. ¿Y ese aire? Queda *encerrado*.",
+   "id": "s04"
+  },
+  {
+   "tipo": "numero",
+   "valor": 22,
+   "prefijo": "+",
+   "sufijo": " °C",
+   "etiqueta": "en una hora, promedio",
+   "iconos": [
+    "termometro"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "Stanford (McLaren, Null y Quinn), 2005",
+   "narracion": "¿Cuánto sube? Unos *veintidós* grados en una hora.",
+   "id": "s05"
+  },
+  {
+   "tipo": "numero",
+   "valor": 80,
+   "sufijo": " %",
+   "etiqueta": "en la primera media hora",
+   "iconos": [
+    "reloj"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "fuente": "Stanford (McLaren, Null y Quinn), 2005",
+   "narracion": "Y casi todo pasa rápido: el *ochenta* por ciento, en media hora.",
+   "id": "s06"
+  },
+  {
+   "tipo": "texto",
+   "tema": "ocaso",
+   "lineas": [
+    "¿Ventanilla?",
+    "*Casi nada*"
+   ],
+   "pose": "piensa",
+   "stickers": [
+    {
+     "n": "ventanilla",
+     "t": 0.25,
+     "grande": true
+    }
+   ],
+   "escenario": "ciudad",
+   "fuente": "Stanford (McLaren, Null y Quinn), 2005",
+   "narracion": "¿Y si dejás la ventanilla un poco abierta? No cambia *casi nada*.",
+   "id": "s07"
+  },
+  {
+   "tipo": "texto",
+   "tema": "ocaso",
+   "lineas": [
+    "Tablero:",
+    "*69 °C*"
+   ],
+   "pose": "sorpresa",
+   "stickers": [
+    {
+     "n": "tablero_sol",
+     "t": 0.25,
+     "grande": true
+    }
+   ],
+   "escenario": "campo",
+   "fuente": "Universidad Estatal de Arizona, 2018",
+   "narracion": "En pleno verano de Arizona, el tablero promedió *sesenta y nueve* grados.",
+   "id": "s08"
+  },
+  {
+   "tipo": "comparacion",
+   "a": {
+    "titulo": "Al sol",
+    "puntos": [
+     "69 °C"
+    ],
+    "icono": "sol"
+   },
+   "b": {
+    "titulo": "A la sombra",
+    "puntos": [
+     "48 °C"
+    ],
+    "icono": "arbol"
+   },
+   "escenario": "ciudad",
+   "fuente": "Universidad Estatal de Arizona, 2018",
+   "narracion": "¿Y a la sombra? ¡Unos *veinte* grados menos!",
+   "id": "s09"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "señala",
+   "expresion": "triste",
+   "iconos": [
+    "alerta"
+   ],
+   "stickers": [],
+   "escenario": "ciudad",
+   "fuente": "Universidad Estatal de Arizona, 2018",
+   "narracion": "Por eso, nunca dejes a un chico ni a una mascota *adentro*.",
+   "id": "s10"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Sombra o *puerta*?",
+   "pose": "piensa",
+   "iconos": [
+    "arbol"
+   ],
+   "escenario": "ciudad",
+   "narracion": "El horno lo prende el sol. ¿Vos: *sombra* lejos o sol en la puerta?",
+   "id": "s11"
+  }
+ ]
+}

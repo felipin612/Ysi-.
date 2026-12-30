@@ -1,0 +1,122 @@
+{
+ "id": "S067",
+ "idea": "I084",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "remotion",
+ "titulo": "¿Por qué el auto al sol se vuelve un horno? No es el aire de afuera",
+ "descripcion": "El sol entra por los vidrios, calienta el tablero y los asientos, y ellos calientan un aire que no tiene por dónde salir. En un estudio de Stanford, con días soleados de entre 22 y 36 °C, el interior subió unos 22 °C de promedio en una hora, sin importar la temperatura de afuera, y el 80 % de esa suba pasó en la primera media hora. Dejar la ventanilla apenas abierta casi no cambió nada. En Arizona, en verano, el tablero promedió 69 °C al sol y 48 °C a la sombra después de una hora.\n\nIMPORTANTE: nunca dejes a un chico, a una persona mayor ni a una mascota dentro de un auto estacionado, ni siquiera a la sombra o con la ventanilla abierta.\n\nFuentes:\n- Stanford Medicine (2005), sobre McLaren, Null y Quinn, Pediatrics. https://med.stanford.edu/news/all-news/2005/07/parked-cars-get-dangerously-hot-even-on-cool-days-stanford-study-finds.html\n- Universidad Estatal de Arizona (2018), sobre Vanos y otros, Temperature. https://www.sciencedaily.com/releases/2018/05/180524081730.htm\n- Servicio Meteorológico Nacional de EE. UU. https://www.weather.gov/lsx/excessiveheat-automobiles\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #auto #verano #ciencia #datoscuriosos",
+ "etiquetas": [
+  "por qué el auto se calienta al sol",
+  "auto al sol",
+  "calor en el auto",
+  "verano",
+  "ciencia cotidiana",
+  "efecto invernadero",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "28",
+ "leyenda": "El tablero de tu auto puede llegar a 69 °C. Y la ventanilla abierta casi no ayuda. ¿Sombra lejos o sol en la puerta? #auto #verano #datoscuriosos",
+ "miniatura": {
+  "idea": "El auto estacionado es un horno prendido",
+  "texto": "Horno con *ruedas*",
+  "composicion": "diagonal",
+  "protagonista": "auto_horno",
+  "pose": "susto",
+  "expresion": "sorpresa",
+  "paleta": "sol",
+  "patron": "ondas",
+  "referencias": [
+   "Stanford Medicine y ScienceDaily (vistas el 30/12): foto del auto estacionado o del termómetro → se toma un solo objeto, el auto, con el calor saliendo",
+   "Consumer Reports, nota de calor en autos (en la búsqueda del 30/12): titula con el riesgo → acá, una comparación de dos palabras",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Tu auto se vuelve un horno… ¡aunque el día esté lindo!",
+  "tipo": "afirmación sorprendente",
+  "alternativas": [
+   "¿Por qué el auto hierve si afuera no hace calor?",
+   "El tablero de tu auto llega a sesenta y nueve grados.",
+   "Abrir la ventanilla del auto no sirve de casi nada."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Tu auto se vuelve un horno… ¡aunque el día esté lindo!",
+    "frena": 5,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 5
+   },
+   {
+    "texto": "¿Por qué el auto hierve si afuera no hace calor?",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "El tablero de tu auto llega a sesenta y nueve grados.",
+    "frena": 4,
+    "curiosidad": 3,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "Abrir la ventanilla del auto no sirve de casi nada.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 5
+   }
+  ],
+  "mejora": "Pasó de pregunta de manual a una imagen: un horno con ruedas, y la contradicción del día lindo."
+ },
+ "guion_vivo": {
+  "tono": "amigo que acaba de quemarse con el volante",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "giro",
+   "reaccion",
+   "remate"
+  ],
+  "comparaciones": [
+   "Tu auto se vuelve un horno"
+  ],
+  "chistes": [
+   "como si nada"
+  ],
+  "giro": "No cambia casi nada",
+  "remate": "¿Vos: sombra lejos o sol en la puerta?",
+  "curva": "horno → culpable → luz → encierro → 22 grados → media hora → la ventanilla no sirve → 69 → sombra → cuidado → elección"
+ },
+ "remate_alternativas": [
+  "La próxima vez, estacioná lejos y caminá contento.",
+  "El sol cobra estacionamiento en grados."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "culpable falso → mecanismo → cuánto y qué tan rápido → truco que falla → sol contra sombra",
+  "preguntas_abiertas": [
+   "¿Cuánto sube?",
+   "¿Y a la sombra?"
+  ],
+  "revelaciones": [
+   "El que lo prende es el sol",
+   "No cambia casi nada"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s07: el truco que todos usan, la ventanilla, no sirve"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve al horno del principio y dice quién lo prende"
+ },
+ "compartible": {
+  "tipo": "util",
+  "motivo": "le sirve a cualquiera que estacione en verano",
+  "a_quien": "el que siempre busca lugar en la puerta"
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-30",
+ "frases": {
+  "s01": {
+   "text": "Mediodía. La Luna tapa el Sol… y no se mueve más.",
+   "generation_id": "Zh1qR7hTLOGk2frCsH32"
+  },
+  "s02": {
+   "text": "Los pájaros se callan, los perros miran para arriba. Y tú esperas que vuelva la luz… pero no vuelve.",
+   "generation_id": "12i3ZhxewAiG4vYXZE47"
+  },
+  "s03": {
+   "text": "¿Cuánto aguantaríamos? ¿Un día? ¿Un mes? ¿Y si te digo que la respuesta empieza con un eclipse de verdad?",
+   "generation_id": "isWnJcx3mnT4qPlamZY7"
+  },
+  "s04": {
+   "text": "Hoy le ponemos el freno a la Luna: ¿y si tapara el Sol y no se moviera más?",
+   "generation_id": "AAkiHSiCzlariKfLCW4S"
+  },
+  "s05": {
+   "text": "Guárdate esta duda, que la contestamos al final: hay gente que ya logró que un eclipse no se fuera. ¿Cómo hizo?",
+   "generation_id": "UZt1VCjupX0cfRNk1MLL"
+  },
+  "s06": {
+   "text": "Capítulo uno: el anillo de febrero.",
+   "generation_id": "GU9JyrMoEPk4pskLHtrm"
+  },
+  "s07": {
+   "text": "Esto no es un experimento mental. El seis de febrero de dos mil veintisiete, la Luna se va a poner delante del Sol. ¡Y se va a ver desde Sudamérica!",
+   "generation_id": "vS5QvS71bZbrAfNSPlfL"
+  },
+  "s08": {
+   "text": "Desde el sur de la Argentina, el Sol se va a convertir en un anillo de fuego. Esquel, Las Grutas, Viedma, Bahía Blanca, Mar del Plata.",
+   "generation_id": "8Iue0n8URozv3XidsTF0"
+  },
+  "s09": {
+   "text": "¿Y cuánto dura? En el mejor punto del recorrido, siete minutos y cincuenta y tres segundos. Casi lo que tardas en hervir unos fideos.",
+   "generation_id": "d2T05F1l1vZFr26M2jNq"
+  },
+  "s10": {
+   "text": "Un momento. ¿Por qué un anillo? Si la Luna se pone justo delante, ¿por qué no tapa todo?",
+   "generation_id": "cqPnfEoUCWmKbCJBTRIS"
+  },
+  "s11": {
+   "text": "Porque la Luna no está siempre a la misma distancia. Ese día va a estar lejos, así que se ve un poquito más chica que el Sol.",
+   "generation_id": "zF3ILmYTlnjDuxtlxgW9"
+  },
+  "s12": {
+   "text": "Le va a tapar el ochenta y seis por ciento de la superficie. Suena a casi todo, ¿no? Pero ese borde que sobra brilla muchísimo.",
+   "generation_id": "DrF9kupkfJ0vEeaNjg80"
+  },
+  "s13": {
+   "text": "Y acá va lo más importante del video: ese borde te puede quemar los ojos. Nunca lo mires sin anteojos para eclipses, de los que dicen ISO doce mil trescientos doce, guion dos.",
+   "generation_id": "6gR1NGRzDzGjitJIMM0B"
+  },
+  "s14": {
+   "text": "Los anteojos de sol comunes no sirven. Una radiografía vieja tampoco. ¿Trato? Bien, seguimos.",
+   "generation_id": "oiYCos1A66NBNASIczZm"
+  },
+  "s15": {
+   "text": "Ahora, la casualidad más linda del cielo. El Sol es unas cuatrocientas veces más ancho que la Luna. ¡Y está unas cuatrocientas veces más lejos!",
+   "generation_id": "iEEdNcobxRIfiVHmzAAd"
+  },
+  "s16": {
+   "text": "Haz la prueba: con el pulgar puedes tapar un edificio. No porque tu pulgar sea enorme, sino porque está cerca. La Luna es el pulgar.",
+   "generation_id": "T2YLJMDGIcCjvHKbQgkn"
+  },
+  "s17": {
+   "text": "Bueno. Ya la tenemos ahí, justo delante. Ahora alguien aprieta pausa. ¿Qué pasa?",
+   "generation_id": "tfZXictuLYYK7Yvd2SZ0"
+  },
+  "s18": {
+   "text": "Capítulo dos: ¡la Luna no sabe frenar!",
+   "generation_id": "fzuuhnuicx1jagAjlaQL"
+  },
+  "s19": {
+   "text": "Primer problema, y es grande: la Luna no está colgada del cielo. ¡Está cayendo, todo el tiempo!",
+   "generation_id": "uBzYK3Y0ufq68OdeeLNR"
+  },
+  "s20": {
+   "text": "Cae hacia nosotros, pero va tan rápido de costado que siempre le erra. Como si tiraras una pelota tan fuerte que nunca tocara el piso.",
+   "generation_id": "FKmDmEsaNarhB7ovVJ9B"
+  },
+  "s21": {
+   "text": "Entonces, si la frenas en seco… ¿se queda quietita tapando el Sol? No. Se viene.",
+   "generation_id": "Fm7kCucCTglQiuozXcex"
+  },
+  "s22": {
+   "text": "¿Cuánto tardaría en llegar? La cuenta da menos de cinco días. Cuatro coma ocho, para ser exactos.",
+   "generation_id": "0N1fXdkLbdUlMbR4S4H3"
+  },
+  "s23": {
+   "text": "Es un cálculo nuestro, con la Tierra y la Luna solas y sin nada más alrededor. Pero alcanza para entender el plan: el plan es pésimo.",
+   "generation_id": "C7XH2pFQ8Yxkf0BItlEw"
+  },
+  "s24": {
+   "text": "Lunes, eclipse. Viernes, la Luna en la sala. ¡Descartado!",
+   "generation_id": "ehA9p1KhDa4GOFr18aAr"
+  },
+  "s25": {
+   "text": "Capítulo tres: un lugar para estacionar.",
+   "generation_id": "q9X5nvC47bAK2EkyzZoo"
+  },
+  "s26": {
+   "text": "A ver, pensemos. ¿No hay ningún lugar en el espacio donde algo pueda quedarse siempre entre la Tierra y el Sol?",
+   "generation_id": "4d4VGIToxq7KQUzQzXJ2"
+  },
+  "s27": {
+   "text": "¡Sí, lo hay! Se llama L uno. Es un punto donde la gravedad del Sol y la de la Tierra se reparten el trabajo.",
+   "generation_id": "LWjehJvZ2t7tbK2M3025"
+  },
+  "s28": {
+   "text": "¿Dónde queda? A un millón y medio de kilómetros de aquí, en dirección al Sol. Y no es teoría: ya hay una nave que vive ahí, la sonda SOHO.",
+   "generation_id": "Hh4G663NjbN4B1O58dWz"
+  },
+  "s29": {
+   "text": "Perfecto. Mudamos la Luna a L uno, la estacionamos, ponemos las balizas… ¿y ahora sí tenemos noche eterna?",
+   "generation_id": "TAC0PA8uuhmwA7CfcYaz"
+  },
+  "s30": {
+   "text": "Mmm… no. Miras para arriba y el Sol está igual. Con un lunar en el medio.",
+   "generation_id": "JZqrpUHZmXU8E8ohr2ZX"
+  },
+  "s31": {
+   "text": "Es que L uno está casi cuatro veces más lejos que la Luna de hoy. Desde ahí se vería como un cuarto del ancho del Sol.",
+   "generation_id": "n8a390I2VTtl9trUBJul"
+  },
+  "s32": {
+   "text": "¿Cuánto Sol taparía? Un seis por ciento. ¡Ni te enterarías!",
+   "generation_id": "I0rbJuTehlPpAQN8TAJY"
+  },
+  "s33": {
+   "text": "O sea: si la dejamos cerca, se cae. Si la mandamos lejos, no tapa nada. El universo no colabora, así que vamos a hacer trampa.",
+   "generation_id": "qAYNtYTUmavmzaphS0RS"
+  },
+  "s34": {
+   "text": "Capítulo cuatro: ¡con un poco de magia!",
+   "generation_id": "KapD6Ya1qpzQGKPhQyT8"
+  },
+  "s35": {
+   "text": "Desde aquí, permiso mágico. La Luna se queda cerca, siempre entre la Tierra y el Sol, y no se cae. Es imposible. Pero las consecuencias las calculamos en serio.",
+   "generation_id": "4wTXo9drDArkVtiLeeJu"
+  },
+  "s36": {
+   "text": "¿Qué imaginas? ¿Todo el planeta a oscuras? Ahí viene la sorpresa.",
+   "generation_id": "qY5augspLUuLjPSY694a"
+  },
+  "s37": {
+   "text": "La sombra de la Luna es chiquita. Según la NASA, la parte de oscuridad total mide como mucho unos doscientos setenta kilómetros de ancho.",
+   "generation_id": "vzrZkOYiLhJf5uslCqoY"
+  },
+  "s38": {
+   "text": "En un planeta entero, es como la sombra de una mosca sobre una pelota de playa. Los demás ven el Sol mordido, o ni se enteran.",
+   "generation_id": "jlvArrkjTuXF1AuijIzg"
+  },
+  "s39": {
+   "text": "Pero espera. La Luna está quieta… ¿y la Tierra? La Tierra sigue girando.",
+   "generation_id": "IqtJ5PrGjnLrfOC5JCDq"
+  },
+  "s40": {
+   "text": "Así que la sombra no se queda sobre nadie. Cada lugar pasa por debajo, como un auto por un túnel, y sale del otro lado.",
+   "generation_id": "kWksbnmXXyb4QuGKCwYi"
+  },
+  "s41": {
+   "text": "¿Cuánto dura el túnel? En el ecuador, unos diez minutos. Doscientos setenta kilómetros, a la velocidad a la que gira el suelo.",
+   "generation_id": "bTF5V8FgjpFKdIknP3oO"
+  },
+  "s42": {
+   "text": "¿Y sabes a qué hora? Siempre a la misma. Cuando el Sol está en lo más alto. ¡Todos los días, al mediodía, diez minutos de noche!",
+   "generation_id": "coYnnXCGTQsZuSonrrtB"
+  },
+  "s43": {
+   "text": "Sales a almorzar y se hace de noche. Mañana, otra vez. Pasado, otra vez. Al mes, ya nadie levanta la cabeza.",
+   "generation_id": "D3cBaCGSzGk4zW7RDnZw"
+  },
+  "s44": {
+   "text": "Y no solo eso. Antes y después, el Sol se ve mordido. Sumando todo, unas cuatro horas por día con menos luz.",
+   "generation_id": "aNu3FxbMkokTfdx8sn4r"
+  },
+  "s45": {
+   "text": "¿Y dónde tocaría? Solo en la franja de los trópicos. La sombra subiría y bajaría con las estaciones, siguiendo al Sol.",
+   "generation_id": "uiTKEaimbc9uV1MDP3hp"
+  },
+  "s46": {
+   "text": "Verías la noche del mediodía en el norte de Brasil, en Colombia o en Panamá, según la época del año. En Buenos Aires o en Madrid, nunca.",
+   "generation_id": "LiNMIX2XFJYq0X4VQTFy"
+  },
+  "s47": {
+   "text": "Capítulo cinco: el frío que no se va.",
+   "generation_id": "rp7OMFDV2YgvGLAaxKTK"
+  },
+  "s48": {
+   "text": "Diez minutos por día. No parece grave, ¿no? Pero ¿y si hacemos la cuenta completa?",
+   "generation_id": "o9KwmwdXNOgVBrI2Cfoe"
+  },
+  "s49": {
+   "text": "Empecemos por lo que ya se midió. En un eclipse real, la temperatura baja. ¡Y rápido!",
+   "generation_id": "DNx2TBjXMt1ILzuXTzqr"
+  },
+  "s50": {
+   "text": "En dos mil uno, en Lusaka, Zambia, bajó más de ocho grados. En dos mil diecisiete, cinco en Nebraska y más de cuatro en Kentucky.",
+   "generation_id": "QPLORfIeC3KkhwAlz9m9"
+  },
+  "s51": {
+   "text": "Hasta el viento cambia. ¿Quién lo vio? Un equipo de la Universidad de Reading, en dos mil quince: soplaba más despacio y giraba de dirección.",
+   "generation_id": "j27M2XXwEkNqV0YwN4ID"
+  },
+  "s52": {
+   "text": "Eso, con un eclipse que se va. ¿Y con uno que vuelve todos los días, para siempre?",
+   "generation_id": "jSL1n3WumMJUKXChIEBX"
+  },
+  "s53": {
+   "text": "La Luna mide bastante más de un cuarto del ancho de la Tierra. Puesta ahí, le roba al planeta el siete por ciento de toda la luz que recibe.",
+   "generation_id": "l22MGACMEM36zBZFNmuI"
+  },
+  "s54": {
+   "text": "Con la cuenta más simple, un siete por ciento menos de luz son unos cinco grados menos de promedio. ¿Poquito? Agárrate.",
+   "generation_id": "HZWDIFU6dXjEk7niXpHG"
+  },
+  "s55": {
+   "text": "En la última edad de hielo, el planeta estaba en promedio unos seis grados más frío que hoy. Seis. Nosotros ya vamos cinco.",
+   "generation_id": "LKzuA5H7HrPicN8SGNca"
+  },
+  "s56": {
+   "text": "Así que no hacía falta apagar el Sol. Alcanzaba con taparlo un ratito, todos los días, justo en el lugar que más calienta.",
+   "generation_id": "1U9H5fO4GFnTy4n786XP"
+  },
+  "s57": {
+   "text": "Cuidado: es la cuenta fácil. No incluye nubes, océanos ni hielo que refleja más luz. La respuesta real podría ser distinta. Nadie hizo este experimento, por suerte.",
+   "generation_id": "e1NGUvfcCLszddFyF0Ax"
+  },
+  "s58": {
+   "text": "¿Y si la sombra fuera gigante y nos tapara a todos? Ahí ya no hablamos de un eclipse. ¡Hablamos de quedarnos sin Sol!",
+   "generation_id": "7QfxGhC6Fi0uZ4xqusF7"
+  },
+  "s59": {
+   "text": "Tardaríamos ocho minutos y veinte segundos en enterarnos. Es lo que demora la luz en llegar hasta aquí. ¡Los últimos ocho minutos de sol, gratis!",
+   "generation_id": "s3zU4fi6BBKs88KqTqqK"
+  },
+  "s60": {
+   "text": "Después, el frío. Según Popular Science, la media del planeta caería por debajo de dieciocho bajo cero en una semana. Y a unos setenta y tres bajo cero en un año.",
+   "generation_id": "IzjKAOvh4Z1Hl1Z3kZKV"
+  },
+  "s61": {
+   "text": "Pero ese es otro desastre. El nuestro es más elegante: una sombra chiquita, puntual, que vuelve todos los días a la misma hora.",
+   "generation_id": "XsVtz9zDhWQpepVDZf3q"
+  },
+  "s62": {
+   "text": "Capítulo seis: los que no entienden nada.",
+   "generation_id": "apS31RODnkPCEltYT4mJ"
+  },
+  "s63": {
+   "text": "¿Y los animales? En dos mil diecisiete, un grupo de científicos hizo algo genial: durante un eclipse total, no miraron el cielo. Miraron el zoológico.",
+   "generation_id": "FJ7aENN3Q1zVdqBvLZ3h"
+  },
+  "s64": {
+   "text": "De diecisiete especies, trece cambiaron lo que estaban haciendo. ¿Lo más común? Creer que se hacía de noche.",
+   "generation_id": "VV4mRFvkYsYOZD1fSVMu"
+  },
+  "s65": {
+   "text": "Las jirafas dejaron de comer y se amontonaron al fondo. ¿Y las tortugas gigantes? Al revés: se pusieron a caminar más rápido que nunca.",
+   "generation_id": "r6R5SFLr6YoB0LWAlVgw"
+  },
+  "s66": {
+   "text": "Las abejas fueron las más drásticas. Con micrófonos en once lugares, en plena oscuridad se escuchó un solo zumbido. Uno.",
+   "generation_id": "zA8uKezzJbhGaPAKca6t"
+  },
+  "s67": {
+   "text": "Ahora imagina ese apagón todos los mediodías. ¿Qué hace una abeja a la que le apagan la luz a mitad del turno?",
+   "generation_id": "4Yx6alEVl6v5WCcX4TZS"
+  },
+  "s68": {
+   "text": "No lo sabemos. ¿Se acostumbran? Quizás. Lo que sí está medido es lo que pasa cuando la luz falta mucho tiempo.",
+   "generation_id": "LOmzQwxH2zG621qkfExS"
+  },
+  "s69": {
+   "text": "En un estudio, plantas comunes de laboratorio pasaron tres semanas a oscuras. Al volver la luz, ninguna se recuperó. Se habían quedado sin reservas.",
+   "generation_id": "l5PoaW1QPf8RkJvttFOB"
+  },
+  "s70": {
+   "text": "Pero otra, una planta rara que se llama Haberlea, aguantó treinta días de oscuridad y siguió como si nada. Mi heroína.",
+   "generation_id": "uRXsWu5uvnbgyb2XXZ3A"
+  },
+  "s71": {
+   "text": "Y hay un lugar que vive algo parecido todos los años. En el Polo Sur, el Sol se pone en marzo y no vuelve a salir hasta seis meses después.",
+   "generation_id": "YwDrdlBAcXdflv41AyBY"
+  },
+  "s72": {
+   "text": "Ahí, en plena noche, en junio de mil novecientos ochenta y dos, midieron ochenta y dos grados bajo cero. Y hay gente que pasa el invierno ahí, por trabajo.",
+   "generation_id": "RRacfCIwgi8m0BOuIJpT"
+  },
+  "s73": {
+   "text": "Capítulo siete: la noche sin Luna.",
+   "generation_id": "otltbai1fUFzAfQmu1zO"
+  },
+  "s74": {
+   "text": "Falta lo más triste. Si la Luna está siempre del lado del Sol… ¿qué ves de noche?",
+   "generation_id": "EUsLvxkt7drPd3qYLWxV"
+  },
+  "s75": {
+   "text": "Nada. Nunca más una Luna llena. Siempre Luna nueva, la que no se ve. Los lobos, sin público.",
+   "generation_id": "9PL5O3UTOzewUACpDjL5"
+  },
+  "s76": {
+   "text": "Hay cientos de especies de corales que sueltan sus huevos pocas noches después de la Luna llena, todas a la vez. ¿Sin esa señal? Podrían perder la cita.",
+   "generation_id": "PuIBVEMiuxEtB1cQPpzd"
+  },
+  "s77": {
+   "text": "¿Y el mar? Cuando el Sol y la Luna tiran para el mismo lado, las mareas son más grandes. Hoy pasa dos veces por mes. Con la Luna clavada, sería todos los días.",
+   "generation_id": "FwYZ51LEr3xfyIVSUTtV"
+  },
+  "s78": {
+   "text": "Los surfistas, felices. El que tiene la casa en la orilla, no tanto.",
+   "generation_id": "bKQw839JkoJsImwMD3Ca"
+  },
+  "s79": {
+   "text": "Capítulo ocho: los que frenaron un eclipse.",
+   "generation_id": "HduKAvuO1Yhbyf5esABh"
+  },
+  "s80": {
+   "text": "¿Te acuerdas de la duda del principio? Gente que logró que un eclipse no se fuera. ¡Es verdad! Y no tocaron la Luna.",
+   "generation_id": "5MvBZYTYuninFa7sY6BC"
+  },
+  "s81": {
+   "text": "Mil novecientos setenta y tres. Un grupo de científicos se sube a un Concorde, el avión de pasajeros más rápido, y sale a perseguir la sombra.",
+   "generation_id": "IRhO6TaftU7cO1yjtZqZ"
+  },
+  "s82": {
+   "text": "En tierra, ese eclipse duraba unos siete minutos. ¿Arriba del avión? Setenta y cuatro. ¡Más de una hora de noche al mediodía!",
+   "generation_id": "kfuEEIkKhTRrCvlVDUSt"
+  },
+  "s83": {
+   "text": "No podían frenar la Luna. Así que hicieron lo contrario: ¡corrieron con ella!",
+   "generation_id": "9rYQ1RuRNNyeXbP5u2K9"
+  },
+  "s84": {
+   "text": "Y eso te deja la verdadera rareza de esta historia. No es que la Luna se mueva. Es que hoy encaje tan justo.",
+   "generation_id": "0SRaj25SeIzwORlXuNWW"
+  },
+  "s85": {
+   "text": "¿Sabías que la Luna se aleja? Unos tres coma ocho centímetros por año, más o menos lo que crecen tus uñas.",
+   "generation_id": "lXcy22eDAyHVX0M6pHGj"
+  },
+  "s86": {
+   "text": "En unos seiscientos cincuenta millones de años va a estar tan lejos que ya no podrá tapar el Sol entero. El último eclipse total de la historia.",
+   "generation_id": "ugyTF6wL9CEKI7KbCMEV"
+  },
+  "s87": {
+   "text": "¿Y si te quedas parado en un lugar? Un eclipse total te pasa por encima una vez cada unos trescientos setenta y cinco años. En promedio.",
+   "generation_id": "q1yCKRYHuSo4TkZ6Gt4l"
+  },
+  "s88": {
+   "text": "O sea: nadie tiene que clavar la Luna en el cielo. Nos tocó vivir justo en la época en que tapa y se va. Las dos cosas son una suerte.",
+   "generation_id": "hTx6MsbdRElThcXoxRGV"
+  },
+  "s89": {
+   "text": "Así que el seis de febrero, anteojos puestos, mira el anillo. Y cuando la Luna se mueva… dale las gracias.",
+   "generation_id": "cY3fFZ9qBTlGPKaZKG6p"
+  },
+  "s90": {
+   "text": "Si la Luna tapara el Sol una hora más, solo para ti, ¿dónde te gustaría estar? Te leo en los comentarios.",
+   "generation_id": "9DCmZJm8iBQRAOg7W7ic"
+  }
+ }
+}

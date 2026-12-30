@@ -1,0 +1,122 @@
+{
+ "id": "S068",
+ "idea": "I104",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Para qué sirve el agujerito de la tapa de la birome?",
+ "descripcion": "La tapa de la birome tiene un agujerito por seguridad: si alguien se la traga por accidente y queda en la vía del aire, deja pasar un poco de aire. La norma internacional ISO 11540 busca reducir ese riesgo de asfixia y pide un paso mínimo de 8 litros de aire por minuto; antes, en 1990, el Reino Unido había adoptado la suya, la BS 7272. No es una garantía: solo da tiempo para llegar a una guardia. El otro agujerito, el del costado del cuerpo, deja entrar aire para equilibrar la presión y que la tinta baje.\n\nIMPORTANTE: si alguien se atraganta y no puede respirar, llamá ya a emergencias.\n\nBirome, bolígrafo, lapicera, esfero o pluma: la misma tapa.\n\nFuentes:\n- Snopes (2024), con respuestas de Bic. https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html\n- Mental Floss (2018), sobre la norma ISO 11540. https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top\n- Gear Patrol (2024). https://www.gearpatrol.com/home/hole-pen-cap-explained/\n- Make Tech Easier (2026), con la ficha de Bic. https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #birome #boligrafo #inventos #datoscuriosos",
+ "etiquetas": [
+  "para qué sirve el agujero de la tapa de la birome",
+  "birome",
+  "bolígrafo",
+  "tapa de lapicera",
+  "objetos cotidianos",
+  "inventos",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Tu birome tiene dos agujeritos. Uno es para la tinta. El otro es para vos. ¿Mordés la tapa? Confesá. #birome #boligrafo #datoscuriosos",
+ "miniatura": {
+  "idea": "Un agujerito mínimo con un trabajo enorme",
+  "texto": "¿Y ese *hueco*?",
+  "composicion": "flecha",
+  "protagonista": "tapa_birome",
+  "pose": "sorpresa",
+  "paleta": "tecnologia",
+  "patron": "puntos",
+  "referencias": [
+   "Mental Floss y Gear Patrol (vistas el 30/12): foto de tapas con el agujero apenas visible → se toma el primer plano, con el agujero enorme y una flecha",
+   "Reader's Digest (en la búsqueda del 30/12): titula con la pregunta → pregunta más corta",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Ese agujerito de la tapa te puede salvar la vida.",
+  "tipo": "situación difícil de creer",
+  "alternativas": [
+   "¿Para qué sirve el agujerito de la birome?",
+   "Tu birome tiene dos agujeritos y uno es para vos.",
+   "Si mordés la tapa de la birome, mirá esto."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Ese agujerito de la tapa te puede salvar la vida.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Para qué sirve el agujerito de la birome?",
+    "frena": 3,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Tu birome tiene dos agujeritos y uno es para vos.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Si mordés la tapa de la birome, mirá esto.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "Une lo más chico que hay en la mesa con lo más grande que puede pasar, sin decir todavía cómo."
+ },
+ "guion_vivo": {
+  "tono": "amigo que mira la birome como si la viera por primera vez",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "puede tapar el paso del aire como un corcho"
+  ],
+  "chistes": [
+   "Morder la tapa en pleno examen es un clásico",
+   "Confesá"
+  ],
+  "giro": "¿Y el otro? Porque la birome tiene dos",
+  "remate": "Un agujerito para la tinta y otro para vos",
+  "curva": "salva vidas → ¿en serio? → mordida → corcho → hilito de aire → ocho litros → 1990 → no es magia → hay otro agujero → tinta → confesión"
+ },
+ "remate_alternativas": [
+  "Ahora mirá la tapa de tu birome con respeto.",
+  "Dos agujeritos, dos trabajos, cero propaganda."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "promesa enorme sobre algo mínimo → mecanismo → norma → límite → segundo misterio",
+  "preguntas_abiertas": [
+   "¿Y si se te va?",
+   "¿Y el otro?"
+  ],
+  "revelaciones": [
+   "sigue pasando un hilito de aire",
+   "Ese es por la tinta"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s09: la birome tiene un segundo agujero que casi nadie buscó"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve al agujerito de la primera frase y dice para quién es"
+ },
+ "compartible": {
+  "tipo": "dificil_de_creer",
+  "motivo": "cualquiera puede comprobarlo con la birome que tiene cerca",
+  "a_quien": "el que devuelve las biromes masticadas"
+ }
+}

@@ -28,7 +28,8 @@
    ],
    "escenario": "ciudad",
    "narracion": "Mediodía. La Luna tapa el *Sol*… y no se mueve más.",
-   "id": "s01"
+   "id": "s01",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -38,21 +39,33 @@
    ],
    "pose": "mira_arriba",
    "escenario": "campo",
-   "objeto": "luna",
    "narracion": "Los pájaros se callan, los perros miran para arriba. Y tú esperas que vuelva la luz… pero no *vuelve*.",
-   "id": "s02"
+   "id": "s02",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "¿Cuánto *aguantas*?",
    "pose": "piensa",
-   "iconos": [
-    "reloj",
-    "sol"
-   ],
+   "iconos": [],
    "escenario": "ciudad",
    "narracion": "¿Cuánto aguantaríamos? ¿Un día? ¿Un mes? ¿Y si te digo que la respuesta empieza con un eclipse de *verdad*?",
-   "id": "s03"
+   "id": "s03",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "reloj_arena",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -63,7 +76,8 @@
     "sol"
    ],
    "narracion": "Hoy le ponemos el freno a la Luna: ¿y si tapara el Sol y no se *moviera* más?",
-   "id": "s04"
+   "id": "s04",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -73,9 +87,16 @@
    ],
    "pose": "señala",
    "escenario": "espacio",
-   "objeto": "pregunta",
    "narracion": "Guárdate esta duda, que la contestamos al final: hay gente que ya logró que un eclipse *no se fuera*. ¿Cómo hizo?",
-   "id": "s05"
+   "id": "s05",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -86,21 +107,22 @@
     "calendario"
    ],
    "narracion": "Capítulo uno: el anillo de *febrero*.",
-   "id": "s06"
+   "id": "s06",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
    "valor": 6,
    "etiqueta": "de 2027: eclipse anular de Sol",
    "iconos": [
-    "sol",
-    "luna"
+    "eclipse_anillo"
    ],
    "escenario": "espacio",
    "sufijo": " de febrero",
    "fuente": "EclipseWise (Espenak)",
    "narracion": "Esto no es un experimento mental. El seis de *febrero* de dos mil veintisiete, la Luna se va a poner delante del Sol. ¡Y se va a ver desde Sudamérica!",
-   "id": "s07"
+   "id": "s07",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -110,10 +132,17 @@
    ],
    "pose": "festejo",
    "escenario": "campo",
-   "objeto": "sol",
    "fuente": "Argentina.travel, oficial",
    "narracion": "Desde el sur de la Argentina, el Sol se va a convertir en un *anillo* de fuego. Esquel, Las Grutas, Viedma, Bahía Blanca, Mar del Plata.",
-   "id": "s08"
+   "id": "s08",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -126,19 +155,25 @@
    "sufijo": " segundos",
    "fuente": "EclipseWise (Espenak)",
    "narracion": "¿Y cuánto dura? En el mejor punto del recorrido, siete minutos y *cincuenta y tres* segundos. Casi lo que tardas en hervir unos fideos.",
-   "id": "s09"
+   "id": "s09",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Por qué un *anillo*?",
    "pose": "piensa",
-   "iconos": [
-    "luna",
-    "pregunta"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Un momento. ¿Por qué un *anillo*? Si la Luna se pone justo delante, ¿por qué no tapa todo?",
-   "id": "s10"
+   "id": "s10",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -148,36 +183,45 @@
    ],
    "pose": "explica",
    "escenario": "espacio",
-   "objeto": "luna",
    "fuente": "EclipseWise (Espenak)",
    "narracion": "Porque la Luna no está siempre a la misma distancia. Ese día va a estar *lejos*, así que se ve un poquito más chica que el Sol.",
-   "id": "s11"
+   "id": "s11",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "luna",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
    "valor": 86,
    "etiqueta": "de la superficie del Sol, tapada",
    "iconos": [
-    "sol"
+    "eclipse_anillo"
    ],
    "escenario": "espacio",
    "sufijo": " %",
    "fuente": "EclipseWise (Espenak)",
    "narracion": "Le va a tapar el ochenta y seis por ciento de la superficie. Suena a casi todo, ¿no? Pero ese *borde* que sobra brilla muchísimo.",
-   "id": "s12"
+   "id": "s12",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
    "pose": "susto",
    "iconos": [
-    "ojo",
+    "anteojos_eclipse",
     "alerta"
    ],
    "globo": "¡*ISO* 12312-2!",
    "escenario": "campo",
    "fuente": "Argentina.travel, oficial",
    "narracion": "Y acá va lo más importante del video: ese borde te puede *quemar* los ojos. Nunca lo mires sin anteojos para eclipses, de los que dicen ISO doce mil trescientos doce, guion dos.",
-   "id": "s13"
+   "id": "s13",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -187,32 +231,40 @@
    ],
    "pose": "señala",
    "escenario": "campo",
-   "objeto": "cruz",
    "fuente": "Argentina.travel, oficial",
    "narracion": "Los anteojos de sol comunes *no* sirven. Una radiografía vieja tampoco. ¿Trato? Bien, seguimos.",
-   "id": "s14"
+   "id": "s14",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "anteojos_eclipse",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "comparacion",
    "titulo": "La gran *casualidad*",
    "a": {
-    "titulo": "El Sol",
+    "titulo": "Tamaño",
     "puntos": [
-     "400 veces más ancho"
+     "El Sol: 400 veces más ancho"
     ],
     "icono": "sol"
    },
    "b": {
-    "titulo": "El Sol",
+    "titulo": "Distancia",
     "puntos": [
-     "400 veces más lejos"
+     "El Sol: 400 veces más lejos"
     ],
     "icono": "telescopio"
    },
    "escenario": "espacio",
    "fuente": "NASA, Eclipses: Geometry",
    "narracion": "Ahora, la casualidad más linda del cielo. El Sol es unas *cuatrocientas* veces más ancho que la Luna. ¡Y está unas cuatrocientas veces más lejos!",
-   "id": "s15"
+   "id": "s15",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -223,19 +275,25 @@
    "globo": "¡Tapé un *edificio*!",
    "escenario": "ciudad",
    "narracion": "Haz la prueba: con el pulgar puedes tapar un edificio. No porque tu pulgar sea enorme, sino porque está *cerca*. La Luna es el pulgar.",
-   "id": "s16"
+   "id": "s16",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "Alguien aprieta *pausa*",
    "pose": "duda",
-   "iconos": [
-    "luna",
-    "alerta"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Bueno. Ya la tenemos ahí, justo delante. Ahora alguien aprieta *pausa*. ¿Qué pasa?",
-   "id": "s17"
+   "id": "s17",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "luna",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -246,7 +304,8 @@
     "alerta"
    ],
    "narracion": "Capítulo dos: ¡la Luna no sabe *frenar*!",
-   "id": "s18"
+   "id": "s18",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -256,9 +315,16 @@
    ],
    "pose": "sorpresa",
    "escenario": "espacio",
-   "objeto": "luna",
    "narracion": "Primer problema, y es grande: la Luna no está colgada del cielo. ¡Está *cayendo*, todo el tiempo!",
-   "id": "s19"
+   "id": "s19",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "luna",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -270,19 +336,25 @@
    "globo": "¡Le *erró*!",
    "escenario": "campo",
    "narracion": "Cae hacia nosotros, pero va tan rápido de costado que siempre le *erra*. Como si tiraras una pelota tan fuerte que nunca tocara el piso.",
-   "id": "s20"
+   "id": "s20",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Se queda *quieta*?",
    "pose": "susto",
-   "iconos": [
-    "luna",
-    "globo"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Entonces, si la frenas en seco… ¿se queda quietita tapando el Sol? No. Se *viene*.",
-   "id": "s21"
+   "id": "s21",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "globo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -297,7 +369,8 @@
    "sufijo": " días",
    "fuente": "Cálculo propio: 27,3 días ÷ (4 × √2)",
    "narracion": "¿Cuánto tardaría en llegar? La cuenta da menos de cinco *días*. Cuatro coma ocho, para ser exactos.",
-   "id": "s22"
+   "id": "s22",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -307,10 +380,17 @@
    ],
    "pose": "duda",
    "escenario": "laboratorio",
-   "objeto": "calculadora",
    "fuente": "Cálculo propio",
    "narracion": "Es un cálculo nuestro, con la Tierra y la Luna solas y sin nada más alrededor. Pero alcanza para entender el *plan*: el plan es pésimo.",
-   "id": "s23"
+   "id": "s23",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "calculadora",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -322,7 +402,8 @@
    "globo": "¡*Descartado*!",
    "escenario": "interior",
    "narracion": "Lunes, eclipse. Viernes, la Luna en la *sala*. ¡Descartado!",
-   "id": "s24"
+   "id": "s24",
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -333,19 +414,25 @@
     "luna"
    ],
    "narracion": "Capítulo tres: un lugar para *estacionar*.",
-   "id": "s25"
+   "id": "s25",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Hay un lugar *fijo*?",
    "pose": "piensa",
-   "iconos": [
-    "globo",
-    "sol"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "A ver, pensemos. ¿No hay ningún lugar en el espacio donde algo pueda quedarse siempre entre la Tierra y el *Sol*?",
-   "id": "s26"
+   "id": "s26",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "telescopio",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -355,10 +442,17 @@
    ],
    "pose": "festejo",
    "escenario": "espacio",
-   "objeto": "estrella",
    "fuente": "ESA",
    "narracion": "¡Sí, lo hay! Se llama *L uno*. Es un punto donde la gravedad del Sol y la de la Tierra se reparten el trabajo.",
-   "id": "s27"
+   "id": "s27",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "cohete",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -372,7 +466,8 @@
    "decimales": 1,
    "fuente": "ESA",
    "narracion": "¿Dónde queda? A un millón y medio de *kilómetros* de aquí, en dirección al Sol. Y no es teoría: ya hay una nave que vive ahí, la sonda SOHO.",
-   "id": "s28"
+   "id": "s28",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -384,7 +479,8 @@
    "globo": "¡Listo, *estacionada*!",
    "escenario": "espacio",
    "narracion": "Perfecto. Mudamos la Luna a L uno, la estacionamos, ponemos las *balizas*… ¿y ahora sí tenemos noche eterna?",
-   "id": "s29"
+   "id": "s29",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -394,10 +490,17 @@
    ],
    "pose": "duda",
    "escenario": "campo",
-   "objeto": "sol",
    "fuente": "Cálculo propio",
    "narracion": "Mmm… no. Miras para arriba y el Sol está *igual*. Con un lunar en el medio.",
-   "id": "s30"
+   "id": "s30",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "sol",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -419,7 +522,8 @@
    "escenario": "espacio",
    "fuente": "Cálculo propio con distancias medias",
    "narracion": "Es que L uno está casi *cuatro* veces más lejos que la Luna de hoy. Desde ahí se vería como un cuarto del ancho del Sol.",
-   "id": "s31"
+   "id": "s31",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -432,7 +536,8 @@
    "sufijo": " %",
    "fuente": "Cálculo propio",
    "narracion": "¿Cuánto Sol taparía? Un *seis* por ciento. ¡Ni te enterarías!",
-   "id": "s32"
+   "id": "s32",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -442,9 +547,16 @@
    ],
    "pose": "piensa",
    "escenario": "espacio",
-   "objeto": "estrella",
    "narracion": "O sea: si la dejamos cerca, se cae. Si la mandamos lejos, no tapa nada. El universo no colabora, así que vamos a hacer *trampa*.",
-   "id": "s33"
+   "id": "s33",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "estrella",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -455,7 +567,8 @@
     "luna"
    ],
    "narracion": "Capítulo cuatro: ¡con un poco de *magia*!",
-   "id": "s34"
+   "id": "s34",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -467,19 +580,25 @@
    "globo": "*Permiso* mágico",
    "escenario": "espacio",
    "narracion": "Desde aquí, permiso mágico. La Luna se queda cerca, siempre entre la Tierra y el Sol, y *no se cae*. Es imposible. Pero las consecuencias las calculamos en serio.",
-   "id": "s35"
+   "id": "s35",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Todo a *oscuras*?",
    "pose": "duda",
-   "iconos": [
-    "globo",
-    "luna"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "¿Qué imaginas? ¿Todo el planeta a oscuras? Ahí viene la *sorpresa*.",
-   "id": "s36"
+   "id": "s36",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "globo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -494,7 +613,8 @@
    "prefijo": "~",
    "fuente": "NASA, Sun-Earth Day",
    "narracion": "La sombra de la Luna es chiquita. Según la NASA, la parte de oscuridad total mide como mucho unos *doscientos setenta* kilómetros de ancho.",
-   "id": "s37"
+   "id": "s37",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -506,19 +626,25 @@
    "globo": "¿Una *mosca*?",
    "escenario": "campo",
    "narracion": "En un planeta entero, es como la sombra de una *mosca* sobre una pelota de playa. Los demás ven el Sol mordido, o ni se enteran.",
-   "id": "s38"
+   "id": "s38",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y la *Tierra*?",
    "pose": "señala",
-   "iconos": [
-    "globo",
-    "reloj"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Pero espera. La Luna está quieta… ¿y la *Tierra*? La Tierra sigue girando.",
-   "id": "s39"
+   "id": "s39",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "globo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "planeta",
@@ -527,7 +653,8 @@
    "luna": true,
    "fuente": "Cálculo propio",
    "narracion": "Así que la sombra no se queda sobre nadie. Cada lugar *pasa* por debajo, como un auto por un túnel, y sale del otro lado.",
-   "id": "s40"
+   "id": "s40",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -542,7 +669,8 @@
    "prefijo": "~",
    "fuente": "Cálculo propio: 270 km ÷ 1.670 km/h",
    "narracion": "¿Cuánto dura el túnel? En el ecuador, unos *diez* minutos. Doscientos setenta kilómetros, a la velocidad a la que gira el suelo.",
-   "id": "s41"
+   "id": "s41",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -552,10 +680,17 @@
    ],
    "pose": "susto",
    "escenario": "ciudad",
-   "objeto": "reloj",
    "fuente": "Cálculo propio",
    "narracion": "¿Y sabes a qué hora? Siempre a la *misma*. Cuando el Sol está en lo más alto. ¡Todos los días, al mediodía, diez minutos de noche!",
-   "id": "s42"
+   "id": "s42",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -567,7 +702,8 @@
    "globo": "Ah, el *eclipse*…",
    "escenario": "ciudad",
    "narracion": "Sales a almorzar y se hace de noche. Mañana, *otra vez*. Pasado, otra vez. Al mes, ya nadie levanta la cabeza.",
-   "id": "s43"
+   "id": "s43",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -577,22 +713,34 @@
    ],
    "pose": "explica",
    "escenario": "ciudad",
-   "objeto": "sol",
    "fuente": "Cálculo propio, penumbra en el ecuador",
    "narracion": "Y no solo eso. Antes y después, el Sol se ve *mordido*. Sumando todo, unas cuatro horas por día con menos luz.",
-   "id": "s44"
+   "id": "s44",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "sol",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "Solo en los *trópicos*",
    "pose": "señala",
-   "iconos": [
-    "globo",
-    "sol"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "¿Y dónde tocaría? Solo en la franja de los *trópicos*. La sombra subiría y bajaría con las estaciones, siguiendo al Sol.",
-   "id": "s45"
+   "id": "s45",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "globo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -610,7 +758,8 @@
    "escenario": "espacio",
    "fuente": "Cálculo propio: latitudes de hasta 23,4°",
    "narracion": "Verías la noche del mediodía en el norte de Brasil, en Colombia o en Panamá, según la época del año. En Buenos Aires o en Madrid, *nunca*.",
-   "id": "s46"
+   "id": "s46",
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -621,18 +770,25 @@
     "termometro"
    ],
    "narracion": "Capítulo cinco: el *frío* que no se va.",
-   "id": "s47"
+   "id": "s47",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿No es *grave*?",
    "pose": "duda",
-   "iconos": [
-    "calculadora"
-   ],
+   "iconos": [],
    "escenario": "laboratorio",
    "narracion": "Diez minutos por día. No parece grave, ¿no? Pero ¿y si hacemos la *cuenta* completa?",
-   "id": "s48"
+   "id": "s48",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "calculadora",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -642,10 +798,17 @@
    ],
    "pose": "señala",
    "escenario": "campo",
-   "objeto": "termometro",
    "fuente": "Science News Explores",
    "narracion": "Empecemos por lo que ya se midió. En un eclipse real, la temperatura *baja*. ¡Y rápido!",
-   "id": "s49"
+   "id": "s49",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "termometro",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "barras",
@@ -670,7 +833,8 @@
    ],
    "fuente": "Science News Explores",
    "narracion": "En dos mil uno, en Lusaka, Zambia, bajó más de *ocho* grados. En dos mil diecisiete, cinco en Nebraska y más de cuatro en Kentucky.",
-   "id": "s50"
+   "id": "s50",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -680,22 +844,34 @@
    ],
    "pose": "mira_arriba",
    "escenario": "campo",
-   "objeto": "nube",
    "fuente": "Universidad de Reading, 2016",
    "narracion": "Hasta el *viento* cambia. ¿Quién lo vio? Un equipo de la Universidad de Reading, en dos mil quince: soplaba más despacio y giraba de dirección.",
-   "id": "s51"
+   "id": "s51",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "nube",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si *vuelve* siempre?",
    "pose": "piensa",
-   "iconos": [
-    "calendario",
-    "luna"
-   ],
+   "iconos": [],
    "escenario": "ciudad",
    "narracion": "Eso, con un eclipse que se va. ¿Y con uno que *vuelve* todos los días, para siempre?",
-   "id": "s52"
+   "id": "s52",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "calendario",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -710,7 +886,8 @@
    "prefijo": "~",
    "fuente": "Cálculo propio: (1.737 ÷ 6.371)²",
    "narracion": "La Luna mide bastante más de un cuarto del ancho de la Tierra. Puesta ahí, le roba al planeta el *siete* por ciento de toda la luz que recibe.",
-   "id": "s53"
+   "id": "s53",
+   "voz": "el_luca"
   },
   {
    "tipo": "comparacion",
@@ -732,7 +909,8 @@
    "escenario": "laboratorio",
    "fuente": "Cálculo propio (equilibrio radiativo, sin efectos en cadena)",
    "narracion": "Con la cuenta más simple, un siete por ciento menos de luz son unos *cinco* grados menos de promedio. ¿Poquito? Agárrate.",
-   "id": "s54"
+   "id": "s54",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -745,7 +923,8 @@
    "sufijo": " °C",
    "fuente": "Tierney, Nature (2020), Univ. de Arizona",
    "narracion": "En la última edad de hielo, el planeta estaba en promedio unos *seis* grados más frío que hoy. Seis. Nosotros ya vamos cinco.",
-   "id": "s55"
+   "id": "s55",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -757,7 +936,8 @@
    "globo": "¡Traigan *abrigo*!",
    "escenario": "campo",
    "narracion": "Así que no hacía falta apagar el Sol. Alcanzaba con *taparlo* un ratito, todos los días, justo en el lugar que más calienta.",
-   "id": "s56"
+   "id": "s56",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -767,22 +947,34 @@
    ],
    "pose": "explica",
    "escenario": "laboratorio",
-   "objeto": "calculadora",
    "fuente": "Cálculo propio",
    "narracion": "Cuidado: es la cuenta fácil. No incluye nubes, océanos ni hielo que refleja más luz. La respuesta *real* podría ser distinta. Nadie hizo este experimento, por suerte.",
-   "id": "s57"
+   "id": "s57",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "calculadora",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "¿Y si fuera *total*?",
    "pose": "susto",
-   "iconos": [
-    "globo",
-    "luna"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "¿Y si la sombra fuera gigante y nos tapara a *todos*? Ahí ya no hablamos de un eclipse. ¡Hablamos de quedarnos sin Sol!",
-   "id": "s58"
+   "id": "s58",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -796,7 +988,8 @@
    "sufijo": " segundos",
    "fuente": "Live Science",
    "narracion": "Tardaríamos ocho minutos y *veinte* segundos en enterarnos. Es lo que demora la luz en llegar hasta aquí. ¡Los últimos ocho minutos de sol, gratis!",
-   "id": "s59"
+   "id": "s59",
+   "voz": "el_luca"
   },
   {
    "tipo": "barras",
@@ -816,7 +1009,8 @@
    ],
    "fuente": "Popular Science (2013)",
    "narracion": "Después, el frío. Según Popular Science, la media del planeta caería por debajo de *dieciocho* bajo cero en una semana. Y a unos setenta y tres bajo cero en un año.",
-   "id": "s60"
+   "id": "s60",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -828,7 +1022,8 @@
    "globo": "*Puntual*",
    "escenario": "ciudad",
    "narracion": "Pero ese es otro desastre. El nuestro es más *elegante*: una sombra chiquita, puntual, que vuelve todos los días a la misma hora.",
-   "id": "s61"
+   "id": "s61",
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -839,7 +1034,8 @@
     "perro"
    ],
    "narracion": "Capítulo seis: los que *no entienden* nada.",
-   "id": "s62"
+   "id": "s62",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -849,36 +1045,44 @@
    ],
    "pose": "mira_arriba",
    "escenario": "campo",
-   "objeto": "lupa",
    "fuente": "Hartstone-Rose et al., Animals (2020)",
    "narracion": "¿Y los animales? En dos mil diecisiete, un grupo de científicos hizo algo genial: durante un eclipse total, no miraron el cielo. Miraron el *zoológico*.",
-   "id": "s63"
+   "id": "s63",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "jirafa",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
    "valor": 13,
    "etiqueta": "de 17 especies cambiaron su conducta",
    "iconos": [
-    "gallina",
+    "jirafa",
     "pajaro"
    ],
    "escenario": "campo",
    "fuente": "Hartstone-Rose et al., Animals (2020)",
    "narracion": "De diecisiete especies, *trece* cambiaron lo que estaban haciendo. ¿Lo más común? Creer que se hacía de noche.",
-   "id": "s64"
+   "id": "s64",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
    "pose": "corre",
    "iconos": [
-    "reloj",
-    "luna"
+    "jirafa"
    ],
    "globo": "¿*Rápido*?",
    "escenario": "campo",
    "fuente": "Hartstone-Rose et al., Animals (2020)",
    "narracion": "Las jirafas dejaron de comer y se *amontonaron* al fondo. ¿Y las tortugas gigantes? Al revés: se pusieron a caminar más rápido que nunca.",
-   "id": "s65"
+   "id": "s65",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -888,22 +1092,34 @@
    ],
    "pose": "sorpresa",
    "escenario": "campo",
-   "objeto": "pajaro",
    "fuente": "Univ. de Missouri, en Global News (2018)",
    "narracion": "Las *abejas* fueron las más drásticas. Con micrófonos en once lugares, en plena oscuridad se escuchó un solo zumbido. Uno.",
-   "id": "s66"
+   "id": "s66",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "abeja",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "¿*Turno* cortado?",
    "pose": "duda",
-   "iconos": [
-    "reloj",
-    "luna"
-   ],
+   "iconos": [],
    "escenario": "campo",
    "narracion": "Ahora imagina ese apagón todos los mediodías. ¿Qué hace una abeja a la que le *apagan* la luz a mitad del turno?",
-   "id": "s67"
+   "id": "s67",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "abeja",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -913,9 +1129,16 @@
    ],
    "pose": "piensa",
    "escenario": "campo",
-   "objeto": "pregunta",
    "narracion": "No lo sabemos. ¿Se *acostumbran*? Quizás. Lo que sí está medido es lo que pasa cuando la luz falta mucho tiempo.",
-   "id": "s68"
+   "id": "s68",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "abeja",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -925,10 +1148,17 @@
    ],
    "pose": "triste",
    "escenario": "laboratorio",
-   "objeto": "arbol",
    "fuente": "Estudio en PubMed Central, PMC6053018",
    "narracion": "En un estudio, plantas comunes de laboratorio pasaron *tres semanas* a oscuras. Al volver la luz, ninguna se recuperó. Se habían quedado sin reservas.",
-   "id": "s69"
+   "id": "s69",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "arbol",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -941,7 +1171,8 @@
    "escenario": "laboratorio",
    "fuente": "Estudio en PubMed Central, PMC6053018",
    "narracion": "Pero otra, una planta rara que se llama Haberlea, aguantó *treinta* días de oscuridad y siguió como si nada. Mi heroína.",
-   "id": "s70"
+   "id": "s70",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -951,10 +1182,17 @@
    ],
    "pose": "señala",
    "escenario": "campo",
-   "objeto": "hielo",
    "fuente": "IceCube, Univ. de Wisconsin",
    "narracion": "Y hay un lugar que vive algo parecido todos los años. En el *Polo Sur*, el Sol se pone en marzo y no vuelve a salir hasta seis meses después.",
-   "id": "s71"
+   "id": "s71",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "hielo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -969,7 +1207,8 @@
    "sufijo": " °C",
    "fuente": "IceCube, Univ. de Wisconsin",
    "narracion": "Ahí, en plena noche, en junio de mil novecientos ochenta y dos, midieron *ochenta y dos* grados bajo cero. Y hay gente que pasa el invierno ahí, por trabajo.",
-   "id": "s72"
+   "id": "s72",
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -980,19 +1219,25 @@
     "estrella"
    ],
    "narracion": "Capítulo siete: la noche sin *Luna*.",
-   "id": "s73"
+   "id": "s73",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿Qué ves de *noche*?",
    "pose": "mira_arriba",
-   "iconos": [
-    "luna",
-    "pregunta"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Falta lo más triste. Si la Luna está siempre del lado del Sol… ¿qué ves de *noche*?",
-   "id": "s74"
+   "id": "s74",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1002,10 +1247,17 @@
    ],
    "pose": "triste",
    "escenario": "campo",
-   "objeto": "luna",
    "fuente": "Cálculo propio",
    "narracion": "Nada. Nunca más una Luna *llena*. Siempre Luna nueva, la que no se ve. Los lobos, sin público.",
-   "id": "s75"
+   "id": "s75",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "luna",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1015,10 +1267,17 @@
    ],
    "pose": "sorpresa",
    "escenario": "campo",
-   "objeto": "almeja",
    "fuente": "Proc. R. Soc. B (2013)",
    "narracion": "Hay *cientos* de especies de corales que sueltan sus huevos pocas noches después de la Luna llena, todas a la vez. ¿Sin esa señal? Podrían perder la cita.",
-   "id": "s76"
+   "id": "s76",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "coral",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1028,10 +1287,17 @@
    ],
    "pose": "explica",
    "escenario": "campo",
-   "objeto": "gota",
    "fuente": "NOAA",
    "narracion": "¿Y el mar? Cuando el Sol y la Luna tiran para el mismo lado, las mareas son más *grandes*. Hoy pasa dos veces por mes. Con la Luna clavada, sería todos los días.",
-   "id": "s77"
+   "id": "s77",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "barco",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -1043,7 +1309,8 @@
    "globo": "¡Mi *casa*!",
    "escenario": "campo",
    "narracion": "Los surfistas, felices. El que tiene la casa en la *orilla*, no tanto.",
-   "id": "s78"
+   "id": "s78",
+   "voz": "el_luca"
   },
   {
    "tipo": "titulo",
@@ -1054,32 +1321,46 @@
     "sol"
    ],
    "narracion": "Capítulo ocho: los que *frenaron* un eclipse.",
-   "id": "s79"
+   "id": "s79",
+   "voz": "el_luca"
   },
   {
    "tipo": "pregunta",
    "texto": "¿*Cómo* hicieron?",
    "pose": "señala",
-   "iconos": [
-    "avion",
-    "luna"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "¿Te acuerdas de la duda del principio? Gente que logró que un eclipse *no se fuera*. ¡Es verdad! Y no tocaron la Luna.",
-   "id": "s80"
+   "id": "s80",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "concorde",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
-   "tipo": "numero",
-   "valor": 1973,
-   "etiqueta": "el Concorde persigue la sombra",
-   "iconos": [
-    "avion"
+   "tipo": "texto",
+   "id": "s81",
+   "lineas": [
+    "1973: el *Concorde*",
+    "persigue la sombra"
    ],
+   "pose": "sorpresa",
    "escenario": "antiguo",
    "tema": "archivo",
    "fuente": "Live Science",
    "narracion": "Mil novecientos setenta y tres. Un grupo de científicos se sube a un *Concorde*, el avión de pasajeros más rápido, y sale a perseguir la sombra.",
-   "id": "s81"
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "concorde",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -1101,7 +1382,8 @@
    "escenario": "antiguo",
    "fuente": "Live Science",
    "narracion": "En tierra, ese eclipse duraba unos siete minutos. ¿Arriba del avión? *Setenta y cuatro*. ¡Más de una hora de noche al mediodía!",
-   "id": "s82"
+   "id": "s82",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -1111,22 +1393,34 @@
    ],
    "pose": "corre",
    "escenario": "espacio",
-   "objeto": "avion",
    "fuente": "Live Science",
    "narracion": "No podían frenar la Luna. Así que hicieron lo contrario: ¡corrieron *con ella*!",
-   "id": "s83"
+   "id": "s83",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "concorde",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "pregunta",
    "texto": "¿Lo *raro*?",
    "pose": "piensa",
-   "iconos": [
-    "luna",
-    "sol"
-   ],
+   "iconos": [],
    "escenario": "espacio",
    "narracion": "Y eso te deja la verdadera *rareza* de esta historia. No es que la Luna se mueva. Es que hoy encaje tan justo.",
-   "id": "s84"
+   "id": "s84",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "eclipse_anillo",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -1140,7 +1434,8 @@
    "sufijo": " cm",
    "fuente": "NASA",
    "narracion": "¿Sabías que la Luna se aleja? Unos tres coma *ocho* centímetros por año, más o menos lo que crecen tus uñas.",
-   "id": "s85"
+   "id": "s85",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -1155,7 +1450,8 @@
    "prefijo": "~",
    "fuente": "NASA",
    "narracion": "En unos *seiscientos cincuenta* millones de años va a estar tan lejos que ya no podrá tapar el Sol entero. El último eclipse total de la historia.",
-   "id": "s86"
+   "id": "s86",
+   "voz": "el_luca"
   },
   {
    "tipo": "numero",
@@ -1170,7 +1466,8 @@
    "prefijo": "~",
    "fuente": "Meeus, 1982",
    "narracion": "¿Y si te quedas parado en un lugar? Un eclipse total te pasa por encima una vez cada unos *trescientos setenta y cinco* años. En promedio.",
-   "id": "s87"
+   "id": "s87",
+   "voz": "el_luca"
   },
   {
    "tipo": "personaje",
@@ -1182,7 +1479,8 @@
    "globo": "Qué *suerte*",
    "escenario": "campo",
    "narracion": "O sea: nadie tiene que clavar la Luna en el cielo. Nos tocó vivir justo en la época en que tapa y *se va*. Las dos cosas son una suerte.",
-   "id": "s88"
+   "id": "s88",
+   "voz": "el_luca"
   },
   {
    "tipo": "texto",
@@ -1192,15 +1490,23 @@
    ],
    "pose": "festejo",
    "escenario": "campo",
-   "objeto": "luna",
    "narracion": "Así que el seis de febrero, anteojos puestos, mira el anillo. Y cuando la Luna se *mueva*… dale las gracias.",
-   "id": "s89"
+   "id": "s89",
+   "voz": "el_luca",
+   "stickers": [
+    {
+     "n": "luna",
+     "t": 0.2,
+     "grande": true
+    }
+   ]
   },
   {
    "tipo": "cierre",
    "texto": "¿*Dónde* estarías?",
    "narracion": "Si la Luna tapara el Sol una hora más, solo para ti, ¿dónde te gustaría *estar*? Te leo en los comentarios.",
-   "id": "s90"
+   "id": "s90",
+   "voz": "el_luca"
   }
  ]
 }

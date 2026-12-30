@@ -1,0 +1,74 @@
+{
+ "id": "S067",
+ "formato": "9:16",
+ "out_dir": "media/S067/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tu auto se vuelve un horno… ¡aunque el día esté lindo!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿La culpa es del aire de afuera? No. El que lo prende es el sol.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "La luz cruza el vidrio como si nada y pega en el tablero.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "El tablero calienta el aire. ¿Y ese aire? Queda encerrado.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Cuánto sube? Unos veintidós grados en una hora.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Y casi todo pasa rápido: el ochenta por ciento, en media hora.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿Y si dejás la ventanilla un poco abierta? No cambia casi nada.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "En pleno verano de Arizona, el tablero promedió sesenta y nueve grados.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Y a la sombra? ¡Unos veinte grados menos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Por eso, nunca dejes a un chico ni a una mascota adentro.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "El horno lo prende el sol. ¿Vos: sombra lejos o sol en la puerta?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

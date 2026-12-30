@@ -421,7 +421,42 @@ function pochoclo_gira() {
   return { g, ancho: 560, update(tl) { const T = 1.6, f = (tl % T) / T; const q = ease.inOut(f); t.rotation.z = -Math.PI * 2 * 1.36 * q * (f < 1 ? 1 : 0); t.position.y = 70 * Math.sin(f * Math.PI) - 30; es.forEach((o) => { o.rotation.z = t.rotation.z * 0.8; o.material.opacity = Math.sin(f * Math.PI); o.position.y = t.position.y; }); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola, mes_mudanza, casco_romano, casa_fuego, grano_corte, grano_vapor, pochoclo_infla, pata_salta, vapor_pop, pochoclo_gira };
+// 30/12 (S068): birome y su tapa. Tapa parada con el agujerito que brilla.
+const flechaA = (col, largo = 90) => { const o = new THREE.Group(); o.add(trazo([[0, 0], [largo, 0]], 30, TINTA, 0.2), poligono([[largo - 8, 40], [largo - 8, -40], [largo + 52, 0]], TINTA, 0.2), trazo([[3, 0], [largo, 0]], 15, col, 0.21), poligono([[largo, 24], [largo, -24], [largo + 36, 0]], col, 0.21)); return o; };
+const tapaB = (e = 1, agujero = true) => { const k = new THREE.Group(); const c = [...arco(0, 130 * e, 74 * e, 74 * e, 0, Math.PI, 20), [-74 * e, -200 * e], [74 * e, -200 * e]]; const cl = [[74, 120], [128, 120], [134, 100], [134, -110], [118, -130], [100, -110], [100, 76], [74, 76]].map(([x, y]) => [x * e, y * e]);
+  k.add(poligono(cl, '#1F4FD0', -0.02), contorno(cl, 12, -0.01), poligono(c, '#2F6BFF', 0), contorno(c, 13, 0.01), trazo([[-44 * e, 60 * e], [-44 * e, -150 * e]], 15 * e, '#8FB2FF', 0.02)); if (agujero) { const h = elipse(30 * e, 22 * e, TINTA, 0.05); h.position.set(0, 150 * e, 0.05); k.add(h); } return k; };
+function birome_tapa() {
+  const g = new THREE.Group(), k = tapaB(1.05); g.add(k); const an = new THREE.Group(); an.add(trazo(arco(0, 0, 58, 46, 0, Math.PI * 2, 40), 15, '#FFD23F', 0.3)); an.position.set(0, 158, 0.3); g.add(an);
+  const fl = flechaA('#FFD23F'); fl.position.set(-268, 158, 0.3); g.add(fl);
+  return { g, ancho: 480, update(tl) { const s = 1 + 0.16 * Math.sin(tl * 6); an.scale.set(s, s, 1); fl.position.x = -268 + 20 * Math.sin(tl * 6); g.rotation.z = 0.05 * Math.sin(tl * 2); } };
+}
+// Tapa mordida: marcas de dientes y pedacitos; se sacude como si la masticaran.
+function tapa_mordida() {
+  const g = new THREE.Group(), k = tapaB(1); for (const [x, y] of [[-52, 40], [-52, -50], [40, 10], [40, -90]]) k.add(trazo(arco(x, y, 26, 18, 0.4, Math.PI - 0.4, 10), 11, '#14307E', 0.06), trazo(arco(x, y - 34, 26, 18, Math.PI + 0.4, Math.PI * 2 - 0.4, 10), 11, '#14307E', 0.06)); g.add(k);
+  return { g, ancho: 420, update(tl) { const f = (tl * 1.6) % 1; k.rotation.z = -0.35 + 0.1 * Math.sin(f * Math.PI * 2); const s = 1 - 0.05 * Math.max(0, Math.sin(f * Math.PI * 2)); k.scale.set(s, 1, 1); } };
+}
+// Tubo de aire en corte con la tapa trabada: con agujero pasan burbujas, sin agujero rebotan.
+const tuboAire = (pasa) => () => {
+  const g = new THREE.Group(); const t = [[-150, 330], [150, 330], [150, -330], [-150, -330]]; g.add(poligono(t, '#FFD9CF', 0)); for (const s of [-1, 1]) { g.add(trazo([[s * 156, 330], [s * 156, -330]], 52, TINTA, 0.02), trazo([[s * 156, 330], [s * 156, -330]], 32, '#FF8FA0', 0.03)); for (let i = 0; i < 6; i++) g.add(trazo([[s * 170, 270 - i * 108], [s * 142, 270 - i * 108]], 12, '#E5607A', 0.04)); }
+  const k = tapaB(0.92, false); k.scale.x = 1.12; k.position.set(-14, -10, 0.1); g.add(k); if (pasa) { const h = [[-20, 210], [20, 210], [20, -190], [-20, -190]].map(([x, y]) => [x - 14, y - 10]); g.add(poligono(h, '#DDF4FF', 0.2), contorno(h, 9, 0.21)); }
+  const b = [...Array(8)].map((_, i) => { const o = new THREE.Group(); o.add(circulo(20, TINTA, 0, 20), circulo(14, '#38B6FF', 0.01, 20)); g.add(o); return { o, i }; });
+  const x = new THREE.Group(); if (!pasa) { x.add(trazo([[-62, 62], [62, -62]], 44, TINTA, 0.4), trazo([[62, 62], [-62, -62]], 44, TINTA, 0.4), trazo([[-62, 62], [62, -62]], 24, '#FF3B30', 0.41), trazo([[62, 62], [-62, -62]], 24, '#FF3B30', 0.41)); x.position.set(-14, -60, 0.4); g.add(x); }
+  return { g, ancho: 460, update(tl) { b.forEach(({ o, i }) => { const f = (tl * (pasa ? 0.55 : 0.8) + i / 8) % 1; if (pasa) { const y = 320 - 640 * f; const d = Math.min(1, Math.abs(y - 0) / 215); const q = y < 210 && y > -210 ? 0 : Math.min(1, (Math.abs(y) - 210) / 90); o.position.set(-14 + (i % 2 ? 1 : -1) * 70 * q, y, 0.3); o.scale.setScalar(0.62 + 0.38 * q * d); } else { const q = Math.sin(f * Math.PI); o.position.set(((i % 4) - 1.5) * 64, 322 - 92 * q, 0.3); } }); const s = 1 + 0.08 * Math.sin(tl * 7); x.scale.set(s, s, 1); } };
+};
+const aire_tapado = tuboAire(false), aire_pasa = tuboAire(true);
+// Birome transparente acostada en diagonal: el agujero del costado y, en corte, el aire que entra y la tinta que baja.
+const cuerpoB = () => { const k = new THREE.Group(); const c = [[-62, 330], [62, 330], [62, -190], [26, -290], [-26, -290], [-62, -190]]; const p = [[-26, -290], [26, -290], [9, -352], [-9, -352]]; k.add(poligono(c, '#E9F6FF', 0), contorno(c, 13, 0.01), poligono(p, '#E9B949', 0.02), contorno(p, 10, 0.03), poligono([[-62, 330], [62, 330], [62, 366], [-62, 366]], '#2F6BFF', 0.02), contorno([[-62, 330], [62, 330], [62, 366], [-62, 366]], 11, 0.03)); return k; };
+function birome_costado() {
+  const g = new THREE.Group(), k = cuerpoB(); k.add(trazo([[-6, 300], [-6, -280]], 34, TINTA, 0.04), trazo([[-6, 296], [-6, -276]], 20, '#2F6BFF', 0.05)); const h = circulo(17, TINTA, 0.1, 24); h.position.set(34, 40, 0.1); k.add(h); const an = trazo(arco(0, 0, 40, 40, 0, Math.PI * 2, 40), 14, '#FFD23F', 0.3); an.position.set(34, 40, 0.3); k.add(an); const fl = flechaA('#FFD23F', 80); fl.rotation.z = Math.PI; fl.position.set(236, 40, 0.3); k.add(fl); g.add(k); k.rotation.z = -0.22;
+  return { g, ancho: 480, update(tl) { const s = 1 + 0.2 * Math.sin(tl * 6); an.scale.set(s, s, 1); fl.position.x = 236 + 18 * Math.sin(tl * 6); } };
+}
+function birome_tinta() {
+  const g = new THREE.Group(), k = cuerpoB(); k.add(poligono([[-24, 300], [24, 300], [24, -280], [-24, -280]], '#FFFFFF', 0.04), contorno([[-24, 300], [24, 300], [24, -280], [-24, -280]], 9, 0.05)); const ti = new THREE.Group(); ti.add(poligono([[-19, 0], [19, 0], [19, -470], [-19, -470]], '#2F6BFF', 0.06)); k.add(ti); const go = [...Array(3)].map((_, i) => { const o = circulo(9, '#2F6BFF', 0.2, 16); k.add(o); return { o, i }; });
+  const h = circulo(15, TINTA, 0.1, 24); h.position.set(44, 90, 0.1); k.add(h); const a = [0, 1, 2].map((i) => { const o = new THREE.Group(); o.add(circulo(18, TINTA, 0.3, 20), circulo(12, '#38B6FF', 0.31, 20)); k.add(o); return { o, i }; }); const f1 = flechaA('#38B6FF', 70); f1.rotation.z = Math.PI; f1.position.set(250, 90, 0.25); k.add(f1); const f2 = flechaA('#2F6BFF', 90); f2.rotation.z = -Math.PI / 2; f2.position.set(-150, 60, 0.25); k.add(f2); g.add(k);
+  return { g, ancho: 500, update(tl) { ti.position.y = 190 - 50 * Math.min(1, tl / 4); a.forEach(({ o, i }) => { const f = (tl * 0.7 + i / 3) % 1; o.position.set(46 - 4 * f, 90 + 190 * f, 0.3); o.scale.setScalar(Math.max(0.001, Math.sin(f * Math.PI)) * 0.8); }); f1.position.x = 250 + 14 * Math.sin(tl * 6); f2.position.y = 60 + 16 * Math.sin(tl * 6); go.forEach(({ o, i }) => { const f = (tl * 0.9 + i / 3) % 1; o.position.set(0, -356 - 46 * f, 0.2); o.scale.setScalar(Math.max(0.001, 1 - f)); }); } };
+}
+
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola, mes_mudanza, casco_romano, casa_fuego, grano_corte, grano_vapor, pochoclo_infla, pata_salta, vapor_pop, pochoclo_gira, birome_tapa, tapa_mordida, aire_tapado, aire_pasa, birome_costado, birome_tinta };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();
