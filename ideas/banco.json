@@ -1870,12 +1870,14 @@
     "serie": 8
    },
    "puntaje_total": 70.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-19",
    "creada_por": "director (ciclo Producción 19/12)",
    "nota": "Autos y verano (r013). Efecto invernadero dentro del habitáculo y cifras de temperatura por verificar con estudio o fuente técnica. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S067"
+   ]
   },
   {
    "id": "I085",
@@ -2321,12 +2323,14 @@
     "serie": 8
    },
    "puntaje_total": 71.4,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-29",
    "creada_por": "director (punto 11 de data/ceo/ideas.md)",
    "nota": "Objeto a la vista. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S068"
+   ]
   },
   {
    "id": "I105",
