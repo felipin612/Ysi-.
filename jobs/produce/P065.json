@@ -3,9 +3,25 @@
  "piezas": [
   "S067"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-30T09:44:45-03:00",
  "creado_por": "director",
- "nota": "S067 v2 (01/01 12:30 IG y 13:00 TikTok): en la v1 (P063, GATE PASS) la verificación oyó palabras de más en s10 (\"apetar un\", \"hasta\"). Frase reescrita y 1 toma nueva; el resto igual."
+ "nota": "S067 v2 (01/01 12:30 IG y 13:00 TikTok): en la v1 (P063, GATE PASS) la verificación oyó palabras de más en s10 (\"apetar un\", \"hasta\"). Frase reescrita y 1 toma nueva; el resto igual.",
+ "inicio": "2026-12-30T09:47:13-03:00",
+ "resultados": {
+  "S067": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S067.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S067_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_mini_movil.jpg",
+   "duracion": 39.46,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 322
+  }
+ },
+ "fin": "2026-12-30T09:52:36-03:00"
 }
