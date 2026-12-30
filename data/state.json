@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-30T15:17:18-03:00",
+ "actualizado": "2026-12-30T20:00:55-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "S067 y S068 (01/01) programados, L010 listo, YouTube por Composio hasta el 01/01 (C007); ElevenLabs 24.645 de 124.532; motor 2D fase 2",
+   "tarea": "Informe 30/12 enviado 20:00 ART; C007 en curso; Windsor pausado (cuentas)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T09:53:48-03:00",
+   "ultima_actividad": "2026-12-30T20:00:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Snapshot 29/12 SNAPSHOT OK sin Windsor (YouTube Composio mañana, TikTok e IG Buffer); aprendizaje y informe",
+   "tarea": "Snapshot 30/12 SNAPSHOT OK (YouTube Composio de la mañana, TikTok e IG Buffer); aprendizaje; informe enviado 20:00 ART sin adjunto",
    "progreso": 100,
-   "ultima_actividad": "2026-12-29T19:26:48-03:00",
+   "ultima_actividad": "2026-12-30T20:00:55-03:00",
    "errores": [],
    "pendientes": []
   },
