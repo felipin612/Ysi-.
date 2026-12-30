@@ -4,9 +4,37 @@
   "S067",
   "S068"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-30T08:09:13-03:00",
  "creado_por": "director",
- "nota": "S067 (auto al sol, 01/01 12:30 IG y 13:00 TikTok, REMOTION) y S068 (tapa de la birome, 01/01 19:30 IG y 21:00 TikTok, MOTOR 2D). Voz Marcos, 22 tomas del conector. GUION OK, MINIATURA OK, cuadros y portadas mirados antes de subir."
+ "nota": "S067 (auto al sol, 01/01 12:30 IG y 13:00 TikTok, REMOTION) y S068 (tapa de la birome, 01/01 19:30 IG y 21:00 TikTok, MOTOR 2D). Voz Marcos, 22 tomas del conector. GUION OK, MINIATURA OK, cuadros y portadas mirados antes de subir.",
+ "inicio": "2026-12-30T08:11:49-03:00",
+ "resultados": {
+  "S067": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S067.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S067_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S067/S067_mini_movil.jpg",
+   "duracion": 39.62,
+   "formato": "9:16",
+   "motor": "remotion",
+   "segundos": 390
+  },
+  "S068": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S068.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S068_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S068/S068.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S068/S068_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S068/S068_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S068/S068_mini_movil.jpg",
+   "duracion": 39.99,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 399
+  }
+ },
+ "fin": "2026-12-30T08:24:59-03:00"
 }

@@ -1,0 +1,132 @@
+{
+ "pieza": "L010",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.433,
+  "BAK": 4.111,
+  "OVRL": 3.22,
+  "tramos": 68
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.523,
+   "BAK": 4.169,
+   "OVRL": 3.327,
+   "tramos": 68,
+   "soplido_reduccion_db": 0.8
+  },
+  "limite_30dB": {
+   "SIG": 3.521,
+   "BAK": 4.168,
+   "OVRL": 3.326,
+   "tramos": 68,
+   "soplido_reduccion_db": 0.8
+  },
+  "doble_pasada": {
+   "SIG": 3.541,
+   "BAK": 4.18,
+   "OVRL": 3.349,
+   "tramos": 68,
+   "soplido_reduccion_db": 1.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.511,
+   "BAK": 4.173,
+   "OVRL": 3.318,
+   "tramos": 68,
+   "soplido_reduccion_db": 4.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.53,
+   "BAK": 4.185,
+   "OVRL": 3.34,
+   "tramos": 68,
+   "soplido_reduccion_db": 4.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.525,
+   "BAK": 4.185,
+   "OVRL": 3.336,
+   "tramos": 68,
+   "soplido_reduccion_db": 5.2
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.528,
+  "BAK": 4.186,
+  "OVRL": 3.337,
+  "tramos": 68
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.7,
+  "despues": -6.4,
+  "reduccion_db": 3.7,
+  "cuadros": 1856
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 41.53,
+   "300-1000Hz": 40.89,
+   "1000-3000Hz": 34.52,
+   "3000-6000Hz": 27.96,
+   "6000-10000Hz": 16.89,
+   "10000-16000Hz": 4.59
+  },
+  "despues": {
+   "80-300Hz": 41.08,
+   "300-1000Hz": 40.38,
+   "1000-3000Hz": 33.98,
+   "3000-6000Hz": 27.45,
+   "6000-10000Hz": 16.54,
+   "10000-16000Hz": 2.18
+  },
+  "cambio_db": {
+   "80-300Hz": -0.45,
+   "300-1000Hz": -0.51,
+   "1000-3000Hz": -0.54,
+   "3000-6000Hz": -0.51,
+   "6000-10000Hz": -0.35,
+   "10000-16000Hz": -2.41
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -22.0,
+  "correlacion_con_espectro_de_voz": 0.992
+ },
+ "whisper": {
+  "palabras_antes": 1817,
+  "palabras_despues": 1817,
+  "diferencia": 0.0138,
+  "antes": "Mediodía. La luna tapa el sol y no se mueve más. Los pájaros se callan, los perros miran para arriba. Y tú esperas que vuelva la luz, pero no vuelve. ¿Cuánto aguantaríamos? ¿Un día? ¿Un mes? Y si te digo que la respuesta empieza con un eclipse de verdad, hoy le ponemos el freno a la luna. Y si tapara el sol y no se moviera más, guardate esta duda que la contestamos al final. Hay gente que ya logró",
+  "despues": "Mediodía. La luna tapa el sol y no se mueve más. Los pájaros se callan, los perros miran para arriba. Y tú esperas que vuelva la luz, pero no vuelve. ¿Cuánto aguantaríamos, un día, un mes? Y si te digo que la respuesta empieza con un eclipse de verdad, hoy le ponemos el freno a la luna. ¿Y si tapara el sol y no se moviera más? Guardate esta duda que la contestamos al final. Hay gente que ya logró "
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": 0.4,
+  "final_lufs": -16.7,
+  "final_tp": -1.2
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 684.6,
+  "duracion_despues": 684.522,
+  "cuadros_antes": 20535,
+  "cuadros_despues": 20535,
+  "aac_kbps_antes": 106,
+  "aac_kbps_despues": 89,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

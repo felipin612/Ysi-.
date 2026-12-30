@@ -70,5 +70,817 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S068/voz/s01.wav",
+   "dur": 2.48,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese agujerito de la tapa te puede salvar la vida"
+   },
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "agujerito",
+     "t0": 0.26,
+     "t1": 0.82
+    },
+    {
+     "w": "de",
+     "t0": 0.82,
+     "t1": 0.92
+    },
+    {
+     "w": "la",
+     "t0": 0.92,
+     "t1": 1.02
+    },
+    {
+     "w": "tapa",
+     "t0": 1.02,
+     "t1": 1.26
+    },
+    {
+     "w": "te",
+     "t0": 1.26,
+     "t1": 1.42
+    },
+    {
+     "w": "puede",
+     "t0": 1.42,
+     "t1": 1.62
+    },
+    {
+     "w": "salvar",
+     "t0": 1.62,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 2.08
+    },
+    {
+     "w": "vida.",
+     "t0": 2.08,
+     "t1": 2.24
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S068/voz/s02.wav",
+   "dur": 3.19,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en serio un agujerito fijate en la birome que tenes cerca"
+   },
+   "palabras": [
+    {
+     "w": "¿En",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "serio,",
+     "t0": 0.22,
+     "t1": 0.5
+    },
+    {
+     "w": "un",
+     "t0": 0.62,
+     "t1": 0.72
+    },
+    {
+     "w": "agujerito?",
+     "t0": 0.72,
+     "t1": 1.2
+    },
+    {
+     "w": "Fijate",
+     "t0": 1.52,
+     "t1": 1.88
+    },
+    {
+     "w": "en",
+     "t0": 1.88,
+     "t1": 1.96
+    },
+    {
+     "w": "la",
+     "t0": 1.96,
+     "t1": 2.06
+    },
+    {
+     "w": "birome",
+     "t0": 2.06,
+     "t1": 2.3
+    },
+    {
+     "w": "que",
+     "t0": 2.3,
+     "t1": 2.44
+    },
+    {
+     "w": "tenés",
+     "t0": 2.44,
+     "t1": 2.72
+    },
+    {
+     "w": "cerca.",
+     "t0": 2.72,
+     "t1": 2.9
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S068/voz/s03.wav",
+   "dur": 3.18,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "morder la tapa en pleno examen es un clasico y si se te va"
+   },
+   "palabras": [
+    {
+     "w": "Morder",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "la",
+     "t0": 0.32,
+     "t1": 0.48
+    },
+    {
+     "w": "tapa",
+     "t0": 0.48,
+     "t1": 0.7
+    },
+    {
+     "w": "en",
+     "t0": 0.7,
+     "t1": 0.88
+    },
+    {
+     "w": "pleno",
+     "t0": 0.88,
+     "t1": 1.12
+    },
+    {
+     "w": "examen",
+     "t0": 1.12,
+     "t1": 1.48
+    },
+    {
+     "w": "es",
+     "t0": 1.48,
+     "t1": 1.58
+    },
+    {
+     "w": "un",
+     "t0": 1.58,
+     "t1": 1.68
+    },
+    {
+     "w": "clásico.",
+     "t0": 1.68,
+     "t1": 2.12
+    },
+    {
+     "w": "¿Y",
+     "t0": 2.12,
+     "t1": 2.46
+    },
+    {
+     "w": "si",
+     "t0": 2.46,
+     "t1": 2.56
+    },
+    {
+     "w": "se",
+     "t0": 2.56,
+     "t1": 2.7
+    },
+    {
+     "w": "te",
+     "t0": 2.7,
+     "t1": 2.78
+    },
+    {
+     "w": "va?",
+     "t0": 2.78,
+     "t1": 2.94
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S068/voz/s04.wav",
+   "dur": 3.02,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sin agujero puede tapar el paso del aire como un corcho"
+   },
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "agujero,",
+     "t0": 0.2,
+     "t1": 0.68
+    },
+    {
+     "w": "puede",
+     "t0": 0.8,
+     "t1": 0.98
+    },
+    {
+     "w": "tapar",
+     "t0": 0.98,
+     "t1": 1.36
+    },
+    {
+     "w": "el",
+     "t0": 1.36,
+     "t1": 1.46
+    },
+    {
+     "w": "paso",
+     "t0": 1.46,
+     "t1": 1.66
+    },
+    {
+     "w": "del",
+     "t0": 1.66,
+     "t1": 1.84
+    },
+    {
+     "w": "aire",
+     "t0": 1.84,
+     "t1": 2.0
+    },
+    {
+     "w": "como",
+     "t0": 2.0,
+     "t1": 2.24
+    },
+    {
+     "w": "un",
+     "t0": 2.24,
+     "t1": 2.44
+    },
+    {
+     "w": "corcho.",
+     "t0": 2.44,
+     "t1": 2.78
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S068/voz/s05.wav",
+   "dur": 2.78,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 0.778,
+    "tomas": 1,
+    "oido": "con agujeros sigue pasando un ilito de aire uf"
+   },
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "agujero,",
+     "t0": 0.16,
+     "t1": 0.66
+    },
+    {
+     "w": "sigue",
+     "t0": 0.66,
+     "t1": 0.9
+    },
+    {
+     "w": "pasando",
+     "t0": 0.9,
+     "t1": 1.2
+    },
+    {
+     "w": "un",
+     "t0": 1.2,
+     "t1": 1.48
+    },
+    {
+     "w": "hilito",
+     "t0": 1.48,
+     "t1": 1.78
+    },
+    {
+     "w": "de",
+     "t0": 1.78,
+     "t1": 1.88
+    },
+    {
+     "w": "aire.",
+     "t0": 1.88,
+     "t1": 2.06
+    },
+    {
+     "w": "¡Uf!",
+     "t0": 2.28,
+     "t1": 2.54
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S068/voz/s06.wav",
+   "dur": 3.66,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto la norma pide como minimo ocho litros por minuto"
+   },
+   "palabras": [
+    {
+     "w": "¿Cuánto?",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "La",
+     "t0": 0.84,
+     "t1": 1.04
+    },
+    {
+     "w": "norma",
+     "t0": 1.04,
+     "t1": 1.34
+    },
+    {
+     "w": "pide,",
+     "t0": 1.34,
+     "t1": 1.56
+    },
+    {
+     "w": "como",
+     "t0": 1.56,
+     "t1": 1.74
+    },
+    {
+     "w": "mínimo,",
+     "t0": 1.74,
+     "t1": 2.02
+    },
+    {
+     "w": "ocho",
+     "t0": 2.02,
+     "t1": 2.54
+    },
+    {
+     "w": "litros",
+     "t0": 2.54,
+     "t1": 2.96
+    },
+    {
+     "w": "por",
+     "t0": 2.96,
+     "t1": 3.08
+    },
+    {
+     "w": "minuto.",
+     "t0": 3.08,
+     "t1": 3.42
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S068/voz/s07.wav",
+   "dur": 3.92,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos noventa una norma britanica pidio tapas mas seguras"
+   },
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "mil",
+     "t0": 0.14,
+     "t1": 0.447
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.447,
+     "t1": 0.753
+    },
+    {
+     "w": "noventa,",
+     "t0": 0.753,
+     "t1": 1.06
+    },
+    {
+     "w": "una",
+     "t0": 1.06,
+     "t1": 1.66
+    },
+    {
+     "w": "norma",
+     "t0": 1.66,
+     "t1": 2.0
+    },
+    {
+     "w": "británica",
+     "t0": 2.0,
+     "t1": 2.46
+    },
+    {
+     "w": "pidió",
+     "t0": 2.46,
+     "t1": 2.78
+    },
+    {
+     "w": "tapas",
+     "t0": 2.78,
+     "t1": 3.16
+    },
+    {
+     "w": "más",
+     "t0": 3.16,
+     "t1": 3.3
+    },
+    {
+     "w": "seguras.",
+     "t0": 3.3,
+     "t1": 3.68
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S068/voz/s08.wav",
+   "dur": 3.16,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero no hace magia solo te da tiempo para llegar a la guardia"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "no",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "hace",
+     "t0": 0.34,
+     "t1": 0.5
+    },
+    {
+     "w": "magia:",
+     "t0": 0.5,
+     "t1": 0.9
+    },
+    {
+     "w": "solo",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "te",
+     "t0": 1.5,
+     "t1": 1.64
+    },
+    {
+     "w": "da",
+     "t0": 1.64,
+     "t1": 1.76
+    },
+    {
+     "w": "tiempo",
+     "t0": 1.76,
+     "t1": 1.98
+    },
+    {
+     "w": "para",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "llegar",
+     "t0": 2.2,
+     "t1": 2.38
+    },
+    {
+     "w": "a",
+     "t0": 2.38,
+     "t1": 2.5
+    },
+    {
+     "w": "la",
+     "t0": 2.5,
+     "t1": 2.58
+    },
+    {
+     "w": "guardia.",
+     "t0": 2.58,
+     "t1": 2.92
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S068/voz/s09.wav",
+   "dur": 3.0,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "y el otro porque la virome tiene dos mira al costado"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "el",
+     "t0": 0.14,
+     "t1": 0.24
+    },
+    {
+     "w": "otro?",
+     "t0": 0.24,
+     "t1": 0.42
+    },
+    {
+     "w": "Porque",
+     "t0": 0.68,
+     "t1": 0.84
+    },
+    {
+     "w": "la",
+     "t0": 0.84,
+     "t1": 0.98
+    },
+    {
+     "w": "birome",
+     "t0": 0.98,
+     "t1": 1.26
+    },
+    {
+     "w": "tiene",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "dos.",
+     "t0": 1.5,
+     "t1": 1.74
+    },
+    {
+     "w": "Mirá",
+     "t0": 2.06,
+     "t1": 2.18
+    },
+    {
+     "w": "al",
+     "t0": 2.18,
+     "t1": 2.32
+    },
+    {
+     "w": "costado.",
+     "t0": 2.32,
+     "t1": 2.76
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S068/voz/s10.wav",
+   "dur": 4.24,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.966,
+    "tomas": 1,
+    "oido": "ese es por la tinta entra a aire empareja la presion y la tinta baja"
+   },
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "es",
+     "t0": 0.28,
+     "t1": 0.42
+    },
+    {
+     "w": "por",
+     "t0": 0.42,
+     "t1": 0.56
+    },
+    {
+     "w": "la",
+     "t0": 0.56,
+     "t1": 0.7
+    },
+    {
+     "w": "tinta:",
+     "t0": 0.7,
+     "t1": 0.98
+    },
+    {
+     "w": "entra",
+     "t0": 1.22,
+     "t1": 1.56
+    },
+    {
+     "w": "aire,",
+     "t0": 1.66,
+     "t1": 1.84
+    },
+    {
+     "w": "empareja",
+     "t0": 2.14,
+     "t1": 2.54
+    },
+    {
+     "w": "la",
+     "t0": 2.54,
+     "t1": 2.62
+    },
+    {
+     "w": "presión",
+     "t0": 2.62,
+     "t1": 3.08
+    },
+    {
+     "w": "y",
+     "t0": 3.08,
+     "t1": 3.36
+    },
+    {
+     "w": "la",
+     "t0": 3.36,
+     "t1": 3.48
+    },
+    {
+     "w": "tinta",
+     "t0": 3.48,
+     "t1": 3.74
+    },
+    {
+     "w": "baja.",
+     "t0": 3.74,
+     "t1": 3.96
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S068/voz/s11.wav",
+   "dur": 3.64,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "un agujerito para la tinta y otro para vos mordez la tapa confesa"
+   },
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "agujerito",
+     "t0": 0.18,
+     "t1": 0.64
+    },
+    {
+     "w": "para",
+     "t0": 0.64,
+     "t1": 0.8
+    },
+    {
+     "w": "la",
+     "t0": 0.8,
+     "t1": 0.94
+    },
+    {
+     "w": "tinta",
+     "t0": 0.94,
+     "t1": 1.22
+    },
+    {
+     "w": "y",
+     "t0": 1.22,
+     "t1": 1.36
+    },
+    {
+     "w": "otro",
+     "t0": 1.36,
+     "t1": 1.52
+    },
+    {
+     "w": "para",
+     "t0": 1.52,
+     "t1": 1.76
+    },
+    {
+     "w": "vos.",
+     "t0": 1.76,
+     "t1": 1.94
+    },
+    {
+     "w": "¿Mordés",
+     "t0": 1.94,
+     "t1": 2.64
+    },
+    {
+     "w": "la",
+     "t0": 2.64,
+     "t1": 2.76
+    },
+    {
+     "w": "tapa?",
+     "t0": 2.76,
+     "t1": 2.96
+    },
+    {
+     "w": "Confesá.",
+     "t0": 3.06,
+     "t1": 3.4
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s05"
+ ],
+ "finished": "2026-12-30T11:18:48+0000",
+ "seconds": 26
 }

@@ -1,0 +1,132 @@
+{
+ "pieza": "S068",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.375,
+  "BAK": 4.035,
+  "OVRL": 3.139,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.456,
+   "BAK": 4.116,
+   "OVRL": 3.238,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.6
+  },
+  "limite_30dB": {
+   "SIG": 3.455,
+   "BAK": 4.114,
+   "OVRL": 3.236,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.6
+  },
+  "doble_pasada": {
+   "SIG": 3.471,
+   "BAK": 4.135,
+   "OVRL": 3.26,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.3
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.461,
+   "BAK": 4.131,
+   "OVRL": 3.249,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.1
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.474,
+   "BAK": 4.154,
+   "OVRL": 3.271,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.4
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.472,
+   "BAK": 4.154,
+   "OVRL": 3.27,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.477,
+  "BAK": 4.147,
+  "OVRL": 3.271,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.7,
+  "despues": -12.9,
+  "reduccion_db": 7.2,
+  "cuadros": 77
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.99,
+   "300-1000Hz": 41.96,
+   "1000-3000Hz": 35.45,
+   "3000-6000Hz": 29.89,
+   "6000-10000Hz": 20.27,
+   "10000-16000Hz": 8.14
+  },
+  "despues": {
+   "80-300Hz": 38.56,
+   "300-1000Hz": 41.47,
+   "1000-3000Hz": 34.89,
+   "3000-6000Hz": 29.36,
+   "6000-10000Hz": 19.76,
+   "10000-16000Hz": 6.51
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.53,
+   "6000-10000Hz": -0.51,
+   "10000-16000Hz": -1.63
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.977
+ },
+ "whisper": {
+  "palabras_antes": 125,
+  "palabras_despues": 125,
+  "diferencia": 0.0,
+  "antes": "ese agujerito de la tapa te puede salvar la vida en serio un agujerito fíjate en la birome que tenés cerca morder la tapa en pleno examen es un clásico y si se te va sin agujero puede tapar el paso del aire como un corcho con agujero sigue pasando un ilito de aire uff cuánto la norma pide como mínimo 8 litros por minuto en 1990 una norma británica pidió tapas más seguras pero no hace magia sólo te",
+  "despues": "ese agujerito de la tapa te puede salvar la vida en serio un agujerito fíjate en la birome que tenés cerca morder la tapa en pleno examen es un clásico y si se te va sin agujero puede tapar el paso del aire como un corcho con agujero sigue pasando un ilito de aire uff cuánto la norma pide como mínimo 8 litros por minuto en 1990 una norma británica pidió tapas más seguras pero no hace magia sólo te"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.3,
+  "final_lufs": -15.0,
+  "final_tp": -1.3
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 40.085,
+  "duracion_despues": 40.085,
+  "cuadros_antes": 1202,
+  "cuadros_despues": 1202,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 173,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

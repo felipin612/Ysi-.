@@ -1,0 +1,132 @@
+{
+ "pieza": "S067",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.409,
+  "BAK": 4.018,
+  "OVRL": 3.161,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.492,
+   "BAK": 4.158,
+   "OVRL": 3.296,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.0
+  },
+  "limite_30dB": {
+   "SIG": 3.489,
+   "BAK": 4.156,
+   "OVRL": 3.292,
+   "tramos": 4,
+   "soplido_reduccion_db": 2.9
+  },
+  "doble_pasada": {
+   "SIG": 3.506,
+   "BAK": 4.166,
+   "OVRL": 3.309,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.498,
+   "BAK": 4.171,
+   "OVRL": 3.306,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.2
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.511,
+   "BAK": 4.176,
+   "OVRL": 3.319,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.5
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.509,
+   "BAK": 4.176,
+   "OVRL": 3.318,
+   "tramos": 4,
+   "soplido_reduccion_db": 9.7
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.511,
+  "BAK": 4.177,
+  "OVRL": 3.318,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -5.7,
+  "despues": -14.2,
+  "reduccion_db": 8.5,
+  "cuadros": 92
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.94,
+   "300-1000Hz": 42.06,
+   "1000-3000Hz": 34.75,
+   "3000-6000Hz": 29.51,
+   "6000-10000Hz": 17.08,
+   "10000-16000Hz": 6.17
+  },
+  "despues": {
+   "80-300Hz": 38.5,
+   "300-1000Hz": 41.58,
+   "1000-3000Hz": 34.18,
+   "3000-6000Hz": 28.99,
+   "6000-10000Hz": 16.37,
+   "10000-16000Hz": 3.93
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.57,
+   "3000-6000Hz": -0.52,
+   "6000-10000Hz": -0.71,
+   "10000-16000Hz": -2.24
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.8,
+  "correlacion_con_espectro_de_voz": 0.985
+ },
+ "whisper": {
+  "palabras_antes": 123,
+  "palabras_despues": 123,
+  "diferencia": 0.0163,
+  "antes": "Tu auto se vuelve un horno, aunque el día esté lindo. ¿La culpa es del aire de afuera? No. El que lo prende es el sol. La luz cruza el vidrio como si nada y pega en el tablero. El tablero calienta el aire y ese aire queda encerrado. ¿Cuánto sube? Unos 22 grados en una hora. Y casi todo pasa rápido, el 80% en media hora. Y si dejas la ventanilla un poco abierta, no cambia casi nada. En pleno verano",
+  "despues": "Tu auto se vuelve un horno, aunque el día esté lindo. ¿La culpa es del aire de afuera? No. El que lo prende es el sol. La luz cruza el vidrio como si nada y pega en el tablero. El tablero calienta el aire y ese aire queda encerrado. ¿Cuánto sube? Unos 22 grados en una hora. Y casi todo pasa rápido, el 80% en media hora. Y si dejás la ventanilla un poco abierta, no cambia casi nada. En pleno verano"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.2,
+  "final_lufs": -15.1,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 39.701,
+  "duracion_despues": 39.701,
+  "cuadros_antes": 1190,
+  "cuadros_despues": 1190,
+  "aac_kbps_antes": 104,
+  "aac_kbps_despues": 161,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

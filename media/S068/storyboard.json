@@ -30,7 +30,78 @@
    "escenario": "interior",
    "fuente": "Ficha de Bic y Snopes, 2024",
    "narracion": "Ese *agujerito* de la tapa te puede salvar la vida.",
-   "id": "s01"
+   "id": "s01",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "agujerito",
+     "t0": 0.26,
+     "t1": 0.82
+    },
+    {
+     "w": "de",
+     "t0": 0.82,
+     "t1": 0.92
+    },
+    {
+     "w": "la",
+     "t0": 0.92,
+     "t1": 1.02
+    },
+    {
+     "w": "tapa",
+     "t0": 1.02,
+     "t1": 1.26
+    },
+    {
+     "w": "te",
+     "t0": 1.26,
+     "t1": 1.42
+    },
+    {
+     "w": "puede",
+     "t0": 1.42,
+     "t1": 1.62
+    },
+    {
+     "w": "salvar",
+     "t0": 1.62,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 2.08
+    },
+    {
+     "w": "vida.",
+     "t0": 2.08,
+     "t1": 2.24
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ese agujerito de la tapa te puede salvar la vida"
+   },
+   "audio": "media/S068/voz/s01.wav",
+   "pausa": 0.22,
+   "dur": 3.0,
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -43,7 +114,79 @@
    },
    "escenario": "interior",
    "narracion": "¿En serio, un *agujerito*? Fijate en la birome que tenés cerca.",
-   "id": "s02"
+   "id": "s02",
+   "palabras": [
+    {
+     "w": "¿En",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "serio,",
+     "t0": 0.22,
+     "t1": 0.5
+    },
+    {
+     "w": "un",
+     "t0": 0.62,
+     "t1": 0.72
+    },
+    {
+     "w": "agujerito?",
+     "t0": 0.72,
+     "t1": 1.2
+    },
+    {
+     "w": "Fijate",
+     "t0": 1.52,
+     "t1": 1.88
+    },
+    {
+     "w": "en",
+     "t0": 1.88,
+     "t1": 1.96
+    },
+    {
+     "w": "la",
+     "t0": 1.96,
+     "t1": 2.06
+    },
+    {
+     "w": "birome",
+     "t0": 2.06,
+     "t1": 2.3
+    },
+    {
+     "w": "que",
+     "t0": 2.3,
+     "t1": 2.44
+    },
+    {
+     "w": "tenés",
+     "t0": 2.44,
+     "t1": 2.72
+    },
+    {
+     "w": "cerca.",
+     "t0": 2.72,
+     "t1": 2.9
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en serio un agujerito fijate en la birome que tenes cerca"
+   },
+   "audio": "media/S068/voz/s02.wav",
+   "pausa": 0.22,
+   "dur": 3.51,
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -58,7 +201,95 @@
    "stickers": [],
    "escenario": "interior",
    "narracion": "Morder la tapa en pleno examen es un *clásico*. ¿Y si se te va?",
-   "id": "s03"
+   "id": "s03",
+   "palabras": [
+    {
+     "w": "Morder",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "la",
+     "t0": 0.32,
+     "t1": 0.48
+    },
+    {
+     "w": "tapa",
+     "t0": 0.48,
+     "t1": 0.7
+    },
+    {
+     "w": "en",
+     "t0": 0.7,
+     "t1": 0.88
+    },
+    {
+     "w": "pleno",
+     "t0": 0.88,
+     "t1": 1.12
+    },
+    {
+     "w": "examen",
+     "t0": 1.12,
+     "t1": 1.48
+    },
+    {
+     "w": "es",
+     "t0": 1.48,
+     "t1": 1.58
+    },
+    {
+     "w": "un",
+     "t0": 1.58,
+     "t1": 1.68
+    },
+    {
+     "w": "clásico.",
+     "t0": 1.68,
+     "t1": 2.12
+    },
+    {
+     "w": "¿Y",
+     "t0": 2.12,
+     "t1": 2.46
+    },
+    {
+     "w": "si",
+     "t0": 2.46,
+     "t1": 2.56
+    },
+    {
+     "w": "se",
+     "t0": 2.56,
+     "t1": 2.7
+    },
+    {
+     "w": "te",
+     "t0": 2.7,
+     "t1": 2.78
+    },
+    {
+     "w": "va?",
+     "t0": 2.78,
+     "t1": 2.94
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "morder la tapa en pleno examen es un clasico y si se te va"
+   },
+   "audio": "media/S068/voz/s03.wav",
+   "pausa": 0.22,
+   "dur": 3.5,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "golpe",
+     "w": "clásico"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -77,7 +308,84 @@
    "escenario": "laboratorio",
    "fuente": "Ficha de Bic y Snopes, 2024",
    "narracion": "Sin agujero, puede tapar el paso del aire como un *corcho*.",
-   "id": "s04"
+   "id": "s04",
+   "palabras": [
+    {
+     "w": "Sin",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "agujero,",
+     "t0": 0.2,
+     "t1": 0.68
+    },
+    {
+     "w": "puede",
+     "t0": 0.8,
+     "t1": 0.98
+    },
+    {
+     "w": "tapar",
+     "t0": 0.98,
+     "t1": 1.36
+    },
+    {
+     "w": "el",
+     "t0": 1.36,
+     "t1": 1.46
+    },
+    {
+     "w": "paso",
+     "t0": 1.46,
+     "t1": 1.66
+    },
+    {
+     "w": "del",
+     "t0": 1.66,
+     "t1": 1.84
+    },
+    {
+     "w": "aire",
+     "t0": 1.84,
+     "t1": 2.0
+    },
+    {
+     "w": "como",
+     "t0": 2.0,
+     "t1": 2.24
+    },
+    {
+     "w": "un",
+     "t0": 2.24,
+     "t1": 2.44
+    },
+    {
+     "w": "corcho.",
+     "t0": 2.44,
+     "t1": 2.78
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "sin agujero puede tapar el paso del aire como un corcho"
+   },
+   "audio": "media/S068/voz/s04.wav",
+   "pausa": 0.22,
+   "dur": 3.34,
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 76,
+     "tipo": "golpe",
+     "w": "corcho"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -96,7 +404,70 @@
    "escenario": "laboratorio",
    "fuente": "Gear Patrol · Mental Floss, 2018",
    "narracion": "Con agujero, sigue pasando un *hilito* de aire. ¡Uf!",
-   "id": "s05"
+   "id": "s05",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "agujero,",
+     "t0": 0.16,
+     "t1": 0.66
+    },
+    {
+     "w": "sigue",
+     "t0": 0.66,
+     "t1": 0.9
+    },
+    {
+     "w": "pasando",
+     "t0": 0.9,
+     "t1": 1.2
+    },
+    {
+     "w": "un",
+     "t0": 1.2,
+     "t1": 1.48
+    },
+    {
+     "w": "hilito",
+     "t0": 1.48,
+     "t1": 1.78
+    },
+    {
+     "w": "de",
+     "t0": 1.78,
+     "t1": 1.88
+    },
+    {
+     "w": "aire.",
+     "t0": 1.88,
+     "t1": 2.06
+    },
+    {
+     "w": "¡Uf!",
+     "t0": 2.28,
+     "t1": 2.54
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.778,
+    "tomas": 1,
+    "oido": "con agujeros sigue pasando un ilito de aire uf"
+   },
+   "audio": "media/S068/voz/s05.wav",
+   "pausa": 0.22,
+   "dur": 3.1,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "hilito"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -113,7 +484,83 @@
    "escenario": "laboratorio",
    "fuente": "ISO 11540 · Mental Floss, 2018",
    "narracion": "¿Cuánto? La norma pide, como mínimo, *ocho litros* por minuto.",
-   "id": "s06"
+   "id": "s06",
+   "palabras": [
+    {
+     "w": "¿Cuánto?",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "La",
+     "t0": 0.84,
+     "t1": 1.04
+    },
+    {
+     "w": "norma",
+     "t0": 1.04,
+     "t1": 1.34
+    },
+    {
+     "w": "pide,",
+     "t0": 1.34,
+     "t1": 1.56
+    },
+    {
+     "w": "como",
+     "t0": 1.56,
+     "t1": 1.74
+    },
+    {
+     "w": "mínimo,",
+     "t0": 1.74,
+     "t1": 2.02
+    },
+    {
+     "w": "ocho",
+     "t0": 2.02,
+     "t1": 2.54
+    },
+    {
+     "w": "litros",
+     "t0": 2.54,
+     "t1": 2.96
+    },
+    {
+     "w": "por",
+     "t0": 2.96,
+     "t1": 3.08
+    },
+    {
+     "w": "minuto.",
+     "t0": 3.08,
+     "t1": 3.42
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto la norma pide como minimo ocho litros por minuto"
+   },
+   "audio": "media/S068/voz/s06.wav",
+   "pausa": 0.22,
+   "dur": 3.98,
+   "stickers": [
+    {
+     "n": "reloj",
+     "en": "minuto",
+     "a": 92
+    }
+   ],
+   "stickers_auto": true,
+   "acentos": [
+    {
+     "f": 64,
+     "tipo": "golpe",
+     "w": "ocho"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -130,7 +577,83 @@
    "escenario": "antiguo",
    "fuente": "Snopes, 2024 · norma BS 7272",
    "narracion": "En mil novecientos *noventa*, una norma británica pidió tapas más seguras.",
-   "id": "s07"
+   "id": "s07",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "mil",
+     "t0": 0.14,
+     "t1": 0.447
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.447,
+     "t1": 0.753
+    },
+    {
+     "w": "noventa,",
+     "t0": 0.753,
+     "t1": 1.06
+    },
+    {
+     "w": "una",
+     "t0": 1.06,
+     "t1": 1.66
+    },
+    {
+     "w": "norma",
+     "t0": 1.66,
+     "t1": 2.0
+    },
+    {
+     "w": "británica",
+     "t0": 2.0,
+     "t1": 2.46
+    },
+    {
+     "w": "pidió",
+     "t0": 2.46,
+     "t1": 2.78
+    },
+    {
+     "w": "tapas",
+     "t0": 2.78,
+     "t1": 3.16
+    },
+    {
+     "w": "más",
+     "t0": 3.16,
+     "t1": 3.3
+    },
+    {
+     "w": "seguras.",
+     "t0": 3.3,
+     "t1": 3.68
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en mil novecientos noventa una norma britanica pidio tapas mas seguras"
+   },
+   "audio": "media/S068/voz/s07.wav",
+   "pausa": 0.22,
+   "dur": 4.24,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 102,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "personaje",
@@ -142,7 +665,90 @@
    "escenario": "interior",
    "fuente": "Gear Patrol, 2024",
    "narracion": "Pero no hace magia: solo te da *tiempo* para llegar a la guardia.",
-   "id": "s08"
+   "id": "s08",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "no",
+     "t0": 0.2,
+     "t1": 0.34
+    },
+    {
+     "w": "hace",
+     "t0": 0.34,
+     "t1": 0.5
+    },
+    {
+     "w": "magia:",
+     "t0": 0.5,
+     "t1": 0.9
+    },
+    {
+     "w": "solo",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "te",
+     "t0": 1.5,
+     "t1": 1.64
+    },
+    {
+     "w": "da",
+     "t0": 1.64,
+     "t1": 1.76
+    },
+    {
+     "w": "tiempo",
+     "t0": 1.76,
+     "t1": 1.98
+    },
+    {
+     "w": "para",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "llegar",
+     "t0": 2.2,
+     "t1": 2.38
+    },
+    {
+     "w": "a",
+     "t0": 2.38,
+     "t1": 2.5
+    },
+    {
+     "w": "la",
+     "t0": 2.5,
+     "t1": 2.58
+    },
+    {
+     "w": "guardia.",
+     "t0": 2.58,
+     "t1": 2.92
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero no hace magia solo te da tiempo para llegar a la guardia"
+   },
+   "audio": "media/S068/voz/s08.wav",
+   "pausa": 0.22,
+   "dur": 3.48,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "tiempo"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -156,7 +762,80 @@
    },
    "escenario": "interior",
    "narracion": "¿Y el otro? Porque la birome tiene *dos*. Mirá al costado.",
-   "id": "s09"
+   "id": "s09",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "el",
+     "t0": 0.14,
+     "t1": 0.24
+    },
+    {
+     "w": "otro?",
+     "t0": 0.24,
+     "t1": 0.42
+    },
+    {
+     "w": "Porque",
+     "t0": 0.68,
+     "t1": 0.84
+    },
+    {
+     "w": "la",
+     "t0": 0.84,
+     "t1": 0.98
+    },
+    {
+     "w": "birome",
+     "t0": 0.98,
+     "t1": 1.26
+    },
+    {
+     "w": "tiene",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "dos.",
+     "t0": 1.5,
+     "t1": 1.74
+    },
+    {
+     "w": "Mirá",
+     "t0": 2.06,
+     "t1": 2.18
+    },
+    {
+     "w": "al",
+     "t0": 2.18,
+     "t1": 2.32
+    },
+    {
+     "w": "costado.",
+     "t0": 2.32,
+     "t1": 2.76
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "y el otro porque la virome tiene dos mira al costado"
+   },
+   "audio": "media/S068/voz/s09.wav",
+   "pausa": 0.22,
+   "dur": 3.32,
+   "acentos": [
+    {
+     "f": 48,
+     "tipo": "golpe",
+     "w": "dos"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -175,7 +854,99 @@
    "escenario": "laboratorio",
    "fuente": "Ficha de Bic y Snopes, 2024",
    "narracion": "Ese es por la *tinta*: entra aire, empareja la presión y la tinta baja.",
-   "id": "s10"
+   "id": "s10",
+   "palabras": [
+    {
+     "w": "Ese",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "es",
+     "t0": 0.28,
+     "t1": 0.42
+    },
+    {
+     "w": "por",
+     "t0": 0.42,
+     "t1": 0.56
+    },
+    {
+     "w": "la",
+     "t0": 0.56,
+     "t1": 0.7
+    },
+    {
+     "w": "tinta:",
+     "t0": 0.7,
+     "t1": 0.98
+    },
+    {
+     "w": "entra",
+     "t0": 1.22,
+     "t1": 1.56
+    },
+    {
+     "w": "aire,",
+     "t0": 1.66,
+     "t1": 1.84
+    },
+    {
+     "w": "empareja",
+     "t0": 2.14,
+     "t1": 2.54
+    },
+    {
+     "w": "la",
+     "t0": 2.54,
+     "t1": 2.62
+    },
+    {
+     "w": "presión",
+     "t0": 2.62,
+     "t1": 3.08
+    },
+    {
+     "w": "y",
+     "t0": 3.08,
+     "t1": 3.36
+    },
+    {
+     "w": "la",
+     "t0": 3.36,
+     "t1": 3.48
+    },
+    {
+     "w": "tinta",
+     "t0": 3.48,
+     "t1": 3.74
+    },
+    {
+     "w": "baja.",
+     "t0": 3.74,
+     "t1": 3.96
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.966,
+    "tomas": 1,
+    "oido": "ese es por la tinta entra a aire empareja la presion y la tinta baja"
+   },
+   "audio": "media/S068/voz/s10.wav",
+   "pausa": 0.22,
+   "dur": 4.56,
+   "acentos": [
+    {
+     "f": 53,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 107,
+     "tipo": "golpe",
+     "w": "tinta"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -189,7 +960,92 @@
    },
    "escenario": "interior",
    "narracion": "Un agujerito para la tinta y otro para *vos*. ¿Mordés la tapa? Confesá.",
-   "id": "s11"
+   "id": "s11",
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "agujerito",
+     "t0": 0.18,
+     "t1": 0.64
+    },
+    {
+     "w": "para",
+     "t0": 0.64,
+     "t1": 0.8
+    },
+    {
+     "w": "la",
+     "t0": 0.8,
+     "t1": 0.94
+    },
+    {
+     "w": "tinta",
+     "t0": 0.94,
+     "t1": 1.22
+    },
+    {
+     "w": "y",
+     "t0": 1.22,
+     "t1": 1.36
+    },
+    {
+     "w": "otro",
+     "t0": 1.36,
+     "t1": 1.52
+    },
+    {
+     "w": "para",
+     "t0": 1.52,
+     "t1": 1.76
+    },
+    {
+     "w": "vos.",
+     "t0": 1.76,
+     "t1": 1.94
+    },
+    {
+     "w": "¿Mordés",
+     "t0": 1.94,
+     "t1": 2.64
+    },
+    {
+     "w": "la",
+     "t0": 2.64,
+     "t1": 2.76
+    },
+    {
+     "w": "tapa?",
+     "t0": 2.76,
+     "t1": 2.96
+    },
+    {
+     "w": "Confesá.",
+     "t0": 3.06,
+     "t1": 3.4
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "un agujerito para la tinta y otro para vos mordez la tapa confesa"
+   },
+   "audio": "media/S068/voz/s11.wav",
+   "pausa": 0.22,
+   "dur": 3.96,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "vos"
+    }
+   ]
   }
- ]
+ ],
+ "duracion_total": 39.99,
+ "musica": "musica/pad_ambar.wav"
 }

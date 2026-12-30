@@ -3,9 +3,25 @@
  "piezas": [
   "L010"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-30T08:09:47-03:00",
  "creado_por": "director",
- "nota": "L010 (largo del 04/01 18:00, YouTube por Composio). Voz Luca, 90 tomas del conector (666 s de voz). GUION OK, MINIATURA OK, 90 cuadros y miniatura mirados antes de subir; 39 dibujos grandes."
+ "nota": "L010 (largo del 04/01 18:00, YouTube por Composio). Voz Luca, 90 tomas del conector (666 s de voz). GUION OK, MINIATURA OK, 90 cuadros y miniatura mirados antes de subir; 39 dibujos grandes.",
+ "inicio": "2026-12-30T08:24:59-03:00",
+ "resultados": {
+  "L010": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L010.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L010_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_mini_movil.jpg",
+   "duracion": 684.41,
+   "formato": "16:9",
+   "motor": "remotion",
+   "segundos": 4677
+  }
+ },
+ "fin": "2026-12-30T09:42:56-03:00"
 }
