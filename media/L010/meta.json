@@ -124,5 +124,13 @@
   "motivo": "hay un eclipse real en febrero para mirar con alguien",
   "a_quien": "con quien vas a mirar el eclipse"
  },
- "control_calidad": {}
+ "control_calidad": {
+  "miniatura": "Sí: eclipse enojado y '¡No se va!'.",
+  "voz": "90 tomas de Luca (666 s). Audio limpio aceptado. Nadie la escuchó a oído.",
+  "visual_narracion": "Sí: eclipse, anteojos, jirafa, abeja, coral y Concorde aparecen cuando se nombran.",
+  "recursos": "Sí: dibujo grande en 39 escenas; las de personaje quedan más simples.",
+  "ritmo": "90 escenas en 11:24.",
+  "profesional": "60 cuadros mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: el eclipse es el 6 de febrero."
+ }
 }

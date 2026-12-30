@@ -2,6 +2,26 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0241 · correccion · productora · Un año no va en escena numero
+   La escena numero escribe 1973 como 1.973 (separador de miles). Los años van en escena texto.
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+
+M0240 · error · productora · El mismo trabajo tomó también el largo y los resultados de los Shorts tardaron m
+   qué: Subir el pedido del largo (P064) mientras producía los Shorts (P063)
+   falló: El mismo trabajo tomó también el largo y los resultados de los Shorts tardaron más de una hora en llegar a main
+   causa: produce.py hace git pull al empezar a producir y recorre todos los pedidos pendientes; los resultados se guardan recién al final
+   solución: Los MP4 ya estaban en el release (solo se crean con GATE PASS) y se revisaron ahí
+   la próxima: Subir el pedido del largo cuando los Shorts ya estén listos y programados, o al menos después de que arranque el paso Producir pedidos
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+
+M0239 · error · productora · La segunda corrida (S068) quedó cancelada
+   qué: Disparar voz_conector.yml tres veces seguidas
+   falló: La segunda corrida (S068) quedó cancelada
+   causa: El grupo de concurrencia guarda una sola corrida en espera: la tercera desplaza a la segunda
+   solución: Se volvió a disparar S068 al terminar las otras
+   la próxima: Disparar de a dos como mucho, o juntar varias piezas en el campo frases de un solo disparo
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+
 M0235 · correccion · estadisticas · Stats sin Windsor
    Windsor pausó las lecturas (plan gratis, 4 cuentas). Estadísticas por Composio (YouTube, datos de la mañana) y Buffer (TikTok/IG) con pipeline/filas_sin_windsor.py. El script toma un solo bloque de edges: combinar TikTok e IG en uno antes de correrlo.
    fuente: ciclo informe 29/12 19:30 ART · registrada 2026-12-29T19:27

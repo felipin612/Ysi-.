@@ -118,5 +118,14 @@
   "tipo": "dificil_de_creer",
   "motivo": "cualquiera puede comprobarlo con la birome que tiene cerca",
   "a_quien": "el que devuelve las biromes masticadas"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: tapa enorme con el agujero marcado y '¿Y ese hueco?'.",
+  "voz": "11 tomas de Marcos; Whisper oyó 'agujeros' por 'agujero' en s05. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: tapa mordida, aire tapado, aire que pasa, agujero del costado, tinta que baja.",
+  "recursos": "Sí: 6 dibujos animados nuevos.",
+  "ritmo": "11 escenas en 40 s.",
+  "profesional": "24 cuadros mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: se comprueba con la birome que uno tiene cerca."
  }
 }

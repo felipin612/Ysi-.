@@ -118,5 +118,14 @@
   "tipo": "util",
   "motivo": "le sirve a cualquiera que estacione en verano",
   "a_quien": "el que siempre busca lugar en la puerta"
+ },
+ "control_calidad": {
+  "miniatura": "Sí: auto en llamas y 'Horno con ruedas'.",
+  "voz": "11 tomas de Marcos; s10 reescrita y rehecha porque la verificación oyó palabras de más. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: sol sobre el tablero, auto en llamas, ventanilla, sol contra sombra.",
+  "recursos": "Sí: 3 dibujos nuevos en grande; la comparación queda algo vacía.",
+  "ritmo": "11 escenas en 39,5 s.",
+  "profesional": "24 cuadros de la v1 y 8 de la v2 mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: le sirve a cualquiera que estacione en verano."
  }
 }

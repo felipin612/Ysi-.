@@ -57,6 +57,9 @@ M0117 · puntual · productora · Logos nuevos del canal con Curio
 M0120 · correccion · productora · Récord de calor de Buenos Aires: 43,3 °C (1957)
    El banco (I051) decía 40,5 °C del 18/12/1995 como récord: falso. Récord = 43,3 °C el 29/01/1957 (Meteored con datos del SMN; Billiken 2025). 40,5 °C es un 2.º puesto compartido. Las fuentes no coinciden en el ranking 2.º/3.º (2022: 41,2 °C).
    fuente: ciclo Producción 17/12 · registrada 2026-12-17T08:07
+M0241 · correccion · productora · Un año no va en escena numero
+   La escena numero escribe 1973 como 1.973 (separador de miles). Los años van en escena texto.
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
 
 ## conocimiento
 M0104 · conocimiento · productora · Shorts rinden ~70x más que los largos en YouTube
@@ -146,6 +149,20 @@ M0231 · error · productora · Windsor pausó las lecturas
    solución: YouTube por la API y Analytics con Composio; Instagram y TikTok por métricas de Buffer; pipeline/filas_sin_windsor.py
    la próxima: No desconectar cuentas ni pagar; las acciones de Windsor siguen andando
    fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+M0239 · error · productora · La segunda corrida (S068) quedó cancelada
+   qué: Disparar voz_conector.yml tres veces seguidas
+   falló: La segunda corrida (S068) quedó cancelada
+   causa: El grupo de concurrencia guarda una sola corrida en espera: la tercera desplaza a la segunda
+   solución: Se volvió a disparar S068 al terminar las otras
+   la próxima: Disparar de a dos como mucho, o juntar varias piezas en el campo frases de un solo disparo
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+M0240 · error · productora · El mismo trabajo tomó también el largo y los resultados de los Shorts tardaron m
+   qué: Subir el pedido del largo (P064) mientras producía los Shorts (P063)
+   falló: El mismo trabajo tomó también el largo y los resultados de los Shorts tardaron más de una hora en llegar a main
+   causa: produce.py hace git pull al empezar a producir y recorre todos los pedidos pendientes; los resultados se guardan recién al final
+   solución: Los MP4 ya estaban en el release (solo se crean con GATE PASS) y se revisaron ahí
+   la próxima: Subir el pedido del largo cuando los Shorts ya estén listos y programados, o al menos después de que arranque el paso Producir pedidos
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -199,4 +216,10 @@ M0233 · metodo · productora · Portada vertical desde una imagen horizontal de
 M0234 · metodo · productora · Guion largo: evitar tramos planos
    guion_check falla con 2 tramos de 3 frases que terminan en punto y tienen largo parecido. En un largo de 90 escenas salieron 25. Unir 'Capítulo dos:' con el título, y alternar preguntas y exclamaciones desde el primer borrador.
    fuente: ciclo Producción 29/12 · registrada 2026-12-29T08:24
+M0237 · metodo · productora · Stickers grandes en Remotion (grande: true)
+   En escenas texto y pregunta, stickers [{n, t: 0.2, grande: true}] ponen el dibujo de protagonista: 9:16 entre la tarjeta y el personaje; 16:9 arriba de la tarjeta. Llena las escenas vacías. Primer uso S067 y L010.
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+M0238 · metodo · productora · Dibujos nuevos 30/12
+   motor2d animados: birome_tapa, tapa_mordida, aire_tapado, aire_pasa, birome_costado, birome_tinta. Remotion: auto_horno, tablero_sol, ventanilla, tapa_birome, eclipse_anillo, abeja, jirafa, coral, anteojos_eclipse, concorde.
+   fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
 

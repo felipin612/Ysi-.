@@ -949,9 +949,9 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "30/12: S067 auto al sol (cat. D, flat, REMOTION, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, Remotion (C001: 3 de cada 4 con motor 2D). Propuesta: I084 (auto al sol).",
+   "nota": "30/12 09:54: listo (P065 v2, GATE PASS, audio aceptado). IG 12:30 (6b34fec9066df54c827e134d) y TikTok 13:00 (6b34feca2d966fc1e39b6573) programados. | 30/12: S067 auto al sol (cat. D, flat, REMOTION, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, Remotion (C001: 3 de cada 4 con motor 2D). Propuesta: I084 (auto al sol).",
    "idea": "I084",
-   "pedido": "P063"
+   "pedido": "P065"
   },
   {
    "fecha": "2027-01-01",
@@ -962,7 +962,7 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "30/12: S068 tapa de la birome (cat. D, neon, MOTOR 2D, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, motor 2D cine. Propuesta: I104 (agujerito de la tapa de la birome) o I102 (chocolate y granitos).",
+   "nota": "30/12 09:44: listo (P063, GATE PASS, audio aceptado). IG 19:30 (6b34fcb0897ea290667df1cd) y TikTok 21:00 (6b34fcb01ce30ac4b7e3749b) programados. | 30/12: S068 tapa de la birome (cat. D, neon, MOTOR 2D, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, motor 2D cine. Propuesta: I104 (agujerito de la tapa de la birome) o I102 (chocolate y granitos).",
    "idea": "I104",
    "pedido": "P063"
   },
@@ -996,7 +996,7 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
+   "nota": "30/12 09:43: listo (P064, GATE PASS, 684,5 s, audio aceptado, sha 53fb32b765af). FALTA SUBIRLO a YouTube por Composio el 02/01 o 03/01 a la mañana, con salida 04/01 18:00. | 30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
    "idea": "I100",
    "hora_real": "18:00",
    "pedido": "P064"
