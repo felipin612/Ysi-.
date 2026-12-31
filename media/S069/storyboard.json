@@ -1,0 +1,201 @@
+{
+ "id": "S069",
+ "tema": "noche",
+ "escenario": "interior",
+ "categoria": "A",
+ "idea": "I102",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-31",
+  "notas": "Páginas abiertas el 31/12. Carta original de Delost, Delost y Lloyd (J Am Acad Dermatol 2016;75(1):220-222, copia en Broome Docs): ensayo cruzado, aleatorizado y ciego simple, 54 universitarios, barra de chocolate con leche de 43 g contra 15 caramelos de goma con la misma carga glucémica, cruce a las 4 semanas; un dermatólogo contó las lesiones en fotos a las 48 h sin saber quién comió qué; P < 0,0001; sin financiación. American Family Physician (15/01/2017): +4,8 contra −0,7 lesiones (en el PDF de la carta el signo + se lee como un 1: '14.8'; se usa el valor de AFP). La misma carta: 'The Chocolate Manufacturers Association of the USA sponsored the Fulton study' (1969) y no había diferencia de azúcar y grasa entre la barra y el control. Chequeado (2017, act. 2022) y NutritionFacts (2021) coinciden en el patrocinio; el estudio original de 1969 no se abrió. Límites: NutritionFacts describe el control con más azúcar, por eso se dice 'parecida'; 54 personas y 48 h es poco; Maldita.es (AEDV) dice que no está probado que el chocolate cause acné; El Tiempo (11/03/2026): sin relación definitiva y la genética pesa más."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿*Inocente*?",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "chocolate_cara",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "interior",
+   "fuente": "Delost y otros, JAAD, 2016",
+   "narracion": "El *chocolate* no era tan inocente con tus granitos."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cara_granito",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "interior",
+   "narracion": "¿Cómo? ¿No era un *mito*? Eso nos dijeron durante décadas."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "1969:",
+    "*inocente*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "sello_inocente",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "Fulton y otros, JAMA, 1969 · vía JAAD, 2016",
+   "narracion": "En mil novecientos sesenta y nueve, un estudio lo declaró *inocente*."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Dos barras",
+    "*casi iguales*"
+   ],
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "dos_barras",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "escenario": "interior",
+   "fuente": "Delost y otros, JAAD, 2016",
+   "narracion": "Pero lo comparó con otra barra, ¡con parecida *grasa* y azúcar!"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "dos_mojados",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "narracion": "Es como comparar a dos *empapados* para saber si llueve."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quién *pagó*?",
+   "tema": "archivo",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "billete_chocolate",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "Fulton, 1969 · según JAAD, 2016, y Chequeado",
+   "narracion": "¿Y quién puso la plata? ¡Los *fabricantes* de chocolate!"
+  },
+  {
+   "tipo": "numero",
+   "valor": 54,
+   "etiqueta": "estudiantes",
+   "pose": "mira_arriba",
+   "iconos": [
+    "personas"
+   ],
+   "stickers": [],
+   "escenario": "laboratorio",
+   "fuente": "Delost y otros, JAAD, 2016",
+   "narracion": "Décadas después, *cincuenta y cuatro* estudiantes hicieron otra prueba."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Chocolate",
+    "o *gomitas*"
+   ],
+   "pose": "sostiene",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "choco_gomitas",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "escenario": "laboratorio",
+   "fuente": "Delost y otros, JAAD, 2016",
+   "narracion": "Unos comieron chocolate con leche. Otros, *gomitas*. Y después cambiaron."
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "Contar",
+    "*a ciegas*"
+   ],
+   "pose": "piensa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "lupa_foto",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "laboratorio",
+   "fuente": "Delost y otros, JAAD, 2016",
+   "narracion": "Un dermatólogo contó granitos en fotos, sin saber quién comió *qué*."
+  },
+  {
+   "tipo": "texto",
+   "tema": "rayosx",
+   "lineas": [
+    "En 48 horas:",
+    "*casi 5 más*"
+   ],
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "barras_granos",
+    "en": 0.08,
+    "tam": 1.05
+   },
+   "escenario": "laboratorio",
+   "fuente": "+4,8 contra −0,7 · AFP, 2017",
+   "narracion": "¿Con gomitas? Casi nada. ¿Con chocolate? Casi *cinco* más, ¡en dos días!"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "balanza_juicio",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "El Tiempo, 2026 · AEDV vía Maldita.es",
+   "narracion": "¿Culpable, entonces? Tampoco. Son pocos, y la *genética* pesa más."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Lo *dejarías*?",
+   "pose": "sostiene",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "chocolate_preso",
+    "en": 0.08,
+    "tam": 0.9
+   },
+   "escenario": "interior",
+   "narracion": "Inocente no: el chocolate está bajo *sospecha*. ¿Vos lo dejarías?"
+  }
+ ]
+}

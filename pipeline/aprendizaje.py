@@ -151,7 +151,7 @@ def emparejar(stats, posts):
         p = por_id("tiktok", v.get("video_id")) or por_hora("tiktok", parse_t(v.get("publicado")), 20)
         if not p:
             continue
-        vistas = v.get("vistas") or 0
+        vistas = v.get("vistas")
         m = {"vistas": vistas, "tiempo_medio_visto_s": v.get("tiempo_medio_visto_s"),
              "visto_completo_pct": v.get("visto_completo_pct")}
         if vistas:
@@ -165,7 +165,7 @@ def emparejar(stats, posts):
         p = por_hora("instagram", parse_t(v.get("publicado_art")), 20)
         if not p:
             continue
-        vistas = v.get("vistas") or 0
+        vistas = v.get("vistas")
         m = {"vistas": vistas, "saltado_3s_pct": v.get("saltado_3s_pct")}
         if vistas:
             if v.get("alcance"):

@@ -1,0 +1,80 @@
+{
+ "id": "S069",
+ "formato": "9:16",
+ "out_dir": "media/S069/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "El chocolate no era tan inocente con tus granitos.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "En mil novecientos sesenta y nueve, un estudio lo declaró inocente.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Pero lo comparó con otra barra, ¡con parecida grasa y azúcar!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Es como comparar a dos empapados para saber si llueve.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Y quién puso la plata? ¡Los fabricantes de chocolate!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Décadas después, cincuenta y cuatro estudiantes hicieron otra prueba.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Unos comieron chocolate con leche. Otros, gomitas. Y después cambiaron.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Un dermatólogo contó granitos en fotos, sin saber quién comió qué.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "¿Con gomitas? Casi nada. ¿Con chocolate? Casi cinco más, ¡en dos días!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Culpable, entonces? Tampoco. Son pocos, y la genética pesa más.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "Inocente no: el chocolate está bajo sospecha. ¿Vos lo dejarías?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

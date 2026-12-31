@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-31",
+ "frases": {
+  "s01": {
+   "text": "El chocolate no era tan inocente con tus granitos.",
+   "generation_id": "UXx2y9rXbtOoEIeeUlbC"
+  },
+  "s02": {
+   "text": "¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas.",
+   "generation_id": "zank8ak86C4SQ4vXNWrr"
+  },
+  "s03": {
+   "text": "En mil novecientos sesenta y nueve, un estudio lo declaró inocente.",
+   "generation_id": "Q65eD5nKJXhQFjJRXZzT"
+  },
+  "s04": {
+   "text": "Pero lo comparó con otra barra, ¡con parecida grasa y azúcar!",
+   "generation_id": "46GgzjdM99JeGaN8XQPG"
+  },
+  "s05": {
+   "text": "Es como comparar a dos empapados para saber si llueve.",
+   "generation_id": "QQXAjv74ajy6eKKKLEGv"
+  },
+  "s06": {
+   "text": "¿Y quién puso la plata? ¡Los fabricantes de chocolate!",
+   "generation_id": "Izf2veWOKLE9zbkYuTTw"
+  },
+  "s07": {
+   "text": "Décadas después, cincuenta y cuatro estudiantes hicieron otra prueba.",
+   "generation_id": "8T3s4YE4cgvaIwrBRJZu"
+  },
+  "s08": {
+   "text": "Unos comieron chocolate con leche. Otros, gomitas. Y después cambiaron.",
+   "generation_id": "q8I4nhgNgdRz6nESj1oe"
+  },
+  "s09": {
+   "text": "Un dermatólogo contó granitos en fotos, sin saber quién comió qué.",
+   "generation_id": "0OmJ7vylRxlud3AY7Idg"
+  },
+  "s10": {
+   "text": "¿Con gomitas? Casi nada. ¿Con chocolate? Casi cinco más, ¡en dos días!",
+   "generation_id": "VPbVVogaejAriLlWRqEs"
+  },
+  "s11": {
+   "text": "¿Culpable, entonces? Tampoco. Son pocos, y la genética pesa más.",
+   "generation_id": "QWSLmZ3KtnEmJTJrf7Go"
+  },
+  "s12": {
+   "text": "Inocente no: el chocolate está bajo sospecha. ¿Vos lo dejarías?",
+   "generation_id": "2dLq4nzQYq3PkoSCPHDj"
+  }
+ }
+}

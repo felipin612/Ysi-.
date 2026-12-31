@@ -1,0 +1,125 @@
+{
+ "id": "S070",
+ "idea": "I109",
+ "categoria": "H",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "El lenguaje del mate: qué significa cada mate y de dónde salió",
+ "descripcion": "Mate frío: me das igual. Lavado: andá a tomar mate a otra parte. Espumoso: te quiero. Muy dulce: hablá con mis padres. Esa lista famosa apareció en \"El Fogonazo\", la sección de humor del diario Entre Ríos, de Paraná, hacia 1930-1931. Lo cuenta Amaro Villanueva, que trabajaba en esa redacción. Después la publicaron casi igual almanaques de laboratorios y terminó en un vocabulario criollo de 1943.\n\nLÍMITES: Villanueva aclara que la lista tomó algunos elementos de la tradición, así que no es todo invento. Los significados cambian según la fuente.\n\nFuentes:\n- Amaro Villanueva, El lenguaje del mate (texto en Autores de Concordia). https://autoresdeconcordia.com.ar/articulos/865/print\n- Eduner / UNL (2018), edición de su obra, índice y fragmentos. https://eduner.uner.edu.ar/wp-content/uploads/2022/08/indice_y_fragmentos-226.pdf\n- Diario de Cuyo (2015), otra versión de los significados. https://www.diariodecuyo.com.ar/noticias/el-significado-del-mate-620360.html\n- Diario UNO (2024). https://www.diariouno.com.ar/sociedad/mate-rico-y-saludable-el-lenguaje-que-todo-buen-matero-tiene-que-conocer-n1372661\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #mate #argentina #yerbamate #datoscuriosos",
+ "etiquetas": [
+  "lenguaje del mate",
+  "significado del mate",
+  "qué significa cada mate",
+  "mate argentino",
+  "mate frío",
+  "mate lavado",
+  "argentina",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Mate frío: me das igual. Mate espumoso: te quiero. ¿Tradición? Esa lista salió en la sección de humor de un diario de Paraná. ¿Vos cómo lo tomás? #mate #argentina #datoscuriosos",
+ "miniatura": {
+  "idea": "Un mate que te está mandando un mensaje",
+  "texto": "Te dice *algo*",
+  "composicion": "reaccion",
+  "protagonista": "mate",
+  "pose": "sorpresa",
+  "paleta": "argentina",
+  "patron": "ondas",
+  "referencias": [
+   "Diario UNO y Diario de Cuyo (abiertas el 31/12): foto de un mate cebado y título largo → solo el mate y tres palabras",
+   "Univisión (en la búsqueda del 31/12): anuncia una sorpresa sobre el mate → la sorpresa va en la cara del personaje",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Si te ceban un mate frío, te están diciendo: me das igual.",
+  "tipo": "situación cotidiana con mensaje oculto",
+  "alternativas": [
+   "¿Es cierto que cada mate quiere decir algo?",
+   "El lenguaje del mate nació como un chiste.",
+   "Un diario inventó lo que significa tu mate."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Si te ceban un mate frío, te están diciendo: me das igual.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Es cierto que cada mate quiere decir algo?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 4
+   },
+   {
+    "texto": "El lenguaje del mate nació como un chiste.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Un diario inventó lo que significa tu mate.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Afirma una situación que ya te pasó (C007) y guarda para la mitad que la lista salió en una sección de humor."
+ },
+ "guion_vivo": {
+  "tono": "amigo de la ronda que te cuenta el secreto mientras ceba",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como una cadena de WhatsApp, pero con yerba"
+  ],
+  "chistes": [
+   "una cadena de WhatsApp, pero con yerba",
+   "si te toca un mate frío, capaz es la pava"
+  ],
+  "giro": "¡En la de humor! La inventaron a las apuradas",
+  "remate": "si te toca un mate frío, capaz es la pava",
+  "curva": "mate frío → código → lavado → te quiero → suegros → ¿tan antigua? → diario → sección de humor → almanaque → folclore → cadena → la pava"
+ },
+ "remate_alternativas": [
+  "El mate no habla. El que ceba, sí.",
+  "Casi un siglo tomándonos el chiste en serio."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "código divertido → duda → origen → giro → contagio → vuelta al mate frío",
+  "preguntas_abiertas": [
+   "¿Una tradición antiquísima?",
+   "¿En qué sección?"
+  ],
+  "revelaciones": [
+   "Esa lista salió en un diario de Paraná",
+   "el chiste terminó en los libros de folclore"
+  ],
+  "dato_mas_fuerte_escena": 8,
+  "interrupcion": "s08: la lista salió en la sección de humor"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve al mate frío de la primera frase con otra explicación"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos conocen a alguien que ceba frío o lavado",
+  "a_quien": "el que ceba mates lavados"
+ },
+ "primera_frase": "afirma"
+}

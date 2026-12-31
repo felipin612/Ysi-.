@@ -185,6 +185,12 @@ def revisar_estrategia(sb, meta):
     pred = [p for p in GANCHOS_PREDECIBLES if norm(primera).startswith(("¿" + p, p)) or p in norm(primera)[:40]]
     if pred:
         fallas.append(f"HOOK: arranque predecible/genérico {pred}")
+    # C007 (30/12): en los Shorts la 1.ª frase AFIRMA; la pregunta pasa a la 2.ª. No rige para el estilo Roblox ni para los largos.
+    es_short = str(meta.get("id") or sb.get("id") or "").startswith("S") or sb.get("formato") == "9:16"
+    roblox = sb.get("estilo_visual") in ("roblox", "bloques3d")
+    medidas["primera_frase"] = "pregunta" if "?" in primera or "¿" in primera else "afirma"
+    if es_short and not roblox and medidas["primera_frase"] == "pregunta":
+        fallas.append("HOOK: la 1.ª frase es una pregunta; en los Shorts tiene que afirmar algo concreto (C007) y la pregunta va en la 2.ª")
     if "*" not in esc[0]["narracion"]:
         avisos.append("HOOK: la 1.ª escena no marca palabra *clave* (subtítulo y golpe de zoom refuerzan el gancho)")
 

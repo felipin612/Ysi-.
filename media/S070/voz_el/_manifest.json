@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2026-12-31",
+ "frases": {
+  "s01": {
+   "text": "Si te ceban un mate frío, te están diciendo: me das igual.",
+   "generation_id": "CMu16rsvA15Ow105VaXv"
+  },
+  "s02": {
+   "text": "¿Quién lo dice? El famoso lenguaje del mate: cada uno trae mensaje.",
+   "generation_id": "zsHq22GIPzBTvsZ3pjhX"
+  },
+  "s03": {
+   "text": "¿Lavado? Andá a tomar mate a otra parte. ¡Directo!",
+   "generation_id": "WlRM0mo5pQWB2CnRIwL7"
+  },
+  "s04": {
+   "text": "¿Espumoso? Te quiero con todas las de la ley.",
+   "generation_id": "s4EBmN83wxr5el9bMVcf"
+  },
+  "s05": {
+   "text": "¿Muy dulce? ¡Que vayas a hablar con los suegros!",
+   "generation_id": "nedED24HJr3n5wf0t2tM"
+  },
+  "s06": {
+   "text": "¿Una tradición antiquísima? Acá viene lo bueno.",
+   "generation_id": "AMGmWFEwhOYLT0PVdRlD"
+  },
+  "s07": {
+   "text": "Esa lista salió en un diario de Paraná, allá por mil novecientos treinta.",
+   "generation_id": "k3PnZik9cAiAdReqinWN"
+  },
+  "s08": {
+   "text": "¿En qué sección? ¡En la de humor! La inventaron a las apuradas.",
+   "generation_id": "t1Bf0pjmpTteuEE2JuaB"
+  },
+  "s09": {
+   "text": "Después, un almanaque de remedios la publicó casi igual.",
+   "generation_id": "JWcxKhnAjHdgaTIHCi6B"
+  },
+  "s10": {
+   "text": "Y el chiste terminó en los libros de folclore… ¡en serio!",
+   "generation_id": "JzUh1ikJLjRH7esv28Q2"
+  },
+  "s11": {
+   "text": "Es como una cadena de WhatsApp, pero con yerba. Algo de tradición tenía.",
+   "generation_id": "vwNDjvCkDSMjUTTY93pL"
+  },
+  "s12": {
+   "text": "Así que, si te toca un mate frío, capaz es la pava. ¿Vos cómo lo tomás?",
+   "generation_id": "jzo58tOMmxegpTl1FEgp"
+  }
+ }
+}

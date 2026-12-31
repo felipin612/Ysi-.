@@ -1,0 +1,122 @@
+{
+ "id": "S069",
+ "idea": "I102",
+ "categoria": "A",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿El chocolate da granitos? El estudio que lo salvó tenía un problema",
+ "descripcion": "Durante décadas se repitió que el chocolate no tiene nada que ver con los granitos. La base era un estudio de 1969, patrocinado por los fabricantes de chocolate de Estados Unidos, que lo comparó con otra barra de parecida grasa y azúcar. En 2016, un ensayo con 54 universitarios comparó chocolate con leche contra caramelos de goma con la misma carga glucémica: a las 48 horas, 4,8 lesiones más de promedio con chocolate y 0,7 menos con los caramelos.\n\nLÍMITES: es un estudio chico y corto. No prueba que el chocolate cause acné, y los especialistas señalan que la genética pesa más. Esto es información general: si el acné te preocupa, consultá a un dermatólogo antes de cambiar tu alimentación.\n\nGranitos, granos, espinillas o barros: hablamos de lo mismo.\n\nFuentes:\n- Delost, Delost y Lloyd (2016), J Am Acad Dermatol 75(1). https://broomedocs.com/wp-content/uploads/2016/11/acne-choc.pdf\n- American Family Physician (2017), resumen del ensayo. https://www.aafp.org/pubs/afp/issues/2017/0115/p122a.html\n- Chequeado (2017, actualizada en 2022). https://chequeado.com/mitos-y-enganos/comer-chocolate-causa-acne/\n- Maldita.es (2020, actualizada en 2023), con la AEDV. https://maldita.es/malditaciencia/20230913/que-sabemos-sobre-la-relacion-entre-el-chocolate-y-el-acne/\n- El Tiempo (2026). https://www.eltiempo.com/cultura/gente/el-chocolate-provoca-acne-la-ciencia-debate-su-posible-relacion-con-los-granos-3539350\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #chocolate #acne #mitos #datoscuriosos",
+ "etiquetas": [
+  "el chocolate da granitos",
+  "chocolate y acné",
+  "chocolate",
+  "granitos",
+  "espinillas",
+  "mitos",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "El estudio que declaró inocente al chocolate lo pagaron… los fabricantes de chocolate. ¿Vos lo dejarías? #chocolate #acne #mitos #datoscuriosos",
+ "miniatura": {
+  "idea": "El chocolate en el banquillo de los acusados",
+  "texto": "¿*Culpable*?",
+  "composicion": "centro",
+  "protagonista": "bombon",
+  "paleta": "misterio",
+  "patron": "rayos",
+  "referencias": [
+   "Chequeado y Trendencias (en la búsqueda del 31/12): titulan con la pregunta mito o realidad → una sola palabra de juicio en vez de la pregunta entera",
+   "El Tiempo (abierta el 31/12): foto genérica de acné hecha con IA → se evita la piel con granos y se pone el chocolate como único protagonista",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "El chocolate no era tan inocente con tus granitos.",
+  "tipo": "contradicción de un mito",
+  "alternativas": [
+   "¿Es cierto que el chocolate da granitos?",
+   "Al estudio que salvó al chocolate lo pagaron los chocolateros.",
+   "Dos días después del chocolate, contaron los granitos."
+  ],
+  "evaluacion": [
+   {
+    "texto": "El chocolate no era tan inocente con tus granitos.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 5
+   },
+   {
+    "texto": "¿Es cierto que el chocolate da granitos?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 2,
+    "necesidad": 5
+   },
+   {
+    "texto": "Al estudio que salvó al chocolate lo pagaron los chocolateros.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Dos días después del chocolate, contaron los granitos.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "Afirma en vez de preguntar (C007) y usa lenguaje de juicio: abre un caso que se resuelve al final."
+ },
+ "guion_vivo": {
+  "tono": "amigo que reabre un caso policial con una golosina como sospechosa",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "comparar a dos empapados para saber si llueve"
+  ],
+  "chistes": [
+   "comparar a dos empapados para saber si llueve",
+   "el chocolate está bajo sospecha"
+  ],
+  "giro": "¿Y quién puso la plata? ¡Los fabricantes de chocolate!",
+  "remate": "Inocente no: el chocolate está bajo sospecha",
+  "curva": "acusado → ¿mito? → absuelto en 1969 → comparación tramposa → empapados → quién pagó → prueba nueva → a ciegas → casi cinco → tampoco culpable → sospecha"
+ },
+ "remate_alternativas": [
+  "El caso sigue abierto. El chocolate, también.",
+  "Ni culpable ni inocente: riquísimo."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "juicio: absolución vieja → trampa → quién pagó → prueba nueva → veredicto abierto",
+  "preguntas_abiertas": [
+   "¿No era un mito?",
+   "¿Y quién puso la plata?"
+  ],
+  "revelaciones": [
+   "Los fabricantes de chocolate",
+   "Casi cinco más, en dos días"
+  ],
+  "dato_mas_fuerte_escena": 10,
+  "interrupcion": "s06: el estudio que lo salvó lo pagaron los fabricantes"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre retoma 'inocente' y 'chocolate' de la primera frase con el veredicto"
+ },
+ "compartible": {
+  "tipo": "debate",
+  "motivo": "casi todos escucharon una de las dos versiones",
+  "a_quien": "el amigo que no larga el chocolate"
+ },
+ "primera_frase": "afirma"
+}

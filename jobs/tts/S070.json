@@ -1,0 +1,80 @@
+{
+ "id": "S070",
+ "formato": "9:16",
+ "out_dir": "media/S070/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Si te ceban un mate frío, te están diciendo: me das igual.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Quién lo dice? El famoso lenguaje del mate: cada uno trae mensaje.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "¿Lavado? Andá a tomar mate a otra parte. ¡Directo!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "¿Espumoso? Te quiero con todas las de la ley.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿Muy dulce? ¡Que vayas a hablar con los suegros!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Una tradición antiquísima? Acá viene lo bueno.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Esa lista salió en un diario de Paraná, allá por mil novecientos treinta.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¿En qué sección? ¡En la de humor! La inventaron a las apuradas.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "Después, un almanaque de remedios la publicó casi igual.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Y el chiste terminó en los libros de folclore… ¡en serio!",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Es como una cadena de WhatsApp, pero con yerba. Algo de tradición tenía.",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "Así que, si te toca un mate frío, capaz es la pava. ¿Vos cómo lo tomás?",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

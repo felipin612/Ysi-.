@@ -1,0 +1,203 @@
+{
+ "id": "S070",
+ "tema": "ocaso",
+ "escenario": "campo",
+ "categoria": "H",
+ "acento": "argentino",
+ "idea": "I109",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "motor": "motor2d",
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2026-12-31",
+  "notas": "Páginas abiertas el 31/12. Amaro Villanueva, 'El lenguaje del mate' (texto en Autores de Concordia): el diario Entre Ríos, de Paraná, 'allá por 1930 y 1931', tenía la sección humorística 'El Fogonazo'; 'en uno de esos humorísticos apremios linotípicos, brotó también este lenguaje del mate'; 'un lenguaje inventado al calor de las linotipos'. Lista: frío 'Me eres indiferente'; lavado 'A tomar mate a otra parte'; espumoso 'Te quiero con todas las de la ley'; muy dulce '¿Qué esperas para hablar a mis padres?'. El almanaque Scott 1938 'es casi idéntico'; fue 'folklorizado en serio al influjo de… la literatura farmacéutica' y Saubidet (1943) lo incorporó. LÍMITES: la autoría personal de Villanueva se deduce, no se afirma en el video; él mismo dice que el texto 'contiene algunos elementos tradicionales', y el video lo dice; las fuentes no coinciden en el significado de varios mates (Diario de Cuyo, 2015, y Diario UNO, 2024). El índice de la edición de Eduner (2018) confirma la obra."
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Mate *frío*",
+   "pose": "susto",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_frio",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "campo",
+   "fuente": "Villanueva, El lenguaje del mate",
+   "narracion": "Si te ceban un mate *frío*, te están diciendo: me das igual."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_habla",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "narracion": "¿Quién lo dice? El famoso *lenguaje* del mate: cada uno trae mensaje."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Lavado:",
+    "*¡chau!*"
+   ],
+   "pose": "duda",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_lavado",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Villanueva, El lenguaje del mate",
+   "narracion": "¿Lavado? Andá a tomar mate a *otra* parte. ¡Directo!"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Espumoso:",
+    "*te quiero*"
+   ],
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_espuma",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Villanueva, El lenguaje del mate",
+   "narracion": "¿Espumoso? Te *quiero* con todas las de la ley."
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Muy dulce:",
+    "*¡suegros!*"
+   ],
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_dulce",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "interior",
+   "fuente": "Villanueva, El lenguaje del mate",
+   "narracion": "¿Muy dulce? ¡Que vayas a hablar con los *suegros*!"
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Tan *antigua*?",
+   "pose": "piensa",
+   "iconos": [
+    "lupa"
+   ],
+   "stickers": [],
+   "escenario": "interior",
+   "narracion": "¿Una tradición antiquísima? Acá viene lo *bueno*."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Paraná,",
+    "*hacia 1930*"
+   ],
+   "pose": "señala",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "diario_mate",
+    "en": 0.08,
+    "tam": 1
+   },
+   "escenario": "antiguo",
+   "fuente": "Diario Entre Ríos, c. 1930-31 · según Villanueva",
+   "narracion": "Esa lista salió en un diario de *Paraná*, allá por mil novecientos treinta."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "Sección:",
+    "*humor*"
+   ],
+   "pose": "festejo",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "diario_risa",
+    "en": 0.08,
+    "tam": 0.85
+   },
+   "escenario": "antiguo",
+   "fuente": "'El Fogonazo' · según Villanueva",
+   "narracion": "¿En qué sección? ¡En la de *humor*! La inventaron a las apuradas."
+  },
+  {
+   "tipo": "texto",
+   "tema": "archivo",
+   "lineas": [
+    "El almanaque",
+    "la *copió*"
+   ],
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "almanaque_mate",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "Almanaque Scott, 1938 · según Villanueva",
+   "narracion": "Después, un almanaque de *remedios* la publicó casi igual."
+  },
+  {
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "libro_mate",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "antiguo",
+   "fuente": "Saubidet, 1943 · según Villanueva",
+   "narracion": "Y el chiste terminó en los libros de folclore… ¡en *serio*!"
+  },
+  {
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_ronda",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "campo",
+   "fuente": "Villanueva, El lenguaje del mate",
+   "narracion": "Es como una cadena de *WhatsApp*, pero con yerba. Algo de tradición tenía."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Cómo lo *tomás*?",
+   "pose": "sostiene",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pava_mate",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "escenario": "campo",
+   "narracion": "Así que, si te toca un mate frío, capaz es la *pava*. ¿Vos cómo lo tomás?"
+  }
+ ]
+}
