@@ -5,3 +5,4 @@
 {"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "S069 y S070 programados en IG y TikTok para el 02/01; S057 y S033 en YouTube para el 02/01", "solucion": "2 días de anticipación cubiertos en las 3 plataformas"}
 {"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "ElevenLabs diciembre: 25.365 de 124.532 créditos (720 hoy)", "solucion": ""}
 {"t": "2026-12-31T15:16:49-03:00", "nivel": "info", "origen": "vigilancia", "mensaje": "31/12 tarde: S063 (YT), S065 (IG y TikTok) publicados y registrados; canales conectados; sin posts fallidos nuevos ni workflows fallidos", "solucion": "Nada que corregir"}
+{"t": "2026-12-31T20:00:52-03:00", "nivel": "error", "origen": "Analista", "mensaje": "Adjunto del informe 31/12: el original S069 (15,3 MB) no se pudo adjuntar; llegó la copia liviana de 720p", "solucion": "Enlace del original en el correo; anotado en memoria para próximas corridas"}
