@@ -78,6 +78,11 @@
    "fecha": "2026-12-30",
    "que": "Control del Gerente General 20:41: día 3 de 5 cumplido: data/stats/2026-12-30.json y data/aprendizaje/2026-12-30.md cruzan 58 Shorts. Siguen sin hacer los dos arreglos pedidos el 29/12: aprendizaje.py conserva `or 0` en las líneas 154 y 168, e INFORME.md no nombra YOUTUBE_BATCH_GET_VIDEO_STATS.",
    "falta": "Los dos arreglos (ver C007) y 2 días seguidos (31/12 y 01/01)."
+  },
+  {
+   "fecha": "2026-12-31",
+   "que": "Hechos los dos arreglos que faltaban (aprendizaje.py sin 'or 0'; INFORME.md con las herramientas BATCH y ANALYTICS de Composio para la noche).",
+   "falta": "Que el informe de esta noche use la vía nueva."
   }
  ],
  "resultado": null

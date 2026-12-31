@@ -32,4 +32,6 @@ Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, nu
 
 26/12: dibujos animados `pie_arena` (pie que salta), `corte_arena` (el calor queda arriba) y `pozo_arena` (palita que cava); escenarios `playa` y `desierto` (tapan el suelo del tema con arena; pedir `escenario_marca: true`); dibujos `bombon`, `examen`, `ojotas`.
 
+31/12: `web/animados_b.js` (22 dibujos con piezas reutilizables `cara`, `tableta`, `mate`, `corazon`, `hojaDiario`): chocolate y granitos (S069) y lenguaje del mate (S070). Los nuevos van ahí.
+
 Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.

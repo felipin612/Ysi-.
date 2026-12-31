@@ -2279,11 +2279,11 @@
     "serie": 8
    },
    "puntaje_total": 70.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-28",
    "creada_por": "tendencias (t013)",
-   "nota": "t013: mito cotidiano con desenlace. Ningún dato verificado todavía.",
+   "nota": "S069. Verificada 31/12. t013: mito cotidiano con desenlace. Ningún dato verificado todavía.",
    "piezas": []
   },
   {
@@ -2435,11 +2435,77 @@
     "serie": 8
    },
    "puntaje_total": 73.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-30",
    "creada_por": "tendencias (t014)",
-   "nota": "Para no llegar a enero sin H (la última es S060, 29/12). Exige fuente abierta; si solo hay folclore, contarlo así.",
+   "nota": "S070. Verificada 31/12: la lista salió en una sección de humor de Paraná. Para no llegar a enero sin H (la última es S060, 29/12). Exige fuente abierta; si solo hay folclore, contarlo así.",
+   "piezas": []
+  },
+  {
+   "id": "I110",
+   "categoria": "A",
+   "titulo_provisional": "¿Por qué se contagia el bostezo (y ahora vas a bostezar)?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-31",
+   "creada_por": "tendencias (t014)",
+   "nota": "Cotidiana y fácil de comprobar mientras se mira. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I111",
+   "categoria": "B",
+   "titulo_provisional": "¿Por qué los billetes viejos no se rompen al lavarlos?",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-31",
+   "creada_por": "tendencias (t014)",
+   "nota": "Objeto a la vista; falta dinero en la serie reciente. Ningún dato verificado todavía.",
+   "piezas": []
+  },
+  {
+   "id": "I112",
+   "categoria": "H",
+   "titulo_provisional": "¿De dónde salió el dulce de leche? La leyenda y lo que se sabe",
+   "serie": "datos",
+   "puntajes": {
+    "viral": 8,
+    "interes": 8,
+    "original": 6,
+    "narrativa": 6,
+    "facilidad": 9,
+    "competencia": 5,
+    "serie": 8
+   },
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2026-12-31",
+   "creada_por": "tendencias (t014)",
+   "nota": "Mismo ángulo que S070: tradición contra documento. Ningún dato verificado todavía.",
    "piezas": []
   }
  ],

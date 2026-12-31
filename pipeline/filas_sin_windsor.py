@@ -4,16 +4,19 @@
   python pipeline/filas_sin_windsor.py --composio <respuesta de datos() guardada> --buffer <list_posts guardado> <carpeta de salida>
 
 --composio: respuesta guardada del workbench con las líneas CANAL, FILAS y ANALYTICS (pipeline/composio_youtube.py).
-Sin --composio (cupo agotado, lo normal a la noche) escribe solo tt.json e ig.json: para YouTube usar data/stats/filas/<fecha>_yt.json, que deja
+--batch: respuestas guardadas de COMPOSIO_MULTI_EXECUTE_TOOL con YOUTUBE_BATCH_GET_VIDEO_STATS (part id,snippet,statistics,contentDetails)
+y YOUTUBE_QUERY_ANALYTICS (dimensions video, mismas métricas que datos()). Siguen andando cuando --composio da quotaExceeded (visto 29 al 31/12).
+No traen título ni privacidad: el título sale del último _pub.json y de data/posts; un video con salida futura en data/posts va como private.
+Sin --composio ni --batch (cupo agotado, lo normal a la noche) escribe solo tt.json e ig.json: para YouTube usar data/stats/filas/<fecha>_yt.json, que deja
 el ciclo de Producción a la mañana, y decir la hora.
 --buffer: list_posts de Instagram y TikTok, status sent, includeMetrics true, first 100, guardado en archivo.
 Buffer no da "visto completo" (TikTok) ni "salto a los 3 s" (Instagram): quedan vacíos, no se estiman. Una publicación cuyas
 métricas son anteriores a su salida queda sin vistas (no en cero).
 """
-import argparse, json, pathlib, re
+import argparse, datetime, json, pathlib, re
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--composio"); ap.add_argument("--buffer", required=True); ap.add_argument("salida")
+ap.add_argument("--composio"); ap.add_argument("--batch", nargs="*", default=[]); ap.add_argument("--buffer"); ap.add_argument("salida")
 a = ap.parse_args()
 sal = pathlib.Path(a.salida); sal.mkdir(parents=True, exist_ok=True)
 
@@ -36,7 +39,33 @@ if a.composio:
             _, w, eng, pct, sub, sh = priv[v]
             yt.append({"video": v, "video_title": tit, "creator_content_type": "shorts" if seg(dur) <= 180 else "videoOnDemand",
                        "published_at": t, "views": w, "engaged_views": eng, "average_view_percentage": round(pct, 2), "subscribers_gained": sub, "shares": sh})
-b = json.loads(pathlib.Path(a.buffer).read_text())
+if a.batch:
+    ROOT = pathlib.Path(__file__).resolve().parents[1]
+    tit, sale = {}, {}
+    for f in sorted((ROOT / "data/stats/filas").glob("*_pub.json")):
+        tit.update({r["video"]: r["video_title"] for r in json.loads(f.read_text())["data"]})
+    for f in (ROOT / "data/posts").glob("*__youtube.json"):
+        d = json.loads(f.read_text()); v = d.get("video_id") or d["post_id"]
+        tit.setdefault(v, d.get("titulo")); sale[v] = d.get("programado")
+    its, priv = {}, {}
+    for f in a.batch:
+        for r in json.loads(pathlib.Path(f).read_text())["data"]["results"]:
+            d = r["response"].get("data") or {}
+            its.update({i["id"]: i for i in d.get("items") or []})
+            if [c["name"] for c in d.get("columnHeaders") or []][:2] == ["video", "views"]:
+                priv.update({x[0]: x for x in d.get("rows") or []})
+    ahora = datetime.datetime.now(datetime.timezone.utc)
+    for v, i in its.items():
+        s, dur = i["statistics"], int(float(i["contentDetails"]["duration"].rstrip("s")))
+        futuro = bool(sale.get(v)) and datetime.datetime.fromisoformat(sale[v]) > ahora
+        base = {"video": v, "video_title": tit.get(v), "published_at": i["snippet"]["publishTime"]}
+        pub.append({**base, "video_length": dur, "video_view_count": int(s.get("viewCount", 0)), "video_like_count": int(s.get("likeCount", 0)),
+                    "video_comment_count": int(s.get("commentCount", 0)), "privacidad": "private" if futuro else "public"})
+        if not futuro and v in priv:
+            _, w, eng, pct, sub, sh = priv[v]
+            yt.append({"video": v, "video_title": tit.get(v), "creator_content_type": "shorts" if dur <= 180 else "videoOnDemand", "published_at": i["snippet"]["publishTime"],
+                       "views": int(w), "engaged_views": int(eng), "average_view_percentage": round(float(pct), 2), "subscribers_gained": int(sub), "shares": int(sh)})
+b = json.loads(pathlib.Path(a.buffer).read_text()) if a.buffer else {"edges": []}
 b = b[0] if isinstance(b, list) else b
 tt, ig = [], []
 for e in b["edges"]:

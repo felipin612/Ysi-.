@@ -4,7 +4,7 @@
  "post_id": "6b281b8c544619e1602a634d",
  "programado": "2026-12-30T18:00:00-03:00",
  "url": "https://www.youtube.com/watch?v=-XifwdCSEcY",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-20T15:16:55-03:00",
  "sha256": "b027fe6d28c72f7b5e2c0dd95d6c293a455e040b17104c822e7d5ec1755868e7",
  "formato": "9:16",
@@ -58,6 +58,10 @@
   {
    "t": "2026-12-29T08:23:40-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-31T08:13:56-03:00",
+   "estado": "publicado"
   }
  ],
  "video_id": "-XifwdCSEcY",

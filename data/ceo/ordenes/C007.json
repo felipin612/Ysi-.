@@ -42,6 +42,11 @@
    "fecha": "2026-12-30",
    "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada: S053 y S039 salieron por Composio; S063, S065 y S048 figuran subidos con fecha en el calendario. S039 lleva 737 vistas a unas 3 horas; S053 quedó en 132 a unas 8 horas. S052 sigue en 32. Como S053 fue por Composio, la vía pierde fuerza como causa. Pista nueva: los tres lentos desde el 22/12 (S050, S052 y S053) son los únicos tres que empiezan con una pregunta; los 13 que empiezan afirmando van de 737 a 1.546.",
    "falta": "Publicados por Composio: 2 de 10. Mirar S053 a las 48 h (01/01 12:30). Los países de S052 siguen sin filas."
+  },
+  {
+   "fecha": "2026-12-31",
+   "que": "PRIMERA FRASE: guion_check.py FALLA si la primera oración de un Short es pregunta (no rige para Roblox ni largos); probado: S053 falla, S068, S069 y S070 pasan. Anotado en CLAUDE.md y skills. S069 y S070 (02/01) empiezan afirmando. SUBIDAS: S057 (02/01 12:30, J_xZTjHRxLE) y S033 (02/01 18:00, kCUokp45iH0) por Composio, procesadas, con hora y miniatura. S055 fue borrada por YouTube en sus 2 subidas: sale del plan. ARREGLOS DE C003: aprendizaje.py ya no convierte 'sin dato' en cero; filas_sin_windsor.py acepta --batch e INFORME.md lo explica. MEDICIÓN 31/12 07:56: S053 246 (pregunta suelta, Composio, 16 h), S039 1.031 (Composio, 11 h), S052 32, S050 32. Países de S052 y S053: sin filas.",
+   "falta": "Publicados por Composio: 2 de 10. Mirar S053 a las 48 h (01/01 12:30). S047 y S063 salen hoy."
   }
  ],
  "resultado": null
