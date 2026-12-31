@@ -52,9 +52,9 @@
   }
  },
  "dnsmos_final": {
-  "SIG": 3.472,
-  "BAK": 4.185,
-  "OVRL": 3.288,
+  "SIG": 3.467,
+  "BAK": 4.184,
+  "OVRL": 3.28,
   "tramos": 5
  },
  "soplido_entre_palabras_2_12kHz_db_relativo": {
@@ -76,29 +76,29 @@
    "80-300Hz": 39.05,
    "300-1000Hz": 41.56,
    "1000-3000Hz": 34.1,
-   "3000-6000Hz": 29.03,
-   "6000-10000Hz": 19.79,
-   "10000-16000Hz": 6.42
+   "3000-6000Hz": 29.02,
+   "6000-10000Hz": 19.77,
+   "10000-16000Hz": 6.39
   },
   "cambio_db": {
    "80-300Hz": -0.44,
    "300-1000Hz": -0.48,
    "1000-3000Hz": -0.56,
-   "3000-6000Hz": -0.56,
-   "6000-10000Hz": -0.57,
-   "10000-16000Hz": -1.84
+   "3000-6000Hz": -0.57,
+   "6000-10000Hz": -0.59,
+   "10000-16000Hz": -1.87
   }
  },
  "quitado": {
   "nivel_relativo_a_voz_db": -23.8,
-  "correlacion_con_espectro_de_voz": 0.967
+  "correlacion_con_espectro_de_voz": 0.965
  },
  "whisper": {
-  "palabras_antes": 118,
+  "palabras_antes": 117,
   "palabras_despues": 118,
-  "diferencia": 0.0,
-  "antes": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, comparecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata? Los fabricantes de chocolate. Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comie",
-  "despues": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, comparecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata? Los fabricantes de chocolate. Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comie"
+  "diferencia": 0.0213,
+  "antes": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, parecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata? Los fabricantes de chocolate. Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comieron",
+  "despues": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, comparecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata, los fabricantes de chocolate? Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comie"
  },
  "sonoridad": {
   "original_lufs": -15.0,

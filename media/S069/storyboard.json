@@ -263,14 +263,6 @@
    "audio": "media/S069/voz/s03.wav",
    "pausa": 0.22,
    "dur": 3.8,
-   "stickers": [
-    {
-     "n": "microscopio",
-     "en": "estudio",
-     "a": 58
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 58,
@@ -281,7 +273,15 @@
      "tipo": "golpe",
      "w": "inocente"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "microscopio",
+     "en": "estudio",
+     "a": 58
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -525,6 +525,13 @@
    "audio": "media/S069/voz/s06.wav",
    "pausa": 0.22,
    "dur": 2.93,
+   "acentos": [
+    {
+     "f": 38,
+     "tipo": "golpe",
+     "w": "fabricantes"
+    }
+   ],
    "stickers": [
     {
      "n": "billetes",
@@ -532,14 +539,7 @@
      "a": 23
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 38,
-     "tipo": "golpe",
-     "w": "fabricantes"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "numero",
@@ -700,6 +700,13 @@
    "audio": "media/S069/voz/s08.wav",
    "pausa": 0.22,
    "dur": 4.5,
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "golpe",
+     "w": "gomitas"
+    }
+   ],
    "stickers": [
     {
      "n": "bombon",
@@ -707,14 +714,7 @@
      "a": 18
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 67,
-     "tipo": "golpe",
-     "w": "gomitas"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -800,14 +800,6 @@
    "audio": "media/S069/voz/s09.wav",
    "pausa": 0.22,
    "dur": 3.98,
-   "stickers": [
-    {
-     "n": "camara",
-     "en": "fotos",
-     "a": 50
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 62,
@@ -818,7 +810,15 @@
      "tipo": "golpe",
      "w": "qué"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "camara",
+     "en": "fotos",
+     "a": 50
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -991,14 +991,6 @@
    "audio": "media/S069/voz/s11.wav",
    "pausa": 0.22,
    "dur": 4.26,
-   "stickers": [
-    {
-     "n": "adn",
-     "en": "genética",
-     "a": 86
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 50,
@@ -1009,7 +1001,15 @@
      "tipo": "golpe",
      "w": "genética"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "adn",
+     "en": "genética",
+     "a": 86
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "cierre",

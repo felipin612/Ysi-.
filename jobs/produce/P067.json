@@ -4,9 +4,37 @@
   "S069",
   "S070"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-31T08:30:51-03:00",
  "creado_por": "director",
- "nota": "Segunda versión de P066 solo por la portada: S069 (texto rojo sobre cinta coral, no se leía) y S070 (mate chico). Mismo guion, mismas voces y mismas escenas. 0 créditos."
+ "nota": "Segunda versión de P066 solo por la portada: S069 (texto rojo sobre cinta coral, no se leía) y S070 (mate chico). Mismo guion, mismas voces y mismas escenas. 0 créditos.",
+ "inicio": "2026-12-31T08:34:07-03:00",
+ "resultados": {
+  "S069": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S069.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S069_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_mini_movil.jpg",
+   "duracion": 45.09,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 418
+  },
+  "S070": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S070.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S070_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_mini_movil.jpg",
+   "duracion": 50.07,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 396
+  }
+ },
+ "fin": "2026-12-31T08:47:42-03:00"
 }

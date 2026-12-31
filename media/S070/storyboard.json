@@ -177,6 +177,13 @@
    "audio": "media/S070/voz/s02.wav",
    "pausa": 0.22,
    "dur": 3.72,
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "lenguaje"
+    }
+   ],
    "stickers": [
     {
      "n": "mate",
@@ -184,14 +191,7 @@
      "a": 73
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 56,
-     "tipo": "golpe",
-     "w": "lenguaje"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -402,6 +402,13 @@
    "audio": "media/S070/voz/s04.wav",
    "pausa": 0.22,
    "dur": 3.29,
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "quiero"
+    }
+   ],
    "stickers": [
     {
      "n": "pergamino",
@@ -409,14 +416,7 @@
      "a": 74
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 47,
-     "tipo": "golpe",
-     "w": "quiero"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "texto",
@@ -854,6 +854,13 @@
    "audio": "media/S070/voz/s09.wav",
    "pausa": 0.22,
    "dur": 3.2,
+   "acentos": [
+    {
+     "f": 42,
+     "tipo": "golpe",
+     "w": "remedios"
+    }
+   ],
    "stickers": [
     {
      "n": "pildora",
@@ -861,14 +868,7 @@
      "a": 39
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 42,
-     "tipo": "golpe",
-     "w": "remedios"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",
@@ -949,14 +949,6 @@
    "audio": "media/S070/voz/s10.wav",
    "pausa": 0.22,
    "dur": 3.53,
-   "stickers": [
-    {
-     "n": "libro",
-     "en": "libros",
-     "a": 34
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 46,
@@ -967,7 +959,15 @@
      "tipo": "golpe",
      "w": "serio"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "libro",
+     "en": "libros",
+     "a": 34
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "tipo": "personaje",

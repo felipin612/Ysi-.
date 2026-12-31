@@ -84,9 +84,7 @@
  ],
  "done": true,
  "motor": "chatterbox-multilingual",
- "motores": [
-  "elevenlabs-conector"
- ],
+ "motores": [],
  "voz": "clon-a-fiel",
  "results": [
   {
@@ -948,6 +946,6 @@
  "frases_dudosas": [
   "s02"
  ],
- "finished": "2026-12-31T11:23:03+0000",
- "seconds": 25
+ "finished": "2026-12-31T11:41:07+0000",
+ "seconds": 0
 }
