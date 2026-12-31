@@ -1,2 +1,6 @@
 {"t": "2026-12-31T08:28:50-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P066 listo: S069, S070", "solucion": ""}
 {"t": "2026-12-31T08:47:42-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P067 listo: S069, S070", "solucion": ""}
+{"t": "2026-12-31T08:51:05-03:00", "nivel": "error", "origen": "youtube", "mensaje": "S055 no pudo entrar en YouTube: borrada después de 2 subidas por Composio (causa desconocida, archivo válido)", "solucion": "S057 toma el 02/01 12:30; S055 sale del plan de YouTube"}
+{"t": "2026-12-31T08:51:05-03:00", "nivel": "aviso", "origen": "youtube", "mensaje": "L010: 2 intentos por Composio rechazados por cupo de subidas", "solucion": "Reintentar 01 y 02/01; respaldo Windsor el 03/01. Sale el 04/01 18:00"}
+{"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "S069 y S070 programados en IG y TikTok para el 02/01; S057 y S033 en YouTube para el 02/01", "solucion": "2 días de anticipación cubiertos en las 3 plataformas"}
+{"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "ElevenLabs diciembre: 25.365 de 124.532 créditos (720 hoy)", "solucion": ""}

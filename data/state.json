@@ -1,59 +1,59 @@
 {
- "actualizado": "2026-12-31T08:47:27-03:00",
+ "actualizado": "2026-12-31T08:51:08-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 31/12",
-   "progreso": 5,
-   "ultima_actividad": "2026-12-31T07:52:58-03:00",
+   "estado": "completado",
+   "tarea": "02/01 cubierto en las 3 plataformas (S069, S070, S057, S033); L010 listo, falta subirlo; ElevenLabs 25.365/124.532; motor 2D en fase 2",
+   "progreso": 100,
+   "ultima_actividad": "2026-12-31T08:51:08-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "completado",
-   "tarea": "t014 (30/12); próxima entre el 01 y el 04/01",
+   "estado": "en_espera",
+   "tarea": "t014 (30/12) sigue vigente; próxima entre el 01 y el 04/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:38-03:00",
+   "ultima_actividad": "2026-12-31T08:51:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S067 (auto al sol), S068 (tapa de la birome); I107-I109 al banco",
+   "tarea": "S069 (chocolate y granitos, A), S070 (lenguaje del mate, H); I110-I112 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:38-03:00",
+   "ultima_actividad": "2026-12-31T08:51:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S067 y S068: GUION OK; L010 con dibujos grandes",
+   "tarea": "S069 y S070: GUION OK, primera frase que afirma (C007)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:38-03:00",
+   "ultima_actividad": "2026-12-31T08:51:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S067 y S068 con fuentes abiertas y límites anotados",
+   "tarea": "S069 y S070 con fuentes abiertas y límites anotados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:39-03:00",
+   "ultima_actividad": "2026-12-31T08:51:06-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S067 flat/Remotion, S068 neon/motor 2D; miniatura nueva de L010 (eclipse con cara)",
+   "tarea": "S069 noche, S070 ocaso; portadas centro y titular",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:39-03:00",
+   "ultima_actividad": "2026-12-31T08:51:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "6 dibujos animados de la birome y 10 dibujos nuevos; stickers grandes en Remotion",
+   "tarea": "22 dibujos animados nuevos (motor2d/web/animados_b.js)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T08:10:39-03:00",
+   "ultima_actividad": "2026-12-31T08:51:07-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -83,17 +83,17 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S070 (primer cuadro del video)",
+   "tarea": "Portadas de S069 y S070 corregidas (P067); cinta legible en 'centro'",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:47:15-03:00",
+   "ultima_actividad": "2026-12-31T08:51:07-03:00",
    "errores": [],
    "pendientes": []
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S053 publicado (Composio); S039 18:00 programado; L009 error de Buffer ya resuelto por Composio",
+   "tarea": "Cubierto hasta el 02/01 (6 videos procesados con hora); falta subir L010",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T15:17:18-03:00",
+   "ultima_actividad": "2026-12-31T08:51:07-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -180,9 +180,9 @@
   },
   "publicacion": {
    "estado": "completado",
-   "tarea": "S067 y S068 programados en IG/TT para el 01/01; YouTube cubierto hasta el 01/01",
+   "tarea": "S069 y S070 programados en IG/TT para el 02/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T09:53:48-03:00",
+   "ultima_actividad": "2026-12-31T08:51:07-03:00",
    "errores": [],
    "pendientes": []
   }

@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-31T07:52
-233 entradas vigentes de 244 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-31T08:51
+237 entradas vigentes de 248 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -71,6 +71,7 @@
 - M0194 [regla] Una skill independiente por cada estilo de video (2026-12-25)
 - M0196 [regla] Usar las mejores herramientas de código en TODOS los estilos (2026-12-25)
 - M0216 [regla] Informes con 'Videos producidos' (MP4) (2026-12-26)
+- M0245 [regla] La primera frase de un Short afirma (2026-12-31)
 - M0120 [correccion] Récord de calor de Buenos Aires: 43,3 °C (1957) (2026-12-17)
 - M0241 [correccion] Un año no va en escena numero (2026-12-30)
 - M0031 [preferencia] Investigación de tendencias cada 2–5 días (2026-12-10)

@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0247 · error · productora · Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera qued
+   qué: Subir S055 a YouTube por Composio
+   falló: Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera quedó en uploadStatus failed
+   causa: Desconocida: el archivo coincide con el sha del PASS y se decodifica entero; S057 y S033, subidas igual, quedaron procesadas
+   solución: S057 tomó el horario del 02/01; S055 queda sin lugar en YouTube
+   la próxima: Después de cada subida esperar cerca de 1 minuto y confirmar processed antes de darla por hecha
+   fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
+
 M0244 · correccion · estadisticas · Fuente del snapshot con rótulo fijo Windsor
    snapshot.py escribe 'Windsor get_data' como fuente fija aunque los datos vengan de Composio/Buffer. Corregido a mano en data/stats/2026-12-30.json. Al armar snapshots sin Windsor, revisar el campo fuente.
    fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02

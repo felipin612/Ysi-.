@@ -120,5 +120,14 @@
   "motivo": "todos conocen a alguien que ceba frío o lavado",
   "a_quien": "el que ceba mates lavados"
  },
- "primera_frase": "afirma"
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "Sí, en la segunda versión: mate enorme y 'Te dice algo'; en la primera el mate quedaba chico.",
+  "voz": "12 tomas de Martin, la s02 partida en su propia pausa por el tope de 6 s. Whisper oyó 'sepan' por 'ceban'. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: un mate distinto por mensaje, diario, almanaque, libro, cadena y pava.",
+  "recursos": "Sí: 11 dibujos animados nuevos.",
+  "ritmo": "13 escenas en 50 s.",
+  "profesional": "26 cuadros mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: para el que ceba mates lavados."
+ }
 }

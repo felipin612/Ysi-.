@@ -42,6 +42,9 @@ M0196 · regla · productora · Usar las mejores herramientas de código en TODO
 M0216 · regla · productora · Informes con 'Videos producidos' (MP4)
    Cada informe suma la sección 'Videos producidos' con los MP4 finales; Felipe viaja desde 27/12
    fuente: correo 26/12 20:28 · registrada 2026-12-26T20:33
+M0245 · regla · productora · La primera frase de un Short afirma
+   Desde los Shorts del 02/01, la 1.ª oración afirma algo concreto y la pregunta va en la 2.ª; guion_check.py falla si no. No rige para Roblox ni largos. Prueba con criterio en C007.
+   fuente: orden C007 de Gerencia, 30/12 · registrada 2026-12-31T08:22
 
 ## preferencia
 M0031 · preferencia · productora · Investigación de tendencias cada 2–5 días
@@ -74,6 +77,9 @@ M0186 · conocimiento · productora · Largo de 10 min = unas 2.200 palabras
 M0229 · conocimiento · productora [HIPÓTESIS] · t013: 36-42 s y cierre corto
    Una cuenta en español (unos 100 videos, sin control): 5 de 10 explicaciones de 36-42 s pasaron 5.000 vistas en YouTube, 0 de 15 de más de 50 s; el cierre largo tras la última revelación pierde casi a todos. Mirarlo con datos propios.
    fuente: t013, Truco Studio 16/12/2026 · registrada 2026-12-28T08:16
+M0248 · conocimiento · productora · Origen del lenguaje del mate
+   La lista famosa salió en 'El Fogonazo', sección de humor del diario Entre Ríos (Paraná, c. 1930-31), y pasó a almanaques y a Saubidet (1943). Fuente: Amaro Villanueva. Tomó algunos elementos tradicionales.
+   fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
 
 ## decision
 M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
@@ -163,6 +169,13 @@ M0240 · error · productora · El mismo trabajo tomó también el largo y los r
    solución: Los MP4 ya estaban en el release (solo se crean con GATE PASS) y se revisaron ahí
    la próxima: Subir el pedido del largo cuando los Shorts ya estén listos y programados, o al menos después de que arranque el paso Producir pedidos
    fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+M0247 · error · productora · Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera qued
+   qué: Subir S055 a YouTube por Composio
+   falló: Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera quedó en uploadStatus failed
+   causa: Desconocida: el archivo coincide con el sha del PASS y se decodifica entero; S057 y S033, subidas igual, quedaron procesadas
+   solución: S057 tomó el horario del 02/01; S055 queda sin lugar en YouTube
+   la próxima: Después de cada subida esperar cerca de 1 minuto y confirmar processed antes de darla por hecha
+   fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -222,4 +235,7 @@ M0237 · metodo · productora · Stickers grandes en Remotion (grande: true)
 M0238 · metodo · productora · Dibujos nuevos 30/12
    motor2d animados: birome_tapa, tapa_mordida, aire_tapado, aire_pasa, birome_costado, birome_tinta. Remotion: auto_horno, tablero_sol, ventanilla, tapa_birome, eclipse_anillo, abeja, jirafa, coral, anteojos_eclipse, concorde.
    fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+M0246 · metodo · productora · Cupo de YouTube en Composio agotado: qué sigue andando
+   El cupo es compartido y responde de a ratos. Repetir solo el paso de programar (PUT status), nunca la subida. YOUTUBE_BATCH_GET_VIDEO_STATS y YOUTUBE_QUERY_ANALYTICS siguen respondiendo: filas_sin_windsor.py <carpeta> --batch. Confirmar siempre uploadStatus=processed.
+   fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
 

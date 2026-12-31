@@ -118,5 +118,14 @@
   "motivo": "casi todos escucharon una de las dos versiones",
   "a_quien": "el amigo que no larga el chocolate"
  },
- "primera_frase": "afirma"
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "Sí, en la segunda versión: bombón enorme y '¿Culpable?' en cinta amarilla; la primera no se leía.",
+  "voz": "12 tomas de Marcos; Whisper entendió todas las frases. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: aureola que se cae, dos barras, empapados, billetes, lupa, barras de 48 horas.",
+  "recursos": "Sí: 11 dibujos animados nuevos.",
+  "ritmo": "12 escenas en 45 s.",
+  "profesional": "24 cuadros mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: discute algo que casi todos escucharon."
+ }
 }

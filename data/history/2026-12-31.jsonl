@@ -39,3 +39,13 @@
 {"t": "2026-12-31T08:47:16-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S070 (primer cuadro del video)"]}
 {"t": "2026-12-31T08:47:16-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S070", "50"]}
 {"t": "2026-12-31T08:47:27-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S070: GATE PASS"]}
+{"t": "2026-12-31T08:51:06-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["en_espera", "t014 (30/12) sigue vigente; próxima entre el 01 y el 04/01", "100"]}
+{"t": "2026-12-31T08:51:06-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S069 (chocolate y granitos, A), S070 (lenguaje del mate, H); I110-I112 al banco", "100"]}
+{"t": "2026-12-31T08:51:06-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S069 y S070: GUION OK, primera frase que afirma (C007)", "100"]}
+{"t": "2026-12-31T08:51:07-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S069 y S070 con fuentes abiertas y límites anotados", "100"]}
+{"t": "2026-12-31T08:51:07-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S069 noche, S070 ocaso; portadas centro y titular", "100"]}
+{"t": "2026-12-31T08:51:07-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "22 dibujos animados nuevos (motor2d/web/animados_b.js)", "100"]}
+{"t": "2026-12-31T08:51:07-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portadas de S069 y S070 corregidas (P067); cinta legible en 'centro'", "100"]}
+{"t": "2026-12-31T08:51:07-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Cubierto hasta el 02/01 (6 videos procesados con hora); falta subir L010", "100"]}
+{"t": "2026-12-31T08:51:08-03:00", "trabajador": "publicacion", "accion": "set", "datos": ["completado", "S069 y S070 programados en IG/TT para el 02/01", "100"]}
+{"t": "2026-12-31T08:51:08-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "02/01 cubierto en las 3 plataformas (S069, S070, S057, S033); L010 listo, falta subirlo; ElevenLabs 25.365/124.532; motor 2D en fase 2", "100"]}
