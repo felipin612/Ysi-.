@@ -4,9 +4,37 @@
   "S069",
   "S070"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2026-12-31T08:12:38-03:00",
  "creado_por": "director",
- "nota": "S069 (chocolate y granitos, 02/01 12:30 IG y 13:00 TikTok, voz Marcos) y S070 (lenguaje del mate, 02/01 19:30 IG y 21:00 TikTok, voz Martin). MOTOR 2D, 24 tomas del conector, primera frase que afirma (C007)."
+ "nota": "S069 (chocolate y granitos, 02/01 12:30 IG y 13:00 TikTok, voz Marcos) y S070 (lenguaje del mate, 02/01 19:30 IG y 21:00 TikTok, voz Martin). MOTOR 2D, 24 tomas del conector, primera frase que afirma (C007).",
+ "inicio": "2026-12-31T08:16:02-03:00",
+ "resultados": {
+  "S069": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S069.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S069_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S069/S069_mini_movil.jpg",
+   "duracion": 45.09,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 395
+  },
+  "S070": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S070.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S070_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S070/S070_mini_movil.jpg",
+   "duracion": 50.07,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 373
+  }
+ },
+ "fin": "2026-12-31T08:28:50-03:00"
 }

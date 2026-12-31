@@ -1,0 +1,132 @@
+{
+ "pieza": "S069",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.369,
+  "BAK": 4.145,
+  "OVRL": 3.182,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.461,
+   "BAK": 4.17,
+   "OVRL": 3.268,
+   "tramos": 5,
+   "soplido_reduccion_db": 0.7
+  },
+  "limite_30dB": {
+   "SIG": 3.46,
+   "BAK": 4.171,
+   "OVRL": 3.268,
+   "tramos": 5,
+   "soplido_reduccion_db": 0.7
+  },
+  "doble_pasada": {
+   "SIG": 3.479,
+   "BAK": 4.181,
+   "OVRL": 3.29,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.2
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.452,
+   "BAK": 4.173,
+   "OVRL": 3.262,
+   "tramos": 5,
+   "soplido_reduccion_db": 4.7
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.467,
+   "BAK": 4.186,
+   "OVRL": 3.282,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.0
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.466,
+   "BAK": 4.186,
+   "OVRL": 3.281,
+   "tramos": 5,
+   "soplido_reduccion_db": 5.7
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.472,
+  "BAK": 4.185,
+  "OVRL": 3.288,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.1,
+  "despues": -9.1,
+  "reduccion_db": 5.0,
+  "cuadros": 73
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.49,
+   "300-1000Hz": 42.04,
+   "1000-3000Hz": 34.66,
+   "3000-6000Hz": 29.59,
+   "6000-10000Hz": 20.36,
+   "10000-16000Hz": 8.26
+  },
+  "despues": {
+   "80-300Hz": 39.05,
+   "300-1000Hz": 41.56,
+   "1000-3000Hz": 34.1,
+   "3000-6000Hz": 29.03,
+   "6000-10000Hz": 19.79,
+   "10000-16000Hz": 6.42
+  },
+  "cambio_db": {
+   "80-300Hz": -0.44,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.56,
+   "3000-6000Hz": -0.56,
+   "6000-10000Hz": -0.57,
+   "10000-16000Hz": -1.84
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.8,
+  "correlacion_con_espectro_de_voz": 0.967
+ },
+ "whisper": {
+  "palabras_antes": 118,
+  "palabras_despues": 118,
+  "diferencia": 0.0,
+  "antes": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, comparecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata? Los fabricantes de chocolate. Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comie",
+  "despues": "El chocolate no era tan inocente con tus granitos. ¿Cómo? ¿No era un mito? Eso nos dijeron durante décadas. En 1969, un estudio lo declaró inocente. Pero lo comparó con otra barra, comparecida a grasa y azúcar. Es como comparar a dos empapados para saber si llueve. ¿Y quién puso la plata? Los fabricantes de chocolate. Decadas después, cincuenta y cuatro estudiantes hicieron otra prueba. Unos comie"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -2.2,
+  "final_lufs": -15.0,
+  "final_tp": -2.1
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 45.184,
+  "duracion_despues": 45.184,
+  "cuadros_antes": 1355,
+  "cuadros_despues": 1355,
+  "aac_kbps_antes": 109,
+  "aac_kbps_despues": 169,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

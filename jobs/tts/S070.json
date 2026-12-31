@@ -82,5 +82,872 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S070/voz/s01.wav",
+   "dur": 3.39,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "si te sepan un mate frio te estan diciendo me das igual"
+   },
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "te",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "ceban",
+     "t0": 0.32,
+     "t1": 0.6
+    },
+    {
+     "w": "un",
+     "t0": 0.6,
+     "t1": 0.72
+    },
+    {
+     "w": "mate",
+     "t0": 0.72,
+     "t1": 0.9
+    },
+    {
+     "w": "frío,",
+     "t0": 0.9,
+     "t1": 1.34
+    },
+    {
+     "w": "te",
+     "t0": 1.34,
+     "t1": 1.64
+    },
+    {
+     "w": "están",
+     "t0": 1.64,
+     "t1": 1.86
+    },
+    {
+     "w": "diciendo:",
+     "t0": 1.86,
+     "t1": 2.1
+    },
+    {
+     "w": "me",
+     "t0": 2.48,
+     "t1": 2.58
+    },
+    {
+     "w": "das",
+     "t0": 2.58,
+     "t1": 2.7
+    },
+    {
+     "w": "igual.",
+     "t0": 2.7,
+     "t1": 2.94
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S070/voz/s02.wav",
+   "dur": 3.4,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "quien lo dice el famoso lenguaje del mate"
+   },
+   "palabras": [
+    {
+     "w": "¿Quién",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "lo",
+     "t0": 0.32,
+     "t1": 0.42
+    },
+    {
+     "w": "dice?",
+     "t0": 0.42,
+     "t1": 0.64
+    },
+    {
+     "w": "El",
+     "t0": 1.4,
+     "t1": 1.54
+    },
+    {
+     "w": "famoso",
+     "t0": 1.54,
+     "t1": 1.78
+    },
+    {
+     "w": "lenguaje",
+     "t0": 1.78,
+     "t1": 2.28
+    },
+    {
+     "w": "del",
+     "t0": 2.28,
+     "t1": 2.42
+    },
+    {
+     "w": "mate:",
+     "t0": 2.42,
+     "t1": 2.66
+    }
+   ]
+  },
+  {
+   "name": "s02b",
+   "file": "media/S070/voz/s02b.wav",
+   "dur": 2.26,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cada uno trae mensaje"
+   },
+   "palabras": [
+    {
+     "w": "cada",
+     "t0": 0,
+     "t1": 0.52
+    },
+    {
+     "w": "uno",
+     "t0": 0.52,
+     "t1": 0.82
+    },
+    {
+     "w": "trae",
+     "t0": 0.82,
+     "t1": 1.32
+    },
+    {
+     "w": "mensaje.",
+     "t0": 1.32,
+     "t1": 1.74
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S070/voz/s03.wav",
+   "dur": 3.36,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lavado anda a tomar mate a otra parte directo"
+   },
+   "palabras": [
+    {
+     "w": "¿Lavado?",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "Andá",
+     "t0": 1.02,
+     "t1": 1.3
+    },
+    {
+     "w": "a",
+     "t0": 1.3,
+     "t1": 1.34
+    },
+    {
+     "w": "tomar",
+     "t0": 1.34,
+     "t1": 1.5
+    },
+    {
+     "w": "mate",
+     "t0": 1.5,
+     "t1": 1.82
+    },
+    {
+     "w": "a",
+     "t0": 1.82,
+     "t1": 1.96
+    },
+    {
+     "w": "otra",
+     "t0": 1.96,
+     "t1": 2.1
+    },
+    {
+     "w": "parte.",
+     "t0": 2.1,
+     "t1": 2.38
+    },
+    {
+     "w": "¡Directo!",
+     "t0": 2.38,
+     "t1": 3.12
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S070/voz/s04.wav",
+   "dur": 2.97,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "espumoso te quiero con todas las de la ley"
+   },
+   "palabras": [
+    {
+     "w": "¿Espumoso?",
+     "t0": 0,
+     "t1": 0.62
+    },
+    {
+     "w": "Te",
+     "t0": 1.04,
+     "t1": 1.48
+    },
+    {
+     "w": "quiero",
+     "t0": 1.48,
+     "t1": 1.7
+    },
+    {
+     "w": "con",
+     "t0": 1.7,
+     "t1": 1.88
+    },
+    {
+     "w": "todas",
+     "t0": 1.88,
+     "t1": 2.04
+    },
+    {
+     "w": "las",
+     "t0": 2.04,
+     "t1": 2.22
+    },
+    {
+     "w": "de",
+     "t0": 2.22,
+     "t1": 2.34
+    },
+    {
+     "w": "la",
+     "t0": 2.34,
+     "t1": 2.46
+    },
+    {
+     "w": "ley.",
+     "t0": 2.46,
+     "t1": 2.62
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S070/voz/s05.wav",
+   "dur": 3.25,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "muy dulce que vayas a hablar con los suegros"
+   },
+   "palabras": [
+    {
+     "w": "¿Muy",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "dulce?",
+     "t0": 0.2,
+     "t1": 0.58
+    },
+    {
+     "w": "¡Que",
+     "t0": 1.06,
+     "t1": 1.52
+    },
+    {
+     "w": "vayas",
+     "t0": 1.52,
+     "t1": 1.84
+    },
+    {
+     "w": "a",
+     "t0": 1.84,
+     "t1": 1.94
+    },
+    {
+     "w": "hablar",
+     "t0": 1.94,
+     "t1": 2.12
+    },
+    {
+     "w": "con",
+     "t0": 2.12,
+     "t1": 2.32
+    },
+    {
+     "w": "los",
+     "t0": 2.32,
+     "t1": 2.44
+    },
+    {
+     "w": "suegros!",
+     "t0": 2.44,
+     "t1": 2.8
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S070/voz/s06.wav",
+   "dur": 3.11,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "una tradicion antiquisima aca viene lo bueno"
+   },
+   "palabras": [
+    {
+     "w": "¿Una",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "tradición",
+     "t0": 0.2,
+     "t1": 0.68
+    },
+    {
+     "w": "antiquísima?",
+     "t0": 0.68,
+     "t1": 1.36
+    },
+    {
+     "w": "Acá",
+     "t0": 1.82,
+     "t1": 2.06
+    },
+    {
+     "w": "viene",
+     "t0": 2.06,
+     "t1": 2.3
+    },
+    {
+     "w": "lo",
+     "t0": 2.3,
+     "t1": 2.46
+    },
+    {
+     "w": "bueno.",
+     "t0": 2.46,
+     "t1": 2.66
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S070/voz/s07.wav",
+   "dur": 4.48,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esa lista salio en un diario de parana alla por mil novecientos treinta"
+   },
+   "palabras": [
+    {
+     "w": "Esa",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "lista",
+     "t0": 0.2,
+     "t1": 0.46
+    },
+    {
+     "w": "salió",
+     "t0": 0.46,
+     "t1": 0.86
+    },
+    {
+     "w": "en",
+     "t0": 0.86,
+     "t1": 0.94
+    },
+    {
+     "w": "un",
+     "t0": 0.94,
+     "t1": 1.06
+    },
+    {
+     "w": "diario",
+     "t0": 1.06,
+     "t1": 1.32
+    },
+    {
+     "w": "de",
+     "t0": 1.32,
+     "t1": 1.48
+    },
+    {
+     "w": "Paraná,",
+     "t0": 1.48,
+     "t1": 1.94
+    },
+    {
+     "w": "allá",
+     "t0": 2.18,
+     "t1": 2.7
+    },
+    {
+     "w": "por",
+     "t0": 2.7,
+     "t1": 2.94
+    },
+    {
+     "w": "mil",
+     "t0": 2.94,
+     "t1": 3.133
+    },
+    {
+     "w": "novecientos",
+     "t0": 3.133,
+     "t1": 3.327
+    },
+    {
+     "w": "treinta.",
+     "t0": 3.327,
+     "t1": 3.52
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S070/voz/s08.wav",
+   "dur": 4.6,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "en que seccion en la de humor la inventaron en las apuradas"
+   },
+   "palabras": [
+    {
+     "w": "¿En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "qué",
+     "t0": 0.16,
+     "t1": 0.28
+    },
+    {
+     "w": "sección?",
+     "t0": 0.28,
+     "t1": 0.78
+    },
+    {
+     "w": "¡En",
+     "t0": 1.24,
+     "t1": 1.56
+    },
+    {
+     "w": "la",
+     "t0": 1.56,
+     "t1": 1.64
+    },
+    {
+     "w": "de",
+     "t0": 1.64,
+     "t1": 1.74
+    },
+    {
+     "w": "humor!",
+     "t0": 1.74,
+     "t1": 2.0
+    },
+    {
+     "w": "La",
+     "t0": 2.6,
+     "t1": 3.02
+    },
+    {
+     "w": "inventaron",
+     "t0": 3.02,
+     "t1": 3.48
+    },
+    {
+     "w": "a",
+     "t0": 3.48,
+     "t1": 3.62
+    },
+    {
+     "w": "las",
+     "t0": 3.62,
+     "t1": 3.7
+    },
+    {
+     "w": "apuradas.",
+     "t0": 3.7,
+     "t1": 4.14
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S070/voz/s09.wav",
+   "dur": 2.88,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "despues un almanaque de remedios la publico casi igual"
+   },
+   "palabras": [
+    {
+     "w": "Después,",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "un",
+     "t0": 0.64,
+     "t1": 0.82
+    },
+    {
+     "w": "almanaque",
+     "t0": 0.82,
+     "t1": 1.18
+    },
+    {
+     "w": "de",
+     "t0": 1.18,
+     "t1": 1.3
+    },
+    {
+     "w": "remedios",
+     "t0": 1.3,
+     "t1": 1.72
+    },
+    {
+     "w": "la",
+     "t0": 1.72,
+     "t1": 1.86
+    },
+    {
+     "w": "publicó",
+     "t0": 1.86,
+     "t1": 2.24
+    },
+    {
+     "w": "casi",
+     "t0": 2.24,
+     "t1": 2.34
+    },
+    {
+     "w": "igual.",
+     "t0": 2.34,
+     "t1": 2.64
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S070/voz/s10.wav",
+   "dur": 3.21,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "y el chiste termino en los libros de folklore en serio"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "el",
+     "t0": 0.16,
+     "t1": 0.26
+    },
+    {
+     "w": "chiste",
+     "t0": 0.26,
+     "t1": 0.5
+    },
+    {
+     "w": "terminó",
+     "t0": 0.5,
+     "t1": 0.92
+    },
+    {
+     "w": "en",
+     "t0": 0.92,
+     "t1": 1.02
+    },
+    {
+     "w": "los",
+     "t0": 1.02,
+     "t1": 1.12
+    },
+    {
+     "w": "libros",
+     "t0": 1.12,
+     "t1": 1.38
+    },
+    {
+     "w": "de",
+     "t0": 1.38,
+     "t1": 1.44
+    },
+    {
+     "w": "folclore…",
+     "t0": 1.44,
+     "t1": 2.42
+    },
+    {
+     "w": "¡en",
+     "t0": 2.42,
+     "t1": 2.7
+    },
+    {
+     "w": "serio!",
+     "t0": 2.7,
+     "t1": 2.94
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S070/voz/s11.wav",
+   "dur": 4.37,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es como una cadena de whatsapp pero con yerba algo de tradicion tenia"
+   },
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "como",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "una",
+     "t0": 0.32,
+     "t1": 0.48
+    },
+    {
+     "w": "cadena",
+     "t0": 0.48,
+     "t1": 0.84
+    },
+    {
+     "w": "de",
+     "t0": 0.84,
+     "t1": 0.94
+    },
+    {
+     "w": "WhatsApp,",
+     "t0": 0.94,
+     "t1": 1.26
+    },
+    {
+     "w": "pero",
+     "t0": 1.8,
+     "t1": 1.86
+    },
+    {
+     "w": "con",
+     "t0": 1.86,
+     "t1": 2.04
+    },
+    {
+     "w": "yerba.",
+     "t0": 2.04,
+     "t1": 2.42
+    },
+    {
+     "w": "Algo",
+     "t0": 2.9,
+     "t1": 3.14
+    },
+    {
+     "w": "de",
+     "t0": 3.14,
+     "t1": 3.24
+    },
+    {
+     "w": "tradición",
+     "t0": 3.24,
+     "t1": 3.68
+    },
+    {
+     "w": "tenía.",
+     "t0": 3.68,
+     "t1": 3.92
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S070/voz/s12.wav",
+   "dur": 4.64,
+   "voz": "narrador_ar",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que si te toca un mate frio capaz es la pava vos como lo tomas"
+   },
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "que,",
+     "t0": 0.24,
+     "t1": 0.44
+    },
+    {
+     "w": "si",
+     "t0": 0.64,
+     "t1": 0.84
+    },
+    {
+     "w": "te",
+     "t0": 0.84,
+     "t1": 0.96
+    },
+    {
+     "w": "toca",
+     "t0": 0.96,
+     "t1": 1.16
+    },
+    {
+     "w": "un",
+     "t0": 1.16,
+     "t1": 1.3
+    },
+    {
+     "w": "mate",
+     "t0": 1.3,
+     "t1": 1.5
+    },
+    {
+     "w": "frío,",
+     "t0": 1.5,
+     "t1": 1.86
+    },
+    {
+     "w": "capaz",
+     "t0": 2.04,
+     "t1": 2.18
+    },
+    {
+     "w": "es",
+     "t0": 2.18,
+     "t1": 2.38
+    },
+    {
+     "w": "la",
+     "t0": 2.38,
+     "t1": 2.5
+    },
+    {
+     "w": "pava.",
+     "t0": 2.5,
+     "t1": 2.74
+    },
+    {
+     "w": "¿Vos",
+     "t0": 3.2,
+     "t1": 3.6
+    },
+    {
+     "w": "cómo",
+     "t0": 3.6,
+     "t1": 3.76
+    },
+    {
+     "w": "lo",
+     "t0": 3.76,
+     "t1": 3.9
+    },
+    {
+     "w": "tomás?",
+     "t0": 3.9,
+     "t1": 4.24
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s02"
+ ],
+ "finished": "2026-12-31T11:23:03+0000",
+ "seconds": 25
 }
