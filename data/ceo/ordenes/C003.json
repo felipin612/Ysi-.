@@ -83,6 +83,11 @@
    "fecha": "2026-12-31",
    "que": "Hechos los dos arreglos que faltaban (aprendizaje.py sin 'or 0'; INFORME.md con las herramientas BATCH y ANALYTICS de Composio para la noche).",
    "falta": "Que el informe de esta noche use la vía nueva."
+  },
+  {
+   "fecha": "2026-12-31",
+   "que": "Control del Gerente General 20:41: día 4 de 5 cumplido: data/aprendizaje/2026-12-31.md cruza 59 Shorts. El informe no usó la consulta nocturna, que a las 20:47 respondió. Filas guardadas en data/ceo/datos/2026-12-31_filas_pub.json.",
+   "falta": "1 día más (01/01) para cerrarla."
   }
  ],
  "resultado": null

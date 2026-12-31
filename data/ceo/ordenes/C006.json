@@ -74,6 +74,11 @@
    "fecha": "2026-12-30",
    "que": "Control del Gerente General 20:41: el correo de las 20:00 salió sin MP4 (15 KB). El script de adjuntos quedó corregido y probado con S067 y S068: dos copias de 720p, 5,2 MB en total. El envío no se probó, porque el control no manda correos. Que el tamaño fuera la causa es una hipótesis. Felipe no escribió en los últimos 3 días: S062 sigue en borrador.",
    "falta": "Actualizar INFORME.md y comprobar el adjunto en el informe del 31/12. Voces de Roblox, a la espera de Felipe."
+  },
+  {
+   "fecha": "2026-12-31",
+   "que": "Control del Gerente General 20:41: el informe salió a las 20:00 con S069_liviano.mp4 adjunto (comprobado en el mensaje enviado, 4,2 MB). S070 fue solo con enlace. INFORME.md todavía conserva el tope viejo: pasó a C007 para que se haga primero. Felipe no escribe desde el 27/12.",
+   "falta": "Mandar todas las piezas del día en copia liviana. Voces de Roblox, a la espera de Felipe."
   }
  ],
  "medidas_huss": {

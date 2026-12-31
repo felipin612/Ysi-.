@@ -108,3 +108,9 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 - **Dato propio (YouTube Analytics, diciembre):** la búsqueda trajo 1.524 vistas, cerca del 4 %. Entre los términos: "vitel tone", "truco", "quien creo el aguinaldo en argentina", "ushuaia" y "el niño". Argentina es el primer país, con 8.351 vistas y 53,7 % visto; México tiene 5.568 y 43,7 %.
 - **Hipótesis:** un tema argentino con fecha o costumbre suma vistas por búsqueda después de los primeros días. Los números por término son muy chicos (16 vistas el mayor).
 - **Uso:** al elegir las piezas H, escribir el título con las palabras que se buscan. No alcanza para una orden.
+
+## 14. Horario de los Reels (31/12) · en espera de C007
+- **Dato propio (Buffer, 50 reels):** pasaron de 600 vistas 5 de los 26 publicados desde las 16:00 y 1 de los 24 anteriores a esa hora. Las medianas casi no cambian: 138,5 contra 129. En TikTok no se ve esa diferencia (2 de 26 contra 4 de 24).
+- **Cuidado:** son pocos casos, el corte de 600 se eligió mirando los datos y dos de los cinco salieron juntos el 19/12.
+- **Qué hacer:** no mover Instagram ahora, para no mezclarlo con el cruce de horarios de YouTube. Volver a mirarlo el 09/01.
+- **Referencia externa:** [Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/) ubica los mejores horarios de Shorts entre las 18 y las 23, pero mide interacción en YouTube, no vistas ni Reels.

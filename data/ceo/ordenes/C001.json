@@ -12,7 +12,8 @@
   "Fase 2 en dos pasos: primero 1 de los 2 Shorts diarios con motor2d y el otro con Remotion hasta juntar 5 piezas de cada uno; después, si se cumple el criterio, todos los Shorts nuevos.",
   "Marcar el motor de cada pieza en su meta para poder compararlas. Remotion queda de respaldo automático.",
   "Agregado 29/12: para comparar motores no cuentan los Shorts frenados (menos de 100 vistas a las 48 h), porque casi nadie los vio; se informan aparte. Hoy son S050 (Remotion) y, si no se recupera, S052 (motor2d). El nuevo orden de salida en YouTube está en C007.",
-  "Agregado 30/12: S050, S052 y S053 empiezan con pregunta (ver C007). Al comparar motores, informar también el resultado sin esas tres piezas, para no culpar al motor por la primera frase."
+  "Agregado 30/12: S050, S052 y S053 empiezan con pregunta (ver C007). Al comparar motores, informar también el resultado sin esas tres piezas, para no culpar al motor por la primera frase.",
+  "Agregado 31/12: en YouTube, comparar motores separando también por hora de salida (12:30 y 18:00). C007 cruza horarios del 02 al 07/01 y puede mezclarse con el efecto del motor."
  ],
  "evidencia": "Prueba fase 0 revisada el 22/12 (release motor2d-prueba: MP4 de 13,1 s y 6 fotogramas): personaje e identidad propios, escenas llenas y cambios visuales claros. Todavía no hay datos de audiencia: que mejore la retención es una hipótesis.",
  "metrica": "% visto medio de Shorts en YouTube, motor2d contra Remotion, con al menos 5 piezas por grupo",
@@ -128,6 +129,11 @@
    "fecha": "2026-12-31",
    "que": "P066: S069 y S070 con motor 2D y 22 dibujos animados nuevos (motor2d/web/animados_b.js).",
    "falta": "El próximo con Remotion: 03/01 12:30."
+  },
+  {
+   "fecha": "2026-12-31",
+   "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S069 y S070 con motor2d, programadas para el 02/01). Producidas: 13 con motor2d y 6 con Remotion. En YouTube: motor2d S051 1.247, S052 32, S063 168 a las 8 horas; Remotion S050 32, S053 273.",
+   "falta": "Los lentos aparecen con los dos motores: por ahora no apunta al motor. Medir desde el 09/01, junto con C007."
   }
  ],
  "resultado": null
