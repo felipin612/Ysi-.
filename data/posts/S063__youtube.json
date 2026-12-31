@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "Cv-np-6NpX8",
  "programado": "2026-12-31T12:30:00-03:00",
- "url": "https://www.youtube.com/watch?v=Cv-np-6NpX8",
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/Cv-np-6NpX8",
+ "estado": "publicado",
  "registrado": "2026-12-30T08:10:27-03:00",
  "sha256": "b046635276f325fad34f18669d3e09ebcbac35b6162012139676bb96a3859fad",
  "formato": "9:16",
@@ -31,6 +31,14 @@
   {
    "t": "2026-12-30T08:10:27-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2026-12-31T15:16:33-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2026-12-31T15:16:33-03:00",
+   "url": "https://www.youtube.com/shorts/Cv-np-6NpX8"
   }
  ],
  "via": "composio",

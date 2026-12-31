@@ -49,3 +49,7 @@
 {"t": "2026-12-31T08:51:07-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "Cubierto hasta el 02/01 (6 videos procesados con hora); falta subir L010", "100"]}
 {"t": "2026-12-31T08:51:08-03:00", "trabajador": "publicacion", "accion": "set", "datos": ["completado", "S069 y S070 programados en IG/TT para el 02/01", "100"]}
 {"t": "2026-12-31T08:51:08-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "02/01 cubierto en las 3 plataformas (S069, S070, S057, S033); L010 listo, falta subirlo; ElevenLabs 25.365/124.532; motor 2D en fase 2", "100"]}
+{"t": "2026-12-31T15:16:48-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 31/12 tarde: Producción, Voces y Miniaturas en verde; pedidos P061–P067 listos y programados", "100"]}
+{"t": "2026-12-31T15:16:48-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "31/12: S063 publicado (Cv-np-6NpX8). Sigue S047 18:00 (Composio). Comentario con enlace a largo en Shorts viejos: sin herramienta, pendiente manual opcional. L010 se sube 01–03/01", "100"]}
+{"t": "2026-12-31T15:16:48-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "31/12: S065 publicado (DhnjqQtzjCo); S066 19:30 programado", "100"]}
+{"t": "2026-12-31T15:16:48-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "31/12: S065 publicado; S066 21:00 programado", "100"]}

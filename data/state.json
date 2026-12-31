@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:51:08-03:00",
+ "actualizado": "2026-12-31T15:16:48-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,26 +90,26 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "completado",
-   "tarea": "Cubierto hasta el 02/01 (6 videos procesados con hora); falta subir L010",
+   "estado": "en_espera",
+   "tarea": "31/12: S063 publicado (Cv-np-6NpX8). Sigue S047 18:00 (Composio). Comentario con enlace a largo en Shorts viejos: sin herramienta, pendiente manual opcional. L010 se sube 01–03/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:07-03:00",
+   "ultima_actividad": "2026-12-31T15:16:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S061 y S063 publicados; S064–S068 programados",
+   "tarea": "31/12: S065 publicado; S066 21:00 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T15:17:18-03:00",
+   "ultima_actividad": "2026-12-31T15:16:48-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S061 y S063 publicados; S064–S068 programados",
+   "tarea": "31/12: S065 publicado (DhnjqQtzjCo); S066 19:30 programado",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T15:17:18-03:00",
+   "ultima_actividad": "2026-12-31T15:16:48-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 30/12: Actions sin fallas, pedidos listos ya programados",
+   "tarea": "Vigilancia 31/12 tarde: Producción, Voces y Miniaturas en verde; pedidos P061–P067 listos y programados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T15:17:17-03:00",
+   "ultima_actividad": "2026-12-31T15:16:46-03:00",
    "errores": [],
    "pendientes": []
   },

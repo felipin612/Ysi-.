@@ -4,3 +4,4 @@
 {"t": "2026-12-31T08:51:05-03:00", "nivel": "aviso", "origen": "youtube", "mensaje": "L010: 2 intentos por Composio rechazados por cupo de subidas", "solucion": "Reintentar 01 y 02/01; respaldo Windsor el 03/01. Sale el 04/01 18:00"}
 {"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "S069 y S070 programados en IG y TikTok para el 02/01; S057 y S033 en YouTube para el 02/01", "solucion": "2 días de anticipación cubiertos en las 3 plataformas"}
 {"t": "2026-12-31T08:51:06-03:00", "nivel": "info", "origen": "produccion", "mensaje": "ElevenLabs diciembre: 25.365 de 124.532 créditos (720 hoy)", "solucion": ""}
+{"t": "2026-12-31T15:16:49-03:00", "nivel": "info", "origen": "vigilancia", "mensaje": "31/12 tarde: S063 (YT), S065 (IG y TikTok) publicados y registrados; canales conectados; sin posts fallidos nuevos ni workflows fallidos", "solucion": "Nada que corregir"}
