@@ -9,8 +9,14 @@
    "generation_id": "CMu16rsvA15Ow105VaXv"
   },
   "s02": {
-   "text": "¿Quién lo dice? El famoso lenguaje del mate: cada uno trae mensaje.",
-   "generation_id": "zsHq22GIPzBTvsZ3pjhX"
+   "text": "¿Quién lo dice? El famoso lenguaje del mate:",
+   "generation_id": "zsHq22GIPzBTvsZ3pjhX",
+   "recorte": "0-3,40 s de la toma"
+  },
+  "s02b": {
+   "text": "cada uno trae mensaje.",
+   "generation_id": "zsHq22GIPzBTvsZ3pjhX",
+   "recorte": "3,45 s al final de la toma"
   },
   "s03": {
    "text": "¿Lavado? Andá a tomar mate a otra parte. ¡Directo!",

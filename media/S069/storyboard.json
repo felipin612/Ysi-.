@@ -29,7 +29,8 @@
    },
    "escenario": "interior",
    "fuente": "Delost y otros, JAAD, 2016",
-   "narracion": "El *chocolate* no era tan inocente con tus granitos."
+   "narracion": "El *chocolate* no era tan inocente con tus granitos.",
+   "id": "s01"
   },
   {
    "tipo": "personaje",
@@ -41,7 +42,8 @@
     "tam": 0.9
    },
    "escenario": "interior",
-   "narracion": "¿Cómo? ¿No era un *mito*? Eso nos dijeron durante décadas."
+   "narracion": "¿Cómo? ¿No era un *mito*? Eso nos dijeron durante décadas.",
+   "id": "s02"
   },
   {
    "tipo": "texto",
@@ -59,7 +61,8 @@
    },
    "escenario": "antiguo",
    "fuente": "Fulton y otros, JAMA, 1969 · vía JAAD, 2016",
-   "narracion": "En mil novecientos sesenta y nueve, un estudio lo declaró *inocente*."
+   "narracion": "En mil novecientos sesenta y nueve, un estudio lo declaró *inocente*.",
+   "id": "s03"
   },
   {
    "tipo": "texto",
@@ -76,7 +79,8 @@
    },
    "escenario": "interior",
    "fuente": "Delost y otros, JAAD, 2016",
-   "narracion": "Pero lo comparó con otra barra, ¡con parecida *grasa* y azúcar!"
+   "narracion": "Pero lo comparó con otra barra, ¡con parecida *grasa* y azúcar!",
+   "id": "s04"
   },
   {
    "tipo": "personaje",
@@ -88,7 +92,8 @@
     "tam": 0.95
    },
    "escenario": "interior",
-   "narracion": "Es como comparar a dos *empapados* para saber si llueve."
+   "narracion": "Es como comparar a dos *empapados* para saber si llueve.",
+   "id": "s05"
   },
   {
    "tipo": "pregunta",
@@ -103,7 +108,8 @@
    },
    "escenario": "antiguo",
    "fuente": "Fulton, 1969 · según JAAD, 2016, y Chequeado",
-   "narracion": "¿Y quién puso la plata? ¡Los *fabricantes* de chocolate!"
+   "narracion": "¿Y quién puso la plata? ¡Los *fabricantes* de chocolate!",
+   "id": "s06"
   },
   {
    "tipo": "numero",
@@ -116,7 +122,8 @@
    "stickers": [],
    "escenario": "laboratorio",
    "fuente": "Delost y otros, JAAD, 2016",
-   "narracion": "Décadas después, *cincuenta y cuatro* estudiantes hicieron otra prueba."
+   "narracion": "Décadas después, *cincuenta y cuatro* estudiantes hicieron otra prueba.",
+   "id": "s07"
   },
   {
    "tipo": "texto",
@@ -133,7 +140,8 @@
    },
    "escenario": "laboratorio",
    "fuente": "Delost y otros, JAAD, 2016",
-   "narracion": "Unos comieron chocolate con leche. Otros, *gomitas*. Y después cambiaron."
+   "narracion": "Unos comieron chocolate con leche. Otros, *gomitas*. Y después cambiaron.",
+   "id": "s08"
   },
   {
    "tipo": "texto",
@@ -151,7 +159,8 @@
    },
    "escenario": "laboratorio",
    "fuente": "Delost y otros, JAAD, 2016",
-   "narracion": "Un dermatólogo contó granitos en fotos, sin saber quién comió *qué*."
+   "narracion": "Un dermatólogo contó granitos en fotos, sin saber quién comió *qué*.",
+   "id": "s09"
   },
   {
    "tipo": "texto",
@@ -169,7 +178,8 @@
    },
    "escenario": "laboratorio",
    "fuente": "+4,8 contra −0,7 · AFP, 2017",
-   "narracion": "¿Con gomitas? Casi nada. ¿Con chocolate? Casi *cinco* más, ¡en dos días!"
+   "narracion": "¿Con gomitas? Casi nada. ¿Con chocolate? Casi *cinco* más, ¡en dos días!",
+   "id": "s10"
   },
   {
    "tipo": "personaje",
@@ -182,7 +192,8 @@
    },
    "escenario": "interior",
    "fuente": "El Tiempo, 2026 · AEDV vía Maldita.es",
-   "narracion": "¿Culpable, entonces? Tampoco. Son pocos, y la *genética* pesa más."
+   "narracion": "¿Culpable, entonces? Tampoco. Son pocos, y la *genética* pesa más.",
+   "id": "s11"
   },
   {
    "tipo": "cierre",
@@ -195,7 +206,8 @@
     "tam": 0.9
    },
    "escenario": "interior",
-   "narracion": "Inocente no: el chocolate está bajo *sospecha*. ¿Vos lo dejarías?"
+   "narracion": "Inocente no: el chocolate está bajo *sospecha*. ¿Vos lo dejarías?",
+   "id": "s12"
   }
  ]
 }

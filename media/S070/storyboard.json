@@ -30,7 +30,8 @@
    },
    "escenario": "campo",
    "fuente": "Villanueva, El lenguaje del mate",
-   "narracion": "Si te ceban un mate *frío*, te están diciendo: me das igual."
+   "narracion": "Si te ceban un mate *frío*, te están diciendo: me das igual.",
+   "id": "s01"
   },
   {
    "tipo": "personaje",
@@ -42,7 +43,25 @@
     "tam": 0.95
    },
    "escenario": "interior",
-   "narracion": "¿Quién lo dice? El famoso *lenguaje* del mate: cada uno trae mensaje."
+   "narracion": "¿Quién lo dice? El famoso *lenguaje* del mate:",
+   "id": "s02"
+  },
+  {
+   "tipo": "texto",
+   "lineas": [
+    "Cada mate,",
+    "un *mensaje*"
+   ],
+   "pose": "sorpresa",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "mate_habla",
+    "en": 0.08,
+    "tam": 1.15
+   },
+   "escenario": "interior",
+   "narracion": "cada uno trae *mensaje*.",
+   "id": "s02b"
   },
   {
    "tipo": "texto",
@@ -59,7 +78,8 @@
    },
    "escenario": "interior",
    "fuente": "Villanueva, El lenguaje del mate",
-   "narracion": "¿Lavado? Andá a tomar mate a *otra* parte. ¡Directo!"
+   "narracion": "¿Lavado? Andá a tomar mate a *otra* parte. ¡Directo!",
+   "id": "s03"
   },
   {
    "tipo": "texto",
@@ -76,7 +96,8 @@
    },
    "escenario": "interior",
    "fuente": "Villanueva, El lenguaje del mate",
-   "narracion": "¿Espumoso? Te *quiero* con todas las de la ley."
+   "narracion": "¿Espumoso? Te *quiero* con todas las de la ley.",
+   "id": "s04"
   },
   {
    "tipo": "texto",
@@ -93,7 +114,8 @@
    },
    "escenario": "interior",
    "fuente": "Villanueva, El lenguaje del mate",
-   "narracion": "¿Muy dulce? ¡Que vayas a hablar con los *suegros*!"
+   "narracion": "¿Muy dulce? ¡Que vayas a hablar con los *suegros*!",
+   "id": "s05"
   },
   {
    "tipo": "pregunta",
@@ -104,7 +126,8 @@
    ],
    "stickers": [],
    "escenario": "interior",
-   "narracion": "¿Una tradición antiquísima? Acá viene lo *bueno*."
+   "narracion": "¿Una tradición antiquísima? Acá viene lo *bueno*.",
+   "id": "s06"
   },
   {
    "tipo": "texto",
@@ -122,7 +145,8 @@
    },
    "escenario": "antiguo",
    "fuente": "Diario Entre Ríos, c. 1930-31 · según Villanueva",
-   "narracion": "Esa lista salió en un diario de *Paraná*, allá por mil novecientos treinta."
+   "narracion": "Esa lista salió en un diario de *Paraná*, allá por mil novecientos treinta.",
+   "id": "s07"
   },
   {
    "tipo": "texto",
@@ -140,7 +164,8 @@
    },
    "escenario": "antiguo",
    "fuente": "'El Fogonazo' · según Villanueva",
-   "narracion": "¿En qué sección? ¡En la de *humor*! La inventaron a las apuradas."
+   "narracion": "¿En qué sección? ¡En la de *humor*! La inventaron a las apuradas.",
+   "id": "s08"
   },
   {
    "tipo": "texto",
@@ -158,7 +183,8 @@
    },
    "escenario": "antiguo",
    "fuente": "Almanaque Scott, 1938 · según Villanueva",
-   "narracion": "Después, un almanaque de *remedios* la publicó casi igual."
+   "narracion": "Después, un almanaque de *remedios* la publicó casi igual.",
+   "id": "s09"
   },
   {
    "tipo": "personaje",
@@ -171,7 +197,8 @@
    },
    "escenario": "antiguo",
    "fuente": "Saubidet, 1943 · según Villanueva",
-   "narracion": "Y el chiste terminó en los libros de folclore… ¡en *serio*!"
+   "narracion": "Y el chiste terminó en los libros de folclore… ¡en *serio*!",
+   "id": "s10"
   },
   {
    "tipo": "personaje",
@@ -184,7 +211,8 @@
    },
    "escenario": "campo",
    "fuente": "Villanueva, El lenguaje del mate",
-   "narracion": "Es como una cadena de *WhatsApp*, pero con yerba. Algo de tradición tenía."
+   "narracion": "Es como una cadena de *WhatsApp*, pero con yerba. Algo de tradición tenía.",
+   "id": "s11"
   },
   {
    "tipo": "cierre",
@@ -197,7 +225,8 @@
     "tam": 0.95
    },
    "escenario": "campo",
-   "narracion": "Así que, si te toca un mate frío, capaz es la *pava*. ¿Vos cómo lo tomás?"
+   "narracion": "Así que, si te toca un mate frío, capaz es la *pava*. ¿Vos cómo lo tomás?",
+   "id": "s12"
   }
  ]
 }

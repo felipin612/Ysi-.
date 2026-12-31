@@ -11,7 +11,13 @@
   },
   {
    "name": "s02",
-   "text": "¿Quién lo dice? El famoso lenguaje del mate: cada uno trae mensaje.",
+   "text": "¿Quién lo dice? El famoso lenguaje del mate:",
+   "voz": "narrador_ar",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02b",
+   "text": "cada uno trae mensaje.",
    "voz": "narrador_ar",
    "exaggeration": 0.7
   },
