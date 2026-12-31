@@ -2,6 +2,10 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0249 · correccion · estadisticas · Adjunto del informe: tope 10 MB desde la sesión
+   La ruta de .adjuntos/ no se acepta por referencia y el tope desde la sesión es 10 MB. Mandar la copia liviana (S069_liviano, 3 MB) copiada a la carpeta de trabajo de la sesión y dar el enlace del original. No pasar el mismo ID dos veces a adjunto_informe.py.
+   fuente: informe 31/12 20:00 · registrada 2026-12-31T20:01
+
 M0247 · error · productora · Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera qued
    qué: Subir S055 a YouTube por Composio
    falló: Las 2 subidas fueron aceptadas y después YouTube borró el video; la primera quedó en uploadStatus failed

@@ -29,6 +29,9 @@ M0235 · correccion · estadisticas · Stats sin Windsor
 M0244 · correccion · estadisticas · Fuente del snapshot con rótulo fijo Windsor
    snapshot.py escribe 'Windsor get_data' como fuente fija aunque los datos vengan de Composio/Buffer. Corregido a mano en data/stats/2026-12-30.json. Al armar snapshots sin Windsor, revisar el campo fuente.
    fuente: ciclo informe 30/12 20:00 ART · registrada 2026-12-30T20:02
+M0249 · correccion · estadisticas · Adjunto del informe: tope 10 MB desde la sesión
+   La ruta de .adjuntos/ no se acepta por referencia y el tope desde la sesión es 10 MB. Mandar la copia liviana (S069_liviano, 3 MB) copiada a la carpeta de trabajo de la sesión y dar el enlace del original. No pasar el mismo ID dos veces a adjunto_informe.py.
+   fuente: informe 31/12 20:00 · registrada 2026-12-31T20:01
 
 ## conocimiento
 M0048 · conocimiento · estadisticas · Windsor TikTok: daily_total_followers_count es total del día
