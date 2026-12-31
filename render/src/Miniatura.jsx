@@ -187,7 +187,7 @@ export const Miniatura = ({s, t}) => {
     const fs = tamTexto(s.texto, (V ? W * 0.78 : W * caja[0]), V ? 170 : caja[1]); // 26/12: en vertical la cinta cortaba el texto (S057)
     cuerpo = <>
       {capa({left: (W - sz) / 2, top: V ? H * 0.22 : H * 0.03}, <Prota nombre={prota} size={sz} rot={0} ink={ink} />)}
-      {capa({left: -W * 0.05, right: -W * 0.05, top: V ? H * 0.66 : H * 0.68, transform: `rotate(${izq ? 3 : -3}deg)`, background: p.acento,
+      {capa({left: -W * 0.05, right: -W * 0.05, top: V ? H * 0.66 : H * 0.68, transform: `rotate(${izq ? 3 : -3}deg)`, background: ['misterio', 'sol'].includes(pal) ? '#FFD23F' : p.acento, /* 31/12: el acento rojo no se leía sobre cinta coral (S069) */
         borderTop: `12px solid ${ink}`, borderBottom: `12px solid ${ink}`, padding: `${fs * 0.12}px 0`, textAlign: 'center'},
         <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fs, lineHeight: 0.95, color: ink, textTransform: 'uppercase', letterSpacing: -1, maxWidth: W * 0.84, margin: '0 auto'}}>
           <Rich text={s.texto} accent="#D7263D" /></div>)}

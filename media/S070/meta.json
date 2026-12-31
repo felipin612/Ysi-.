@@ -21,14 +21,13 @@
  "miniatura": {
   "idea": "Un mate que te está mandando un mensaje",
   "texto": "Te dice *algo*",
-  "composicion": "reaccion",
+  "composicion": "titular",
   "protagonista": "mate",
-  "pose": "sorpresa",
   "paleta": "argentina",
   "patron": "ondas",
   "referencias": [
    "Diario UNO y Diario de Cuyo (abiertas el 31/12): foto de un mate cebado y título largo → solo el mate y tres palabras",
-   "Univisión (en la búsqueda del 31/12): anuncia una sorpresa sobre el mate → la sorpresa va en la cara del personaje",
+   "Univisión (en la búsqueda del 31/12): anuncia una sorpresa sobre el mate → tres palabras que prometen un secreto",
    "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
   ]
  },
