@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-31T19:26:59-03:00",
+ "actualizado": "2026-12-31T20:01:01-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "Informe 31/12 generado; correo a las 20:00 ART",
+   "tarea": "Informe 31/12 enviado 20:00 ART; adjunto liviano",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T19:26:59-03:00",
+   "ultima_actividad": "2026-12-31T20:01:01-03:00",
    "errores": [],
    "pendientes": []
   },
