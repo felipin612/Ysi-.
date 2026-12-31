@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-31T15:16:48-03:00",
+ "actualizado": "2026-12-31T19:26:59-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "02/01 cubierto en las 3 plataformas (S069, S070, S057, S033); L010 listo, falta subirlo; ElevenLabs 25.365/124.532; motor 2D en fase 2",
+   "tarea": "Informe 31/12 generado; correo a las 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:08-03:00",
+   "ultima_actividad": "2026-12-31T19:26:59-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Snapshot 30/12 SNAPSHOT OK (YouTube Composio de la mañana, TikTok e IG Buffer); aprendizaje; informe enviado 20:00 ART sin adjunto",
+   "tarea": "Informe y estadísticas 31/12 listos; snapshot con fuentes reales",
    "progreso": 100,
-   "ultima_actividad": "2026-12-30T20:00:55-03:00",
+   "ultima_actividad": "2026-12-31T19:26:59-03:00",
    "errores": [],
    "pendientes": []
   },
