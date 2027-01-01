@@ -9,6 +9,7 @@ description: Video largo / explicativo de YouTube. Usar cuando: 2 largos por sem
 
 ## 1. Identidad visual
 - Mismo lenguaje visual del canal (motor 2D, stickman a color, temas flat/stickman/noche/archivo/rayosx), 16:9; 6 escenas "de impacto" mínimo (gancho, re-ganchos, capítulos).
+- 01/01/2027 (C008): `"motor": "motor2d"` en 16:9. Títulos arriba, un `tema` distinto por capítulo (escena `tema`), sticker principal con `"grande": true`, dibujo animado propio en las escenas que explican, `poses` con un cambio a mitad de toda escena de más de 6 s. Primer uso: L010. Duración medida por `dur`: 360-600 s; dejar 8 s de margen.
 - Duración: 6:00 a 10:00 (360-600 s), NUNCA más de 10:00 (R02, orden 01/01/2027); contenido exclusivamente explicativo e informativo (`"tipo_largo": "explicativo"`), sin introducción larga ni relleno, atención desde el segundo 1. Portada con FORGEGUI/ChatGPT.
 
 ## 2. Guion y narrativa

@@ -112,6 +112,7 @@ ESTILOS["largo-explicativo"] = dict(
     cuando="2 largos por semana (lunes y jueves 18:00), orden de Felipe 01/01/2027. Solo explicativos e informativos, tema a elección del Director, máximo 10:00 sin excepciones.",
     identidad="""\
 - Mismo lenguaje visual del canal (motor 2D, stickman a color, temas flat/stickman/noche/archivo/rayosx), 16:9; 6 escenas "de impacto" mínimo (gancho, re-ganchos, capítulos).
+- 01/01/2027 (C008): `"motor": "motor2d"` en 16:9. Títulos arriba, un `tema` distinto por capítulo (escena `tema`), sticker principal con `"grande": true`, dibujo animado propio en las escenas que explican, `poses` con un cambio a mitad de toda escena de más de 6 s. Primer uso: L010. Duración medida por `dur`: 360-600 s; dejar 8 s de margen.
 - Duración: 6:00 a 10:00 (360-600 s), NUNCA más de 10:00 (R02, orden 01/01/2027); contenido exclusivamente explicativo e informativo (`"tipo_largo": "explicativo"`), sin introducción larga ni relleno, atención desde el segundo 1. Portada con FORGEGUI/ChatGPT.""",
     guion="""\
 - Estructura por capítulos con re-gancho cada 60-90 s, bucle abierto, cierre en bucle; guion dinámico con humor en el tono (no en los datos).
