@@ -11,7 +11,7 @@ export function crearTextos(raiz, W, H) {
   const $ = (id) => raiz.querySelector('#' + id);
   const panel = $('panel');
   const tit = $('titulo'), subs = $('subs'), fuente = $('fuente');
-  raiz.style.setProperty('--u', (W / 1080).toFixed(4));
+  raiz.style.setProperty('--u', (W > H ? 0.84 : W / 1080).toFixed(4)); raiz.classList.toggle('ancho', W > H);
   let actual = null, grupos = [];
   return {
     escena(s, T, palabras, claves) {
@@ -20,7 +20,7 @@ export function crearTextos(raiz, W, H) {
       tit.innerHTML = lineas.map((l) => `<div>${marcar(l, T.accent)}</div>`).join('');
       tit.style.color = '#FFFFFF';
       const letras = Math.max(1, ...lineas.join(' ').replace(/\*/g, '').split(/\s+/).map((w) => w.length));
-      tit.style.fontSize = `calc(var(--u) * ${Math.min(lineas.length > 2 ? 104 : 128, Math.floor(900 / (letras * 0.5)))}px)`; // la palabra más larga siempre entra
+      tit.style.fontSize = `calc(var(--u) * ${Math.min(lineas.length > 2 ? 104 : 128, Math.floor((W > H ? 1900 : 900) / (letras * 0.5)))}px)`; // la palabra más larga siempre entra
       const tarj = (d, col) => `<div class="tarjeta" style="border-color:${col}"><div class="tt" style="color:${col}">${esc(d.titulo || '')}</div>${(d.puntos || []).map((q) => `<div class="tp">${esc(q)}</div>`).join('')}</div>`;
       panel.innerHTML = s.tipo === 'comparacion' ? tarj(s.a || {}, T.a3) + tarj(s.b || {}, T.a2) : s.tipo === 'numero' ? `<div class="cifra" style="color:${T.accent}"></div><div class="et">${esc(s.etiqueta || '')}</div>` : '';
       // 23/12: lista (hasta 4 ítems, uno por uno) y barras (hasta 3, crecen hasta su valor real; escala desde cero).

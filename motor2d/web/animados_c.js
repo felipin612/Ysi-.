@@ -137,3 +137,48 @@ function plancha_billete() {
 }
 
 export const ANIMADOS_C = { ventanilla_agujero, avion_vuela, lupa_agujero, tres_capas, capa_nariz, capa_fuerte, flechas_presion, globo_avion, capa_descansa, capa_guardia, foto_ventanilla, billete_remera, billete_dudoso, flor_algodon, billete_hilo, sobras_euro, lavarropas, billetes_soga, papel_deshecho, billete_dobla, plancha_billete };
+
+// ---- L010: la Luna delante del Sol (16:9) ----
+const sol = (r = 150) => { const k = G(), ray = G(); for (let i = 0; i < 12; i++) { const a = i * PI / 6; ray.add(trazo([[cos(a) * (r + 24), sen(a) * (r + 24)], [cos(a) * (r + 62), sen(a) * (r + 62)]], 34, TINTA, 0), trazo([[cos(a) * (r + 24), sen(a) * (r + 24)], [cos(a) * (r + 62), sen(a) * (r + 62)]], 18, '#FF9F1C', 0.01)); } k.add(ray, bola(r, '#FFD23F', 0, 0, 0.02, 12)); k.ray = ray; return k; };
+const luna = (r = 130, boca = null, color = '#D9DCE6') => { const k = G(); k.add(bola(r, color, 0, 0, 0, 12)); for (const [x, y, q] of [[-0.45, 0.42, 0.17], [0.5, 0.5, 0.11], [0.42, -0.5, 0.19], [-0.5, -0.45, 0.12]]) k.add(punto(r * q, '#B4B9C9', x * r, y * r, 0.02)); if (boca) { k.f = cara(boca, r / 105); cruza(k, k.f, 0, r * 0.1, 0.05); } return k; };
+const tierra = (r = 130, boca = null) => { const k = G(), t = G(); k.add(bola(r, '#3FA9E0', 0, 0, 0, 12)); for (const p of [[[-0.7, 0.3], [-0.3, 0.62], [-0.02, 0.4], [-0.2, 0.05], [-0.42, -0.3], [-0.55, 0]], [[0.15, 0.1], [0.5, 0.35], [0.75, 0.05], [0.5, -0.4], [0.3, -0.62], [0.16, -0.2]]]) t.add(poligono(p.map(([x, y]) => [x * r, y * r]), '#4CB963', 0.02)); k.add(t); k.t = t; if (boca) { k.f = cara(boca, r / 110); cruza(k, k.f, 0, 0, 0.06); } return k; };
+function luna_tapa_sol() {
+  const g = G(), s = sol(140), l = luna(132, 'seria', '#5B6078'); g.add(s); cruza(g, l, 330, 60, 0.3);
+  return { g, ancho: 460, update(tl) { s.ray.rotation.z = tl * 0.35; l.f.vive(tl); const q = ease.inOut(prog(tl, 0.15, 1.1)); l.position.set(330 * (1 - q), 70 * (1 - q), 0.3); l.rotation.z = q > 0.98 ? 0.03 * sen(tl * 2) : 0; } };
+}
+function luna_lejos() { // más lejos = más chica: queda el anillo
+  const g = G(), s = sol(150), l = luna(146, 'feliz', '#5B6078'); g.add(s); cruza(g, l, 0, 0, 0.3);
+  return { g, ancho: 460, update(tl) { s.ray.rotation.z = tl * 0.35; l.f.vive(tl); const q = ease.inOut(prog(tl, 0.9, 1.4)); l.scale.setScalar(1.12 - 0.26 * q); } };
+}
+function luna_cayendo() {
+  const g = G(), t = tierra(120, 'abierta'), l = luna(64, 'abierta'); cruza(g, t, -110, -110, 0); cruza(g, l, 0, 0, 0.3); const li = [0, 1, 2].map((i) => { const o = trazo([[40 + i * 26, 84 - i * 26], [112 + i * 26, 156 - i * 26]], 13, '#FFFFFF', 0.1); l.add(o); return o; });
+  return { g, ancho: 460, update(tl) { t.f.vive(tl); l.f.vive(tl + 1); const q = (tl % 3.2) / 3.2, e = q * q; l.position.set(200 - 200 * e, 210 - 210 * e, 0.3); t.position.x = -110 + (q > 0.86 ? 7 * sen(tl * 70) : 0); li.forEach((o, i) => { o.visible = Math.floor(tl * 8 + i) % 2 === 0; }); } };
+}
+function luna_orbita() { // cae, pero siempre le erra
+  const g = G(), t = tierra(92, 'feliz'), l = luna(46); g.add(trazo(arco(0, 0, 214, 150, 0, PI * 2, 60), 7, '#FFFFFF', -0.1)); cruza(g, t, 0, 0, 0); g.add(l); const f = flecha(96, '#FF5A5F', 22); g.add(f);
+  return { g, ancho: 480, update(tl) { t.f.vive(tl); const a = tl * 1.5; l.position.set(cos(a) * 214, sen(a) * 150, sen(a) > 0 ? -0.05 : 0.3); f.position.set(cos(a + 0.34) * 232, sen(a + 0.34) * 166, 0.2); f.rotation.z = Math.atan2(cos(a + 0.34) * 150, -sen(a + 0.34) * 214); } };
+}
+function punto_l1() {
+  const g = G(), s = sol(84), t = tierra(58), l = luna(30, null); cruza(g, s, -210, 0, 0); cruza(g, t, 230, 0, 0); g.add(trazo([[-110, 0], [170, 0]], 7, '#FFFFFF', -0.1)); cruza(g, l, 120, 0, 0.2); const a = G(); a.add(trazo(arco(0, 0, 56, 56, 0, PI * 2, 36), 20, TINTA, 0), trazo(arco(0, 0, 56, 56, 0, PI * 2, 36), 10, '#FF5A5F', 0.01)); cruza(g, a, 120, 0, 0.1);
+  return { g, ancho: 560, update(tl) { s.ray.rotation.z = tl * 0.4; a.scale.setScalar(1 + 0.13 * sen(tl * 6)); l.position.y = 5 * sen(tl * 3); const q = ease.back(prog(tl, 0.5, 0.5)); l.position.x = 190 - 70 * q; } };
+}
+function lunar_sol() { const g = G(), s = sol(155), l = luna(36, null, '#5B6078'); g.add(s); const f = cara('feliz', 1.7); cruza(s, f, 0, 30, 0.06); cruza(g, l, 74, -62, 0.3); return { g, ancho: 460, update(tl) { s.ray.rotation.z = tl * 0.35; f.vive(tl); l.scale.setScalar(en0(ease.back(prog(tl, 0.7, 0.3)))); } }; }
+function sombra_tierra() { // la sombra queda fija y la Tierra gira por debajo
+  const g = G(), t = tierra(205); g.add(t); const s = G(); s.add(circulo(52, '#151515', 0, 36), circulo(36, '#000000', 0.01, 36)); s.children[0].material.opacity = 0.5; cruza(g, s, 0, 30, 0.2); const a = G(); a.add(trazo([[0, 0], [0, 34]], 15, TINTA, 0), bola(20, '#FF5A5F', 0, 40, 0.01, 6)); g.add(a);
+  const fl = trazo(arco(0, 0, 250, 250, PI * 0.14, PI * 0.36, 14), 16, '#FFD23F', 0.1), pf = forma([[-26, -18], [26, 0], [-18, 26]], '#FFD23F', 0.1, 7); pf.position.set(cos(PI * 0.13) * 250, sen(PI * 0.13) * 250, 0.1); pf.rotation.z = -PI * 0.42; g.add(fl, pf);
+  return { g, ancho: 520, update(tl) { const q = (tl * 0.28) % 1, x = -190 + 380 * q; t.t.position.x = 26 * sen(q * PI * 2 - PI / 2); t.t.scale.x = 1 - 0.12 * Math.abs(sen(q * PI)); a.position.set(x, 30 - 34 * (x / 190) ** 2, 0.15); a.scale.setScalar(en0(sen(q * PI))); s.scale.setScalar(1 + 0.04 * sen(tl * 5)); } };
+}
+function tierra_fria() {
+  const g = G(), t = tierra(165, 'triste'); g.add(t); const b = G(); b.add(trazo(arco(0, 30, 176, 120, PI * 1.08, PI * 1.92, 20), 62, TINTA, 0), trazo(arco(0, 30, 176, 120, PI * 1.08, PI * 1.92, 20), 38, '#FF5A5F', 0.01), forma([[70, -90], [126, -66], [146, -196], [86, -206]], '#FF5A5F', 0.02, 11)); cruza(t, b, 0, -30, 0.1);
+  const c = [...Array(7)].map(() => { const k = G(); for (let i = 0; i < 3; i++) { const a = i * PI / 3; k.add(trazo([[-20 * cos(a), -20 * sen(a)], [20 * cos(a), 20 * sen(a)]], 8, '#FFFFFF', 0)); } g.add(k); return k; });
+  return { g, ancho: 460, update(tl) { t.f.vive(tl); t.position.x = 5 * sen(tl * 40); c.forEach((k, i) => { const q = (tl * 0.32 + i / 7) % 1; k.position.set(-240 + i * 80 + 16 * sen(tl * 2 + i), 250 - 480 * q, 0.3); k.rotation.z = tl + i; }); } };
+}
+function marea_luna() {
+  const g = G(), l = luna(70, 'feliz'); cruza(g, l, 110, 170, 0); const m = [0, 1].map((i) => { const k = forma([[-250, -230], [-250, 0], ...Array.from({ length: 21 }, (_, j) => [-250 + j * 25, 26 * sen(j * 0.9 + i * 1.6)]), [250, 0], [250, -230]], i ? '#3FA9E0' : '#2A7FB8', i * 0.1, 11); g.add(k); return k; }); const c = G(); c.add(caja(-50, 0, 50, 70, '#F4E7CF', 0, 10), forma([[-70, 70], [70, 70], [0, 130]], '#E5484D', 0.01, 10), rect(30, 44, '#7A4322', 0.02)); c.children[2].position.y = 24; cruza(g, c, -150, -40, 0.05);
+  return { g, ancho: 500, update(tl) { l.f.vive(tl); const q = 0.5 - 0.5 * cos(tl * 1.5); m.forEach((k, i) => { k.position.set(12 * sen(tl * 2 + i * 2), -70 + 74 * q - i * 26, i * 0.1); }); c.position.y = -60 + 42 * q; c.rotation.z = 0.12 * sen(tl * 2.4) * q; } };
+}
+function concorde_sombra() {
+  const g = G(); const so = ova(150, 44, '#2B2745', 0, -170, 0, 0); g.add(so); const a = G(); a.add(forma([[-230, -10], [-250, 78], [-196, 84], [-120, 18]], '#FF5A5F', 0, 12), forma([[250, -26], [150, 12], [-180, 24], [-236, 0], [-170, -24], [140, -26]], '#F4F7FB', 0.01, 13), forma([[70, -20], [-150, -96], [-190, -84], [-150, -18]], '#C3D0E3', 0.02, 12)); for (let i = 0; i < 6; i++) a.add(punto(7, '#0B2A57', -96 + i * 38, 4, 0.03)); cruza(g, a, 0, 60, 0.2); const li = [0, 1, 2].map((i) => { const o = trazo([[0, 0], [110, 0]], 12, '#FFFFFF', 0.1); g.add(o); return o; });
+  return { g, ancho: 540, update(tl) { a.position.y = 60 + 12 * sen(tl * 3); a.rotation.z = 0.06 + 0.02 * sen(tl * 2); so.position.x = 12 * sen(tl * 1.6); li.forEach((o, i) => { const q = (tl * 1.8 + i / 3) % 1; o.position.set(160 - 520 * q, [170, -30, -96][i], 0.1); o.material.opacity = sen(q * PI); }); } };
+}
+Object.assign(ANIMADOS_C, { luna_tapa_sol, luna_lejos, luna_cayendo, luna_orbita, punto_l1, lunar_sol, sombra_tierra, tierra_fria, marea_luna, concorde_sombra });

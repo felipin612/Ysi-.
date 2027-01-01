@@ -34,4 +34,6 @@ Fase 1 (22/12): tipos `gancho, titulo, pregunta, texto, personaje, escenario, nu
 
 31/12: `web/animados_b.js` (22 dibujos con piezas reutilizables `cara`, `tableta`, `mate`, `corazon`, `hojaDiario`): chocolate y granitos (S069) y lenguaje del mate (S070). Los nuevos van ahí.
 
+01/01/2027 (C008, fase 3): formato 16:9 para largos. La escala sale del alto (`U` = 0,72), títulos arriba, subtítulos bajo el piso, hasta 2 dibujos por escena (`grande: true` agranda el sticker). `web/animados_c.js`: 31 dibujos (ventanilla del avión, billetes, eclipse). Conviene un `tema` distinto por capítulo. Primer largo: L010.
+
 Pendiente: `linea, iconos, linea_tiempo, dialogo, cita, mapa`; 2 escenarios por tema dibujados con Blender (hoy solo noche/campo); más ropa en el personaje.

@@ -14,7 +14,7 @@ import { crearAnimado, hayAnimado } from './animados.js';
 
 THREE.ColorManagement.enabled = false; // colores planos exactos (#hex = píxel)
 
-let W, H, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral', mundo3D = null;
+let W, H, U = 1, renderer, scene, camara, textos, sb, linea = [], actual = -1, esc = null, ultimaPose = 'neutral', mundo3D = null;
 const OBJETOS = { luna: crearLuna };
 // Tipos de escena del SCHEMA que el motor sabe dibujar. Si un storyboard trae otro, render.mjs corta y produce.py usa Remotion.
 const TIPOS = new Set(['gancho', 'titulo', 'pregunta', 'texto', 'personaje', 'escenario', 'numero', 'comparacion', 'planeta', 'cierre', 'lista', 'barras', undefined]);
@@ -49,6 +49,7 @@ window.cargar = async (storyboard, assets = []) => {
   await cargarIconos();
   sb = storyboard; window.ASSETS = new Set(assets);
   [W, H] = sb.formato === '16:9' ? [1920, 1080] : [1080, 1920];
+  U = W > H ? 0.72 : W / 1080; // 01/01 (C008): en 16:9 la escala sale del alto, no del ancho; si no, el personaje y los textos no entran
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
   renderer.setPixelRatio(1); renderer.setSize(W, H);
@@ -94,34 +95,37 @@ async function construir(e) {
   }
   let pj = null;
   if (s.personaje !== false) {
-    pj = new (bloques ? PersonajeBloques : Personaje)({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', ...(bloques ? s.vecino || sb.protagonista || {} : {}), escala: (s.personaje_escala ?? (['lista', 'barras'].includes(s.tipo) ? ((s.items || []).length > 3 ? 1.08 : 1.2) : s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * (W / 1080), peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
-    const x = s.personaje_x ?? (bloques && s.huss && !(s.iconos || []).length ? 0 : (i % 2 ? 1 : -1) * W * (bloques ? 0.13 : 0.17));
+    pj = new (bloques ? PersonajeBloques : Personaje)({ semilla: sb.semilla_personaje ?? sb.id ?? 'ysi', ...(bloques ? s.vecino || sb.protagonista || {} : {}), escala: (s.personaje_escala ?? (['lista', 'barras'].includes(s.tipo) ? ((s.items || []).length > 3 ? 1.08 : 1.2) : s.texto || s.lineas || ['comparacion', 'numero'].includes(s.tipo) ? 1.45 : 1.85)) * U, peinado: sb.peinado, anteojos: sb.anteojos, tono: sb.tono });
+    const x = s.personaje_x ?? (bloques && s.huss && !(s.iconos || []).length ? 0 : (i % 2 ? 1 : -1) * W * (bloques ? 0.13 : W > H ? 0.2 : 0.17));
     pj.g.position.set(x, 0, 20); pj.baseY = piso + 6;
     pj.programar({ pose: s.pose || 'neutral', poses: s.poses || [], palabras: e.palabras.map((p) => ({ ...p, t0: p.t0 + e.lead, t1: p.t1 + e.lead })), saltos: s.saltos || [], previa: ultimaPose });
     mundo.add(pj.g);
   }
   // Dibujos: stickers (en el cuadro que fijó ritmo.py) + iconos/objeto. Sin personaje, el primero es el protagonista, enorme.
   const lista = [], vistos = new Set();
-  const suma = (n, en, anim) => { if (n && hayIcono(n) && !vistos.has(n)) { vistos.add(n); lista.push({ n, en, anim }); } };
-  for (const k of s.stickers || []) suma(k.n || k, k.a != null ? k.a / 30 : k.t ?? 0.3, k.anim);
+  const suma = (n, en, anim, grande) => { if (n && hayIcono(n) && !vistos.has(n)) { vistos.add(n); lista.push({ n, en, anim, grande }); } };
+  for (const k of s.stickers || []) suma(k.n || k, k.a != null ? k.a / 30 : k.t ?? 0.3, k.anim, k.grande);
   if (typeof s.objeto === 'string') suma(s.objeto, 0.15);
   suma(s.objeto_grande, 0.1);
   if (s.tipo === 'comparacion') { suma(s.a?.icono, 0.25); suma(s.b?.icono, 0.6); }
   (s.iconos || []).forEach((n, k) => suma(n, 0.2 + k * 0.35));
-  const dibujos = [], lado = pj ? -Math.sign(pj.g.position.x || 1) : 0, u = W / 1080;
+  const dibujos = [], lado = pj ? -Math.sign(pj.g.position.x || 1) : 0, u = U, ancho = W > H;
   const anims = ['pop', 'cae', 'gira', 'desliza', 'sello'];
   const conAnimado = s.dibujo && hayAnimado(s.dibujo.tipo); // el dibujo animado ES el dibujito de la escena: sin sticker repetido detrás (visto en S052 v1)
-  const maxDib = s.dibujos_max ?? (conAnimado ? 0 : sb.dibujos_max ?? 1);
+  const maxDib = s.dibujos_max ?? (ancho ? (conAnimado ? 1 : 2) : conAnimado ? 0 : sb.dibujos_max ?? 1);
   for (let k = 0; k < Math.min(lista.length, maxDib); k++) {
     const q = lista[k], anim = q.anim || anims[(i + k) % anims.length];
-    if (!pj && k === 0) {
+    if (ancho && pj) { // 16:9: el protagonista grande al lado del personaje y el segundo dibujo, más chico, hacia el borde
+      const chico = k > 0 || conAnimado, tam = chico ? 190 : q.grande ? 430 : 370;
+      dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (chico ? 0.355 : 0.2), y: piso + (chico ? 210 : 75 + tam / 2), tam, z: 30 + k, fase: k * 2 }));
+    } else if (!pj && k === 0) {
       dibujos.push(await crearIcono({ ...q, en: Math.min(q.en, 0.3), anim: 'pop', x: 0, y: piso + 430 * u, tam: 640 * u, z: 32, flota: 1.3 }));
       for (let c = 0; c < 4; c++) dibujos.push(await crearIcono({ n: q.n, en: Math.min(q.en, 0.3) + 0.35 + c * 0.22, x: [-0.36, 0.36, -0.33, 0.35][c] * W, y: piso + [640, 700, 170, 210][c] * u, tam: [190, 160, 210, 180][c] * u, z: 31, fase: c * 1.7, flota: 2 }));
     } else dibujos.push(await crearIcono({ ...q, anim, x: lado * W * (k % 2 ? 0.29 : 0.23), y: piso + (s.texto || s.lineas ? [330, 640, 150] : [430, 860, 190])[k] * u, tam: (s.texto || s.lineas ? [350, 240, 200] : [430, 330, 240])[k] * u, z: 30 + k, fase: k * 2 }));
   }
   // Dibujo animado de lo que se menciona (diafragma, corazón…): ocupa el lugar del dibujito, al lado del personaje.
   if (conAnimado) {
-    const a = crearAnimado(s.dibujo.tipo, { x: s.dibujo.x ?? (pj ? -Math.sign(pj.g.position.x || 1) * W * 0.22 : 0), y: s.dibujo.y ?? piso + 430 * u, tam: s.dibujo.tam ?? 1, en: s.dibujo.en ?? 0.3, u });
+    const a = crearAnimado(s.dibujo.tipo, { x: s.dibujo.x ?? (pj ? -Math.sign(pj.g.position.x || 1) * W * (ancho ? 0.2 : 0.22) : 0), y: s.dibujo.y ?? piso + (ancho ? 305 : 430 * u), tam: s.dibujo.tam ?? 1, en: s.dibujo.en ?? 0.3, u: ancho ? 1 : u });
     dibujos.push(a);
   }
   if (pj && s.pose === 'camina') pj.camina = dibujos.length ? [pj.g.position.x * 1.25, pj.g.position.x * 0.75] : [pj.g.position.x, -pj.g.position.x]; // con dibujos al lado no los cruza

@@ -37,6 +37,10 @@
   #subs .suena { color: #FFE14D; opacity: 1; }
   #subs .clave-sub { display: inline-block; color: #151515; -webkit-text-stroke: 0; padding: 0 calc(var(--u) * 14px); border-radius: calc(var(--u) * 12px); border: calc(var(--u) * 5px) solid #151515; transform: rotate(-2deg); }
   #fuente { position: absolute; left: 5%; bottom: 3.5%; font-family: sans-serif; font-weight: 700; font-size: calc(var(--u) * 26px); color: #FFFFFF; opacity: 0.85; text-shadow: 0 2px 4px rgba(0,0,0,0.6); }
+  /* 16:9 (largos, 01/01): títulos arriba, subtítulos bajo el piso */
+  .ancho #titulo { top: 4.5%; } .ancho #panel { top: 5%; left: 14%; right: 14%; } .ancho #panel.num { top: 4%; } .ancho #panel.lis { top: 4%; left: 26%; right: 26%; }
+  .ancho #panel .cifra { font-size: calc(var(--u) * 210px); } .ancho #panel.lis .cab { font-size: calc(var(--u) * 78px); margin-bottom: calc(var(--u) * 14px); }
+  .ancho #subs { top: 83%; } .ancho #fuente { left: 3%; bottom: 2.2%; }
 </style>
 </head>
 <body>
