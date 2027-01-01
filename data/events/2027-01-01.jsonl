@@ -1,0 +1,1 @@
+{"t": "2027-01-01T08:08:17-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P068 falló (intento 1): CalledProcessError: Command 'tts.py' returned non-zero exit status 1.", "solucion": "Se reintenta en la próxima ejecución"}

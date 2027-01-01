@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:53:00-03:00",
+ "actualizado": "2027-01-01T08:08:10-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -66,10 +66,10 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "completado",
-   "tarea": "Limpieza de audio S070: aplicada",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:47:08-03:00",
+   "estado": "trabajando",
+   "tarea": "Narración S071",
+   "progreso": 10,
+   "ultima_actividad": "2027-01-01T08:08:10-03:00",
    "errores": [],
    "pendientes": []
   },

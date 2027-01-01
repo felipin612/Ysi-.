@@ -4,9 +4,12 @@
   "S071",
   "S072"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "reintentar",
+ "intentos": 1,
  "creado": "2027-01-01T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Shorts del 03/01. Motor 2D los dos: la orden de Felipe del 01/01 (C008) hace permanente ese estilo y manda sobre el reparto con Remotion de C001. Portadas con arte de ElevenLabs (gpt-image-2.5): FORGEGUI no tiene conector."
+ "nota": "Shorts del 03/01. Motor 2D los dos: la orden de Felipe del 01/01 (C008) hace permanente ese estilo y manda sobre el reparto con Remotion de C001. Portadas con arte de ElevenLabs (gpt-image-2.5): FORGEGUI no tiene conector.",
+ "inicio": "2027-01-01T08:08:10-03:00",
+ "resultados": {},
+ "error": "CalledProcessError: Command 'tts.py' returned non-zero exit status 1."
 }
