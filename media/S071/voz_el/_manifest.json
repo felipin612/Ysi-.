@@ -1,0 +1,56 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2027-01-01",
+ "frases": {
+  "s01": {
+   "text": "La ventanilla del avión viene con un agujero de fábrica.",
+   "generation_id": "uL6aSiHK32VDgrSFrEfs"
+  },
+  "s02": {
+   "text": "¿Un agujero? ¿A diez mil metros? ¡Y lo hicieron a propósito!",
+   "generation_id": "LhQzBi9D4zvk6ySMiFC4"
+  },
+  "s03": {
+   "text": "Mirá la próxima vez: está abajo y mide unos milímetros.",
+   "generation_id": "fI66jyDf9ALN95ap7gCt"
+  },
+  "s04": {
+   "text": "Resulta que no es un vidrio. ¡Son tres capas de acrílico!",
+   "generation_id": "9xWdjrSwbFTR6AJh725R"
+  },
+  "s05": {
+   "text": "¿La que tocás con la nariz? Está para los rayones. Nada más.",
+   "generation_id": "2z6HdIZ1yhsDst4QS8cr"
+  },
+  "s06": {
+   "text": "¿Y quién aguanta la fuerza del aire? La de afuera, solita.",
+   "generation_id": "y1EEkQBy7GFaSZFhl9Io"
+  },
+  "s07": {
+   "text": "¿Por qué? Adentro, el aire empuja unas tres veces más que afuera.",
+   "generation_id": "TWck0axWXdpTCTxdgdT7"
+  },
+  "s08": {
+   "text": "¡Volás sentado adentro de un globo muy bien inflado!",
+   "generation_id": "KC70rhFsUOlepaQxrBAR"
+  },
+  "s09": {
+   "text": "El agujerito deja pasar ese aire. ¡Y la capa del medio descansa!",
+   "generation_id": "tpBBJENTyPAwMsXo2puE"
+  },
+  "s10": {
+   "text": "Pero ojo: si la de afuera se rompiera, aguanta ella.",
+   "generation_id": "yvm2Jry8YqAL4iqZno0S"
+  },
+  "s11": {
+   "text": "Rarísimo que pase. ¿Y de yapa? Ayuda a que no se empañe tu foto.",
+   "generation_id": "WDtyLIQYkNSjYDMmOS3i"
+  },
+  "s12": {
+   "text": "No era una falla: ese agujero era el plan. ¿Vos sos ventanilla o pasillo?",
+   "generation_id": "nAu0vLBpBHBG8L2RyliT"
+  }
+ }
+}

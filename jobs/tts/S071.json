@@ -1,0 +1,80 @@
+{
+ "id": "S071",
+ "formato": "9:16",
+ "out_dir": "media/S071/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La ventanilla del avión viene con un agujero de fábrica.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Un agujero? ¿A diez mil metros? ¡Y lo hicieron a propósito!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Mirá la próxima vez: está abajo y mide unos milímetros.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Resulta que no es un vidrio. ¡Son tres capas de acrílico!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¿La que tocás con la nariz? Está para los rayones. Nada más.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "¿Y quién aguanta la fuerza del aire? La de afuera, solita.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "¿Por qué? Adentro, el aire empuja unas tres veces más que afuera.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¡Volás sentado adentro de un globo muy bien inflado!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "El agujerito deja pasar ese aire. ¡Y la capa del medio descansa!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Pero ojo: si la de afuera se rompiera, aguanta ella.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Rarísimo que pase. ¿Y de yapa? Ayuda a que no se empañe tu foto.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "No era una falla: ese agujero era el plan. ¿Vos sos ventanilla o pasillo?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

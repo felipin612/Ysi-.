@@ -1,0 +1,126 @@
+{
+ "id": "S072",
+ "idea": "I111",
+ "categoria": "B",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué los billetes no se rompen en el lavarropas?",
+ "descripcion": "¿Por qué un billete sale entero del lavarropas y la lista del súper no? Porque casi no es papel: el dólar tiene 75 % de algodón y 25 % de lino, el peso argentino también se hace a base de algodón con algo de lino, y hay euros hechos con restos de algodón de la industria de la ropa. El papel común, de madera, toma agua y se separa; las fibras de algodón resisten.\n\nLÍMITES: la prueba de lavado a 95 °C la hizo un diario alemán en 2002, con los primeros euros. No hace falta repetirla: plancharlos dañó la banda de seguridad. En muchos países, como Australia o el Reino Unido, los billetes son de plástico.\n\nFuentes:\n- Bureau of Engraving and Printing (EE. UU.). https://www.bep.gov/currency/faqs\n- Banco Central de la República Argentina, El arte de hacer dinero (2006). https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/ArteHacerDinero.pdf\n- De Nederlandsche Bank. https://www.dnb.nl/en/green-economy/euro-banknotes-of-sustainable-cotton/\n- Reuters, vía Fox News (2002). https://www.foxnews.com/story/euros-wash-them-dont-iron-them\n- HowStuffWorks. https://money.howstuffworks.com/question108.htm\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #billetes #dinero #curiosidades #datoscuriosos",
+ "etiquetas": [
+  "de qué están hechos los billetes",
+  "billetes",
+  "lavé un billete",
+  "algodón",
+  "dólar",
+  "dinero",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Tu billete tiene más de remera que de papel. Por eso sobrevive al lavarropas 💸 ¿Cuál fue el billete más grande que lavaste sin querer? #billetes #dinero #curiosidades #datoscuriosos",
+ "miniatura": {
+  "idea": "Un billete recién lavado, colgado en la soga",
+  "texto": "*Lavado* y entero",
+  "composicion": "centro",
+  "protagonista": "billetes",
+  "pose": "sorpresa",
+  "paleta": "dinero",
+  "patron": "rayos",
+  "imagen": "portadas/S072",
+  "referencias": [
+   "HowStuffWorks y ScienceABC (abiertas el 01/01): foto genérica de dólares → se busca una escena con gracia en vez del fajo",
+   "Fox News, Euros: Wash Them, Dont Iron Them (abierta el 01/01): el título se entiende como consejo de lavado → la portada muestra el billete en la soga",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Tu billete tiene más de remera que de papel.",
+  "tipo": "afirmación sorprendente",
+  "alternativas": [
+   "¿Por qué un billete no se rompe en el lavarropas?",
+   "Lavaron euros a 95 grados y salieron como nuevos.",
+   "Un dólar aguanta cuatro mil dobleces."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Tu billete tiene más de remera que de papel.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Por qué un billete no se rompe en el lavarropas?",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Lavaron euros a 95 grados y salieron como nuevos.",
+    "frena": 5,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Un dólar aguanta cuatro mil dobleces.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 3
+   }
+  ],
+  "mejora": "Ocho palabras, afirma (C007) y compara con algo que tenés puesto: la imagen aparece sola."
+ },
+ "guion_vivo": {
+  "tono": "amigo que encuentra plata en el jean recién lavado",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "son primos de tu jean",
+   "más de remera que de papel"
+  ],
+  "chistes": [
+   "lavar dinero era esto",
+   "El algodón casi ni se entera"
+  ],
+  "giro": "¡ni se te ocurra plancharlo! Ahí los euros perdieron",
+  "remate": "Al final, lavar dinero era esto",
+  "curva": "remera → te mintieron → dólar → peso → sobras de ropa → ¿al lavarropas? → 95 grados → por qué → cuatro mil dobleces → la plancha → lavar dinero"
+ },
+ "remate_alternativas": [
+  "Plata limpia, literalmente.",
+  "Revisá los bolsillos. Por las dudas, los del otro."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "mito (papel moneda) → composición → prueba extrema → por qué → límite",
+  "preguntas_abiertas": [
+   "¿Y lo de papel moneda?",
+   "¿Y si se van juntos al lavarropas?"
+  ],
+  "revelaciones": [
+   "euros hechos con sobras de la industria de la ropa",
+   "lavó euros a noventa y cinco grados"
+  ],
+  "dato_mas_fuerte_escena": 7,
+  "interrupcion": "s10: aguanta el agua hirviendo, pero no la plancha"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "la última frase vuelve al 'billete' de la primera"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "a casi todos les pasó encontrar plata en la ropa lavada",
+  "a_quien": "el que nunca vacía los bolsillos"
+ },
+ "primera_frase": "afirma"
+}

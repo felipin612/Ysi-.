@@ -1,0 +1,52 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2027-01-01",
+ "frases": {
+  "s01": {
+   "text": "Tu billete tiene más de remera que de papel.",
+   "generation_id": "EbhAneCEkxjLsb2qp2O8"
+  },
+  "s02": {
+   "text": "¿Cómo? ¿Y lo de papel moneda? Te mintieron un poquito.",
+   "generation_id": "5t8YE5f0ndfWQCenzKpQ"
+  },
+  "s03": {
+   "text": "El dólar es setenta y cinco por ciento algodón. ¿El resto? Lino.",
+   "generation_id": "SaLUarnbosOwaFFvsb5X"
+  },
+  "s04": {
+   "text": "¿Y el peso argentino? También es de algodón, con algo de lino.",
+   "generation_id": "z0lOODuZystb3BOLm1AM"
+  },
+  "s05": {
+   "text": "¡Y hay euros hechos con sobras de la industria de la ropa!",
+   "generation_id": "4y2WnmDN4K8jZMEujkjw"
+  },
+  "s06": {
+   "text": "O sea: son primos de tu jean. ¿Y si se van juntos al lavarropas?",
+   "generation_id": "8SaisiW3tYjk6Bml2FlF"
+  },
+  "s07": {
+   "text": "Un diario alemán lavó euros a noventa y cinco grados. ¡Como nuevos!",
+   "generation_id": "JdzCeQO8CWu7eUeTUh0k"
+  },
+  "s08": {
+   "text": "El papel común toma agua y se desarma. El algodón casi ni se entera.",
+   "generation_id": "SN6hCAQh0XWIsqEpw1ao"
+  },
+  "s09": {
+   "text": "¿Y doblarlo? Un dólar aguanta unas cuatro mil veces, ida y vuelta.",
+   "generation_id": "ZWHaLvoUP4ibAmSNXv2e"
+  },
+  "s10": {
+   "text": "Eso sí: ¡ni se te ocurra plancharlo! Ahí los euros perdieron.",
+   "generation_id": "ijz5UKn8LhdpNRhv5p3J"
+  },
+  "s11": {
+   "text": "Al final, lavar dinero era esto. ¿Qué billete olvidaste vos en el bolsillo?",
+   "generation_id": "GvcJaPZTtZCHXqKnveo9"
+  }
+ }
+}

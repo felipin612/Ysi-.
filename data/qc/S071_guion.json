@@ -1,0 +1,63 @@
+{
+ "id": "S071",
+ "fecha": "2027-01-01T07:59:45-03:00",
+ "ok": true,
+ "fallas": [],
+ "avisos": [],
+ "medidas": {
+  "escenas_con_voz": 12,
+  "frases": 23,
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "segunda_persona": 3,
+  "preguntas_exclamaciones": 11,
+  "conectores": 2,
+  "palabras_por_frase": [
+   10,
+   2,
+   4,
+   5,
+   10,
+   6,
+   5,
+   6,
+   4,
+   2,
+   7,
+   4,
+   2,
+   10,
+   9,
+   6,
+   6,
+   10,
+   3,
+   3,
+   8,
+   9,
+   5
+  ],
+  "tramos_planos": 0,
+  "estrategia": {
+   "gancho_candidatos": 4,
+   "gancho_puntaje": 19,
+   "gancho_palabras_1a_frase": 10,
+   "primera_frase": "afirma",
+   "dato_mas_fuerte_pos": 0.83,
+   "loop_palabras_compartidas": [
+    "agujero",
+    "ventanilla"
+   ]
+  }
+ },
+ "guia": [
+  "research/r016_guiones_dinamicos.md",
+  "research/r017_estrategia_viral.md"
+ ]
+}

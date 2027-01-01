@@ -1,0 +1,74 @@
+{
+ "id": "S072",
+ "formato": "9:16",
+ "out_dir": "media/S072/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Tu billete tiene más de remera que de papel.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Cómo? ¿Y lo de papel moneda? Te mintieron un poquito.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "El dólar es setenta y cinco por ciento algodón. ¿El resto? Lino.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "¿Y el peso argentino? También es de algodón, con algo de lino.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "¡Y hay euros hechos con sobras de la industria de la ropa!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "O sea: son primos de tu jean. ¿Y si se van juntos al lavarropas?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Un diario alemán lavó euros a noventa y cinco grados. ¡Como nuevos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "El papel común toma agua y se desarma. El algodón casi ni se entera.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Y doblarlo? Un dólar aguanta unas cuatro mil veces, ida y vuelta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Eso sí: ¡ni se te ocurra plancharlo! Ahí los euros perdieron.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Al final, lavar dinero era esto. ¿Qué billete olvidaste vos en el bolsillo?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

@@ -1,0 +1,195 @@
+{
+ "id": "S072",
+ "tema": "neon",
+ "escenario": "interior",
+ "categoria": "B",
+ "idea": "I111",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "motor": "motor2d",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2027-01-01",
+  "notas": "Páginas abiertas el 01/01/2027. Dólar: 75 % algodón y 25 % lino (BEP, preguntas frecuentes; U.S. Currency). Peso: 'a base de algodón, mezclado con una proporción de lino' (BCRA, El arte de hacer dinero, 2006; sin porcentaje: no se dice). Euro: 'cotton scraps', restos del peinado del algodón para hilo de la industria de la ropa (Banco Central de Países Bajos, 2026); por eso 'hay euros', no todos. Lavado: diario alemán Bild vía Reuters en Fox News (2002): media hora a 95 °C, 'looking as good as new, only wetter'; billetes de la primera serie. Plancha: dañó la banda de seguridad en esa misma prueba. El banco neerlandés también ensaya lavarropas (sin publicar resultado). Por qué: la celulosa absorbe agua y se separa; las fibras de trapo casi no (HowStuffWorks). Doblado: 4.000 dobles pliegues (BEP); NPR dice 5.000, se usa la oficial. En otros países hay billetes de plástico: fuera del guion, en la descripción."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Tu billete tiene más de *remera* que de papel.",
+   "dibujo": {
+    "tipo": "billete_remera",
+    "en": 0.08,
+    "tam": 1.05
+   },
+   "texto": "Plata de *tela*",
+   "fuente": "BEP · BCRA"
+  },
+  {
+   "id": "s02",
+   "tipo": "personaje",
+   "pose": "duda",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Cómo? ¿Y lo de papel *moneda*? Te mintieron un poquito.",
+   "dibujo": {
+    "tipo": "billete_dudoso",
+    "en": 0.08,
+    "tam": 1
+   }
+  },
+  {
+   "id": "s03",
+   "tipo": "numero",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "El dólar es setenta y cinco por ciento *algodón*. ¿El resto? Lino.",
+   "dibujo": {
+    "tipo": "flor_algodon",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "valor": 75,
+   "sufijo": " %",
+   "etiqueta": "algodón",
+   "fuente": "BEP, EE. UU."
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Y el peso argentino? También es de *algodón*, con algo de lino.",
+   "dibujo": {
+    "tipo": "billete_hilo",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "El peso:",
+    "*algodón*"
+   ],
+   "fuente": "BCRA, El arte de hacer dinero, 2006"
+  },
+  {
+   "id": "s05",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¡Y hay euros hechos con *sobras* de la industria de la ropa!",
+   "dibujo": {
+    "tipo": "sobras_euro",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "Euros de",
+    "*sobras*"
+   ],
+   "fuente": "Banco Central de Países Bajos"
+  },
+  {
+   "id": "s06",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "O sea: son primos de tu jean. ¿Y si se van juntos al *lavarropas*?",
+   "dibujo": {
+    "tipo": "lavarropas",
+    "en": 0.08,
+    "tam": 1
+   },
+   "texto": "¿Al *lavarropas*?"
+  },
+  {
+   "id": "s07",
+   "tipo": "numero",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Un diario alemán lavó euros a noventa y cinco *grados*. ¡Como nuevos!",
+   "dibujo": {
+    "tipo": "billetes_soga",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "valor": 95,
+   "sufijo": " °C",
+   "etiqueta": "media hora de lavado",
+   "fuente": "Bild, vía Reuters y Fox News, 2002"
+  },
+  {
+   "id": "s08",
+   "tipo": "texto",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "El papel común toma agua y se *desarma*. El algodón casi ni se entera.",
+   "dibujo": {
+    "tipo": "papel_deshecho",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "El papel",
+    "se *desarma*"
+   ],
+   "fuente": "HowStuffWorks"
+  },
+  {
+   "id": "s09",
+   "tipo": "numero",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Y doblarlo? Un dólar aguanta unas *cuatro mil* veces, ida y vuelta.",
+   "dibujo": {
+    "tipo": "billete_dobla",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "valor": 4000,
+   "prefijo": "~",
+   "etiqueta": "dobleces antes de romperse",
+   "fuente": "BEP, EE. UU."
+  },
+  {
+   "id": "s10",
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Eso sí: ¡ni se te ocurra *plancharlo*! Ahí los euros perdieron.",
+   "dibujo": {
+    "tipo": "plancha_billete",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "fuente": "Bild, vía Reuters y Fox News, 2002"
+  },
+  {
+   "id": "s11",
+   "tipo": "cierre",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Al final, *lavar* dinero era esto. ¿Qué billete olvidaste vos en el bolsillo?",
+   "dibujo": {
+    "tipo": "billetes_soga",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "texto": "¿Y *vos*?"
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-31T20:01:01-03:00",
+ "actualizado": "2027-01-01T07:53:00-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe 31/12 enviado 20:00 ART; adjunto liviano",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-31T20:01:01-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo de producción 01/01: YouTube (cruce C007), Shorts del 03/01, L010 ≤ 600 s",
+   "progreso": 5,
+   "ultima_actividad": "2027-01-01T07:53:00-03:00",
    "errores": [],
    "pendientes": []
   },

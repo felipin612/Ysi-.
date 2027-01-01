@@ -1,0 +1,217 @@
+{
+ "id": "S071",
+ "tema": "flat",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I106",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "motor": "motor2d",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2027-01-01",
+  "notas": "Páginas abiertas el 01/01/2027: Gizmodo (11/05/2015, con Marlowe Moncur, director de tecnología de GKN Aerospace, fabricante de ventanillas, y el manual del 737), AFAR (2023), Mental Floss (19/03/2026), IFLScience (03/02/2026), Fortune (2015), Xataka (02/07/2023) y Fox News (2017). Tres capas: coinciden las siete (Fortune solo lo da a entender). Agujero en la del medio: cinco de siete. Presión: 11 contra 3,4 libras por pulgada cuadrada (Gizmodo) = 3,2 veces; IFLScience imprime 8 contra 3,3 con unidades mal puestas, no se usa. La capa exterior carga la presión y la del medio es respaldo si la de afuera se rompe ('an extremely rare event'). Fox dice que cargan las dos de adentro hacia afuera: no se sigue, lo contradicen el fabricante y el manual. Tamaño: 'unos milímetros' (Xataka), sin cifra exacta. Empañado: el manual lo busca evitar, aunque a veces aparece escarcha igual; por eso se dice 'ayuda'."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "La ventanilla del avión viene con un *agujero* de fábrica.",
+   "dibujo": {
+    "tipo": "ventanilla_agujero",
+    "en": 0.08,
+    "tam": 1.05
+   },
+   "texto": "Viene *así*",
+   "fuente": "Gizmodo, 2015"
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Un agujero? ¿A diez mil *metros*? ¡Y lo hicieron a propósito!",
+   "dibujo": {
+    "tipo": "avion_vuela",
+    "en": 0.08,
+    "tam": 1
+   },
+   "texto": "¿A *propósito*?",
+   "fuente": "Xataka, 2023"
+  },
+  {
+   "id": "s03",
+   "tipo": "personaje",
+   "pose": "señala",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Mirá la próxima vez: está abajo y mide unos *milímetros*.",
+   "dibujo": {
+    "tipo": "lupa_agujero",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "fuente": "Xataka, 2023"
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Resulta que no es un vidrio. ¡Son *tres* capas de acrílico!",
+   "dibujo": {
+    "tipo": "tres_capas",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "No es una:",
+    "son *tres*"
+   ],
+   "fuente": "AFAR, 2023"
+  },
+  {
+   "id": "s05",
+   "tipo": "texto",
+   "pose": "duda",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿La que tocás con la nariz? Está para los *rayones*. Nada más.",
+   "dibujo": {
+    "tipo": "capa_nariz",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "La tuya:",
+    "*rayones*"
+   ],
+   "fuente": "Gizmodo, 2015, con GKN Aerospace"
+  },
+  {
+   "id": "s06",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Y quién aguanta la fuerza del aire? La de *afuera*, solita.",
+   "dibujo": {
+    "tipo": "capa_fuerte",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "texto": "¿Quién *aguanta*?",
+   "fuente": "Gizmodo, 2015, con GKN Aerospace"
+  },
+  {
+   "id": "s07",
+   "tipo": "comparacion",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Por qué? Adentro, el aire empuja unas *tres* veces más que afuera.",
+   "dibujo": {
+    "tipo": "flechas_presion",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "a": {
+    "titulo": "Adentro",
+    "puntos": [
+     "11 psi"
+    ]
+   },
+   "b": {
+    "titulo": "Afuera",
+    "puntos": [
+     "3,4 psi"
+    ]
+   },
+   "fuente": "Gizmodo, 2015 · a unos 10.700 m"
+  },
+  {
+   "id": "s08",
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¡Volás sentado adentro de un *globo* muy bien inflado!",
+   "dibujo": {
+    "tipo": "globo_avion",
+    "en": 0.08,
+    "tam": 1
+   }
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "El agujerito deja pasar ese aire. ¡Y la capa del medio *descansa*!",
+   "dibujo": {
+    "tipo": "capa_descansa",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "La del medio",
+    "*descansa*"
+   ],
+   "fuente": "Gizmodo, 2015, con GKN Aerospace"
+  },
+  {
+   "id": "s10",
+   "tipo": "texto",
+   "pose": "señala",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Pero ojo: si la de afuera se rompiera, aguanta *ella*.",
+   "dibujo": {
+    "tipo": "capa_guardia",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "lineas": [
+    "El plan *B*"
+   ],
+   "fuente": "Gizmodo e IFLScience"
+  },
+  {
+   "id": "s11",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Rarísimo que pase. ¿Y de yapa? Ayuda a que no se *empañe* tu foto.",
+   "dibujo": {
+    "tipo": "foto_ventanilla",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "fuente": "Mental Floss, 2026 · AFAR, 2023"
+  },
+  {
+   "id": "s12",
+   "tipo": "cierre",
+   "pose": "señala",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "No era una falla: ese agujero era el *plan*. ¿Vos sos ventanilla o pasillo?",
+   "dibujo": {
+    "tipo": "ventanilla_agujero",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "texto": "¿Ventanilla o *pasillo*?"
+  }
+ ]
+}

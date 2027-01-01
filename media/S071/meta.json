@@ -1,0 +1,125 @@
+{
+ "id": "S071",
+ "idea": "I106",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "El agujerito de la ventanilla del avión: ¿para qué está?",
+ "descripcion": "La ventanilla del avión tiene un agujerito abajo, y está ahí a propósito. Son tres capas de acrílico: la que tocás protege de los rayones, la de afuera aguanta la presión de la cabina y la del medio es el respaldo. El agujero, que está en la del medio, deja pasar el aire para que toda la fuerza la haga la de afuera. También saca humedad y ayuda a que no se empañe.\n\nLÍMITES: las presiones (11 y 3,4 libras por pulgada cuadrada) son valores aproximados a unos 10.700 metros y cambian según el avión. A veces igual se forma un poco de escarcha alrededor del agujero.\n\nFuentes:\n- Gizmodo (2015), con Marlowe Moncur, de GKN Aerospace. https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371\n- AFAR (2023). https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes\n- Mental Floss (2026). https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes\n- IFLScience (2026). https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433\n- Xataka (2023). https://www.xataka.com/otros/que-ventanillas-aviones-tienen-pequeno-agujero-parte-inferior\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #avion #viajes #curiosidades #datoscuriosos",
+ "etiquetas": [
+  "agujero ventanilla avión",
+  "ventanilla de avión",
+  "avión",
+  "viajar en avión",
+  "para qué sirve",
+  "curiosidades de aviones",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Hay un agujero en la ventanilla del avión y lo hicieron a propósito. ¿Ya lo habías visto? ✈️ ¿Ventanilla o pasillo? #avion #viajes #curiosidades #datoscuriosos",
+ "miniatura": {
+  "idea": "Una ventanilla de avión con un agujero que asusta",
+  "texto": "¡Está *pinchada*!",
+  "composicion": "reaccion",
+  "protagonista": "avion",
+  "pose": "susto",
+  "expresion": "susto",
+  "paleta": "espacio",
+  "patron": "liso",
+  "imagen": "portadas/S071",
+  "referencias": [
+   "Xataka y Cronista (vistas en la búsqueda del 01/01): foto real de la ventanilla con el agujero marcado → se toma el primer plano del objeto, dibujado",
+   "AFAR (abierta el 01/01): titula con el agujero diminuto → se agranda el agujero para que se lea en el celular",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "La ventanilla del avión viene con un agujero de fábrica.",
+  "tipo": "afirmación sorprendente",
+  "alternativas": [
+   "¿Para qué tiene un agujero la ventanilla del avión?",
+   "Entre vos y el cielo hay tres capas, y una está pinchada.",
+   "Hay un agujero en tu ventanilla y nadie te avisó."
+  ],
+  "evaluacion": [
+   {
+    "texto": "La ventanilla del avión viene con un agujero de fábrica.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Para qué tiene un agujero la ventanilla del avión?",
+    "frena": 3,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Entre vos y el cielo hay tres capas, y una está pinchada.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "Hay un agujero en tu ventanilla y nadie te avisó.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "Afirma (C007) y suma 'de fábrica': el agujero deja de ser un defecto y pasa a ser un misterio."
+ },
+ "guion_vivo": {
+  "tono": "compañero de asiento que te cuenta un secreto antes de despegar",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "volás sentado adentro de un globo muy bien inflado"
+  ],
+  "chistes": [
+   "La que tocás con la nariz",
+   "la capa del medio descansa"
+  ],
+  "giro": "si la de afuera se rompiera, aguanta ella",
+  "remate": "No era una falla: ese agujero era el plan",
+  "curva": "agujero → ¿a propósito? → mirá abajo → tres capas → la de la nariz → quién aguanta → tres veces más → globo → descansa → plan B → foto → era el plan"
+ },
+ "remate_alternativas": [
+  "El agujero más tranquilizador del avión.",
+  "La próxima, saludalo."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "misterio que se resuelve por capas, de adentro hacia afuera",
+  "preguntas_abiertas": [
+   "¿A diez mil metros?",
+   "¿Y quién aguanta la fuerza del aire?"
+  ],
+  "revelaciones": [
+   "Son tres capas de acrílico",
+   "si la de afuera se rompiera, aguanta ella"
+  ],
+  "dato_mas_fuerte_escena": 10,
+  "interrupcion": "s09: la capa pinchada es la que descansa, no la que falla"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve al 'agujero' y a la 'ventanilla' de la primera frase"
+ },
+ "compartible": {
+  "tipo": "util",
+  "motivo": "se comprueba en el próximo vuelo",
+  "a_quien": "el que siempre pide ventanilla"
+ },
+ "primera_frase": "afirma"
+}
