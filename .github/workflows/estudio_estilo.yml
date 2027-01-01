@@ -21,7 +21,7 @@ jobs:
       - name: Dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q -U yt-dlp opencv-python-headless numpy "scenedetect[opencv]" faster-whisper "av==19.1.0"
+          pip install -q -U yt-dlp opencv-python-headless numpy "scenedetect[opencv]" faster-whisper "av==18.1.1"
       - name: Bajar videos de referencia (solo al runner)
         env: {FUENTES: '${{ inputs.fuentes }}', MAX: '${{ inputs.maximo }}'}
         run: |
