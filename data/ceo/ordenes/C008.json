@@ -1,0 +1,24 @@
+{
+ "id": "C008",
+ "fecha": "2027-01-01",
+ "estado": "pendiente",
+ "prioridad": 0,
+ "urgente": true,
+ "titulo": "Orden de Felipe 01/01: estilo Shorts 2D cine permanente + 2 largos explicativos por semana (tope 10:00) + portadas con FORGEGUI/ChatGPT en todo",
+ "decision": "Orden directa del dueño (correo 01/01/2027 00:44 UTC = 31/12 21:44 ART). Manda sobre la recomendación de Gerencia del 31/12 de no producir más largos. 'El segundo estilo (no Roblox)' = el otro estilo nuevo de C006: Shorts/largos con motor2d + estilo cine (skills/short-datos-curiosos-cine, skills/largo-explicativo). Roblox sigue en pausa por la orden del 27/12.",
+ "que_hacer": [
+  "1. SHORTS: producción regular del estilo motor2d/cine, ya vigente (2 por día, 3 plataformas). Se mantiene y es permanente; leer skills/short-datos-curiosos-cine antes de cada guion.",
+  "2. LARGOS: 2 por semana, lunes 18:00 y jueves 18:00, SOLO explicativos e informativos (skills/largo-explicativo), de 6:00 a 10:00 y NUNCA más de 10:00 (600 s). R02 ya lo controla (gate.py, rules.json v8). Gancho desde el segundo 1, sin introducción larga ni relleno, edición dinámica. Primer jueves: 07/01 (L011), pedido ≥ 48 h antes (subir el 05/01 como máximo).",
+  "3. L010 (684,5 s, pedido P064, programado 04/01) SUPERA el tope de 10:00: NO subirlo ni programarlo tal como está. Rehacerlo recortado a ≤ 600 s (sacar escenas de menor valor, no acelerar la voz ni recortar pausas), nuevo pedido y GATE PASS. Si no da el tiempo para el 04/01, corre al jueves 07/01 y L011 al lunes 11/01. Si existe algún upload de L010 ya hecho, avisar en el informe.",
+  "4. PORTADAS: FORGEGUI/ChatGPT para TODAS las piezas, Shorts y largos, 16:9 y 9:16, llamativas, relacionadas con el contenido y pensadas para CTR (skills/miniaturas-y-portadas; créditos YA incluidos en sus suscripciones, autorizados en C006; nada de comprar extra). Si se agotan, ElevenLabs/ChatGPT como respaldo, y solo si nada de eso está disponible el render propio de produce.py; decirlo en el informe.",
+  "5. AUTONOMÍA: investigación, temas, planificación, guiones, producción, edición, portadas y programación sin consultar a Felipe.",
+  "6. Informe: contar avance del primer largo nuevo y la portada; medir largos por retención (no concluir con < 5 piezas)."
+ ],
+ "avance": [
+  {
+   "fecha": "2027-01-01",
+   "que": "Orden anotada. Hecho: gate.py R02 y rules.json v8 (largos 360-600 s), skill largo-explicativo regenerada, orden en CLAUDE.md, slots de jueves 07/01 y 11/01 en el calendario. Pendiente para Producción: rehacer L010 ≤ 600 s y guionar L011."
+  }
+ ],
+ "resultado": null
+}

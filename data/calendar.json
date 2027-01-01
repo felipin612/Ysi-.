@@ -1,1408 +1,1428 @@
 {
- "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2026-12-31T08:20:00-03:00",
- "slots": [
-  {
-   "fecha": "2026-12-02",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L001",
-   "plataformas": [
-    "youtube"
-   ]
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S001",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L001. YA PROGRAMADO en Buffer. Si L001 no queda programado para hoy 18:00, mover estos 3 posts (updatePostSchedule) a después del estreno de L001.",
-   "buffer": {
-    "youtube": "6b100ada2aec3e7dab99b25a",
-    "instagram": "6b100ae82aec3e7dab99b87b",
-    "tiktok": "6b100ae8e982dcd4e47ed648"
-   }
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S004",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ]
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S002",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L001"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S005",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ]
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L002",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L002 (I030, psicología, tema stickman): guion verificado el 02/12 (regla de 48 h); S004 del jueves funciona como adelanto"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S003",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L001"
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S006",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L002 (sale después del estreno del 04/12)"
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S007",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "adelanto de L003 (Randy Gardner); no dice 'video completo' porque sale antes del largo"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S009",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Categoría H (I035, el mate en números), tema flat. Pedido P010. | 05/12: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b13ecc167dfba605a88fe1c",
-    "instagram": "6b13ecc2290714f15317d80a",
-    "tiktok": "6b13ecc2ef6176db34ec2f7c"
-   }
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S008",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L002 (ya estrenado el 04/12), tema stickman. Pedido P010. | 05/12: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b13ecc38376aa575d398b64",
-    "instagram": "6b13ecc31a3bc28f858b12ae",
-    "tiktok": "6b13ecc487057e4ad9c992b6"
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S010",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I020 Tsutomu Yamaguchi (cat. E, tema noche). Pedido P011. Sin YouTube: el 07/12 YouTube ya tiene L003 18:00 y S011 19:30 (Buffer rechazó el 3.er post de YouTube del 04/12 por límite diario). | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
-   "buffer": {
-    "instagram": "6b1454bd6f7991d6c5cd09b9",
-    "tiktok": "6b1454beb4760ec00e0268cb"
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L003",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L003 ¿Y si dejaras de dormir? (I005, hipotéticos, tema noche). Pedido subido el 03/12 (>= 48 h antes). 04/12: P008 falló por peso (153 MB > 100 MB); se vuelve a producir como P009 con voz Charon. | 04/12 15:17: P009 listo, hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, lunes 18:00).",
-   "buffer": {
-    "youtube": "6b1303a488def3dc6eb9cb12"
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S011",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L003 (sale después del estreno de las 18:00), tema flat. Pedido P011. | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b1454bf6f7991d6c5cd0a14",
-    "instagram": "6b1454bfb4760ec00e026973",
-    "tiktok": "6b1454c06f7991d6c5cd0ad9"
-   }
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S013",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I047 QWERTY (cat. E, tema noche). Pedido P012 (06/12). | 06/12 11:43: hoja de control y portada revisadas (GATE PASS, release p-S013), PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b154a69917a597febb84184",
-    "instagram": "6b154a691835e1e9e944ef3a",
-    "tiktok": "6b154a6a8f3fff7d72e9b7a1"
-   }
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S012",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L003 (delfines y fragatas; L003 sale el 07/12 18:00), tema stickman. Pedido P012 (06/12). | 06/12 11:26: hoja de control y portada revisadas (GATE PASS, release p-S012), PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b1546461835e1e9e942ee88",
-    "instagram": "6b154647917a597febb65cd2",
-    "tiktok": "6b1546486f7991d6c53cf6e0"
-   }
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S014",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I046 pulpo: tres corazones y sangre azul (cat. A, serie datos, tema stickman). Pedido P014 (07/12). | 07/12 15:20: hoja de control y portada revisadas (GATE PASS), PROGRAMADO en Buffer (el archivo se había borrado de la rama publicar y se repuso).",
-   "buffer": {
-    "youtube": "6b16f8aed77e45e9d1b048c2",
-    "instagram": "6b16f8afd77e45e9d1b04964",
-    "tiktok": "6b16f8b0fe1b18a6f1a67c5d"
-   }
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L004",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L004 ¿Y si los aztecas hubieran derrotado a Cortés? (I021, cat. E, tema flat). Pedido P013 subido el 06/12 (>= 48 h antes). | 07/12 08:00: P013 listo (GATE PASS), hoja de control y portada revisadas, capítulos con tiempos en la descripción, PROGRAMADO en Buffer.",
-   "buffer": {
-    "youtube": "6b168f3d4d9287d7b74ce55e"
-   }
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S015",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L004 (Cortés no conquistó solo; sale después del estreno de las 18:00), tema noche. Pedido P014 (07/12). | 07/12 15:20: NO programado: tarjeta de íconos cortada en el cuadro vertical (escena s06). Arreglado el render; se vuelve a producir en P016 y se programa al quedar listo. | 08/12 07:50: P016 listo, hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG 19:30, TikTok 21:00).",
-   "buffer": {
-    "youtube": "6b17e0b02ad9763be733f6d3",
-    "instagram": "6b17e0b18962363c25007859",
-    "tiktok": "6b17e0b18962363c250078ae"
-   },
-   "nota_youtube": "YouTube falló en Buffer (límite diario); subido por Windsor 10/12, sale 10/12 16:00 (9MU4TUptA5c)"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S016",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I040 aguinaldo (cat. H, serie datos, tema flat). Pedido P017 (08/12). Sin remisión al largo. | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YT+IG+TikTok)"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S017",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I050 bostezo (cat. C, serie datos, tema stickman). Pedido P017 (08/12). Sin remisión al largo. | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YT+IG+TikTok)"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S018",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "I045 cielo azul y atardecer azul en Marte (cat. D, serie datos, tema noche). Pedido P019 (09/12). Sin remisión al largo (R15). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "buffer": {
-    "youtube": "6b193ec13f34dee2e898618f",
-    "instagram": "6b193ed36d02bc7ff131ad12",
-    "tiktok": "6b193ed46d02bc7ff131ade1"
-   }
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L005",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L005 ¿Y si pudieras vivir 500 años? (I003, cat. A, tema stickman). Pedido P015 subido el 07/12 (>= 48 h antes). Primera pieza con ilustraciones/stickers temáticos (orden de Felipe 07/12). | 07/12 15:20: P015 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, viernes 18:00).",
-   "buffer": {
-    "youtube": "6b16f8c0b7b5a4d8d64d090c"
-   }
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S019",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "tráiler de L005 (tiburón de Groenlandia, cat. A, tema flat; largo_relacionado L005, sale después del estreno de las 18:00). Pedido P019 (09/12). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "buffer": {
-    "youtube": "6b193ed53f34dee2e898702b",
-    "instagram": "6b193ed576780be08da92928",
-    "tiktok": "6b193ed66d02bc7ff131aef7"
-   },
-   "nota_youtube": "YouTube por Windsor (límite diario de Buffer en días de largo): el ciclo del 11/12 sube S019_v4 con publish_at 19:30 y pasa a borrador el post de Buffer 6b193ed53f34dee2e898702b | 11/12 07:54: HECHO. Windsor bxC1kr19LKo (privado, publish_at 19:30); post de Buffer en borrador.",
-   "youtube_windsor": "bxC1kr19LKo"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S020",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "flamencos (I048, cat. A, stickman), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "pedido": "P021",
-   "buffer": {
-    "youtube": "6b1aec9d3fbcff3fb6cdcc9f",
-    "instagram": "6b1aeca33fbcff3fb6cdd652",
-    "tiktok": "6b1aeca44fb2852ce16159b3"
-   }
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S021",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Gemínidas (I054, cat. D, noche), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "pedido": "P021",
-   "buffer": {
-    "youtube": "6b1aecb27e13a012529d46f8",
-    "instagram": "6b1aecb37ff66efb369436a3",
-    "tiktok": "6b1aecb34fb2852ce16162e8"
-   }
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S022",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Vucetich y el caso Rojas (I044, cat. H, flat), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "pedido": "P021",
-   "buffer": {
-    "youtube": "6b1aecc27ff66efb3694426e",
-    "instagram": "6b1aecc37ff66efb36944270",
-    "tiktok": "6b1aecc37e13a012529d508e"
-   }
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S023",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "aviones a 11 km (I049, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
-   "pedido": "P021",
-   "buffer": {
-    "youtube": "6b1aecd2ab704ba415725f07",
-    "instagram": "6b1aecd27e13a012529d53e1",
-    "tiktok": "6b1aecd3469d3ea2d4f1ddc4"
-   }
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S024",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Ushuaia sin noche en el solsticio (I055, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). | 12/12 07:55: hoja de control revisada; Buffer YT 12:30 (6b1d27ef…), IG 12:30, TT 13:00.",
-   "pedido": "P022"
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L006",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L006 ¿Y si pudieras leer las mentes durante un día? (I008, cat. C, tema noche). Pedido P018 subido el 08/12 (6 días antes). | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YouTube, con capítulos)"
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S025",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "la centolla desciende de un cangrejo ermitaño (I059, cat. A, flat), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). Día de largo: YouTube por Windsor (upload_video, publish_at 19:30), IG y TikTok por Buffer. | 12/12 07:55: hoja de control revisada; Buffer IG 19:30, TT 21:00. Día de largo: YouTube por Windsor (upload_video privado + publish_at ~20:00) en el ciclo de las 19:30 del 14/12, DESPUÉS de las 19:45. | 15/12: la subida a YouTube por Windsor del 14/12 no se hizo; queda en el backlog de YouTube.",
-   "pedido": "P022"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S026",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Qué es El Niño? (I058, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P024 (12/12). Día siguiente a largo (L006): YouTube a las 13:00 si el conteo de 24 h lo pide. | 12/12 15:17: programado en Buffer (Vigilancia tarde). YouTube 13:00 (día siguiente a largo). | 15/12 15:17: YouTube rechazado a las 13:00 (límite diario, 1 subida previa en 24 h); reprogramado una vez al 22/12 12:30 ART. IG y TikTok publicados. | 17/12 08:00: YouTube de S026 movido del 22/12 al 27/12 20:00 (L007 ocupa la subida del 21/12 20:00; 22/12 19:30 quedaba a 23,5 h).",
-   "pedido": "P024"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S027",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "la medialuna no nació en Viena en 1683 (I060, cat. E, noche), serie datos, sin remisión al largo (R15). Pedido P024 (12/12). | 12/12 15:17: programado en Buffer (Vigilancia tarde). | 16/12: publicado en YouTube (ysC1PWzit9Q), IG y TikTok.",
-   "pedido": "P024"
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S028",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Por qué no podés hacerte cosquillas? (I064, cat. C, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG/YT 12:30, TikTok 13:00; Vigilancia tarde). | 16/12 15:15: IG y TikTok publicados. YouTube rechazado 12:30 (daily posting limit, 1 sola subida previa en 24 h); reprogramado una vez al 24/12 19:30 ART.",
-   "pedido": "P025"
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L007",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "L007 ¿Y si la IA hiciera todos los trabajos? (I017, cat. D, tema flat). Pedido P020 subido el 09/12 (7 días antes). | 17/12 08:00: L007 reprogramado en Buffer (mismo post) al LUNES 21/12 20:00 ART: ocupa el largo del lunes; 20:00 y no 18:00 para dejar ≥ 24 h después de S024 (20/12 19:30)."
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S029",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "birome = Bíró + Meyne (I043, cat. H, stickman). Día de largo (L007): YouTube por Windsor después de las 19:45, IG y TikTok por Buffer, serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: IG y TikTok programados en Buffer; YouTube pendiente por Windsor el 16/12 después de las 19:45 (ciclo de las 19:30). | 16/12 15:15 (Vigilancia): NO subir hoy a YouTube por Windsor (L007 18:00 + 3 rechazos seguidos con 1 subida en 24 h). YouTube de S029 pasa al backlog (después del 26/12).",
-   "pedido": "P025"
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S030",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P025",
-   "nota": "más cerca del Sol en enero y el norte en invierno (I056, cat. D, noche). Día siguiente a largo: YouTube 13:00 si el conteo de 24 h lo pide, serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG 12:30; YouTube y TikTok 13:00, día siguiente a largo). | 16/12 15:15: YouTube movido al 25/12 19:30 (1 subida por día, a la noche)."
-  },
-  {
-   "fecha": "2026-12-17",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S031",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P025",
-   "nota": "Tsutomu Yamaguchi, dos bombas (I065, cat. E, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG/YT 19:30, TikTok 21:00; 2 subidas previas en 24 h). | 16/12 15:15: YouTube se mantiene 17/12 19:30 (única subida de YouTube del 17/12). | 17/12 08:00: YouTube de S031 adelantado a 17/12 17:30 para dejar ≥ 24 h antes de L008 (18/12 18:00)."
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S032",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Por qué la cebolla te hace llorar? (I066, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). | 14/12 09:15: hoja de control y vista móvil revisadas (GATE PASS, audio aceptado); programado en Buffer (IG/YT 12:30, TikTok 13:00). | 16/12 15:15: YouTube movido al 26/12 19:30.",
-   "pedido": "P026"
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L008",
-   "plataformas": [
-    "youtube"
-   ],
-   "pedido": "P023",
-   "nota": "L008 ¿Y si Nokia hubiera dicho que sí? (I026, cat. G, tema stickman). Pedido P023 subido el 11/12 (7 días antes). | 12/12 15:17: programado en Buffer (Vigilancia tarde)."
-  },
-  {
-   "fecha": "2026-12-18",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S033",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Por qué todo cuesta 2,99? (I067, cat. C, neon), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día de largo (L008): YouTube por Windsor después de las 19:45; contar subidas de 24 h. | 14/12 09:15: hoja de control revisada; IG 19:30 y TikTok 21:00 programados en Buffer. YouTube: Windsor el 18/12 después de las 19:45 (ciclo de la tarde). | 16/12 15:15: NO subir a YouTube por Windsor el 18/12 (día de L008); YouTube al backlog.",
-   "pedido": "P026"
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S034",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P026",
-   "nota": "¿Por qué se arrugan los dedos en el agua? (I068, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día siguiente a largo (L008): YouTube 13:00 si el conteo de 24 h lo pide. | 14/12: listo (GATE PASS, audio aceptado, hoja revisada); sin programar porque Buffer tiene 10/10 por canal: programar cuando salgan los del 14-15/12. | 14/12 tarde: Instagram 12:30 y TikTok 13:00 programados en Buffer (hoja P027 revisada); YouTube pendiente (canal 10/10). | 16/12 15:15: YouTube movido a 19/12 19:30 (25,5 h después de L008). | 19/12 08:00: IG y TikTok salieron 19/12 02:17 (envío inmediato de la sesión de madrugada); YouTube quedó en error por límite diario (L008 subido de madrugada) → reprogramado 22/12 19:30."
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S035",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P026",
-   "nota": "vitel toné piamontés (I039, cat. H, flat, voz Juanchi), estacional 18–23/12, serie datos, sin remisión al largo (R15). Pedido P026 (14/12). | 14/12: listo (GATE PASS, audio aceptado, hoja revisada); sin programar porque Buffer tiene 10/10 por canal: programar cuando salgan los del 14-15/12. | 16/12 08:00: YouTube programado 23/12 12:30 (Buffer 6b226df0…68e8; máx. 1 Short de YouTube por día; vitel toné dentro de la ventana estacional). | 16/12 15:15: YouTube movido a 23/12 19:30."
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S045",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Hay que esperar una hora para nadar después de comer? (I073, cat. A, ocaso, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). YouTube 12:30 ocupado por S024 (reprogramado): S036 a YouTube por Windsor o a las 13:00 según el conteo de 24 h | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) | 14/12: el post de YouTube de este horario lo ocupa S024 (rechazado el 14/12 por límite de YouTube, reprogramado una vez); el corto nuevo de este horario va a Instagram y TikTok y a YouTube en otro hueco. | 15/12 15:17: IG 20/12 12:30 y TikTok 20/12 13:00 programados en Buffer (Vigilancia tarde). YouTube pendiente (backlog). | 16/12 15:15: YouTube de S024 movido a 20/12 19:30. | 20/12 08:00: S036 IG/TikTok salieron 19/12 19:14 (envío manual de Felipe desde Buffer; no es alerta). Este horario pasa a S045 (pierna dormida, P033): IG 12:30 (6b27b3f6544619e160ffc44b) y TikTok 13:00 (6b27b3f7544619e160ffc469). S036 YouTube programado 20/12 19:30 (6b27b3f8ba690c34a13bb1dc).",
-   "pedido": "P033"
-  },
-  {
-   "fecha": "2026-12-20",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S047",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Truco: mentir y señas valen (I042, cat. H, stickman, voz Juanchi, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 16/12 08:00: programado IG 20/12 19:30 y TikTok 20/12 21:00; YouTube en espera (máx. 1 Short de YouTube por día; 20/12 ya tiene S024). | 20/12 08:00: S037 IG/TikTok salieron 19/12 19:15 (envío manual). Este horario pasa a S047 (cerebro congelado, P035): IG 19:30 (6b27b3f7544619e160ffc515) y TikTok 21:00 (6b27b3f8ba690c34a13bb1db). YouTube 19:30: S036 (24 h después de S024).",
-   "pedido": "P035"
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S048",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "Úrsidas: lluvia de estrellas que no se ve desde Argentina (I061, cat. D, noche, estilo cine; pico 22/12), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Candidato: I061 Úrsidas (pico 22/12). | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 16/12 15:15: IG 21/12 12:30 y TikTok 21/12 13:00 programados en Buffer (Vigilancia tarde; hoja de control revisada en P028). YouTube: backlog. | 20/12 08:00: S038 IG/TikTok salieron 19/12 19:16 (envío manual). Este horario pasa a S048 (pedido P036, producción 20/12). | 20/12 08:30: P036 listo (GATE PASS, audio aceptado, hoja, cuadros y vista en celular revisados). S048 ¿por qué se te pone la piel de gallina? (I082, A, flat): IG 21/12 12:30 (6b27bc258853afb10b2996c8) y TikTok 13:00 (6b27bc258853afb10b2996c9). YouTube: backlog (21/12 tiene L007).",
-   "pedido": "P036"
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L007",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "pendiente: LARGO del lunes (orden 13/12: 1–2 por semana). Pedido a más tardar el 19/12 18:00 (48 h). Voz: ElevenLabs solo si sobra cupo tras la reserva de Shorts; si no, Chatterbox. | 16/12: L009 sin escribir; el ciclo de Producción del 17/12 lo escribe y sube el pedido (plazo 19/12 18:00). | 17/12 08:00: el largo del lunes 21/12 es L007 (ya producido, no salió el 16/12 por el límite de YouTube), a las 20:00 ART. L009 pasa al lunes 28/12 (pedido a más tardar 26/12 18:00).",
-   "hora_real": "20:00"
-  },
-  {
-   "fecha": "2026-12-21",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S039",
-   "plataformas": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "¿Por qué te da hipo? Osborne 68 años (I070, cat. A, flat + rayosx/archivo, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). Día de largo: YouTube por Windsor después de las 19:45. | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Día de largo: YouTube por Windsor. | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 17/12 08:00: IG 21/12 19:30 (6b23bf2ac4a09de3c85b0aab) y TikTok 21/12 21:00 (6b23bf2ac4a09de3c85b0aac) programados en Buffer. YouTube: backlog. | 20/12 08:00: S039 IG salió 19/12 19:17 (envío manual); TikTok sigue programado 21/12 21:00. | 20/12 15:16: YouTube de S039 programado 29/12 19:30 por Buffer (6b281b8c544619e1602a634d); queda 1 cupo de YouTube en Buffer para L009 (28/12)."
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S042",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P029",
-   "nota": "22/12 Gerente General: reemplaza a S040 (tema repetido). Ya movido en Buffer. | Antes: ¿Por qué bostezamos y por qué se contagia? (I069, cat. A, stickman, estilo cine), serie datos, sin remisión al largo (R15). Pedido P029 (16/12). YouTube: el 22/12 ya tiene S026 12:30 → el YouTube de S040 va al primer día libre (máx. 1 Short de YouTube por día). | 16/12 08:20: listo (P029); GATE PASS y audio aceptado; hoja de control y vista en celular revisadas. | 16/12 15:15: YouTube de S026 movido a 22/12 19:30 (después de L009 del 21/12 18:00). | 17/12 15:15: IG 22/12 12:30 (6b2426945a85e6ebc5a2f88a) y TikTok 22/12 13:00 (6b242695f37d72205bd7f8e6) programados en Buffer (Vigilancia tarde). YouTube: backlog.",
-   "pieza_anterior": "S040"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S049",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P030",
-   "nota": "22/12 Gerente General: reemplaza a S041 (tema repetido). Ya movido en Buffer. | Antes: ¿Por qué el cielo es celeste y el atardecer naranja? (I071, cat. D, ocaso, estilo cine, gancho Luna), serie datos, sin remisión al largo (R15). Pedido P029 (16/12). YouTube en espera (máx. 1 por día). | 16/12 08:40: listo (P030, versión corregida: Marte sin globo tipo Tierra); GATE PASS y audio aceptado; hoja de control revisada. | 17/12 15:15: sin programar: IG y TikTok 10/10 en Buffer tras S040. Programar en el próximo ciclo (se liberan cupos cuando salen S031 hoy 19:30/21:00 y S032 mañana). | 18/12 08:00: IG 22/12 19:30 (6b2510b647b7af46067aa9c8) y TikTok 22/12 21:00 (6b2510b7d38ef6b5393452c1) programados en Buffer (se liberó 1 cupo por canal al salir S031). YouTube: backlog.",
-   "pieza_anterior": "S041"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S050",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P038",
-   "nota": "¿Por qué te despertás justo antes de que suene la alarma? (I087 viral, cat. A, noche, Remotion). 22/12: IG 23/12 12:30 (6b2a63e425c10d342ee6e560) y TikTok 13:00 (6b2a63e58c14d634a8604a13) programados. YouTube: por Windsor después del 28/12 (C002). | pendiente URGENTE: Short nuevo para Instagram y TikTok (S042 se adelantó al 22/12). Producir en el ciclo del 22/12. | Antes: ¿Es cierto que usamos solo el 10 % del cerebro? (I077, cat. C, neon, estilo cine), serie datos, sin remisión al largo (R15). Pedido P031 (17/12), voz Marcos por conector. YouTube: 23/12 ya tiene S035 19:30 → YouTube de S042 al backlog (1 subida por día). | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: IG 23/12 12:30 (6b25781f582f23ac1bfb027e) y TikTok 23/12 13:00 (6b25781f582f23ac1bfb0280) programados en Buffer (Vigilancia tarde; se liberó 1 cupo por canal al salir S032). YouTube: backlog.",
-   "pieza_anterior": "S042"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S043",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P031",
-   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El día más caluroso de Buenos Aires: 43,3 °C el 29/01/1957 (I051, cat. H, flat + archivo, estilo cine, voz Martin), serie datos, sin remisión al largo (R15). Pedido P031 (17/12). YouTube al backlog. | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: sin programar (IG/TikTok 10/10 tras S042); se programa cuando salga S033 esta noche (próximo ciclo). | 19/12 08:00: IG 23/12 19:30 y TikTok 21:00 programados en Buffer (cupo liberado por S034). YouTube: backlog."
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S044",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P032",
-   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El pan dulce nació en Milán (I063, cat. H, stickman + archivo, estilo cine, voz Martin), estacional Nochebuena, serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: 24/12 ya tiene S028 19:30 → backlog (1 subida por día). | 18/12 08:55: listo (P032); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: IG 24/12 12:30 y TikTok 13:00 programados en Buffer. YouTube: backlog."
-  },
-  {
-   "fecha": "2026-12-24",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S051",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P041",
-   "nota": "22/12: P040 listo (GATE PASS, audio aceptado, cuadros y portada revisados). IG 24/12 19:30 (6b2a6a733471993f9bff2047) y TikTok 21:00 (6b2a6a74f8057d7efacdd669) programados. YouTube: por Windsor después del 28/12. | ¿Por qué huele la transpiración? (I085, cat. A, ocaso, PILOTO MOTOR 2D). 22/12: P038 pasó el GATE pero la portada cortaba el texto; versión corregida en P039. | pendiente: Short nuevo para Instagram y TikTok (S049 se adelantó al 22/12). | Antes: ¿Por qué se te duerme la pierna? (I078, cat. A, noche + rayosx, estilo cine, voz Marcos), serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: backlog. | 18/12 08:55: listo (P032, versión corregida P033: texto del gancho ya no se corta); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S043/S044); entra cuando salga S035 esta noche. | 20/12 08:00: S045 se adelantó al 20/12 12:30. Este horario pasa a S049 (pedido P036). | 20/12 08:30: P036 listo. S049 ¿por qué el mar es salado y los ríos no? (I083, D, stickman): IG 24/12 19:30 (6b27bc26425e7504c49ea84e) y TikTok 21:00 (6b27bc26ba690c34a13ef8ae). YouTube: backlog. | 22/12 15:16 ART: video cambiado a v4 (P041, motor2d con personaje a color; GATE PASS, audio aceptado, hoja revisada) en IG y TikTok (asset Buffer 6b2abe63e49620b832bd692f).",
-   "pieza_anterior": "S049"
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S046",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | ¿Por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, estilo cine, voz Marcos), estacional fiestas, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog (1 subida por día). | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 15:16: IG 25/12 12:30 (6b281b75544619e1602a5acd) y TikTok 13:00 (6b281b75c7a6e541bd54f6eb) programados en Buffer (Vigilancia tarde; cupo liberado por S045). YouTube: backlog.",
-   "pedido": "P034"
-  },
-  {
-   "fecha": "2026-12-25",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S052",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 19 cuadros mirados). | 23/12 08:31: listo (P043 v2, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b2bb0f9366f7359f714219b) y TikTok 21:00 (6b2bb0fab55a186b85659804) programados. | 23/12: S052 ¿Por qué se te pega una canción? (I088 viral, cat. A, neon, MOTOR 2D, voz Marcos). Pedido P042. YouTube: segunda vía. | pendiente: Short nuevo para IG y TikTok, ciclo de Producción del 23/12 (con motor 2D si S051 queda aprobado: alternar motores, C001). | ¿Por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, estilo cine, voz Marcos), verano, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog. | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 08:00: S047 se adelantó al 20/12 19:30. Horario libre: pieza nueva en el ciclo del 21/12.",
-   "pedido": "P048"
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S053",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "pedido": "P048",
-   "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía. | 23/12 08:22: listo (GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b2baef0ea1d4f2684ab9106) y TikTok 13:00 (6b2baef10b284fb40bd61a88) programados."
-  },
-  {
-   "fecha": "2026-12-26",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S054",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "25/12: archivo reemplazado en Buffer (P046, orden C004: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 24/12 08:18: listo (P044, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 19:30 (6b2cff69f3f624c49fd8addb) y TikTok 21:00 (6b2cff6a2880381f195119d2) programados. | 24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
-   "pedido": "P046"
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S055",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "25/12 11:12: listo (P051, GATE PASS, audio aceptado, cuadros y portada revisados). IG 12:30 (6b2e79ab9150bd720a44a5f9) y TikTok 13:00 (6b2e79ab9150bd720a44a5fb) programados. | 25/12: S055 ¿De dónde sale la palabra che? (I092, cat. H, ocaso, Remotion, voz Martin). Pedido P047. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 25/12, con Remotion (alternancia C001). Propuesta: I084 (auto al sol, D) o I092 (\"che\", H).",
-   "pedido": "P051"
-  },
-  {
-   "fecha": "2026-12-27",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S056",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "25/12 11:12: listo (P050, GATE PASS, audio aceptado, cuadros y portada revisados). IG 19:30 (6b2e79ac2b0a871074d6725f) y TikTok 21:00 (6b2e79ac2b0a871074d67260) programados. | 25/12: S056 ¿Por qué ves caras en los enchufes? (I089 viral, cat. A, flat, MOTOR 2D, voz Marcos). Pedido P047. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 25/12, con motor 2D (alternancia C001). Propuesta: I089 (caras en objetos, primera del ranking viral).",
-   "pedido": "P050"
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S057",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "26/12 08:41: listo (P056 v3, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 12:30 (6b2fa7ed3b7750b7eaf6b45d) y TikTok 13:00 (6b2fa7ed1190b2fe8401149c) programados. | 26/12: S057 ¿Por qué el último bocado siempre parece el más rico? (I094 viral, cat. C, noche, Remotion, voz Marcos). Pedido P052. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 26/12, con Remotion (alternancia C001); no cat. A.",
-   "pedido": "P056"
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L009",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "25/12 10:58: versión con Luca puesta en Buffer (P049, GATE PASS, audio aceptado, 13:59). | 25/12: P049 en producción con la voz de Luca. Reemplazar el archivo en Buffer (6b2d61a1a2e9933895fbfa90) con GATE PASS y audio aceptado; si el 28/12 18:00 no está, pasarlo de día. | 24/12: L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, noche, Remotion). Pedido P045. Programar en Buffer 21:50. | 23/12: tema elegido I001 (¿Y si la Tierra dejara de girar por un segundo?, 76,0). Guion y pedido en el ciclo del 24/12 (tope 26/12 18:00). | 22/12 Gerente General: programar L009 en Buffer a las 21:50 (24 h 10 min después de S026, 27/12 21:40). | pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026). | 24/12 15:17 (vigilancia): programado en Buffer YouTube 28/12 21:50 ART (6b2d61a1a2e9933895fbfa90, regularVideo, cat. 28, IA), tras mirar hoja de control y vista móvil.",
-   "hora_real": "21:50",
-   "idea": "I001",
-   "pedido": "P049"
-  },
-  {
-   "fecha": "2026-12-28",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S058",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "26/12 08:22: listo (P053, GATE PASS, audio aceptado, 21 cuadros y portada revisados). IG 19:30 (6b2fa34273b72b98a4151274) y TikTok 21:00 (6b2fa34320526577bbc164c1) programados. | 26/12: S058 ¿Por qué la arena te quema los pies y el mar no? (I086, cat. D, stickman, MOTOR 2D, voz Marcos). No es la pieza Roblox: esa va el 29/12 16:00 (C005). Pedido P053. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 26/12, con motor 2D (alternancia C001) o prueba Roblox (C005) si el módulo ya está.",
-   "pedido": "P053"
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S060",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "27/12 08:19: listo (P057, GATE PASS, audio aceptado, 22 cuadros revisados). IG 12:30 (6b30f456e1a66c0620b82534) y TikTok 13:00 (6b30f456099bea9d03fac770) programados. Remotion, voz Martin. | pendiente: Short nuevo, ciclo del 27/12, con Remotion (alternancia C001). Propuesta: I091 (cenar tarde, H) o I076 (pochoclo, D).",
-   "idea": "I091",
-   "pedido": "P057"
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "16:00",
-   "tipo": "corto",
-   "pieza": "S062",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "27/12 15:16: IG y TikTok pasados a BORRADOR en Buffer (orden de Felipe 27/12 13:06: Roblox en pausa hasta que elija las voces). Reprogramar solo con la voz elegida. | 27/12 09:42: S062 \"En este pueblo está prohibido mirar el reloj\", primera pieza en 3D (P059, GATE PASS, audio aceptado, 33 cuadros revisados). IG (6b3107c23e18cd5004ac4fe4) y TikTok (6b3107c37ef1858d8516f9c4) 16:00 programados. ADICIONAL. | 26/12 Gerente General: lugar sin pieza. S059 se retiró de Buffer por orden de Felipe (nunca se publicó) y se rehace en 3D con otro ID (C006). Es un lugar adicional: no es un hueco. | 26/12 08:41: listo (P054, GATE PASS, audio aceptado, 17 cuadros revisados). IG (6b2fa7ee2b0a8710743b8f99) y TikTok (6b2fa7ee73b72b98a416b9ce) 16:00 programados. | 26/12: S059 En este pueblo nadie mira el reloj (C005, ADICIONAL, ficción, voz Santiago). Pedido P054. Al quedar listo: mirar cuadros y programar IG y TikTok 16:00. No va a YouTube.",
-   "pedido": "P059",
-   "idea": "I098",
-   "estado": "programado"
-  },
-  {
-   "fecha": "2026-12-29",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S061",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "27/12 08:19: listo (P058, GATE PASS, audio aceptado, 22 cuadros revisados). IG 19:30 (6b30f457bdeb193644ab0647) y TikTok 21:00 (6b30f457e1a66c0620b82536) programados. MOTOR 2D, voz Marcos. | pendiente: Short nuevo, ciclo del 27/12, con motor 2D (alternancia C001).",
-   "idea": "I095",
-   "pedido": "P058"
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S063",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "28/12 08:31: listo (P061, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b3248505e47106afe6785ab) y TikTok 13:00 (6b32485171989f3988186a7f) programados. | 28/12: S063 doce uvas (cat. E, neon/archivo, MOTOR 2D, voz Marcos). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (desde hoy 3 de cada 4 con motor 2D, C001). Propuesta: I096 (doce uvas: sale el 30 o el 31/12, o se descarta).",
-   "idea": "I096",
-   "pedido": "P061"
-  },
-  {
-   "fecha": "2026-12-30",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S064",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "28/12 08:31: listo (P061, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b324851c62895d0de6b77b6) y TikTok 21:00 (6b324853566862e1b5c6f4f3) programados. | 28/12: S064 ventilador (cat. D, ocaso, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs, C006 D). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (C001). Propuesta: I074 (ventilador).",
-   "idea": "I074",
-   "pedido": "P061"
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S065",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "29/12 08:28: listo (P062, GATE PASS, audio aceptado, 24 cuadros y portada mirados). IG 12:30 (6b339954fca14a42e2e45d57) y TikTok 13:00 (6b339955915474806abb5e89) programados. | 29/12: S065 año nuevo (cat. E, noche/archivo, MOTOR 2D, voz Marcos). Pedido P062. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine. Propuesta: I101 (por qué el año arranca el 1 de enero).",
-   "idea": "I101",
-   "pedido": "P062"
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S066",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "29/12 08:28: listo (P062, GATE PASS, audio aceptado, 26 cuadros y portada mirados). IG 19:30 (6b33995520d34eac647f6dac) y TikTok 21:00 (6b339956fca14a42e2e45dad) programados. | 29/12: S066 pochoclo (cat. D, stickman/rayosx, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs). Pedido P062. Los dos del 31/12 van con motor 2D: uno del 01/01 va con Remotion para respetar 3 de cada 4. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine o Remotion (C001: 3 de cada 4 con motor 2D; S063 y S064 van con motor 2D, así que 1 de los 2 del 31/12 puede ir con Remotion). Propuesta: I076 (pochoclo) o I072 (vidrio empañado).",
-   "idea": "I076",
-   "pedido": "P062"
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S067",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "30/12 09:54: listo (P065 v2, GATE PASS, audio aceptado). IG 12:30 (6b34fec9066df54c827e134d) y TikTok 13:00 (6b34feca2d966fc1e39b6573) programados. | 30/12: S067 auto al sol (cat. D, flat, REMOTION, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, Remotion (C001: 3 de cada 4 con motor 2D). Propuesta: I084 (auto al sol).",
-   "idea": "I084",
-   "pedido": "P065"
-  },
-  {
-   "fecha": "2027-01-01",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S068",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "30/12 09:44: listo (P063, GATE PASS, audio aceptado). IG 19:30 (6b34fcb0897ea290667df1cd) y TikTok 21:00 (6b34fcb01ce30ac4b7e3749b) programados. | 30/12: S068 tapa de la birome (cat. D, neon, MOTOR 2D, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, motor 2D cine. Propuesta: I104 (agujerito de la tapa de la birome) o I102 (chocolate y granitos).",
-   "idea": "I104",
-   "pedido": "P063"
-  },
-  {
-   "fecha": "2027-01-02",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": "S069",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "31/12 08:50: listo (P067, GATE PASS, audio aceptado, cuadros y portada mirados). IG 12:30 (6b364154bb0f54f22dd57e0b) y TikTok 13:00 (6b364155bb0f54f22dd57e0d) programados. | 31/12: S069 chocolate y granitos, cat. A, noche, MOTOR 2D, voz Marcos. Pedido P066. | pendiente: Short nuevo, ciclo del 31/12, motor 2D cine. No cat. D (van 4 de 6). Propuesta: I102 (chocolate y granitos, A).",
-   "idea": "I102",
-   "pedido": "P067"
-  },
-  {
-   "fecha": "2027-01-02",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": "S070",
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "31/12 08:50: listo (P067, GATE PASS, audio aceptado, cuadros y portada mirados). IG 19:30 (6b364155897ea290660999cd) y TikTok 21:00 (6b364155897ea290660999ce) programados. | 31/12: S070 lenguaje del mate, cat. H, ocaso, MOTOR 2D, voz Martin. Pedido P066. | pendiente: Short nuevo, ciclo del 31/12, motor 2D cine. Propuesta: I097 (propósitos de Año Nuevo, C) si aparece un estudio abierto y un ángulo propio; si no, una de H.",
-   "idea": "I109",
-   "pedido": "P067"
-  },
-  {
-   "fecha": "2027-01-03",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": null,
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "pendiente: Short nuevo, ciclo del 01/01, REMOTION (C001: 3 de cada 4 van con motor 2D). Primera frase que afirma. Propuesta: I106 (agujerito de la ventanilla del avión, D)."
-  },
-  {
-   "fecha": "2027-01-03",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": null,
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "pendiente: Short nuevo, ciclo del 01/01, motor 2D. Propuesta: I110 (bostezo contagioso, A) o una de dinero (B), que falta hace días."
-  },
-  {
-   "fecha": "2027-01-04",
-   "hora": "18:00",
-   "tipo": "largo",
-   "pieza": "L010",
-   "plataformas": [
-    "youtube"
-   ],
-   "nota": "31/12: 2 intentos por Composio rechazados por cupo de subidas (429, no se creó ningún video). Probar el 01/01 y el 02/01 a la mañana; si el 03/01 sigue igual, subirlo por Windsor upload_video (94 MB, tope 100) con publish_at 04/01 18:00. | 30/12 09:43: listo (P064, GATE PASS, 684,5 s, audio aceptado, sha 53fb32b765af). FALTA SUBIRLO a YouTube por Composio el 02/01 o 03/01 a la mañana, con salida 04/01 18:00. | 30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
-   "idea": "I100",
-   "hora_real": "18:00",
-   "pedido": "P064"
-  },
-  {
-   "fecha": "2027-01-04",
-   "hora": "12:30",
-   "tipo": "corto",
-   "pieza": null,
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D."
-  },
-  {
-   "fecha": "2027-01-04",
-   "hora": "19:30",
-   "tipo": "corto",
-   "pieza": null,
-   "plataformas": [
-    "instagram",
-    "tiktok"
-   ],
-   "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D."
-  }
- ],
- "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
- "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días. 28/12 Producción: S047, S048, S033 y S025 pasan a Buffer (31/12 al 03/01, C002 b); S063 y S064 entran el 07 y 08/01. 30/12 Producción (C007): el Short de las 12:30 pasa a COMPOSIO hasta juntar 10 publicados; Windsor queda de respaldo si hay quotaExceeded. Orden nuevo de C007; S068 al final. Pieza atada a una fecha: mismo día que IG y TikTok, o antes. 31/12 Producción: S055 no pudo entrar (ver sin_lugar) y S057 toma el 02/01; el resto se adelanta sin mover S060 (05/01), como pide C007; S069 y S070 al final.",
-  "plan": [
-   {
-    "fecha": "2026-12-22",
-    "hora": "12:30",
-    "pieza": "S037",
-    "estado": "publicado",
-    "video_id": "a_2a56aUQ0M"
-   },
-   {
-    "fecha": "2026-12-23",
-    "hora": "12:30",
-    "pieza": "S029",
-    "estado": "publicado",
-    "video_id": "9n0mrDIO8f4"
-   },
-   {
-    "fecha": "2026-12-24",
-    "hora": "12:30",
-    "pieza": "S044",
-    "estado": "publicado",
-    "video_id": "0y744qES8m4"
-   },
-   {
-    "fecha": "2026-12-25",
-    "hora": "12:30",
-    "pieza": "S045",
-    "estado": "publicado",
-    "video_id": "s1jwoXDEGOQ"
-   },
-   {
-    "fecha": "2026-12-26",
-    "hora": "12:30",
-    "pieza": "S050",
-    "estado": "publicado",
-    "video_id": "kTUcvkDXo3k"
-   },
-   {
-    "fecha": "2026-12-27",
-    "hora": "12:30",
-    "pieza": "S051",
-    "estado": "publicado",
-    "video_id": "MBFfAZF7MHQ"
-   },
-   {
-    "fecha": "2026-12-28",
-    "hora": "12:30",
-    "pieza": "S046",
-    "estado": "publicado",
-    "video_id": "KfDNmOeP-S4"
-   },
-   {
-    "fecha": "2026-12-29",
-    "hora": "12:30",
-    "pieza": "S052",
-    "estado": "publicado",
-    "video_id": "CM3YZJ_rx_8"
-   },
-   {
-    "fecha": "2026-12-30",
-    "hora": "12:30",
-    "pieza": "S053",
-    "via": "composio",
-    "estado": "publicado",
-    "video_id": "xMLYbIB9yE4"
-   },
-   {
-    "fecha": "2026-12-31",
-    "hora": "12:30",
-    "pieza": "S063",
-    "via": "composio",
-    "estado": "programado",
-    "video_id": "Cv-np-6NpX8"
-   },
-   {
-    "fecha": "2027-01-01",
-    "hora": "12:30",
-    "pieza": "S065",
-    "via": "composio",
-    "estado": "programado",
-    "video_id": "q4QxAvLBDCY"
-   },
-   {
-    "fecha": "2027-01-02",
-    "hora": "12:30",
-    "pieza": "S057",
-    "via": "composio",
-    "estado": "programado",
-    "video_id": "J_xZTjHRxLE"
-   },
-   {
-    "fecha": "2027-01-03",
-    "hora": "12:30",
-    "pieza": "S054",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-04",
-    "hora": "12:30",
-    "pieza": "S056",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-05",
-    "hora": "12:30",
-    "pieza": "S060",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-06",
-    "hora": "12:30",
-    "pieza": "S067",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-07",
-    "hora": "12:30",
-    "pieza": "S058",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-08",
-    "hora": "12:30",
-    "pieza": "S061",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-09",
-    "hora": "12:30",
-    "pieza": "S064",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-10",
-    "hora": "12:30",
-    "pieza": "S066",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-11",
-    "hora": "12:30",
-    "pieza": "S068",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-12",
-    "hora": "12:30",
-    "pieza": "S069",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-13",
-    "hora": "12:30",
-    "pieza": "S070",
-    "via": "composio",
-    "estado": "pendiente"
-   }
+  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
+  "actualizado": "2027-01-01T01:30:00-03:00",
+  "slots": [
+    {
+      "fecha": "2026-12-02",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L001",
+      "plataformas": [
+        "youtube"
+      ]
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S001",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L001. YA PROGRAMADO en Buffer. Si L001 no queda programado para hoy 18:00, mover estos 3 posts (updatePostSchedule) a después del estreno de L001.",
+      "buffer": {
+        "youtube": "6b100ada2aec3e7dab99b25a",
+        "instagram": "6b100ae82aec3e7dab99b87b",
+        "tiktok": "6b100ae8e982dcd4e47ed648"
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S004",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ]
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S002",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L001"
+    },
+    {
+      "fecha": "2026-12-04",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S005",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L002",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L002 (I030, psicología, tema stickman): guion verificado el 02/12 (regla de 48 h); S004 del jueves funciona como adelanto"
+    },
+    {
+      "fecha": "2026-12-04",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S003",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L001"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S006",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L002 (sale después del estreno del 04/12)"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S007",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "adelanto de L003 (Randy Gardner); no dice 'video completo' porque sale antes del largo"
+    },
+    {
+      "fecha": "2026-12-06",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S009",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Categoría H (I035, el mate en números), tema flat. Pedido P010. | 05/12: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b13ecc167dfba605a88fe1c",
+        "instagram": "6b13ecc2290714f15317d80a",
+        "tiktok": "6b13ecc2ef6176db34ec2f7c"
+      }
+    },
+    {
+      "fecha": "2026-12-06",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S008",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L002 (ya estrenado el 04/12), tema stickman. Pedido P010. | 05/12: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b13ecc38376aa575d398b64",
+        "instagram": "6b13ecc31a3bc28f858b12ae",
+        "tiktok": "6b13ecc487057e4ad9c992b6"
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S010",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I020 Tsutomu Yamaguchi (cat. E, tema noche). Pedido P011. Sin YouTube: el 07/12 YouTube ya tiene L003 18:00 y S011 19:30 (Buffer rechazó el 3.er post de YouTube del 04/12 por límite diario). | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+      "buffer": {
+        "instagram": "6b1454bd6f7991d6c5cd09b9",
+        "tiktok": "6b1454beb4760ec00e0268cb"
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L003",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L003 ¿Y si dejaras de dormir? (I005, hipotéticos, tema noche). Pedido subido el 03/12 (>= 48 h antes). 04/12: P008 falló por peso (153 MB > 100 MB); se vuelve a producir como P009 con voz Charon. | 04/12 15:17: P009 listo, hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, lunes 18:00).",
+      "buffer": {
+        "youtube": "6b1303a488def3dc6eb9cb12"
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S011",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L003 (sale después del estreno de las 18:00), tema flat. Pedido P011. | 05/12 15:15: hoja de control y portada revisadas, PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b1454bf6f7991d6c5cd0a14",
+        "instagram": "6b1454bfb4760ec00e026973",
+        "tiktok": "6b1454c06f7991d6c5cd0ad9"
+      }
+    },
+    {
+      "fecha": "2026-12-08",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S013",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I047 QWERTY (cat. E, tema noche). Pedido P012 (06/12). | 06/12 11:43: hoja de control y portada revisadas (GATE PASS, release p-S013), PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b154a69917a597febb84184",
+        "instagram": "6b154a691835e1e9e944ef3a",
+        "tiktok": "6b154a6a8f3fff7d72e9b7a1"
+      }
+    },
+    {
+      "fecha": "2026-12-08",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S012",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L003 (delfines y fragatas; L003 sale el 07/12 18:00), tema stickman. Pedido P012 (06/12). | 06/12 11:26: hoja de control y portada revisadas (GATE PASS, release p-S012), PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b1546461835e1e9e942ee88",
+        "instagram": "6b154647917a597febb65cd2",
+        "tiktok": "6b1546486f7991d6c53cf6e0"
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S014",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I046 pulpo: tres corazones y sangre azul (cat. A, serie datos, tema stickman). Pedido P014 (07/12). | 07/12 15:20: hoja de control y portada revisadas (GATE PASS), PROGRAMADO en Buffer (el archivo se había borrado de la rama publicar y se repuso).",
+      "buffer": {
+        "youtube": "6b16f8aed77e45e9d1b048c2",
+        "instagram": "6b16f8afd77e45e9d1b04964",
+        "tiktok": "6b16f8b0fe1b18a6f1a67c5d"
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L004",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L004 ¿Y si los aztecas hubieran derrotado a Cortés? (I021, cat. E, tema flat). Pedido P013 subido el 06/12 (>= 48 h antes). | 07/12 08:00: P013 listo (GATE PASS), hoja de control y portada revisadas, capítulos con tiempos en la descripción, PROGRAMADO en Buffer.",
+      "buffer": {
+        "youtube": "6b168f3d4d9287d7b74ce55e"
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S015",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L004 (Cortés no conquistó solo; sale después del estreno de las 18:00), tema noche. Pedido P014 (07/12). | 07/12 15:20: NO programado: tarjeta de íconos cortada en el cuadro vertical (escena s06). Arreglado el render; se vuelve a producir en P016 y se programa al quedar listo. | 08/12 07:50: P016 listo, hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG 19:30, TikTok 21:00).",
+      "buffer": {
+        "youtube": "6b17e0b02ad9763be733f6d3",
+        "instagram": "6b17e0b18962363c25007859",
+        "tiktok": "6b17e0b18962363c250078ae"
+      },
+      "nota_youtube": "YouTube falló en Buffer (límite diario); subido por Windsor 10/12, sale 10/12 16:00 (9MU4TUptA5c)"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S016",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I040 aguinaldo (cat. H, serie datos, tema flat). Pedido P017 (08/12). Sin remisión al largo. | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YT+IG+TikTok)"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S017",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I050 bostezo (cat. C, serie datos, tema stickman). Pedido P017 (08/12). Sin remisión al largo. | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YT+IG+TikTok)"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S018",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "I045 cielo azul y atardecer azul en Marte (cat. D, serie datos, tema noche). Pedido P019 (09/12). Sin remisión al largo (R15). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "buffer": {
+        "youtube": "6b193ec13f34dee2e898618f",
+        "instagram": "6b193ed36d02bc7ff131ad12",
+        "tiktok": "6b193ed46d02bc7ff131ade1"
+      }
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L005",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L005 ¿Y si pudieras vivir 500 años? (I003, cat. A, tema stickman). Pedido P015 subido el 07/12 (>= 48 h antes). Primera pieza con ilustraciones/stickers temáticos (orden de Felipe 07/12). | 07/12 15:20: P015 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YouTube, viernes 18:00).",
+      "buffer": {
+        "youtube": "6b16f8c0b7b5a4d8d64d090c"
+      }
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S019",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "tráiler de L005 (tiburón de Groenlandia, cat. A, tema flat; largo_relacionado L005, sale después del estreno de las 18:00). Pedido P019 (09/12). | 09/12 08:43: P019 listo (GATE PASS), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "buffer": {
+        "youtube": "6b193ed53f34dee2e898702b",
+        "instagram": "6b193ed576780be08da92928",
+        "tiktok": "6b193ed66d02bc7ff131aef7"
+      },
+      "nota_youtube": "YouTube por Windsor (límite diario de Buffer en días de largo): el ciclo del 11/12 sube S019_v4 con publish_at 19:30 y pasa a borrador el post de Buffer 6b193ed53f34dee2e898702b | 11/12 07:54: HECHO. Windsor bxC1kr19LKo (privado, publish_at 19:30); post de Buffer en borrador.",
+      "youtube_windsor": "bxC1kr19LKo"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S020",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "flamencos (I048, cat. A, stickman), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "pedido": "P021",
+      "buffer": {
+        "youtube": "6b1aec9d3fbcff3fb6cdcc9f",
+        "instagram": "6b1aeca33fbcff3fb6cdd652",
+        "tiktok": "6b1aeca44fb2852ce16159b3"
+      }
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S021",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Gemínidas (I054, cat. D, noche), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "pedido": "P021",
+      "buffer": {
+        "youtube": "6b1aecb27e13a012529d46f8",
+        "instagram": "6b1aecb37ff66efb369436a3",
+        "tiktok": "6b1aecb34fb2852ce16162e8"
+      }
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S022",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Vucetich y el caso Rojas (I044, cat. H, flat), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "pedido": "P021",
+      "buffer": {
+        "youtube": "6b1aecc27ff66efb3694426e",
+        "instagram": "6b1aecc37ff66efb36944270",
+        "tiktok": "6b1aecc37e13a012529d508e"
+      }
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S023",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "aviones a 11 km (I049, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P021 (10/12). | 10/12 15:18: P021 listo (GATE PASS, audio limpio aceptado), hoja de control y portada revisadas, PROGRAMADO en Buffer (YT+IG, TikTok 30 min después).",
+      "pedido": "P021",
+      "buffer": {
+        "youtube": "6b1aecd2ab704ba415725f07",
+        "instagram": "6b1aecd27e13a012529d53e1",
+        "tiktok": "6b1aecd3469d3ea2d4f1ddc4"
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S024",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Ushuaia sin noche en el solsticio (I055, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). | 12/12 07:55: hoja de control revisada; Buffer YT 12:30 (6b1d27ef…), IG 12:30, TT 13:00.",
+      "pedido": "P022"
+    },
+    {
+      "fecha": "2026-12-14",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L006",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L006 ¿Y si pudieras leer las mentes durante un día? (I008, cat. C, tema noche). Pedido P018 subido el 08/12 (6 días antes). | 08/12 15:17: hoja de control revisada (GATE PASS) y programado en Buffer (YouTube, con capítulos)"
+    },
+    {
+      "fecha": "2026-12-14",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S025",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "la centolla desciende de un cangrejo ermitaño (I059, cat. A, flat), serie datos, sin remisión al largo (R15). Pedido P022 (11/12). Día de largo: YouTube por Windsor (upload_video, publish_at 19:30), IG y TikTok por Buffer. | 12/12 07:55: hoja de control revisada; Buffer IG 19:30, TT 21:00. Día de largo: YouTube por Windsor (upload_video privado + publish_at ~20:00) en el ciclo de las 19:30 del 14/12, DESPUÉS de las 19:45. | 15/12: la subida a YouTube por Windsor del 14/12 no se hizo; queda en el backlog de YouTube.",
+      "pedido": "P022"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S026",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Qué es El Niño? (I058, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P024 (12/12). Día siguiente a largo (L006): YouTube a las 13:00 si el conteo de 24 h lo pide. | 12/12 15:17: programado en Buffer (Vigilancia tarde). YouTube 13:00 (día siguiente a largo). | 15/12 15:17: YouTube rechazado a las 13:00 (límite diario, 1 subida previa en 24 h); reprogramado una vez al 22/12 12:30 ART. IG y TikTok publicados. | 17/12 08:00: YouTube de S026 movido del 22/12 al 27/12 20:00 (L007 ocupa la subida del 21/12 20:00; 22/12 19:30 quedaba a 23,5 h).",
+      "pedido": "P024"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S027",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "la medialuna no nació en Viena en 1683 (I060, cat. E, noche), serie datos, sin remisión al largo (R15). Pedido P024 (12/12). | 12/12 15:17: programado en Buffer (Vigilancia tarde). | 16/12: publicado en YouTube (ysC1PWzit9Q), IG y TikTok.",
+      "pedido": "P024"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S028",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Por qué no podés hacerte cosquillas? (I064, cat. C, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG/YT 12:30, TikTok 13:00; Vigilancia tarde). | 16/12 15:15: IG y TikTok publicados. YouTube rechazado 12:30 (daily posting limit, 1 sola subida previa en 24 h); reprogramado una vez al 24/12 19:30 ART.",
+      "pedido": "P025"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L007",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "L007 ¿Y si la IA hiciera todos los trabajos? (I017, cat. D, tema flat). Pedido P020 subido el 09/12 (7 días antes). | 17/12 08:00: L007 reprogramado en Buffer (mismo post) al LUNES 21/12 20:00 ART: ocupa el largo del lunes; 20:00 y no 18:00 para dejar ≥ 24 h después de S024 (20/12 19:30)."
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S029",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "birome = Bíró + Meyne (I043, cat. H, stickman). Día de largo (L007): YouTube por Windsor después de las 19:45, IG y TikTok por Buffer, serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: IG y TikTok programados en Buffer; YouTube pendiente por Windsor el 16/12 después de las 19:45 (ciclo de las 19:30). | 16/12 15:15 (Vigilancia): NO subir hoy a YouTube por Windsor (L007 18:00 + 3 rechazos seguidos con 1 subida en 24 h). YouTube de S029 pasa al backlog (después del 26/12).",
+      "pedido": "P025"
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S030",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P025",
+      "nota": "más cerca del Sol en enero y el norte en invierno (I056, cat. D, noche). Día siguiente a largo: YouTube 13:00 si el conteo de 24 h lo pide, serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG 12:30; YouTube y TikTok 13:00, día siguiente a largo). | 16/12 15:15: YouTube movido al 25/12 19:30 (1 subida por día, a la noche)."
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S031",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P025",
+      "nota": "Tsutomu Yamaguchi, dos bombas (I065, cat. E, flat), serie datos, sin remisión al largo (R15). Pedido P025 (13/12). | 13/12 15:18: programado en Buffer (IG/YT 19:30, TikTok 21:00; 2 subidas previas en 24 h). | 16/12 15:15: YouTube se mantiene 17/12 19:30 (única subida de YouTube del 17/12). | 17/12 08:00: YouTube de S031 adelantado a 17/12 17:30 para dejar ≥ 24 h antes de L008 (18/12 18:00)."
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S032",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Por qué la cebolla te hace llorar? (I066, cat. D, stickman), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). | 14/12 09:15: hoja de control y vista móvil revisadas (GATE PASS, audio aceptado); programado en Buffer (IG/YT 12:30, TikTok 13:00). | 16/12 15:15: YouTube movido al 26/12 19:30.",
+      "pedido": "P026"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L008",
+      "plataformas": [
+        "youtube"
+      ],
+      "pedido": "P023",
+      "nota": "L008 ¿Y si Nokia hubiera dicho que sí? (I026, cat. G, tema stickman). Pedido P023 subido el 11/12 (7 días antes). | 12/12 15:17: programado en Buffer (Vigilancia tarde)."
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S033",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Por qué todo cuesta 2,99? (I067, cat. C, neon), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día de largo (L008): YouTube por Windsor después de las 19:45; contar subidas de 24 h. | 14/12 09:15: hoja de control revisada; IG 19:30 y TikTok 21:00 programados en Buffer. YouTube: Windsor el 18/12 después de las 19:45 (ciclo de la tarde). | 16/12 15:15: NO subir a YouTube por Windsor el 18/12 (día de L008); YouTube al backlog.",
+      "pedido": "P026"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S034",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P026",
+      "nota": "¿Por qué se arrugan los dedos en el agua? (I068, cat. A, noche), serie datos, sin remisión al largo (R15). Pedido P026 (14/12). Día siguiente a largo (L008): YouTube 13:00 si el conteo de 24 h lo pide. | 14/12: listo (GATE PASS, audio aceptado, hoja revisada); sin programar porque Buffer tiene 10/10 por canal: programar cuando salgan los del 14-15/12. | 14/12 tarde: Instagram 12:30 y TikTok 13:00 programados en Buffer (hoja P027 revisada); YouTube pendiente (canal 10/10). | 16/12 15:15: YouTube movido a 19/12 19:30 (25,5 h después de L008). | 19/12 08:00: IG y TikTok salieron 19/12 02:17 (envío inmediato de la sesión de madrugada); YouTube quedó en error por límite diario (L008 subido de madrugada) → reprogramado 22/12 19:30."
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S035",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P026",
+      "nota": "vitel toné piamontés (I039, cat. H, flat, voz Juanchi), estacional 18–23/12, serie datos, sin remisión al largo (R15). Pedido P026 (14/12). | 14/12: listo (GATE PASS, audio aceptado, hoja revisada); sin programar porque Buffer tiene 10/10 por canal: programar cuando salgan los del 14-15/12. | 16/12 08:00: YouTube programado 23/12 12:30 (Buffer 6b226df0…68e8; máx. 1 Short de YouTube por día; vitel toné dentro de la ventana estacional). | 16/12 15:15: YouTube movido a 23/12 19:30."
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S045",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Hay que esperar una hora para nadar después de comer? (I073, cat. A, ocaso, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). YouTube 12:30 ocupado por S024 (reprogramado): S036 a YouTube por Windsor o a las 13:00 según el conteo de 24 h | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) | 14/12: el post de YouTube de este horario lo ocupa S024 (rechazado el 14/12 por límite de YouTube, reprogramado una vez); el corto nuevo de este horario va a Instagram y TikTok y a YouTube en otro hueco. | 15/12 15:17: IG 20/12 12:30 y TikTok 20/12 13:00 programados en Buffer (Vigilancia tarde). YouTube pendiente (backlog). | 16/12 15:15: YouTube de S024 movido a 20/12 19:30. | 20/12 08:00: S036 IG/TikTok salieron 19/12 19:14 (envío manual de Felipe desde Buffer; no es alerta). Este horario pasa a S045 (pierna dormida, P033): IG 12:30 (6b27b3f6544619e160ffc44b) y TikTok 13:00 (6b27b3f7544619e160ffc469). S036 YouTube programado 20/12 19:30 (6b27b3f8ba690c34a13bb1dc).",
+      "pedido": "P033"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S047",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Truco: mentir y señas valen (I042, cat. H, stickman, voz Juanchi, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15) | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 16/12 08:00: programado IG 20/12 19:30 y TikTok 20/12 21:00; YouTube en espera (máx. 1 Short de YouTube por día; 20/12 ya tiene S024). | 20/12 08:00: S037 IG/TikTok salieron 19/12 19:15 (envío manual). Este horario pasa a S047 (cerebro congelado, P035): IG 19:30 (6b27b3f7544619e160ffc515) y TikTok 21:00 (6b27b3f8ba690c34a13bb1db). YouTube 19:30: S036 (24 h después de S024).",
+      "pedido": "P035"
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S048",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "Úrsidas: lluvia de estrellas que no se ve desde Argentina (I061, cat. D, noche, estilo cine; pico 22/12), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Candidato: I061 Úrsidas (pico 22/12). | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 16/12 15:15: IG 21/12 12:30 y TikTok 21/12 13:00 programados en Buffer (Vigilancia tarde; hoja de control revisada en P028). YouTube: backlog. | 20/12 08:00: S038 IG/TikTok salieron 19/12 19:16 (envío manual). Este horario pasa a S048 (pedido P036, producción 20/12). | 20/12 08:30: P036 listo (GATE PASS, audio aceptado, hoja, cuadros y vista en celular revisados). S048 ¿por qué se te pone la piel de gallina? (I082, A, flat): IG 21/12 12:30 (6b27bc258853afb10b2996c8) y TikTok 13:00 (6b27bc258853afb10b2996c9). YouTube: backlog (21/12 tiene L007).",
+      "pedido": "P036"
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L007",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "pendiente: LARGO del lunes (orden 13/12: 1–2 por semana). Pedido a más tardar el 19/12 18:00 (48 h). Voz: ElevenLabs solo si sobra cupo tras la reserva de Shorts; si no, Chatterbox. | 16/12: L009 sin escribir; el ciclo de Producción del 17/12 lo escribe y sube el pedido (plazo 19/12 18:00). | 17/12 08:00: el largo del lunes 21/12 es L007 (ya producido, no salió el 16/12 por el límite de YouTube), a las 20:00 ART. L009 pasa al lunes 28/12 (pedido a más tardar 26/12 18:00).",
+      "hora_real": "20:00"
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S039",
+      "plataformas": [
+        "youtube",
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "¿Por qué te da hipo? Osborne 68 años (I070, cat. A, flat + rayosx/archivo, estilo cine), serie datos, sin remisión al largo (R15). Pedido P028 (15/12). Día de largo: YouTube por Windsor después de las 19:45. | pendiente: corto de DATOS CURIOSOS (sin remisión al largo, R15). Día de largo: YouTube por Windsor. | 15/12: sin programar (IG/TT 10/10); programar cuando haya cupo. | 17/12 08:00: IG 21/12 19:30 (6b23bf2ac4a09de3c85b0aab) y TikTok 21/12 21:00 (6b23bf2ac4a09de3c85b0aac) programados en Buffer. YouTube: backlog. | 20/12 08:00: S039 IG salió 19/12 19:17 (envío manual); TikTok sigue programado 21/12 21:00. | 20/12 15:16: YouTube de S039 programado 29/12 19:30 por Buffer (6b281b8c544619e1602a634d); queda 1 cupo de YouTube en Buffer para L009 (28/12)."
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S042",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P029",
+      "nota": "22/12 Gerente General: reemplaza a S040 (tema repetido). Ya movido en Buffer. | Antes: ¿Por qué bostezamos y por qué se contagia? (I069, cat. A, stickman, estilo cine), serie datos, sin remisión al largo (R15). Pedido P029 (16/12). YouTube: el 22/12 ya tiene S026 12:30 → el YouTube de S040 va al primer día libre (máx. 1 Short de YouTube por día). | 16/12 08:20: listo (P029); GATE PASS y audio aceptado; hoja de control y vista en celular revisadas. | 16/12 15:15: YouTube de S026 movido a 22/12 19:30 (después de L009 del 21/12 18:00). | 17/12 15:15: IG 22/12 12:30 (6b2426945a85e6ebc5a2f88a) y TikTok 22/12 13:00 (6b242695f37d72205bd7f8e6) programados en Buffer (Vigilancia tarde). YouTube: backlog.",
+      "pieza_anterior": "S040"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S049",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P030",
+      "nota": "22/12 Gerente General: reemplaza a S041 (tema repetido). Ya movido en Buffer. | Antes: ¿Por qué el cielo es celeste y el atardecer naranja? (I071, cat. D, ocaso, estilo cine, gancho Luna), serie datos, sin remisión al largo (R15). Pedido P029 (16/12). YouTube en espera (máx. 1 por día). | 16/12 08:40: listo (P030, versión corregida: Marte sin globo tipo Tierra); GATE PASS y audio aceptado; hoja de control revisada. | 17/12 15:15: sin programar: IG y TikTok 10/10 en Buffer tras S040. Programar en el próximo ciclo (se liberan cupos cuando salen S031 hoy 19:30/21:00 y S032 mañana). | 18/12 08:00: IG 22/12 19:30 (6b2510b647b7af46067aa9c8) y TikTok 22/12 21:00 (6b2510b7d38ef6b5393452c1) programados en Buffer (se liberó 1 cupo por canal al salir S031). YouTube: backlog.",
+      "pieza_anterior": "S041"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S050",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P038",
+      "nota": "¿Por qué te despertás justo antes de que suene la alarma? (I087 viral, cat. A, noche, Remotion). 22/12: IG 23/12 12:30 (6b2a63e425c10d342ee6e560) y TikTok 13:00 (6b2a63e58c14d634a8604a13) programados. YouTube: por Windsor después del 28/12 (C002). | pendiente URGENTE: Short nuevo para Instagram y TikTok (S042 se adelantó al 22/12). Producir en el ciclo del 22/12. | Antes: ¿Es cierto que usamos solo el 10 % del cerebro? (I077, cat. C, neon, estilo cine), serie datos, sin remisión al largo (R15). Pedido P031 (17/12), voz Marcos por conector. YouTube: 23/12 ya tiene S035 19:30 → YouTube de S042 al backlog (1 subida por día). | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: IG 23/12 12:30 (6b25781f582f23ac1bfb027e) y TikTok 23/12 13:00 (6b25781f582f23ac1bfb0280) programados en Buffer (Vigilancia tarde; se liberó 1 cupo por canal al salir S032). YouTube: backlog.",
+      "pieza_anterior": "S042"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S043",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P031",
+      "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El día más caluroso de Buenos Aires: 43,3 °C el 29/01/1957 (I051, cat. H, flat + archivo, estilo cine, voz Martin), serie datos, sin remisión al largo (R15). Pedido P031 (17/12). YouTube al backlog. | 17/12 09:55: P031 listo (intento 2): GATE PASS, audio aceptado, hoja de control, vista en celular y cuadro final revisados. SIN PROGRAMAR: Instagram y TikTok están 10/10 en Buffer; programar en la Vigilancia de la tarde cuando salgan S030/S031 (IG 23/12 12:30 y 19:30; TikTok 13:00 y 21:00). YouTube: backlog. | 17/12 15:15: sigue sin programar (cupo 10/10; antes va S041). | 18/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S041); se programan cuando salgan S032/S033 hoy. | 18/12 15:15: sin programar (IG/TikTok 10/10 tras S042); se programa cuando salga S033 esta noche (próximo ciclo). | 19/12 08:00: IG 23/12 19:30 y TikTok 21:00 programados en Buffer (cupo liberado por S034). YouTube: backlog."
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S044",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P032",
+      "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | El pan dulce nació en Milán (I063, cat. H, stickman + archivo, estilo cine, voz Martin), estacional Nochebuena, serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: 24/12 ya tiene S028 19:30 → backlog (1 subida por día). | 18/12 08:55: listo (P032); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: IG 24/12 12:30 y TikTok 13:00 programados en Buffer. YouTube: backlog."
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S051",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P041",
+      "nota": "22/12: P040 listo (GATE PASS, audio aceptado, cuadros y portada revisados). IG 24/12 19:30 (6b2a6a733471993f9bff2047) y TikTok 21:00 (6b2a6a74f8057d7efacdd669) programados. YouTube: por Windsor después del 28/12. | ¿Por qué huele la transpiración? (I085, cat. A, ocaso, PILOTO MOTOR 2D). 22/12: P038 pasó el GATE pero la portada cortaba el texto; versión corregida en P039. | pendiente: Short nuevo para Instagram y TikTok (S049 se adelantó al 22/12). | Antes: ¿Por qué se te duerme la pierna? (I078, cat. A, noche + rayosx, estilo cine, voz Marcos), serie datos, sin remisión al largo (R15). Pedido P032 (18/12). YouTube: backlog. | 18/12 08:55: listo (P032, versión corregida P033: texto del gancho ya no se corta); GATE PASS, audio aceptado, hoja de control y vista en celular revisadas. SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S042/S043). | 19/12 08:00: sigue sin programar (IG/TikTok 10/10 tras S043/S044); entra cuando salga S035 esta noche. | 20/12 08:00: S045 se adelantó al 20/12 12:30. Este horario pasa a S049 (pedido P036). | 20/12 08:30: P036 listo. S049 ¿por qué el mar es salado y los ríos no? (I083, D, stickman): IG 24/12 19:30 (6b27bc26425e7504c49ea84e) y TikTok 21:00 (6b27bc26ba690c34a13ef8ae). YouTube: backlog. | 22/12 15:16 ART: video cambiado a v4 (P041, motor2d con personaje a color; GATE PASS, audio aceptado, hoja revisada) en IG y TikTok (asset Buffer 6b2abe63e49620b832bd692f).",
+      "pieza_anterior": "S049"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S046",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "22/12 Gerente General: YouTube va por la segunda vía o queda en espera (ver youtube_segunda_via); este horario es solo IG y TikTok. | ¿Por qué los fuegos artificiales tienen colores? (I081, cat. D, neon + archivo/rayosx, estilo cine, voz Marcos), estacional fiestas, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog (1 subida por día). | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 15:16: IG 25/12 12:30 (6b281b75544619e1602a5acd) y TikTok 13:00 (6b281b75c7a6e541bd54f6eb) programados en Buffer (Vigilancia tarde; cupo liberado por S045). YouTube: backlog.",
+      "pedido": "P034"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S052",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 19 cuadros mirados). | 23/12 08:31: listo (P043 v2, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b2bb0f9366f7359f714219b) y TikTok 21:00 (6b2bb0fab55a186b85659804) programados. | 23/12: S052 ¿Por qué se te pega una canción? (I088 viral, cat. A, neon, MOTOR 2D, voz Marcos). Pedido P042. YouTube: segunda vía. | pendiente: Short nuevo para IG y TikTok, ciclo de Producción del 23/12 (con motor 2D si S051 queda aprobado: alternar motores, C001). | ¿Por qué duele la cabeza al tomar algo muy frío? (I079, cat. A, ocaso + rayosx, estilo cine, voz Marcos), verano, serie datos, sin remisión al largo (R15). Pedido P034 (19/12). YouTube: backlog. | 19/12 08:45: listo (P034 GATE PASS; P035 corrección de stickers, GATE PASS, audio aceptado, hoja y vista en celular revisadas). SIN PROGRAMAR: IG/TikTok 10/10 en Buffer; programar cuando se libere cupo (después de S045). | 20/12 08:00: S047 se adelantó al 20/12 19:30. Horario libre: pieza nueva en el ciclo del 21/12.",
+      "pedido": "P048"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S053",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "pedido": "P048",
+      "nota": "25/12: archivo reemplazado en Buffer (P048: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 23/12: S053 ¿Por qué los mosquitos te pican más a vos? (I075, cat. A, flat, Remotion, voz Marcos). YouTube: segunda vía. | 23/12 08:22: listo (GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b2baef0ea1d4f2684ab9106) y TikTok 13:00 (6b2baef10b284fb40bd61a88) programados."
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S054",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "25/12: archivo reemplazado en Buffer (P046, orden C004: voz a su ritmo, GATE PASS, audio aceptado, 20 cuadros mirados). | 24/12 08:18: listo (P044, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 19:30 (6b2cff69f3f624c49fd8addb) y TikTok 21:00 (6b2cff6a2880381f195119d2) programados. | 24/12: S054 ¿Por qué las vacaciones se pasan volando? (I090, cat. C, stickman, MOTOR 2D, voz Marcos). Pedido P044. YouTube: segunda vía. | pendiente: Short nuevo, ciclo del 24/12, con motor 2D (alternancia C001); variar categoría (S050-S053 son A).",
+      "pedido": "P046"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S055",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "25/12 11:12: listo (P051, GATE PASS, audio aceptado, cuadros y portada revisados). IG 12:30 (6b2e79ab9150bd720a44a5f9) y TikTok 13:00 (6b2e79ab9150bd720a44a5fb) programados. | 25/12: S055 ¿De dónde sale la palabra che? (I092, cat. H, ocaso, Remotion, voz Martin). Pedido P047. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 25/12, con Remotion (alternancia C001). Propuesta: I084 (auto al sol, D) o I092 (\"che\", H).",
+      "pedido": "P051"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S056",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "25/12 11:12: listo (P050, GATE PASS, audio aceptado, cuadros y portada revisados). IG 19:30 (6b2e79ac2b0a871074d6725f) y TikTok 21:00 (6b2e79ac2b0a871074d67260) programados. | 25/12: S056 ¿Por qué ves caras en los enchufes? (I089 viral, cat. A, flat, MOTOR 2D, voz Marcos). Pedido P047. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 25/12, con motor 2D (alternancia C001). Propuesta: I089 (caras en objetos, primera del ranking viral).",
+      "pedido": "P050"
+    },
+    {
+      "fecha": "2026-12-28",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S057",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "26/12 08:41: listo (P056 v3, GATE PASS, audio aceptado, 20 cuadros y portada revisados). IG 12:30 (6b2fa7ed3b7750b7eaf6b45d) y TikTok 13:00 (6b2fa7ed1190b2fe8401149c) programados. | 26/12: S057 ¿Por qué el último bocado siempre parece el más rico? (I094 viral, cat. C, noche, Remotion, voz Marcos). Pedido P052. Al quedar listo: mirar cuadros y programar IG 12:30 y TikTok 13:00. | pendiente: Short nuevo, ciclo del 26/12, con Remotion (alternancia C001); no cat. A.",
+      "pedido": "P056"
+    },
+    {
+      "fecha": "2026-12-28",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L009",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "25/12 10:58: versión con Luca puesta en Buffer (P049, GATE PASS, audio aceptado, 13:59). | 25/12: P049 en producción con la voz de Luca. Reemplazar el archivo en Buffer (6b2d61a1a2e9933895fbfa90) con GATE PASS y audio aceptado; si el 28/12 18:00 no está, pasarlo de día. | 24/12: L009 ¿Y si la Tierra dejara de girar por un segundo? (I001, noche, Remotion). Pedido P045. Programar en Buffer 21:50. | 23/12: tema elegido I001 (¿Y si la Tierra dejara de girar por un segundo?, 76,0). Guion y pedido en el ciclo del 24/12 (tope 26/12 18:00). | 22/12 Gerente General: programar L009 en Buffer a las 21:50 (24 h 10 min después de S026, 27/12 21:40). | pendiente: L009, largo del lunes. Pedido a más tardar 26/12 18:00 (48 h). Contar 24 h desde la subida de YouTube anterior (27/12 20:00 S026 → largo a las 20:00 o más tarde, o mover S026). | 24/12 15:17 (vigilancia): programado en Buffer YouTube 28/12 21:50 ART (6b2d61a1a2e9933895fbfa90, regularVideo, cat. 28, IA), tras mirar hoja de control y vista móvil.",
+      "hora_real": "21:50",
+      "idea": "I001",
+      "pedido": "P049"
+    },
+    {
+      "fecha": "2026-12-28",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S058",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "26/12 08:22: listo (P053, GATE PASS, audio aceptado, 21 cuadros y portada revisados). IG 19:30 (6b2fa34273b72b98a4151274) y TikTok 21:00 (6b2fa34320526577bbc164c1) programados. | 26/12: S058 ¿Por qué la arena te quema los pies y el mar no? (I086, cat. D, stickman, MOTOR 2D, voz Marcos). No es la pieza Roblox: esa va el 29/12 16:00 (C005). Pedido P053. Al quedar listo: mirar cuadros y programar IG 19:30 y TikTok 21:00. | pendiente: Short nuevo, ciclo del 26/12, con motor 2D (alternancia C001) o prueba Roblox (C005) si el módulo ya está.",
+      "pedido": "P053"
+    },
+    {
+      "fecha": "2026-12-29",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S060",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "27/12 08:19: listo (P057, GATE PASS, audio aceptado, 22 cuadros revisados). IG 12:30 (6b30f456e1a66c0620b82534) y TikTok 13:00 (6b30f456099bea9d03fac770) programados. Remotion, voz Martin. | pendiente: Short nuevo, ciclo del 27/12, con Remotion (alternancia C001). Propuesta: I091 (cenar tarde, H) o I076 (pochoclo, D).",
+      "idea": "I091",
+      "pedido": "P057"
+    },
+    {
+      "fecha": "2026-12-29",
+      "hora": "16:00",
+      "tipo": "corto",
+      "pieza": "S062",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "27/12 15:16: IG y TikTok pasados a BORRADOR en Buffer (orden de Felipe 27/12 13:06: Roblox en pausa hasta que elija las voces). Reprogramar solo con la voz elegida. | 27/12 09:42: S062 \"En este pueblo está prohibido mirar el reloj\", primera pieza en 3D (P059, GATE PASS, audio aceptado, 33 cuadros revisados). IG (6b3107c23e18cd5004ac4fe4) y TikTok (6b3107c37ef1858d8516f9c4) 16:00 programados. ADICIONAL. | 26/12 Gerente General: lugar sin pieza. S059 se retiró de Buffer por orden de Felipe (nunca se publicó) y se rehace en 3D con otro ID (C006). Es un lugar adicional: no es un hueco. | 26/12 08:41: listo (P054, GATE PASS, audio aceptado, 17 cuadros revisados). IG (6b2fa7ee2b0a8710743b8f99) y TikTok (6b2fa7ee73b72b98a416b9ce) 16:00 programados. | 26/12: S059 En este pueblo nadie mira el reloj (C005, ADICIONAL, ficción, voz Santiago). Pedido P054. Al quedar listo: mirar cuadros y programar IG y TikTok 16:00. No va a YouTube.",
+      "pedido": "P059",
+      "idea": "I098",
+      "estado": "programado"
+    },
+    {
+      "fecha": "2026-12-29",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S061",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "27/12 08:19: listo (P058, GATE PASS, audio aceptado, 22 cuadros revisados). IG 19:30 (6b30f457bdeb193644ab0647) y TikTok 21:00 (6b30f457e1a66c0620b82536) programados. MOTOR 2D, voz Marcos. | pendiente: Short nuevo, ciclo del 27/12, con motor 2D (alternancia C001).",
+      "idea": "I095",
+      "pedido": "P058"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S063",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "28/12 08:31: listo (P061, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 12:30 (6b3248505e47106afe6785ab) y TikTok 13:00 (6b32485171989f3988186a7f) programados. | 28/12: S063 doce uvas (cat. E, neon/archivo, MOTOR 2D, voz Marcos). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (desde hoy 3 de cada 4 con motor 2D, C001). Propuesta: I096 (doce uvas: sale el 30 o el 31/12, o se descarta).",
+      "idea": "I096",
+      "pedido": "P061"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S064",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "28/12 08:31: listo (P061, GATE PASS, audio aceptado, 22 cuadros y portada revisados). IG 19:30 (6b324851c62895d0de6b77b6) y TikTok 21:00 (6b324853566862e1b5c6f4f3) programados. | 28/12: S064 ventilador (cat. D, ocaso, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs, C006 D). Pedido P061. Al quedar listo: mirar cuadros y programar. | pendiente: Short nuevo, ciclo del 28/12, motor 2D cine (C001). Propuesta: I074 (ventilador).",
+      "idea": "I074",
+      "pedido": "P061"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S065",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "29/12 08:28: listo (P062, GATE PASS, audio aceptado, 24 cuadros y portada mirados). IG 12:30 (6b339954fca14a42e2e45d57) y TikTok 13:00 (6b339955915474806abb5e89) programados. | 29/12: S065 año nuevo (cat. E, noche/archivo, MOTOR 2D, voz Marcos). Pedido P062. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine. Propuesta: I101 (por qué el año arranca el 1 de enero).",
+      "idea": "I101",
+      "pedido": "P062"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S066",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "29/12 08:28: listo (P062, GATE PASS, audio aceptado, 26 cuadros y portada mirados). IG 19:30 (6b33995520d34eac647f6dac) y TikTok 21:00 (6b339956fca14a42e2e45dad) programados. | 29/12: S066 pochoclo (cat. D, stickman/rayosx, MOTOR 2D, voz Marcos; portada con arte de ElevenLabs). Pedido P062. Los dos del 31/12 van con motor 2D: uno del 01/01 va con Remotion para respetar 3 de cada 4. | pendiente: Short nuevo, ciclo del 29/12, motor 2D cine o Remotion (C001: 3 de cada 4 con motor 2D; S063 y S064 van con motor 2D, así que 1 de los 2 del 31/12 puede ir con Remotion). Propuesta: I076 (pochoclo) o I072 (vidrio empañado).",
+      "idea": "I076",
+      "pedido": "P062"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S067",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "30/12 09:54: listo (P065 v2, GATE PASS, audio aceptado). IG 12:30 (6b34fec9066df54c827e134d) y TikTok 13:00 (6b34feca2d966fc1e39b6573) programados. | 30/12: S067 auto al sol (cat. D, flat, REMOTION, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, Remotion (C001: 3 de cada 4 con motor 2D). Propuesta: I084 (auto al sol).",
+      "idea": "I084",
+      "pedido": "P065"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S068",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "30/12 09:44: listo (P063, GATE PASS, audio aceptado). IG 19:30 (6b34fcb0897ea290667df1cd) y TikTok 21:00 (6b34fcb01ce30ac4b7e3749b) programados. | 30/12: S068 tapa de la birome (cat. D, neon, MOTOR 2D, voz Marcos). Pedido P063. | pendiente: Short nuevo, ciclo del 30/12, motor 2D cine. Propuesta: I104 (agujerito de la tapa de la birome) o I102 (chocolate y granitos).",
+      "idea": "I104",
+      "pedido": "P063"
+    },
+    {
+      "fecha": "2027-01-02",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": "S069",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "31/12 08:50: listo (P067, GATE PASS, audio aceptado, cuadros y portada mirados). IG 12:30 (6b364154bb0f54f22dd57e0b) y TikTok 13:00 (6b364155bb0f54f22dd57e0d) programados. | 31/12: S069 chocolate y granitos, cat. A, noche, MOTOR 2D, voz Marcos. Pedido P066. | pendiente: Short nuevo, ciclo del 31/12, motor 2D cine. No cat. D (van 4 de 6). Propuesta: I102 (chocolate y granitos, A).",
+      "idea": "I102",
+      "pedido": "P067"
+    },
+    {
+      "fecha": "2027-01-02",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": "S070",
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "31/12 08:50: listo (P067, GATE PASS, audio aceptado, cuadros y portada mirados). IG 19:30 (6b364155897ea290660999cd) y TikTok 21:00 (6b364155897ea290660999ce) programados. | 31/12: S070 lenguaje del mate, cat. H, ocaso, MOTOR 2D, voz Martin. Pedido P066. | pendiente: Short nuevo, ciclo del 31/12, motor 2D cine. Propuesta: I097 (propósitos de Año Nuevo, C) si aparece un estudio abierto y un ángulo propio; si no, una de H.",
+      "idea": "I109",
+      "pedido": "P067"
+    },
+    {
+      "fecha": "2027-01-03",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": null,
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "pendiente: Short nuevo, ciclo del 01/01, REMOTION (C001: 3 de cada 4 van con motor 2D). Primera frase que afirma. Propuesta: I106 (agujerito de la ventanilla del avión, D)."
+    },
+    {
+      "fecha": "2027-01-03",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": null,
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "pendiente: Short nuevo, ciclo del 01/01, motor 2D. Propuesta: I110 (bostezo contagioso, A) o una de dinero (B), que falta hace días."
+    },
+    {
+      "fecha": "2027-01-04",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L010",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "31/12: 2 intentos por Composio rechazados por cupo de subidas (429, no se creó ningún video). Probar el 01/01 y el 02/01 a la mañana; si el 03/01 sigue igual, subirlo por Windsor upload_video (94 MB, tope 100) con publish_at 04/01 18:00. | 30/12 09:43: listo (P064, GATE PASS, 684,5 s, audio aceptado, sha 53fb32b765af). FALTA SUBIRLO a YouTube por Composio el 02/01 o 03/01 a la mañana, con salida 04/01 18:00. | 30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
+      "idea": "I100",
+      "hora_real": "18:00",
+      "pedido": "P064"
+    },
+    {
+      "fecha": "2027-01-04",
+      "hora": "12:30",
+      "tipo": "corto",
+      "pieza": null,
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D."
+    },
+    {
+      "fecha": "2027-01-04",
+      "hora": "19:30",
+      "tipo": "corto",
+      "pieza": null,
+      "plataformas": [
+        "instagram",
+        "tiktok"
+      ],
+      "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D."
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L011",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "Orden C008 (Felipe 01/01): 2 largos por semana, explicativo, máx. 10:00. Hueco a cubrir: guion, voz y pedido antes del 05/01 18:00 (48 h). Si L010 se corre a este jueves, L011 pasa al 11/01."
+    },
+    {
+      "fecha": "2027-01-11",
+      "hora": "18:00",
+      "tipo": "largo",
+      "pieza": "L012",
+      "plataformas": [
+        "youtube"
+      ],
+      "nota": "Orden C008: lunes de largo (explicativo, máx. 10:00). Pedido antes del 09/01 18:00."
+    }
   ],
-  "sin_lugar": [
-   {
-    "pieza": "S055",
-    "motivo": "31/12: YouTube no la procesó y la borró en las 2 subidas por Composio (K4xT4jy3m6U y glrjiYv01Jo). El archivo está bien (sha del PASS, se decodifica entero). Reintentos agotados: no volver a subir el mismo archivo."
-   }
-  ]
- },
- "youtube_buffer": {
-  "nota": "22/12 Gerente General. Una publicación de YouTube por Buffer cada 24 h REALES desde la salida anterior: programar cada una 10 min más tarde que la del día previo. Un día sin publicación por Buffer permite volver a las 19:30. 29/12 Producción: EN PAUSA. Buffer rechazó L009 (28/12 21:50) y hoy responde que la publicación automática en YouTube no está disponible en el plan gratis. Los posts de YouTube quedaron en borrador para que no se dupliquen. No reactivarlos.",
-  "plan": [
-   {
-    "fecha": "2026-12-22",
-    "hora": "20:50",
-    "pieza": "S034",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-23",
-    "hora": "21:00",
-    "pieza": "S035",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-24",
-    "hora": "21:10",
-    "pieza": "S028",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-25",
-    "hora": "21:20",
-    "pieza": "S030",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-26",
-    "hora": "21:30",
-    "pieza": "S032",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-27",
-    "hora": "21:40",
-    "pieza": "S026",
-    "estado": "publicado"
-   },
-   {
-    "fecha": "2026-12-28",
-    "hora": "21:50",
-    "pieza": "L009",
-    "estado": "rechazado por Buffer; sale por Composio",
-    "post_id": "6b2d61a1a2e9933895fbfa90",
-    "nota": "ver youtube_composio"
-   },
-   {
-    "fecha": "2026-12-29",
-    "hora": "22:00",
-    "pieza": "S039",
-    "estado": "pasa a youtube_composio (borrador en Buffer)"
-   },
-   {
-    "fecha": "2026-12-31",
-    "hora": "18:00",
-    "pieza": "S047",
-    "estado": "pasa a youtube_composio (borrador en Buffer)",
-    "post_id": "6b3244d5c2d107f903612ecc"
-   },
-   {
-    "fecha": "2027-01-01",
-    "hora": "18:10",
-    "pieza": "S048",
-    "estado": "pasa a youtube_composio (borrador en Buffer)",
-    "post_id": "6b3244d6f9cc51f51ed2f0c5"
-   },
-   {
-    "fecha": "2027-01-02",
-    "hora": "18:20",
-    "pieza": "S033",
-    "estado": "pasa a youtube_composio (borrador en Buffer)",
-    "post_id": "6b3244d7c62895d0de69ef3c"
-   },
-   {
-    "fecha": "2027-01-03",
-    "hora": "18:30",
-    "pieza": "S025",
-    "estado": "pasa a youtube_composio (borrador en Buffer)",
-    "post_id": "6b3244d8c62895d0de69f00a"
-   },
-   {
-    "fecha": "2027-01-04",
-    "hora": "18:40",
-    "pieza": "L010",
-    "estado": "pasa a youtube_composio"
-   },
-   {
-    "fecha": "2027-01-05",
-    "hora": "18:50",
-    "pieza": "S042",
-    "estado": "pasa a youtube_composio"
-   },
-   {
-    "fecha": "2027-01-06",
-    "hora": "19:00",
-    "pieza": "S043",
-    "estado": "pasa a youtube_composio"
-   },
-   {
-    "fecha": "2027-01-07",
-    "hora": "19:10",
-    "pieza": "S049",
-    "estado": "pasa a youtube_composio"
-   }
-  ]
- },
- "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2. | 29/12 Producción: el punto (2) queda reemplazado por youtube_composio (ver nota). | 30/12 Producción: el punto (1) queda reemplazado por C007: las 12:30 van por Composio.",
- "youtube_composio": {
-  "nota": "29/12 Producción. Reemplaza a youtube_buffer. Subida privada + publishAt con pipeline/composio_youtube.py; miniatura con Windsor. Cada mañana subir la pieza de 2 días después (así siempre hay una de reserva ya subida). El Short de las 12:30 sigue por Windsor (youtube_segunda_via). Si Composio da quotaExceeded, probar al día siguiente después de las 05:00 ART. El cupo alcanza para los datos y unas 3 subidas por día: 1 subida por mañana. 30/12: con el cupo nuevo entraron los datos y 4 subidas (S053, S063, S065, S048) sin quotaExceeded. 31/12: el cupo compartido estaba agotado a las 07:52 y respondía de a ratos. Entraron S057 y S033 repitiendo solo el paso de programar (PUT status), que gasta poco; nunca repetir la subida por eso. Verificar siempre uploadStatus=processed.",
-  "plan": [
-   {
-    "fecha": "2026-12-29",
-    "hora": "18:00",
-    "pieza": "L009",
-    "estado": "publicado",
-    "video_id": "4HzeUVph96U"
-   },
-   {
-    "fecha": "2026-12-30",
-    "hora": "18:00",
-    "pieza": "S039",
-    "estado": "publicado",
-    "video_id": "-XifwdCSEcY"
-   },
-   {
-    "fecha": "2026-12-31",
-    "hora": "18:00",
-    "pieza": "S047",
-    "estado": "programado",
-    "video_id": "QLzgHvusDKA"
-   },
-   {
-    "fecha": "2027-01-01",
-    "hora": "18:00",
-    "pieza": "S048",
-    "estado": "programado",
-    "video_id": "zY-UlySdVyQ"
-   },
-   {
-    "fecha": "2027-01-02",
-    "hora": "18:00",
-    "pieza": "S033",
-    "estado": "programado",
-    "video_id": "kCUokp45iH0"
-   },
-   {
-    "fecha": "2027-01-03",
-    "hora": "18:00",
-    "pieza": "S025",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-04",
-    "hora": "18:00",
-    "pieza": "L010",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-05",
-    "hora": "18:00",
-    "pieza": "S042",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-06",
-    "hora": "18:00",
-    "pieza": "S043",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-07",
-    "hora": "18:00",
-    "pieza": "S049",
-    "estado": "pendiente"
-   }
-  ]
- }
+  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
+  "youtube_segunda_via": {
+    "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días. 28/12 Producción: S047, S048, S033 y S025 pasan a Buffer (31/12 al 03/01, C002 b); S063 y S064 entran el 07 y 08/01. 30/12 Producción (C007): el Short de las 12:30 pasa a COMPOSIO hasta juntar 10 publicados; Windsor queda de respaldo si hay quotaExceeded. Orden nuevo de C007; S068 al final. Pieza atada a una fecha: mismo día que IG y TikTok, o antes. 31/12 Producción: S055 no pudo entrar (ver sin_lugar) y S057 toma el 02/01; el resto se adelanta sin mover S060 (05/01), como pide C007; S069 y S070 al final.",
+    "plan": [
+      {
+        "fecha": "2026-12-22",
+        "hora": "12:30",
+        "pieza": "S037",
+        "estado": "publicado",
+        "video_id": "a_2a56aUQ0M"
+      },
+      {
+        "fecha": "2026-12-23",
+        "hora": "12:30",
+        "pieza": "S029",
+        "estado": "publicado",
+        "video_id": "9n0mrDIO8f4"
+      },
+      {
+        "fecha": "2026-12-24",
+        "hora": "12:30",
+        "pieza": "S044",
+        "estado": "publicado",
+        "video_id": "0y744qES8m4"
+      },
+      {
+        "fecha": "2026-12-25",
+        "hora": "12:30",
+        "pieza": "S045",
+        "estado": "publicado",
+        "video_id": "s1jwoXDEGOQ"
+      },
+      {
+        "fecha": "2026-12-26",
+        "hora": "12:30",
+        "pieza": "S050",
+        "estado": "publicado",
+        "video_id": "kTUcvkDXo3k"
+      },
+      {
+        "fecha": "2026-12-27",
+        "hora": "12:30",
+        "pieza": "S051",
+        "estado": "publicado",
+        "video_id": "MBFfAZF7MHQ"
+      },
+      {
+        "fecha": "2026-12-28",
+        "hora": "12:30",
+        "pieza": "S046",
+        "estado": "publicado",
+        "video_id": "KfDNmOeP-S4"
+      },
+      {
+        "fecha": "2026-12-29",
+        "hora": "12:30",
+        "pieza": "S052",
+        "estado": "publicado",
+        "video_id": "CM3YZJ_rx_8"
+      },
+      {
+        "fecha": "2026-12-30",
+        "hora": "12:30",
+        "pieza": "S053",
+        "via": "composio",
+        "estado": "publicado",
+        "video_id": "xMLYbIB9yE4"
+      },
+      {
+        "fecha": "2026-12-31",
+        "hora": "12:30",
+        "pieza": "S063",
+        "via": "composio",
+        "estado": "programado",
+        "video_id": "Cv-np-6NpX8"
+      },
+      {
+        "fecha": "2027-01-01",
+        "hora": "12:30",
+        "pieza": "S065",
+        "via": "composio",
+        "estado": "programado",
+        "video_id": "q4QxAvLBDCY"
+      },
+      {
+        "fecha": "2027-01-02",
+        "hora": "12:30",
+        "pieza": "S057",
+        "via": "composio",
+        "estado": "programado",
+        "video_id": "J_xZTjHRxLE"
+      },
+      {
+        "fecha": "2027-01-03",
+        "hora": "12:30",
+        "pieza": "S054",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-04",
+        "hora": "12:30",
+        "pieza": "S056",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-05",
+        "hora": "12:30",
+        "pieza": "S060",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-06",
+        "hora": "12:30",
+        "pieza": "S067",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-07",
+        "hora": "12:30",
+        "pieza": "S058",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-08",
+        "hora": "12:30",
+        "pieza": "S061",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-09",
+        "hora": "12:30",
+        "pieza": "S064",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-10",
+        "hora": "12:30",
+        "pieza": "S066",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-11",
+        "hora": "12:30",
+        "pieza": "S068",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-12",
+        "hora": "12:30",
+        "pieza": "S069",
+        "via": "composio",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-13",
+        "hora": "12:30",
+        "pieza": "S070",
+        "via": "composio",
+        "estado": "pendiente"
+      }
+    ],
+    "sin_lugar": [
+      {
+        "pieza": "S055",
+        "motivo": "31/12: YouTube no la procesó y la borró en las 2 subidas por Composio (K4xT4jy3m6U y glrjiYv01Jo). El archivo está bien (sha del PASS, se decodifica entero). Reintentos agotados: no volver a subir el mismo archivo."
+      }
+    ]
+  },
+  "youtube_buffer": {
+    "nota": "22/12 Gerente General. Una publicación de YouTube por Buffer cada 24 h REALES desde la salida anterior: programar cada una 10 min más tarde que la del día previo. Un día sin publicación por Buffer permite volver a las 19:30. 29/12 Producción: EN PAUSA. Buffer rechazó L009 (28/12 21:50) y hoy responde que la publicación automática en YouTube no está disponible en el plan gratis. Los posts de YouTube quedaron en borrador para que no se dupliquen. No reactivarlos.",
+    "plan": [
+      {
+        "fecha": "2026-12-22",
+        "hora": "20:50",
+        "pieza": "S034",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-23",
+        "hora": "21:00",
+        "pieza": "S035",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-24",
+        "hora": "21:10",
+        "pieza": "S028",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-25",
+        "hora": "21:20",
+        "pieza": "S030",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-26",
+        "hora": "21:30",
+        "pieza": "S032",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-27",
+        "hora": "21:40",
+        "pieza": "S026",
+        "estado": "publicado"
+      },
+      {
+        "fecha": "2026-12-28",
+        "hora": "21:50",
+        "pieza": "L009",
+        "estado": "rechazado por Buffer; sale por Composio",
+        "post_id": "6b2d61a1a2e9933895fbfa90",
+        "nota": "ver youtube_composio"
+      },
+      {
+        "fecha": "2026-12-29",
+        "hora": "22:00",
+        "pieza": "S039",
+        "estado": "pasa a youtube_composio (borrador en Buffer)"
+      },
+      {
+        "fecha": "2026-12-31",
+        "hora": "18:00",
+        "pieza": "S047",
+        "estado": "pasa a youtube_composio (borrador en Buffer)",
+        "post_id": "6b3244d5c2d107f903612ecc"
+      },
+      {
+        "fecha": "2027-01-01",
+        "hora": "18:10",
+        "pieza": "S048",
+        "estado": "pasa a youtube_composio (borrador en Buffer)",
+        "post_id": "6b3244d6f9cc51f51ed2f0c5"
+      },
+      {
+        "fecha": "2027-01-02",
+        "hora": "18:20",
+        "pieza": "S033",
+        "estado": "pasa a youtube_composio (borrador en Buffer)",
+        "post_id": "6b3244d7c62895d0de69ef3c"
+      },
+      {
+        "fecha": "2027-01-03",
+        "hora": "18:30",
+        "pieza": "S025",
+        "estado": "pasa a youtube_composio (borrador en Buffer)",
+        "post_id": "6b3244d8c62895d0de69f00a"
+      },
+      {
+        "fecha": "2027-01-04",
+        "hora": "18:40",
+        "pieza": "L010",
+        "estado": "pasa a youtube_composio"
+      },
+      {
+        "fecha": "2027-01-05",
+        "hora": "18:50",
+        "pieza": "S042",
+        "estado": "pasa a youtube_composio"
+      },
+      {
+        "fecha": "2027-01-06",
+        "hora": "19:00",
+        "pieza": "S043",
+        "estado": "pasa a youtube_composio"
+      },
+      {
+        "fecha": "2027-01-07",
+        "hora": "19:10",
+        "pieza": "S049",
+        "estado": "pasa a youtube_composio"
+      }
+    ]
+  },
+  "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2. | 29/12 Producción: el punto (2) queda reemplazado por youtube_composio (ver nota). | 30/12 Producción: el punto (1) queda reemplazado por C007: las 12:30 van por Composio.",
+  "youtube_composio": {
+    "nota": "29/12 Producción. Reemplaza a youtube_buffer. Subida privada + publishAt con pipeline/composio_youtube.py; miniatura con Windsor. Cada mañana subir la pieza de 2 días después (así siempre hay una de reserva ya subida). El Short de las 12:30 sigue por Windsor (youtube_segunda_via). Si Composio da quotaExceeded, probar al día siguiente después de las 05:00 ART. El cupo alcanza para los datos y unas 3 subidas por día: 1 subida por mañana. 30/12: con el cupo nuevo entraron los datos y 4 subidas (S053, S063, S065, S048) sin quotaExceeded. 31/12: el cupo compartido estaba agotado a las 07:52 y respondía de a ratos. Entraron S057 y S033 repitiendo solo el paso de programar (PUT status), que gasta poco; nunca repetir la subida por eso. Verificar siempre uploadStatus=processed.",
+    "plan": [
+      {
+        "fecha": "2026-12-29",
+        "hora": "18:00",
+        "pieza": "L009",
+        "estado": "publicado",
+        "video_id": "4HzeUVph96U"
+      },
+      {
+        "fecha": "2026-12-30",
+        "hora": "18:00",
+        "pieza": "S039",
+        "estado": "publicado",
+        "video_id": "-XifwdCSEcY"
+      },
+      {
+        "fecha": "2026-12-31",
+        "hora": "18:00",
+        "pieza": "S047",
+        "estado": "programado",
+        "video_id": "QLzgHvusDKA"
+      },
+      {
+        "fecha": "2027-01-01",
+        "hora": "18:00",
+        "pieza": "S048",
+        "estado": "programado",
+        "video_id": "zY-UlySdVyQ"
+      },
+      {
+        "fecha": "2027-01-02",
+        "hora": "18:00",
+        "pieza": "S033",
+        "estado": "programado",
+        "video_id": "kCUokp45iH0"
+      },
+      {
+        "fecha": "2027-01-03",
+        "hora": "18:00",
+        "pieza": "S025",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-04",
+        "hora": "18:00",
+        "pieza": "L010",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-05",
+        "hora": "18:00",
+        "pieza": "S042",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-06",
+        "hora": "18:00",
+        "pieza": "S043",
+        "estado": "pendiente"
+      },
+      {
+        "fecha": "2027-01-07",
+        "hora": "18:00",
+        "pieza": "S049",
+        "estado": "pendiente"
+      }
+    ]
+  }
 }

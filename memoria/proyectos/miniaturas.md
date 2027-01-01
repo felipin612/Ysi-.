@@ -12,6 +12,9 @@ M0142 · regla · miniaturas · Miniaturas variadas, nada repetitivo (monetizaci
 M0217 · regla · miniaturas · Portadas con FORGEGUI
    Portadas 16:9 y 9:16 con FORGEGUI (10.000 créditos); respaldo ElevenLabs/ChatGPT; máximo CTR; los 3 estilos
    fuente: correo 26/12 20:28 · registrada 2026-12-26T20:33
+M0251 · regla · miniaturas · Portadas de TODOS los videos con FORGEGUI/ChatGPT
+   Shorts y largos, llamativas, ligadas al contenido, max CTR. Créditos ya incluidos en sus suscripciones (C006), nada extra.
+   fuente: correo 01/01 00:44 UTC (31/12 21:44 ART) · registrada 2026-12-31T22:02
 
 ## preferencia
 M0027 · preferencia · miniaturas · Portada = primer cuadro

@@ -12,6 +12,9 @@ M0154 · regla · edicion · Videos en 2D con motor propio Blender + Three.js + 
 M0218 · regla · edicion · Roblox en 3D, prueba entre 3 estilos
    3D completo, preguntas + 'En este pueblo', ~1 min, gancho 5 s; no usar el audio exacto del huss (regla 7)
    fuente: correo 26/12 20:16 · registrada 2026-12-26T20:33
+M0252 · regla · edicion · Segundo estilo (motor2d cine, no Roblox) permanente en Shorts y largos
+   Producción regular y permanente con todas sus características; Roblox sigue en pausa. Autonomía total del proceso (orden C008).
+   fuente: correo 01/01 00:44 UTC (31/12 21:44 ART) · registrada 2026-12-31T22:02
 
 ## preferencia
 M0023 · preferencia · edicion · Estilo visual flat/stickman/noche

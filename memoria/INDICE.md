@@ -1,7 +1,7 @@
 <!-- GENERADO por pipeline/memoria.py indice. No editar a mano: la fuente es memoria/registro.jsonl -->
 
-# Índice de memoria de Jarvis · 2026-12-31T20:01
-238 entradas vigentes de 249 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
+# Índice de memoria de Jarvis · 2026-12-31T22:02
+241 entradas vigentes de 252 (historial completo en registro.jsonl). Detalle: `python pipeline/memoria.py ver <id>`.
 
 ## automatizaciones
 - M0008 [regla] Reintentos con límite (2026-12-10)
@@ -22,6 +22,7 @@
 - M0057 [regla] Edición dinámica: retención al máximo (2026-12-12)
 - M0154 [regla] Videos en 2D con motor propio Blender + Three.js + Node.js (2026-12-20)
 - M0218 [regla] Roblox en 3D, prueba entre 3 estilos (2026-12-26)
+- M0252 [regla] Segundo estilo (motor2d cine, no Roblox) permanente en Shorts y largos (2026-12-31)
 - M0210 [correccion] 'cara' ya no pone el sticker de precio (2026-12-26)
 - M0023 [preferencia] Estilo visual flat/stickman/noche (2026-12-10)
 - M0024 [preferencia] Ilustraciones y stickers temáticos (2026-12-10)
@@ -56,6 +57,7 @@
 - M0026 [regla] Estándar obligatorio de miniaturas (3 reglas) (2026-12-10)
 - M0142 [regla] Miniaturas variadas, nada repetitivo (monetización) (2026-12-19)
 - M0217 [regla] Portadas con FORGEGUI (2026-12-26)
+- M0251 [regla] Portadas de TODOS los videos con FORGEGUI/ChatGPT (2026-12-31)
 - M0027 [preferencia] Portada = primer cuadro (2026-12-10)
 
 ## productora
@@ -98,5 +100,6 @@
 
 ## youtube
 - M0013 [regla] Duración de los largos (2026-12-10)
+- M0250 [regla] Largos: 2 por semana, explicativos, máximo 10:00 sin excepciones (2026-12-31)
 - M0055 [correccion] R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema (2026-12-12)
 - M0132 [correccion] L007 con error de límite diario en Buffer (2026-12-18)

@@ -6,6 +6,9 @@
 M0013 · regla · youtube · Duración de los largos
    Largos 10:00–14:59 (600–899 s). Explicativos (tipo_largo explicativo) 13:00–20:00, máximo 1 por semana en lugar de uno de los 3 largos.
    fuente: correos 03/12 y 04/12 00:55 · registrada 2026-12-10T18:54
+M0250 · regla · youtube · Largos: 2 por semana, explicativos, máximo 10:00 sin excepciones
+   Lunes y jueves 18:00, solo explicativos/informativos, 6:00-10:00 (R02 360-600 s), gancho desde el segundo 1, sin relleno. Reemplaza 10:00-14:59 y explicativos 13:00-20:00. L010 (684 s) se rehace <= 600 s.
+   fuente: correo 01/01 00:44 UTC (31/12 21:44 ART) · registrada 2026-12-31T22:02
 
 ## correccion
 M0055 · correccion · youtube · R15: leyendas de cortos de datos con 'video completo en YouTube' sin largo del mismo tema

@@ -109,10 +109,10 @@ ESTILOS["short-datos-curiosos-cine"] = dict(
 
 ESTILOS["largo-explicativo"] = dict(
     titulo="Video largo / explicativo de YouTube",
-    cuando="1 largo por semana (lunes 18:00); el jueves queda en pausa hasta que haya datos. Tema a elección del Director; los explicativos de 13:00 en adelante (hasta 20:00) son máx. 1 por semana.",
+    cuando="2 largos por semana (lunes y jueves 18:00), orden de Felipe 01/01/2027. Solo explicativos e informativos, tema a elección del Director, máximo 10:00 sin excepciones.",
     identidad="""\
 - Mismo lenguaje visual del canal (motor 2D, stickman a color, temas flat/stickman/noche/archivo/rayosx), 16:9; 6 escenas "de impacto" mínimo (gancho, re-ganchos, capítulos).
-- Duración: largos entre 10:00 y 14:59 (600-899 s); explicativos `"tipo_largo": "explicativo"` de 780-1200 s (R02).""",
+- Duración: 6:00 a 10:00 (360-600 s), NUNCA más de 10:00 (R02, orden 01/01/2027); contenido exclusivamente explicativo e informativo (`"tipo_largo": "explicativo"`), sin introducción larga ni relleno, atención desde el segundo 1. Portada con FORGEGUI/ChatGPT.""",
     guion="""\
 - Estructura por capítulos con re-gancho cada 60-90 s, bucle abierto, cierre en bucle; guion dinámico con humor en el tono (no en los datos).
 - Investigación más profunda y fuentes primarias; "cuanto más interesante, atractivo y detallado mejor" (04/12).""",

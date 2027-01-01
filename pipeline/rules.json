@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "nota": "Reglas del Control de calidad. 'auto' = las comprueba pipeline/gate.py; 'confirmar' = el trabajador indicado debe dejar constancia en el registro del video. Nunca se edita este archivo para que un video pase.",
  "reglas": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "R02",
    "auto": true,
-   "texto": "Duración: Shorts/Reels/TikTok entre 20 y 59 s; largos entre 10:00 y 14:59 min (600 a 899 s, orden de Felipe 03/12); videos explicativos (storyboard \"tipo_largo\": \"explicativo\") entre 13:00 y 20:00 min (780 a 1200 s, orden de Felipe 04/12; tope por el límite de producción de 300 min). Cambio hecho por orden del dueño, no para que pase un video."
+   "texto": "Duración: Shorts/Reels/TikTok entre 20 y 59 s; largos entre 6:00 y 10:00 min (360 a 600 s), el tope de 10:00 no tiene excepciones y los largos son solo explicativos e informativos (orden de Felipe 01/01/2027, correo 00:44 UTC; reemplaza 10:00-14:59 del 03/12 y los explicativos de 13:00-20:00 del 04/12). Cambio hecho por orden del dueño, no para que pase un video."
   },
   {
    "id": "R03",

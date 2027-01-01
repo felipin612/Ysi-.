@@ -77,8 +77,8 @@ def check(video, sb_path, meta_path):
     ok("R01", (p["w"], p["h"]) == want and abs(p["fps"] - 30) < 0.01 and p["vcodec"] == "h264" and p["acodec"] == "aac",
        f"{p['w']}x{p['h']} {p['fps']:.2f}fps {p['vcodec']}/{p['acodec']}")
     explicativo = sb.get("tipo_largo") == "explicativo"
-    # Largos 10:00-14:59 (orden de Felipe 03/12). Explicativos: 13:00 en adelante (orden 04/12), tope 20:00 por el límite de 300 min de Actions.
-    lo, hi = (20, 59.5) if vertical else ((780, 1200) if explicativo else (600, 899))
+    # Largos: 6:00-10:00 (600 s de tope, SIN excepciones), orden de Felipe 01/01/2027; reemplaza 10:00-14:59 (03/12) y explicativos 13:00-20:00 (04/12).
+    lo, hi = (20, 59.5) if vertical else (360, 600)
     ok("R02", lo <= p["dur"] <= hi, f"{p['dur']:.1f}s (permitido {lo}-{hi}{', explicativo' if explicativo else ''})")
 
     if not vertical:
