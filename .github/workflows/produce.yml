@@ -51,7 +51,7 @@ jobs:
           [ -x ~/dfenv/bin/python ] || python -m venv ~/dfenv
           if ! ~/dfenv/bin/python -c "import df, speechmos, faster_whisper, librosa" 2>/dev/null; then
             ~/dfenv/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-            ~/dfenv/bin/pip install -q "numpy<2" deepfilternet soundfile librosa speechmos onnxruntime faster-whisper scipy
+            ~/dfenv/bin/pip install -q "numpy<2" deepfilternet soundfile librosa speechmos onnxruntime faster-whisper "av==19.1.0" scipy
           fi
           F=$(~/dfenv/bin/python -c "import df,os;print(os.path.dirname(df.__file__))")/io.py
           sed -i 's/^from torchaudio.backend.common import AudioMetaData/try:\n    from torchaudio.backend.common import AudioMetaData\nexcept Exception:\n    AudioMetaData = object/' $F

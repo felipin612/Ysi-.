@@ -3,5 +3,7 @@ torch==2.6.0
 torchaudio==2.6.0
 chatterbox-tts
 faster-whisper
+# 01/01/2027: PyAV 19.2.0 (publicada ese día) rompe faster-whisper 1.2.1 ("unexpected keyword argument metadata_errors"); 19.1.0 anda.
+av==19.1.0
 num2words
 pillow
