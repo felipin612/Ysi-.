@@ -41,3 +41,7 @@
 {"t": "2027-01-01T09:35:55-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "02 y 03/01 programados (cruce C007). L010 listo: subir primero el 02/01 temprano (hoy sin cupo de subidas)", "80"]}
 {"t": "2027-01-01T09:35:55-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "PyAV fijado en 18.1.1: la 19.2.0 rompía la voz", "100"]}
 {"t": "2027-01-01T09:35:56-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S071 y S072 (03/01) programados; L010 rehecho a 9:52, falta subirlo; cruce C007 hecho; ElevenLabs 27.756 de 124.532; motor 2D fase 3 (16:9) estrenada en L010", "100"]}
+{"t": "2027-01-01T15:16:10-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "Vigilancia 01/01 15:15: fallas de Producción de las 11:10 (PyAV) ya resueltas en la corrida 53130796476; sin workflows caídos", "100"]}
+{"t": "2027-01-01T15:16:10-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S065 salió 12:30 (q4QxAvLBDCY) y S047 el 31/12; S048 programado 18:00. L010 (04/01) se sube por Composio el 02/01 a la mañana", "100"]}
+{"t": "2027-01-01T15:16:10-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores", "100"]}
+{"t": "2027-01-01T15:16:10-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores", "100"]}

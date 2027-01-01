@@ -4,7 +4,7 @@
  "post_id": "6b3244d5c2d107f903612ecc",
  "programado": "2026-12-31T18:00:00-03:00",
  "url": "https://www.youtube.com/watch?v=QLzgHvusDKA",
- "estado": "programado",
+ "estado": "publicado",
  "registrado": "2026-12-28T08:16:02-03:00",
  "sha256": "b3bf09bfe96deb2c74fd9f658f2193bd21f765bb5af6407213f9797270e99328",
  "formato": "9:16",
@@ -39,6 +39,10 @@
   {
    "t": "2026-12-29T08:23:40-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2027-01-01T15:15:33-03:00",
+   "estado": "publicado"
   }
  ],
  "via": "composio",

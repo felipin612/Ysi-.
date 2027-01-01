@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T09:35:56-03:00",
+ "actualizado": "2027-01-01T15:16:10-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -90,26 +90,26 @@
    "pendientes": []
   },
   "youtube": {
-   "estado": "en_espera",
-   "tarea": "02 y 03/01 programados (cruce C007). L010 listo: subir primero el 02/01 temprano (hoy sin cupo de subidas)",
-   "progreso": 80,
-   "ultima_actividad": "2027-01-01T09:35:55-03:00",
+   "estado": "completado",
+   "tarea": "S065 salió 12:30 (q4QxAvLBDCY) y S047 el 31/12; S048 programado 18:00. L010 (04/01) se sube por Composio el 02/01 a la mañana",
+   "progreso": 100,
+   "ultima_actividad": "2027-01-01T15:16:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "31/12: S065 publicado; S066 21:00 programado",
+   "tarea": "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T15:16:48-03:00",
+   "ultima_actividad": "2027-01-01T15:16:10-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "31/12: S065 publicado (DhnjqQtzjCo); S066 19:30 programado",
+   "tarea": "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T15:16:48-03:00",
+   "ultima_actividad": "2027-01-01T15:16:10-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "PyAV fijado en 18.1.1: la 19.2.0 rompía la voz",
+   "tarea": "Vigilancia 01/01 15:15: fallas de Producción de las 11:10 (PyAV) ya resueltas en la corrida 53130796476; sin workflows caídos",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:55-03:00",
+   "ultima_actividad": "2027-01-01T15:16:09-03:00",
    "errores": [],
    "pendientes": []
   },
