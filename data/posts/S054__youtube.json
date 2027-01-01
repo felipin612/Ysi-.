@@ -39,5 +39,8 @@
  ],
  "via": "composio",
  "miniatura": "ok",
- "etiquetas": "ok"
+ "etiquetas": "ok",
+ "tanda": "nueva",
+ "hora_salida": "18:00",
+ "primera_frase": "afirma"
 }

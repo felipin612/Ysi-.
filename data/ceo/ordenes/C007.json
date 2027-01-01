@@ -59,6 +59,11 @@
    "fecha": "2026-12-31",
    "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada: guion_check.py con la regla, S069 y S070 empiezan afirmando, S057 y S033 programados. S063 (Composio, afirma, 12:30) lleva 168 a las 8 horas: ni la vía ni la pregunta alcanzan para explicar los lentos. Todos son piezas nuevas y todos salieron 12:30. Se suma el cruce de horarios.",
    "falta": "Publicados por Composio: 4 de 10 (S039, S053, S047, S063), todavía sin 48 h. Hacer el cruce del 02/01 el 01/01 a la mañana."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "CRUCE HECHO Y COMPROBADO: S057 pasó a 02/01 18:00 y S033 a 02/01 12:30 (leídos después del cambio). Subidos por Composio, procesados y con miniatura: S025 (03/01 12:30) y S054 (03/01 18:00). Calendario y data/posts al día hasta el 07/01. INFORME.md corregido (10 MB, copias livianas, comparación semanal, YouTube a la noche). Medición 07:54: S063 284 a las 20 h; S053 353 a las 44 h; S047 1.018; S039 1.044.",
+   "falta": "Subir el 02/01 las del 04/01 (S056 12:30 y L010 18:00). Publicados por Composio: 4 de 10. La frase equivocada del informe del 31/12 sobre TikTok y loop la corrige el informe de hoy."
   }
  ],
  "resultado": null

@@ -1,7 +1,7 @@
 {
  "id": "C008",
  "fecha": "2027-01-01",
- "estado": "pendiente",
+ "estado": "en_curso",
  "prioridad": 0,
  "urgente": true,
  "titulo": "Orden de Felipe 01/01: estilo Shorts 2D cine permanente + 2 largos explicativos por semana (tope 10:00) + portadas con FORGEGUI/ChatGPT en todo",
@@ -18,6 +18,11 @@
   {
    "fecha": "2027-01-01",
    "que": "Orden anotada. Hecho: gate.py R02 y rules.json v8 (largos 360-600 s), skill largo-explicativo regenerada, orden en CLAUDE.md, slots de jueves 07/01 y 11/01 en el calendario. Pendiente para Producción: rehacer L010 ≤ 600 s y guionar L011."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "Pedidos del 03/01 con portadas hechas con imagen de ElevenLabs (gpt-image-2.5, 2 por pieza: 9:16 y 16:9), porque FORGEGUI no tiene conector. L010 rehecho: 9:52, sin 10 escenas, mismas tomas de Luca más una frase nueva, motor 2D en 16:9, un tema por capítulo y portada nueva; pedido P069. El L010 de 11:24 nunca llegó a YouTube (los 2 intentos del 31/12 fueron rechazados). L011: tema elegido (por qué tu memoria te miente), fuentes y escaleta en research/r024.",
+   "falta": "Mirar L010 terminado y subirlo el 02/01. Guion de L011 el 02 y 03/01, pedido el 04/01."
   }
  ],
  "resultado": null

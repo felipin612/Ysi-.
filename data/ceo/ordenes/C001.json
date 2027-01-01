@@ -134,6 +134,11 @@
    "fecha": "2026-12-31",
    "que": "Control del Gerente General 20:41: tomada a la mañana y comprobada (S069 y S070 con motor2d, programadas para el 02/01). Producidas: 13 con motor2d y 6 con Remotion. En YouTube: motor2d S051 1.247, S052 32, S063 168 a las 8 horas; Remotion S050 32, S053 273.",
    "falta": "Los lentos aparecen con los dos motores: por ahora no apunta al motor. Medir desde el 09/01, junto con C007."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "La orden de Felipe del 01/01 (C008) hace permanente el motor 2D con estilo cine. Por eso S071 y S072 van los dos con motor 2D y el turno de Remotion del 03/01 no se hizo. El motor 2D ya dibuja en 16:9 (fase 3 de r019): L010 es el primer largo.",
+   "falta": "Gerencia: decidir si se cierra la comparación con Remotion (quedó en 6 piezas)."
   }
  ],
  "resultado": null
