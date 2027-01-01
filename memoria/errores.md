@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0253 · error · productora · faster-whisper: open() got an unexpected keyword argument metadata_errors
+   qué: Voz de P068 en Actions
+   falló: faster-whisper: open() got an unexpected keyword argument metadata_errors
+   causa: PyAV 19.2.0 salió ese día y no es compatible; las dependencias no tenían versión fija
+   solución: av==18.1.1 en requirements.txt y workflows
+   la próxima: Al fijar una versión, comprobar que acepte el Python del runner (3.11): la 19.1.0 pide 3.12 y costó 2 corridas más
+   fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
+
 M0249 · correccion · estadisticas · Adjunto del informe: tope 10 MB desde la sesión
    La ruta de .adjuntos/ no se acepta por referencia y el tope desde la sesión es 10 MB. Mandar la copia liviana (S069_liviano, 3 MB) copiada a la carpeta de trabajo de la sesión y dar el enlace del original. No pasar el mismo ID dos veces a adjunto_informe.py.
    fuente: informe 31/12 20:00 · registrada 2026-12-31T20:01

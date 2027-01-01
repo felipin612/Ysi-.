@@ -3,3 +3,5 @@
 {"t": "2027-01-01T08:16:46-03:00", "nivel": "aviso", "origen": "automatizaciones", "mensaje": "La versión 19.1.0 de PyAV pide Python 3.12 y frenó la instalación 2 veces; no llegó a procesar pedidos", "solucion": "av fijado en 18.1.1, probado con una toma real"}
 {"t": "2027-01-01T08:31:58-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P068 listo: S071, S072", "solucion": ""}
 {"t": "2027-01-01T09:32:07-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P069 listo: L010", "solucion": ""}
+{"t": "2027-01-01T09:35:55-03:00", "nivel": "aviso", "origen": "youtube", "mensaje": "L010 (9:52, GATE PASS) no entró en YouTube: cupo diario de subidas de Composio agotado a las 09:35", "solucion": "Subir primero el 02/01 temprano; respaldo Windsor. Sale el 04/01 18:00"}
+{"t": "2027-01-01T09:35:56-03:00", "nivel": "info", "origen": "produccion", "mensaje": "S071 y S072 programados en IG y TikTok para el 03/01; S025 y S054 en YouTube para el 03/01; cruce de horarios del 02/01 hecho", "solucion": ""}

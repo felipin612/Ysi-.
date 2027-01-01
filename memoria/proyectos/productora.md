@@ -176,6 +176,13 @@ M0247 · error · productora · Las 2 subidas fueron aceptadas y después YouTub
    solución: S057 tomó el horario del 02/01; S055 queda sin lugar en YouTube
    la próxima: Después de cada subida esperar cerca de 1 minuto y confirmar processed antes de darla por hecha
    fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
+M0253 · error · productora · faster-whisper: open() got an unexpected keyword argument metadata_errors
+   qué: Voz de P068 en Actions
+   falló: faster-whisper: open() got an unexpected keyword argument metadata_errors
+   causa: PyAV 19.2.0 salió ese día y no es compatible; las dependencias no tenían versión fija
+   solución: av==18.1.1 en requirements.txt y workflows
+   la próxima: Al fijar una versión, comprobar que acepte el Python del runner (3.11): la 19.1.0 pide 3.12 y costó 2 corridas más
+   fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
@@ -238,4 +245,7 @@ M0238 · metodo · productora · Dibujos nuevos 30/12
 M0246 · metodo · productora · Cupo de YouTube en Composio agotado: qué sigue andando
    El cupo es compartido y responde de a ratos. Repetir solo el paso de programar (PUT status), nunca la subida. YOUTUBE_BATCH_GET_VIDEO_STATS y YOUTUBE_QUERY_ANALYTICS siguen respondiendo: filas_sin_windsor.py <carpeta> --batch. Confirmar siempre uploadStatus=processed.
    fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
+M0255 · metodo · productora · Largos con motor 2D en 16:9
+   L010: 591 s filmados en 60 min en total. Detalle en motor2d/README.md y skills/largo-explicativo. Recortar un largo: sacar escenas enteras y revisar guion_check (quedan tramos planos en las uniones).
+   fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
 

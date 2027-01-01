@@ -121,5 +121,14 @@
   "motivo": "se comprueba en el próximo vuelo",
   "a_quien": "el que siempre pide ventanilla"
  },
- "primera_frase": "afirma"
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "Sí: ventanilla con el agujero y cara de susto; '¡Está pinchada!'.",
+  "voz": "12 tomas de Marcos; Whisper entendió todas. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: tres capas, flechas de presión, globo, hamaca, plan B.",
+  "recursos": "Sí: 11 dibujos animados nuevos.",
+  "ritmo": "12 escenas en 45 s.",
+  "profesional": "23 cuadros mirados, sin textos cortados.",
+  "ganas_de_compartir": "Sí: se comprueba en el próximo vuelo."
+ }
 }

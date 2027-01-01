@@ -1,59 +1,59 @@
 {
- "actualizado": "2027-01-01T09:31:11-03:00",
+ "actualizado": "2027-01-01T09:35:56-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo de producción 01/01: YouTube (cruce C007), Shorts del 03/01, L010 ≤ 600 s",
-   "progreso": 5,
-   "ultima_actividad": "2027-01-01T07:53:00-03:00",
+   "estado": "completado",
+   "tarea": "S071 y S072 (03/01) programados; L010 rehecho a 9:52, falta subirlo; cruce C007 hecho; ElevenLabs 27.756 de 124.532; motor 2D fase 3 (16:9) estrenada en L010",
+   "progreso": 100,
+   "ultima_actividad": "2027-01-01T09:35:56-03:00",
    "errores": [],
    "pendientes": []
   },
   "tendencias": {
-   "estado": "en_espera",
-   "tarea": "t014 (30/12) sigue vigente; próxima entre el 01 y el 04/01",
+   "estado": "completado",
+   "tarea": "t015 (01/01): sin novedades medibles; próxima entre el 03 y el 06/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:06-03:00",
+   "ultima_actividad": "2027-01-01T09:35:53-03:00",
    "errores": [],
    "pendientes": []
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S069 (chocolate y granitos, A), S070 (lenguaje del mate, H); I110-I112 al banco",
+   "tarea": "S071 (D), S072 (B) y L011 (memoria, C); I110 descartada por repetida; I113-I116 al banco",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:06-03:00",
+   "ultima_actividad": "2027-01-01T09:35:53-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S069 y S070: GUION OK, primera frase que afirma (C007)",
+   "tarea": "S071 y S072 GUION OK; L010 a 9:52; borrador de L011",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:06-03:00",
+   "ultima_actividad": "2027-01-01T09:35:54-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S069 y S070 con fuentes abiertas y límites anotados",
+   "tarea": "S071, S072 y L011 con fuentes abiertas y límites anotados",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:06-03:00",
+   "ultima_actividad": "2027-01-01T09:35:54-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S069 noche, S070 ocaso; portadas centro y titular",
+   "tarea": "S071 flat, S072 neon; L010 con un tema por capítulo",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:07-03:00",
+   "ultima_actividad": "2027-01-01T09:35:54-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "22 dibujos animados nuevos (motor2d/web/animados_b.js)",
+   "tarea": "motor2d en 16:9 para largos y 31 dibujos animados nuevos",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:07-03:00",
+   "ultima_actividad": "2027-01-01T09:35:54-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -83,17 +83,17 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada L010 (primer cuadro del video)",
+   "tarea": "Portadas de S071, S072 y L010 con imagen de ElevenLabs (FORGEGUI no tiene conector)",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:29:41-03:00",
+   "ultima_actividad": "2027-01-01T09:35:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "youtube": {
    "estado": "en_espera",
-   "tarea": "31/12: S063 publicado (Cv-np-6NpX8). Sigue S047 18:00 (Composio). Comentario con enlace a largo en Shorts viejos: sin herramienta, pendiente manual opcional. L010 se sube 01–03/01",
-   "progreso": 100,
-   "ultima_actividad": "2026-12-31T15:16:48-03:00",
+   "tarea": "02 y 03/01 programados (cruce C007). L010 listo: subir primero el 02/01 temprano (hoy sin cupo de subidas)",
+   "progreso": 80,
+   "ultima_actividad": "2027-01-01T09:35:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 31/12 tarde: Producción, Voces y Miniaturas en verde; pedidos P061–P067 listos y programados",
+   "tarea": "PyAV fijado en 18.1.1: la 19.2.0 rompía la voz",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T15:16:46-03:00",
+   "ultima_actividad": "2027-01-01T09:35:55-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -180,9 +180,9 @@
   },
   "publicacion": {
    "estado": "completado",
-   "tarea": "S069 y S070 programados en IG/TT para el 02/01",
+   "tarea": "S071 y S072 programados en IG/TT para el 03/01",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:07-03:00",
+   "ultima_actividad": "2027-01-01T09:35:55-03:00",
    "errores": [],
    "pendientes": []
   }

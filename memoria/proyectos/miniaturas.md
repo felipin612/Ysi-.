@@ -58,4 +58,7 @@ M0040 · metodo · miniaturas · Probar diseños de miniatura en la nube sin Act
 M0145 · metodo · miniaturas · Render de miniaturas en la nube sin Actions
    npm ci en render/ + CHROME_BIN=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node render.mjs <sb> x --still=out.png@1 funciona en la tarea en la nube; las imágenes se suben a main y se usan por raw.githubusercontent.com para Composio/Windsor.
    fuente: correo 19/12 19:25 · registrada 2026-12-19T19:39
+M0256 · metodo · miniaturas · Portadas: 2 imágenes por pieza, 9:16 y 16:9
+   gpt-image-2.5-sunburst respeta aspect_ratio en model_parameters. Pedir un tercio vacío para el texto (arriba en 9:16, a la izquierda en 16:9). Unos 190 créditos por imagen según el estimado. No hace falta redibujar fondos.
+   fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
 

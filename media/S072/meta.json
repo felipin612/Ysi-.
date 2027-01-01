@@ -122,5 +122,14 @@
   "motivo": "a casi todos les pasó encontrar plata en la ropa lavada",
   "a_quien": "el que nunca vacía los bolsillos"
  },
- "primera_frase": "afirma"
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "Sí: billete inventado en la soga; 'Plata limpia'.",
+  "voz": "11 tomas de Marcos; Whisper entendió todas. Nadie la escuchó a oído. Audio limpio aceptado.",
+  "visual_narracion": "Sí: remera-billete, algodón, lavarropas, soga, plancha.",
+  "recursos": "Sí: 10 dibujos animados nuevos.",
+  "ritmo": "11 escenas en 43 s.",
+  "profesional": "22 cuadros mirados; en 'dobleces' un cuadro del billete doblado se entiende menos.",
+  "ganas_de_compartir": "Sí: a casi todos les pasó."
+ }
 }

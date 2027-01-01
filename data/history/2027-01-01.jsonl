@@ -30,3 +30,14 @@
 {"t": "2027-01-01T09:29:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L010 (primer cuadro del video)"]}
 {"t": "2027-01-01T09:29:41-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L010", "50"]}
 {"t": "2027-01-01T09:31:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L010: GATE PASS"]}
+{"t": "2027-01-01T09:35:53-03:00", "trabajador": "tendencias", "accion": "set", "datos": ["completado", "t015 (01/01): sin novedades medibles; próxima entre el 03 y el 06/01", "100"]}
+{"t": "2027-01-01T09:35:54-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S071 (D), S072 (B) y L011 (memoria, C); I110 descartada por repetida; I113-I116 al banco", "100"]}
+{"t": "2027-01-01T09:35:54-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S071 y S072 GUION OK; L010 a 9:52; borrador de L011", "100"]}
+{"t": "2027-01-01T09:35:54-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S071, S072 y L011 con fuentes abiertas y límites anotados", "100"]}
+{"t": "2027-01-01T09:35:54-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S071 flat, S072 neon; L010 con un tema por capítulo", "100"]}
+{"t": "2027-01-01T09:35:54-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "motor2d en 16:9 para largos y 31 dibujos animados nuevos", "100"]}
+{"t": "2027-01-01T09:35:55-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portadas de S071, S072 y L010 con imagen de ElevenLabs (FORGEGUI no tiene conector)", "100"]}
+{"t": "2027-01-01T09:35:55-03:00", "trabajador": "publicacion", "accion": "set", "datos": ["completado", "S071 y S072 programados en IG/TT para el 03/01", "100"]}
+{"t": "2027-01-01T09:35:55-03:00", "trabajador": "youtube", "accion": "set", "datos": ["en_espera", "02 y 03/01 programados (cruce C007). L010 listo: subir primero el 02/01 temprano (hoy sin cupo de subidas)", "80"]}
+{"t": "2027-01-01T09:35:55-03:00", "trabajador": "automatizaciones", "accion": "set", "datos": ["completado", "PyAV fijado en 18.1.1: la 19.2.0 rompía la voz", "100"]}
+{"t": "2027-01-01T09:35:56-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "S071 y S072 (03/01) programados; L010 rehecho a 9:52, falta subirlo; cruce C007 hecho; ElevenLabs 27.756 de 124.532; motor 2D fase 3 (16:9) estrenada en L010", "100"]}

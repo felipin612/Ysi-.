@@ -73,6 +73,9 @@ M0161 · metodo · youtube · Shorts publicados a mano en lote: reprogramar los 
 M0236 · metodo · youtube · Composio: los datos y 4 subidas entran en el cupo si se hacen temprano
    30/12 ~08:00 ART: datos() y 4 Shorts (S053, S063, S065, S048) sin quotaExceeded. subir() compara el sha: usar el del ÚLTIMO PASS de data/qc/<ID>.json; S053 tenía dos PASS y con el primero frenó, como debe.
    fuente: ciclo Producción 30/12 · registrada 2026-12-30T08:48
+M0254 · metodo · youtube · Composio YouTube: subir antes de las 08:00
+   A las 07:55 ART entraron datos, 2 cambios de hora y 2 subidas; a las 09:35 el cupo diario de subidas (compartido) estaba agotado. Las subidas van primero, el largo antes que los Shorts.
+   fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0012 [reemplazada → M0081] 3 largos por semana con 48 h de anticipación
