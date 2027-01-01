@@ -114,3 +114,13 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 - **Cuidado:** son pocos casos, el corte de 600 se eligió mirando los datos y dos de los cinco salieron juntos el 19/12.
 - **Qué hacer:** no mover Instagram ahora, para no mezclarlo con el cruce de horarios de YouTube. Volver a mirarlo el 09/01.
 - **Referencia externa:** [Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/) ubica los mejores horarios de Shorts entre las 18 y las 23, pero mide interacción en YouTube, no vistas ni Reels.
+
+## 15. Por qué nadie ve los largos (01/01/2027) · aplicado en C008
+- **Dato propio:** los 7 largos públicos tienen 3, 4, 1, 10, 81, 4 y 2 vistas. Los Shorts que los anunciaban no llevaron gente: 3.926 vistas en tres Shorts del tema de L003, que tiene 3.
+- **Dato propio:** lo único que funcionó fue aparecer al lado de videos ajenos: 28 vistas y 137 minutos en L007. Es un solo caso.
+- **Dato oficial:** los enlaces en descripciones de Shorts [no son clicables](https://support.google.com/youtube/answer/13748639?hl=en). El "video relacionado" [pide funciones avanzadas](https://support.google.com/youtube/answer/14075157?hl=en) y se pone desde YouTube Studio.
+- **Qué no sabemos:** si los Shorts ayudan a los largos en un canal chico. [AIR Media-Tech](https://air.io/en/audience-growth/do-youtube-shorts-help-your-long-form-videos-grow-data-from-18000-channels) no lo midió y [OverseerOS](https://www.overseeros.com/blog/post-youtube-shorts-and-long-videos-same-day) tampoco. Los dos venden servicios.
+
+## Actualización de los puntos 1, 9 y 11 (01/01/2027)
+- C001 cerró sin medir. El punto 11 (objeto a la vista) ya se está produciendo de hecho: S068 (birome), S071 (ventanilla) y S072 (billetes). Medirlo cuando haya 5 publicados en YouTube con 48 h.
+- El punto 9 sigue dentro de C007: desde el 22/12, 15 de 16 Shorts que afirman pasaron de 900 vistas en YouTube; los 3 que preguntan, ninguno.

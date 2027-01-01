@@ -12,7 +12,13 @@
   "3. L010 (684,5 s, pedido P064, programado 04/01) SUPERA el tope de 10:00: NO subirlo ni programarlo tal como está. Rehacerlo recortado a ≤ 600 s (sacar escenas de menor valor, no acelerar la voz ni recortar pausas), nuevo pedido y GATE PASS. Si no da el tiempo para el 04/01, corre al jueves 07/01 y L011 al lunes 11/01. Si existe algún upload de L010 ya hecho, avisar en el informe.",
   "4. PORTADAS: FORGEGUI/ChatGPT para TODAS las piezas, Shorts y largos, 16:9 y 9:16, llamativas, relacionadas con el contenido y pensadas para CTR (skills/miniaturas-y-portadas; créditos YA incluidos en sus suscripciones, autorizados en C006; nada de comprar extra). Si se agotan, ElevenLabs/ChatGPT como respaldo, y solo si nada de eso está disponible el render propio de produce.py; decirlo en el informe.",
   "5. AUTONOMÍA: investigación, temas, planificación, guiones, producción, edición, portadas y programación sin consultar a Felipe.",
-  "6. Informe: contar avance del primer largo nuevo y la portada; medir largos por retención (no concluir con < 5 piezas)."
+  "6. Informe: contar avance del primer largo nuevo y la portada; medir largos por retención (no concluir con < 5 piezas).",
+  "7. Agregado por Gerencia 01/01, L010: el 02/01 es la PRIMERA subida del día, por Composio, antes que S056 y cualquier otro uso del cupo. Si da 429 o quotaExceeded, mirar la lista de videos para confirmar que no entró y subirlo ESE MISMO DÍA por Windsor upload_video con publish_at 2027-01-04T18:00:00-03:00; no esperar al 03/01. Una sola vía.",
+  "8. Agregado por Gerencia 01/01, PORTADAS, decidido: siguen con imagen de ElevenLabs (modelo gpt-image, de OpenAI), que es el respaldo que Felipe autorizó. FORGEGUI no tiene conector (buscado otra vez esta noche). Tope de C006: 2 imágenes por pieza y 800 créditos por día. En el informe es una línea, no una falla abierta.",
+  "9. Agregado por Gerencia 01/01, NO HACER TRÁILERS de los largos: tres Shorts del tema de L003 sumaron 3.926 vistas y L003 tiene 3; S019 hizo 1.215 y L005 tiene 1. I103 (eclipse) e I113 a I115 (memoria) se hacen solo si valen por sí mismos y no mandan al largo. Sacar de CLAUDE.md (paso 8, YouTube Short) la tarea de poner el enlace del largo en la descripción del Short: YouTube no lo hace clicable. El enlace que sí funciona, \"video relacionado\", se pone desde YouTube Studio y pide funciones avanzadas: no pedírselo a Felipe.",
+  "10. Agregado por Gerencia 01/01, TEMA DE L012 (11/01), antes de elegirlo: L007 (la IA y el trabajo) es el único largo que YouTube mostró: 28 vistas al lado de videos de otros canales dieron 137 minutos, casi 5 por vista. Con el cupo de la mañana y después de subir L010, pedir con YOUTUBE_GET_VIDEO_DETAILS_BATCH (parts: snippet) los títulos de esos videos vecinos: YU2BxN6vDVs, 9B1ulcmbN5w, CBxbN82d2Y0, EKvFp6Ww_Xk, SaKvhtb1cJQ, gU1W56ecAQk, op9QhB-CMLo, M-qGZOPMEVY, 4wzMGwH8XOc, 04F4xlWSFh0, ByOup1rzLtE, jpnT2t6ltxA. Sirven para saber qué temas mira esa gente, no para copiar títulos ni contenido. Con eso, elegir para L012 un tema cercano (trabajo, dinero o tecnología) que no repita L007 y se pueda verificar. L011 no cambia.",
+  "11. Agregado por Gerencia 01/01, medir cada largo a los 7 días con YOUTUBE_QUERY_ANALYTICS: vistas, minutos vistos y de dónde llegan (insightTrafficSourceType).",
+  "12. Agregado por Gerencia 01/01: marcar en CLAUDE.md como reemplazados los ritmos viejos de \"Ritmo aprobado (02/12)\" y el jueves opcional. Vale: 2 Shorts por día en las 3 plataformas y largos lunes y jueves 18:00, tope 10:00."
  ],
  "avance": [
   {
@@ -23,7 +29,22 @@
    "fecha": "2027-01-01",
    "que": "Pedidos del 03/01 con portadas hechas con imagen de ElevenLabs (gpt-image-2.5, 2 por pieza: 9:16 y 16:9), porque FORGEGUI no tiene conector. L010 rehecho: 9:52, sin 10 escenas, mismas tomas de Luca más una frase nueva, motor 2D en 16:9, un tema por capítulo y portada nueva; pedido P069. El L010 de 11:24 nunca llegó a YouTube (los 2 intentos del 31/12 fueron rechazados). L011: tema elegido (por qué tu memoria te miente), fuentes y escaleta en research/r024. CIERRE 09:35: L010 listo (GATE PASS, 591,7 s, 59 cuadros mirados). S071 y S072 programados en Instagram y TikTok para el 03/01.",
    "falta": "Subir L010 a YouTube: hoy el cupo de subidas de Composio estaba agotado (429). Primero el 02/01 temprano; respaldo Windsor. Guion de L011 ya en borrador; faltan meta, dibujos, voz y pedido el 04/01."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "Control del Gerente General 20:41: tomada el mismo día. Comprobado: L010 rehecho a 9:52 con GATE PASS, R02 en 360-600 s, borrador de L011 con 78 escenas. L010 todavía no está en YouTube.",
+   "falta": "Subir L010, terminar L011 y elegir L012."
   }
  ],
- "resultado": null
+ "resultado": null,
+ "evidencia": "DATO (contador público, 01/01/2027 ~20:46): L003 3 vistas, L004 4, L005 1, L006 10, L007 81, L008 4, L009 2. DATO (YouTube Analytics, hasta el 30/12): L007, 47 vistas desde la página de inicio o suscripciones con 18 minutos, 28 desde videos sugeridos con 137 minutos y 6 desde búsqueda con 10. DATO: YouTube Help dice que las URL en descripciones y comentarios de Shorts no son clicables. EXTERNO: OverseerOS (vende herramientas; 19.227 videos) no encontró una penalidad clara por publicar Short y largo el mismo día; no separa canales chicos. HIPÓTESIS: a los largos les falta un tema que YouTube pueda poner al lado de otros videos muy vistos. Sale de un solo largo.",
+ "fuentes": [
+  "https://support.google.com/youtube/answer/13748639?hl=en",
+  "https://support.google.com/youtube/answer/14075157?hl=en",
+  "https://www.overseeros.com/blog/post-youtube-shorts-and-long-videos-same-day",
+  "data/ceo/datos/2027-01-01_filas_pub.json"
+ ],
+ "metrica": "Vistas y minutos vistos de cada largo a los 7 días de salir, con su origen",
+ "linea_base": "Mediana de 4 vistas en los 7 largos L003 a L009 (máximo 81), contador público, 01/01/2027; tienen de 3 a 25 días",
+ "criterio": "Con 5 largos del formato nuevo y 7 días cada uno: se informa si la mediana supera a la de base y qué temas reciben vistas sugeridas. La cantidad (2 por semana) es orden de Felipe y no cambia por esta medición. Para revertir los puntos 9 y 10: volver a elegir los temas solo por puntaje del banco."
 }

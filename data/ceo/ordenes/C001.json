@@ -1,7 +1,7 @@
 {
  "id": "C001",
  "fecha": "2026-12-22",
- "estado": "en_curso",
+ "estado": "cancelada",
  "prioridad": 1,
  "titulo": "El motor 2D pasa a ser el motor principal, en cuanto apruebe el Short piloto",
  "decision": "Felipe quiere que sea el principal y dejó la decisión a criterio del Gerente General (chat 22/12). Decisión: sí, por etapas, sin arriesgar los 2 Shorts diarios.",
@@ -139,7 +139,12 @@
    "fecha": "2027-01-01",
    "que": "La orden de Felipe del 01/01 (C008) hace permanente el motor 2D con estilo cine. Por eso S071 y S072 van los dos con motor 2D y el turno de Remotion del 03/01 no se hizo. El motor 2D ya dibuja en 16:9 (fase 3 de r019): L010 es el primer largo.",
    "falta": "Gerencia: decidir si se cierra la comparación con Remotion (quedó en 6 piezas)."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "Control del Gerente General 20:41: cerrada, la reemplaza C008.",
+   "falta": "Nada."
   }
  ],
- "resultado": null
+ "resultado": "01/01/2027: cerrada SIN medir la comparación. El motor 2D ya es el motor permanente por orden de Felipe (C008), así que no se producen más piezas con Remotion para comparar. Producidas: 15 con motor2d y 6 con Remotion. No hay conclusión sobre cuál se mira más: en YouTube hay Shorts lentos con los dos motores. Remotion queda solo como respaldo automático. Para revertir: volver a poner el motor Remotion en el storyboard."
 }

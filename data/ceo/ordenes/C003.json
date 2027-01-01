@@ -1,7 +1,7 @@
 {
  "id": "C003",
  "fecha": "2026-12-23",
- "estado": "en_curso",
+ "estado": "funciona",
  "prioridad": 1,
  "urgente": true,
  "titulo": "Corrección: snapshot diario con formato fijo, para que el canal vuelva a aprender de sus datos",
@@ -88,7 +88,12 @@
    "fecha": "2026-12-31",
    "que": "Control del Gerente General 20:41: día 4 de 5 cumplido: data/aprendizaje/2026-12-31.md cruza 59 Shorts. El informe no usó la consulta nocturna, que a las 20:47 respondió. Filas guardadas en data/ceo/datos/2026-12-31_filas_pub.json.",
    "falta": "1 día más (01/01) para cerrarla."
+  },
+  {
+   "fecha": "2027-01-01",
+   "que": "Control del Gerente General 20:41: cerrada con buen resultado.",
+   "falta": "Nada."
   }
  ],
- "resultado": null
+ "resultado": "01/01/2027: cumplió el criterio. data/aprendizaje se generó todos los días del 27/12 al 01/01, con 55, 55, 56, 58, 59 y 61 Shorts cruzados (pedía 5 días seguidos y 30 Shorts). Línea de base: 0 de 3 días. Queda como rutina. Para revertir: sacar el paso de CLAUDE.md. La consulta de YouTube a la noche sigue fallando por no intentarse: pasa a C007."
 }
