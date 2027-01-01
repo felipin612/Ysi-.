@@ -1,2 +1,32 @@
 {"t": "2027-01-01T07:53:02-03:00", "trabajador": "director", "accion": "set", "datos": ["trabajando", "Ciclo de producción 01/01: YouTube (cruce C007), Shorts del 03/01, L010 ≤ 600 s", "5"]}
 {"t": "2027-01-01T08:08:10-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S071", "10"]}
+{"t": "2027-01-01T08:20:06-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S071", "10"]}
+{"t": "2027-01-01T08:20:41-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S071"]}
+{"t": "2027-01-01T08:20:42-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S071 (45s)", "40"]}
+{"t": "2027-01-01T08:24:09-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S071 (motor2d)"]}
+{"t": "2027-01-01T08:24:09-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S071", "50"]}
+{"t": "2027-01-01T08:24:46-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S071 (DeepFilterNet3)", "55"]}
+{"t": "2027-01-01T08:25:43-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S071: aplicada"]}
+{"t": "2027-01-01T08:25:50-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S071 (primer cuadro del video)"]}
+{"t": "2027-01-01T08:25:50-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S071", "50"]}
+{"t": "2027-01-01T08:25:58-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S071: GATE PASS"]}
+{"t": "2027-01-01T08:26:28-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S072", "10"]}
+{"t": "2027-01-01T08:26:55-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S072"]}
+{"t": "2027-01-01T08:26:56-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S072 (43s)", "40"]}
+{"t": "2027-01-01T08:30:13-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S072 (motor2d)"]}
+{"t": "2027-01-01T08:30:13-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S072", "50"]}
+{"t": "2027-01-01T08:30:40-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S072 (DeepFilterNet3)", "55"]}
+{"t": "2027-01-01T08:31:22-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S072: aplicada"]}
+{"t": "2027-01-01T08:31:28-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S072 (primer cuadro del video)"]}
+{"t": "2027-01-01T08:31:28-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S072", "50"]}
+{"t": "2027-01-01T08:31:36-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S072: GATE PASS"]}
+{"t": "2027-01-01T08:31:58-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración L010", "10"]}
+{"t": "2027-01-01T08:32:09-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración L010"]}
+{"t": "2027-01-01T08:32:13-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render L010 (592s)", "40"]}
+{"t": "2027-01-01T09:12:16-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render L010 (motor2d)"]}
+{"t": "2027-01-01T09:12:16-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura L010", "50"]}
+{"t": "2027-01-01T09:21:20-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio L010 (DeepFilterNet3)", "55"]}
+{"t": "2027-01-01T09:29:21-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio L010: aplicada"]}
+{"t": "2027-01-01T09:29:41-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada L010 (primer cuadro del video)"]}
+{"t": "2027-01-01T09:29:41-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad L010", "50"]}
+{"t": "2027-01-01T09:31:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "L010: GATE PASS"]}

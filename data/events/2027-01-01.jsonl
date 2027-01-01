@@ -1,3 +1,5 @@
 {"t": "2027-01-01T08:08:17-03:00", "nivel": "aviso", "origen": "produccion", "mensaje": "Pedido P068 falló (intento 1): CalledProcessError: Command 'tts.py' returned non-zero exit status 1.", "solucion": "Se reintenta en la próxima ejecución"}
 {"t": "2027-01-01T08:10:17-03:00", "nivel": "error", "origen": "automatizaciones", "mensaje": "P068 falló en la voz: PyAV 19.2.0 (publicado hoy) es incompatible con faster-whisper 1.2.1", "solucion": "av fijado en 19.1.0 en requirements.txt y workflows; P068 reintentado"}
 {"t": "2027-01-01T08:16:46-03:00", "nivel": "aviso", "origen": "automatizaciones", "mensaje": "La versión 19.1.0 de PyAV pide Python 3.12 y frenó la instalación 2 veces; no llegó a procesar pedidos", "solucion": "av fijado en 18.1.1, probado con una toma real"}
+{"t": "2027-01-01T08:31:58-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P068 listo: S071, S072", "solucion": ""}
+{"t": "2027-01-01T09:32:07-03:00", "nivel": "info", "origen": "produccion", "mensaje": "Pedido P069 listo: L010", "solucion": ""}

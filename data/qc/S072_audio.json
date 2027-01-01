@@ -1,0 +1,132 @@
+{
+ "pieza": "S072",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.425,
+  "BAK": 4.074,
+  "OVRL": 3.19,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.518,
+   "BAK": 4.176,
+   "OVRL": 3.317,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.1
+  },
+  "limite_30dB": {
+   "SIG": 3.52,
+   "BAK": 4.179,
+   "OVRL": 3.32,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.0
+  },
+  "doble_pasada": {
+   "SIG": 3.523,
+   "BAK": 4.187,
+   "OVRL": 3.326,
+   "tramos": 4,
+   "soplido_reduccion_db": 3.7
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.503,
+   "BAK": 4.188,
+   "OVRL": 3.309,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.3
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.52,
+   "BAK": 4.193,
+   "OVRL": 3.327,
+   "tramos": 4,
+   "soplido_reduccion_db": 7.6
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.516,
+   "BAK": 4.192,
+   "OVRL": 3.322,
+   "tramos": 4,
+   "soplido_reduccion_db": 8.3
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.517,
+  "BAK": 4.192,
+  "OVRL": 3.323,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -6.0,
+  "despues": -14.3,
+  "reduccion_db": 8.3,
+  "cuadros": 113
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.02,
+   "300-1000Hz": 42.03,
+   "1000-3000Hz": 34.89,
+   "3000-6000Hz": 29.66,
+   "6000-10000Hz": 19.04,
+   "10000-16000Hz": 7.64
+  },
+  "despues": {
+   "80-300Hz": 38.6,
+   "300-1000Hz": 41.56,
+   "1000-3000Hz": 34.34,
+   "3000-6000Hz": 29.15,
+   "6000-10000Hz": 18.53,
+   "10000-16000Hz": 6.07
+  },
+  "cambio_db": {
+   "80-300Hz": -0.42,
+   "300-1000Hz": -0.47,
+   "1000-3000Hz": -0.55,
+   "3000-6000Hz": -0.51,
+   "6000-10000Hz": -0.51,
+   "10000-16000Hz": -1.57
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -24.2,
+  "correlacion_con_espectro_de_voz": 0.986
+ },
+ "whisper": {
+  "palabras_antes": 129,
+  "palabras_despues": 129,
+  "diferencia": 0.0233,
+  "antes": "Tu billete tiene más de remera que de papel. ¿Cómo? Y lo de papel moneda te mintieron un poquito. El dólar es 75% algodón. El resto? Lino. Y el peso argentino también es de algodón, con algo de lino. Y hay euros hechos con sobras de la industria de la ropa. O sea, son primos de tu yin. Y si se van juntos al lava ropas. Un diario alemán lavó euros a 95 grados, ¿no? Como nuevos. El papel común toma ",
+  "despues": "Tu billete tiene más de remera que de papel. ¿Cómo? Y lo de papel moneda te mintieron un poquito. El dólar es 75% algodón. El resto? Lino. Y el peso argentino también es de algodón, con algo de lino. Y hay euros hechos con sobras de la industria de la ropa. O sea, son primos de tu gin. Y si se van juntos al lava ropas. Un diario alemán lavó euros a 95 grados ¿no? Como nuevos. El papel común toma a"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.4,
+  "final_lufs": -15.1,
+  "final_tp": -2.5
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 43.328,
+  "duracion_despues": 43.328,
+  "cuadros_antes": 1299,
+  "cuadros_despues": 1299,
+  "aac_kbps_antes": 105,
+  "aac_kbps_despues": 165,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

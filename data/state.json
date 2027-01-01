@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T08:08:10-03:00",
+ "actualizado": "2027-01-01T09:31:11-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -66,26 +66,26 @@
    "pendientes": []
   },
   "voz": {
-   "estado": "trabajando",
-   "tarea": "Narración S071",
-   "progreso": 10,
-   "ultima_actividad": "2027-01-01T08:08:10-03:00",
+   "estado": "completado",
+   "tarea": "Limpieza de audio L010: aplicada",
+   "progreso": 100,
+   "ultima_actividad": "2027-01-01T09:29:21-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render S070 (motor2d)",
+   "tarea": "Render L010 (motor2d)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:45:34-03:00",
+   "ultima_actividad": "2027-01-01T09:12:16-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portadas de S069 y S070 corregidas (P067); cinta legible en 'centro'",
+   "tarea": "Portada L010 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:51:07-03:00",
+   "ultima_actividad": "2027-01-01T09:29:41-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -131,9 +131,9 @@
   },
   "calidad": {
    "estado": "completado",
-   "tarea": "S070: GATE PASS",
+   "tarea": "L010: GATE PASS",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T08:47:27-03:00",
+   "ultima_actividad": "2027-01-01T09:31:11-03:00",
    "errores": [
     {
      "t": "2026-12-02T08:27:44-03:00",

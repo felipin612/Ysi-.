@@ -3,9 +3,25 @@
  "piezas": [
   "L010"
  ],
- "estado": "pendiente",
- "intentos": 0,
+ "estado": "listo",
+ "intentos": 1,
  "creado": "2027-01-01T08:50:00-03:00",
  "creado_por": "director",
- "nota": "Orden de Felipe 01/01 (C008): L010 rehecho a 9:52 (antes 11:24). Salieron 10 escenas; las demás usan las mismas tomas de Luca, sin acelerar. Primer largo con motor 2D + cine, el estilo permanente. Portada con arte de ElevenLabs. (Reenviado: la instalación de dependencias había fallado.)"
+ "nota": "Orden de Felipe 01/01 (C008): L010 rehecho a 9:52 (antes 11:24). Salieron 10 escenas; las demás usan las mismas tomas de Luca, sin acelerar. Primer largo con motor 2D + cine, el estilo permanente. Portada con arte de ElevenLabs. (Reenviado: la instalación de dependencias había fallado.)",
+ "inicio": "2027-01-01T08:31:58-03:00",
+ "resultados": {
+  "L010": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L010.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/L010_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-L010/L010_mini_movil.jpg",
+   "duracion": 591.56,
+   "formato": "16:9",
+   "motor": "motor2d",
+   "segundos": 3609
+  }
+ },
+ "fin": "2027-01-01T09:32:07-03:00"
 }

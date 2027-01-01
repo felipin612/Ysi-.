@@ -35,7 +35,82 @@
     "tam": 1.1
    },
    "stickers": [],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Mediodía.",
+     "t0": 0,
+     "t1": 0.66
+    },
+    {
+     "w": "La",
+     "t0": 1.1,
+     "t1": 1.32
+    },
+    {
+     "w": "Luna",
+     "t0": 1.32,
+     "t1": 1.6
+    },
+    {
+     "w": "tapa",
+     "t0": 1.6,
+     "t1": 1.98
+    },
+    {
+     "w": "el",
+     "t0": 1.98,
+     "t1": 2.2
+    },
+    {
+     "w": "Sol…",
+     "t0": 2.2,
+     "t1": 2.42
+    },
+    {
+     "w": "y",
+     "t0": 2.42,
+     "t1": 3.02
+    },
+    {
+     "w": "no",
+     "t0": 3.02,
+     "t1": 3.16
+    },
+    {
+     "w": "se",
+     "t0": 3.16,
+     "t1": 3.32
+    },
+    {
+     "w": "mueve",
+     "t0": 3.32,
+     "t1": 3.66
+    },
+    {
+     "w": "más.",
+     "t0": 3.66,
+     "t1": 3.82
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mediodia la luna tapa el sol y no se mueve mas"
+   },
+   "audio": "media/L010/voz/s01.wav",
+   "acentos": [
+    {
+     "f": 0,
+     "tipo": "impacto"
+    },
+    {
+     "f": 69,
+     "tipo": "golpe",
+     "w": "Sol…"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -68,7 +143,122 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "pájaros",
+     "t0": 0.16,
+     "t1": 0.62
+    },
+    {
+     "w": "se",
+     "t0": 0.62,
+     "t1": 0.74
+    },
+    {
+     "w": "callan,",
+     "t0": 0.74,
+     "t1": 1.16
+    },
+    {
+     "w": "los",
+     "t0": 1.52,
+     "t1": 1.68
+    },
+    {
+     "w": "perros",
+     "t0": 1.68,
+     "t1": 2.06
+    },
+    {
+     "w": "miran",
+     "t0": 2.06,
+     "t1": 2.42
+    },
+    {
+     "w": "para",
+     "t0": 2.42,
+     "t1": 2.58
+    },
+    {
+     "w": "arriba.",
+     "t0": 2.58,
+     "t1": 2.86
+    },
+    {
+     "w": "Y",
+     "t0": 3.7,
+     "t1": 3.78
+    },
+    {
+     "w": "tú",
+     "t0": 3.78,
+     "t1": 3.94
+    },
+    {
+     "w": "esperas",
+     "t0": 3.94,
+     "t1": 4.44
+    },
+    {
+     "w": "que",
+     "t0": 4.44,
+     "t1": 4.54
+    },
+    {
+     "w": "vuelva",
+     "t0": 4.54,
+     "t1": 4.86
+    },
+    {
+     "w": "la",
+     "t0": 4.86,
+     "t1": 4.96
+    },
+    {
+     "w": "luz…",
+     "t0": 4.96,
+     "t1": 5.24
+    },
+    {
+     "w": "pero",
+     "t0": 5.58,
+     "t1": 5.84
+    },
+    {
+     "w": "no",
+     "t0": 5.84,
+     "t1": 6.0
+    },
+    {
+     "w": "vuelve.",
+     "t0": 6.0,
+     "t1": 6.4
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los pajaros se callan los perros miran para arriba y tu esperas que vuelva la luz pero no vuelve"
+   },
+   "audio": "media/L010/voz/s02.wav",
+   "acentos": [
+    {
+     "f": 76,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 152,
+     "tipo": "golpe",
+     "w": "luz…"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -99,7 +289,126 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "aguantaríamos?",
+     "t0": 0.46,
+     "t1": 1.26
+    },
+    {
+     "w": "¿Un",
+     "t0": 1.78,
+     "t1": 1.92
+    },
+    {
+     "w": "día?",
+     "t0": 1.92,
+     "t1": 2.12
+    },
+    {
+     "w": "¿Un",
+     "t0": 2.66,
+     "t1": 2.82
+    },
+    {
+     "w": "mes?",
+     "t0": 2.82,
+     "t1": 3.0
+    },
+    {
+     "w": "¿Y",
+     "t0": 3.8,
+     "t1": 3.94
+    },
+    {
+     "w": "si",
+     "t0": 3.94,
+     "t1": 4.06
+    },
+    {
+     "w": "te",
+     "t0": 4.06,
+     "t1": 4.22
+    },
+    {
+     "w": "digo",
+     "t0": 4.22,
+     "t1": 4.42
+    },
+    {
+     "w": "que",
+     "t0": 4.42,
+     "t1": 4.56
+    },
+    {
+     "w": "la",
+     "t0": 4.56,
+     "t1": 4.66
+    },
+    {
+     "w": "respuesta",
+     "t0": 4.66,
+     "t1": 5.0
+    },
+    {
+     "w": "empieza",
+     "t0": 5.0,
+     "t1": 5.4
+    },
+    {
+     "w": "con",
+     "t0": 5.4,
+     "t1": 5.72
+    },
+    {
+     "w": "un",
+     "t0": 5.72,
+     "t1": 5.86
+    },
+    {
+     "w": "eclipse",
+     "t0": 5.86,
+     "t1": 6.22
+    },
+    {
+     "w": "de",
+     "t0": 6.22,
+     "t1": 6.46
+    },
+    {
+     "w": "verdad?",
+     "t0": 6.46,
+     "t1": 6.7
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto aguantariamos un dia un mes y si te digo que la respuesta empieza con un eclipse de verdad"
+   },
+   "audio": "media/L010/voz/s03.wav",
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 130,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 197,
+     "tipo": "golpe",
+     "w": "verdad"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -118,7 +427,117 @@
    },
    "stickers": [],
    "escenario_marca": true,
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "le",
+     "t0": 0.24,
+     "t1": 0.52
+    },
+    {
+     "w": "ponemos",
+     "t0": 0.52,
+     "t1": 0.92
+    },
+    {
+     "w": "el",
+     "t0": 0.92,
+     "t1": 1.08
+    },
+    {
+     "w": "freno",
+     "t0": 1.08,
+     "t1": 1.46
+    },
+    {
+     "w": "a",
+     "t0": 1.46,
+     "t1": 1.52
+    },
+    {
+     "w": "la",
+     "t0": 1.52,
+     "t1": 1.6
+    },
+    {
+     "w": "Luna:",
+     "t0": 1.6,
+     "t1": 1.9
+    },
+    {
+     "w": "¿y",
+     "t0": 2.56,
+     "t1": 2.84
+    },
+    {
+     "w": "si",
+     "t0": 2.84,
+     "t1": 3.02
+    },
+    {
+     "w": "tapara",
+     "t0": 3.02,
+     "t1": 3.36
+    },
+    {
+     "w": "el",
+     "t0": 3.36,
+     "t1": 3.48
+    },
+    {
+     "w": "Sol",
+     "t0": 3.48,
+     "t1": 3.7
+    },
+    {
+     "w": "y",
+     "t0": 3.7,
+     "t1": 3.88
+    },
+    {
+     "w": "no",
+     "t0": 3.88,
+     "t1": 4.02
+    },
+    {
+     "w": "se",
+     "t0": 4.02,
+     "t1": 4.18
+    },
+    {
+     "w": "moviera",
+     "t0": 4.18,
+     "t1": 4.52
+    },
+    {
+     "w": "más?",
+     "t0": 4.52,
+     "t1": 4.68
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hoy le ponemos el freno a la luna y si tapara el sol y no se moviera mas"
+   },
+   "audio": "media/L010/voz/s04.wav",
+   "acentos": [
+    {
+     "f": 80,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 128,
+     "tipo": "golpe",
+     "w": "moviera"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -151,7 +570,132 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Guárdate",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "esta",
+     "t0": 0.44,
+     "t1": 0.62
+    },
+    {
+     "w": "duda,",
+     "t0": 0.62,
+     "t1": 0.88
+    },
+    {
+     "w": "que",
+     "t0": 0.88,
+     "t1": 1.12
+    },
+    {
+     "w": "la",
+     "t0": 1.12,
+     "t1": 1.24
+    },
+    {
+     "w": "contestamos",
+     "t0": 1.24,
+     "t1": 1.82
+    },
+    {
+     "w": "al",
+     "t0": 1.82,
+     "t1": 1.98
+    },
+    {
+     "w": "final:",
+     "t0": 1.98,
+     "t1": 2.22
+    },
+    {
+     "w": "hay",
+     "t0": 2.76,
+     "t1": 2.92
+    },
+    {
+     "w": "gente",
+     "t0": 2.92,
+     "t1": 3.24
+    },
+    {
+     "w": "que",
+     "t0": 3.24,
+     "t1": 3.46
+    },
+    {
+     "w": "ya",
+     "t0": 3.46,
+     "t1": 3.66
+    },
+    {
+     "w": "logró",
+     "t0": 3.66,
+     "t1": 4.02
+    },
+    {
+     "w": "que",
+     "t0": 4.02,
+     "t1": 4.14
+    },
+    {
+     "w": "un",
+     "t0": 4.14,
+     "t1": 4.28
+    },
+    {
+     "w": "eclipse",
+     "t0": 4.28,
+     "t1": 4.58
+    },
+    {
+     "w": "no",
+     "t0": 4.58,
+     "t1": 4.9
+    },
+    {
+     "w": "se",
+     "t0": 4.9,
+     "t1": 5.04
+    },
+    {
+     "w": "fuera.",
+     "t0": 5.04,
+     "t1": 5.28
+    },
+    {
+     "w": "¿Cómo",
+     "t0": 5.9,
+     "t1": 6.08
+    },
+    {
+     "w": "hizo?",
+     "t0": 6.08,
+     "t1": 6.34
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "guardate esta duda que la contestamos al final hay gente que ya logro que un eclipse no se fuera como hizo"
+   },
+   "audio": "media/L010/voz/s05.wav",
+   "acentos": [
+    {
+     "f": 62,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 140,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -166,7 +710,53 @@
    "pausa": 0.22,
    "dur": 2.92,
    "escenario_marca": true,
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.52
+    },
+    {
+     "w": "uno:",
+     "t0": 0.52,
+     "t1": 0.76
+    },
+    {
+     "w": "el",
+     "t0": 0.76,
+     "t1": 1.34
+    },
+    {
+     "w": "anillo",
+     "t0": 1.34,
+     "t1": 1.72
+    },
+    {
+     "w": "de",
+     "t0": 1.72,
+     "t1": 1.88
+    },
+    {
+     "w": "febrero.",
+     "t0": 1.88,
+     "t1": 2.36
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo uno el anillo de febrero"
+   },
+   "audio": "media/L010/voz/s06.wav",
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "golpe",
+     "w": "febrero"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -195,7 +785,185 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Esto",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "no",
+     "t0": 0.28,
+     "t1": 0.5
+    },
+    {
+     "w": "es",
+     "t0": 0.5,
+     "t1": 0.62
+    },
+    {
+     "w": "un",
+     "t0": 0.62,
+     "t1": 0.74
+    },
+    {
+     "w": "experimento",
+     "t0": 0.74,
+     "t1": 1.46
+    },
+    {
+     "w": "mental.",
+     "t0": 1.46,
+     "t1": 1.8
+    },
+    {
+     "w": "El",
+     "t0": 2.56,
+     "t1": 2.76
+    },
+    {
+     "w": "seis",
+     "t0": 2.76,
+     "t1": 2.98
+    },
+    {
+     "w": "de",
+     "t0": 2.98,
+     "t1": 3.2
+    },
+    {
+     "w": "febrero",
+     "t0": 3.2,
+     "t1": 3.72
+    },
+    {
+     "w": "de",
+     "t0": 3.72,
+     "t1": 3.88
+    },
+    {
+     "w": "dos",
+     "t0": 3.88,
+     "t1": 4.227
+    },
+    {
+     "w": "mil",
+     "t0": 4.227,
+     "t1": 4.573
+    },
+    {
+     "w": "veintisiete,",
+     "t0": 4.573,
+     "t1": 4.92
+    },
+    {
+     "w": "la",
+     "t0": 5.5,
+     "t1": 5.68
+    },
+    {
+     "w": "Luna",
+     "t0": 5.68,
+     "t1": 6.0
+    },
+    {
+     "w": "se",
+     "t0": 6.0,
+     "t1": 6.16
+    },
+    {
+     "w": "va",
+     "t0": 6.16,
+     "t1": 6.3
+    },
+    {
+     "w": "a",
+     "t0": 6.3,
+     "t1": 6.38
+    },
+    {
+     "w": "poner",
+     "t0": 6.38,
+     "t1": 6.6
+    },
+    {
+     "w": "delante",
+     "t0": 6.6,
+     "t1": 7.1
+    },
+    {
+     "w": "del",
+     "t0": 7.1,
+     "t1": 7.3
+    },
+    {
+     "w": "Sol.",
+     "t0": 7.3,
+     "t1": 7.54
+    },
+    {
+     "w": "¡Y",
+     "t0": 7.54,
+     "t1": 8.2
+    },
+    {
+     "w": "se",
+     "t0": 8.2,
+     "t1": 8.34
+    },
+    {
+     "w": "va",
+     "t0": 8.34,
+     "t1": 8.52
+    },
+    {
+     "w": "a",
+     "t0": 8.52,
+     "t1": 8.58
+    },
+    {
+     "w": "ver",
+     "t0": 8.58,
+     "t1": 8.76
+    },
+    {
+     "w": "desde",
+     "t0": 8.76,
+     "t1": 9.02
+    },
+    {
+     "w": "Sudamérica!",
+     "t0": 9.02,
+     "t1": 9.82
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "esto no es un experimento mental el seis de febrero de dos mil veintisiete la luna se va a poner delante del sol y se va a ver desde sudamerica"
+   },
+   "audio": "media/L010/voz/s07.wav",
+   "acentos": [
+    {
+     "f": 80,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 99,
+     "tipo": "golpe",
+     "w": "febrero"
+    },
+    {
+     "f": 173,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 249,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -229,7 +997,165 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Desde",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "el",
+     "t0": 0.2,
+     "t1": 0.42
+    },
+    {
+     "w": "sur",
+     "t0": 0.42,
+     "t1": 0.6
+    },
+    {
+     "w": "de",
+     "t0": 0.6,
+     "t1": 0.74
+    },
+    {
+     "w": "la",
+     "t0": 0.74,
+     "t1": 0.84
+    },
+    {
+     "w": "Argentina,",
+     "t0": 0.84,
+     "t1": 1.28
+    },
+    {
+     "w": "el",
+     "t0": 1.84,
+     "t1": 1.96
+    },
+    {
+     "w": "Sol",
+     "t0": 1.96,
+     "t1": 2.18
+    },
+    {
+     "w": "se",
+     "t0": 2.18,
+     "t1": 2.38
+    },
+    {
+     "w": "va",
+     "t0": 2.38,
+     "t1": 2.52
+    },
+    {
+     "w": "a",
+     "t0": 2.52,
+     "t1": 2.62
+    },
+    {
+     "w": "convertir",
+     "t0": 2.62,
+     "t1": 3.14
+    },
+    {
+     "w": "en",
+     "t0": 3.14,
+     "t1": 3.26
+    },
+    {
+     "w": "un",
+     "t0": 3.26,
+     "t1": 3.4
+    },
+    {
+     "w": "anillo",
+     "t0": 3.4,
+     "t1": 3.7
+    },
+    {
+     "w": "de",
+     "t0": 3.7,
+     "t1": 3.86
+    },
+    {
+     "w": "fuego.",
+     "t0": 3.86,
+     "t1": 4.16
+    },
+    {
+     "w": "Esquel,",
+     "t0": 4.58,
+     "t1": 5.08
+    },
+    {
+     "w": "Las",
+     "t0": 5.54,
+     "t1": 5.72
+    },
+    {
+     "w": "Grutas,",
+     "t0": 5.72,
+     "t1": 6.22
+    },
+    {
+     "w": "Viedma,",
+     "t0": 6.58,
+     "t1": 7.06
+    },
+    {
+     "w": "Bahía",
+     "t0": 7.48,
+     "t1": 7.8
+    },
+    {
+     "w": "Blanca,",
+     "t0": 7.8,
+     "t1": 8.22
+    },
+    {
+     "w": "Mar",
+     "t0": 8.78,
+     "t1": 8.98
+    },
+    {
+     "w": "del",
+     "t0": 8.98,
+     "t1": 9.18
+    },
+    {
+     "w": "Plata.",
+     "t0": 9.18,
+     "t1": 9.58
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "desde el sur de la argentina el sol se va a convertir en un anillo de fuego esquel las grutas viedma bahia blanca mar del plata"
+   },
+   "audio": "media/L010/voz/s08.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 105,
+     "tipo": "golpe",
+     "w": "anillo"
+    },
+    {
+     "f": 175,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 237,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -257,7 +1183,152 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "cuánto",
+     "t0": 0.24,
+     "t1": 0.66
+    },
+    {
+     "w": "dura?",
+     "t0": 0.66,
+     "t1": 0.88
+    },
+    {
+     "w": "En",
+     "t0": 1.42,
+     "t1": 1.6
+    },
+    {
+     "w": "el",
+     "t0": 1.6,
+     "t1": 1.72
+    },
+    {
+     "w": "mejor",
+     "t0": 1.72,
+     "t1": 1.98
+    },
+    {
+     "w": "punto",
+     "t0": 1.98,
+     "t1": 2.28
+    },
+    {
+     "w": "del",
+     "t0": 2.28,
+     "t1": 2.52
+    },
+    {
+     "w": "recorrido,",
+     "t0": 2.52,
+     "t1": 3.12
+    },
+    {
+     "w": "siete",
+     "t0": 3.22,
+     "t1": 3.38
+    },
+    {
+     "w": "minutos",
+     "t0": 3.38,
+     "t1": 3.76
+    },
+    {
+     "w": "y",
+     "t0": 3.76,
+     "t1": 4.06
+    },
+    {
+     "w": "cincuenta",
+     "t0": 4.06,
+     "t1": 4.213
+    },
+    {
+     "w": "y",
+     "t0": 4.213,
+     "t1": 4.367
+    },
+    {
+     "w": "tres",
+     "t0": 4.367,
+     "t1": 4.52
+    },
+    {
+     "w": "segundos.",
+     "t0": 4.52,
+     "t1": 5.2
+    },
+    {
+     "w": "Casi",
+     "t0": 5.58,
+     "t1": 5.86
+    },
+    {
+     "w": "lo",
+     "t0": 5.86,
+     "t1": 6.08
+    },
+    {
+     "w": "que",
+     "t0": 6.08,
+     "t1": 6.18
+    },
+    {
+     "w": "tardas",
+     "t0": 6.18,
+     "t1": 6.58
+    },
+    {
+     "w": "en",
+     "t0": 6.58,
+     "t1": 6.74
+    },
+    {
+     "w": "hervir",
+     "t0": 6.74,
+     "t1": 7.06
+    },
+    {
+     "w": "unos",
+     "t0": 7.06,
+     "t1": 7.3
+    },
+    {
+     "w": "fideos.",
+     "t0": 7.3,
+     "t1": 7.66
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "y cuanto dura en el mejor punto del recorrido siete minutos y cincuenta y tres segundos casi lo que tardas en hervir unos videos"
+   },
+   "audio": "media/L010/voz/s09.wav",
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "golpe",
+     "w": "mejor"
+    },
+    {
+     "f": 116,
+     "tipo": "golpe",
+     "w": "y"
+    },
+    {
+     "f": 188,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -276,7 +1347,117 @@
     "en": 0.1,
     "tam": 1
    },
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Un",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "momento.",
+     "t0": 0.14,
+     "t1": 0.46
+    },
+    {
+     "w": "¿Por",
+     "t0": 1.04,
+     "t1": 1.26
+    },
+    {
+     "w": "qué",
+     "t0": 1.26,
+     "t1": 1.42
+    },
+    {
+     "w": "un",
+     "t0": 1.42,
+     "t1": 1.58
+    },
+    {
+     "w": "anillo?",
+     "t0": 1.58,
+     "t1": 1.88
+    },
+    {
+     "w": "Si",
+     "t0": 2.42,
+     "t1": 2.68
+    },
+    {
+     "w": "la",
+     "t0": 2.68,
+     "t1": 2.8
+    },
+    {
+     "w": "Luna",
+     "t0": 2.8,
+     "t1": 3.04
+    },
+    {
+     "w": "se",
+     "t0": 3.04,
+     "t1": 3.18
+    },
+    {
+     "w": "pone",
+     "t0": 3.18,
+     "t1": 3.36
+    },
+    {
+     "w": "justo",
+     "t0": 3.36,
+     "t1": 3.56
+    },
+    {
+     "w": "delante,",
+     "t0": 3.56,
+     "t1": 4.12
+    },
+    {
+     "w": "¿por",
+     "t0": 4.24,
+     "t1": 4.32
+    },
+    {
+     "w": "qué",
+     "t0": 4.32,
+     "t1": 4.52
+    },
+    {
+     "w": "no",
+     "t0": 4.52,
+     "t1": 4.64
+    },
+    {
+     "w": "tapa",
+     "t0": 4.64,
+     "t1": 4.88
+    },
+    {
+     "w": "todo?",
+     "t0": 4.88,
+     "t1": 5.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "un momento por que un anillo si la luna se pone justo delante por que no tapa todo"
+   },
+   "audio": "media/L010/voz/s10.wav",
+   "acentos": [
+    {
+     "f": 50,
+     "tipo": "golpe",
+     "w": "anillo"
+    },
+    {
+     "f": 130,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -309,7 +1490,167 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Porque",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "la",
+     "t0": 0.26,
+     "t1": 0.44
+    },
+    {
+     "w": "Luna",
+     "t0": 0.44,
+     "t1": 0.72
+    },
+    {
+     "w": "no",
+     "t0": 0.72,
+     "t1": 0.86
+    },
+    {
+     "w": "está",
+     "t0": 0.86,
+     "t1": 1.02
+    },
+    {
+     "w": "siempre",
+     "t0": 1.02,
+     "t1": 1.34
+    },
+    {
+     "w": "a",
+     "t0": 1.34,
+     "t1": 1.48
+    },
+    {
+     "w": "la",
+     "t0": 1.48,
+     "t1": 1.54
+    },
+    {
+     "w": "misma",
+     "t0": 1.54,
+     "t1": 1.76
+    },
+    {
+     "w": "distancia.",
+     "t0": 1.76,
+     "t1": 2.4
+    },
+    {
+     "w": "Ese",
+     "t0": 2.7,
+     "t1": 3.02
+    },
+    {
+     "w": "día",
+     "t0": 3.02,
+     "t1": 3.26
+    },
+    {
+     "w": "va",
+     "t0": 3.26,
+     "t1": 3.44
+    },
+    {
+     "w": "a",
+     "t0": 3.44,
+     "t1": 3.54
+    },
+    {
+     "w": "estar",
+     "t0": 3.54,
+     "t1": 3.68
+    },
+    {
+     "w": "lejos,",
+     "t0": 3.68,
+     "t1": 4.1
+    },
+    {
+     "w": "así",
+     "t0": 4.18,
+     "t1": 4.36
+    },
+    {
+     "w": "que",
+     "t0": 4.36,
+     "t1": 4.56
+    },
+    {
+     "w": "se",
+     "t0": 4.56,
+     "t1": 4.68
+    },
+    {
+     "w": "ve",
+     "t0": 4.68,
+     "t1": 4.8
+    },
+    {
+     "w": "un",
+     "t0": 4.8,
+     "t1": 4.9
+    },
+    {
+     "w": "poquito",
+     "t0": 4.9,
+     "t1": 5.14
+    },
+    {
+     "w": "más",
+     "t0": 5.14,
+     "t1": 5.4
+    },
+    {
+     "w": "chica",
+     "t0": 5.4,
+     "t1": 5.84
+    },
+    {
+     "w": "que",
+     "t0": 5.84,
+     "t1": 5.98
+    },
+    {
+     "w": "el",
+     "t0": 5.98,
+     "t1": 6.14
+    },
+    {
+     "w": "Sol.",
+     "t0": 6.14,
+     "t1": 6.3
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "porque la luna no esta siempre a la misma distancia ese dia va a estar lejos asi que se ve un poquito mas chica que el sol"
+   },
+   "audio": "media/L010/voz/s11.wav",
+   "acentos": [
+    {
+     "f": 84,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 113,
+     "tipo": "golpe",
+     "w": "lejos"
+    },
+    {
+     "f": 165,
+     "tipo": "golpe",
+     "w": "chica"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -337,7 +1678,156 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Le",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "va",
+     "t0": 0.14,
+     "t1": 0.28
+    },
+    {
+     "w": "a",
+     "t0": 0.28,
+     "t1": 0.36
+    },
+    {
+     "w": "tapar",
+     "t0": 0.36,
+     "t1": 0.64
+    },
+    {
+     "w": "el",
+     "t0": 0.64,
+     "t1": 0.74
+    },
+    {
+     "w": "ochenta",
+     "t0": 0.74,
+     "t1": 0.867
+    },
+    {
+     "w": "y",
+     "t0": 0.867,
+     "t1": 0.993
+    },
+    {
+     "w": "seis",
+     "t0": 0.993,
+     "t1": 1.12
+    },
+    {
+     "w": "por",
+     "t0": 1.12,
+     "t1": 1.4
+    },
+    {
+     "w": "ciento",
+     "t0": 1.4,
+     "t1": 1.68
+    },
+    {
+     "w": "de",
+     "t0": 1.68,
+     "t1": 2.04
+    },
+    {
+     "w": "la",
+     "t0": 2.04,
+     "t1": 2.14
+    },
+    {
+     "w": "superficie.",
+     "t0": 2.14,
+     "t1": 2.86
+    },
+    {
+     "w": "Suena",
+     "t0": 3.18,
+     "t1": 3.62
+    },
+    {
+     "w": "a",
+     "t0": 3.62,
+     "t1": 3.72
+    },
+    {
+     "w": "casi",
+     "t0": 3.72,
+     "t1": 3.9
+    },
+    {
+     "w": "todo,",
+     "t0": 3.9,
+     "t1": 4.18
+    },
+    {
+     "w": "¿no?",
+     "t0": 4.34,
+     "t1": 4.42
+    },
+    {
+     "w": "Pero",
+     "t0": 4.82,
+     "t1": 4.98
+    },
+    {
+     "w": "ese",
+     "t0": 4.98,
+     "t1": 5.18
+    },
+    {
+     "w": "borde",
+     "t0": 5.18,
+     "t1": 5.48
+    },
+    {
+     "w": "que",
+     "t0": 5.48,
+     "t1": 5.62
+    },
+    {
+     "w": "sobra",
+     "t0": 5.62,
+     "t1": 5.94
+    },
+    {
+     "w": "brilla",
+     "t0": 5.94,
+     "t1": 6.28
+    },
+    {
+     "w": "muchísimo.",
+     "t0": 6.28,
+     "t1": 6.66
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "le va a tapar el ochenta y seis por ciento de la superficie suena a casi todo no pero ese borde que sobra brilla muchisimo"
+   },
+   "audio": "media/L010/voz/s12.wav",
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 133,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 158,
+     "tipo": "golpe",
+     "w": "borde"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -366,7 +1856,205 @@
      "pose": "piensa"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "acá",
+     "t0": 0.2,
+     "t1": 0.38
+    },
+    {
+     "w": "va",
+     "t0": 0.38,
+     "t1": 0.62
+    },
+    {
+     "w": "lo",
+     "t0": 0.62,
+     "t1": 0.74
+    },
+    {
+     "w": "más",
+     "t0": 0.74,
+     "t1": 0.94
+    },
+    {
+     "w": "importante",
+     "t0": 0.94,
+     "t1": 1.4
+    },
+    {
+     "w": "del",
+     "t0": 1.4,
+     "t1": 1.64
+    },
+    {
+     "w": "video:",
+     "t0": 1.64,
+     "t1": 1.92
+    },
+    {
+     "w": "ese",
+     "t0": 2.5,
+     "t1": 2.76
+    },
+    {
+     "w": "borde",
+     "t0": 2.76,
+     "t1": 3.12
+    },
+    {
+     "w": "te",
+     "t0": 3.12,
+     "t1": 3.3
+    },
+    {
+     "w": "puede",
+     "t0": 3.3,
+     "t1": 3.62
+    },
+    {
+     "w": "quemar",
+     "t0": 3.62,
+     "t1": 4.1
+    },
+    {
+     "w": "los",
+     "t0": 4.1,
+     "t1": 4.26
+    },
+    {
+     "w": "ojos.",
+     "t0": 4.26,
+     "t1": 4.54
+    },
+    {
+     "w": "Nunca",
+     "t0": 5.12,
+     "t1": 5.4
+    },
+    {
+     "w": "lo",
+     "t0": 5.4,
+     "t1": 5.5
+    },
+    {
+     "w": "mires",
+     "t0": 5.5,
+     "t1": 5.76
+    },
+    {
+     "w": "sin",
+     "t0": 5.76,
+     "t1": 5.92
+    },
+    {
+     "w": "anteojos",
+     "t0": 5.92,
+     "t1": 6.42
+    },
+    {
+     "w": "para",
+     "t0": 6.42,
+     "t1": 6.68
+    },
+    {
+     "w": "eclipses,",
+     "t0": 6.68,
+     "t1": 7.34
+    },
+    {
+     "w": "de",
+     "t0": 7.56,
+     "t1": 7.74
+    },
+    {
+     "w": "los",
+     "t0": 7.74,
+     "t1": 7.86
+    },
+    {
+     "w": "que",
+     "t0": 7.86,
+     "t1": 8.02
+    },
+    {
+     "w": "dicen",
+     "t0": 8.02,
+     "t1": 8.36
+    },
+    {
+     "w": "ISO",
+     "t0": 8.36,
+     "t1": 8.78
+    },
+    {
+     "w": "doce",
+     "t0": 8.78,
+     "t1": 9.255
+    },
+    {
+     "w": "mil",
+     "t0": 9.255,
+     "t1": 9.73
+    },
+    {
+     "w": "trescientos",
+     "t0": 9.73,
+     "t1": 10.205
+    },
+    {
+     "w": "doce,",
+     "t0": 10.205,
+     "t1": 10.68
+    },
+    {
+     "w": "guion",
+     "t0": 11.1,
+     "t1": 11.52
+    },
+    {
+     "w": "dos.",
+     "t0": 11.52,
+     "t1": 11.74
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y aca va lo mas importante del video ese borde te puede quemar los ojos nunca lo mires sin anteojos para eclipses de los que dicen iso doce mil trescientos doce guion dos"
+   },
+   "audio": "media/L010/voz/s13.wav",
+   "acentos": [
+    {
+     "f": 78,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 112,
+     "tipo": "golpe",
+     "w": "quemar"
+    },
+    {
+     "f": 157,
+     "tipo": "golpe",
+     "w": "Nunca"
+    },
+    {
+     "f": 230,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 295,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -384,7 +2072,8 @@
     {
      "n": "cruz",
      "t": 0.2,
-     "grande": true
+     "grande": true,
+     "a": 9
     }
    ],
    "pausa": 0.22,
@@ -399,7 +2088,101 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "anteojos",
+     "t0": 0.18,
+     "t1": 0.68
+    },
+    {
+     "w": "de",
+     "t0": 0.68,
+     "t1": 0.82
+    },
+    {
+     "w": "sol",
+     "t0": 0.82,
+     "t1": 0.98
+    },
+    {
+     "w": "comunes",
+     "t0": 0.98,
+     "t1": 1.48
+    },
+    {
+     "w": "no",
+     "t0": 1.48,
+     "t1": 1.62
+    },
+    {
+     "w": "sirven.",
+     "t0": 1.62,
+     "t1": 2.06
+    },
+    {
+     "w": "Una",
+     "t0": 2.48,
+     "t1": 2.7
+    },
+    {
+     "w": "radiografía",
+     "t0": 2.7,
+     "t1": 3.46
+    },
+    {
+     "w": "vieja",
+     "t0": 3.46,
+     "t1": 3.76
+    },
+    {
+     "w": "tampoco.",
+     "t0": 3.76,
+     "t1": 3.98
+    },
+    {
+     "w": "¿Trato?",
+     "t0": 4.82,
+     "t1": 5.3
+    },
+    {
+     "w": "Bien,",
+     "t0": 5.82,
+     "t1": 6.1
+    },
+    {
+     "w": "seguimos.",
+     "t0": 6.26,
+     "t1": 6.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los anteojos de sol comunes no sirven una radiografia vieja tampoco trato bien seguimos"
+   },
+   "audio": "media/L010/voz/s14.wav",
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "no"
+    },
+    {
+     "f": 116,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 191,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -428,7 +2211,92 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Bueno.",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "Ya",
+     "t0": 0.78,
+     "t1": 0.98
+    },
+    {
+     "w": "la",
+     "t0": 0.98,
+     "t1": 1.1
+    },
+    {
+     "w": "tenemos",
+     "t0": 1.1,
+     "t1": 1.36
+    },
+    {
+     "w": "ahí,",
+     "t0": 1.36,
+     "t1": 1.72
+    },
+    {
+     "w": "justo",
+     "t0": 1.98,
+     "t1": 2.14
+    },
+    {
+     "w": "delante.",
+     "t0": 2.14,
+     "t1": 2.68
+    },
+    {
+     "w": "Ahora",
+     "t0": 3.28,
+     "t1": 3.52
+    },
+    {
+     "w": "alguien",
+     "t0": 3.52,
+     "t1": 3.9
+    },
+    {
+     "w": "aprieta",
+     "t0": 3.9,
+     "t1": 4.3
+    },
+    {
+     "w": "pausa.",
+     "t0": 4.3,
+     "t1": 4.7
+    },
+    {
+     "w": "¿Qué",
+     "t0": 5.22,
+     "t1": 5.3
+    },
+    {
+     "w": "pasa?",
+     "t0": 5.3,
+     "t1": 5.52
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "bueno ya la tenemos ahi justo delante ahora alguien aprieta pausa que pasa"
+   },
+   "audio": "media/L010/voz/s17.wav",
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 132,
+     "tipo": "golpe",
+     "w": "pausa"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -444,7 +2312,58 @@
    "pausa": 0.22,
    "dur": 3.18,
    "escenario_marca": true,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.52
+    },
+    {
+     "w": "dos:",
+     "t0": 0.52,
+     "t1": 0.8
+    },
+    {
+     "w": "¡la",
+     "t0": 0.8,
+     "t1": 1.34
+    },
+    {
+     "w": "Luna",
+     "t0": 1.34,
+     "t1": 1.64
+    },
+    {
+     "w": "no",
+     "t0": 1.64,
+     "t1": 1.88
+    },
+    {
+     "w": "sabe",
+     "t0": 1.88,
+     "t1": 2.12
+    },
+    {
+     "w": "frenar!",
+     "t0": 2.12,
+     "t1": 2.62
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo dos la luna no sabe frenar"
+   },
+   "audio": "media/L010/voz/s18.wav",
+   "acentos": [
+    {
+     "f": 67,
+     "tipo": "golpe",
+     "w": "frenar"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -476,7 +2395,112 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Primer",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "problema,",
+     "t0": 0.38,
+     "t1": 0.76
+    },
+    {
+     "w": "y",
+     "t0": 0.76,
+     "t1": 1.28
+    },
+    {
+     "w": "es",
+     "t0": 1.28,
+     "t1": 1.46
+    },
+    {
+     "w": "grande:",
+     "t0": 1.46,
+     "t1": 1.72
+    },
+    {
+     "w": "la",
+     "t0": 2.2,
+     "t1": 2.44
+    },
+    {
+     "w": "Luna",
+     "t0": 2.44,
+     "t1": 2.68
+    },
+    {
+     "w": "no",
+     "t0": 2.68,
+     "t1": 2.9
+    },
+    {
+     "w": "está",
+     "t0": 2.9,
+     "t1": 3.08
+    },
+    {
+     "w": "colgada",
+     "t0": 3.08,
+     "t1": 3.48
+    },
+    {
+     "w": "del",
+     "t0": 3.48,
+     "t1": 3.68
+    },
+    {
+     "w": "cielo.",
+     "t0": 3.68,
+     "t1": 3.96
+    },
+    {
+     "w": "¡Está",
+     "t0": 4.48,
+     "t1": 4.88
+    },
+    {
+     "w": "cayendo,",
+     "t0": 4.88,
+     "t1": 5.42
+    },
+    {
+     "w": "todo",
+     "t0": 5.42,
+     "t1": 5.66
+    },
+    {
+     "w": "el",
+     "t0": 5.66,
+     "t1": 5.86
+    },
+    {
+     "w": "tiempo!",
+     "t0": 5.86,
+     "t1": 6.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "primer problema y es grande la luna no esta colgada del cielo esta cayendo todo el tiempo"
+   },
+   "audio": "media/L010/voz/s19.wav",
+   "acentos": [
+    {
+     "f": 69,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 149,
+     "tipo": "golpe",
+     "w": "cayendo"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -507,7 +2531,157 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Cae",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "hacia",
+     "t0": 0.32,
+     "t1": 0.5
+    },
+    {
+     "w": "nosotros,",
+     "t0": 0.5,
+     "t1": 0.94
+    },
+    {
+     "w": "pero",
+     "t0": 1.46,
+     "t1": 1.6
+    },
+    {
+     "w": "va",
+     "t0": 1.6,
+     "t1": 1.74
+    },
+    {
+     "w": "tan",
+     "t0": 1.74,
+     "t1": 1.94
+    },
+    {
+     "w": "rápido",
+     "t0": 1.94,
+     "t1": 2.32
+    },
+    {
+     "w": "de",
+     "t0": 2.32,
+     "t1": 2.54
+    },
+    {
+     "w": "costado",
+     "t0": 2.54,
+     "t1": 3.02
+    },
+    {
+     "w": "que",
+     "t0": 3.02,
+     "t1": 3.22
+    },
+    {
+     "w": "siempre",
+     "t0": 3.22,
+     "t1": 3.62
+    },
+    {
+     "w": "le",
+     "t0": 3.62,
+     "t1": 4.1
+    },
+    {
+     "w": "erra.",
+     "t0": 4.1,
+     "t1": 4.58
+    },
+    {
+     "w": "Como",
+     "t0": 4.58,
+     "t1": 5.14
+    },
+    {
+     "w": "si",
+     "t0": 5.14,
+     "t1": 5.34
+    },
+    {
+     "w": "tiraras",
+     "t0": 5.34,
+     "t1": 5.74
+    },
+    {
+     "w": "una",
+     "t0": 5.74,
+     "t1": 5.92
+    },
+    {
+     "w": "pelota",
+     "t0": 5.92,
+     "t1": 6.3
+    },
+    {
+     "w": "tan",
+     "t0": 6.3,
+     "t1": 6.5
+    },
+    {
+     "w": "fuerte",
+     "t0": 6.5,
+     "t1": 6.78
+    },
+    {
+     "w": "que",
+     "t0": 6.78,
+     "t1": 7.04
+    },
+    {
+     "w": "nunca",
+     "t0": 7.04,
+     "t1": 7.26
+    },
+    {
+     "w": "tocara",
+     "t0": 7.26,
+     "t1": 7.78
+    },
+    {
+     "w": "el",
+     "t0": 7.78,
+     "t1": 7.86
+    },
+    {
+     "w": "piso.",
+     "t0": 7.86,
+     "t1": 8.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.939,
+    "tomas": 1,
+    "oido": "cae hacia nosotros pero va tan rapido de costado que siempre leer como si tiraras una pelota tan fuerte que nunca tocara el piso"
+   },
+   "audio": "media/L010/voz/s20.wav",
+   "acentos": [
+    {
+     "f": 73,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 126,
+     "tipo": "golpe",
+     "w": "erra"
+    },
+    {
+     "f": 214,
+     "tipo": "golpe",
+     "w": "nunca"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -536,7 +2710,106 @@
      "pose": "piensa"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "si",
+     "t0": 0.86,
+     "t1": 1.3
+    },
+    {
+     "w": "la",
+     "t0": 1.3,
+     "t1": 1.44
+    },
+    {
+     "w": "frenas",
+     "t0": 1.44,
+     "t1": 1.78
+    },
+    {
+     "w": "en",
+     "t0": 1.78,
+     "t1": 1.9
+    },
+    {
+     "w": "seco…",
+     "t0": 1.9,
+     "t1": 2.32
+    },
+    {
+     "w": "¿se",
+     "t0": 2.6,
+     "t1": 3.04
+    },
+    {
+     "w": "queda",
+     "t0": 3.04,
+     "t1": 3.28
+    },
+    {
+     "w": "quietita",
+     "t0": 3.28,
+     "t1": 3.88
+    },
+    {
+     "w": "tapando",
+     "t0": 3.88,
+     "t1": 4.38
+    },
+    {
+     "w": "el",
+     "t0": 4.38,
+     "t1": 4.52
+    },
+    {
+     "w": "Sol?",
+     "t0": 4.52,
+     "t1": 4.74
+    },
+    {
+     "w": "No.",
+     "t0": 5.2,
+     "t1": 5.5
+    },
+    {
+     "w": "Se",
+     "t0": 5.86,
+     "t1": 6.0
+    },
+    {
+     "w": "viene.",
+     "t0": 6.0,
+     "t1": 6.26
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "entonces si la frenas en seco se queda quietita tapando el sol no se viene"
+   },
+   "audio": "media/L010/voz/s21.wav",
+   "acentos": [
+    {
+     "f": 81,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 159,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 183,
+     "tipo": "golpe",
+     "w": "viene"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -569,7 +2842,116 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "tardaría",
+     "t0": 0.36,
+     "t1": 0.78
+    },
+    {
+     "w": "en",
+     "t0": 0.78,
+     "t1": 0.9
+    },
+    {
+     "w": "llegar?",
+     "t0": 0.9,
+     "t1": 1.16
+    },
+    {
+     "w": "La",
+     "t0": 1.68,
+     "t1": 1.86
+    },
+    {
+     "w": "cuenta",
+     "t0": 1.86,
+     "t1": 2.06
+    },
+    {
+     "w": "da",
+     "t0": 2.06,
+     "t1": 2.28
+    },
+    {
+     "w": "menos",
+     "t0": 2.28,
+     "t1": 2.5
+    },
+    {
+     "w": "de",
+     "t0": 2.5,
+     "t1": 2.74
+    },
+    {
+     "w": "cinco",
+     "t0": 2.74,
+     "t1": 2.96
+    },
+    {
+     "w": "días.",
+     "t0": 2.96,
+     "t1": 3.28
+    },
+    {
+     "w": "Cuatro",
+     "t0": 3.92,
+     "t1": 4.26
+    },
+    {
+     "w": "coma",
+     "t0": 4.26,
+     "t1": 4.26
+    },
+    {
+     "w": "ocho,",
+     "t0": 4.26,
+     "t1": 4.92
+    },
+    {
+     "w": "para",
+     "t0": 4.92,
+     "t1": 5.22
+    },
+    {
+     "w": "ser",
+     "t0": 5.22,
+     "t1": 5.46
+    },
+    {
+     "w": "exactos.",
+     "t0": 5.46,
+     "t1": 6.16
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.97,
+    "tomas": 1,
+    "oido": "cuanto tardaria en llegar la cuenta da menos de cinco dias cuatro ocho para ser exactos"
+   },
+   "audio": "media/L010/voz/s22.wav",
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 92,
+     "tipo": "golpe",
+     "w": "días"
+    },
+    {
+     "f": 167,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -603,7 +2985,166 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "un",
+     "t0": 0.18,
+     "t1": 0.3
+    },
+    {
+     "w": "cálculo",
+     "t0": 0.3,
+     "t1": 0.68
+    },
+    {
+     "w": "nuestro,",
+     "t0": 0.68,
+     "t1": 0.9
+    },
+    {
+     "w": "con",
+     "t0": 0.9,
+     "t1": 1.24
+    },
+    {
+     "w": "la",
+     "t0": 1.24,
+     "t1": 1.4
+    },
+    {
+     "w": "Tierra",
+     "t0": 1.4,
+     "t1": 1.72
+    },
+    {
+     "w": "y",
+     "t0": 1.72,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 1.98
+    },
+    {
+     "w": "Luna",
+     "t0": 1.98,
+     "t1": 2.18
+    },
+    {
+     "w": "solas",
+     "t0": 2.18,
+     "t1": 2.74
+    },
+    {
+     "w": "y",
+     "t0": 2.74,
+     "t1": 2.86
+    },
+    {
+     "w": "sin",
+     "t0": 2.86,
+     "t1": 3.04
+    },
+    {
+     "w": "nada",
+     "t0": 3.04,
+     "t1": 3.38
+    },
+    {
+     "w": "más",
+     "t0": 3.38,
+     "t1": 3.72
+    },
+    {
+     "w": "alrededor.",
+     "t0": 3.72,
+     "t1": 4.16
+    },
+    {
+     "w": "Pero",
+     "t0": 4.82,
+     "t1": 5.12
+    },
+    {
+     "w": "alcanza",
+     "t0": 5.12,
+     "t1": 5.6
+    },
+    {
+     "w": "para",
+     "t0": 5.6,
+     "t1": 5.76
+    },
+    {
+     "w": "entender",
+     "t0": 5.76,
+     "t1": 6.2
+    },
+    {
+     "w": "el",
+     "t0": 6.2,
+     "t1": 6.48
+    },
+    {
+     "w": "plan:",
+     "t0": 6.48,
+     "t1": 6.7
+    },
+    {
+     "w": "el",
+     "t0": 7.4,
+     "t1": 7.6
+    },
+    {
+     "w": "plan",
+     "t0": 7.6,
+     "t1": 7.9
+    },
+    {
+     "w": "es",
+     "t0": 7.9,
+     "t1": 8.18
+    },
+    {
+     "w": "pésimo.",
+     "t0": 8.18,
+     "t1": 8.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "es un calculo nuestro con la tierra y la luna solas y sin nada mas alrededor pero alcanza para entender el plan el plan es pesimo"
+   },
+   "audio": "media/L010/voz/s23.wav",
+   "acentos": [
+    {
+     "f": 68,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 148,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 197,
+     "tipo": "golpe",
+     "w": "plan"
+    },
+    {
+     "f": 248,
+     "tipo": "golpe",
+     "w": "pésimo"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -621,7 +3162,72 @@
    "lineas": [
     "¡*Descartado*!"
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Lunes,",
+     "t0": 0,
+     "t1": 0.36
+    },
+    {
+     "w": "eclipse.",
+     "t0": 0.66,
+     "t1": 1.1
+    },
+    {
+     "w": "Viernes,",
+     "t0": 1.6,
+     "t1": 2.18
+    },
+    {
+     "w": "la",
+     "t0": 2.4,
+     "t1": 2.6
+    },
+    {
+     "w": "Luna",
+     "t0": 2.6,
+     "t1": 2.84
+    },
+    {
+     "w": "en",
+     "t0": 2.84,
+     "t1": 3.02
+    },
+    {
+     "w": "la",
+     "t0": 3.02,
+     "t1": 3.1
+    },
+    {
+     "w": "sala.",
+     "t0": 3.1,
+     "t1": 3.38
+    },
+    {
+     "w": "¡Descartado!",
+     "t0": 3.74,
+     "t1": 4.32
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "lunes eclipse viernes la luna en la sala descartado"
+   },
+   "audio": "media/L010/voz/s24.wav",
+   "acentos": [
+    {
+     "f": 75,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 96,
+     "tipo": "golpe",
+     "w": "sala"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -637,7 +3243,53 @@
    "pausa": 0.22,
    "dur": 3.09,
    "escenario_marca": true,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "tres:",
+     "t0": 0.48,
+     "t1": 0.76
+    },
+    {
+     "w": "un",
+     "t0": 1.12,
+     "t1": 1.36
+    },
+    {
+     "w": "lugar",
+     "t0": 1.36,
+     "t1": 1.62
+    },
+    {
+     "w": "para",
+     "t0": 1.62,
+     "t1": 1.88
+    },
+    {
+     "w": "estacionar.",
+     "t0": 1.88,
+     "t1": 2.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo tres un lugar para estacionar"
+   },
+   "audio": "media/L010/voz/s25.wav",
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "golpe",
+     "w": "estacionar"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -666,7 +3318,136 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "A",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "ver,",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "pensemos.",
+     "t0": 0.44,
+     "t1": 0.92
+    },
+    {
+     "w": "¿No",
+     "t0": 1.48,
+     "t1": 1.68
+    },
+    {
+     "w": "hay",
+     "t0": 1.68,
+     "t1": 1.8
+    },
+    {
+     "w": "ningún",
+     "t0": 1.8,
+     "t1": 2.06
+    },
+    {
+     "w": "lugar",
+     "t0": 2.06,
+     "t1": 2.36
+    },
+    {
+     "w": "en",
+     "t0": 2.36,
+     "t1": 2.56
+    },
+    {
+     "w": "el",
+     "t0": 2.56,
+     "t1": 2.68
+    },
+    {
+     "w": "espacio",
+     "t0": 2.68,
+     "t1": 3.0
+    },
+    {
+     "w": "donde",
+     "t0": 3.0,
+     "t1": 3.3
+    },
+    {
+     "w": "algo",
+     "t0": 3.3,
+     "t1": 3.66
+    },
+    {
+     "w": "pueda",
+     "t0": 3.66,
+     "t1": 3.96
+    },
+    {
+     "w": "quedarse",
+     "t0": 3.96,
+     "t1": 4.44
+    },
+    {
+     "w": "siempre",
+     "t0": 4.44,
+     "t1": 4.78
+    },
+    {
+     "w": "entre",
+     "t0": 4.78,
+     "t1": 5.08
+    },
+    {
+     "w": "la",
+     "t0": 5.08,
+     "t1": 5.28
+    },
+    {
+     "w": "Tierra",
+     "t0": 5.28,
+     "t1": 5.6
+    },
+    {
+     "w": "y",
+     "t0": 5.6,
+     "t1": 5.8
+    },
+    {
+     "w": "el",
+     "t0": 5.8,
+     "t1": 5.9
+    },
+    {
+     "w": "Sol?",
+     "t0": 5.9,
+     "t1": 6.08
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "a ver pensemos no hay ningun lugar en el espacio donde algo pueda quedarse siempre entre la tierra y el sol"
+   },
+   "audio": "media/L010/voz/s26.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 146,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 180,
+     "tipo": "golpe",
+     "w": "Sol"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -699,7 +3480,151 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "¡Sí,",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "lo",
+     "t0": 0.4,
+     "t1": 0.48
+    },
+    {
+     "w": "hay!",
+     "t0": 0.48,
+     "t1": 0.68
+    },
+    {
+     "w": "Se",
+     "t0": 0.98,
+     "t1": 1.16
+    },
+    {
+     "w": "llama",
+     "t0": 1.16,
+     "t1": 1.42
+    },
+    {
+     "w": "L",
+     "t0": 1.42,
+     "t1": 2.2
+    },
+    {
+     "w": "uno.",
+     "t0": 2.2,
+     "t1": 2.98
+    },
+    {
+     "w": "Es",
+     "t0": 2.98,
+     "t1": 3.24
+    },
+    {
+     "w": "un",
+     "t0": 3.24,
+     "t1": 3.4
+    },
+    {
+     "w": "punto",
+     "t0": 3.4,
+     "t1": 3.62
+    },
+    {
+     "w": "donde",
+     "t0": 3.62,
+     "t1": 3.94
+    },
+    {
+     "w": "la",
+     "t0": 3.94,
+     "t1": 4.14
+    },
+    {
+     "w": "gravedad",
+     "t0": 4.14,
+     "t1": 4.66
+    },
+    {
+     "w": "del",
+     "t0": 4.66,
+     "t1": 4.82
+    },
+    {
+     "w": "Sol",
+     "t0": 4.82,
+     "t1": 5.08
+    },
+    {
+     "w": "y",
+     "t0": 5.08,
+     "t1": 5.22
+    },
+    {
+     "w": "la",
+     "t0": 5.22,
+     "t1": 5.32
+    },
+    {
+     "w": "de",
+     "t0": 5.32,
+     "t1": 5.42
+    },
+    {
+     "w": "la",
+     "t0": 5.42,
+     "t1": 5.52
+    },
+    {
+     "w": "Tierra",
+     "t0": 5.52,
+     "t1": 5.84
+    },
+    {
+     "w": "se",
+     "t0": 5.84,
+     "t1": 6.12
+    },
+    {
+     "w": "reparten",
+     "t0": 6.12,
+     "t1": 6.62
+    },
+    {
+     "w": "el",
+     "t0": 6.62,
+     "t1": 6.8
+    },
+    {
+     "w": "trabajo.",
+     "t0": 6.8,
+     "t1": 7.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.936,
+    "tomas": 1,
+    "oido": "si lo hay se llama luno es un punto donde la gravedad del sol y la de la tierra se reparten el trabajo"
+   },
+   "audio": "media/L010/voz/s27.wav",
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "L"
+    },
+    {
+     "f": 121,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 187,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -731,7 +3656,180 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "¿Dónde",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "queda?",
+     "t0": 0.4,
+     "t1": 0.64
+    },
+    {
+     "w": "A",
+     "t0": 1.16,
+     "t1": 1.28
+    },
+    {
+     "w": "un",
+     "t0": 1.28,
+     "t1": 1.4
+    },
+    {
+     "w": "millón",
+     "t0": 1.4,
+     "t1": 1.7
+    },
+    {
+     "w": "y",
+     "t0": 1.7,
+     "t1": 1.8
+    },
+    {
+     "w": "medio",
+     "t0": 1.8,
+     "t1": 2.0
+    },
+    {
+     "w": "de",
+     "t0": 2.0,
+     "t1": 2.2
+    },
+    {
+     "w": "kilómetros",
+     "t0": 2.2,
+     "t1": 2.78
+    },
+    {
+     "w": "de",
+     "t0": 2.78,
+     "t1": 2.96
+    },
+    {
+     "w": "aquí,",
+     "t0": 2.96,
+     "t1": 3.16
+    },
+    {
+     "w": "en",
+     "t0": 3.52,
+     "t1": 3.62
+    },
+    {
+     "w": "dirección",
+     "t0": 3.62,
+     "t1": 4.06
+    },
+    {
+     "w": "al",
+     "t0": 4.06,
+     "t1": 4.22
+    },
+    {
+     "w": "Sol.",
+     "t0": 4.22,
+     "t1": 4.48
+    },
+    {
+     "w": "Y",
+     "t0": 4.82,
+     "t1": 5.0
+    },
+    {
+     "w": "no",
+     "t0": 5.0,
+     "t1": 5.12
+    },
+    {
+     "w": "es",
+     "t0": 5.12,
+     "t1": 5.26
+    },
+    {
+     "w": "teoría:",
+     "t0": 5.26,
+     "t1": 5.66
+    },
+    {
+     "w": "ya",
+     "t0": 6.14,
+     "t1": 6.3
+    },
+    {
+     "w": "hay",
+     "t0": 6.3,
+     "t1": 6.46
+    },
+    {
+     "w": "una",
+     "t0": 6.46,
+     "t1": 6.6
+    },
+    {
+     "w": "nave",
+     "t0": 6.6,
+     "t1": 6.84
+    },
+    {
+     "w": "que",
+     "t0": 6.84,
+     "t1": 6.98
+    },
+    {
+     "w": "vive",
+     "t0": 6.98,
+     "t1": 7.16
+    },
+    {
+     "w": "ahí,",
+     "t0": 7.16,
+     "t1": 7.44
+    },
+    {
+     "w": "la",
+     "t0": 7.88,
+     "t1": 8.0
+    },
+    {
+     "w": "sonda",
+     "t0": 8.0,
+     "t1": 8.44
+    },
+    {
+     "w": "SOHO.",
+     "t0": 8.44,
+     "t1": 8.86
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.966,
+    "tomas": 1,
+    "oido": "donde queda a un millon y medio de kilometros de aqui en direccion al sol y no es teoria ya hay una nave que vive ahi la sonda sojo"
+   },
+   "audio": "media/L010/voz/s28.wav",
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "millón"
+    },
+    {
+     "f": 112,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 187,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 256,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -759,7 +3857,121 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Perfecto.",
+     "t0": 0,
+     "t1": 0.68
+    },
+    {
+     "w": "Mudamos",
+     "t0": 0.86,
+     "t1": 1.26
+    },
+    {
+     "w": "la",
+     "t0": 1.26,
+     "t1": 1.5
+    },
+    {
+     "w": "Luna",
+     "t0": 1.5,
+     "t1": 1.82
+    },
+    {
+     "w": "a",
+     "t0": 1.82,
+     "t1": 2.02
+    },
+    {
+     "w": "L",
+     "t0": 2.02,
+     "t1": 2.48
+    },
+    {
+     "w": "uno,",
+     "t0": 2.48,
+     "t1": 2.94
+    },
+    {
+     "w": "la",
+     "t0": 2.94,
+     "t1": 3.16
+    },
+    {
+     "w": "estacionamos,",
+     "t0": 3.16,
+     "t1": 3.8
+    },
+    {
+     "w": "ponemos",
+     "t0": 3.96,
+     "t1": 4.38
+    },
+    {
+     "w": "las",
+     "t0": 4.38,
+     "t1": 4.58
+    },
+    {
+     "w": "balizas…",
+     "t0": 4.58,
+     "t1": 5.14
+    },
+    {
+     "w": "¿y",
+     "t0": 5.14,
+     "t1": 5.64
+    },
+    {
+     "w": "ahora",
+     "t0": 5.64,
+     "t1": 5.82
+    },
+    {
+     "w": "sí",
+     "t0": 5.82,
+     "t1": 6.06
+    },
+    {
+     "w": "tenemos",
+     "t0": 6.06,
+     "t1": 6.36
+    },
+    {
+     "w": "noche",
+     "t0": 6.36,
+     "t1": 6.72
+    },
+    {
+     "w": "eterna?",
+     "t0": 6.72,
+     "t1": 7.14
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.914,
+    "tomas": 1,
+    "oido": "perfecto mudamos la luna a luno la estacionamos ponemos las balizas y ahora si tenemos noche eterna"
+   },
+   "audio": "media/L010/voz/s29.wav",
+   "acentos": [
+    {
+     "f": 77,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 140,
+     "tipo": "golpe",
+     "w": "balizas…"
+    },
+    {
+     "f": 205,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -782,7 +3994,107 @@
     "tam": 1
    },
    "iconos": [],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Mmm…",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "no.",
+     "t0": 0.72,
+     "t1": 0.84
+    },
+    {
+     "w": "Miras",
+     "t0": 1.4,
+     "t1": 1.86
+    },
+    {
+     "w": "para",
+     "t0": 1.86,
+     "t1": 2.06
+    },
+    {
+     "w": "arriba",
+     "t0": 2.06,
+     "t1": 2.36
+    },
+    {
+     "w": "y",
+     "t0": 2.36,
+     "t1": 2.56
+    },
+    {
+     "w": "el",
+     "t0": 2.56,
+     "t1": 2.66
+    },
+    {
+     "w": "Sol",
+     "t0": 2.66,
+     "t1": 2.86
+    },
+    {
+     "w": "está",
+     "t0": 2.86,
+     "t1": 3.1
+    },
+    {
+     "w": "igual.",
+     "t0": 3.1,
+     "t1": 3.38
+    },
+    {
+     "w": "Con",
+     "t0": 3.88,
+     "t1": 4.06
+    },
+    {
+     "w": "un",
+     "t0": 4.06,
+     "t1": 4.22
+    },
+    {
+     "w": "lunar",
+     "t0": 4.22,
+     "t1": 4.56
+    },
+    {
+     "w": "en",
+     "t0": 4.56,
+     "t1": 4.78
+    },
+    {
+     "w": "el",
+     "t0": 4.78,
+     "t1": 4.9
+    },
+    {
+     "w": "medio.",
+     "t0": 4.9,
+     "t1": 5.12
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mmm no miras para arriba y el sol esta igual con un lunar en el medio"
+   },
+   "audio": "media/L010/voz/s30.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 96,
+     "tipo": "golpe",
+     "w": "igual"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -819,7 +4131,157 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Es",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "que",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "L",
+     "t0": 0.3,
+     "t1": 0.56
+    },
+    {
+     "w": "uno",
+     "t0": 0.56,
+     "t1": 0.82
+    },
+    {
+     "w": "está",
+     "t0": 0.82,
+     "t1": 1.12
+    },
+    {
+     "w": "casi",
+     "t0": 1.12,
+     "t1": 1.52
+    },
+    {
+     "w": "cuatro",
+     "t0": 1.52,
+     "t1": 1.8
+    },
+    {
+     "w": "veces",
+     "t0": 1.8,
+     "t1": 2.14
+    },
+    {
+     "w": "más",
+     "t0": 2.14,
+     "t1": 2.4
+    },
+    {
+     "w": "lejos",
+     "t0": 2.4,
+     "t1": 2.76
+    },
+    {
+     "w": "que",
+     "t0": 2.76,
+     "t1": 2.94
+    },
+    {
+     "w": "la",
+     "t0": 2.94,
+     "t1": 3.06
+    },
+    {
+     "w": "Luna",
+     "t0": 3.06,
+     "t1": 3.26
+    },
+    {
+     "w": "de",
+     "t0": 3.26,
+     "t1": 3.46
+    },
+    {
+     "w": "hoy.",
+     "t0": 3.46,
+     "t1": 3.62
+    },
+    {
+     "w": "Desde",
+     "t0": 4.16,
+     "t1": 4.36
+    },
+    {
+     "w": "ahí",
+     "t0": 4.36,
+     "t1": 4.66
+    },
+    {
+     "w": "se",
+     "t0": 4.66,
+     "t1": 4.8
+    },
+    {
+     "w": "vería",
+     "t0": 4.8,
+     "t1": 5.1
+    },
+    {
+     "w": "como",
+     "t0": 5.1,
+     "t1": 5.24
+    },
+    {
+     "w": "un",
+     "t0": 5.24,
+     "t1": 5.38
+    },
+    {
+     "w": "cuarto",
+     "t0": 5.38,
+     "t1": 5.64
+    },
+    {
+     "w": "del",
+     "t0": 5.64,
+     "t1": 5.88
+    },
+    {
+     "w": "ancho",
+     "t0": 5.88,
+     "t1": 6.18
+    },
+    {
+     "w": "del",
+     "t0": 6.18,
+     "t1": 6.32
+    },
+    {
+     "w": "Sol.",
+     "t0": 6.32,
+     "t1": 6.56
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.941,
+    "tomas": 1,
+    "oido": "es que luno esta casi cuatro veces mas lejos que la luna de hoy desde ahi se veria como un cuarto del ancho del sol"
+   },
+   "audio": "media/L010/voz/s31.wav",
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "cuatro"
+    },
+    {
+     "f": 128,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -841,7 +4303,73 @@
     "tam": 0.85
    },
    "stickers": [],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "Sol",
+     "t0": 0.38,
+     "t1": 0.54
+    },
+    {
+     "w": "taparía?",
+     "t0": 0.54,
+     "t1": 0.96
+    },
+    {
+     "w": "Un",
+     "t0": 1.24,
+     "t1": 1.44
+    },
+    {
+     "w": "seis",
+     "t0": 1.44,
+     "t1": 1.62
+    },
+    {
+     "w": "por",
+     "t0": 1.62,
+     "t1": 1.79
+    },
+    {
+     "w": "ciento.",
+     "t0": 1.79,
+     "t1": 1.96
+    },
+    {
+     "w": "¡Ni",
+     "t0": 1.96,
+     "t1": 2.26
+    },
+    {
+     "w": "te",
+     "t0": 2.26,
+     "t1": 2.38
+    },
+    {
+     "w": "enterarías!",
+     "t0": 2.38,
+     "t1": 2.96
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto sol taparia un seis por ciento ni te enterarias"
+   },
+   "audio": "media/L010/voz/s32.wav",
+   "acentos": [
+    {
+     "f": 46,
+     "tipo": "golpe",
+     "w": "seis"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -874,7 +4402,160 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "sea:",
+     "t0": 0.14,
+     "t1": 0.34
+    },
+    {
+     "w": "si",
+     "t0": 0.78,
+     "t1": 0.94
+    },
+    {
+     "w": "la",
+     "t0": 0.94,
+     "t1": 1.06
+    },
+    {
+     "w": "dejamos",
+     "t0": 1.06,
+     "t1": 1.4
+    },
+    {
+     "w": "cerca,",
+     "t0": 1.4,
+     "t1": 1.76
+    },
+    {
+     "w": "se",
+     "t0": 2.06,
+     "t1": 2.3
+    },
+    {
+     "w": "cae.",
+     "t0": 2.3,
+     "t1": 2.68
+    },
+    {
+     "w": "Si",
+     "t0": 2.96,
+     "t1": 3.16
+    },
+    {
+     "w": "la",
+     "t0": 3.16,
+     "t1": 3.3
+    },
+    {
+     "w": "mandamos",
+     "t0": 3.3,
+     "t1": 3.72
+    },
+    {
+     "w": "lejos,",
+     "t0": 3.72,
+     "t1": 4.18
+    },
+    {
+     "w": "no",
+     "t0": 4.44,
+     "t1": 4.76
+    },
+    {
+     "w": "tapa",
+     "t0": 4.76,
+     "t1": 5.0
+    },
+    {
+     "w": "nada.",
+     "t0": 5.0,
+     "t1": 5.28
+    },
+    {
+     "w": "El",
+     "t0": 5.8,
+     "t1": 6.0
+    },
+    {
+     "w": "universo",
+     "t0": 6.0,
+     "t1": 6.34
+    },
+    {
+     "w": "no",
+     "t0": 6.34,
+     "t1": 6.6
+    },
+    {
+     "w": "colabora,",
+     "t0": 6.6,
+     "t1": 7.1
+    },
+    {
+     "w": "así",
+     "t0": 7.48,
+     "t1": 7.76
+    },
+    {
+     "w": "que",
+     "t0": 7.76,
+     "t1": 8.0
+    },
+    {
+     "w": "vamos",
+     "t0": 8.0,
+     "t1": 8.3
+    },
+    {
+     "w": "a",
+     "t0": 8.3,
+     "t1": 8.54
+    },
+    {
+     "w": "hacer",
+     "t0": 8.54,
+     "t1": 8.8
+    },
+    {
+     "w": "trampa.",
+     "t0": 8.8,
+     "t1": 9.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea si la dejamos cerca se cae si la mandamos lejos no tapa nada el universo no colabora asi que vamos a hacer trampa"
+   },
+   "audio": "media/L010/voz/s33.wav",
+   "acentos": [
+    {
+     "f": 72,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 146,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 227,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 267,
+     "tipo": "golpe",
+     "w": "trampa"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -890,7 +4571,58 @@
    "pausa": 0.22,
    "dur": 2.54,
    "escenario_marca": true,
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "cuatro:",
+     "t0": 0.46,
+     "t1": 0.76
+    },
+    {
+     "w": "¡con",
+     "t0": 0.76,
+     "t1": 1.08
+    },
+    {
+     "w": "un",
+     "t0": 1.08,
+     "t1": 1.26
+    },
+    {
+     "w": "poco",
+     "t0": 1.26,
+     "t1": 1.44
+    },
+    {
+     "w": "de",
+     "t0": 1.44,
+     "t1": 1.6
+    },
+    {
+     "w": "magia!",
+     "t0": 1.6,
+     "t1": 1.98
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo cuatro con un poco de magia"
+   },
+   "audio": "media/L010/voz/s34.wav",
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "magia"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -918,7 +4650,185 @@
      "pose": "explica"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Desde",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "aquí,",
+     "t0": 0.24,
+     "t1": 0.56
+    },
+    {
+     "w": "permiso",
+     "t0": 1.0,
+     "t1": 1.52
+    },
+    {
+     "w": "mágico.",
+     "t0": 1.52,
+     "t1": 2.02
+    },
+    {
+     "w": "La",
+     "t0": 2.68,
+     "t1": 2.88
+    },
+    {
+     "w": "Luna",
+     "t0": 2.88,
+     "t1": 3.12
+    },
+    {
+     "w": "se",
+     "t0": 3.12,
+     "t1": 3.3
+    },
+    {
+     "w": "queda",
+     "t0": 3.3,
+     "t1": 3.48
+    },
+    {
+     "w": "cerca,",
+     "t0": 3.48,
+     "t1": 3.8
+    },
+    {
+     "w": "siempre",
+     "t0": 3.8,
+     "t1": 4.12
+    },
+    {
+     "w": "entre",
+     "t0": 4.12,
+     "t1": 4.46
+    },
+    {
+     "w": "la",
+     "t0": 4.46,
+     "t1": 4.64
+    },
+    {
+     "w": "Tierra",
+     "t0": 4.64,
+     "t1": 4.92
+    },
+    {
+     "w": "y",
+     "t0": 4.92,
+     "t1": 5.08
+    },
+    {
+     "w": "el",
+     "t0": 5.08,
+     "t1": 5.2
+    },
+    {
+     "w": "Sol,",
+     "t0": 5.2,
+     "t1": 5.42
+    },
+    {
+     "w": "y",
+     "t0": 5.42,
+     "t1": 5.92
+    },
+    {
+     "w": "no",
+     "t0": 5.92,
+     "t1": 6.06
+    },
+    {
+     "w": "se",
+     "t0": 6.06,
+     "t1": 6.2
+    },
+    {
+     "w": "cae.",
+     "t0": 6.2,
+     "t1": 6.56
+    },
+    {
+     "w": "Es",
+     "t0": 7.18,
+     "t1": 7.46
+    },
+    {
+     "w": "imposible.",
+     "t0": 7.46,
+     "t1": 8.1
+    },
+    {
+     "w": "Pero",
+     "t0": 8.64,
+     "t1": 8.9
+    },
+    {
+     "w": "las",
+     "t0": 8.9,
+     "t1": 9.08
+    },
+    {
+     "w": "consecuencias",
+     "t0": 9.08,
+     "t1": 9.84
+    },
+    {
+     "w": "las",
+     "t0": 9.84,
+     "t1": 10.06
+    },
+    {
+     "w": "calculamos",
+     "t0": 10.06,
+     "t1": 10.74
+    },
+    {
+     "w": "en",
+     "t0": 10.74,
+     "t1": 10.96
+    },
+    {
+     "w": "serio.",
+     "t0": 10.96,
+     "t1": 11.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "desde aqui permiso magico la luna se queda cerca siempre entre la tierra y el sol y no se cae es imposible pero las consecuencias las calculamos en serio"
+   },
+   "audio": "media/L010/voz/s35.wav",
+   "acentos": [
+    {
+     "f": 83,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 97,
+     "tipo": "golpe",
+     "w": "se"
+    },
+    {
+     "f": 181,
+     "tipo": "golpe",
+     "w": "no"
+    },
+    {
+     "f": 262,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 332,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -939,7 +4849,83 @@
    ],
    "pausa": 0.22,
    "dur": 4.57,
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "imaginas?",
+     "t0": 0.14,
+     "t1": 0.64
+    },
+    {
+     "w": "¿Todo",
+     "t0": 0.64,
+     "t1": 1.0
+    },
+    {
+     "w": "el",
+     "t0": 1.0,
+     "t1": 1.18
+    },
+    {
+     "w": "planeta",
+     "t0": 1.18,
+     "t1": 1.58
+    },
+    {
+     "w": "a",
+     "t0": 1.58,
+     "t1": 1.78
+    },
+    {
+     "w": "oscuras?",
+     "t0": 1.78,
+     "t1": 2.14
+    },
+    {
+     "w": "Ahí",
+     "t0": 2.8,
+     "t1": 3.14
+    },
+    {
+     "w": "viene",
+     "t0": 3.14,
+     "t1": 3.4
+    },
+    {
+     "w": "la",
+     "t0": 3.4,
+     "t1": 3.56
+    },
+    {
+     "w": "sorpresa.",
+     "t0": 3.56,
+     "t1": 3.98
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "que imaginas todo el planeta a oscuras ahi viene la sorpresa"
+   },
+   "audio": "media/L010/voz/s36.wav",
+   "acentos": [
+    {
+     "f": 56,
+     "tipo": "golpe",
+     "w": "oscuras"
+    },
+    {
+     "f": 110,
+     "tipo": "golpe",
+     "w": "sorpresa"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -972,7 +4958,151 @@
      "pose": "señala"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "sombra",
+     "t0": 0.16,
+     "t1": 0.46
+    },
+    {
+     "w": "de",
+     "t0": 0.46,
+     "t1": 0.56
+    },
+    {
+     "w": "la",
+     "t0": 0.56,
+     "t1": 0.68
+    },
+    {
+     "w": "Luna",
+     "t0": 0.68,
+     "t1": 0.92
+    },
+    {
+     "w": "es",
+     "t0": 0.92,
+     "t1": 1.04
+    },
+    {
+     "w": "chiquita.",
+     "t0": 1.04,
+     "t1": 1.52
+    },
+    {
+     "w": "Según",
+     "t0": 2.02,
+     "t1": 2.38
+    },
+    {
+     "w": "la",
+     "t0": 2.38,
+     "t1": 2.52
+    },
+    {
+     "w": "NASA,",
+     "t0": 2.52,
+     "t1": 2.84
+    },
+    {
+     "w": "la",
+     "t0": 3.18,
+     "t1": 3.26
+    },
+    {
+     "w": "parte",
+     "t0": 3.26,
+     "t1": 3.5
+    },
+    {
+     "w": "de",
+     "t0": 3.5,
+     "t1": 3.7
+    },
+    {
+     "w": "oscuridad",
+     "t0": 3.7,
+     "t1": 4.18
+    },
+    {
+     "w": "total",
+     "t0": 4.18,
+     "t1": 4.6
+    },
+    {
+     "w": "mide",
+     "t0": 4.6,
+     "t1": 5.1
+    },
+    {
+     "w": "como",
+     "t0": 5.1,
+     "t1": 5.34
+    },
+    {
+     "w": "mucho",
+     "t0": 5.34,
+     "t1": 5.7
+    },
+    {
+     "w": "unos",
+     "t0": 5.7,
+     "t1": 6.02
+    },
+    {
+     "w": "doscientos",
+     "t0": 6.02,
+     "t1": 6.38
+    },
+    {
+     "w": "setenta",
+     "t0": 6.38,
+     "t1": 6.74
+    },
+    {
+     "w": "kilómetros",
+     "t0": 6.74,
+     "t1": 7.94
+    },
+    {
+     "w": "de",
+     "t0": 7.94,
+     "t1": 8.14
+    },
+    {
+     "w": "ancho.",
+     "t0": 8.14,
+     "t1": 8.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la sombra de la luna es chiquita segun la nasa la parte de oscuridad total mide como mucho unos doscientos setenta kilometros de ancho"
+   },
+   "audio": "media/L010/voz/s37.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 141,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 184,
+     "tipo": "golpe",
+     "w": "doscientos"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1000,7 +5130,161 @@
      "pose": "explica"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "un",
+     "t0": 0.18,
+     "t1": 0.28
+    },
+    {
+     "w": "planeta",
+     "t0": 0.28,
+     "t1": 0.62
+    },
+    {
+     "w": "entero,",
+     "t0": 0.62,
+     "t1": 1.16
+    },
+    {
+     "w": "es",
+     "t0": 1.16,
+     "t1": 1.66
+    },
+    {
+     "w": "como",
+     "t0": 1.66,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 2.04
+    },
+    {
+     "w": "sombra",
+     "t0": 2.04,
+     "t1": 2.44
+    },
+    {
+     "w": "de",
+     "t0": 2.44,
+     "t1": 2.56
+    },
+    {
+     "w": "una",
+     "t0": 2.56,
+     "t1": 2.74
+    },
+    {
+     "w": "mosca",
+     "t0": 2.74,
+     "t1": 3.16
+    },
+    {
+     "w": "sobre",
+     "t0": 3.16,
+     "t1": 3.44
+    },
+    {
+     "w": "una",
+     "t0": 3.44,
+     "t1": 3.72
+    },
+    {
+     "w": "pelota",
+     "t0": 3.72,
+     "t1": 4.12
+    },
+    {
+     "w": "de",
+     "t0": 4.12,
+     "t1": 4.28
+    },
+    {
+     "w": "playa.",
+     "t0": 4.28,
+     "t1": 4.7
+    },
+    {
+     "w": "Los",
+     "t0": 5.48,
+     "t1": 5.94
+    },
+    {
+     "w": "demás",
+     "t0": 5.94,
+     "t1": 6.22
+    },
+    {
+     "w": "ven",
+     "t0": 6.22,
+     "t1": 6.5
+    },
+    {
+     "w": "el",
+     "t0": 6.5,
+     "t1": 6.7
+    },
+    {
+     "w": "Sol",
+     "t0": 6.7,
+     "t1": 6.92
+    },
+    {
+     "w": "mordido,",
+     "t0": 6.92,
+     "t1": 7.46
+    },
+    {
+     "w": "o",
+     "t0": 7.46,
+     "t1": 8.0
+    },
+    {
+     "w": "ni",
+     "t0": 8.0,
+     "t1": 8.14
+    },
+    {
+     "w": "se",
+     "t0": 8.14,
+     "t1": 8.24
+    },
+    {
+     "w": "enteran.",
+     "t0": 8.24,
+     "t1": 8.68
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en un planeta entero es como la sombra de una mosca sobre una pelota de playa los demas ven el sol mordido o ni se enteran"
+   },
+   "audio": "media/L010/voz/s38.wav",
+   "acentos": [
+    {
+     "f": 85,
+     "tipo": "golpe",
+     "w": "mosca"
+    },
+    {
+     "f": 167,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 243,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1019,7 +5303,88 @@
     "en": 0.1,
     "tam": 1
    },
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "espera.",
+     "t0": 0.24,
+     "t1": 0.54
+    },
+    {
+     "w": "La",
+     "t0": 1.18,
+     "t1": 1.38
+    },
+    {
+     "w": "Luna",
+     "t0": 1.38,
+     "t1": 1.62
+    },
+    {
+     "w": "está",
+     "t0": 1.62,
+     "t1": 1.8
+    },
+    {
+     "w": "quieta…",
+     "t0": 1.8,
+     "t1": 2.54
+    },
+    {
+     "w": "¿y",
+     "t0": 2.54,
+     "t1": 2.68
+    },
+    {
+     "w": "la",
+     "t0": 2.68,
+     "t1": 2.82
+    },
+    {
+     "w": "Tierra?",
+     "t0": 2.82,
+     "t1": 3.08
+    },
+    {
+     "w": "La",
+     "t0": 3.52,
+     "t1": 3.7
+    },
+    {
+     "w": "Tierra",
+     "t0": 3.7,
+     "t1": 3.98
+    },
+    {
+     "w": "sigue",
+     "t0": 3.98,
+     "t1": 4.3
+    },
+    {
+     "w": "girando.",
+     "t0": 4.3,
+     "t1": 4.76
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero espera la luna esta quieta y la tierra la tierra sigue girando"
+   },
+   "audio": "media/L010/voz/s39.wav",
+   "acentos": [
+    {
+     "f": 88,
+     "tipo": "golpe",
+     "w": "Tierra"
+    }
+   ]
   },
   {
    "tipo": "planeta",
@@ -1056,7 +5421,157 @@
      "pose": "explica"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.28
+    },
+    {
+     "w": "que",
+     "t0": 0.28,
+     "t1": 0.48
+    },
+    {
+     "w": "la",
+     "t0": 0.48,
+     "t1": 0.62
+    },
+    {
+     "w": "sombra",
+     "t0": 0.62,
+     "t1": 0.96
+    },
+    {
+     "w": "no",
+     "t0": 0.96,
+     "t1": 1.14
+    },
+    {
+     "w": "se",
+     "t0": 1.14,
+     "t1": 1.26
+    },
+    {
+     "w": "queda",
+     "t0": 1.26,
+     "t1": 1.54
+    },
+    {
+     "w": "sobre",
+     "t0": 1.54,
+     "t1": 1.82
+    },
+    {
+     "w": "nadie.",
+     "t0": 1.82,
+     "t1": 2.14
+    },
+    {
+     "w": "Cada",
+     "t0": 2.7,
+     "t1": 3.0
+    },
+    {
+     "w": "lugar",
+     "t0": 3.0,
+     "t1": 3.32
+    },
+    {
+     "w": "pasa",
+     "t0": 3.32,
+     "t1": 3.76
+    },
+    {
+     "w": "por",
+     "t0": 3.76,
+     "t1": 3.98
+    },
+    {
+     "w": "debajo,",
+     "t0": 3.98,
+     "t1": 4.4
+    },
+    {
+     "w": "como",
+     "t0": 4.4,
+     "t1": 4.68
+    },
+    {
+     "w": "un",
+     "t0": 4.68,
+     "t1": 4.86
+    },
+    {
+     "w": "auto",
+     "t0": 4.86,
+     "t1": 5.1
+    },
+    {
+     "w": "por",
+     "t0": 5.1,
+     "t1": 5.32
+    },
+    {
+     "w": "un",
+     "t0": 5.32,
+     "t1": 5.44
+    },
+    {
+     "w": "túnel,",
+     "t0": 5.44,
+     "t1": 5.86
+    },
+    {
+     "w": "y",
+     "t0": 5.86,
+     "t1": 6.44
+    },
+    {
+     "w": "sale",
+     "t0": 6.44,
+     "t1": 6.7
+    },
+    {
+     "w": "del",
+     "t0": 6.7,
+     "t1": 6.88
+    },
+    {
+     "w": "otro",
+     "t0": 6.88,
+     "t1": 7.08
+    },
+    {
+     "w": "lado.",
+     "t0": 7.08,
+     "t1": 7.36
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "asi que la sombra no se queda sobre nadie cada lugar pasa por debajo como un auto por un tunel y sale del otro lado"
+   },
+   "audio": "media/L010/voz/s40.wav",
+   "acentos": [
+    {
+     "f": 84,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 103,
+     "tipo": "golpe",
+     "w": "pasa"
+    },
+    {
+     "f": 156,
+     "tipo": "golpe",
+     "w": "por"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -1086,7 +5601,145 @@
      "pose": "señala"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "dura",
+     "t0": 0.4,
+     "t1": 0.64
+    },
+    {
+     "w": "el",
+     "t0": 0.64,
+     "t1": 0.82
+    },
+    {
+     "w": "túnel?",
+     "t0": 0.82,
+     "t1": 1.08
+    },
+    {
+     "w": "En",
+     "t0": 1.86,
+     "t1": 2.0
+    },
+    {
+     "w": "el",
+     "t0": 2.0,
+     "t1": 2.14
+    },
+    {
+     "w": "ecuador,",
+     "t0": 2.14,
+     "t1": 2.44
+    },
+    {
+     "w": "unos",
+     "t0": 2.44,
+     "t1": 3.16
+    },
+    {
+     "w": "diez",
+     "t0": 3.16,
+     "t1": 3.56
+    },
+    {
+     "w": "minutos.",
+     "t0": 3.56,
+     "t1": 3.94
+    },
+    {
+     "w": "Doscientos",
+     "t0": 4.66,
+     "t1": 4.95
+    },
+    {
+     "w": "setenta",
+     "t0": 4.95,
+     "t1": 5.24
+    },
+    {
+     "w": "kilómetros,",
+     "t0": 5.24,
+     "t1": 6.54
+    },
+    {
+     "w": "a",
+     "t0": 6.84,
+     "t1": 7.0
+    },
+    {
+     "w": "la",
+     "t0": 7.0,
+     "t1": 7.08
+    },
+    {
+     "w": "velocidad",
+     "t0": 7.08,
+     "t1": 7.48
+    },
+    {
+     "w": "a",
+     "t0": 7.48,
+     "t1": 7.8
+    },
+    {
+     "w": "la",
+     "t0": 7.8,
+     "t1": 7.88
+    },
+    {
+     "w": "que",
+     "t0": 7.88,
+     "t1": 8.02
+    },
+    {
+     "w": "gira",
+     "t0": 8.02,
+     "t1": 8.4
+    },
+    {
+     "w": "el",
+     "t0": 8.4,
+     "t1": 8.52
+    },
+    {
+     "w": "suelo.",
+     "t0": 8.52,
+     "t1": 8.84
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuanto dura el tunel en el ecuador unos diez minutos doscientos setenta kilometros a la velocidad a la que gira el suelo"
+   },
+   "audio": "media/L010/voz/s41.wav",
+   "acentos": [
+    {
+     "f": 76,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 98,
+     "tipo": "golpe",
+     "w": "diez"
+    },
+    {
+     "f": 160,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 227,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1120,7 +5773,162 @@
      "pose": "piensa"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "sabes",
+     "t0": 0.18,
+     "t1": 0.38
+    },
+    {
+     "w": "a",
+     "t0": 0.38,
+     "t1": 0.58
+    },
+    {
+     "w": "qué",
+     "t0": 0.58,
+     "t1": 0.7
+    },
+    {
+     "w": "hora?",
+     "t0": 0.7,
+     "t1": 0.88
+    },
+    {
+     "w": "Siempre",
+     "t0": 1.3,
+     "t1": 1.74
+    },
+    {
+     "w": "a",
+     "t0": 1.74,
+     "t1": 1.88
+    },
+    {
+     "w": "la",
+     "t0": 1.88,
+     "t1": 1.94
+    },
+    {
+     "w": "misma.",
+     "t0": 1.94,
+     "t1": 2.22
+    },
+    {
+     "w": "Cuando",
+     "t0": 2.78,
+     "t1": 2.94
+    },
+    {
+     "w": "el",
+     "t0": 2.94,
+     "t1": 3.14
+    },
+    {
+     "w": "Sol",
+     "t0": 3.14,
+     "t1": 3.36
+    },
+    {
+     "w": "está",
+     "t0": 3.36,
+     "t1": 3.64
+    },
+    {
+     "w": "en",
+     "t0": 3.64,
+     "t1": 3.76
+    },
+    {
+     "w": "lo",
+     "t0": 3.76,
+     "t1": 3.84
+    },
+    {
+     "w": "más",
+     "t0": 3.84,
+     "t1": 4.02
+    },
+    {
+     "w": "alto.",
+     "t0": 4.02,
+     "t1": 4.3
+    },
+    {
+     "w": "¡Todos",
+     "t0": 4.88,
+     "t1": 5.1
+    },
+    {
+     "w": "los",
+     "t0": 5.1,
+     "t1": 5.4
+    },
+    {
+     "w": "días,",
+     "t0": 5.4,
+     "t1": 5.7
+    },
+    {
+     "w": "al",
+     "t0": 5.7,
+     "t1": 5.92
+    },
+    {
+     "w": "mediodía,",
+     "t0": 5.92,
+     "t1": 6.42
+    },
+    {
+     "w": "diez",
+     "t0": 6.5,
+     "t1": 6.66
+    },
+    {
+     "w": "minutos",
+     "t0": 6.66,
+     "t1": 7.0
+    },
+    {
+     "w": "de",
+     "t0": 7.0,
+     "t1": 7.28
+    },
+    {
+     "w": "noche!",
+     "t0": 7.28,
+     "t1": 7.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y sabes a que hora siempre a la misma cuando el sol esta en lo mas alto todos los dias al mediodia diez minutos de noche"
+   },
+   "audio": "media/L010/voz/s42.wav",
+   "acentos": [
+    {
+     "f": 61,
+     "tipo": "golpe",
+     "w": "misma"
+    },
+    {
+     "f": 124,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 181,
+     "tipo": "golpe",
+     "w": "mediodía"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1148,7 +5956,137 @@
      "pose": "explica"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Sales",
+     "t0": 0,
+     "t1": 0.21
+    },
+    {
+     "w": "a",
+     "t0": 0.21,
+     "t1": 0.42
+    },
+    {
+     "w": "almorzar",
+     "t0": 0.42,
+     "t1": 0.92
+    },
+    {
+     "w": "y",
+     "t0": 0.92,
+     "t1": 1.04
+    },
+    {
+     "w": "se",
+     "t0": 1.04,
+     "t1": 1.12
+    },
+    {
+     "w": "hace",
+     "t0": 1.12,
+     "t1": 1.26
+    },
+    {
+     "w": "de",
+     "t0": 1.26,
+     "t1": 1.4
+    },
+    {
+     "w": "noche.",
+     "t0": 1.4,
+     "t1": 1.64
+    },
+    {
+     "w": "Mañana,",
+     "t0": 2.0,
+     "t1": 2.46
+    },
+    {
+     "w": "otra",
+     "t0": 2.46,
+     "t1": 2.68
+    },
+    {
+     "w": "vez.",
+     "t0": 2.68,
+     "t1": 2.94
+    },
+    {
+     "w": "Pasado,",
+     "t0": 3.16,
+     "t1": 3.56
+    },
+    {
+     "w": "otra",
+     "t0": 3.56,
+     "t1": 3.86
+    },
+    {
+     "w": "vez.",
+     "t0": 3.86,
+     "t1": 4.16
+    },
+    {
+     "w": "Al",
+     "t0": 4.54,
+     "t1": 4.7
+    },
+    {
+     "w": "mes,",
+     "t0": 4.7,
+     "t1": 4.92
+    },
+    {
+     "w": "ya",
+     "t0": 5.3,
+     "t1": 5.46
+    },
+    {
+     "w": "nadie",
+     "t0": 5.46,
+     "t1": 5.72
+    },
+    {
+     "w": "levanta",
+     "t0": 5.72,
+     "t1": 6.12
+    },
+    {
+     "w": "la",
+     "t0": 6.12,
+     "t1": 6.18
+    },
+    {
+     "w": "cabeza.",
+     "t0": 6.18,
+     "t1": 6.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.927,
+    "tomas": 1,
+    "oido": "saleza almorzar y se hace de noche manana otra vez pasado otra vez al mes ya nadie levanta la cabeza"
+   },
+   "audio": "media/L010/voz/s43.wav",
+   "acentos": [
+    {
+     "f": 77,
+     "tipo": "golpe",
+     "w": "otra"
+    },
+    {
+     "f": 119,
+     "tipo": "golpe",
+     "w": "vez"
+    },
+    {
+     "f": 188,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1182,7 +6120,142 @@
      "pose": "señala"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "no",
+     "t0": 0.16,
+     "t1": 0.26
+    },
+    {
+     "w": "solo",
+     "t0": 0.26,
+     "t1": 0.46
+    },
+    {
+     "w": "eso.",
+     "t0": 0.46,
+     "t1": 0.7
+    },
+    {
+     "w": "Antes",
+     "t0": 1.36,
+     "t1": 1.66
+    },
+    {
+     "w": "y",
+     "t0": 1.66,
+     "t1": 1.88
+    },
+    {
+     "w": "después,",
+     "t0": 1.88,
+     "t1": 2.2
+    },
+    {
+     "w": "el",
+     "t0": 2.86,
+     "t1": 2.98
+    },
+    {
+     "w": "Sol",
+     "t0": 2.98,
+     "t1": 3.24
+    },
+    {
+     "w": "se",
+     "t0": 3.24,
+     "t1": 3.54
+    },
+    {
+     "w": "ve",
+     "t0": 3.54,
+     "t1": 3.7
+    },
+    {
+     "w": "mordido.",
+     "t0": 3.7,
+     "t1": 4.2
+    },
+    {
+     "w": "Sumando",
+     "t0": 4.92,
+     "t1": 5.42
+    },
+    {
+     "w": "todo,",
+     "t0": 5.42,
+     "t1": 5.64
+    },
+    {
+     "w": "unas",
+     "t0": 6.02,
+     "t1": 6.24
+    },
+    {
+     "w": "cuatro",
+     "t0": 6.24,
+     "t1": 6.58
+    },
+    {
+     "w": "horas",
+     "t0": 6.58,
+     "t1": 6.88
+    },
+    {
+     "w": "por",
+     "t0": 6.88,
+     "t1": 7.12
+    },
+    {
+     "w": "día",
+     "t0": 7.12,
+     "t1": 7.34
+    },
+    {
+     "w": "con",
+     "t0": 7.34,
+     "t1": 7.58
+    },
+    {
+     "w": "menos",
+     "t0": 7.58,
+     "t1": 7.84
+    },
+    {
+     "w": "luz.",
+     "t0": 7.84,
+     "t1": 8.1
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y no solo eso antes y despues el sol se ve mordido sumando todo unas cuatro horas por dia con menos luz"
+   },
+   "audio": "media/L010/voz/s44.wav",
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 114,
+     "tipo": "golpe",
+     "w": "mordido"
+    },
+    {
+     "f": 200,
+     "tipo": "golpe",
+     "w": "horas"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1211,7 +6284,136 @@
      "pose": "explica"
     }
    ],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "dónde",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "tocaría?",
+     "t0": 0.32,
+     "t1": 0.9
+    },
+    {
+     "w": "Solo",
+     "t0": 1.72,
+     "t1": 2.12
+    },
+    {
+     "w": "en",
+     "t0": 2.12,
+     "t1": 2.2
+    },
+    {
+     "w": "la",
+     "t0": 2.2,
+     "t1": 2.32
+    },
+    {
+     "w": "franja",
+     "t0": 2.32,
+     "t1": 2.66
+    },
+    {
+     "w": "de",
+     "t0": 2.66,
+     "t1": 2.8
+    },
+    {
+     "w": "los",
+     "t0": 2.8,
+     "t1": 2.92
+    },
+    {
+     "w": "trópicos.",
+     "t0": 2.92,
+     "t1": 3.5
+    },
+    {
+     "w": "La",
+     "t0": 4.14,
+     "t1": 4.32
+    },
+    {
+     "w": "sombra",
+     "t0": 4.32,
+     "t1": 4.66
+    },
+    {
+     "w": "subiría",
+     "t0": 4.66,
+     "t1": 5.1
+    },
+    {
+     "w": "y",
+     "t0": 5.1,
+     "t1": 5.18
+    },
+    {
+     "w": "bajaría",
+     "t0": 5.18,
+     "t1": 5.58
+    },
+    {
+     "w": "con",
+     "t0": 5.58,
+     "t1": 5.74
+    },
+    {
+     "w": "las",
+     "t0": 5.74,
+     "t1": 5.92
+    },
+    {
+     "w": "estaciones,",
+     "t0": 5.92,
+     "t1": 6.46
+    },
+    {
+     "w": "siguiendo",
+     "t0": 6.76,
+     "t1": 7.22
+    },
+    {
+     "w": "al",
+     "t0": 7.22,
+     "t1": 7.34
+    },
+    {
+     "w": "Sol.",
+     "t0": 7.34,
+     "t1": 7.54
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y donde tocaria solo en la franja de los tropicos la sombra subiria y bajaria con las estaciones siguiendo al sol"
+   },
+   "audio": "media/L010/voz/s45.wav",
+   "acentos": [
+    {
+     "f": 73,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 91,
+     "tipo": "golpe",
+     "w": "trópicos"
+    },
+    {
+     "f": 158,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -1250,7 +6452,170 @@
     "tam": 0.68
    },
    "iconos": [],
-   "tema": "neon"
+   "tema": "neon",
+   "palabras": [
+    {
+     "w": "Verías",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "la",
+     "t0": 0.4,
+     "t1": 0.64
+    },
+    {
+     "w": "noche",
+     "t0": 0.64,
+     "t1": 0.88
+    },
+    {
+     "w": "del",
+     "t0": 0.88,
+     "t1": 1.1
+    },
+    {
+     "w": "mediodía",
+     "t0": 1.1,
+     "t1": 1.64
+    },
+    {
+     "w": "en",
+     "t0": 1.64,
+     "t1": 1.78
+    },
+    {
+     "w": "el",
+     "t0": 1.78,
+     "t1": 1.88
+    },
+    {
+     "w": "norte",
+     "t0": 1.88,
+     "t1": 2.12
+    },
+    {
+     "w": "de",
+     "t0": 2.12,
+     "t1": 2.28
+    },
+    {
+     "w": "Brasil,",
+     "t0": 2.28,
+     "t1": 2.6
+    },
+    {
+     "w": "en",
+     "t0": 2.94,
+     "t1": 3.1
+    },
+    {
+     "w": "Colombia",
+     "t0": 3.1,
+     "t1": 3.5
+    },
+    {
+     "w": "o",
+     "t0": 3.5,
+     "t1": 4.04
+    },
+    {
+     "w": "en",
+     "t0": 4.04,
+     "t1": 4.22
+    },
+    {
+     "w": "Panamá,",
+     "t0": 4.22,
+     "t1": 4.68
+    },
+    {
+     "w": "según",
+     "t0": 4.68,
+     "t1": 4.96
+    },
+    {
+     "w": "la",
+     "t0": 4.96,
+     "t1": 5.22
+    },
+    {
+     "w": "época",
+     "t0": 5.22,
+     "t1": 5.5
+    },
+    {
+     "w": "del",
+     "t0": 5.5,
+     "t1": 5.72
+    },
+    {
+     "w": "año.",
+     "t0": 5.72,
+     "t1": 5.96
+    },
+    {
+     "w": "En",
+     "t0": 6.66,
+     "t1": 6.8
+    },
+    {
+     "w": "Buenos",
+     "t0": 6.8,
+     "t1": 6.98
+    },
+    {
+     "w": "Aires",
+     "t0": 6.98,
+     "t1": 7.32
+    },
+    {
+     "w": "o",
+     "t0": 7.32,
+     "t1": 7.56
+    },
+    {
+     "w": "en",
+     "t0": 7.56,
+     "t1": 7.66
+    },
+    {
+     "w": "Madrid,",
+     "t0": 7.66,
+     "t1": 7.94
+    },
+    {
+     "w": "nunca.",
+     "t0": 8.56,
+     "t1": 8.86
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "verias la noche del mediodia en el norte de brasil en colombia o en panama segun la epoca del ano en buenos aires o en madrid nunca"
+   },
+   "audio": "media/L010/voz/s46.wav",
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 143,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 212,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 260,
+     "tipo": "golpe",
+     "w": "nunca"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -1266,7 +6631,63 @@
    "pausa": 0.22,
    "dur": 2.96,
    "escenario_marca": true,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "cinco:",
+     "t0": 0.44,
+     "t1": 0.74
+    },
+    {
+     "w": "el",
+     "t0": 1.22,
+     "t1": 1.48
+    },
+    {
+     "w": "frío",
+     "t0": 1.48,
+     "t1": 1.84
+    },
+    {
+     "w": "que",
+     "t0": 1.84,
+     "t1": 1.96
+    },
+    {
+     "w": "no",
+     "t0": 1.96,
+     "t1": 2.08
+    },
+    {
+     "w": "se",
+     "t0": 2.08,
+     "t1": 2.22
+    },
+    {
+     "w": "va.",
+     "t0": 2.22,
+     "t1": 2.4
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo cinco el frio que no se va"
+   },
+   "audio": "media/L010/voz/s47.wav",
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "frío"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1287,7 +6708,103 @@
    ],
    "pausa": 0.22,
    "dur": 5.43,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Diez",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "minutos",
+     "t0": 0.24,
+     "t1": 0.5
+    },
+    {
+     "w": "por",
+     "t0": 0.5,
+     "t1": 0.76
+    },
+    {
+     "w": "día.",
+     "t0": 0.76,
+     "t1": 0.98
+    },
+    {
+     "w": "No",
+     "t0": 1.4,
+     "t1": 1.54
+    },
+    {
+     "w": "parece",
+     "t0": 1.54,
+     "t1": 1.82
+    },
+    {
+     "w": "grave,",
+     "t0": 1.82,
+     "t1": 2.12
+    },
+    {
+     "w": "¿no?",
+     "t0": 2.26,
+     "t1": 2.34
+    },
+    {
+     "w": "Pero",
+     "t0": 2.86,
+     "t1": 3.04
+    },
+    {
+     "w": "¿y",
+     "t0": 3.04,
+     "t1": 3.3
+    },
+    {
+     "w": "si",
+     "t0": 3.3,
+     "t1": 3.42
+    },
+    {
+     "w": "hacemos",
+     "t0": 3.42,
+     "t1": 3.72
+    },
+    {
+     "w": "la",
+     "t0": 3.72,
+     "t1": 3.94
+    },
+    {
+     "w": "cuenta",
+     "t0": 3.94,
+     "t1": 4.22
+    },
+    {
+     "w": "completa?",
+     "t0": 4.22,
+     "t1": 4.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "diez minutos por dia no parece grave no pero y si hacemos la cuenta completa"
+   },
+   "audio": "media/L010/voz/s48.wav",
+   "acentos": [
+    {
+     "f": 58,
+     "tipo": "golpe",
+     "w": "grave"
+    },
+    {
+     "f": 121,
+     "tipo": "golpe",
+     "w": "cuenta"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1321,7 +6838,107 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Empecemos",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "por",
+     "t0": 0.44,
+     "t1": 0.74
+    },
+    {
+     "w": "lo",
+     "t0": 0.74,
+     "t1": 0.88
+    },
+    {
+     "w": "que",
+     "t0": 0.88,
+     "t1": 1.0
+    },
+    {
+     "w": "ya",
+     "t0": 1.0,
+     "t1": 1.16
+    },
+    {
+     "w": "se",
+     "t0": 1.16,
+     "t1": 1.3
+    },
+    {
+     "w": "midió.",
+     "t0": 1.3,
+     "t1": 1.64
+    },
+    {
+     "w": "En",
+     "t0": 1.94,
+     "t1": 2.14
+    },
+    {
+     "w": "un",
+     "t0": 2.14,
+     "t1": 2.28
+    },
+    {
+     "w": "eclipse",
+     "t0": 2.28,
+     "t1": 2.6
+    },
+    {
+     "w": "real,",
+     "t0": 2.6,
+     "t1": 3.06
+    },
+    {
+     "w": "la",
+     "t0": 3.36,
+     "t1": 3.52
+    },
+    {
+     "w": "temperatura",
+     "t0": 3.52,
+     "t1": 3.96
+    },
+    {
+     "w": "baja.",
+     "t0": 3.96,
+     "t1": 4.46
+    },
+    {
+     "w": "¡Y",
+     "t0": 4.46,
+     "t1": 5.0
+    },
+    {
+     "w": "rápido!",
+     "t0": 5.0,
+     "t1": 5.38
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "empecemos por lo que ya se midio en un eclipse real la temperatura baja y rapido"
+   },
+   "audio": "media/L010/voz/s49.wav",
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 122,
+     "tipo": "golpe",
+     "w": "baja"
+    }
+   ]
   },
   {
    "tipo": "barras",
@@ -1364,10 +6981,165 @@
    "stickers": [
     {
      "n": "termometro",
-     "t": 0.3
+     "t": 0.3,
+     "a": 12
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "dos",
+     "t0": 0.18,
+     "t1": 0.36
+    },
+    {
+     "w": "mil",
+     "t0": 0.36,
+     "t1": 0.54
+    },
+    {
+     "w": "uno,",
+     "t0": 0.54,
+     "t1": 0.72
+    },
+    {
+     "w": "en",
+     "t0": 1.42,
+     "t1": 1.6
+    },
+    {
+     "w": "Lusaka,",
+     "t0": 1.6,
+     "t1": 2.1
+    },
+    {
+     "w": "Zambia,",
+     "t0": 2.56,
+     "t1": 3.1
+    },
+    {
+     "w": "bajó",
+     "t0": 3.6,
+     "t1": 3.92
+    },
+    {
+     "w": "más",
+     "t0": 3.92,
+     "t1": 4.24
+    },
+    {
+     "w": "de",
+     "t0": 4.24,
+     "t1": 4.46
+    },
+    {
+     "w": "ocho",
+     "t0": 4.46,
+     "t1": 4.74
+    },
+    {
+     "w": "grados.",
+     "t0": 4.74,
+     "t1": 5.28
+    },
+    {
+     "w": "En",
+     "t0": 6.08,
+     "t1": 6.2
+    },
+    {
+     "w": "dos",
+     "t0": 6.2,
+     "t1": 6.407
+    },
+    {
+     "w": "mil",
+     "t0": 6.407,
+     "t1": 6.613
+    },
+    {
+     "w": "diecisiete,",
+     "t0": 6.613,
+     "t1": 6.82
+    },
+    {
+     "w": "cinco",
+     "t0": 7.68,
+     "t1": 8.04
+    },
+    {
+     "w": "en",
+     "t0": 8.04,
+     "t1": 8.28
+    },
+    {
+     "w": "Nebraska",
+     "t0": 8.28,
+     "t1": 8.6
+    },
+    {
+     "w": "y",
+     "t0": 8.6,
+     "t1": 8.92
+    },
+    {
+     "w": "más",
+     "t0": 8.92,
+     "t1": 9.04
+    },
+    {
+     "w": "de",
+     "t0": 9.04,
+     "t1": 9.22
+    },
+    {
+     "w": "cuatro",
+     "t0": 9.22,
+     "t1": 9.46
+    },
+    {
+     "w": "en",
+     "t0": 9.46,
+     "t1": 9.74
+    },
+    {
+     "w": "Kentucky.",
+     "t0": 9.74,
+     "t1": 10.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en dos mil uno en lusaka zambia bajo mas de ocho grados en dos mil diecisiete cinco en nebraska y mas de cuatro en kentucky"
+   },
+   "audio": "media/L010/voz/s50.wav",
+   "acentos": [
+    {
+     "f": 80,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 137,
+     "tipo": "golpe",
+     "w": "ocho"
+    },
+    {
+     "f": 195,
+     "tipo": "golpe",
+     "w": "mil"
+    },
+    {
+     "f": 271,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1388,7 +7160,112 @@
    ],
    "pausa": 0.22,
    "dur": 5.61,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Eso,",
+     "t0": 0,
+     "t1": 0.34
+    },
+    {
+     "w": "con",
+     "t0": 0.78,
+     "t1": 0.94
+    },
+    {
+     "w": "un",
+     "t0": 0.94,
+     "t1": 1.08
+    },
+    {
+     "w": "eclipse",
+     "t0": 1.08,
+     "t1": 1.44
+    },
+    {
+     "w": "que",
+     "t0": 1.44,
+     "t1": 1.74
+    },
+    {
+     "w": "se",
+     "t0": 1.74,
+     "t1": 1.88
+    },
+    {
+     "w": "va.",
+     "t0": 1.88,
+     "t1": 2.06
+    },
+    {
+     "w": "¿Y",
+     "t0": 2.42,
+     "t1": 2.6
+    },
+    {
+     "w": "con",
+     "t0": 2.6,
+     "t1": 2.8
+    },
+    {
+     "w": "uno",
+     "t0": 2.8,
+     "t1": 3.0
+    },
+    {
+     "w": "que",
+     "t0": 3.0,
+     "t1": 3.16
+    },
+    {
+     "w": "vuelve",
+     "t0": 3.16,
+     "t1": 3.52
+    },
+    {
+     "w": "todos",
+     "t0": 3.52,
+     "t1": 3.74
+    },
+    {
+     "w": "los",
+     "t0": 3.74,
+     "t1": 4.12
+    },
+    {
+     "w": "días,",
+     "t0": 4.12,
+     "t1": 4.42
+    },
+    {
+     "w": "para",
+     "t0": 4.42,
+     "t1": 4.68
+    },
+    {
+     "w": "siempre?",
+     "t0": 4.68,
+     "t1": 5.02
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "eso con un eclipse que se va y con uno que vuelve todos los dias para siempre"
+   },
+   "audio": "media/L010/voz/s52.wav",
+   "acentos": [
+    {
+     "f": 76,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 98,
+     "tipo": "golpe",
+     "w": "vuelve"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -1421,7 +7298,176 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "Luna",
+     "t0": 0.16,
+     "t1": 0.36
+    },
+    {
+     "w": "mide",
+     "t0": 0.36,
+     "t1": 0.66
+    },
+    {
+     "w": "bastante",
+     "t0": 0.66,
+     "t1": 0.94
+    },
+    {
+     "w": "más",
+     "t0": 0.94,
+     "t1": 1.28
+    },
+    {
+     "w": "de",
+     "t0": 1.28,
+     "t1": 1.44
+    },
+    {
+     "w": "un",
+     "t0": 1.44,
+     "t1": 1.56
+    },
+    {
+     "w": "cuarto",
+     "t0": 1.56,
+     "t1": 1.82
+    },
+    {
+     "w": "del",
+     "t0": 1.82,
+     "t1": 2.06
+    },
+    {
+     "w": "ancho",
+     "t0": 2.06,
+     "t1": 2.36
+    },
+    {
+     "w": "de",
+     "t0": 2.36,
+     "t1": 2.46
+    },
+    {
+     "w": "la",
+     "t0": 2.46,
+     "t1": 2.56
+    },
+    {
+     "w": "Tierra.",
+     "t0": 2.56,
+     "t1": 2.9
+    },
+    {
+     "w": "Puesta",
+     "t0": 3.24,
+     "t1": 3.6
+    },
+    {
+     "w": "ahí,",
+     "t0": 3.6,
+     "t1": 3.88
+    },
+    {
+     "w": "le",
+     "t0": 4.3,
+     "t1": 4.4
+    },
+    {
+     "w": "roba",
+     "t0": 4.4,
+     "t1": 4.72
+    },
+    {
+     "w": "al",
+     "t0": 4.72,
+     "t1": 4.84
+    },
+    {
+     "w": "planeta",
+     "t0": 4.84,
+     "t1": 5.26
+    },
+    {
+     "w": "el",
+     "t0": 5.26,
+     "t1": 5.48
+    },
+    {
+     "w": "siete",
+     "t0": 5.48,
+     "t1": 5.7
+    },
+    {
+     "w": "por",
+     "t0": 5.7,
+     "t1": 5.89
+    },
+    {
+     "w": "ciento",
+     "t0": 5.89,
+     "t1": 6.08
+    },
+    {
+     "w": "de",
+     "t0": 6.08,
+     "t1": 6.42
+    },
+    {
+     "w": "toda",
+     "t0": 6.42,
+     "t1": 6.68
+    },
+    {
+     "w": "la",
+     "t0": 6.68,
+     "t1": 6.92
+    },
+    {
+     "w": "luz",
+     "t0": 6.92,
+     "t1": 7.1
+    },
+    {
+     "w": "que",
+     "t0": 7.1,
+     "t1": 7.28
+    },
+    {
+     "w": "recibe.",
+     "t0": 7.28,
+     "t1": 7.74
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la luna mide bastante mas de un cuarto del ancho de la tierra puesta ahi le roba al planeta el siete por ciento de toda la luz que recibe"
+   },
+   "audio": "media/L010/voz/s53.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 145,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 167,
+     "tipo": "golpe",
+     "w": "siete"
+    }
+   ]
   },
   {
    "tipo": "comparacion",
@@ -1458,7 +7504,136 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Con",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "la",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "cuenta",
+     "t0": 0.3,
+     "t1": 0.5
+    },
+    {
+     "w": "más",
+     "t0": 0.5,
+     "t1": 0.74
+    },
+    {
+     "w": "simple,",
+     "t0": 0.74,
+     "t1": 1.04
+    },
+    {
+     "w": "un",
+     "t0": 1.42,
+     "t1": 1.62
+    },
+    {
+     "w": "siete",
+     "t0": 1.62,
+     "t1": 1.94
+    },
+    {
+     "w": "por",
+     "t0": 1.94,
+     "t1": 2.12
+    },
+    {
+     "w": "ciento",
+     "t0": 2.12,
+     "t1": 2.3
+    },
+    {
+     "w": "menos",
+     "t0": 2.3,
+     "t1": 2.7
+    },
+    {
+     "w": "de",
+     "t0": 2.7,
+     "t1": 2.96
+    },
+    {
+     "w": "luz",
+     "t0": 2.96,
+     "t1": 3.18
+    },
+    {
+     "w": "son",
+     "t0": 3.18,
+     "t1": 3.78
+    },
+    {
+     "w": "unos",
+     "t0": 3.78,
+     "t1": 4.0
+    },
+    {
+     "w": "cinco",
+     "t0": 4.0,
+     "t1": 4.3
+    },
+    {
+     "w": "grados",
+     "t0": 4.3,
+     "t1": 4.78
+    },
+    {
+     "w": "menos",
+     "t0": 4.78,
+     "t1": 4.98
+    },
+    {
+     "w": "de",
+     "t0": 4.98,
+     "t1": 5.2
+    },
+    {
+     "w": "promedio.",
+     "t0": 5.2,
+     "t1": 5.7
+    },
+    {
+     "w": "¿Poquito?",
+     "t0": 5.96,
+     "t1": 6.46
+    },
+    {
+     "w": "Agárrate.",
+     "t0": 6.94,
+     "t1": 7.5
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "con la cuenta mas simple un siete por ciento menos de luz son unos cinco grados menos de promedio poquito agarrate"
+   },
+   "audio": "media/L010/voz/s54.wav",
+   "acentos": [
+    {
+     "f": 72,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 123,
+     "tipo": "golpe",
+     "w": "cinco"
+    },
+    {
+     "f": 182,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -1501,7 +7676,147 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "la",
+     "t0": 0.16,
+     "t1": 0.26
+    },
+    {
+     "w": "última",
+     "t0": 0.26,
+     "t1": 0.5
+    },
+    {
+     "w": "edad",
+     "t0": 0.5,
+     "t1": 0.9
+    },
+    {
+     "w": "de",
+     "t0": 0.9,
+     "t1": 1.0
+    },
+    {
+     "w": "hielo,",
+     "t0": 1.0,
+     "t1": 1.38
+    },
+    {
+     "w": "el",
+     "t0": 1.38,
+     "t1": 1.48
+    },
+    {
+     "w": "planeta",
+     "t0": 1.48,
+     "t1": 1.84
+    },
+    {
+     "w": "estaba",
+     "t0": 1.84,
+     "t1": 2.2
+    },
+    {
+     "w": "en",
+     "t0": 2.2,
+     "t1": 2.34
+    },
+    {
+     "w": "promedio",
+     "t0": 2.34,
+     "t1": 2.82
+    },
+    {
+     "w": "unos",
+     "t0": 2.82,
+     "t1": 2.98
+    },
+    {
+     "w": "seis",
+     "t0": 2.98,
+     "t1": 3.26
+    },
+    {
+     "w": "grados",
+     "t0": 3.26,
+     "t1": 3.74
+    },
+    {
+     "w": "más",
+     "t0": 3.74,
+     "t1": 3.88
+    },
+    {
+     "w": "frío",
+     "t0": 3.88,
+     "t1": 4.28
+    },
+    {
+     "w": "que",
+     "t0": 4.28,
+     "t1": 4.44
+    },
+    {
+     "w": "hoy.",
+     "t0": 4.44,
+     "t1": 4.66
+    },
+    {
+     "w": "Seis.",
+     "t0": 5.1,
+     "t1": 5.4
+    },
+    {
+     "w": "Nosotros",
+     "t0": 5.96,
+     "t1": 6.52
+    },
+    {
+     "w": "ya",
+     "t0": 6.52,
+     "t1": 6.74
+    },
+    {
+     "w": "vamos",
+     "t0": 6.74,
+     "t1": 6.98
+    },
+    {
+     "w": "cinco.",
+     "t0": 6.98,
+     "t1": 7.28
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en la ultima edad de hielo el planeta estaba en promedio unos seis grados mas frio que hoy seis nosotros ya vamos cinco"
+   },
+   "audio": "media/L010/voz/s55.wav",
+   "acentos": [
+    {
+     "f": 73,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 92,
+     "tipo": "golpe",
+     "w": "seis"
+    },
+    {
+     "f": 156,
+     "tipo": "golpe",
+     "w": "Seis"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1532,7 +7847,146 @@
      "pose": "piensa"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "que",
+     "t0": 0.22,
+     "t1": 0.4
+    },
+    {
+     "w": "no",
+     "t0": 0.4,
+     "t1": 0.56
+    },
+    {
+     "w": "hacía",
+     "t0": 0.56,
+     "t1": 0.76
+    },
+    {
+     "w": "falta",
+     "t0": 0.76,
+     "t1": 1.04
+    },
+    {
+     "w": "apagar",
+     "t0": 1.04,
+     "t1": 1.48
+    },
+    {
+     "w": "el",
+     "t0": 1.48,
+     "t1": 1.62
+    },
+    {
+     "w": "Sol.",
+     "t0": 1.62,
+     "t1": 1.88
+    },
+    {
+     "w": "Alcanzaba",
+     "t0": 2.68,
+     "t1": 3.24
+    },
+    {
+     "w": "con",
+     "t0": 3.24,
+     "t1": 3.52
+    },
+    {
+     "w": "taparlo",
+     "t0": 3.52,
+     "t1": 3.8
+    },
+    {
+     "w": "un",
+     "t0": 3.8,
+     "t1": 3.98
+    },
+    {
+     "w": "ratito,",
+     "t0": 3.98,
+     "t1": 4.44
+    },
+    {
+     "w": "todos",
+     "t0": 4.44,
+     "t1": 4.78
+    },
+    {
+     "w": "los",
+     "t0": 4.78,
+     "t1": 5.06
+    },
+    {
+     "w": "días,",
+     "t0": 5.06,
+     "t1": 5.34
+    },
+    {
+     "w": "justo",
+     "t0": 5.66,
+     "t1": 5.96
+    },
+    {
+     "w": "en",
+     "t0": 5.96,
+     "t1": 6.28
+    },
+    {
+     "w": "el",
+     "t0": 6.28,
+     "t1": 6.4
+    },
+    {
+     "w": "lugar",
+     "t0": 6.4,
+     "t1": 6.66
+    },
+    {
+     "w": "que",
+     "t0": 6.66,
+     "t1": 6.84
+    },
+    {
+     "w": "más",
+     "t0": 6.84,
+     "t1": 7.02
+    },
+    {
+     "w": "calienta.",
+     "t0": 7.02,
+     "t1": 7.58
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.933,
+    "tomas": 1,
+    "oido": "asi que no hacia falta apagar el sol alcanzaba contaparlo un ratito todos los dias justo en el lugar que mas calienta"
+   },
+   "audio": "media/L010/voz/s56.wav",
+   "acentos": [
+    {
+     "f": 83,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 109,
+     "tipo": "golpe",
+     "w": "taparlo"
+    },
+    {
+     "f": 182,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1566,7 +8020,171 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Cuidado:",
+     "t0": 0,
+     "t1": 0.48
+    },
+    {
+     "w": "es",
+     "t0": 0.88,
+     "t1": 1.04
+    },
+    {
+     "w": "la",
+     "t0": 1.04,
+     "t1": 1.16
+    },
+    {
+     "w": "cuenta",
+     "t0": 1.16,
+     "t1": 1.36
+    },
+    {
+     "w": "fácil.",
+     "t0": 1.36,
+     "t1": 1.74
+    },
+    {
+     "w": "No",
+     "t0": 2.44,
+     "t1": 2.64
+    },
+    {
+     "w": "incluye",
+     "t0": 2.64,
+     "t1": 3.02
+    },
+    {
+     "w": "nubes,",
+     "t0": 3.02,
+     "t1": 3.34
+    },
+    {
+     "w": "océanos",
+     "t0": 3.44,
+     "t1": 3.86
+    },
+    {
+     "w": "ni",
+     "t0": 3.86,
+     "t1": 4.18
+    },
+    {
+     "w": "hielo",
+     "t0": 4.18,
+     "t1": 4.52
+    },
+    {
+     "w": "que",
+     "t0": 4.52,
+     "t1": 4.62
+    },
+    {
+     "w": "refleja",
+     "t0": 4.62,
+     "t1": 5.06
+    },
+    {
+     "w": "más",
+     "t0": 5.06,
+     "t1": 5.2
+    },
+    {
+     "w": "luz.",
+     "t0": 5.2,
+     "t1": 5.42
+    },
+    {
+     "w": "La",
+     "t0": 6.18,
+     "t1": 6.38
+    },
+    {
+     "w": "respuesta",
+     "t0": 6.38,
+     "t1": 6.7
+    },
+    {
+     "w": "real",
+     "t0": 6.7,
+     "t1": 7.14
+    },
+    {
+     "w": "podría",
+     "t0": 7.14,
+     "t1": 7.5
+    },
+    {
+     "w": "ser",
+     "t0": 7.5,
+     "t1": 7.78
+    },
+    {
+     "w": "distinta.",
+     "t0": 7.78,
+     "t1": 8.24
+    },
+    {
+     "w": "Nadie",
+     "t0": 9.08,
+     "t1": 9.4
+    },
+    {
+     "w": "hizo",
+     "t0": 9.4,
+     "t1": 9.7
+    },
+    {
+     "w": "este",
+     "t0": 9.7,
+     "t1": 9.96
+    },
+    {
+     "w": "experimento,",
+     "t0": 9.96,
+     "t1": 10.74
+    },
+    {
+     "w": "por",
+     "t0": 10.74,
+     "t1": 10.84
+    },
+    {
+     "w": "suerte.",
+     "t0": 10.84,
+     "t1": 11.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "cuidado es la cuenta facil no incluye nubes oceanos ni hielo que refleja mas luz la respuesta real podria ser distinta nadie hizo este experimento por suerte"
+   },
+   "audio": "media/L010/voz/s57.wav",
+   "acentos": [
+    {
+     "f": 44,
+     "tipo": "golpe",
+     "w": "fácil"
+    },
+    {
+     "f": 119,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 204,
+     "tipo": "golpe",
+     "w": "real"
+    },
+    {
+     "f": 275,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -1580,9 +8198,60 @@
    "id": "s62",
    "voz": "el_luca",
    "pausa": 0.22,
-   "dur": 2.8,
+   "dur": 2.88,
    "escenario_marca": true,
-   "tema": "flat"
+   "tema": "flat",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "w": "seis:",
+     "t0": 0.5,
+     "t1": 0.76
+    },
+    {
+     "w": "¡los",
+     "t0": 1.06,
+     "t1": 1.34
+    },
+    {
+     "w": "que",
+     "t0": 1.34,
+     "t1": 1.52
+    },
+    {
+     "w": "no",
+     "t0": 1.52,
+     "t1": 1.64
+    },
+    {
+     "w": "entienden",
+     "t0": 1.64,
+     "t1": 2.06
+    },
+    {
+     "w": "nada!",
+     "t0": 2.06,
+     "t1": 2.26
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo seis los que no entienden nada"
+   },
+   "audio": "media/L010/voz/s62.wav",
+   "acentos": [
+    {
+     "f": 49,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1616,7 +8285,165 @@
      "pose": "explica"
     }
    ],
-   "tema": "flat"
+   "tema": "flat",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "los",
+     "t0": 0.26,
+     "t1": 0.42
+    },
+    {
+     "w": "animales?",
+     "t0": 0.42,
+     "t1": 0.8
+    },
+    {
+     "w": "En",
+     "t0": 1.5,
+     "t1": 1.64
+    },
+    {
+     "w": "dos",
+     "t0": 1.64,
+     "t1": 2.0
+    },
+    {
+     "w": "mil",
+     "t0": 2.0,
+     "t1": 2.36
+    },
+    {
+     "w": "diecisiete,",
+     "t0": 2.36,
+     "t1": 2.72
+    },
+    {
+     "w": "un",
+     "t0": 2.72,
+     "t1": 3.54
+    },
+    {
+     "w": "grupo",
+     "t0": 3.54,
+     "t1": 3.78
+    },
+    {
+     "w": "de",
+     "t0": 3.78,
+     "t1": 3.94
+    },
+    {
+     "w": "científicos",
+     "t0": 3.94,
+     "t1": 4.66
+    },
+    {
+     "w": "hizo",
+     "t0": 4.66,
+     "t1": 4.86
+    },
+    {
+     "w": "algo",
+     "t0": 4.86,
+     "t1": 5.16
+    },
+    {
+     "w": "genial:",
+     "t0": 5.16,
+     "t1": 5.52
+    },
+    {
+     "w": "durante",
+     "t0": 6.22,
+     "t1": 6.56
+    },
+    {
+     "w": "un",
+     "t0": 6.56,
+     "t1": 6.74
+    },
+    {
+     "w": "eclipse",
+     "t0": 6.74,
+     "t1": 7.04
+    },
+    {
+     "w": "total,",
+     "t0": 7.04,
+     "t1": 7.56
+    },
+    {
+     "w": "no",
+     "t0": 7.56,
+     "t1": 8.14
+    },
+    {
+     "w": "miraron",
+     "t0": 8.14,
+     "t1": 8.56
+    },
+    {
+     "w": "el",
+     "t0": 8.56,
+     "t1": 8.76
+    },
+    {
+     "w": "cielo.",
+     "t0": 8.76,
+     "t1": 8.98
+    },
+    {
+     "w": "Miraron",
+     "t0": 9.52,
+     "t1": 10.04
+    },
+    {
+     "w": "el",
+     "t0": 10.04,
+     "t1": 10.24
+    },
+    {
+     "w": "zoológico.",
+     "t0": 10.24,
+     "t1": 10.92
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y los animales en dos mil diecisiete un grupo de cientificos hizo algo genial durante un eclipse total no miraron el cielo miraron el zoologico"
+   },
+   "audio": "media/L010/voz/s63.wav",
+   "acentos": [
+    {
+     "f": 63,
+     "tipo": "golpe",
+     "w": "mil"
+    },
+    {
+     "f": 143,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 214,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 289,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 310,
+     "tipo": "golpe",
+     "w": "zoológico"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -1644,7 +8471,117 @@
      "pose": "señala"
     }
    ],
-   "tema": "flat"
+   "tema": "flat",
+   "palabras": [
+    {
+     "w": "De",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "diecisiete",
+     "t0": 0.18,
+     "t1": 0.66
+    },
+    {
+     "w": "especies,",
+     "t0": 0.66,
+     "t1": 1.2
+    },
+    {
+     "w": "trece",
+     "t0": 1.2,
+     "t1": 1.46
+    },
+    {
+     "w": "cambiaron",
+     "t0": 1.46,
+     "t1": 2.06
+    },
+    {
+     "w": "lo",
+     "t0": 2.06,
+     "t1": 2.2
+    },
+    {
+     "w": "que",
+     "t0": 2.2,
+     "t1": 2.3
+    },
+    {
+     "w": "estaban",
+     "t0": 2.3,
+     "t1": 2.58
+    },
+    {
+     "w": "haciendo.",
+     "t0": 2.58,
+     "t1": 2.9
+    },
+    {
+     "w": "¿Lo",
+     "t0": 3.74,
+     "t1": 3.88
+    },
+    {
+     "w": "más",
+     "t0": 3.88,
+     "t1": 4.06
+    },
+    {
+     "w": "común?",
+     "t0": 4.06,
+     "t1": 4.32
+    },
+    {
+     "w": "Creer",
+     "t0": 4.9,
+     "t1": 5.3
+    },
+    {
+     "w": "que",
+     "t0": 5.3,
+     "t1": 5.42
+    },
+    {
+     "w": "se",
+     "t0": 5.42,
+     "t1": 5.56
+    },
+    {
+     "w": "hacía",
+     "t0": 5.56,
+     "t1": 5.8
+    },
+    {
+     "w": "de",
+     "t0": 5.8,
+     "t1": 5.92
+    },
+    {
+     "w": "noche.",
+     "t0": 5.92,
+     "t1": 6.14
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "de diecisiete especies trece cambiaron lo que estaban haciendo lo mas comun creer que se hacia de noche"
+   },
+   "audio": "media/L010/voz/s64.wav",
+   "acentos": [
+    {
+     "f": 39,
+     "tipo": "golpe",
+     "w": "trece"
+    },
+    {
+     "f": 115,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1663,7 +8600,8 @@
     {
      "n": "jirafa",
      "t": 0.2,
-     "grande": true
+     "grande": true,
+     "a": 9
     }
    ],
    "lineas": [
@@ -1679,7 +8617,156 @@
      "pose": "festejo"
     }
    ],
-   "tema": "flat"
+   "tema": "flat",
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "jirafas",
+     "t0": 0.18,
+     "t1": 0.68
+    },
+    {
+     "w": "dejaron",
+     "t0": 0.68,
+     "t1": 1.04
+    },
+    {
+     "w": "de",
+     "t0": 1.04,
+     "t1": 1.2
+    },
+    {
+     "w": "comer",
+     "t0": 1.2,
+     "t1": 1.4
+    },
+    {
+     "w": "y",
+     "t0": 1.4,
+     "t1": 1.62
+    },
+    {
+     "w": "se",
+     "t0": 1.62,
+     "t1": 1.72
+    },
+    {
+     "w": "amontonaron",
+     "t0": 1.72,
+     "t1": 2.34
+    },
+    {
+     "w": "al",
+     "t0": 2.34,
+     "t1": 2.54
+    },
+    {
+     "w": "fondo.",
+     "t0": 2.54,
+     "t1": 2.84
+    },
+    {
+     "w": "¿Y",
+     "t0": 3.72,
+     "t1": 4.02
+    },
+    {
+     "w": "las",
+     "t0": 4.02,
+     "t1": 4.18
+    },
+    {
+     "w": "tortugas",
+     "t0": 4.18,
+     "t1": 4.7
+    },
+    {
+     "w": "gigantes?",
+     "t0": 4.7,
+     "t1": 5.16
+    },
+    {
+     "w": "Al",
+     "t0": 5.82,
+     "t1": 6.02
+    },
+    {
+     "w": "revés:",
+     "t0": 6.02,
+     "t1": 6.44
+    },
+    {
+     "w": "se",
+     "t0": 6.7,
+     "t1": 6.88
+    },
+    {
+     "w": "pusieron",
+     "t0": 6.88,
+     "t1": 7.28
+    },
+    {
+     "w": "a",
+     "t0": 7.28,
+     "t1": 7.42
+    },
+    {
+     "w": "caminar",
+     "t0": 7.42,
+     "t1": 7.78
+    },
+    {
+     "w": "más",
+     "t0": 7.78,
+     "t1": 7.98
+    },
+    {
+     "w": "rápido",
+     "t0": 7.98,
+     "t1": 8.36
+    },
+    {
+     "w": "que",
+     "t0": 8.36,
+     "t1": 8.56
+    },
+    {
+     "w": "nunca.",
+     "t0": 8.56,
+     "t1": 8.8
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "las girafas dejaron de comer y se amontonaron al fondo y las tortugas gigantes al reves se pusieron a caminar mas rapido que nunca"
+   },
+   "audio": "media/L010/voz/s65.wav",
+   "acentos": [
+    {
+     "f": 55,
+     "tipo": "golpe",
+     "w": "amontonaron"
+    },
+    {
+     "f": 128,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 204,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 242,
+     "tipo": "golpe",
+     "w": "rápido"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1713,7 +8800,131 @@
      "pose": "explica"
     }
    ],
-   "tema": "flat"
+   "tema": "flat",
+   "palabras": [
+    {
+     "w": "Las",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "abejas",
+     "t0": 0.16,
+     "t1": 0.62
+    },
+    {
+     "w": "fueron",
+     "t0": 0.62,
+     "t1": 0.94
+    },
+    {
+     "w": "las",
+     "t0": 0.94,
+     "t1": 1.24
+    },
+    {
+     "w": "más",
+     "t0": 1.24,
+     "t1": 1.48
+    },
+    {
+     "w": "drásticas.",
+     "t0": 1.48,
+     "t1": 2.08
+    },
+    {
+     "w": "Con",
+     "t0": 2.52,
+     "t1": 2.7
+    },
+    {
+     "w": "micrófonos",
+     "t0": 2.7,
+     "t1": 3.36
+    },
+    {
+     "w": "en",
+     "t0": 3.36,
+     "t1": 3.52
+    },
+    {
+     "w": "once",
+     "t0": 3.52,
+     "t1": 3.72
+    },
+    {
+     "w": "lugares,",
+     "t0": 3.72,
+     "t1": 4.1
+    },
+    {
+     "w": "en",
+     "t0": 4.56,
+     "t1": 4.62
+    },
+    {
+     "w": "plena",
+     "t0": 4.62,
+     "t1": 4.9
+    },
+    {
+     "w": "oscuridad",
+     "t0": 4.9,
+     "t1": 5.38
+    },
+    {
+     "w": "se",
+     "t0": 5.38,
+     "t1": 5.56
+    },
+    {
+     "w": "escuchó",
+     "t0": 5.56,
+     "t1": 5.96
+    },
+    {
+     "w": "un",
+     "t0": 5.96,
+     "t1": 6.06
+    },
+    {
+     "w": "solo",
+     "t0": 6.06,
+     "t1": 6.38
+    },
+    {
+     "w": "zumbido.",
+     "t0": 6.38,
+     "t1": 6.94
+    },
+    {
+     "w": "Uno.",
+     "t0": 7.54,
+     "t1": 7.78
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "las abejas fueron las mas drasticas con microfonos en once lugares en plena oscuridad se escucho un solo zumbido uno"
+   },
+   "audio": "media/L010/voz/s66.wav",
+   "acentos": [
+    {
+     "f": 79,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 150,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 194,
+     "tipo": "golpe",
+     "w": "zumbido"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1744,7 +8955,142 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Ahora",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "imagina",
+     "t0": 0.26,
+     "t1": 0.74
+    },
+    {
+     "w": "ese",
+     "t0": 0.74,
+     "t1": 0.86
+    },
+    {
+     "w": "apagón",
+     "t0": 0.86,
+     "t1": 1.24
+    },
+    {
+     "w": "todos",
+     "t0": 1.24,
+     "t1": 1.56
+    },
+    {
+     "w": "los",
+     "t0": 1.56,
+     "t1": 1.88
+    },
+    {
+     "w": "mediodías.",
+     "t0": 1.88,
+     "t1": 2.5
+    },
+    {
+     "w": "¿Qué",
+     "t0": 2.78,
+     "t1": 3.14
+    },
+    {
+     "w": "hace",
+     "t0": 3.14,
+     "t1": 3.4
+    },
+    {
+     "w": "una",
+     "t0": 3.4,
+     "t1": 3.66
+    },
+    {
+     "w": "abeja",
+     "t0": 3.66,
+     "t1": 3.98
+    },
+    {
+     "w": "a",
+     "t0": 3.98,
+     "t1": 4.08
+    },
+    {
+     "w": "la",
+     "t0": 4.08,
+     "t1": 4.14
+    },
+    {
+     "w": "que",
+     "t0": 4.14,
+     "t1": 4.26
+    },
+    {
+     "w": "le",
+     "t0": 4.26,
+     "t1": 4.38
+    },
+    {
+     "w": "apagan",
+     "t0": 4.38,
+     "t1": 4.7
+    },
+    {
+     "w": "la",
+     "t0": 4.7,
+     "t1": 4.86
+    },
+    {
+     "w": "luz",
+     "t0": 4.86,
+     "t1": 5.06
+    },
+    {
+     "w": "a",
+     "t0": 5.06,
+     "t1": 5.2
+    },
+    {
+     "w": "mitad",
+     "t0": 5.2,
+     "t1": 5.32
+    },
+    {
+     "w": "del",
+     "t0": 5.32,
+     "t1": 5.62
+    },
+    {
+     "w": "turno?",
+     "t0": 5.62,
+     "t1": 6.02
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "ahora imagina ese apagon todos los mediodias que hace una abeja a la que le apagan la luz a mitad del turno"
+   },
+   "audio": "media/L010/voz/s67.wav",
+   "acentos": [
+    {
+     "f": 59,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 134,
+     "tipo": "golpe",
+     "w": "apagan"
+    },
+    {
+     "f": 172,
+     "tipo": "golpe",
+     "w": "turno"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1777,7 +9123,136 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "lo",
+     "t0": 0.18,
+     "t1": 0.34
+    },
+    {
+     "w": "sabemos.",
+     "t0": 0.34,
+     "t1": 0.72
+    },
+    {
+     "w": "¿Se",
+     "t0": 1.28,
+     "t1": 1.4
+    },
+    {
+     "w": "acostumbran?",
+     "t0": 1.4,
+     "t1": 2.0
+    },
+    {
+     "w": "Quizás.",
+     "t0": 2.94,
+     "t1": 3.42
+    },
+    {
+     "w": "Lo",
+     "t0": 4.18,
+     "t1": 4.46
+    },
+    {
+     "w": "que",
+     "t0": 4.46,
+     "t1": 4.58
+    },
+    {
+     "w": "sí",
+     "t0": 4.58,
+     "t1": 4.74
+    },
+    {
+     "w": "está",
+     "t0": 4.74,
+     "t1": 4.96
+    },
+    {
+     "w": "medido",
+     "t0": 4.96,
+     "t1": 5.42
+    },
+    {
+     "w": "es",
+     "t0": 5.42,
+     "t1": 5.54
+    },
+    {
+     "w": "lo",
+     "t0": 5.54,
+     "t1": 5.66
+    },
+    {
+     "w": "que",
+     "t0": 5.66,
+     "t1": 5.78
+    },
+    {
+     "w": "pasa",
+     "t0": 5.78,
+     "t1": 6.02
+    },
+    {
+     "w": "cuando",
+     "t0": 6.02,
+     "t1": 6.22
+    },
+    {
+     "w": "la",
+     "t0": 6.22,
+     "t1": 6.46
+    },
+    {
+     "w": "luz",
+     "t0": 6.46,
+     "t1": 6.64
+    },
+    {
+     "w": "falta",
+     "t0": 6.64,
+     "t1": 7.12
+    },
+    {
+     "w": "mucho",
+     "t0": 7.12,
+     "t1": 7.44
+    },
+    {
+     "w": "tiempo.",
+     "t0": 7.44,
+     "t1": 7.78
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no lo sabemos se acostumbran quizas lo que si esta medido es lo que pasa cuando la luz falta mucho tiempo"
+   },
+   "audio": "media/L010/voz/s68.wav",
+   "acentos": [
+    {
+     "f": 45,
+     "tipo": "golpe",
+     "w": "acostumbran"
+    },
+    {
+     "f": 128,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 202,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1811,7 +9286,156 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "un",
+     "t0": 0.18,
+     "t1": 0.32
+    },
+    {
+     "w": "estudio,",
+     "t0": 0.32,
+     "t1": 0.7
+    },
+    {
+     "w": "plantas",
+     "t0": 1.22,
+     "t1": 1.54
+    },
+    {
+     "w": "comunes",
+     "t0": 1.54,
+     "t1": 1.98
+    },
+    {
+     "w": "de",
+     "t0": 1.98,
+     "t1": 2.1
+    },
+    {
+     "w": "laboratorio",
+     "t0": 2.1,
+     "t1": 2.68
+    },
+    {
+     "w": "pasaron",
+     "t0": 2.68,
+     "t1": 3.12
+    },
+    {
+     "w": "tres",
+     "t0": 3.12,
+     "t1": 3.38
+    },
+    {
+     "w": "semanas",
+     "t0": 3.38,
+     "t1": 3.74
+    },
+    {
+     "w": "a",
+     "t0": 3.74,
+     "t1": 3.98
+    },
+    {
+     "w": "oscuras.",
+     "t0": 3.98,
+     "t1": 4.42
+    },
+    {
+     "w": "Al",
+     "t0": 5.14,
+     "t1": 5.32
+    },
+    {
+     "w": "volver",
+     "t0": 5.32,
+     "t1": 5.6
+    },
+    {
+     "w": "la",
+     "t0": 5.6,
+     "t1": 5.8
+    },
+    {
+     "w": "luz,",
+     "t0": 5.8,
+     "t1": 6.02
+    },
+    {
+     "w": "ninguna",
+     "t0": 6.46,
+     "t1": 6.84
+    },
+    {
+     "w": "se",
+     "t0": 6.84,
+     "t1": 7.12
+    },
+    {
+     "w": "recuperó.",
+     "t0": 7.12,
+     "t1": 7.68
+    },
+    {
+     "w": "Se",
+     "t0": 8.32,
+     "t1": 8.48
+    },
+    {
+     "w": "habían",
+     "t0": 8.48,
+     "t1": 8.72
+    },
+    {
+     "w": "quedado",
+     "t0": 8.72,
+     "t1": 9.16
+    },
+    {
+     "w": "sin",
+     "t0": 9.16,
+     "t1": 9.38
+    },
+    {
+     "w": "reservas.",
+     "t0": 9.38,
+     "t1": 10.0
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.958,
+    "tomas": 1,
+    "oido": "en un estudio plantas comunes del laboratorio pasaron tres semanas a oscuras al volver la luz ninguna se recupero se habian quedado sin reservas"
+   },
+   "audio": "media/L010/voz/s69.wav",
+   "acentos": [
+    {
+     "f": 66,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 97,
+     "tipo": "golpe",
+     "w": "tres"
+    },
+    {
+     "f": 177,
+     "tipo": "golpe",
+     "w": "luz"
+    },
+    {
+     "f": 253,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1840,7 +9464,136 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "otra,",
+     "t0": 0.22,
+     "t1": 0.5
+    },
+    {
+     "w": "una",
+     "t0": 0.92,
+     "t1": 1.1
+    },
+    {
+     "w": "planta",
+     "t0": 1.1,
+     "t1": 1.5
+    },
+    {
+     "w": "rara",
+     "t0": 1.5,
+     "t1": 1.78
+    },
+    {
+     "w": "que",
+     "t0": 1.78,
+     "t1": 1.92
+    },
+    {
+     "w": "se",
+     "t0": 1.92,
+     "t1": 2.06
+    },
+    {
+     "w": "llama",
+     "t0": 2.06,
+     "t1": 2.36
+    },
+    {
+     "w": "Haberlea,",
+     "t0": 2.36,
+     "t1": 3.56
+    },
+    {
+     "w": "aguantó",
+     "t0": 3.56,
+     "t1": 4.16
+    },
+    {
+     "w": "treinta",
+     "t0": 4.16,
+     "t1": 4.34
+    },
+    {
+     "w": "días",
+     "t0": 4.34,
+     "t1": 4.7
+    },
+    {
+     "w": "de",
+     "t0": 4.7,
+     "t1": 4.86
+    },
+    {
+     "w": "oscuridad",
+     "t0": 4.86,
+     "t1": 5.38
+    },
+    {
+     "w": "y",
+     "t0": 5.38,
+     "t1": 5.78
+    },
+    {
+     "w": "siguió",
+     "t0": 5.78,
+     "t1": 6.16
+    },
+    {
+     "w": "como",
+     "t0": 6.16,
+     "t1": 6.32
+    },
+    {
+     "w": "si",
+     "t0": 6.32,
+     "t1": 6.88
+    },
+    {
+     "w": "nada.",
+     "t0": 6.88,
+     "t1": 7.44
+    },
+    {
+     "w": "Mi",
+     "t0": 7.44,
+     "t1": 7.74
+    },
+    {
+     "w": "heroína.",
+     "t0": 7.74,
+     "t1": 8.18
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.878,
+    "tomas": 1,
+    "oido": "pero otra una planta rara que se llama averlea aguanto treinta dias de oscuridad y siguio como sinada mi heroina"
+   },
+   "audio": "media/L010/voz/s70.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 128,
+     "tipo": "golpe",
+     "w": "treinta"
+    },
+    {
+     "f": 193,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -1856,7 +9609,53 @@
    "pausa": 0.22,
    "dur": 2.3,
    "escenario_marca": true,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "siete:",
+     "t0": 0.44,
+     "t1": 0.74
+    },
+    {
+     "w": "la",
+     "t0": 0.74,
+     "t1": 1.02
+    },
+    {
+     "w": "noche",
+     "t0": 1.02,
+     "t1": 1.3
+    },
+    {
+     "w": "sin",
+     "t0": 1.3,
+     "t1": 1.46
+    },
+    {
+     "w": "Luna.",
+     "t0": 1.46,
+     "t1": 1.68
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo siete la noche sin luna"
+   },
+   "audio": "media/L010/voz/s73.wav",
+   "acentos": [
+    {
+     "f": 47,
+     "tipo": "golpe",
+     "w": "Luna"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -1877,7 +9676,112 @@
    ],
    "pausa": 0.22,
    "dur": 5.53,
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Falta",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "lo",
+     "t0": 0.38,
+     "t1": 0.48
+    },
+    {
+     "w": "más",
+     "t0": 0.48,
+     "t1": 0.66
+    },
+    {
+     "w": "triste.",
+     "t0": 0.66,
+     "t1": 1.02
+    },
+    {
+     "w": "Si",
+     "t0": 1.42,
+     "t1": 1.62
+    },
+    {
+     "w": "la",
+     "t0": 1.62,
+     "t1": 1.76
+    },
+    {
+     "w": "Luna",
+     "t0": 1.76,
+     "t1": 1.94
+    },
+    {
+     "w": "está",
+     "t0": 1.94,
+     "t1": 2.2
+    },
+    {
+     "w": "siempre",
+     "t0": 2.2,
+     "t1": 2.52
+    },
+    {
+     "w": "del",
+     "t0": 2.52,
+     "t1": 2.76
+    },
+    {
+     "w": "lado",
+     "t0": 2.76,
+     "t1": 3.02
+    },
+    {
+     "w": "del",
+     "t0": 3.02,
+     "t1": 3.22
+    },
+    {
+     "w": "Sol…",
+     "t0": 3.22,
+     "t1": 3.52
+    },
+    {
+     "w": "¿qué",
+     "t0": 4.12,
+     "t1": 4.26
+    },
+    {
+     "w": "ves",
+     "t0": 4.26,
+     "t1": 4.4
+    },
+    {
+     "w": "de",
+     "t0": 4.4,
+     "t1": 4.58
+    },
+    {
+     "w": "noche?",
+     "t0": 4.58,
+     "t1": 4.76
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "falta lo mas triste si la luna esta siempre del lado del sol que ves de noche"
+   },
+   "audio": "media/L010/voz/s74.wav",
+   "acentos": [
+    {
+     "f": 69,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 140,
+     "tipo": "golpe",
+     "w": "noche"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1911,7 +9815,117 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Nada.",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "Nunca",
+     "t0": 0.88,
+     "t1": 1.16
+    },
+    {
+     "w": "más",
+     "t0": 1.16,
+     "t1": 1.72
+    },
+    {
+     "w": "una",
+     "t0": 1.72,
+     "t1": 1.9
+    },
+    {
+     "w": "Luna",
+     "t0": 1.9,
+     "t1": 2.22
+    },
+    {
+     "w": "llena.",
+     "t0": 2.22,
+     "t1": 2.84
+    },
+    {
+     "w": "Siempre",
+     "t0": 2.98,
+     "t1": 3.36
+    },
+    {
+     "w": "Luna",
+     "t0": 3.36,
+     "t1": 3.8
+    },
+    {
+     "w": "nueva,",
+     "t0": 3.8,
+     "t1": 4.1
+    },
+    {
+     "w": "la",
+     "t0": 4.4,
+     "t1": 4.58
+    },
+    {
+     "w": "que",
+     "t0": 4.58,
+     "t1": 4.72
+    },
+    {
+     "w": "no",
+     "t0": 4.72,
+     "t1": 4.86
+    },
+    {
+     "w": "se",
+     "t0": 4.86,
+     "t1": 5.0
+    },
+    {
+     "w": "ve.",
+     "t0": 5.0,
+     "t1": 5.16
+    },
+    {
+     "w": "Los",
+     "t0": 5.56,
+     "t1": 5.74
+    },
+    {
+     "w": "lobos,",
+     "t0": 5.74,
+     "t1": 6.14
+    },
+    {
+     "w": "sin",
+     "t0": 6.14,
+     "t1": 6.28
+    },
+    {
+     "w": "público.",
+     "t0": 6.28,
+     "t1": 6.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "nada nunca mas una luna llena siempre luna nueva la que no se ve los lobos sin publico"
+   },
+   "audio": "media/L010/voz/s75.wav",
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "golpe",
+     "w": "llena"
+    },
+    {
+     "f": 140,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1945,7 +9959,175 @@
      "pose": "explica"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Hay",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "cientos",
+     "t0": 0.22,
+     "t1": 0.6
+    },
+    {
+     "w": "de",
+     "t0": 0.6,
+     "t1": 0.82
+    },
+    {
+     "w": "especies",
+     "t0": 0.82,
+     "t1": 1.22
+    },
+    {
+     "w": "de",
+     "t0": 1.22,
+     "t1": 1.38
+    },
+    {
+     "w": "corales",
+     "t0": 1.38,
+     "t1": 1.74
+    },
+    {
+     "w": "que",
+     "t0": 1.74,
+     "t1": 1.94
+    },
+    {
+     "w": "sueltan",
+     "t0": 1.94,
+     "t1": 2.36
+    },
+    {
+     "w": "sus",
+     "t0": 2.36,
+     "t1": 2.52
+    },
+    {
+     "w": "huevos",
+     "t0": 2.52,
+     "t1": 2.94
+    },
+    {
+     "w": "pocas",
+     "t0": 2.94,
+     "t1": 3.38
+    },
+    {
+     "w": "noches",
+     "t0": 3.38,
+     "t1": 3.82
+    },
+    {
+     "w": "después",
+     "t0": 3.82,
+     "t1": 4.14
+    },
+    {
+     "w": "de",
+     "t0": 4.14,
+     "t1": 4.4
+    },
+    {
+     "w": "la",
+     "t0": 4.4,
+     "t1": 4.52
+    },
+    {
+     "w": "Luna",
+     "t0": 4.52,
+     "t1": 4.78
+    },
+    {
+     "w": "llena,",
+     "t0": 4.78,
+     "t1": 5.18
+    },
+    {
+     "w": "todas",
+     "t0": 5.54,
+     "t1": 5.8
+    },
+    {
+     "w": "a",
+     "t0": 5.8,
+     "t1": 6.04
+    },
+    {
+     "w": "la",
+     "t0": 6.04,
+     "t1": 6.12
+    },
+    {
+     "w": "vez.",
+     "t0": 6.12,
+     "t1": 6.38
+    },
+    {
+     "w": "¿Sin",
+     "t0": 7.02,
+     "t1": 7.26
+    },
+    {
+     "w": "esa",
+     "t0": 7.26,
+     "t1": 7.5
+    },
+    {
+     "w": "señal?",
+     "t0": 7.5,
+     "t1": 8.08
+    },
+    {
+     "w": "Podrían",
+     "t0": 8.64,
+     "t1": 9.3
+    },
+    {
+     "w": "perder",
+     "t0": 9.3,
+     "t1": 9.6
+    },
+    {
+     "w": "la",
+     "t0": 9.6,
+     "t1": 9.88
+    },
+    {
+     "w": "cita.",
+     "t0": 9.88,
+     "t1": 10.24
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hay cientos de especies de corales que sueltan sus huevos pocas noches despues de la luna llena todas a la vez sin esa senal podrian perder la cita"
+   },
+   "audio": "media/L010/voz/s76.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 146,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 221,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 299,
+     "tipo": "golpe",
+     "w": "cita"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1978,7 +10160,200 @@
      "pose": "señala"
     }
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "el",
+     "t0": 0.16,
+     "t1": 0.28
+    },
+    {
+     "w": "mar?",
+     "t0": 0.28,
+     "t1": 0.46
+    },
+    {
+     "w": "Cuando",
+     "t0": 1.4,
+     "t1": 1.72
+    },
+    {
+     "w": "el",
+     "t0": 1.72,
+     "t1": 1.92
+    },
+    {
+     "w": "Sol",
+     "t0": 1.92,
+     "t1": 2.12
+    },
+    {
+     "w": "y",
+     "t0": 2.12,
+     "t1": 2.26
+    },
+    {
+     "w": "la",
+     "t0": 2.26,
+     "t1": 2.38
+    },
+    {
+     "w": "Luna",
+     "t0": 2.38,
+     "t1": 2.66
+    },
+    {
+     "w": "tiran",
+     "t0": 2.66,
+     "t1": 3.02
+    },
+    {
+     "w": "para",
+     "t0": 3.02,
+     "t1": 3.2
+    },
+    {
+     "w": "el",
+     "t0": 3.2,
+     "t1": 3.34
+    },
+    {
+     "w": "mismo",
+     "t0": 3.34,
+     "t1": 3.58
+    },
+    {
+     "w": "lado,",
+     "t0": 3.58,
+     "t1": 3.9
+    },
+    {
+     "w": "las",
+     "t0": 4.28,
+     "t1": 4.4
+    },
+    {
+     "w": "mareas",
+     "t0": 4.4,
+     "t1": 4.84
+    },
+    {
+     "w": "son",
+     "t0": 4.84,
+     "t1": 4.98
+    },
+    {
+     "w": "más",
+     "t0": 4.98,
+     "t1": 5.2
+    },
+    {
+     "w": "grandes.",
+     "t0": 5.2,
+     "t1": 5.58
+    },
+    {
+     "w": "Hoy",
+     "t0": 6.06,
+     "t1": 6.24
+    },
+    {
+     "w": "pasa",
+     "t0": 6.24,
+     "t1": 6.56
+    },
+    {
+     "w": "dos",
+     "t0": 6.56,
+     "t1": 6.76
+    },
+    {
+     "w": "veces",
+     "t0": 6.76,
+     "t1": 7.04
+    },
+    {
+     "w": "por",
+     "t0": 7.04,
+     "t1": 7.28
+    },
+    {
+     "w": "mes.",
+     "t0": 7.28,
+     "t1": 7.54
+    },
+    {
+     "w": "Con",
+     "t0": 8.06,
+     "t1": 8.22
+    },
+    {
+     "w": "la",
+     "t0": 8.22,
+     "t1": 8.36
+    },
+    {
+     "w": "Luna",
+     "t0": 8.36,
+     "t1": 8.6
+    },
+    {
+     "w": "clavada,",
+     "t0": 8.6,
+     "t1": 9.06
+    },
+    {
+     "w": "sería",
+     "t0": 9.32,
+     "t1": 9.7
+    },
+    {
+     "w": "todos",
+     "t0": 9.7,
+     "t1": 10.0
+    },
+    {
+     "w": "los",
+     "t0": 10.0,
+     "t1": 10.34
+    },
+    {
+     "w": "días.",
+     "t0": 10.34,
+     "t1": 10.6
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y el mar cuando el sol y la luna tiran para el mismo lado las mareas son mas grandes hoy pasa dos veces por mes con la luna clavada seria todos los dias"
+   },
+   "audio": "media/L010/voz/s77.wav",
+   "acentos": [
+    {
+     "f": 71,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 159,
+     "tipo": "golpe",
+     "w": "grandes"
+    },
+    {
+     "f": 221,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 294,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -1996,7 +10371,88 @@
    "lineas": [
     "¡Mi *casa*!"
    ],
-   "tema": "noche"
+   "tema": "noche",
+   "palabras": [
+    {
+     "w": "Los",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "surfistas,",
+     "t0": 0.18,
+     "t1": 0.76
+    },
+    {
+     "w": "felices.",
+     "t0": 0.76,
+     "t1": 1.4
+    },
+    {
+     "w": "El",
+     "t0": 1.92,
+     "t1": 2.26
+    },
+    {
+     "w": "que",
+     "t0": 2.26,
+     "t1": 2.38
+    },
+    {
+     "w": "tiene",
+     "t0": 2.38,
+     "t1": 2.6
+    },
+    {
+     "w": "la",
+     "t0": 2.6,
+     "t1": 2.78
+    },
+    {
+     "w": "casa",
+     "t0": 2.78,
+     "t1": 3.0
+    },
+    {
+     "w": "en",
+     "t0": 3.0,
+     "t1": 3.16
+    },
+    {
+     "w": "la",
+     "t0": 3.16,
+     "t1": 3.28
+    },
+    {
+     "w": "orilla,",
+     "t0": 3.28,
+     "t1": 3.62
+    },
+    {
+     "w": "no",
+     "t0": 3.62,
+     "t1": 3.84
+    },
+    {
+     "w": "tanto.",
+     "t0": 3.84,
+     "t1": 4.14
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "los surfistas felices el que tiene la casa en la orilla no tanto"
+   },
+   "audio": "media/L010/voz/s78.wav",
+   "acentos": [
+    {
+     "f": 86,
+     "tipo": "golpe",
+     "w": "casa"
+    }
+   ]
   },
   {
    "tipo": "titulo",
@@ -2012,7 +10468,58 @@
    "pausa": 0.22,
    "dur": 3.45,
    "escenario_marca": true,
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Capítulo",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "ocho:",
+     "t0": 0.44,
+     "t1": 0.74
+    },
+    {
+     "w": "los",
+     "t0": 1.14,
+     "t1": 1.42
+    },
+    {
+     "w": "que",
+     "t0": 1.42,
+     "t1": 1.6
+    },
+    {
+     "w": "frenaron",
+     "t0": 1.6,
+     "t1": 2.18
+    },
+    {
+     "w": "un",
+     "t0": 2.18,
+     "t1": 2.34
+    },
+    {
+     "w": "eclipse.",
+     "t0": 2.34,
+     "t1": 2.66
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "capitulo ocho los que frenaron un eclipse"
+   },
+   "audio": "media/L010/voz/s79.wav",
+   "acentos": [
+    {
+     "f": 51,
+     "tipo": "golpe",
+     "w": "frenaron"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -2041,7 +10548,147 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "¿Te",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "acuerdas",
+     "t0": 0.14,
+     "t1": 0.6
+    },
+    {
+     "w": "de",
+     "t0": 0.6,
+     "t1": 0.72
+    },
+    {
+     "w": "la",
+     "t0": 0.72,
+     "t1": 0.82
+    },
+    {
+     "w": "duda",
+     "t0": 0.82,
+     "t1": 1.02
+    },
+    {
+     "w": "del",
+     "t0": 1.02,
+     "t1": 1.24
+    },
+    {
+     "w": "principio?",
+     "t0": 1.24,
+     "t1": 1.72
+    },
+    {
+     "w": "Gente",
+     "t0": 2.36,
+     "t1": 2.62
+    },
+    {
+     "w": "que",
+     "t0": 2.62,
+     "t1": 2.88
+    },
+    {
+     "w": "logró",
+     "t0": 2.88,
+     "t1": 3.26
+    },
+    {
+     "w": "que",
+     "t0": 3.26,
+     "t1": 3.36
+    },
+    {
+     "w": "un",
+     "t0": 3.36,
+     "t1": 3.48
+    },
+    {
+     "w": "eclipse",
+     "t0": 3.48,
+     "t1": 3.84
+    },
+    {
+     "w": "no",
+     "t0": 3.84,
+     "t1": 4.14
+    },
+    {
+     "w": "se",
+     "t0": 4.14,
+     "t1": 4.3
+    },
+    {
+     "w": "fuera.",
+     "t0": 4.3,
+     "t1": 4.6
+    },
+    {
+     "w": "¡Es",
+     "t0": 4.9,
+     "t1": 5.08
+    },
+    {
+     "w": "verdad!",
+     "t0": 5.08,
+     "t1": 5.38
+    },
+    {
+     "w": "Y",
+     "t0": 5.92,
+     "t1": 6.02
+    },
+    {
+     "w": "no",
+     "t0": 6.02,
+     "t1": 6.16
+    },
+    {
+     "w": "tocaron",
+     "t0": 6.16,
+     "t1": 6.56
+    },
+    {
+     "w": "la",
+     "t0": 6.56,
+     "t1": 6.68
+    },
+    {
+     "w": "Luna.",
+     "t0": 6.68,
+     "t1": 6.94
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te acuerdas de la duda del principio gente que logro que un eclipse no se fuera es verdad y no tocaron la luna"
+   },
+   "audio": "media/L010/voz/s80.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 118,
+     "tipo": "golpe",
+     "w": "no"
+    },
+    {
+     "f": 184,
+     "tipo": "golpe",
+     "w": "no"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -2073,6 +10720,160 @@
     {
      "en": 4.92,
      "pose": "explica"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Mil",
+     "t0": 0.78,
+     "t1": 0.884
+    },
+    {
+     "w": "novecientos",
+     "t0": 0.884,
+     "t1": 0.988
+    },
+    {
+     "w": "setenta",
+     "t0": 0.988,
+     "t1": 1.092
+    },
+    {
+     "w": "y",
+     "t0": 1.092,
+     "t1": 1.196
+    },
+    {
+     "w": "tres.",
+     "t0": 1.196,
+     "t1": 1.3
+    },
+    {
+     "w": "Un",
+     "t0": 2.0,
+     "t1": 2.24
+    },
+    {
+     "w": "grupo",
+     "t0": 2.24,
+     "t1": 2.4
+    },
+    {
+     "w": "de",
+     "t0": 2.4,
+     "t1": 2.6
+    },
+    {
+     "w": "científicos",
+     "t0": 2.6,
+     "t1": 3.44
+    },
+    {
+     "w": "se",
+     "t0": 3.44,
+     "t1": 3.84
+    },
+    {
+     "w": "sube",
+     "t0": 3.84,
+     "t1": 4.18
+    },
+    {
+     "w": "a",
+     "t0": 4.18,
+     "t1": 4.3
+    },
+    {
+     "w": "un",
+     "t0": 4.3,
+     "t1": 4.4
+    },
+    {
+     "w": "Concorde,",
+     "t0": 4.4,
+     "t1": 5.2
+    },
+    {
+     "w": "el",
+     "t0": 5.2,
+     "t1": 5.38
+    },
+    {
+     "w": "avión",
+     "t0": 5.38,
+     "t1": 5.64
+    },
+    {
+     "w": "de",
+     "t0": 5.64,
+     "t1": 5.74
+    },
+    {
+     "w": "pasajeros",
+     "t0": 5.74,
+     "t1": 6.24
+    },
+    {
+     "w": "más",
+     "t0": 6.24,
+     "t1": 6.48
+    },
+    {
+     "w": "rápido,",
+     "t0": 6.48,
+     "t1": 6.86
+    },
+    {
+     "w": "y",
+     "t0": 6.86,
+     "t1": 7.46
+    },
+    {
+     "w": "sale",
+     "t0": 7.46,
+     "t1": 7.7
+    },
+    {
+     "w": "a",
+     "t0": 7.7,
+     "t1": 7.86
+    },
+    {
+     "w": "perseguir",
+     "t0": 7.86,
+     "t1": 8.38
+    },
+    {
+     "w": "la",
+     "t0": 8.38,
+     "t1": 8.5
+    },
+    {
+     "w": "sombra.",
+     "t0": 8.5,
+     "t1": 8.84
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.962,
+    "tomas": 1,
+    "oido": "mil novecientos setenta y tres un grupo de cientificos se sube a un concord el avion de pasajeros mas rapido y sale a perseguir la sombra"
+   },
+   "audio": "media/L010/voz/s81.wav",
+   "acentos": [
+    {
+     "f": 70,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 135,
+     "tipo": "golpe",
+     "w": "Concorde"
+    },
+    {
+     "f": 209,
+     "tipo": "encuadre"
     }
    ]
   },
@@ -2111,7 +10912,141 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "tierra,",
+     "t0": 0.16,
+     "t1": 0.54
+    },
+    {
+     "w": "ese",
+     "t0": 0.54,
+     "t1": 1.26
+    },
+    {
+     "w": "eclipse",
+     "t0": 1.26,
+     "t1": 1.64
+    },
+    {
+     "w": "duraba",
+     "t0": 1.64,
+     "t1": 2.14
+    },
+    {
+     "w": "unos",
+     "t0": 2.14,
+     "t1": 2.34
+    },
+    {
+     "w": "siete",
+     "t0": 2.34,
+     "t1": 2.72
+    },
+    {
+     "w": "minutos.",
+     "t0": 2.72,
+     "t1": 3.2
+    },
+    {
+     "w": "¿Arriba",
+     "t0": 3.9,
+     "t1": 4.28
+    },
+    {
+     "w": "del",
+     "t0": 4.28,
+     "t1": 4.38
+    },
+    {
+     "w": "avión?",
+     "t0": 4.38,
+     "t1": 4.68
+    },
+    {
+     "w": "Setenta",
+     "t0": 5.28,
+     "t1": 5.473
+    },
+    {
+     "w": "y",
+     "t0": 5.473,
+     "t1": 5.667
+    },
+    {
+     "w": "cuatro.",
+     "t0": 5.667,
+     "t1": 5.86
+    },
+    {
+     "w": "¡Más",
+     "t0": 6.74,
+     "t1": 7.0
+    },
+    {
+     "w": "de",
+     "t0": 7.0,
+     "t1": 7.24
+    },
+    {
+     "w": "una",
+     "t0": 7.24,
+     "t1": 7.42
+    },
+    {
+     "w": "hora",
+     "t0": 7.42,
+     "t1": 7.64
+    },
+    {
+     "w": "de",
+     "t0": 7.64,
+     "t1": 7.78
+    },
+    {
+     "w": "noche",
+     "t0": 7.78,
+     "t1": 8.04
+    },
+    {
+     "w": "al",
+     "t0": 8.04,
+     "t1": 8.2
+    },
+    {
+     "w": "mediodía!",
+     "t0": 8.2,
+     "t1": 8.72
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en tierra ese eclipse duraba unos siete minutos arriba del avion setenta y cuatro mas de una hora de noche al mediodia"
+   },
+   "audio": "media/L010/voz/s82.wav",
+   "acentos": [
+    {
+     "f": 73,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 161,
+     "tipo": "golpe",
+     "w": "Setenta"
+    },
+    {
+     "f": 232,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -2134,7 +11069,92 @@
     "tam": 1
    },
    "iconos": [],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "podían",
+     "t0": 0.14,
+     "t1": 0.48
+    },
+    {
+     "w": "frenar",
+     "t0": 0.48,
+     "t1": 0.94
+    },
+    {
+     "w": "la",
+     "t0": 0.94,
+     "t1": 1.08
+    },
+    {
+     "w": "Luna.",
+     "t0": 1.08,
+     "t1": 1.42
+    },
+    {
+     "w": "Así",
+     "t0": 1.78,
+     "t1": 2.14
+    },
+    {
+     "w": "que",
+     "t0": 2.14,
+     "t1": 2.36
+    },
+    {
+     "w": "hicieron",
+     "t0": 2.36,
+     "t1": 2.74
+    },
+    {
+     "w": "lo",
+     "t0": 2.74,
+     "t1": 2.88
+    },
+    {
+     "w": "contrario:",
+     "t0": 2.88,
+     "t1": 3.24
+    },
+    {
+     "w": "¡corrieron",
+     "t0": 3.76,
+     "t1": 4.22
+    },
+    {
+     "w": "con",
+     "t0": 4.22,
+     "t1": 4.38
+    },
+    {
+     "w": "ella!",
+     "t0": 4.38,
+     "t1": 4.56
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "no podian frenar la luna asi que hicieron lo contrario corrieron con ella"
+   },
+   "audio": "media/L010/voz/s83.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 130,
+     "tipo": "golpe",
+     "w": "con"
+    }
+   ]
   },
   {
    "tipo": "pregunta",
@@ -2165,7 +11185,146 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.12
+    },
+    {
+     "w": "eso",
+     "t0": 0.12,
+     "t1": 0.3
+    },
+    {
+     "w": "te",
+     "t0": 0.3,
+     "t1": 0.46
+    },
+    {
+     "w": "deja",
+     "t0": 0.46,
+     "t1": 0.7
+    },
+    {
+     "w": "la",
+     "t0": 0.7,
+     "t1": 0.82
+    },
+    {
+     "w": "verdadera",
+     "t0": 0.82,
+     "t1": 1.38
+    },
+    {
+     "w": "rareza",
+     "t0": 1.38,
+     "t1": 1.98
+    },
+    {
+     "w": "de",
+     "t0": 1.98,
+     "t1": 2.16
+    },
+    {
+     "w": "esta",
+     "t0": 2.16,
+     "t1": 2.32
+    },
+    {
+     "w": "historia.",
+     "t0": 2.32,
+     "t1": 2.7
+    },
+    {
+     "w": "No",
+     "t0": 3.22,
+     "t1": 3.52
+    },
+    {
+     "w": "es",
+     "t0": 3.52,
+     "t1": 3.64
+    },
+    {
+     "w": "que",
+     "t0": 3.64,
+     "t1": 3.76
+    },
+    {
+     "w": "la",
+     "t0": 3.76,
+     "t1": 3.88
+    },
+    {
+     "w": "Luna",
+     "t0": 3.88,
+     "t1": 4.14
+    },
+    {
+     "w": "se",
+     "t0": 4.14,
+     "t1": 4.3
+    },
+    {
+     "w": "mueva.",
+     "t0": 4.3,
+     "t1": 4.68
+    },
+    {
+     "w": "Es",
+     "t0": 4.96,
+     "t1": 5.14
+    },
+    {
+     "w": "que",
+     "t0": 5.14,
+     "t1": 5.3
+    },
+    {
+     "w": "hoy",
+     "t0": 5.3,
+     "t1": 5.44
+    },
+    {
+     "w": "encaje",
+     "t0": 5.44,
+     "t1": 5.94
+    },
+    {
+     "w": "tan",
+     "t0": 5.94,
+     "t1": 6.1
+    },
+    {
+     "w": "justo.",
+     "t0": 6.1,
+     "t1": 6.42
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y eso te deja la verdadera rareza de esta historia no es que la luna se mueva es que hoy encaje tan justo"
+   },
+   "audio": "media/L010/voz/s84.wav",
+   "acentos": [
+    {
+     "f": 44,
+     "tipo": "golpe",
+     "w": "rareza"
+    },
+    {
+     "f": 116,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 186,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -2194,7 +11353,132 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "¿Sabías",
+     "t0": 0,
+     "t1": 0.4
+    },
+    {
+     "w": "que",
+     "t0": 0.4,
+     "t1": 0.58
+    },
+    {
+     "w": "la",
+     "t0": 0.58,
+     "t1": 0.7
+    },
+    {
+     "w": "Luna",
+     "t0": 0.7,
+     "t1": 0.98
+    },
+    {
+     "w": "se",
+     "t0": 0.98,
+     "t1": 1.14
+    },
+    {
+     "w": "aleja?",
+     "t0": 1.14,
+     "t1": 1.54
+    },
+    {
+     "w": "Unos",
+     "t0": 1.98,
+     "t1": 2.32
+    },
+    {
+     "w": "tres",
+     "t0": 2.32,
+     "t1": 2.5
+    },
+    {
+     "w": "coma",
+     "t0": 2.5,
+     "t1": 2.5
+    },
+    {
+     "w": "ocho",
+     "t0": 2.5,
+     "t1": 3.04
+    },
+    {
+     "w": "centímetros",
+     "t0": 3.04,
+     "t1": 3.64
+    },
+    {
+     "w": "por",
+     "t0": 3.64,
+     "t1": 3.9
+    },
+    {
+     "w": "año,",
+     "t0": 3.9,
+     "t1": 4.16
+    },
+    {
+     "w": "más",
+     "t0": 4.54,
+     "t1": 4.72
+    },
+    {
+     "w": "o",
+     "t0": 4.72,
+     "t1": 4.88
+    },
+    {
+     "w": "menos",
+     "t0": 4.88,
+     "t1": 5.12
+    },
+    {
+     "w": "lo",
+     "t0": 5.12,
+     "t1": 5.34
+    },
+    {
+     "w": "que",
+     "t0": 5.34,
+     "t1": 5.48
+    },
+    {
+     "w": "crecen",
+     "t0": 5.48,
+     "t1": 5.82
+    },
+    {
+     "w": "tus",
+     "t0": 5.82,
+     "t1": 5.98
+    },
+    {
+     "w": "uñas.",
+     "t0": 5.98,
+     "t1": 6.34
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 0.976,
+    "tomas": 1,
+    "oido": "sabias que la luna se aleja unos tres ocho centimetros por ano mas o menos lo que crecen tus unas"
+   },
+   "audio": "media/L010/voz/s85.wav",
+   "acentos": [
+    {
+     "f": 78,
+     "tipo": "golpe",
+     "w": "ocho"
+    },
+    {
+     "f": 149,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "numero",
@@ -2224,7 +11508,165 @@
      "pose": "señala"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "En",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "unos",
+     "t0": 0.16,
+     "t1": 0.36
+    },
+    {
+     "w": "seiscientos",
+     "t0": 0.36,
+     "t1": 0.64
+    },
+    {
+     "w": "cincuenta",
+     "t0": 0.64,
+     "t1": 0.92
+    },
+    {
+     "w": "millones",
+     "t0": 0.92,
+     "t1": 1.7
+    },
+    {
+     "w": "de",
+     "t0": 1.7,
+     "t1": 2.02
+    },
+    {
+     "w": "años",
+     "t0": 2.02,
+     "t1": 2.3
+    },
+    {
+     "w": "va",
+     "t0": 2.3,
+     "t1": 2.54
+    },
+    {
+     "w": "a",
+     "t0": 2.54,
+     "t1": 2.62
+    },
+    {
+     "w": "estar",
+     "t0": 2.62,
+     "t1": 2.86
+    },
+    {
+     "w": "tan",
+     "t0": 2.86,
+     "t1": 3.3
+    },
+    {
+     "w": "lejos",
+     "t0": 3.3,
+     "t1": 3.82
+    },
+    {
+     "w": "que",
+     "t0": 3.82,
+     "t1": 4.58
+    },
+    {
+     "w": "ya",
+     "t0": 4.58,
+     "t1": 4.76
+    },
+    {
+     "w": "no",
+     "t0": 4.76,
+     "t1": 4.9
+    },
+    {
+     "w": "podrá",
+     "t0": 4.9,
+     "t1": 5.3
+    },
+    {
+     "w": "tapar",
+     "t0": 5.3,
+     "t1": 5.66
+    },
+    {
+     "w": "el",
+     "t0": 5.66,
+     "t1": 5.78
+    },
+    {
+     "w": "Sol",
+     "t0": 5.78,
+     "t1": 6.0
+    },
+    {
+     "w": "entero.",
+     "t0": 6.0,
+     "t1": 6.44
+    },
+    {
+     "w": "El",
+     "t0": 7.36,
+     "t1": 7.6
+    },
+    {
+     "w": "último",
+     "t0": 7.6,
+     "t1": 7.96
+    },
+    {
+     "w": "eclipse",
+     "t0": 7.96,
+     "t1": 8.42
+    },
+    {
+     "w": "total",
+     "t0": 8.42,
+     "t1": 8.92
+    },
+    {
+     "w": "de",
+     "t0": 8.92,
+     "t1": 9.12
+    },
+    {
+     "w": "la",
+     "t0": 9.12,
+     "t1": 9.22
+    },
+    {
+     "w": "historia.",
+     "t0": 9.22,
+     "t1": 9.52
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "en unos seiscientos cincuenta millones de anos va a estar tan lejos que ya no podra tapar el sol entero el ultimo eclipse total de la historia"
+   },
+   "audio": "media/L010/voz/s86.wav",
+   "acentos": [
+    {
+     "f": 72,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 146,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 224,
+     "tipo": "encuadre"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -2252,7 +11694,186 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "O",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "sea:",
+     "t0": 0.16,
+     "t1": 0.36
+    },
+    {
+     "w": "nadie",
+     "t0": 0.42,
+     "t1": 0.64
+    },
+    {
+     "w": "tiene",
+     "t0": 0.64,
+     "t1": 0.96
+    },
+    {
+     "w": "que",
+     "t0": 0.96,
+     "t1": 1.14
+    },
+    {
+     "w": "clavar",
+     "t0": 1.14,
+     "t1": 1.54
+    },
+    {
+     "w": "la",
+     "t0": 1.54,
+     "t1": 1.68
+    },
+    {
+     "w": "Luna",
+     "t0": 1.68,
+     "t1": 1.96
+    },
+    {
+     "w": "en",
+     "t0": 1.96,
+     "t1": 2.06
+    },
+    {
+     "w": "el",
+     "t0": 2.06,
+     "t1": 2.2
+    },
+    {
+     "w": "cielo.",
+     "t0": 2.2,
+     "t1": 2.46
+    },
+    {
+     "w": "Nos",
+     "t0": 2.76,
+     "t1": 2.92
+    },
+    {
+     "w": "tocó",
+     "t0": 2.92,
+     "t1": 3.2
+    },
+    {
+     "w": "vivir",
+     "t0": 3.2,
+     "t1": 3.36
+    },
+    {
+     "w": "justo",
+     "t0": 3.36,
+     "t1": 3.76
+    },
+    {
+     "w": "en",
+     "t0": 3.76,
+     "t1": 4.04
+    },
+    {
+     "w": "la",
+     "t0": 4.04,
+     "t1": 4.16
+    },
+    {
+     "w": "época",
+     "t0": 4.16,
+     "t1": 4.44
+    },
+    {
+     "w": "en",
+     "t0": 4.44,
+     "t1": 4.68
+    },
+    {
+     "w": "que",
+     "t0": 4.68,
+     "t1": 4.8
+    },
+    {
+     "w": "tapa",
+     "t0": 4.8,
+     "t1": 5.06
+    },
+    {
+     "w": "y",
+     "t0": 5.06,
+     "t1": 5.24
+    },
+    {
+     "w": "se",
+     "t0": 5.24,
+     "t1": 5.36
+    },
+    {
+     "w": "va.",
+     "t0": 5.36,
+     "t1": 5.5
+    },
+    {
+     "w": "Las",
+     "t0": 5.96,
+     "t1": 6.26
+    },
+    {
+     "w": "dos",
+     "t0": 6.26,
+     "t1": 6.42
+    },
+    {
+     "w": "cosas",
+     "t0": 6.42,
+     "t1": 6.74
+    },
+    {
+     "w": "son",
+     "t0": 6.74,
+     "t1": 7.0
+    },
+    {
+     "w": "una",
+     "t0": 7.0,
+     "t1": 7.18
+    },
+    {
+     "w": "suerte.",
+     "t0": 7.18,
+     "t1": 7.56
+    }
+   ],
+   "verificacion_voz": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "o sea nadie tiene que clavar la luna en el cielo nos toco vivir justo en la epoca en que tapa y se va las dos cosas son una suerte"
+   },
+   "audio": "media/L010/voz/s88.wav",
+   "acentos": [
+    {
+     "f": 69,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 143,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 160,
+     "tipo": "golpe",
+     "w": "se"
+    },
+    {
+     "f": 218,
+     "tipo": "golpe",
+     "w": "suerte"
+    }
+   ]
   },
   {
    "tipo": "texto",
@@ -2285,7 +11906,131 @@
      "pose": "explica"
     }
    ],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Así",
+     "t0": 0,
+     "t1": 0.24
+    },
+    {
+     "w": "que",
+     "t0": 0.24,
+     "t1": 0.46
+    },
+    {
+     "w": "el",
+     "t0": 0.46,
+     "t1": 0.58
+    },
+    {
+     "w": "seis",
+     "t0": 0.58,
+     "t1": 0.8
+    },
+    {
+     "w": "de",
+     "t0": 0.8,
+     "t1": 0.98
+    },
+    {
+     "w": "febrero,",
+     "t0": 0.98,
+     "t1": 1.54
+    },
+    {
+     "w": "anteojos",
+     "t0": 1.54,
+     "t1": 2.34
+    },
+    {
+     "w": "puestos,",
+     "t0": 2.34,
+     "t1": 3.04
+    },
+    {
+     "w": "mira",
+     "t0": 3.04,
+     "t1": 3.52
+    },
+    {
+     "w": "el",
+     "t0": 3.52,
+     "t1": 3.72
+    },
+    {
+     "w": "anillo.",
+     "t0": 3.72,
+     "t1": 4.06
+    },
+    {
+     "w": "Y",
+     "t0": 4.92,
+     "t1": 4.96
+    },
+    {
+     "w": "cuando",
+     "t0": 4.96,
+     "t1": 5.14
+    },
+    {
+     "w": "la",
+     "t0": 5.14,
+     "t1": 5.36
+    },
+    {
+     "w": "Luna",
+     "t0": 5.36,
+     "t1": 5.58
+    },
+    {
+     "w": "se",
+     "t0": 5.58,
+     "t1": 5.74
+    },
+    {
+     "w": "mueva…",
+     "t0": 5.74,
+     "t1": 6.1
+    },
+    {
+     "w": "dale",
+     "t0": 6.7,
+     "t1": 7.0
+    },
+    {
+     "w": "las",
+     "t0": 7.0,
+     "t1": 7.26
+    },
+    {
+     "w": "gracias.",
+     "t0": 7.26,
+     "t1": 7.54
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 0.927,
+    "tomas": 1,
+    "oido": "asi que el seis de febrero ante ojos puestos mira el anillo y cuando la luna se mueva dale las gracias"
+   },
+   "audio": "media/L010/voz/s89.wav",
+   "acentos": [
+    {
+     "f": 73,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 151,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 175,
+     "tipo": "golpe",
+     "w": "mueva…"
+    }
+   ]
   },
   {
    "tipo": "cierre",
@@ -2302,10 +12047,139 @@
    },
    "iconos": [],
    "stickers": [],
-   "tema": "ocaso"
+   "tema": "ocaso",
+   "palabras": [
+    {
+     "w": "Si",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "la",
+     "t0": 0.18,
+     "t1": 0.32
+    },
+    {
+     "w": "Luna",
+     "t0": 0.32,
+     "t1": 0.52
+    },
+    {
+     "w": "tapara",
+     "t0": 0.52,
+     "t1": 0.94
+    },
+    {
+     "w": "el",
+     "t0": 0.94,
+     "t1": 1.04
+    },
+    {
+     "w": "Sol",
+     "t0": 1.04,
+     "t1": 1.26
+    },
+    {
+     "w": "una",
+     "t0": 1.26,
+     "t1": 1.46
+    },
+    {
+     "w": "hora",
+     "t0": 1.46,
+     "t1": 1.68
+    },
+    {
+     "w": "más,",
+     "t0": 1.68,
+     "t1": 1.84
+    },
+    {
+     "w": "solo",
+     "t0": 1.84,
+     "t1": 2.14
+    },
+    {
+     "w": "para",
+     "t0": 2.14,
+     "t1": 2.36
+    },
+    {
+     "w": "ti,",
+     "t0": 2.36,
+     "t1": 2.56
+    },
+    {
+     "w": "¿dónde",
+     "t0": 3.16,
+     "t1": 3.4
+    },
+    {
+     "w": "te",
+     "t0": 3.4,
+     "t1": 3.54
+    },
+    {
+     "w": "gustaría",
+     "t0": 3.54,
+     "t1": 3.92
+    },
+    {
+     "w": "estar?",
+     "t0": 3.92,
+     "t1": 4.22
+    },
+    {
+     "w": "Te",
+     "t0": 5.18,
+     "t1": 5.28
+    },
+    {
+     "w": "leo",
+     "t0": 5.28,
+     "t1": 5.58
+    },
+    {
+     "w": "en",
+     "t0": 5.58,
+     "t1": 5.68
+    },
+    {
+     "w": "los",
+     "t0": 5.68,
+     "t1": 5.8
+    },
+    {
+     "w": "comentarios.",
+     "t0": 5.8,
+     "t1": 6.32
+    }
+   ],
+   "verificacion_voz": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "si la luna tapara el sol una hora mas solo para ti donde te gustaria estar te leo en los comentarios"
+   },
+   "audio": "media/L010/voz/s90.wav",
+   "acentos": [
+    {
+     "f": 74,
+     "tipo": "encuadre"
+    },
+    {
+     "f": 98,
+     "tipo": "golpe",
+     "w": "dónde"
+    },
+    {
+     "f": 170,
+     "tipo": "encuadre"
+    }
+   ]
   }
  ],
- "duracion_total": 591.48,
+ "duracion_total": 591.56,
  "musica": "musica/pad_ambar.wav",
  "motor": "motor2d"
 }

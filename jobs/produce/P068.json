@@ -4,12 +4,38 @@
   "S071",
   "S072"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2027-01-01T08:20:00-03:00",
  "creado_por": "director",
  "nota": "Shorts del 03/01. Motor 2D los dos: la orden de Felipe del 01/01 (C008) hace permanente ese estilo y manda sobre el reparto con Remotion de C001. Portadas con arte de ElevenLabs (gpt-image-2.5): FORGEGUI no tiene conector. 2.º intento: el 1.º falló por PyAV 19.2.0 (salió hoy e incompatible con faster-whisper); versión fijada en 18.1.1. (Reenviado: la instalación de dependencias había fallado.)",
- "inicio": "2027-01-01T08:08:10-03:00",
- "resultados": {},
- "error": "CalledProcessError: Command 'tts.py' returned non-zero exit status 1."
+ "inicio": "2027-01-01T08:20:06-03:00",
+ "resultados": {
+  "S071": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S071.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S071_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S071/S071.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S071/S071_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S071/S071_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S071/S071_mini_movil.jpg",
+   "duracion": 44.61,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 382
+  },
+  "S072": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S072.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S072_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S072/S072.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S072/S072_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S072/S072_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S072/S072_mini_movil.jpg",
+   "duracion": 43.24,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 330
+  }
+ },
+ "error": "CalledProcessError: Command 'tts.py' returned non-zero exit status 1.",
+ "fin": "2027-01-01T08:31:58-03:00"
 }

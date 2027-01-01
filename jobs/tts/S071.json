@@ -76,5 +76,875 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S071/voz/s01.wav",
+   "dur": 2.7,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la ventanilla del avion viene con un agujero de fabrica"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "ventanilla",
+     "t0": 0.16,
+     "t1": 0.6
+    },
+    {
+     "w": "del",
+     "t0": 0.6,
+     "t1": 0.72
+    },
+    {
+     "w": "avión",
+     "t0": 0.72,
+     "t1": 1.02
+    },
+    {
+     "w": "viene",
+     "t0": 1.02,
+     "t1": 1.26
+    },
+    {
+     "w": "con",
+     "t0": 1.26,
+     "t1": 1.48
+    },
+    {
+     "w": "un",
+     "t0": 1.48,
+     "t1": 1.6
+    },
+    {
+     "w": "agujero",
+     "t0": 1.6,
+     "t1": 1.98
+    },
+    {
+     "w": "de",
+     "t0": 1.98,
+     "t1": 2.1
+    },
+    {
+     "w": "fábrica.",
+     "t0": 2.1,
+     "t1": 2.46
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S071/voz/s02.wav",
+   "dur": 3.85,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.909,
+    "tomas": 1,
+    "oido": "un agujero a diez cero metros y lo hicieron a proposito"
+   },
+   "palabras": [
+    {
+     "w": "¿Un",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "agujero?",
+     "t0": 0.2,
+     "t1": 0.68
+    },
+    {
+     "w": "¿A",
+     "t0": 0.68,
+     "t1": 1.18
+    },
+    {
+     "w": "diez",
+     "t0": 1.18,
+     "t1": 1.32
+    },
+    {
+     "w": "mil",
+     "t0": 1.32,
+     "t1": 1.54
+    },
+    {
+     "w": "metros?",
+     "t0": 1.54,
+     "t1": 1.82
+    },
+    {
+     "w": "¡Y",
+     "t0": 1.82,
+     "t1": 2.36
+    },
+    {
+     "w": "lo",
+     "t0": 2.36,
+     "t1": 2.46
+    },
+    {
+     "w": "hicieron",
+     "t0": 2.46,
+     "t1": 2.82
+    },
+    {
+     "w": "a",
+     "t0": 2.82,
+     "t1": 2.92
+    },
+    {
+     "w": "propósito!",
+     "t0": 2.92,
+     "t1": 3.44
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S071/voz/s03.wav",
+   "dur": 2.92,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "mira la proxima vez esta abajo y mide unos milimetros"
+   },
+   "palabras": [
+    {
+     "w": "Mirá",
+     "t0": 0,
+     "t1": 0.26
+    },
+    {
+     "w": "la",
+     "t0": 0.26,
+     "t1": 0.32
+    },
+    {
+     "w": "próxima",
+     "t0": 0.32,
+     "t1": 0.58
+    },
+    {
+     "w": "vez:",
+     "t0": 0.58,
+     "t1": 0.92
+    },
+    {
+     "w": "está",
+     "t0": 1.06,
+     "t1": 1.2
+    },
+    {
+     "w": "abajo",
+     "t0": 1.2,
+     "t1": 1.52
+    },
+    {
+     "w": "y",
+     "t0": 1.52,
+     "t1": 1.74
+    },
+    {
+     "w": "mide",
+     "t0": 1.74,
+     "t1": 1.98
+    },
+    {
+     "w": "unos",
+     "t0": 1.98,
+     "t1": 2.14
+    },
+    {
+     "w": "milímetros.",
+     "t0": 2.14,
+     "t1": 2.68
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S071/voz/s04.wav",
+   "dur": 3.22,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "resulta que no es un vidrio son tres capas de acrilico"
+   },
+   "palabras": [
+    {
+     "w": "Resulta",
+     "t0": 0,
+     "t1": 0.44
+    },
+    {
+     "w": "que",
+     "t0": 0.44,
+     "t1": 0.54
+    },
+    {
+     "w": "no",
+     "t0": 0.54,
+     "t1": 0.66
+    },
+    {
+     "w": "es",
+     "t0": 0.66,
+     "t1": 0.76
+    },
+    {
+     "w": "un",
+     "t0": 0.76,
+     "t1": 0.88
+    },
+    {
+     "w": "vidrio.",
+     "t0": 0.88,
+     "t1": 1.24
+    },
+    {
+     "w": "¡Son",
+     "t0": 1.5,
+     "t1": 1.76
+    },
+    {
+     "w": "tres",
+     "t0": 1.76,
+     "t1": 2.02
+    },
+    {
+     "w": "capas",
+     "t0": 2.02,
+     "t1": 2.44
+    },
+    {
+     "w": "de",
+     "t0": 2.44,
+     "t1": 2.52
+    },
+    {
+     "w": "acrílico!",
+     "t0": 2.52,
+     "t1": 2.98
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S071/voz/s05.wav",
+   "dur": 3.18,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la que tocas con la nariz esta para los rayones nada mas"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "que",
+     "t0": 0.14,
+     "t1": 0.26
+    },
+    {
+     "w": "tocás",
+     "t0": 0.26,
+     "t1": 0.54
+    },
+    {
+     "w": "con",
+     "t0": 0.54,
+     "t1": 0.7
+    },
+    {
+     "w": "la",
+     "t0": 0.7,
+     "t1": 0.8
+    },
+    {
+     "w": "nariz?",
+     "t0": 0.8,
+     "t1": 1.2
+    },
+    {
+     "w": "Está",
+     "t0": 1.2,
+     "t1": 1.7
+    },
+    {
+     "w": "para",
+     "t0": 1.7,
+     "t1": 1.88
+    },
+    {
+     "w": "los",
+     "t0": 1.88,
+     "t1": 2.02
+    },
+    {
+     "w": "rayones.",
+     "t0": 2.02,
+     "t1": 2.44
+    },
+    {
+     "w": "Nada",
+     "t0": 2.6,
+     "t1": 2.7
+    },
+    {
+     "w": "más.",
+     "t0": 2.7,
+     "t1": 2.94
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S071/voz/s06.wav",
+   "dur": 2.98,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y quien aguanta la fuerza del aire la de afuera solita"
+   },
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "quién",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "aguanta",
+     "t0": 0.3,
+     "t1": 0.7
+    },
+    {
+     "w": "la",
+     "t0": 0.7,
+     "t1": 0.82
+    },
+    {
+     "w": "fuerza",
+     "t0": 0.82,
+     "t1": 1.04
+    },
+    {
+     "w": "del",
+     "t0": 1.04,
+     "t1": 1.28
+    },
+    {
+     "w": "aire?",
+     "t0": 1.28,
+     "t1": 1.46
+    },
+    {
+     "w": "La",
+     "t0": 1.78,
+     "t1": 1.86
+    },
+    {
+     "w": "de",
+     "t0": 1.86,
+     "t1": 1.98
+    },
+    {
+     "w": "afuera,",
+     "t0": 1.98,
+     "t1": 2.32
+    },
+    {
+     "w": "solita.",
+     "t0": 2.36,
+     "t1": 2.74
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S071/voz/s07.wav",
+   "dur": 3.9,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "por que adentro el aire empuja unas tres veces mas que afuera"
+   },
+   "palabras": [
+    {
+     "w": "¿Por",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "qué?",
+     "t0": 0.18,
+     "t1": 0.32
+    },
+    {
+     "w": "Adentro,",
+     "t0": 0.96,
+     "t1": 1.36
+    },
+    {
+     "w": "el",
+     "t0": 1.36,
+     "t1": 1.52
+    },
+    {
+     "w": "aire",
+     "t0": 1.52,
+     "t1": 1.68
+    },
+    {
+     "w": "empuja",
+     "t0": 1.68,
+     "t1": 2.16
+    },
+    {
+     "w": "unas",
+     "t0": 2.16,
+     "t1": 2.34
+    },
+    {
+     "w": "tres",
+     "t0": 2.34,
+     "t1": 2.64
+    },
+    {
+     "w": "veces",
+     "t0": 2.64,
+     "t1": 2.96
+    },
+    {
+     "w": "más",
+     "t0": 2.96,
+     "t1": 3.18
+    },
+    {
+     "w": "que",
+     "t0": 3.18,
+     "t1": 3.36
+    },
+    {
+     "w": "afuera.",
+     "t0": 3.36,
+     "t1": 3.66
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S071/voz/s08.wav",
+   "dur": 2.74,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "volar sentado adentro de un globo muy bien inflado"
+   },
+   "palabras": [
+    {
+     "w": "¡Volás",
+     "t0": 0,
+     "t1": 0.38
+    },
+    {
+     "w": "sentado",
+     "t0": 0.38,
+     "t1": 0.78
+    },
+    {
+     "w": "adentro",
+     "t0": 0.78,
+     "t1": 1.16
+    },
+    {
+     "w": "de",
+     "t0": 1.16,
+     "t1": 1.24
+    },
+    {
+     "w": "un",
+     "t0": 1.24,
+     "t1": 1.32
+    },
+    {
+     "w": "globo",
+     "t0": 1.32,
+     "t1": 1.64
+    },
+    {
+     "w": "muy",
+     "t0": 1.64,
+     "t1": 1.92
+    },
+    {
+     "w": "bien",
+     "t0": 1.92,
+     "t1": 2.1
+    },
+    {
+     "w": "inflado!",
+     "t0": 2.1,
+     "t1": 2.5
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S071/voz/s09.wav",
+   "dur": 3.68,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "el agujerito deja pasar ese aire y la capa del medio descansa"
+   },
+   "palabras": [
+    {
+     "w": "El",
+     "t0": 0,
+     "t1": 0.2
+    },
+    {
+     "w": "agujerito",
+     "t0": 0.2,
+     "t1": 0.7
+    },
+    {
+     "w": "deja",
+     "t0": 0.7,
+     "t1": 0.9
+    },
+    {
+     "w": "pasar",
+     "t0": 0.9,
+     "t1": 1.18
+    },
+    {
+     "w": "ese",
+     "t0": 1.18,
+     "t1": 1.42
+    },
+    {
+     "w": "aire.",
+     "t0": 1.42,
+     "t1": 1.66
+    },
+    {
+     "w": "¡Y",
+     "t0": 1.66,
+     "t1": 2.18
+    },
+    {
+     "w": "la",
+     "t0": 2.18,
+     "t1": 2.3
+    },
+    {
+     "w": "capa",
+     "t0": 2.3,
+     "t1": 2.6
+    },
+    {
+     "w": "del",
+     "t0": 2.6,
+     "t1": 2.68
+    },
+    {
+     "w": "medio",
+     "t0": 2.68,
+     "t1": 2.94
+    },
+    {
+     "w": "descansa!",
+     "t0": 2.94,
+     "t1": 3.42
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S071/voz/s10.wav",
+   "dur": 3.3,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "pero ojo si la de afuera se rompiera aguanta ella"
+   },
+   "palabras": [
+    {
+     "w": "Pero",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "ojo:",
+     "t0": 0.22,
+     "t1": 0.56
+    },
+    {
+     "w": "si",
+     "t0": 1.04,
+     "t1": 1.12
+    },
+    {
+     "w": "la",
+     "t0": 1.12,
+     "t1": 1.24
+    },
+    {
+     "w": "de",
+     "t0": 1.24,
+     "t1": 1.34
+    },
+    {
+     "w": "afuera",
+     "t0": 1.34,
+     "t1": 1.62
+    },
+    {
+     "w": "se",
+     "t0": 1.62,
+     "t1": 1.74
+    },
+    {
+     "w": "rompiera,",
+     "t0": 1.74,
+     "t1": 2.2
+    },
+    {
+     "w": "aguanta",
+     "t0": 2.2,
+     "t1": 2.82
+    },
+    {
+     "w": "ella.",
+     "t0": 2.82,
+     "t1": 3.06
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S071/voz/s11.wav",
+   "dur": 3.34,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "rarisimo que pase y de yapa ayuda a que no se empane tu foto"
+   },
+   "palabras": [
+    {
+     "w": "Rarísimo",
+     "t0": 0,
+     "t1": 0.46
+    },
+    {
+     "w": "que",
+     "t0": 0.46,
+     "t1": 0.62
+    },
+    {
+     "w": "pase.",
+     "t0": 0.62,
+     "t1": 0.84
+    },
+    {
+     "w": "¿Y",
+     "t0": 0.84,
+     "t1": 1.2
+    },
+    {
+     "w": "de",
+     "t0": 1.2,
+     "t1": 1.32
+    },
+    {
+     "w": "yapa?",
+     "t0": 1.32,
+     "t1": 1.6
+    },
+    {
+     "w": "Ayuda",
+     "t0": 1.6,
+     "t1": 1.96
+    },
+    {
+     "w": "a",
+     "t0": 1.96,
+     "t1": 2.2
+    },
+    {
+     "w": "que",
+     "t0": 2.2,
+     "t1": 2.24
+    },
+    {
+     "w": "no",
+     "t0": 2.24,
+     "t1": 2.36
+    },
+    {
+     "w": "se",
+     "t0": 2.36,
+     "t1": 2.48
+    },
+    {
+     "w": "empañe",
+     "t0": 2.48,
+     "t1": 2.8
+    },
+    {
+     "w": "tu",
+     "t0": 2.8,
+     "t1": 2.88
+    },
+    {
+     "w": "foto.",
+     "t0": 2.88,
+     "t1": 3.08
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S071/voz/s12.wav",
+   "dur": 4.68,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.889,
+    "tomas": 1,
+    "oido": "no era una falla ese agujero era el plan vosos ventanilla o pasillo"
+   },
+   "palabras": [
+    {
+     "w": "No",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "era",
+     "t0": 0.16,
+     "t1": 0.34
+    },
+    {
+     "w": "una",
+     "t0": 0.34,
+     "t1": 0.52
+    },
+    {
+     "w": "falla:",
+     "t0": 0.52,
+     "t1": 0.9
+    },
+    {
+     "w": "ese",
+     "t0": 1.14,
+     "t1": 1.32
+    },
+    {
+     "w": "agujero",
+     "t0": 1.32,
+     "t1": 1.76
+    },
+    {
+     "w": "era",
+     "t0": 1.76,
+     "t1": 1.98
+    },
+    {
+     "w": "el",
+     "t0": 1.98,
+     "t1": 2.12
+    },
+    {
+     "w": "plan.",
+     "t0": 2.12,
+     "t1": 2.34
+    },
+    {
+     "w": "¿Vos",
+     "t0": 2.34,
+     "t1": 2.85
+    },
+    {
+     "w": "sos",
+     "t0": 2.85,
+     "t1": 3.36
+    },
+    {
+     "w": "ventanilla",
+     "t0": 3.36,
+     "t1": 3.82
+    },
+    {
+     "w": "o",
+     "t0": 3.82,
+     "t1": 4.04
+    },
+    {
+     "w": "pasillo?",
+     "t0": 4.04,
+     "t1": 4.44
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [],
+ "finished": "2027-01-01T11:20:38+0000",
+ "seconds": 25
 }

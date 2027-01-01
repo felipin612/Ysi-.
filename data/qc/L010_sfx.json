@@ -1,8 +1,8 @@
 {
- "efectos": 74,
+ "efectos": 64,
  "por_tipo": {
   "impacto": 1,
-  "ding": 73
+  "ding": 63
  },
  "por_minuto": 6.5,
  "picos_dbfs": {

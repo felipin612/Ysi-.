@@ -1,0 +1,132 @@
+{
+ "pieza": "S071",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.483,
+  "BAK": 4.096,
+  "OVRL": 3.253,
+  "tramos": 4
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.515,
+   "BAK": 4.153,
+   "OVRL": 3.311,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "limite_30dB": {
+   "SIG": 3.514,
+   "BAK": 4.154,
+   "OVRL": 3.311,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.5
+  },
+  "doble_pasada": {
+   "SIG": 3.522,
+   "BAK": 4.162,
+   "OVRL": 3.32,
+   "tramos": 4,
+   "soplido_reduccion_db": 1.9
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.51,
+   "BAK": 4.172,
+   "OVRL": 3.316,
+   "tramos": 4,
+   "soplido_reduccion_db": 5.7
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.516,
+   "BAK": 4.18,
+   "OVRL": 3.324,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.0
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.51,
+   "BAK": 4.18,
+   "OVRL": 3.319,
+   "tramos": 4,
+   "soplido_reduccion_db": 6.9
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.513,
+  "BAK": 4.184,
+  "OVRL": 3.324,
+  "tramos": 4
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -2.9,
+  "despues": -8.9,
+  "reduccion_db": 6.0,
+  "cuadros": 103
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.05,
+   "300-1000Hz": 41.91,
+   "1000-3000Hz": 35.08,
+   "3000-6000Hz": 29.37,
+   "6000-10000Hz": 18.92,
+   "10000-16000Hz": 6.66
+  },
+  "despues": {
+   "80-300Hz": 38.64,
+   "300-1000Hz": 41.43,
+   "1000-3000Hz": 34.54,
+   "3000-6000Hz": 28.82,
+   "6000-10000Hz": 18.33,
+   "10000-16000Hz": 4.54
+  },
+  "cambio_db": {
+   "80-300Hz": -0.41,
+   "300-1000Hz": -0.48,
+   "1000-3000Hz": -0.54,
+   "3000-6000Hz": -0.55,
+   "6000-10000Hz": -0.59,
+   "10000-16000Hz": -2.12
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.8,
+  "correlacion_con_espectro_de_voz": 0.983
+ },
+ "whisper": {
+  "palabras_antes": 135,
+  "palabras_despues": 135,
+  "diferencia": 0.0074,
+  "antes": "La ventanilla del avión viene con un agujero de fábrica. Un agujero a 10.000 metros y lo hicieron a propósito. Mirá la próxima vez, está abajo y mide unos milímetros. Resulta que no es un vidrio. Son tres capas de acrílico. La que tocas con la nariz está para los rayones, nada más. ¿Y quién aguanta la fuerza del aire? La de afuera, solita. ¿Por qué? Adentro el aire empuja unas tres veces más que a",
+  "despues": "La ventanilla del avión viene con un agujero de fábrica. Un agujero a 10.000 metros y lo hicieron a propósito. Mirá la próxima vez, está abajo y mide unos milímetros. Resulta que no es un vidrio. Son tres capas de acrílico. La que tocás con la nariz está para los rayones, nada más. ¿Y quién aguanta la fuerza del aire? La de afuera, solita. ¿Por qué? Adentro el aire empuja unas tres veces más que a"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -2.0,
+  "final_lufs": -15.1,
+  "final_tp": -2.0
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 44.714,
+  "duracion_despues": 44.714,
+  "cuadros_antes": 1340,
+  "cuadros_despues": 1340,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 168,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
