@@ -5,6 +5,7 @@
 import * as THREE from 'three';
 import { TINTA, ease, prog, circulo, elipse, trazo, poligono } from './dibujo.js';
 import { ANIMADOS_B } from './animados_b.js';
+import { ANIMADOS_C } from './animados_c.js';
 
 const contorno = (pts, ancho, z) => trazo(pts.concat([pts[0]]), ancho, TINTA, z);
 const arco = (cx, cy, rx, ry, a0, a1, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * i / n; return [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; });
@@ -457,7 +458,7 @@ function birome_tinta() {
   return { g, ancho: 500, update(tl) { ti.position.y = 190 - 50 * Math.min(1, tl / 4); a.forEach(({ o, i }) => { const f = (tl * 0.7 + i / 3) % 1; o.position.set(46 - 4 * f, 90 + 190 * f, 0.3); o.scale.setScalar(Math.max(0.001, Math.sin(f * Math.PI)) * 0.8); }); f1.position.x = 250 + 14 * Math.sin(tl * 6); f2.position.y = 60 + 16 * Math.sin(tl * 6); go.forEach(({ o, i }) => { const f = (tl * 0.9 + i / 3) % 1; o.position.set(0, -356 - 46 * f, 0.2); o.scale.setScalar(Math.max(0.001, 1 - f)); }); } };
 }
 
-export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola, mes_mudanza, casco_romano, casa_fuego, grano_corte, grano_vapor, pochoclo_infla, pata_salta, vapor_pop, pochoclo_gira, birome_tapa, tapa_mordida, aire_tapado, aire_pasa, birome_costado, birome_tinta, ...ANIMADOS_B };
+export const ANIMADOS = { diafragma, corazon, disco, chicle, reloj_volando, calendario_volando, enchufe, nube_cara, tostada, pie_arena, corte_arena, pozo_arena, reloj_ojo, unia_marca, dedo_teclea, racimo_uvas, campanario, brindis, diario_viejo, cajon_uvas, ventilador, ventilador_calor, termometro_quieto, piel_sudor, silla_sola, mes_mudanza, casco_romano, casa_fuego, grano_corte, grano_vapor, pochoclo_infla, pata_salta, vapor_pop, pochoclo_gira, birome_tapa, tapa_mordida, aire_tapado, aire_pasa, birome_costado, birome_tinta, ...ANIMADOS_B, ...ANIMADOS_C };
 export const hayAnimado = (t) => !!ANIMADOS[t];
 export function crearAnimado(tipo, { x = 0, y = 0, tam = 1, en = 0.3, z = 33, u = 1 } = {}) {
   const d = ANIMADOS[tipo]();

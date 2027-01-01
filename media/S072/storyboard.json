@@ -138,7 +138,7 @@
    "dibujo": {
     "tipo": "papel_deshecho",
     "en": 0.08,
-    "tam": 0.95
+    "tam": 1.1
    },
    "lineas": [
     "El papel",
@@ -160,7 +160,7 @@
    },
    "valor": 4000,
    "prefijo": "~",
-   "etiqueta": "dobleces antes de romperse",
+   "etiqueta": "dobleces, ida y vuelta",
    "fuente": "BEP, EE. UU."
   },
   {

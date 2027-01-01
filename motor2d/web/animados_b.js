@@ -164,3 +164,5 @@ function pava_mate() {
 }
 
 export const ANIMADOS_B = { chocolate_cara, cara_granito, sello_inocente, dos_barras, dos_mojados, billete_chocolate, choco_gomitas, lupa_foto, barras_granos, balanza_juicio, chocolate_preso, mate_frio, mate_habla, mate_lavado, mate_espuma, mate_dulce, diario_mate, diario_risa, almanaque_mate, libro_mate, mate_ronda, pava_mate };
+
+export { G, arco, forma, caja, bola, ova, punto, cruza, cara, corazon };

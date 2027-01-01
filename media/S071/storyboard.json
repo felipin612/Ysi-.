@@ -70,7 +70,7 @@
    "dibujo": {
     "tipo": "tres_capas",
     "en": 0.08,
-    "tam": 1
+    "tam": 0.72
    },
    "lineas": [
     "No es una:",
@@ -147,7 +147,7 @@
    "dibujo": {
     "tipo": "globo_avion",
     "en": 0.08,
-    "tam": 1
+    "tam": 0.78
    }
   },
   {
