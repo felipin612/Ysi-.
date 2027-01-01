@@ -2,7 +2,7 @@
  "id": "S033",
  "plataforma": "youtube",
  "post_id": "6b3244d7c62895d0de69ef3c",
- "programado": "2027-01-02T18:00:00-03:00",
+ "programado": "2027-01-02T12:30:00-03:00",
  "url": "https://www.youtube.com/watch?v=kCUokp45iH0",
  "estado": "programado",
  "registrado": "2026-12-28T08:16:02-03:00",
@@ -46,6 +46,10 @@
   {
    "t": "2026-12-31T08:13:56-03:00",
    "estado": "programado"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "programado": "2027-01-02T12:30:00-03:00"
   }
  ],
  "video_id": "kCUokp45iH0",

@@ -288,11 +288,14 @@
     "serie": 7
    },
    "puntaje_total": 75.5,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "largo",
    "creada": "2026-12-02",
    "creada_por": "investigador-temas",
-   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion."
+   "nota": "Datos sin verificar: el Verificador los comprueba en la etapa de guion.",
+   "piezas": [
+    "L011"
+   ]
   },
   {
    "id": "I014",
@@ -2369,12 +2372,14 @@
     "serie": 8
    },
    "puntaje_total": 71.4,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-29",
    "creada_por": "director (punto 11 de data/ceo/ideas.md)",
    "nota": "Objeto a la vista. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S071"
+   ]
   },
   {
    "id": "I107",
@@ -2457,11 +2462,11 @@
     "serie": 8
    },
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "descartada",
    "formato": "corto",
    "creada": "2026-12-31",
    "creada_por": "tendencias (t014)",
-   "nota": "Cotidiana y fácil de comprobar mientras se mira. Ningún dato verificado todavía.",
+   "nota": "Cotidiana y fácil de comprobar mientras se mira. Ningún dato verificado todavía. 01/01: descartada, ya se publicó ¿Por qué bostezamos y por qué se contagia?",
    "piezas": []
   },
   {
@@ -2479,12 +2484,14 @@
     "serie": 8
    },
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-31",
    "creada_por": "tendencias (t014)",
    "nota": "Objeto a la vista; falta dinero en la serie reciente. Ningún dato verificado todavía.",
-   "piezas": []
+   "piezas": [
+    "S072"
+   ]
   },
   {
    "id": "I112",

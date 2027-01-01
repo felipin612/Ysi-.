@@ -2,9 +2,9 @@
  "id": "S025",
  "plataforma": "youtube",
  "post_id": "6b3244d8c62895d0de69f00a",
- "programado": "2027-01-03T18:30:00-03:00",
- "url": null,
- "estado": "borrador (Buffer sin YouTube automático; sale por Composio)",
+ "programado": "2027-01-03T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=uukA9msnAt8",
+ "estado": "programado",
  "registrado": "2026-12-28T08:16:02-03:00",
  "sha256": "3859d2a098c421c68b2e46f3a1b3ef0f8bb17e23f560aacaeb3483963d6e6d5f",
  "formato": "9:16",
@@ -18,6 +18,38 @@
   {
    "t": "2026-12-29T08:24:09-03:00",
    "estado": "borrador (Buffer sin YouTube automático; sale por Composio)"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "video_id": "uukA9msnAt8"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "url": "https://www.youtube.com/watch?v=uukA9msnAt8"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "programado": "2027-01-03T12:30:00-03:00"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "estado": "programado"
+  },
+  {
+   "t": "2027-01-01T08:11:00-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2027-01-01T08:11:00-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2027-01-01T08:11:00-03:00",
+   "etiquetas": "ok"
   }
- ]
+ ],
+ "video_id": "uukA9msnAt8",
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
 }

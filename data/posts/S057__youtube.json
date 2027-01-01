@@ -2,7 +2,7 @@
  "id": "S057",
  "plataforma": "youtube",
  "post_id": "J_xZTjHRxLE",
- "programado": "2027-01-02T12:30:00-03:00",
+ "programado": "2027-01-02T18:00:00-03:00",
  "url": "https://www.youtube.com/watch?v=J_xZTjHRxLE",
  "estado": "programado",
  "registrado": "2026-12-31T08:13:10-03:00",
@@ -31,6 +31,10 @@
   {
    "t": "2026-12-31T08:13:10-03:00",
    "etiquetas": "ok"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "programado": "2027-01-02T18:00:00-03:00"
   }
  ],
  "via": "composio",

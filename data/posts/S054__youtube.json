@@ -1,0 +1,43 @@
+{
+ "id": "S054",
+ "plataforma": "youtube",
+ "post_id": "ZryKQonKg70",
+ "programado": "2027-01-03T18:00:00-03:00",
+ "url": "https://www.youtube.com/watch?v=ZryKQonKg70",
+ "estado": "programado",
+ "registrado": "2027-01-01T08:10:59-03:00",
+ "sha256": "aaca7686596df13863b3ad73e150a52b286a70802c8cadf91b720fd6d7b72152",
+ "formato": "9:16",
+ "tema": "stickman",
+ "categoria": "C",
+ "idea": "I090",
+ "titulo": "¿Por qué las vacaciones se pasan volando? Empieza antes de salir",
+ "duracion": 43.99,
+ "largo_relacionado": null,
+ "video_id": "ZryKQonKg70",
+ "cambios": [
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "video_id": "ZryKQonKg70"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "url": "https://www.youtube.com/watch?v=ZryKQonKg70"
+  },
+  {
+   "t": "2027-01-01T08:10:59-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2027-01-01T08:11:00-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2027-01-01T08:11:00-03:00",
+   "etiquetas": "ok"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok"
+}
