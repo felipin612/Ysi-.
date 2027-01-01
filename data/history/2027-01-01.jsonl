@@ -45,3 +45,5 @@
 {"t": "2027-01-01T15:16:10-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "S065 salió 12:30 (q4QxAvLBDCY) y S047 el 31/12; S048 programado 18:00. L010 (04/01) se sube por Composio el 02/01 a la mañana", "100"]}
 {"t": "2027-01-01T15:16:10-03:00", "trabajador": "tiktok", "accion": "set", "datos": ["completado", "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores", "100"]}
 {"t": "2027-01-01T15:16:10-03:00", "trabajador": "instagram", "accion": "set", "datos": ["completado", "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores", "100"]}
+{"t": "2027-01-01T20:01:02-03:00", "trabajador": "analista", "accion": "set", "datos": ["completado", "Estadísticas 01/01 (snapshot, aprendizaje) e informe diario enviado 20:00 ART", "100"]}
+{"t": "2027-01-01T20:01:02-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "Informe diario 01/01 enviado con 2 Shorts adjuntos; L010 pendiente de subida 02/01", "100"]}

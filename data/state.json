@@ -1,11 +1,11 @@
 {
- "actualizado": "2027-01-01T15:16:10-03:00",
+ "actualizado": "2027-01-01T20:01:02-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
-   "tarea": "S071 y S072 (03/01) programados; L010 rehecho a 9:52, falta subirlo; cruce C007 hecho; ElevenLabs 27.756 de 124.532; motor 2D fase 3 (16:9) estrenada en L010",
+   "tarea": "Informe diario 01/01 enviado con 2 Shorts adjuntos; L010 pendiente de subida 02/01",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:56-03:00",
+   "ultima_actividad": "2027-01-01T20:01:02-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -115,9 +115,9 @@
   },
   "analista": {
    "estado": "completado",
-   "tarea": "Informe y estadísticas 31/12 listos; snapshot con fuentes reales",
+   "tarea": "Estadísticas 01/01 (snapshot, aprendizaje) e informe diario enviado 20:00 ART",
    "progreso": 100,
-   "ultima_actividad": "2026-12-31T19:26:59-03:00",
+   "ultima_actividad": "2027-01-01T20:01:01-03:00",
    "errores": [],
    "pendientes": []
   },
