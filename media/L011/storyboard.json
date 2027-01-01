@@ -1,0 +1,1595 @@
+{
+ "id": "L011",
+ "formato": "16:9",
+ "tema": "noche",
+ "estilo_visual": "cine",
+ "motor": "motor2d",
+ "escenario": "interior",
+ "categoria": "C",
+ "idea": "I009",
+ "verificado": true,
+ "emocion": 0.6,
+ "estilo_ilustraciones": "brillo",
+ "pop_escena": false,
+ "respiro": 0.1,
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2027-01-01",
+  "notas": "Fuentes abiertas el 01/01/2027 (tabla y límites en research/r024). Conversiones propias: 31,8 mph = 51,2 km/h; 40,8 mph = 65,7 km/h. Shopping: 25 % de 24 y 35 % de 123, con la crítica de UCL 2025 dicha en voz. Mandela: 7 de 40, réplica 389. ADN: 69 % de 375 condenas anuladas, no de todas. Nader 2000 es en ratas; en personas, evidencia limitada. El 80 % es el valor más alto citado. Confirmado el 01/01: 3 historias verdaderas y 1 falsa (Loftus, 1997); 3 versiones por imagen y réplica con las mismas 7 y una más (Clearer Thinking; su reanálisis del original da 6). Challenger: 2 años y medio después; la fuente NO dice que vieran su propia letra."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Vas a recordar algo que nunca *pasó*. Y va a ser aquí, en unos minutos.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cabeza_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "texto": "Nunca *pasó*",
+   "escenario_marca": false
+  },
+  {
+   "id": "s02",
+   "tipo": "lista",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Te doy siete palabras. Guárdalas: caramelo, ácido, azúcar, amargo…",
+   "iconos": [],
+   "fuente": "Schacter y otros, 2011",
+   "titulo": "*Guárdalas*",
+   "items": [
+    "Caramelo",
+    "Ácido",
+    "Azúcar",
+    "Amargo"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s03",
+   "tipo": "lista",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Rico, sabor, *diente*. ¿Listo? No las anotes. Al final te pregunto por una.",
+   "iconos": [],
+   "fuente": "Schacter y otros, 2011",
+   "titulo": "Y estas *tres*",
+   "items": [
+    "Rico",
+    "Sabor",
+    "Diente"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s04",
+   "tipo": "personaje",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Mientras tanto, te voy a mostrar por qué tu recuerdo más *seguro* puede ser falso.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "alerta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s05",
+   "tipo": "titulo",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Uno: ¡un verbo que rompe *vidrios*!",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "vidrio_roto",
+    "en": 0.1,
+    "tam": 1
+   },
+   "texto": "1 · Un verbo que rompe *vidrios*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s06",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Año mil novecientos setenta y cuatro. Cuarenta y cinco estudiantes miran videos de *choques* de autos.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "choque_autos",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "lineas": [
+    "1974:",
+    "45 *testigos*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s07",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Después les preguntan algo muy simple: ¿a qué *velocidad* iban?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "texto": "¿A qué *velocidad*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s08",
+   "tipo": "texto",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Pero hay una trampa. A unos les dicen: ¿a qué velocidad iban cuando se *tocaron*?",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "choque_suave",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "lineas": [
+    "Cuando se",
+    "*tocaron*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Y a otros, con el mismo video: ¿a qué velocidad iban cuando se *estrellaron*?",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "choque_autos",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "lineas": [
+    "Cuando se",
+    "*estrellaron*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s10",
+   "tipo": "barras",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "¿El resultado? Con «tocaron», unos cincuenta y un kilómetros por hora. Con «estrellaron», ¡*sesenta y seis*!",
+   "iconos": [],
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology (31,8 y 40,8 mph)",
+   "titulo": "Velocidad *estimada* (km/h)",
+   "datos": [
+    {
+     "nombre": "«Se tocaron»",
+     "valor": 51,
+     "etiqueta_valor": "51"
+    },
+    {
+     "nombre": "«Se estrellaron»",
+     "valor": 66,
+     "etiqueta_valor": "66"
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s11",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Mismo choque. Mismos autos. Lo único que cambió fue un *verbo*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "telefono",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s12",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "¿Y una semana después? Ahí se pone raro. Les preguntan: ¿viste *vidrios* rotos?",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "vidrio_roto",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "texto": "¿Viste *vidrios*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s13",
+   "tipo": "numero",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "De los que escucharon «estrellaron», el treinta y dos por ciento dijo que *sí*.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "vidrio_roto",
+    "en": 0.1,
+    "tam": 0.85
+   },
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "valor": 32,
+   "sufijo": " %",
+   "etiqueta": "vio vidrios rotos",
+   "escenario_marca": false
+  },
+  {
+   "id": "s14",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "¿Sabes cuántos vidrios rotos había en el video? *Ninguno*. Cero.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cruz",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "lineas": [
+    "Vidrios:",
+    "*cero*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s15",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Ojo: con la pregunta suave también hubo inventos, pero menos de la *mitad*: catorce por ciento.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Loftus y Palmer, 1974 · vía Simply Psychology",
+   "lineas": [
+    "Con otra pregunta:",
+    "*14 %*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s16",
+   "tipo": "personaje",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Así que la próxima vez que alguien te pregunte «¿viste cómo se *estrellaron*?», respira.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "ojo",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s17",
+   "tipo": "titulo",
+   "pose": "mira_arriba",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Dos: el día que nadie *olvida*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "estrella",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "2 · El día que nadie *olvida*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s18",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Ya sé lo que piensas: eso le pasa a un choque cualquiera. ¿Y los días *importantes*?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "calendario",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "¿Y los días *grandes*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s19",
+   "tipo": "texto",
+   "pose": "triste",
+   "escenario": "antiguo",
+   "tema": "archivo",
+   "voz": "el_luca",
+   "narracion": "Mil novecientos ochenta y seis. El transbordador *Challenger* se destruye en vivo, por televisión.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "tele_cohete",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Neisser y Harsch, 1992 · vía The MIT Press Reader",
+   "lineas": [
+    "1986:",
+    "*Challenger*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s20",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Dos psicólogos les piden a sus alumnos que escriban dónde estaban y cómo se *enteraron*.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "hoja_escribe",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Neisser y Harsch, 1992 · vía The MIT Press Reader",
+   "lineas": [
+    "¿Dónde",
+    "*estabas*?"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s21",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Dos años y medio después, les hacen las mismas *preguntas*. Y comparan con los papeles viejos.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pergamino",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Neisser y Harsch, 1992 · vía The MIT Press Reader",
+   "lineas": [
+    "2 años y medio,",
+    "*las mismas*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s22",
+   "tipo": "numero",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "De cuarenta personas, once cambiaron *todas* las respuestas. Dónde estaban, a qué hora, quién les contó. Todas.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Neisser y Harsch, 1992 · vía The MIT Press Reader",
+   "valor": 11,
+   "etiqueta": "de 40: ninguna respuesta coincidía",
+   "escenario_marca": false
+  },
+  {
+   "id": "s23",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "¿Y lo más increíble? Seguían muy *seguras* de lo que decían. Convencidísimas.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "hoja_escribe",
+    "en": 0.1,
+    "tam": 1
+   },
+   "escenario_marca": false
+  },
+  {
+   "id": "s24",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Con los atentados del once de septiembre de dos mil uno se hizo un estudio mucho más *grande*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Hirst y otros, 2009",
+   "lineas": [
+    "2001: más de",
+    "*3.000 personas*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s25",
+   "tipo": "numero",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Al año, los relatos coincidían con el original en un sesenta y tres por ciento. ¿El *resto*? Otra historia.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "grafico",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Hirst y otros, 2009",
+   "valor": 63,
+   "sufijo": " %",
+   "etiqueta": "de coincidencia al año",
+   "escenario_marca": false
+  },
+  {
+   "id": "s26",
+   "tipo": "texto",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Y aquí viene la trampa: pasaron diez años y la *seguridad* seguía alta. Casi intacta.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "escudo",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Hirst y otros, 2015",
+   "lineas": [
+    "La seguridad",
+    "*no baja*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s27",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Peor todavía: el que se equivocaba tendía a *repetir* su error, no a corregirlo.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "disco_repite",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Hirst y otros, 2015",
+   "lineas": [
+    "El error",
+    "*se repite*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s28",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Como ese tío que cuenta siempre la misma anécdota. ¡Y el pescado cada vez es más *grande*!",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pez_crece",
+    "en": 0.1,
+    "tam": 1
+   },
+   "escenario_marca": false
+  },
+  {
+   "id": "s29",
+   "tipo": "titulo",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Tres: perdido en el *shopping*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "3 · Perdido en el *shopping*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s30",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Está bien, cambiamos detalles. Pero ¿se puede meter un recuerdo *entero*, de la nada?",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cabeza_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "texto": "¿Uno *entero*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s31",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "En los noventa lo intentaron. A cada persona le contaron cuatro historias de su *infancia*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "libro",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Loftus y Pickrell, 1995",
+   "lineas": [
+    "Cuatro",
+    "*historias*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s32",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Tres eran verdad. La cuarta era un *invento*: que de chico se había perdido en un centro comercial.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "nene_perdido",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Loftus y Pickrell, 1995",
+   "lineas": [
+    "Una era",
+    "*mentira*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s33",
+   "tipo": "numero",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "¿Cuántos la «recordaron», en todo o en parte? Uno de cada *cuatro*.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "nene_perdido",
+    "en": 0.1,
+    "tam": 0.85
+   },
+   "fuente": "Loftus y Pickrell, 1995",
+   "valor": 25,
+   "sufijo": " %",
+   "etiqueta": "de 24 personas",
+   "escenario_marca": false
+  },
+  {
+   "id": "s34",
+   "tipo": "numero",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "En dos mil veintitrés lo repitieron con ciento veintitrés personas. Dio todavía *más*: treinta y cinco.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "sube",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Murphy y otros, Memory, 2023",
+   "valor": 35,
+   "sufijo": " %",
+   "etiqueta": "de 123 personas",
+   "escenario_marca": false
+  },
+  {
+   "id": "s35",
+   "tipo": "pregunta",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Caso cerrado, ¿no? Esta historia está en todos lados. Pues *espera*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "alerta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "¿Caso *cerrado*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s36",
+   "tipo": "texto",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "En dos mil veinticinco, otro equipo revisó esos mismos datos. Y encontró un *problema*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "University College London, 2025",
+   "lineas": [
+    "2025: la",
+    "*revisión*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s37",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Cerca de la mitad de esas personas sí se había *perdido* alguna vez. ¡De verdad!",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "nene_perdido",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "University College London, 2025",
+   "lineas": [
+    "Se habían perdido",
+    "*de verdad*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s38",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Y ninguna contó un recuerdo falso de *punta a punta*. Eran pedazos, dudas, algún detalle suelto.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "rompecabezas",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "University College London, 2025",
+   "lineas": [
+    "Entero:",
+    "*ninguno*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s39",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "O sea: nosotros también recordábamos mal el experimento de la mala *memoria*. Hermoso.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "libro",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s40",
+   "tipo": "texto",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Quédate con esto: plantar un recuerdo completo es *difícil*. Torcer uno que ya existe, mucho más fácil.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "rompecabezas",
+    "en": 0.1,
+    "tam": 1
+   },
+   "lineas": [
+    "Plantar: difícil.",
+    "*Torcer*: fácil."
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s41",
+   "tipo": "titulo",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Cuatro: ¡todos se equivocan *igual*!",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "4 · Todos *igual*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s42",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Si cada uno inventa lo suyo, los errores deberían ser todos *distintos*. ¿Verdad?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "¿Errores *distintos*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s43",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Pues no. Mostraron cuarenta dibujos muy *famosos*, cada uno con dos versiones falsas al lado.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "tres_cuadros",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Prasad y Bainbridge, 2022 · vía Univ. de Chicago",
+   "lineas": [
+    "40 imágenes",
+    "*famosas*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s44",
+   "tipo": "numero",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "En siete de esas cuarenta, la gente eligió la misma versión *equivocada*. Y con total confianza.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "tres_cuadros",
+    "en": 0.1,
+    "tam": 0.85
+   },
+   "fuente": "Prasad y Bainbridge, 2022 · vía Univ. de Chicago",
+   "valor": 7,
+   "etiqueta": "de 40 imágenes, el mismo error",
+   "escenario_marca": false
+  },
+  {
+   "id": "s45",
+   "tipo": "texto",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "¿Casualidad? Lo repitieron con casi cuatrocientas personas. Salieron las mismas siete. ¡Y una *más*!",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "check",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Clearer Thinking, 2024",
+   "lineas": [
+    "Repetido con",
+    "*389 personas*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s46",
+   "tipo": "texto",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Si quieres buscarlo, le dicen efecto *Mandela*. ¿Por qué pasa? Todavía no se sabe.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Universidad de Chicago",
+   "lineas": [
+    "Efecto",
+    "*Mandela*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s47",
+   "tipo": "personaje",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Así que cuando tu amigo jure que él también lo *recuerda*, no es una prueba. Son dos personas equivocadas.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s48",
+   "tipo": "titulo",
+   "pose": "triste",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Cinco: cuando el error cuesta *años*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "balanza",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "5 · Cuesta *años*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s49",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Hasta aquí, risas. Pero hay un lugar donde un recuerdo decide una *vida*: un juicio.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "balanza",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "lineas": [
+    "Un recuerdo,",
+    "*un juicio*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s50",
+   "tipo": "texto",
+   "pose": "triste",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "En Estados Unidos, el ADN permitió revisar condenas viejas. Y aparecieron cientos de *inocentes*.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "adn",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Innocence Project, 1989–2020",
+   "lineas": [
+    "El ADN",
+    "*revisa*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s51",
+   "tipo": "numero",
+   "pose": "triste",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "De las primeras trescientas setenta y cinco condenas anuladas así, sesenta y nueve por ciento tenía un *testigo* equivocado.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "ojo",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Innocence Project, 1989–2020",
+   "valor": 69,
+   "sufijo": " %",
+   "etiqueta": "con un testigo equivocado",
+   "escenario_marca": false
+  },
+  {
+   "id": "s52",
+   "tipo": "texto",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "No es que *mintieran*. Muchos estaban convencidos. Miraron una cara y la reconocieron… mal.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "ojo",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "lineas": [
+    "No mentían:",
+    "*creían*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s53",
+   "tipo": "texto",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "noche",
+   "voz": "el_luca",
+   "narracion": "Por eso, un testigo muy seguro no siempre es un testigo *exacto*. Son dos cosas distintas.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "escudo",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "lineas": [
+    "Seguro no es",
+    "*exacto*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s54",
+   "tipo": "titulo",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Seis: ¿por qué está hecha *así*?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cerebro",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "6 · ¿Por qué es *así*?",
+   "escenario_marca": true
+  },
+  {
+   "id": "s55",
+   "tipo": "pregunta",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "¿Cómo puede fallar tanto algo que usamos todo el *día*? ¿Está rota?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cerebro",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "¿Está *rota*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s56",
+   "tipo": "personaje",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "No. El problema es que la imaginamos como una cámara. Y es más bien una *receta*.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "olla_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "escenario_marca": false
+  },
+  {
+   "id": "s57",
+   "tipo": "texto",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Cada vez que recuerdas, la cocinas de *nuevo*. Con lo que hay en la heladera ese día.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "olla_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Schacter y otros, 2011",
+   "lineas": [
+    "Se cocina",
+    "*de nuevo*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s58",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Un poco de lo que viste. Algo que te *contaron*. Una foto. Y lo que sientes hoy.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "olla_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Schacter y otros, 2011",
+   "lineas": [
+    "Viste, oíste,",
+    "*sientes*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s59",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "En el año dos mil, un experimento con *ratas* encontró algo que nadie esperaba.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "rata_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Nader, 2015",
+   "lineas": [
+    "Año 2000:",
+    "*ratas*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s60",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Al recordar un susto, ese recuerdo volvía a ser *frágil* por un rato. Como cemento fresco.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cemento_huella",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Nader, 2015",
+   "lineas": [
+    "Otra vez",
+    "*fresco*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s61",
+   "tipo": "texto",
+   "pose": "susto",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Y si en ese momento lo interrumpían, el recuerdo no volvía a *fijarse*. Se debilitaba.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cemento_huella",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Nader, 2015",
+   "lineas": [
+    "Si se interrumpe,",
+    "*se debilita*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s62",
+   "tipo": "personaje",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "¿En personas pasa igual? Hay pistas, pero la evidencia es *limitada*. Lo dejo con signo de pregunta.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Nader, 2015",
+   "escenario_marca": false
+  },
+  {
+   "id": "s63",
+   "tipo": "pregunta",
+   "pose": "mira_arriba",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "¿Y para qué serviría una memoria *blandita*? Una hipótesis muy linda: para el futuro.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cohete",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Schacter y otros, 2011",
+   "texto": "¿Para *qué*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s64",
+   "tipo": "texto",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Con las mismas piezas con las que armas el ayer, imaginas el *mañana*. La entrevista, el viaje, la cita.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "rompecabezas",
+    "en": 0.1,
+    "tam": 1
+   },
+   "fuente": "Schacter y otros, 2011",
+   "lineas": [
+    "Mismas piezas:",
+    "*el mañana*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s65",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "ocaso",
+   "voz": "el_luca",
+   "narracion": "Una cámara perfecta solo sabría repetir. La tuya *inventa*. A veces, de más.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "camara",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s66",
+   "tipo": "titulo",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Siete: ¡la *prueba*!",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "lupa",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "7 · La *prueba*",
+   "escenario_marca": true
+  },
+  {
+   "id": "s67",
+   "tipo": "pregunta",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "¿Te acuerdas de las siete palabras? Sin volver atrás. ¿Estaba *azúcar*?",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "pregunta",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "¿Estaba *azúcar*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s68",
+   "tipo": "texto",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Sí, estaba. Muy bien. ¿Y *diente*? También. Ahora, la última.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "check",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "lineas": [
+    "Azúcar: sí",
+    "*Diente*: sí"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s69",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "¿Estaba la palabra… *dulce*? Piénsalo un segundo. ¿La escuchas en mi voz?",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cabeza_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "texto": "¿Estaba *dulce*?",
+   "escenario_marca": false
+  },
+  {
+   "id": "s70",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "No. Nunca la dije. Si la recordaste, acabas de *fabricar* un recuerdo. Bienvenido al club.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cruz",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Schacter y otros, 2011",
+   "lineas": [
+    "*Dulce*:",
+    "nunca la dije"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s71",
+   "tipo": "personaje",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Es un club enorme: con listas así, en el laboratorio llegó a caer hasta un *ochenta* por ciento.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Schacter y otros, 2011",
+   "escenario_marca": false
+  },
+  {
+   "id": "s72",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "neon",
+   "voz": "el_luca",
+   "narracion": "Tu cerebro no guardó las palabras. Guardó la *idea*. Y la idea era… dulce.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "cerebro",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "fuente": "Schacter y otros, 2011",
+   "lineas": [
+    "Guardaste",
+    "*la idea*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s73",
+   "tipo": "titulo",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Ocho: qué *hacer* con esto.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "check",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "texto": "8 · ¿Y *ahora*?",
+   "escenario_marca": true
+  },
+  {
+   "id": "s74",
+   "tipo": "texto",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Si algo importa de verdad, escríbelo el mismo *día*. Tu yo del futuro va a discutir con tu letra.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "hoja_escribe",
+    "en": 0.1,
+    "tam": 1
+   },
+   "lineas": [
+    "Escríbelo",
+    "*hoy*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s75",
+   "tipo": "texto",
+   "pose": "explica",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Si le preguntas a alguien qué pasó, no le regales la *respuesta*. Di: ¿qué viste? Y cállate.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "telefono",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "lineas": [
+    "Pregunta:",
+    "*¿qué viste?*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s76",
+   "tipo": "personaje",
+   "pose": "duda",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Y en la próxima pelea por quién dijo qué… baja un cambio. Puede que los *dos* estén seguros y equivocados.",
+   "iconos": [],
+   "stickers": [
+    {
+     "n": "personas",
+     "t": 0.2,
+     "grande": true
+    }
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s77",
+   "tipo": "texto",
+   "pose": "festejo",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "Tu memoria no es una mentirosa. Es una *narradora*. Muy buena. Con demasiada confianza.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "cabeza_recuerdo",
+    "en": 0.1,
+    "tam": 1
+   },
+   "lineas": [
+    "No miente:",
+    "*narra*"
+   ],
+   "escenario_marca": false
+  },
+  {
+   "id": "s78",
+   "tipo": "cierre",
+   "pose": "señala",
+   "escenario": "interior",
+   "tema": "flat",
+   "voz": "el_luca",
+   "narracion": "¿Qué historia de tu familia nadie *recuerda* igual? Cuéntamela. Prometo no haber estado ahí.",
+   "iconos": [],
+   "dibujo": {
+    "tipo": "pez_crece",
+    "en": 0.1,
+    "tam": 1
+   },
+   "texto": "¿Y en *tu* familia?",
+   "escenario_marca": false
+  }
+ ]
+}

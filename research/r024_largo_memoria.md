@@ -31,5 +31,6 @@ Por qué esta idea: es explicativa, le pasa a todo el mundo y se puede probar mi
 
 Ganchos candidatos: (a) «Vas a recordar algo que nunca pasó, y va a ser en este video.» (b) «Once de cuarenta cambiaron toda su historia y juraban que era verdad.» (c) «Un solo verbo puede romper un vidrio en tu memoria.» (d) «Tu recuerdo más seguro puede ser falso.»
 
-## Falta
-Guion completo (02 y 03/01), voz de Luca (04/01, unos 5.000 créditos según L010), dibujos propios, portada con imagen de ElevenLabs y pedido el 04/01.
+## Estado (01/01)
+Borrador completo en `media/L011/storyboard.json`: 78 escenas, unos 6.200 caracteres, 7:10 estimados. Falta: `meta.json` (ganchos evaluados, descripción con fuentes y capítulos), `GUION OK`, dibujos propios que pide el storyboard (`cabeza_recuerdo, vidrio_roto, choque_autos, choque_suave, tele_cohete, hoja_escribe, disco_repite, pez_crece, nene_perdido, rompecabezas, tres_cuadros, olla_recuerdo, rata_recuerdo, cemento_huella`, van en `motor2d/web/animados_c.js`), portada, voz de Luca (unos 4.500 créditos según la relación de L010) y pedido el 04/01.
+Otra fuente abierta: Loftus 1997, https://web-archive.southampton.ac.uk/cogprints.org/597/1/199802007.html (3 historias verdaderas y 1 falsa; 24 personas; 25 % al final).
