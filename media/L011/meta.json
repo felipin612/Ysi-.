@@ -1,0 +1,136 @@
+{
+ "id": "L011",
+ "idea": "I009",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué tu memoria te miente (y jura que no)?",
+ "descripcion": "Te doy siete palabras, las guardas y al final te pregunto por una. En el medio: un verbo que rompe vidrios, el día que nadie olvida y once personas recordaron mal, el experimento del centro comercial con su crítica más reciente, por qué mucha gente se equivoca igual y qué pasa cuando un error de memoria llega a un juicio.\n\nLÍMITES: el 80 % de la prueba de palabras es el valor más alto reportado en laboratorio, no siempre se llega. Los estudios de autos y de la escuela son con grupos chicos. En el experimento del centro comercial, una revisión de 2025 encontró que nadie tuvo un recuerdo falso completo y que cerca de la mitad sí se había perdido alguna vez. Que un recuerdo se vuelva frágil al evocarlo se demostró en ratas; en personas la evidencia es limitada. El 69 % es sobre 375 condenas anuladas con ADN en Estados Unidos, no sobre todas las condenas.\n\nCAPITULOS\n\nFuentes:\n- Schacter y otros (2011). https://pmc.ncbi.nlm.nih.gov/articles/PMC3183109\n- Loftus y Palmer (1974), vía Simply Psychology. https://www.simplypsychology.org/loftus-palmer.html\n- Loftus (1997). https://web-archive.southampton.ac.uk/cogprints.org/597/1/199802007.html\n- Hirst y otros (2009). https://pmc.ncbi.nlm.nih.gov/articles/PMC2925254\n- Nader (2015). https://pmc.ncbi.nlm.nih.gov/articles/PMC4588064\n- Neisser y Harsch (1992), vía The MIT Press Reader\n- Murphy y otros, Memory (2023), University College Cork\n- University College London (2025), revisión del experimento\n- Prasad y Bainbridge (2022), Universidad de Chicago\n- Clearer Thinking (2024), réplica con 389 personas\n- Innocence Project, condenas anuladas con ADN (1989-2020)\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#memoria #psicologia #cerebro #ysi",
+ "etiquetas": [
+  "memoria",
+  "recuerdos falsos",
+  "efecto Mandela",
+  "psicología",
+  "cerebro",
+  "Loftus",
+  "testigos",
+  "experimentos",
+  "por qué olvidamos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Guarda siete palabras: al final te pregunto por una. #memoria #psicologia",
+ "miniatura": {
+  "idea": "Una foto de tu recuerdo que cambia mientras la miras",
+  "texto": "Eso *no* pasó",
+  "composicion": "archivo",
+  "protagonista": "cerebro",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "historia",
+  "patron": "papel",
+  "imagen": "portadas/L011",
+  "referencias": [
+   "The MIT Press Reader y Simply Psychology (abiertas el 01/01): fotos de archivo → se busca un solo objeto con contradicción",
+   "L010 usó un astro con cara → acá una foto instantánea que se transforma"
+  ]
+ },
+ "gancho": {
+  "elegido": "Vas a recordar algo que nunca pasó. Y va a ser aquí, en unos minutos.",
+  "tipo": "promesa que se comprueba en vivo",
+  "alternativas": [
+   "Once de cuarenta personas cambiaron toda su historia y juraban que era verdad.",
+   "Un solo verbo puede romper un vidrio en tu memoria.",
+   "Tu recuerdo más seguro puede ser falso."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Vas a recordar algo que nunca pasó. Y va a ser aquí, en unos minutos.",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "Once de cuarenta personas cambiaron toda su historia y juraban que era verdad.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 5,
+    "necesidad": 3
+   },
+   {
+    "texto": "Un solo verbo puede romper un vidrio en tu memoria.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 3
+   },
+   {
+    "texto": "Tu recuerdo más seguro puede ser falso.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "El espectador deja de mirar a otros: la prueba es sobre él y tiene fecha de vencimiento, 'en unos minutos'."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te hace una trampa amable y te la explica",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "Es más bien una receta",
+   "Como cemento fresco"
+  ],
+  "chistes": [
+   "¡Y el pescado cada vez es más grande!",
+   "Prometo no haber estado ahí"
+  ],
+  "giro": "nosotros también recordábamos mal el experimento de la mala memoria",
+  "remate": "Tu memoria no es una mentirosa. Es una narradora",
+  "curva": "siete palabras → verbo → Challenger → shopping → la crítica → todos igual → juicio → receta → futuro → ¿estaba dulce? → qué hacer → tu familia"
+ },
+ "remate_alternativas": [
+  "Escríbelo hoy.",
+  "Tu yo del futuro va a discutir con tu letra."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "prueba abierta en el segundo 5 que se resuelve en el capítulo 7; re-gancho en cada capítulo",
+  "preguntas_abiertas": [
+   "Al final te pregunto por una",
+   "¿Por qué está hecha así?"
+  ],
+  "revelaciones": [
+   "once cambiaron todas las respuestas",
+   "Nunca la dije"
+  ],
+  "dato_mas_fuerte_escena": 70,
+  "interrupcion": "capítulo 3: el experimento más famoso del tema también se contaba mal"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el final resuelve la promesa de la primera frase: el recuerdo de algo que no pasó"
+ },
+ "compartible": {
+  "tipo": "util",
+  "motivo": "la prueba de las siete palabras se puede hacer con cualquiera",
+  "a_quien": "con quien discutes quién dijo qué"
+ },
+ "control_calidad": {
+  "miniatura": "pendiente",
+  "voz": "pendiente",
+  "visual_narracion": "pendiente",
+  "recursos": "pendiente",
+  "ritmo": "pendiente",
+  "profesional": "pendiente",
+  "ganas_de_compartir": "pendiente"
+ }
+}

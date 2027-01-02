@@ -1,0 +1,320 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2027-01-02",
+ "frases": {
+  "s01": {
+   "text": "Vas a recordar algo que nunca pasó. Y va a ser aquí, en unos minutos.",
+   "generation_id": "o0LnHcVkNRLIlt4GDQXW"
+  },
+  "s02": {
+   "text": "Te doy siete palabras. Guárdalas: caramelo, ácido, azúcar, amargo…",
+   "generation_id": "3uHfe1L8BW0cDjT8iPtq"
+  },
+  "s03": {
+   "text": "Rico, sabor, diente. ¿Listo? No las anotes. Al final te pregunto por una.",
+   "generation_id": "J4Mdxj5SQ35mIZtZ6X2p"
+  },
+  "s04": {
+   "text": "¿Y mientras tanto? Te muestro por qué tu recuerdo más seguro puede ser falso.",
+   "generation_id": "LNf0rQUeZQStuPNurMCU"
+  },
+  "s05": {
+   "text": "Uno: ¡un verbo que rompe vidrios!",
+   "generation_id": "yAI0B4ny9zsv2IKM6VT9"
+  },
+  "s06": {
+   "text": "Año mil novecientos setenta y cuatro. Cuarenta y cinco estudiantes miran videos de choques de autos.",
+   "generation_id": "jTQMUNdVHxOdHflv2hRl"
+  },
+  "s07": {
+   "text": "Después les preguntan algo muy simple: ¿a qué velocidad iban?",
+   "generation_id": "YFhx3oePkDwAM9LoTgyE"
+  },
+  "s08": {
+   "text": "Pero hay una trampa. A unos les dicen: ¿a qué velocidad iban cuando se tocaron?",
+   "generation_id": "5NeEytLUtLV2XX92Gtk8"
+  },
+  "s09": {
+   "text": "Y a otros, con el mismo video: ¿a qué velocidad iban cuando se estrellaron?",
+   "generation_id": "kGXnVxwYZrK2NxTynfAu"
+  },
+  "s10": {
+   "text": "¿El resultado? Con «tocaron», unos cincuenta y un kilómetros por hora. Con «estrellaron», ¡sesenta y seis!",
+   "generation_id": "sY9Nco6NVyf6ymcERohQ"
+  },
+  "s11": {
+   "text": "Mismo choque. Mismos autos. ¡Lo único que cambió fue un verbo!",
+   "generation_id": "s6HJ5A9Y0TK6Mvb01ktg"
+  },
+  "s12": {
+   "text": "Repiten la prueba con otro grupo. ¿Y una semana después? Les preguntan: ¿viste vidrios rotos?",
+   "generation_id": "hgcAYMQuJB8Yp4ZnkFiS"
+  },
+  "s13": {
+   "text": "De los que escucharon «estrellaron», el treinta y dos por ciento dijo que sí.",
+   "generation_id": "g27aU8th1ghut0RmrdW6"
+  },
+  "s14": {
+   "text": "¿Sabes cuántos vidrios rotos había en el video? Ninguno. Cero.",
+   "generation_id": "MhoIh7A97nnk7zeihkNm"
+  },
+  "s15": {
+   "text": "Ojo: con la pregunta suave también hubo inventos, pero menos de la mitad: catorce por ciento.",
+   "generation_id": "hyNDW8h9Y4d2CgJ3Rzjt"
+  },
+  "s16": {
+   "text": "Así que la próxima vez que alguien te pregunte «¿viste cómo se estrellaron?», respira.",
+   "generation_id": "ndot1KtGgTFurZbXmF0E"
+  },
+  "s17": {
+   "text": "Dos: el día que nadie olvida.",
+   "generation_id": "dZI4Gw2Xzau4tYabNPNn"
+  },
+  "s18": {
+   "text": "Ya sé lo que piensas: eso le pasa a un choque cualquiera. ¿Y los días importantes?",
+   "generation_id": "NjOWjQ0sbsHrsh2hl0TT"
+  },
+  "s19": {
+   "text": "Mil novecientos ochenta y seis. El transbordador Challenger se destruye en vivo, por televisión.",
+   "generation_id": "OMFcI9XTjbpC73NSqaz1"
+  },
+  "s20": {
+   "text": "Dos psicólogos les piden algo a sus alumnos: ¡escriban ya dónde estaban y cómo se enteraron!",
+   "generation_id": "4bqY2xYTCoMucP8R0pKN"
+  },
+  "s21": {
+   "text": "Dos años y medio después, les hacen las mismas preguntas. Y comparan con los papeles viejos.",
+   "generation_id": "UdQPwBRg6w7X1YnVCE8E"
+  },
+  "s22": {
+   "text": "De cuarenta personas, once cambiaron todas las respuestas. ¿Dónde estaban? ¿A qué hora? ¿Quién les contó? Todas.",
+   "generation_id": "J2nsiVcqzknB1aEP3n42"
+  },
+  "s23": {
+   "text": "¿Y lo más increíble? Seguían muy seguras de lo que decían. Convencidísimas.",
+   "generation_id": "jrdEyMHhLYgZ696oCahl"
+  },
+  "s24": {
+   "text": "Con los atentados del once de septiembre de dos mil uno se hizo un estudio mucho más grande.",
+   "generation_id": "0bf8bs8cCjAfdQccBPYf"
+  },
+  "s25": {
+   "text": "Al año, los relatos coincidían con el original en un sesenta y tres por ciento. ¿El resto? Otra historia.",
+   "generation_id": "6EloASTCNjBj43f2jMDa"
+  },
+  "s26": {
+   "text": "Y aquí viene la trampa: pasaron diez años, ¿y la seguridad? Seguía alta.",
+   "generation_id": "WasAA48rzblPCQQWXBbm"
+  },
+  "s27": {
+   "text": "Peor todavía: el que se equivocaba tendía a repetir su error, no a corregirlo.",
+   "generation_id": "MliY48gYVGR4fEhcTFE9"
+  },
+  "s28": {
+   "text": "Como ese tío que cuenta siempre la misma anécdota. ¡Y el pescado cada vez es más grande!",
+   "generation_id": "JBW1VpCZVIh3Rh1sLBHI"
+  },
+  "s29": {
+   "text": "Tres: perdido en el centro comercial.",
+   "generation_id": "KaqpORCoKLUMGnKqOySU"
+  },
+  "s30": {
+   "text": "Está bien, cambiamos detalles. Pero ¿se puede meter un recuerdo entero, de la nada?",
+   "generation_id": "MbUjX5ULsA5S6AsB0RUB"
+  },
+  "s31": {
+   "text": "En los noventa, ¡lo intentaron! A cada persona le contaron cuatro historias de su infancia.",
+   "generation_id": "ucrMpZgmYhVfmHA0HG8O"
+  },
+  "s32": {
+   "text": "Tres eran verdad. La cuarta era un invento: que de chico se había perdido en un centro comercial.",
+   "generation_id": "gRE30wjVmdjpofBsqMr3"
+  },
+  "s33": {
+   "text": "¿Cuántos la «recordaron», en todo o en parte? Uno de cada cuatro.",
+   "generation_id": "vr8dijQbwIbG6Dnp14Nv"
+  },
+  "s34": {
+   "text": "En dos mil veintitrés lo repitieron con ciento veintitrés personas. Dio todavía más: treinta y cinco por ciento.",
+   "generation_id": "ZGmABcgfywpFUPzA01Rr"
+  },
+  "s35": {
+   "text": "Caso cerrado, ¿no? Esta historia está en todos lados. Pues espera.",
+   "generation_id": "VUTQBmv7dyN1433cRhmQ"
+  },
+  "s36": {
+   "text": "En dos mil veinticinco, otro equipo revisó esos mismos datos. Y encontró un problema.",
+   "generation_id": "NCuZqJClxVT18318m5lk"
+  },
+  "s37": {
+   "text": "Cerca de la mitad de esas personas sí se había perdido alguna vez. ¡De verdad!",
+   "generation_id": "wiHCnCwKjTozIgjNbMHi"
+  },
+  "s38": {
+   "text": "Y ninguna contó un recuerdo falso de punta a punta. ¿Entonces? Eran pedazos, dudas, algún detalle suelto.",
+   "generation_id": "KIKnxvB6tAky4z08PQIs"
+  },
+  "s39": {
+   "text": "O sea: nosotros también recordábamos mal el experimento de la mala memoria. Hermoso.",
+   "generation_id": "pg1wOf0uCatQ5TTyfVFs"
+  },
+  "s40": {
+   "text": "Quédate con esto: plantar un recuerdo completo es difícil. Torcer uno que ya existe, mucho más fácil.",
+   "generation_id": "M79MGt2eVG70DIIRTWNX"
+  },
+  "s41": {
+   "text": "Cuatro: ¡todos se equivocan igual!",
+   "generation_id": "NRVVWtDbYDujvoZo1qQF"
+  },
+  "s42": {
+   "text": "Si cada uno inventa lo suyo, los errores deberían ser todos distintos. ¿Verdad?",
+   "generation_id": "uun3BUMsAnl8oqyOznJu"
+  },
+  "s43": {
+   "text": "Pues no. Mostraron cuarenta dibujos muy famosos, cada uno con dos versiones falsas al lado.",
+   "generation_id": "e0wazEhPJH7vmdunIbRG"
+  },
+  "s44": {
+   "text": "En siete de esas cuarenta, la gente eligió la misma versión equivocada. Y con total confianza.",
+   "generation_id": "FFqLUgNkaOS7IviNgHA8"
+  },
+  "s45": {
+   "text": "¿Casualidad? Lo repitieron con casi cuatrocientas personas. Salieron las mismas siete. ¡Y una más!",
+   "generation_id": "QVwa38Yk1ySP3YnZHtuL"
+  },
+  "s46": {
+   "text": "Si quieres buscarlo, le dicen efecto Mandela. ¿Por qué pasa? Todavía no se sabe.",
+   "generation_id": "Z2piutWqtNfcPc9GheoC"
+  },
+  "s47": {
+   "text": "Así que cuando tu amigo jure que él también lo recuerda, no es una prueba. Son dos personas equivocadas.",
+   "generation_id": "nq6po1aBiW7rfGxNcZOA"
+  },
+  "s48": {
+   "text": "Cinco: cuando el error cuesta años.",
+   "generation_id": "hYbTpjugl43E8i0utzaT"
+  },
+  "s49": {
+   "text": "Hasta aquí, risas. Pero hay un lugar donde un recuerdo decide una vida: un juicio.",
+   "generation_id": "XYorRlz003fBSN1qROQ5"
+  },
+  "s50": {
+   "text": "En Estados Unidos, el ADN permitió revisar condenas viejas. Y aparecieron cientos de inocentes.",
+   "generation_id": "OdfNEllpPKsYG5kix5KD"
+  },
+  "s51": {
+   "text": "De las primeras trescientas setenta y cinco condenas anuladas así, sesenta y nueve por ciento tenía un testigo equivocado.",
+   "generation_id": "JaEG9KY2NISIOWJ7w7jo"
+  },
+  "s52": {
+   "text": "¿Es que mentían? No. Muchos estaban convencidos. Miraron una cara y la reconocieron… mal.",
+   "generation_id": "SdEtmeUwFhy3VWevX65o"
+  },
+  "s53": {
+   "text": "¿La lección? Un testigo muy seguro no siempre es un testigo exacto.",
+   "generation_id": "iS7YoH04lEpMSwGM6OWv"
+  },
+  "s54": {
+   "text": "Seis: ¿por qué está hecha así?",
+   "generation_id": "zMJjPQ8hl9XAuLQDqTTn"
+  },
+  "s55": {
+   "text": "¿Cómo puede fallar tanto algo que usamos todo el día? ¿Está rota?",
+   "generation_id": "sRE0ZvJP6ibt1EQIbUBF"
+  },
+  "s56": {
+   "text": "No. El problema es que la imaginamos como una cámara. ¡Y es más bien una receta!",
+   "generation_id": "IiuXMrJl9HowzMm1IXa6"
+  },
+  "s57": {
+   "text": "Cada vez que recuerdas, la cocinas de nuevo. ¡Con lo que haya en casa ese día!",
+   "generation_id": "IKdr1xmgqUCNoJUftRtZ"
+  },
+  "s58": {
+   "text": "Un poco de lo que viste. Algo que te contaron. Una foto. ¡Y lo que sientes hoy!",
+   "generation_id": "KoVW4F3k9ah72eo5ttwr"
+  },
+  "s59": {
+   "text": "En el año dos mil, un experimento con ratas encontró algo que nadie esperaba.",
+   "generation_id": "VYwXrCGptBDy5riUHM0k"
+  },
+  "s60": {
+   "text": "Al recordar un susto, ese recuerdo volvía a ser frágil por un rato. Como cemento fresco.",
+   "generation_id": "xju3OYkb5hJsfoy9pM2S"
+  },
+  "s61": {
+   "text": "¿Y si lo interrumpían justo ahí? El recuerdo no volvía a fijarse. Se debilitaba.",
+   "generation_id": "JpYvzyBtG0FnEq10r9Rn"
+  },
+  "s62": {
+   "text": "¿En personas pasa igual? Hay pistas, pero la evidencia es limitada. Lo dejo con signo de pregunta.",
+   "generation_id": "1rhv1wWvVehS1TnPdIJC"
+  },
+  "s63": {
+   "text": "¿Y para qué serviría una memoria blandita? Una hipótesis muy linda: para el futuro.",
+   "generation_id": "Wm8O01qTkiZ0FSuSe6Pt"
+  },
+  "s64": {
+   "text": "Con las mismas piezas con las que armas el ayer, imaginas el mañana. ¡La entrevista, el viaje, la cita!",
+   "generation_id": "7PeLsHzKHHrvf38qPjuW"
+  },
+  "s65": {
+   "text": "Una cámara perfecta solo sabría repetir. La tuya inventa. ¡A veces, de más!",
+   "generation_id": "pq2R8Yrg7kHQKFwJbGC4"
+  },
+  "s66": {
+   "text": "Siete: ¡la prueba!",
+   "generation_id": "FFgq36vV3SmEn9LN2OZ8"
+  },
+  "s67": {
+   "text": "¿Te acuerdas de las siete palabras? Sin volver atrás. ¿Estaba azúcar?",
+   "generation_id": "0EaL0W74J5NzQSBRS7Kc"
+  },
+  "s68": {
+   "text": "Sí, estaba. Muy bien. ¿Y diente? También. Ahora, la última.",
+   "generation_id": "Di9C6e8lvdllaprk0oln"
+  },
+  "s69": {
+   "text": "¿Estaba la palabra… dulce? Piénsalo un segundo. ¿La escuchas en mi voz?",
+   "generation_id": "yQHwUFoRPTh4A92YeBBp"
+  },
+  "s70": {
+   "text": "No. Nunca la dije. Si la recordaste, acabas de fabricar un recuerdo. Bienvenido al club.",
+   "generation_id": "eiOCslLQwP2YO6wbf2NU"
+  },
+  "s71": {
+   "text": "Es un club enorme: con listas así, en el laboratorio llegó a caer hasta un ochenta por ciento.",
+   "generation_id": "1qh8bgYUUlJc9WowAy3y"
+  },
+  "s72": {
+   "text": "Tu cerebro no guardó las palabras. Guardó la idea. ¿Y cuál era la idea? Dulce.",
+   "generation_id": "hM4ZNe2AauCsLOkzmz5P"
+  },
+  "s73": {
+   "text": "Ocho: qué hacer con esto.",
+   "generation_id": "0pg6BN1UAeJCK8GDuGsr"
+  },
+  "s74": {
+   "text": "¿Algo importa de verdad? Escríbelo el mismo día. Tu yo del futuro va a discutir con tu letra.",
+   "generation_id": "kzjKOuI9yoNNmjfttIze"
+  },
+  "s75": {
+   "text": "Si le preguntas a alguien qué pasó, no le regales la respuesta. Di: ¿qué viste? Y cállate.",
+   "generation_id": "8mD5JF6zEy72CS5J9bvP"
+  },
+  "s76": {
+   "text": "Y en la próxima pelea por quién dijo qué… respira. Puede que los dos estén seguros y equivocados.",
+   "generation_id": "Ue8otiWX0iXOeaq8nTSX"
+  },
+  "s77": {
+   "text": "Tu memoria no es una mentirosa. Es una narradora. ¡Muy buena! Con demasiada confianza.",
+   "generation_id": "zqCEks5e0E97hK8vJ7HN"
+  },
+  "s78": {
+   "text": "¿Qué historia que pasó en tu familia nadie recuerda igual? Cuéntamela. Prometo no haber estado ahí.",
+   "generation_id": "0w7weQ1x0XR4uH0jxURH"
+  }
+ }
+}

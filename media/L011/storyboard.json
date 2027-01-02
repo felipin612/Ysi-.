@@ -52,7 +52,9 @@
     "Azúcar",
     "Amargo"
    ],
-   "escenario_marca": false
+   "escenario_marca": false,
+   "personaje_escala": 1.6,
+   "personaje_x": 440
   },
   {
    "id": "s03",
@@ -70,7 +72,9 @@
     "Sabor",
     "Diente"
    ],
-   "escenario_marca": false
+   "escenario_marca": false,
+   "personaje_escala": 1.6,
+   "personaje_x": 440
   },
   {
    "id": "s04",
@@ -79,7 +83,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Mientras tanto, te voy a mostrar por qué tu recuerdo más *seguro* puede ser falso.",
+   "narracion": "¿Y mientras tanto? Te muestro por qué tu recuerdo más *seguro* puede ser falso.",
    "iconos": [],
    "stickers": [
     {
@@ -213,7 +217,9 @@
      "etiqueta_valor": "66"
     }
    ],
-   "escenario_marca": false
+   "escenario_marca": false,
+   "personaje_escala": 1.6,
+   "personaje_x": 440
   },
   {
    "id": "s11",
@@ -222,7 +228,7 @@
    "escenario": "interior",
    "tema": "noche",
    "voz": "el_luca",
-   "narracion": "Mismo choque. Mismos autos. Lo único que cambió fue un *verbo*.",
+   "narracion": "Mismo choque. Mismos autos. ¡Lo único que cambió fue un *verbo*!",
    "iconos": [],
    "stickers": [
     {
@@ -240,7 +246,7 @@
    "escenario": "interior",
    "tema": "noche",
    "voz": "el_luca",
-   "narracion": "¿Y una semana después? Ahí se pone raro. Les preguntan: ¿viste *vidrios* rotos?",
+   "narracion": "Repiten la prueba con otro grupo. ¿Y una semana después? Les preguntan: ¿viste *vidrios* rotos?",
    "iconos": [],
    "dibujo": {
     "tipo": "vidrio_roto",
@@ -401,7 +407,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Dos psicólogos les piden a sus alumnos que escriban dónde estaban y cómo se *enteraron*.",
+   "narracion": "Dos psicólogos les piden algo a sus alumnos: ¡escriban ya dónde estaban y cómo se *enteraron*!",
    "iconos": [],
    "dibujo": {
     "tipo": "hoja_escribe",
@@ -445,7 +451,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "De cuarenta personas, once cambiaron *todas* las respuestas. Dónde estaban, a qué hora, quién les contó. Todas.",
+   "narracion": "De cuarenta personas, once cambiaron *todas* las respuestas. ¿Dónde estaban? ¿A qué hora? ¿Quién les contó? Todas.",
    "iconos": [],
    "stickers": [
     {
@@ -527,7 +533,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Y aquí viene la trampa: pasaron diez años y la *seguridad* seguía alta. Casi intacta.",
+   "narracion": "Y aquí viene la trampa: pasaron diez años, ¿y la *seguridad*? Seguía alta.",
    "iconos": [],
    "stickers": [
     {
@@ -587,7 +593,7 @@
    "escenario": "interior",
    "tema": "neon",
    "voz": "el_luca",
-   "narracion": "Tres: perdido en el *shopping*.",
+   "narracion": "Tres: perdido en el centro *comercial*.",
    "iconos": [],
    "stickers": [
     {
@@ -596,7 +602,7 @@
      "grande": true
     }
    ],
-   "texto": "3 · Perdido en el *shopping*",
+   "texto": "3 · Perdido en el centro *comercial*",
    "escenario_marca": true
   },
   {
@@ -623,7 +629,7 @@
    "escenario": "interior",
    "tema": "neon",
    "voz": "el_luca",
-   "narracion": "En los noventa lo intentaron. A cada persona le contaron cuatro historias de su *infancia*.",
+   "narracion": "En los noventa, ¡lo intentaron! A cada persona le contaron cuatro historias de su *infancia*.",
    "iconos": [],
    "stickers": [
     {
@@ -687,7 +693,7 @@
    "escenario": "interior",
    "tema": "neon",
    "voz": "el_luca",
-   "narracion": "En dos mil veintitrés lo repitieron con ciento veintitrés personas. Dio todavía *más*: treinta y cinco.",
+   "narracion": "En dos mil veintitrés lo repitieron con ciento veintitrés personas. Dio todavía *más*: treinta y cinco por ciento.",
    "iconos": [],
    "stickers": [
     {
@@ -772,7 +778,7 @@
    "escenario": "interior",
    "tema": "neon",
    "voz": "el_luca",
-   "narracion": "Y ninguna contó un recuerdo falso de *punta a punta*. Eran pedazos, dudas, algún detalle suelto.",
+   "narracion": "Y ninguna contó un recuerdo falso de *punta a punta*. ¿Entonces? Eran pedazos, dudas, algún detalle suelto.",
    "iconos": [],
    "dibujo": {
     "tipo": "rompecabezas",
@@ -1059,7 +1065,7 @@
    "escenario": "interior",
    "tema": "noche",
    "voz": "el_luca",
-   "narracion": "No es que *mintieran*. Muchos estaban convencidos. Miraron una cara y la reconocieron… mal.",
+   "narracion": "¿Es que *mentían*? No. Muchos estaban convencidos. Miraron una cara y la reconocieron… mal.",
    "iconos": [],
    "stickers": [
     {
@@ -1081,7 +1087,7 @@
    "escenario": "interior",
    "tema": "noche",
    "voz": "el_luca",
-   "narracion": "Por eso, un testigo muy seguro no siempre es un testigo *exacto*. Son dos cosas distintas.",
+   "narracion": "¿La lección? Un testigo muy seguro no siempre es un testigo *exacto*.",
    "iconos": [],
    "stickers": [
     {
@@ -1141,7 +1147,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "No. El problema es que la imaginamos como una cámara. Y es más bien una *receta*.",
+   "narracion": "No. El problema es que la imaginamos como una cámara. ¡Y es más bien una *receta*!",
    "iconos": [],
    "dibujo": {
     "tipo": "olla_recuerdo",
@@ -1157,7 +1163,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Cada vez que recuerdas, la cocinas de *nuevo*. Con lo que hay en la heladera ese día.",
+   "narracion": "Cada vez que recuerdas, la cocinas de *nuevo*. ¡Con lo que haya en casa ese día!",
    "iconos": [],
    "dibujo": {
     "tipo": "olla_recuerdo",
@@ -1178,7 +1184,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Un poco de lo que viste. Algo que te *contaron*. Una foto. Y lo que sientes hoy.",
+   "narracion": "Un poco de lo que viste. Algo que te *contaron*. Una foto. ¡Y lo que sientes hoy!",
    "iconos": [],
    "dibujo": {
     "tipo": "olla_recuerdo",
@@ -1241,7 +1247,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Y si en ese momento lo interrumpían, el recuerdo no volvía a *fijarse*. Se debilitaba.",
+   "narracion": "¿Y si lo interrumpían justo ahí? El recuerdo no volvía a *fijarse*. Se debilitaba.",
    "iconos": [],
    "dibujo": {
     "tipo": "cemento_huella",
@@ -1301,7 +1307,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Con las mismas piezas con las que armas el ayer, imaginas el *mañana*. La entrevista, el viaje, la cita.",
+   "narracion": "Con las mismas piezas con las que armas el ayer, imaginas el *mañana*. ¡La entrevista, el viaje, la cita!",
    "iconos": [],
    "dibujo": {
     "tipo": "rompecabezas",
@@ -1322,7 +1328,7 @@
    "escenario": "interior",
    "tema": "ocaso",
    "voz": "el_luca",
-   "narracion": "Una cámara perfecta solo sabría repetir. La tuya *inventa*. A veces, de más.",
+   "narracion": "Una cámara perfecta solo sabría repetir. La tuya *inventa*. ¡A veces, de más!",
    "iconos": [],
    "stickers": [
     {
@@ -1459,7 +1465,7 @@
    "escenario": "interior",
    "tema": "neon",
    "voz": "el_luca",
-   "narracion": "Tu cerebro no guardó las palabras. Guardó la *idea*. Y la idea era… dulce.",
+   "narracion": "Tu cerebro no guardó las palabras. Guardó la *idea*. ¿Y cuál era la idea? Dulce.",
    "iconos": [],
    "stickers": [
     {
@@ -1501,7 +1507,7 @@
    "escenario": "interior",
    "tema": "flat",
    "voz": "el_luca",
-   "narracion": "Si algo importa de verdad, escríbelo el mismo *día*. Tu yo del futuro va a discutir con tu letra.",
+   "narracion": "¿Algo importa de verdad? Escríbelo el mismo *día*. Tu yo del futuro va a discutir con tu letra.",
    "iconos": [],
    "dibujo": {
     "tipo": "hoja_escribe",
@@ -1543,7 +1549,7 @@
    "escenario": "interior",
    "tema": "flat",
    "voz": "el_luca",
-   "narracion": "Y en la próxima pelea por quién dijo qué… baja un cambio. Puede que los *dos* estén seguros y equivocados.",
+   "narracion": "Y en la próxima pelea por quién dijo qué… respira. Puede que los *dos* estén seguros y equivocados.",
    "iconos": [],
    "stickers": [
     {
@@ -1561,7 +1567,7 @@
    "escenario": "interior",
    "tema": "flat",
    "voz": "el_luca",
-   "narracion": "Tu memoria no es una mentirosa. Es una *narradora*. Muy buena. Con demasiada confianza.",
+   "narracion": "Tu memoria no es una mentirosa. Es una *narradora*. ¡Muy buena! Con demasiada confianza.",
    "iconos": [],
    "dibujo": {
     "tipo": "cabeza_recuerdo",
@@ -1581,7 +1587,7 @@
    "escenario": "interior",
    "tema": "flat",
    "voz": "el_luca",
-   "narracion": "¿Qué historia de tu familia nadie *recuerda* igual? Cuéntamela. Prometo no haber estado ahí.",
+   "narracion": "¿Qué historia que *pasó* en tu familia nadie recuerda igual? Cuéntamela. Prometo no haber estado ahí.",
    "iconos": [],
    "dibujo": {
     "tipo": "pez_crece",
