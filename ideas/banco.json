@@ -2418,12 +2418,14 @@
     "serie": 8
    },
    "puntaje_total": 72.0,
-   "estado": "banco",
+   "estado": "en_produccion",
    "formato": "corto",
    "creada": "2026-12-30",
    "creada_por": "tendencias (t014)",
-   "nota": "Objeto a la vista (punto 11 de data/ceo/ideas.md). Ningún dato verificado todavía.",
-   "piezas": []
+   "nota": "Objeto a la vista (punto 11 de data/ceo/ideas.md). Ningún dato verificado todavía. | 02/01: verificada y producida como S073.",
+   "piezas": [
+    "S073"
+   ]
   },
   {
    "id": "I109",
@@ -2569,6 +2571,50 @@
    "creada": "2027-01-01",
    "creada_por": "tendencias (t015)",
    "nota": "Salió de la verificación de S072. Datos por verificar.",
+   "piezas": []
+  },
+  {
+   "id": "I117",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué la otra fila siempre avanza más rápido?",
+   "serie": "datos",
+   "puntajes": {},
+   "puntaje_total": 75.0,
+   "estado": "en_produccion",
+   "formato": "corto",
+   "creada": "2027-01-02",
+   "creada_por": "temas (ciclo 02/01)",
+   "nota": "Le pasa a todo el mundo; cuenta simple con giro. Verificada y producida como S074.",
+   "piezas": [
+    "S074"
+   ]
+  },
+  {
+   "id": "I118",
+   "categoria": "D",
+   "titulo_provisional": "¿Por qué el tanque de nafta está de un lado en unos autos y del otro en otros?",
+   "serie": "datos",
+   "puntajes": {},
+   "puntaje_total": 70.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2027-01-02",
+   "creada_por": "temas (ciclo 02/01)",
+   "nota": "Salió de la verificación de S073: ninguna de las 5 páginas lo explica y circulan inventos. Buscar fuente técnica; sin ella, no se hace.",
+   "piezas": []
+  },
+  {
+   "id": "I119",
+   "categoria": "C",
+   "titulo_provisional": "¿Por qué el ascensor siempre viene del lado contrario?",
+   "serie": "datos",
+   "puntajes": {},
+   "puntaje_total": 72.0,
+   "estado": "banco",
+   "formato": "corto",
+   "creada": "2027-01-02",
+   "creada_por": "temas (ciclo 02/01)",
+   "nota": "Pariente de S074 (paradoja del ascensor, Gamow y Stern). Ningún dato verificado todavía. Dejar pasar 3 semanas desde S074.",
    "piezas": []
   }
  ],
