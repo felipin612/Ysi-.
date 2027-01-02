@@ -509,14 +509,6 @@
    "audio": "media/S073/voz/s05.wav",
    "pausa": 0.22,
    "dur": 4.24,
-   "stickers": [
-    {
-     "n": "auto",
-     "en": "auto",
-     "a": 36
-    }
-   ],
-   "stickers_auto": true,
    "acentos": [
     {
      "f": 52,
@@ -527,7 +519,15 @@
      "tipo": "golpe",
      "w": "equivocado"
     }
-   ]
+   ],
+   "stickers": [
+    {
+     "n": "auto",
+     "en": "auto",
+     "a": 36
+    }
+   ],
+   "stickers_auto": true
   },
   {
    "id": "s06",
@@ -617,6 +617,13 @@
    "audio": "media/S073/voz/s06.wav",
    "pausa": 0.22,
    "dur": 3.0,
+   "acentos": [
+    {
+     "f": 54,
+     "tipo": "golpe",
+     "w": "agua"
+    }
+   ],
    "stickers": [
     {
      "n": "gota",
@@ -624,14 +631,7 @@
      "a": 51
     }
    ],
-   "stickers_auto": true,
-   "acentos": [
-    {
-     "f": 54,
-     "tipo": "golpe",
-     "w": "agua"
-    }
-   ]
+   "stickers_auto": true
   },
   {
    "id": "s07",

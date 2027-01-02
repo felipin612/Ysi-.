@@ -4,12 +4,38 @@
   "S073",
   "S074"
  ],
- "estado": "pendiente",
- "intentos": 1,
+ "estado": "listo",
+ "intentos": 2,
  "creado": "2027-01-02T08:20:00-03:00",
  "creado_por": "director",
  "nota": "Shorts del 04/01: S073 (flechita del surtidor, D, noche, 12:30 IG y 13:00 TikTok) y S074 (la otra fila, C, stickman, 19:30 IG y 21:00 TikTok). MOTOR 2D, voz Marcos, 26 tomas del conector, portadas con arte de ElevenLabs. GUION OK, MINIATURA OK, cuadros y portadas mirados antes de subir. 2.º intento: título de S073 acortado (71 caracteres, tope 70).",
- "inicio": "2027-01-02T08:12:42-03:00",
- "resultados": {},
- "error": "RuntimeError: GATE FAIL S073"
+ "inicio": "2027-01-02T08:26:00-03:00",
+ "resultados": {
+  "S073": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S073.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S073_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S073/S073.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S073/S073_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S073/S073_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S073/S073_mini_movil.jpg",
+   "duracion": 51.44,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 477
+  },
+  "S074": {
+   "video_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S074.mp4",
+   "miniatura_url": "https://raw.githubusercontent.com/felipin612/Ysi-./publicar/S074_mini.jpg",
+   "archivo": "https://github.com/felipin612/Ysi-./releases/download/p-S074/S074.mp4",
+   "hoja_control": "https://github.com/felipin612/Ysi-./releases/download/p-S074/S074_qc.jpg",
+   "portada": "https://github.com/felipin612/Ysi-./releases/download/p-S074/S074_portada.jpg",
+   "vista_movil": "https://github.com/felipin612/Ysi-./releases/download/p-S074/S074_mini_movil.jpg",
+   "duracion": 46.78,
+   "formato": "9:16",
+   "motor": "motor2d",
+   "segundos": 432
+  }
+ },
+ "error": "RuntimeError: GATE FAIL S073",
+ "fin": "2027-01-02T08:41:09-03:00"
 }

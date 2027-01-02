@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S074",
+  "fecha": "2027-01-02T08:40:45-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S074_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S074_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.225,
+   "bordes": 0.192,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "diagonal",
+   "paleta": "sol",
+   "pose": "susto"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'Vos clavado en la fila mientras la de al lado vuela'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "3 palabras en 'Siempre *la otra*' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: ['siempre', 'otra']"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "diagonal (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'reloj'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('diagonal', 'sol', 'susto') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'diagonal' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.225 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "aviso",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.192 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

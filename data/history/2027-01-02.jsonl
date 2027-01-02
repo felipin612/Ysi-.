@@ -9,3 +9,23 @@
 {"t": "2027-01-02T08:20:26-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S073 (primer cuadro del video)"]}
 {"t": "2027-01-02T08:20:26-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S073", "50"]}
 {"t": "2027-01-02T08:20:37-03:00", "trabajador": "calidad", "accion": "set", "datos": ["con_errores", "S073: GATE FAIL", "100", "S073 no pasó el control (ver data/qc/S073.json)"]}
+{"t": "2027-01-02T08:26:00-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S073", "10"]}
+{"t": "2027-01-02T08:26:05-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S073"]}
+{"t": "2027-01-02T08:26:06-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S073 (51s)", "40"]}
+{"t": "2027-01-02T08:30:52-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S073 (motor2d)"]}
+{"t": "2027-01-02T08:30:52-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S073", "50"]}
+{"t": "2027-01-02T08:31:40-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S073 (DeepFilterNet3)", "55"]}
+{"t": "2027-01-02T08:33:02-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S073: aplicada"]}
+{"t": "2027-01-02T08:33:11-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S073 (primer cuadro del video)"]}
+{"t": "2027-01-02T08:33:11-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S073", "50"]}
+{"t": "2027-01-02T08:33:22-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S073: GATE PASS"]}
+{"t": "2027-01-02T08:33:57-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Narración S074", "10"]}
+{"t": "2027-01-02T08:34:38-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Narración S074"]}
+{"t": "2027-01-02T08:34:39-03:00", "trabajador": "editor", "accion": "set", "datos": ["trabajando", "Render S074 (47s)", "40"]}
+{"t": "2027-01-02T08:38:53-03:00", "trabajador": "editor", "accion": "set", "datos": ["completado", "Render S074 (motor2d)"]}
+{"t": "2027-01-02T08:38:53-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["trabajando", "Portada y miniatura S074", "50"]}
+{"t": "2027-01-02T08:39:30-03:00", "trabajador": "voz", "accion": "set", "datos": ["trabajando", "Limpieza de audio S074 (DeepFilterNet3)", "55"]}
+{"t": "2027-01-02T08:40:36-03:00", "trabajador": "voz", "accion": "set", "datos": ["completado", "Limpieza de audio S074: aplicada"]}
+{"t": "2027-01-02T08:40:45-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S074 (primer cuadro del video)"]}
+{"t": "2027-01-02T08:40:45-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S074", "50"]}
+{"t": "2027-01-02T08:40:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S074: GATE PASS"]}

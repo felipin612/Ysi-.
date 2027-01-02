@@ -1,0 +1,132 @@
+{
+ "pieza": "S074",
+ "variante_elegida": "doble_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.466,
+  "BAK": 4.158,
+  "OVRL": 3.27,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.481,
+   "BAK": 4.183,
+   "OVRL": 3.295,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.475,
+   "BAK": 4.182,
+   "OVRL": 3.291,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "doble_pasada": {
+   "SIG": 3.482,
+   "BAK": 4.194,
+   "OVRL": 3.301,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.48,
+   "BAK": 4.191,
+   "OVRL": 3.297,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.5
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.481,
+   "BAK": 4.199,
+   "OVRL": 3.301,
+   "tramos": 5,
+   "soplido_reduccion_db": 6.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.475,
+   "BAK": 4.198,
+   "OVRL": 3.296,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.5
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.478,
+  "BAK": 4.197,
+  "OVRL": 3.297,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.5,
+  "despues": -11.2,
+  "reduccion_db": 6.7,
+  "cuadros": 95
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 39.12,
+   "300-1000Hz": 42.06,
+   "1000-3000Hz": 35.43,
+   "3000-6000Hz": 29.65,
+   "6000-10000Hz": 19.49,
+   "10000-16000Hz": 7.7
+  },
+  "despues": {
+   "80-300Hz": 38.69,
+   "300-1000Hz": 41.57,
+   "1000-3000Hz": 34.86,
+   "3000-6000Hz": 29.12,
+   "6000-10000Hz": 18.9,
+   "10000-16000Hz": 6.0
+  },
+  "cambio_db": {
+   "80-300Hz": -0.43,
+   "300-1000Hz": -0.49,
+   "1000-3000Hz": -0.57,
+   "3000-6000Hz": -0.53,
+   "6000-10000Hz": -0.59,
+   "10000-16000Hz": -1.7
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -23.6,
+  "correlacion_con_espectro_de_voz": 0.988
+ },
+ "whisper": {
+  "palabras_antes": 156,
+  "palabras_despues": 156,
+  "diferencia": 0.0,
+  "antes": "La otra fila va más rápido y la matemática te da la razón. ¿Mala suerte? ¿Una maldición del súper? No, es una cuenta. Hay tres cajas parecidas, elegís una, ya está, te la jugaste. Que justo sea la más rápida, una chance de tres. O sea, dos de cada tres veces otra fila te gana y vos mirando. Pero en la ruta pasa algo más raro, ahí te engañan los ojos. Resulta que 120 estudiantes miraron un vídeo de",
+  "despues": "La otra fila va más rápido, y la matemática te da la razón. ¿Mala suerte? ¿Una maldición del súper? No, es una cuenta. Hay tres cajas parecidas, elegís una, ya está, te la jugaste. Que justo sea la más rápida, una chance de tres. O sea, dos de cada tres veces otra fila te gana y vos mirando. Pero en la ruta pasa algo más raro, ahí te engañan los ojos. Resulta que 120 estudiantes miraron un vídeo d"
+ },
+ "sonoridad": {
+  "original_lufs": -15.0,
+  "original_tp": -1.6,
+  "final_lufs": -15.0,
+  "final_tp": -1.7
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 46.869,
+  "duracion_despues": 46.869,
+  "cuadros_antes": 1405,
+  "cuadros_despues": 1405,
+  "aac_kbps_antes": 110,
+  "aac_kbps_despues": 171,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}
