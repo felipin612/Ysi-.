@@ -3,8 +3,8 @@
  "plataforma": "instagram",
  "post_id": "6b364154bb0f54f22dd57e0b",
  "programado": "2027-01-02T12:30:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://www.instagram.com/reel/DhstSAKOqLa/",
+ "estado": "publicado",
  "registrado": "2026-12-31T08:50:51-03:00",
  "sha256": "2cc8cb08a4ccd2ceaed15c5f92e1c1c87f9de93180508aafa6e4d873f02f9840",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I102",
  "titulo": "¿El chocolate da granitos? El estudio que lo salvó tenía un problema",
  "duracion": 45.09,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "url": "https://www.instagram.com/reel/DhstSAKOqLa/"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "publicado_en": "2027-01-02T12:34:44-03:00"
+  }
+ ],
+ "publicado_en": "2027-01-02T12:34:44-03:00"
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T08:42:57-03:00",
+ "actualizado": "2027-01-02T15:16:39-03:00",
  "trabajadores": {
   "director": {
    "estado": "completado",
@@ -91,25 +91,25 @@
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "L010 (04/01 18:00) y S056 (04/01 12:30) subidos, procesados y con miniatura",
+   "tarea": "S048 (01/01 18:00) y S033 (02/01 12:30) publicados por Composio; S057 18:00 programado; YouTube cubierto hasta 04/01. Comentario con enlace al largo: sin herramienta (Windsor no comenta como canal), pendiente",
    "progreso": 100,
-   "ultima_actividad": "2027-01-02T08:42:57-03:00",
+   "ultima_actividad": "2027-01-02T15:16:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "tiktok": {
    "estado": "completado",
-   "tarea": "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores",
+   "tarea": "S068 y S069 publicados; S070 21:00 y S071–S074 programados",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T15:16:10-03:00",
+   "ultima_actividad": "2027-01-02T15:16:39-03:00",
    "errores": [],
    "pendientes": []
   },
   "instagram": {
    "estado": "completado",
-   "tarea": "S066 y S067 publicados; S068–S072 programados en Buffer, sin errores",
+   "tarea": "S068 y S069 publicados; S070 19:30 y S071–S074 programados",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T15:16:10-03:00",
+   "ultima_actividad": "2027-01-02T15:16:39-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -123,9 +123,9 @@
   },
   "automatizaciones": {
    "estado": "completado",
-   "tarea": "Vigilancia 01/01 15:15: fallas de Producción de las 11:10 (PyAV) ya resueltas en la corrida 53130796476; sin workflows caídos",
+   "tarea": "Vigilancia 02/01 15:15: Producción sin fallas desde el 01/01 (P068–P070 listos); Buffer 3 canales conectados, 0 errores nuevos",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T15:16:09-03:00",
+   "ultima_actividad": "2027-01-02T15:16:39-03:00",
    "errores": [],
    "pendientes": []
   },

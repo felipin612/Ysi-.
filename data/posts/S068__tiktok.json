@@ -3,8 +3,8 @@
  "plataforma": "tiktok",
  "post_id": "6b34fcb01ce30ac4b7e3749b",
  "programado": "2027-01-01T21:00:00-03:00",
- "url": null,
- "estado": "programado",
+ "url": "https://tiktok.com/@y.si521/video/7725994239707876628",
+ "estado": "publicado",
  "registrado": "2026-12-30T09:44:45-03:00",
  "sha256": "522e88a7abadc096314b2c4b6c00e63647f738246192320b69dd6557bbc08ab9",
  "formato": "9:16",
@@ -13,5 +13,20 @@
  "idea": "I104",
  "titulo": "¿Para qué sirve el agujerito de la tapa de la birome?",
  "duracion": 39.99,
- "largo_relacionado": null
+ "largo_relacionado": null,
+ "cambios": [
+  {
+   "t": "2027-01-02T15:15:54-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2027-01-02T15:15:54-03:00",
+   "url": "https://tiktok.com/@y.si521/video/7725994239707876628"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "publicado_en": "2027-01-01T21:05:08-03:00"
+  }
+ ],
+ "publicado_en": "2027-01-01T21:05:08-03:00"
 }

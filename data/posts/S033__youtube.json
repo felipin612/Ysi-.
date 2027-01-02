@@ -3,8 +3,8 @@
  "plataforma": "youtube",
  "post_id": "6b3244d7c62895d0de69ef3c",
  "programado": "2027-01-02T12:30:00-03:00",
- "url": "https://www.youtube.com/watch?v=kCUokp45iH0",
- "estado": "programado",
+ "url": "https://www.youtube.com/shorts/kCUokp45iH0",
+ "estado": "publicado",
  "registrado": "2026-12-28T08:16:02-03:00",
  "sha256": "e807eb069d2e652573f473056911bbae92b585533eaec187b98b4a242f94138c",
  "formato": "9:16",
@@ -50,6 +50,18 @@
   {
    "t": "2027-01-01T08:10:59-03:00",
    "programado": "2027-01-02T12:30:00-03:00"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "estado": "publicado"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "url": "https://www.youtube.com/shorts/kCUokp45iH0"
+  },
+  {
+   "t": "2027-01-02T15:15:55-03:00",
+   "publicado_en": "2027-01-02T12:30:16-03:00"
   }
  ],
  "video_id": "kCUokp45iH0",
@@ -58,5 +70,6 @@
  "etiquetas": "ok",
  "tanda": "vieja",
  "hora_salida": "12:30",
- "primera_frase": "afirma"
+ "primera_frase": "afirma",
+ "publicado_en": "2027-01-02T12:30:16-03:00"
 }
