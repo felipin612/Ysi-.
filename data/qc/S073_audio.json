@@ -1,0 +1,132 @@
+{
+ "pieza": "S073",
+ "variante_elegida": "df_compuerta_p30_f2.5",
+ "dnsmos_antes": {
+  "SIG": 3.458,
+  "BAK": 4.021,
+  "OVRL": 3.195,
+  "tramos": 5
+ },
+ "dnsmos_variantes": {
+  "sin_limite": {
+   "SIG": 3.522,
+   "BAK": 4.107,
+   "OVRL": 3.292,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.0
+  },
+  "limite_30dB": {
+   "SIG": 3.528,
+   "BAK": 4.118,
+   "OVRL": 3.302,
+   "tramos": 5,
+   "soplido_reduccion_db": 1.9
+  },
+  "doble_pasada": {
+   "SIG": 3.517,
+   "BAK": 4.102,
+   "OVRL": 3.286,
+   "tramos": 5,
+   "soplido_reduccion_db": 2.5
+  },
+  "df_compuerta_p30_f2.5": {
+   "SIG": 3.515,
+   "BAK": 4.128,
+   "OVRL": 3.293,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.4
+  },
+  "doble_compuerta_p30_f2.5": {
+   "SIG": 3.505,
+   "BAK": 4.11,
+   "OVRL": 3.277,
+   "tramos": 5,
+   "soplido_reduccion_db": 7.7
+  },
+  "doble_compuerta_p30_f4.0": {
+   "SIG": 3.5,
+   "BAK": 4.108,
+   "OVRL": 3.271,
+   "tramos": 5,
+   "soplido_reduccion_db": 8.6
+  }
+ },
+ "dnsmos_final": {
+  "SIG": 3.509,
+  "BAK": 4.124,
+  "OVRL": 3.286,
+  "tramos": 5
+ },
+ "soplido_entre_palabras_2_12kHz_db_relativo": {
+  "antes": -4.0,
+  "despues": -11.4,
+  "reduccion_db": 7.4,
+  "cuadros": 111
+ },
+ "voz_por_banda_dbfs": {
+  "antes": {
+   "80-300Hz": 38.98,
+   "300-1000Hz": 41.74,
+   "1000-3000Hz": 35.03,
+   "3000-6000Hz": 29.78,
+   "6000-10000Hz": 20.12,
+   "10000-16000Hz": 9.49
+  },
+  "despues": {
+   "80-300Hz": 38.78,
+   "300-1000Hz": 41.5,
+   "1000-3000Hz": 34.69,
+   "3000-6000Hz": 29.44,
+   "6000-10000Hz": 19.76,
+   "10000-16000Hz": 8.49
+  },
+  "cambio_db": {
+   "80-300Hz": -0.2,
+   "300-1000Hz": -0.24,
+   "1000-3000Hz": -0.34,
+   "3000-6000Hz": -0.34,
+   "6000-10000Hz": -0.36,
+   "10000-16000Hz": -1.0
+  }
+ },
+ "quitado": {
+  "nivel_relativo_a_voz_db": -26.9,
+  "correlacion_con_espectro_de_voz": 0.976
+ },
+ "whisper": {
+  "palabras_antes": 156,
+  "palabras_despues": 156,
+  "diferencia": 0.0,
+  "antes": "Hay una flechita en tu auto que nació de una mojadura. ¿La viste? Está en el tablero, pegada al dibujito del surtidor. Te dice de qué lado está la tapa del tanque. Nada más y nada menos. 1986. Lleve y Jim Moylan trabaja en Ford. Frena en el surtidor con un auto de la empresa, del lado equivocado. ¿Le toca mover el auto y cargar bajo el agua? ¿Te suena? Vuelve a la oficina y, sin sacarse el abrigo,",
+  "despues": "Hay una flechita en tu auto que nació de una mojadura. ¿La viste? Está en el tablero, pegada al dibujito del surtidor. Te dice de qué lado está la tapa del tanque. Nada más y nada menos. 1986. Lleve y Jim Moylan trabaja en Ford. ¿Frena en el surtidor con un auto de la empresa? Del lado equivocado. ¿Le toca mover el auto y cargar bajo el agua? ¿Te suena? Vuelve a la oficina y, sin sacarse el abrigo"
+ },
+ "sonoridad": {
+  "original_lufs": -15.1,
+  "original_tp": -1.9,
+  "final_lufs": -15.1,
+  "final_tp": -2.0
+ },
+ "efectos": {
+  "whoosh": 0,
+  "pop": 0,
+  "whoosh_energia_explicada_min": 1,
+  "pops_que_bajan_energia_al_restar": 0,
+  "deriva_max_ms": 0,
+  "whoosh_quitados": false,
+  "whoosh_no_encontrados": [],
+  "whoosh_restantes_antes": null,
+  "whoosh_restantes_despues": null,
+  "whoosh_residuo_max_pct": null
+ },
+ "formato": {
+  "duracion_antes": 51.541,
+  "duracion_despues": 51.541,
+  "cuadros_antes": 1545,
+  "cuadros_despues": 1545,
+  "aac_kbps_antes": 108,
+  "aac_kbps_despues": 168,
+  "video_md5_igual": true
+ },
+ "aceptada": true,
+ "motivo_rechazo": null
+}

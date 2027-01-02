@@ -1,0 +1,71 @@
+[
+ {
+  "id": "S073",
+  "fecha": "2027-01-02T08:20:26-03:00",
+  "imagen": "/home/runner/work/Ysi-./Ysi-./out/S073_portada.png",
+  "vista_movil": "/home/runner/work/Ysi-./Ysi-./out/S073_mini_movil.jpg",
+  "aprobada": true,
+  "medidas": {
+   "contraste": 0.258,
+   "bordes": 0.111,
+   "alto_letra_168px": 22.9
+  },
+  "diseno": {
+   "composicion": "titular",
+   "paleta": "alerta",
+   "pose": "sorpresa"
+  },
+  "reglas": [
+   {
+    "nivel": "ok",
+    "regla": "idea",
+    "detalle": "idea: 'La flechita del tablero, enorme, bajo la lluvia'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "palabras",
+    "detalle": "2 palabras en '¡Esa *flecha*!' (ideal 2–3, máximo 4)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "no_repite_titulo",
+    "detalle": "palabras clave repetidas del título: []"
+   },
+   {
+    "nivel": "ok",
+    "regla": "composicion",
+    "detalle": "titular (válidas: heroe, personaje, numero, versus, flecha, zoom, titular, centro, reaccion, diagonal, archivo)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "protagonista",
+    "detalle": "protagonista 'auto'"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad",
+    "detalle": "diseño ('titular', 'alerta', 'sorpresa') distinto de las 3 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "variedad_composicion",
+    "detalle": "composición 'titular' distinta de las 2 anteriores"
+   },
+   {
+    "nivel": "ok",
+    "regla": "contraste",
+    "detalle": "desvío de luminancia a 168 px = 0.258 (mín 0,12; ideal ≥ 0,17)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "fondo_simple",
+    "detalle": "densidad de bordes a 168 px = 0.111 (≤ 0,16)"
+   },
+   {
+    "nivel": "ok",
+    "regla": "legible_celular",
+    "detalle": "alto de letra a 168 px ≈ 22.9 px (mín 6, ideal ≥ 8)"
+   }
+  ]
+ }
+]

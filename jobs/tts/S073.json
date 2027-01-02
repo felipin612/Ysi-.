@@ -82,5 +82,1022 @@
    "exaggeration": 0.7
   }
  ],
- "done": false
+ "done": true,
+ "motor": "chatterbox-multilingual",
+ "motores": [
+  "elevenlabs-conector"
+ ],
+ "voz": "clon-a-fiel",
+ "results": [
+  {
+   "name": "s01",
+   "file": "media/S073/voz/s01.wav",
+   "dur": 2.7,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "hay una flechita en tu auto que nacio de una mojadura"
+   },
+   "palabras": [
+    {
+     "w": "Hay",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "una",
+     "t0": 0.16,
+     "t1": 0.3
+    },
+    {
+     "w": "flechita",
+     "t0": 0.3,
+     "t1": 0.76
+    },
+    {
+     "w": "en",
+     "t0": 0.76,
+     "t1": 0.88
+    },
+    {
+     "w": "tu",
+     "t0": 0.88,
+     "t1": 0.98
+    },
+    {
+     "w": "auto",
+     "t0": 0.98,
+     "t1": 1.24
+    },
+    {
+     "w": "que",
+     "t0": 1.24,
+     "t1": 1.42
+    },
+    {
+     "w": "nació",
+     "t0": 1.42,
+     "t1": 1.76
+    },
+    {
+     "w": "de",
+     "t0": 1.76,
+     "t1": 1.88
+    },
+    {
+     "w": "una",
+     "t0": 1.88,
+     "t1": 2.0
+    },
+    {
+     "w": "mojadura.",
+     "t0": 2.0,
+     "t1": 2.46
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "file": "media/S073/voz/s02.wav",
+   "dur": 3.1,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la viste esta en el tablero pegada al dibujito del surtidor"
+   },
+   "palabras": [
+    {
+     "w": "¿La",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "viste?",
+     "t0": 0.16,
+     "t1": 0.42
+    },
+    {
+     "w": "Está",
+     "t0": 0.42,
+     "t1": 0.82
+    },
+    {
+     "w": "en",
+     "t0": 0.82,
+     "t1": 0.96
+    },
+    {
+     "w": "el",
+     "t0": 0.96,
+     "t1": 1.04
+    },
+    {
+     "w": "tablero,",
+     "t0": 1.04,
+     "t1": 1.42
+    },
+    {
+     "w": "pegada",
+     "t0": 1.42,
+     "t1": 1.76
+    },
+    {
+     "w": "al",
+     "t0": 1.76,
+     "t1": 1.88
+    },
+    {
+     "w": "dibujito",
+     "t0": 1.88,
+     "t1": 2.32
+    },
+    {
+     "w": "del",
+     "t0": 2.32,
+     "t1": 2.46
+    },
+    {
+     "w": "surtidor.",
+     "t0": 2.46,
+     "t1": 2.86
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "file": "media/S073/voz/s03.wav",
+   "dur": 3.53,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "te dice de que lado esta la tapa del tanque nada mas y nada menos"
+   },
+   "palabras": [
+    {
+     "w": "Te",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "dice",
+     "t0": 0.16,
+     "t1": 0.4
+    },
+    {
+     "w": "de",
+     "t0": 0.4,
+     "t1": 0.54
+    },
+    {
+     "w": "qué",
+     "t0": 0.54,
+     "t1": 0.64
+    },
+    {
+     "w": "lado",
+     "t0": 0.64,
+     "t1": 0.86
+    },
+    {
+     "w": "está",
+     "t0": 0.86,
+     "t1": 1.1
+    },
+    {
+     "w": "la",
+     "t0": 1.1,
+     "t1": 1.24
+    },
+    {
+     "w": "tapa",
+     "t0": 1.24,
+     "t1": 1.44
+    },
+    {
+     "w": "del",
+     "t0": 1.44,
+     "t1": 1.64
+    },
+    {
+     "w": "tanque.",
+     "t0": 1.64,
+     "t1": 1.96
+    },
+    {
+     "w": "¡Nada",
+     "t0": 2.28,
+     "t1": 2.5
+    },
+    {
+     "w": "más",
+     "t0": 2.5,
+     "t1": 2.76
+    },
+    {
+     "w": "y",
+     "t0": 2.76,
+     "t1": 2.9
+    },
+    {
+     "w": "nada",
+     "t0": 2.9,
+     "t1": 3.06
+    },
+    {
+     "w": "menos!",
+     "t0": 3.06,
+     "t1": 3.26
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "file": "media/S073/voz/s04.wav",
+   "dur": 4.44,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.917,
+    "tomas": 1,
+    "oido": "mil novecientos ochenta y seis lleve y jim moylan trabaja en ford"
+   },
+   "palabras": [
+    {
+     "w": "Mil",
+     "t0": 1.44,
+     "t1": 1.56
+    },
+    {
+     "w": "novecientos",
+     "t0": 1.56,
+     "t1": 1.68
+    },
+    {
+     "w": "ochenta",
+     "t0": 1.68,
+     "t1": 1.8
+    },
+    {
+     "w": "y",
+     "t0": 1.8,
+     "t1": 1.92
+    },
+    {
+     "w": "seis.",
+     "t0": 1.92,
+     "t1": 2.04
+    },
+    {
+     "w": "Llueve,",
+     "t0": 2.04,
+     "t1": 2.64
+    },
+    {
+     "w": "y",
+     "t0": 2.64,
+     "t1": 2.94
+    },
+    {
+     "w": "Jim",
+     "t0": 2.94,
+     "t1": 3.16
+    },
+    {
+     "w": "Moylan",
+     "t0": 3.16,
+     "t1": 3.48
+    },
+    {
+     "w": "trabaja",
+     "t0": 3.48,
+     "t1": 3.92
+    },
+    {
+     "w": "en",
+     "t0": 3.92,
+     "t1": 4.02
+    },
+    {
+     "w": "Ford.",
+     "t0": 4.02,
+     "t1": 4.2
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "file": "media/S073/voz/s05.wav",
+   "dur": 3.92,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "frena en el surtidor con un auto de la empresa del lado equivocado"
+   },
+   "palabras": [
+    {
+     "w": "Frena",
+     "t0": 0,
+     "t1": 0.32
+    },
+    {
+     "w": "en",
+     "t0": 0.32,
+     "t1": 0.42
+    },
+    {
+     "w": "el",
+     "t0": 0.42,
+     "t1": 0.52
+    },
+    {
+     "w": "surtidor",
+     "t0": 0.52,
+     "t1": 0.94
+    },
+    {
+     "w": "con",
+     "t0": 0.94,
+     "t1": 1.12
+    },
+    {
+     "w": "un",
+     "t0": 1.12,
+     "t1": 1.2
+    },
+    {
+     "w": "auto",
+     "t0": 1.2,
+     "t1": 1.42
+    },
+    {
+     "w": "de",
+     "t0": 1.42,
+     "t1": 1.54
+    },
+    {
+     "w": "la",
+     "t0": 1.54,
+     "t1": 1.64
+    },
+    {
+     "w": "empresa…",
+     "t0": 1.64,
+     "t1": 2.02
+    },
+    {
+     "w": "¡del",
+     "t0": 2.02,
+     "t1": 2.76
+    },
+    {
+     "w": "lado",
+     "t0": 2.76,
+     "t1": 3.1
+    },
+    {
+     "w": "equivocado!",
+     "t0": 3.1,
+     "t1": 3.68
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "file": "media/S073/voz/s06.wav",
+   "dur": 2.68,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "le toca mover el auto y cargar bajo el agua te suena"
+   },
+   "palabras": [
+    {
+     "w": "Le",
+     "t0": 0,
+     "t1": 0.16
+    },
+    {
+     "w": "toca",
+     "t0": 0.16,
+     "t1": 0.32
+    },
+    {
+     "w": "mover",
+     "t0": 0.32,
+     "t1": 0.56
+    },
+    {
+     "w": "el",
+     "t0": 0.56,
+     "t1": 0.76
+    },
+    {
+     "w": "auto",
+     "t0": 0.76,
+     "t1": 0.94
+    },
+    {
+     "w": "y",
+     "t0": 0.94,
+     "t1": 1.06
+    },
+    {
+     "w": "cargar",
+     "t0": 1.06,
+     "t1": 1.36
+    },
+    {
+     "w": "bajo",
+     "t0": 1.36,
+     "t1": 1.52
+    },
+    {
+     "w": "el",
+     "t0": 1.52,
+     "t1": 1.7
+    },
+    {
+     "w": "agua.",
+     "t0": 1.7,
+     "t1": 1.9
+    },
+    {
+     "w": "¿Te",
+     "t0": 1.9,
+     "t1": 2.18
+    },
+    {
+     "w": "suena?",
+     "t0": 2.18,
+     "t1": 2.44
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "file": "media/S073/voz/s07.wav",
+   "dur": 3.6,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "vuelve a la oficina y sin sacarse el abrigo se pone a escribir"
+   },
+   "palabras": [
+    {
+     "w": "Vuelve",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "a",
+     "t0": 0.3,
+     "t1": 0.34
+    },
+    {
+     "w": "la",
+     "t0": 0.34,
+     "t1": 0.4
+    },
+    {
+     "w": "oficina",
+     "t0": 0.4,
+     "t1": 0.84
+    },
+    {
+     "w": "y,",
+     "t0": 0.84,
+     "t1": 1.08
+    },
+    {
+     "w": "sin",
+     "t0": 1.28,
+     "t1": 1.42
+    },
+    {
+     "w": "sacarse",
+     "t0": 1.42,
+     "t1": 1.84
+    },
+    {
+     "w": "el",
+     "t0": 1.84,
+     "t1": 1.96
+    },
+    {
+     "w": "abrigo,",
+     "t0": 1.96,
+     "t1": 2.34
+    },
+    {
+     "w": "se",
+     "t0": 2.48,
+     "t1": 2.6
+    },
+    {
+     "w": "pone",
+     "t0": 2.6,
+     "t1": 2.78
+    },
+    {
+     "w": "a",
+     "t0": 2.78,
+     "t1": 2.92
+    },
+    {
+     "w": "escribir.",
+     "t0": 2.92,
+     "t1": 3.36
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "file": "media/S073/voz/s08.wav",
+   "dur": 3.67,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 0.923,
+    "tomas": 1,
+    "oido": "pide una sola cosa un simbolo que muestra el lado de la tapa"
+   },
+   "palabras": [
+    {
+     "w": "Pide",
+     "t0": 0,
+     "t1": 0.3
+    },
+    {
+     "w": "una",
+     "t0": 0.3,
+     "t1": 0.48
+    },
+    {
+     "w": "sola",
+     "t0": 0.48,
+     "t1": 0.68
+    },
+    {
+     "w": "cosa:",
+     "t0": 0.68,
+     "t1": 0.96
+    },
+    {
+     "w": "un",
+     "t0": 1.44,
+     "t1": 1.72
+    },
+    {
+     "w": "símbolo",
+     "t0": 1.72,
+     "t1": 2.2
+    },
+    {
+     "w": "que",
+     "t0": 2.2,
+     "t1": 2.32
+    },
+    {
+     "w": "muestre",
+     "t0": 2.32,
+     "t1": 2.7
+    },
+    {
+     "w": "el",
+     "t0": 2.7,
+     "t1": 2.8
+    },
+    {
+     "w": "lado",
+     "t0": 2.8,
+     "t1": 2.96
+    },
+    {
+     "w": "de",
+     "t0": 2.96,
+     "t1": 3.12
+    },
+    {
+     "w": "la",
+     "t0": 3.12,
+     "t1": 3.22
+    },
+    {
+     "w": "tapa.",
+     "t0": 3.22,
+     "t1": 3.4
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "file": "media/S073/voz/s09.wav",
+   "dur": 2.98,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "la entrega y se olvida por completo pero alguien la leyo"
+   },
+   "palabras": [
+    {
+     "w": "La",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "entrega",
+     "t0": 0.14,
+     "t1": 0.54
+    },
+    {
+     "w": "y",
+     "t0": 0.54,
+     "t1": 0.64
+    },
+    {
+     "w": "se",
+     "t0": 0.64,
+     "t1": 0.72
+    },
+    {
+     "w": "olvida",
+     "t0": 0.72,
+     "t1": 0.98
+    },
+    {
+     "w": "por",
+     "t0": 0.98,
+     "t1": 1.12
+    },
+    {
+     "w": "completo.",
+     "t0": 1.12,
+     "t1": 1.48
+    },
+    {
+     "w": "¡Pero",
+     "t0": 1.82,
+     "t1": 2.06
+    },
+    {
+     "w": "alguien",
+     "t0": 2.06,
+     "t1": 2.3
+    },
+    {
+     "w": "la",
+     "t0": 2.3,
+     "t1": 2.44
+    },
+    {
+     "w": "leyó!",
+     "t0": 2.44,
+     "t1": 2.74
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "file": "media/S073/voz/s10.wav",
+   "dur": 3.89,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "y en los modelos ochenta y nueve la flecha ya estaba en algunos ford"
+   },
+   "palabras": [
+    {
+     "w": "Y",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "en",
+     "t0": 0.14,
+     "t1": 0.22
+    },
+    {
+     "w": "los",
+     "t0": 0.22,
+     "t1": 0.34
+    },
+    {
+     "w": "modelos",
+     "t0": 0.34,
+     "t1": 0.76
+    },
+    {
+     "w": "ochenta",
+     "t0": 0.76,
+     "t1": 0.953
+    },
+    {
+     "w": "y",
+     "t0": 0.953,
+     "t1": 1.147
+    },
+    {
+     "w": "nueve,",
+     "t0": 1.147,
+     "t1": 1.34
+    },
+    {
+     "w": "la",
+     "t0": 1.34,
+     "t1": 1.92
+    },
+    {
+     "w": "flecha",
+     "t0": 1.92,
+     "t1": 2.28
+    },
+    {
+     "w": "ya",
+     "t0": 2.28,
+     "t1": 2.46
+    },
+    {
+     "w": "estaba",
+     "t0": 2.46,
+     "t1": 2.78
+    },
+    {
+     "w": "en",
+     "t0": 2.78,
+     "t1": 2.94
+    },
+    {
+     "w": "algunos",
+     "t0": 2.94,
+     "t1": 3.18
+    },
+    {
+     "w": "Ford.",
+     "t0": 3.18,
+     "t1": 3.6
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "file": "media/S073/voz/s11.wav",
+   "dur": 4.98,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": false,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "se hizo famoso no parece que nunca pidio ningun reconocimiento"
+   },
+   "palabras": [
+    {
+     "w": "¿Se",
+     "t0": 0,
+     "t1": 0.18
+    },
+    {
+     "w": "hizo",
+     "t0": 0.18,
+     "t1": 0.32
+    },
+    {
+     "w": "famoso?",
+     "t0": 0.32,
+     "t1": 0.58
+    },
+    {
+     "w": "No.",
+     "t0": 1.92,
+     "t1": 2.42
+    },
+    {
+     "w": "Parece",
+     "t0": 2.84,
+     "t1": 3.12
+    },
+    {
+     "w": "que",
+     "t0": 3.12,
+     "t1": 3.28
+    },
+    {
+     "w": "nunca",
+     "t0": 3.28,
+     "t1": 3.4
+    },
+    {
+     "w": "pidió",
+     "t0": 3.4,
+     "t1": 3.78
+    },
+    {
+     "w": "ningún",
+     "t0": 3.78,
+     "t1": 4.02
+    },
+    {
+     "w": "reconocimiento.",
+     "t0": 4.02,
+     "t1": 4.72
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "file": "media/S073/voz/s12.wav",
+   "dur": 3.72,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "su nombre se conocio mas de treinta anos despues por un podcast"
+   },
+   "palabras": [
+    {
+     "w": "Su",
+     "t0": 0,
+     "t1": 0.14
+    },
+    {
+     "w": "nombre",
+     "t0": 0.14,
+     "t1": 0.38
+    },
+    {
+     "w": "se",
+     "t0": 0.38,
+     "t1": 0.56
+    },
+    {
+     "w": "conoció",
+     "t0": 0.56,
+     "t1": 0.9
+    },
+    {
+     "w": "más",
+     "t0": 0.9,
+     "t1": 1.06
+    },
+    {
+     "w": "de",
+     "t0": 1.06,
+     "t1": 1.18
+    },
+    {
+     "w": "treinta",
+     "t0": 1.18,
+     "t1": 1.46
+    },
+    {
+     "w": "años",
+     "t0": 1.46,
+     "t1": 1.72
+    },
+    {
+     "w": "después…",
+     "t0": 1.72,
+     "t1": 2.1
+    },
+    {
+     "w": "¡por",
+     "t0": 2.1,
+     "t1": 3.02
+    },
+    {
+     "w": "un",
+     "t0": 3.02,
+     "t1": 3.14
+    },
+    {
+     "w": "podcast!",
+     "t0": 3.14,
+     "t1": 3.34
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "file": "media/S073/voz/s13.wav",
+   "dur": 4.07,
+   "voz": "narrador",
+   "motor": "elevenlabs-conector",
+   "verificacion": {
+    "ok": true,
+    "score": 1.0,
+    "tomas": 1,
+    "oido": "todo por una mojadura sin mirar de que lado esta la tapa de tu auto"
+   },
+   "palabras": [
+    {
+     "w": "Todo",
+     "t0": 0,
+     "t1": 0.22
+    },
+    {
+     "w": "por",
+     "t0": 0.22,
+     "t1": 0.48
+    },
+    {
+     "w": "una",
+     "t0": 0.48,
+     "t1": 0.62
+    },
+    {
+     "w": "mojadura.",
+     "t0": 0.62,
+     "t1": 1.08
+    },
+    {
+     "w": "Sin",
+     "t0": 1.46,
+     "t1": 1.64
+    },
+    {
+     "w": "mirar:",
+     "t0": 1.64,
+     "t1": 2.0
+    },
+    {
+     "w": "¿de",
+     "t0": 2.3,
+     "t1": 2.54
+    },
+    {
+     "w": "qué",
+     "t0": 2.54,
+     "t1": 2.64
+    },
+    {
+     "w": "lado",
+     "t0": 2.64,
+     "t1": 2.8
+    },
+    {
+     "w": "está",
+     "t0": 2.8,
+     "t1": 3.02
+    },
+    {
+     "w": "la",
+     "t0": 3.02,
+     "t1": 3.16
+    },
+    {
+     "w": "tapa",
+     "t0": 3.16,
+     "t1": 3.36
+    },
+    {
+     "w": "de",
+     "t0": 3.36,
+     "t1": 3.5
+    },
+    {
+     "w": "tu",
+     "t0": 3.5,
+     "t1": 3.6
+    },
+    {
+     "w": "auto?",
+     "t0": 3.6,
+     "t1": 3.8
+    }
+   ]
+  }
+ ],
+ "frases_dudosas": [
+  "s11"
+ ],
+ "finished": "2027-01-02T11:13:26+0000",
+ "seconds": 38
 }

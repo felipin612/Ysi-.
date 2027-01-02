@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T08:02:07-03:00",
+ "actualizado": "2027-01-02T08:20:37-03:00",
  "trabajadores": {
   "director": {
    "estado": "trabajando",
@@ -67,25 +67,25 @@
   },
   "voz": {
    "estado": "completado",
-   "tarea": "Limpieza de audio L010: aplicada",
+   "tarea": "Limpieza de audio S073: aplicada",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:29:21-03:00",
+   "ultima_actividad": "2027-01-02T08:20:18-03:00",
    "errores": [],
    "pendientes": []
   },
   "editor": {
    "estado": "completado",
-   "tarea": "Render L010 (motor2d)",
+   "tarea": "Render S073 (motor2d)",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:12:16-03:00",
+   "ultima_actividad": "2027-01-02T08:18:13-03:00",
    "errores": [],
    "pendientes": []
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portadas de S071, S072 y L010 con imagen de ElevenLabs (FORGEGUI no tiene conector)",
+   "tarea": "Portada S073 (primer cuadro del video)",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:55-03:00",
+   "ultima_actividad": "2027-01-02T08:20:26-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -130,15 +130,11 @@
    "pendientes": []
   },
   "calidad": {
-   "estado": "completado",
-   "tarea": "L010: GATE PASS",
+   "estado": "con_errores",
+   "tarea": "S073: GATE FAIL",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:31:11-03:00",
+   "ultima_actividad": "2027-01-02T08:20:37-03:00",
    "errores": [
-    {
-     "t": "2026-12-02T08:27:44-03:00",
-     "error": "S004 no pasó el control (ver data/qc/S004.json)"
-    },
     {
      "t": "2026-12-02T12:44:56-03:00",
      "error": "L002 no pasó el control (ver data/qc/L002.json)"
@@ -174,6 +170,10 @@
     {
      "t": "2026-12-27T09:00:25-03:00",
      "error": "S062 no pasó el control (ver data/qc/S062.json)"
+    },
+    {
+     "t": "2027-01-02T08:20:37-03:00",
+     "error": "S073 no pasó el control (ver data/qc/S073.json)"
     }
    ],
    "pendientes": []
