@@ -2616,6 +2616,22 @@
    "creada_por": "temas (ciclo 02/01)",
    "nota": "Pariente de S074 (paradoja del ascensor, Gamow y Stern). Ningún dato verificado todavía. Dejar pasar 3 semanas desde S074.",
    "piezas": []
+  },
+  {
+   "id": "I120",
+   "categoria": "B",
+   "titulo_provisional": "¿Por qué no trabajamos 15 horas por semana? La predicción que falló (o no)",
+   "serie": "largo",
+   "puntajes": {},
+   "puntaje_total": 78.0,
+   "estado": "asignada",
+   "formato": "largo",
+   "creada": "2027-01-02",
+   "creada_por": "temas (C008, punto 10)",
+   "nota": "Para L012 (11/01). De los 12 vecinos de L007, 6 son de IA, tecnología o trabajo (Tengo un Plan, MENTE AJENA, DW, Vm granmisterio, Alpaca Tech, javivela); el resto no tiene relación. Keynes 1930: semana de 15 horas. Fuentes para abrir: NPR 2015, Crafts 2021 (Warwick, twerp 1360; posible giro: contando toda la vida no erró tanto), Our World in Data. Ningún dato verificado todavía.",
+   "piezas": [
+    "L012"
+   ]
   }
  ],
  "nota_reparto_04_12": "Orden de Felipe 04/12: nueva categoría H = Datos argentinos (comidas, asados, parrillas, economía, historia, etc.). Se MEZCLA con las demás: aprox. 1 de cada 5 piezas (no más), nunca dos largos seguidos de H. Videos explicativos (formato 'explicativo', 13:00 a 20:00 min) sobre cualquier categoría: 1 por semana como máximo, en lugar de uno de los 3 largos.",

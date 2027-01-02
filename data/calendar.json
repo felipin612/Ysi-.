@@ -1,6 +1,6 @@
 {
  "nota": "Calendario de publicación (hora de Argentina). Fuente de verdad para Director y Responsables. 'yt_ig' = YouTube Shorts + Instagram Reels; TikTok va 30 min después para los cortos (13:00 / 21:00 aprox.).",
- "actualizado": "2027-01-01T08:20:00-03:00",
+ "actualizado": "2027-01-02T08:20:00-03:00",
  "slots": [
   {
    "fecha": "2026-12-02",
@@ -1020,19 +1020,45 @@
   },
   {
    "fecha": "2027-01-04",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": "S073",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "02/01: S073 flechita del surtidor (D, noche), MOTOR 2D, voz Marcos, portada con arte de ElevenLabs. Pedido P070. | pendiente: Short nuevo, ciclo del 02/01, motor 2D. Propuesta: I108 (flechita del surtidor, D) o I105 (bolsillo chiquito del jean, D/E).",
+   "idea": "I108",
+   "pedido": "P070"
+  },
+  {
+   "fecha": "2027-01-04",
    "hora": "18:00",
    "tipo": "largo",
    "pieza": "L010",
    "plataformas": [
     "youtube"
    ],
-   "nota": "01/01 09:35: LISTO (P069, GATE PASS, 591,7 s, audio aceptado, sha 62658c5f167f, 59 cuadros mirados). Subida por Composio rechazada por cupo de subidas (429; no se creó ningún video). HACER PRIMERO el 02/01 temprano, ANTES que S056 (a las 07:55 había cupo); respaldo Windsor upload_video (93,3 MB) el 02 o 03/01. | 01/01: rehecho a 9:52 por C008 (tope 10:00), motor 2D en 16:9, pedido P069. El de 11:24 (P064) nunca se subió a YouTube. Subir el 02/01 a la mañana por Composio con el sha nuevo; respaldo Windsor el 03/01. | 31/12: 2 intentos por Composio rechazados por cupo de subidas (429, no se creó ningún video). Probar el 01/01 y el 02/01 a la mañana; si el 03/01 sigue igual, subirlo por Windsor upload_video (94 MB, tope 100) con publish_at 04/01 18:00. | 30/12 09:43: listo (P064, GATE PASS, 684,5 s, audio aceptado, sha 53fb32b765af). FALTA SUBIRLO a YouTube por Composio el 02/01 o 03/01 a la mañana, con salida 04/01 18:00. | 30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
+   "nota": "02/01 07:58: SUBIDO a YouTube por Composio (IYMdR2Zz_JQ), procesado, salida 04/01 18:00 leída, miniatura puesta. | 01/01 09:35: LISTO (P069, GATE PASS, 591,7 s, audio aceptado, sha 62658c5f167f, 59 cuadros mirados). Subida por Composio rechazada por cupo de subidas (429; no se creó ningún video). HACER PRIMERO el 02/01 temprano, ANTES que S056 (a las 07:55 había cupo); respaldo Windsor upload_video (93,3 MB) el 02 o 03/01. | 01/01: rehecho a 9:52 por C008 (tope 10:00), motor 2D en 16:9, pedido P069. El de 11:24 (P064) nunca se subió a YouTube. Subir el 02/01 a la mañana por Composio con el sha nuevo; respaldo Windsor el 03/01. | 31/12: 2 intentos por Composio rechazados por cupo de subidas (429, no se creó ningún video). Probar el 01/01 y el 02/01 a la mañana; si el 03/01 sigue igual, subirlo por Windsor upload_video (94 MB, tope 100) con publish_at 04/01 18:00. | 30/12 09:43: listo (P064, GATE PASS, 684,5 s, audio aceptado, sha 53fb32b765af). FALTA SUBIRLO a YouTube por Composio el 02/01 o 03/01 a la mañana, con salida 04/01 18:00. | 30/12: voz de Luca (90 tomas) y pedido P064 subido. | 29/12: GUION OK y MINIATURA OK, 90 escenas, unos 675 s estimados, datos verificados (media/L010). Falta: voz con Luca y pedido el 30/12; sale por Composio (youtube_composio). | 28/12: L010 '¿Y si la Luna tapara el Sol y no se moviera más?' (I100, C002 c). Fuentes y escaleta en research/r023_largo_eclipse.md. Guion completo el 29/12, voz y pedido el 30/12, tope 02/01 18:00. Buffer 04/01 18:40. | pendiente: largo del lunes. Guion en los ciclos del 28 al 31/12; el pedido tiene que estar subido antes del 02/01 18:00. Hora real según la cadena de 24 h de Buffer (C002).",
    "idea": "I100",
    "hora_real": "18:00",
    "pedido": "P069"
   },
   {
    "fecha": "2027-01-04",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": "S074",
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "02/01: S074 la otra fila (C, stickman), MOTOR 2D, voz Marcos, portada con arte de ElevenLabs. Pedido P070. | pendiente: Short nuevo, ciclo del 02/01, motor 2D. Propuesta: una de A o C (falta C). Revisar data/posts: bostezo ya salió.",
+   "idea": "I117",
+   "pedido": "P070"
+  },
+  {
+   "fecha": "2027-01-05",
    "hora": "12:30",
    "tipo": "corto",
    "pieza": null,
@@ -1040,10 +1066,10 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D. Propuesta: I108 (flechita del surtidor, D) o I105 (bolsillo chiquito del jean, D/E)."
+   "nota": "pendiente: Short nuevo, ciclo del 03/01, motor 2D. Propuesta: una de A o E (hay muchas D seguidas)."
   },
   {
-   "fecha": "2027-01-04",
+   "fecha": "2027-01-05",
    "hora": "19:30",
    "tipo": "corto",
    "pieza": null,
@@ -1051,7 +1077,29 @@
     "instagram",
     "tiktok"
    ],
-   "nota": "pendiente: Short nuevo, ciclo del 02/01, motor 2D. Propuesta: una de A o C (falta C). Revisar data/posts: bostezo ya salió."
+   "nota": "pendiente: Short nuevo, ciclo del 03/01, motor 2D. Propuesta: una de H (la última fue S070, 02/01): I112 dulce de leche, si aparece un documento."
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "12:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: Short nuevo, ciclo del 04/01, motor 2D."
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "19:30",
+   "tipo": "corto",
+   "pieza": null,
+   "plataformas": [
+    "instagram",
+    "tiktok"
+   ],
+   "nota": "pendiente: Short nuevo, ciclo del 04/01, motor 2D."
   },
   {
    "fecha": "2027-01-07",
@@ -1061,7 +1109,7 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "01/01: tema elegido: I009 '¿Por qué tu memoria te miente?' (C), fuentes y escaleta en research/r024. Guion 02-03/01, voz y pedido 04/01. | Orden C008 (Felipe 01/01): 2 largos por semana, explicativo, máx. 10:00. Hueco a cubrir: guion, voz y pedido antes del 05/01 18:00 (48 h). Si L010 se corre a este jueves, L011 pasa al 11/01.",
+   "nota": "02/01: guion cerrado (GUION OK), 14 dibujos propios, MINIATURA OK y 78 tomas de Luca (unos 7:30). FALTA: 2 imágenes de portada (03/01, por el tope diario de 800 créditos), mirar portada y cuadros, y pedido el 03/01; capítulos con los tiempos reales. | 01/01: tema elegido: I009 '¿Por qué tu memoria te miente?' (C), fuentes y escaleta en research/r024. Guion 02-03/01, voz y pedido 04/01. | Orden C008 (Felipe 01/01): 2 largos por semana, explicativo, máx. 10:00. Hueco a cubrir: guion, voz y pedido antes del 05/01 18:00 (48 h). Si L010 se corre a este jueves, L011 pasa al 11/01.",
    "idea": "I009"
   },
   {
@@ -1072,12 +1120,13 @@
    "plataformas": [
     "youtube"
    ],
-   "nota": "Orden C008: lunes de largo (explicativo, máx. 10:00). Pedido antes del 09/01 18:00."
+   "nota": "02/01: tema elegido: I120, '¿Por qué no trabajamos 15 horas por semana?' (trabajo y dinero, vecino de L007 sin repetirlo). Fuentes y guion 05 al 07/01, pedido antes del 09/01 18:00. | Orden C008: lunes de largo (explicativo, máx. 10:00). Pedido antes del 09/01 18:00.",
+   "idea": "I120"
   }
  ],
  "condicion": "Una pieza solo sale si su pedido está 'listo' (GATE PASS) y la hoja de control visual se revisó. Si L001 no está listo y revisado antes de las 16:00 del 02/12, pasa al 04/12 18:00 y S001 se corre detrás.",
  "youtube_segunda_via": {
-  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días. 28/12 Producción: S047, S048, S033 y S025 pasan a Buffer (31/12 al 03/01, C002 b); S063 y S064 entran el 07 y 08/01. 30/12 Producción (C007): el Short de las 12:30 pasa a COMPOSIO hasta juntar 10 publicados; Windsor queda de respaldo si hay quotaExceeded. Orden nuevo de C007; S068 al final. Pieza atada a una fecha: mismo día que IG y TikTok, o antes. 31/12 Producción: S055 no pudo entrar (ver sin_lugar) y S057 toma el 02/01; el resto se adelanta sin mover S060 (05/01), como pide C007; S069 y S070 al final. 01/01/2027 Producción (C007): cruce de horarios del 02 al 07/01 aplicado: viejas a las 12:30 y nuevas a las 18:00. S071 y S072 al final.",
+  "nota": "Orden C002: 1 Short diario extra en YouTube a las 12:30 por Windsor upload_video. Buffer publica el suyo según youtube_buffer. 22/12: S044 adelantado por Nochebuena, S046 antes de Año Nuevo, S050 y S051 adelantados para medir C001. 23/12 Gerente General: S052 y S053 adelantados al 29 y 30/12 para medir C001 antes; S047, S048, S033 y S025 pasan al 31/12–03/01. 24/12 Producción: S054 entra el 31/12, después de S053, como pide C001; S047, S048, S033 y S025 corren un día (01–04/01). 25/12 Producción: S055 y S056 entran el 01 y 02/01, después de S054 (C001); S047, S048, S033 y S025 corren dos días. 26/12 Producción: S057 y S058 entran el 03 y 04/01, después de S056 (C001); S047, S048, S033 y S025 corren dos días. 27/12 Producción: S060 y S061 entran el 05 y 06/01, después de S058 (C001); S047, S048, S033 y S025 corren dos días. 28/12 Producción: S047, S048, S033 y S025 pasan a Buffer (31/12 al 03/01, C002 b); S063 y S064 entran el 07 y 08/01. 30/12 Producción (C007): el Short de las 12:30 pasa a COMPOSIO hasta juntar 10 publicados; Windsor queda de respaldo si hay quotaExceeded. Orden nuevo de C007; S068 al final. Pieza atada a una fecha: mismo día que IG y TikTok, o antes. 31/12 Producción: S055 no pudo entrar (ver sin_lugar) y S057 toma el 02/01; el resto se adelanta sin mover S060 (05/01), como pide C007; S069 y S070 al final. 01/01/2027 Producción (C007): cruce de horarios del 02 al 07/01 aplicado: viejas a las 12:30 y nuevas a las 18:00. S071 y S072 al final. 02/01 Producción (C007, plan de Gerencia del 01/01): del 08 al 12/01 reordenado; el segundo de cada día está en youtube_composio.",
   "plan": [
    {
     "fecha": "2026-12-22",
@@ -1180,7 +1229,8 @@
     "hora": "12:30",
     "pieza": "S056",
     "via": "composio",
-    "estado": "pendiente"
+    "estado": "programado",
+    "video_id": "A2ArOY8iduk"
    },
    {
     "fecha": "2027-01-05",
@@ -1213,49 +1263,28 @@
    {
     "fecha": "2027-01-09",
     "hora": "12:30",
-    "pieza": "S064",
+    "pieza": "S066",
     "via": "composio",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-10",
     "hora": "12:30",
-    "pieza": "S066",
+    "pieza": "S069",
     "via": "composio",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-11",
     "hora": "12:30",
-    "pieza": "S068",
+    "pieza": "S071",
     "via": "composio",
     "estado": "pendiente"
    },
    {
     "fecha": "2027-01-12",
     "hora": "12:30",
-    "pieza": "S069",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-13",
-    "hora": "12:30",
-    "pieza": "S070",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-14",
-    "hora": "12:30",
-    "pieza": "S071",
-    "via": "composio",
-    "estado": "pendiente"
-   },
-   {
-    "fecha": "2027-01-15",
-    "hora": "12:30",
-    "pieza": "S072",
+    "pieza": "S073",
     "via": "composio",
     "estado": "pendiente"
    }
@@ -1376,7 +1405,7 @@
  },
  "youtube_regla": "28/12 Gerente General. C002 cerrada con buen resultado: queda como rutina. (1) Windsor: cada mañana 1 Short, privado con publish_at 12:30 ART, 1 subida por día; si se sube después de las 12:15, publish_at 14:00; si da error, revisar get_action_history antes de repetir. (2) Buffer: 24 h REALES entre salidas de YouTube, cada una 10 min más tarde; un día sin Buffer permite volver a un horario más temprano. (3) Registrar en data/posts, miniatura y etiquetas al salir. (4) Nunca S010, S038, S040 ni S041. (5) L010 (04/01 18:40): guion 29/12, voz y pedido 30/12, tope 02/01 18:00; si el 30/12 no hay guion verificado, usar I018. Verificar cada dato, separar lo real de lo hipotético y avisar que no se mira el Sol sin anteojos ISO 12312-2. | 29/12 Producción: el punto (2) queda reemplazado por youtube_composio (ver nota). | 30/12 Producción: el punto (1) queda reemplazado por C007: las 12:30 van por Composio.",
  "youtube_composio": {
-  "nota": "29/12 Producción. Reemplaza a youtube_buffer. Subida privada + publishAt con pipeline/composio_youtube.py; miniatura con Windsor. Cada mañana subir la pieza de 2 días después (así siempre hay una de reserva ya subida). El Short de las 12:30 sigue por Windsor (youtube_segunda_via). Si Composio da quotaExceeded, probar al día siguiente después de las 05:00 ART. El cupo alcanza para los datos y unas 3 subidas por día: 1 subida por mañana. 30/12: con el cupo nuevo entraron los datos y 4 subidas (S053, S063, S065, S048) sin quotaExceeded. 31/12: el cupo compartido estaba agotado a las 07:52 y respondía de a ratos. Entraron S057 y S033 repitiendo solo el paso de programar (PUT status), que gasta poco; nunca repetir la subida por eso. Verificar siempre uploadStatus=processed. 01/01/2027: cupo libre a las 07:55; entraron los datos, 2 cambios de hora y 2 subidas (S054, S025) al primer intento. El jueves 07/01 también hay largo (C008): falta decidir su hora junto a S049.",
+  "nota": "29/12 Producción. Reemplaza a youtube_buffer. Subida privada + publishAt con pipeline/composio_youtube.py; miniatura con Windsor. Cada mañana subir la pieza de 2 días después (así siempre hay una de reserva ya subida). El Short de las 12:30 sigue por Windsor (youtube_segunda_via). Si Composio da quotaExceeded, probar al día siguiente después de las 05:00 ART. El cupo alcanza para los datos y unas 3 subidas por día: 1 subida por mañana. 30/12: con el cupo nuevo entraron los datos y 4 subidas (S053, S063, S065, S048) sin quotaExceeded. 31/12: el cupo compartido estaba agotado a las 07:52 y respondía de a ratos. Entraron S057 y S033 repitiendo solo el paso de programar (PUT status), que gasta poco; nunca repetir la subida por eso. Verificar siempre uploadStatus=processed. 01/01/2027: cupo libre a las 07:55; entraron los datos, 2 cambios de hora y 2 subidas (S054, S025) al primer intento. El jueves 07/01 también hay largo (C008): falta decidir su hora junto a S049. 02/01/2027: cupo justo a las 07:53: L010 y S056 entraron al primer intento; el paso de programar necesitó 9 y 3 repeticiones (cada 8 s). Plan hasta el 12/01 según C007. El 03/01 subir S060 y S042 (05/01).",
   "plan": [
    {
     "fecha": "2026-12-29",
@@ -1403,7 +1432,7 @@
     "fecha": "2027-01-01",
     "hora": "18:00",
     "pieza": "S048",
-    "estado": "programado",
+    "estado": "publicado",
     "video_id": "zY-UlySdVyQ"
    },
    {
@@ -1426,8 +1455,9 @@
     "fecha": "2027-01-04",
     "hora": "18:00",
     "pieza": "L010",
-    "estado": "pendiente",
-    "via": "composio"
+    "estado": "programado",
+    "via": "composio",
+    "video_id": "IYMdR2Zz_JQ"
    },
    {
     "fecha": "2027-01-05",
@@ -1446,7 +1476,56 @@
    {
     "fecha": "2027-01-07",
     "hora": "18:00",
+    "pieza": "L011",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-07",
+    "hora": "20:30",
     "pieza": "S049",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-08",
+    "hora": "18:00",
+    "pieza": "S064",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-09",
+    "hora": "18:00",
+    "pieza": "S068",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-10",
+    "hora": "18:00",
+    "pieza": "S070",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-11",
+    "hora": "18:00",
+    "pieza": "L012",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-11",
+    "hora": "20:30",
+    "pieza": "S072",
+    "estado": "pendiente",
+    "via": "composio"
+   },
+   {
+    "fecha": "2027-01-12",
+    "hora": "18:00",
+    "pieza": "S074",
     "estado": "pendiente",
     "via": "composio"
    }

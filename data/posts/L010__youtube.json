@@ -1,0 +1,44 @@
+{
+ "id": "L010",
+ "plataforma": "youtube",
+ "post_id": "IYMdR2Zz_JQ",
+ "programado": "2027-01-04T18:00:00-03:00",
+ "url": "https://www.youtube.com/watch?v=IYMdR2Zz_JQ",
+ "estado": "programado",
+ "registrado": "2027-01-02T08:14:44-03:00",
+ "sha256": "62658c5f167fe914606d5fde590deaff6ca40a7481da3471c495a0dd758d3bbb",
+ "formato": "16:9",
+ "tema": "ocaso",
+ "categoria": "D",
+ "idea": "I100",
+ "titulo": "¿Y si la Luna tapara el Sol y no se moviera más?",
+ "duracion": 591.56,
+ "largo_relacionado": null,
+ "video_id": "IYMdR2Zz_JQ",
+ "cambios": [
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "video_id": "IYMdR2Zz_JQ"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "etiquetas": "ok"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "hora_salida": "18:00"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok",
+ "hora_salida": "18:00"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "S056",
+ "plataforma": "youtube",
+ "post_id": "A2ArOY8iduk",
+ "programado": "2027-01-04T12:30:00-03:00",
+ "url": "https://www.youtube.com/watch?v=A2ArOY8iduk",
+ "estado": "programado",
+ "registrado": "2027-01-02T08:14:44-03:00",
+ "sha256": "55f4109052d5f2eedf6459c67890fcd858b17488e77f8ff7db70cb6b849a22ac",
+ "formato": "9:16",
+ "tema": "flat",
+ "categoria": "A",
+ "idea": "I089",
+ "titulo": "¿Por qué ves caras en los enchufes? Tu cerebro no puede evitarlo",
+ "duracion": 37.38,
+ "largo_relacionado": null,
+ "video_id": "A2ArOY8iduk",
+ "cambios": [
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "video_id": "A2ArOY8iduk"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "via": "composio"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "miniatura": "ok"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "etiquetas": "ok"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "hora_salida": "12:30"
+  },
+  {
+   "t": "2027-01-02T08:14:44-03:00",
+   "tanda": "nueva"
+  },
+  {
+   "t": "2027-01-02T08:14:50-03:00",
+   "primera_frase": "afirma"
+  }
+ ],
+ "via": "composio",
+ "miniatura": "ok",
+ "etiquetas": "ok",
+ "hora_salida": "12:30",
+ "tanda": "nueva",
+ "primera_frase": "afirma"
+}
