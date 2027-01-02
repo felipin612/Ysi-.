@@ -4,11 +4,11 @@
   "S073",
   "S074"
  ],
- "estado": "reintentar",
+ "estado": "pendiente",
  "intentos": 1,
  "creado": "2027-01-02T08:20:00-03:00",
  "creado_por": "director",
- "nota": "Shorts del 04/01: S073 (flechita del surtidor, D, noche, 12:30 IG y 13:00 TikTok) y S074 (la otra fila, C, stickman, 19:30 IG y 21:00 TikTok). MOTOR 2D, voz Marcos, 26 tomas del conector, portadas con arte de ElevenLabs. GUION OK, MINIATURA OK, cuadros y portadas mirados antes de subir.",
+ "nota": "Shorts del 04/01: S073 (flechita del surtidor, D, noche, 12:30 IG y 13:00 TikTok) y S074 (la otra fila, C, stickman, 19:30 IG y 21:00 TikTok). MOTOR 2D, voz Marcos, 26 tomas del conector, portadas con arte de ElevenLabs. GUION OK, MINIATURA OK, cuadros y portadas mirados antes de subir. 2.º intento: título de S073 acortado (71 caracteres, tope 70).",
  "inicio": "2027-01-02T08:12:42-03:00",
  "resultados": {},
  "error": "RuntimeError: GATE FAIL S073"

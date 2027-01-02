@@ -77,6 +77,10 @@ def revisar(sb, meta):
     if "humor" in herr and not gv.get("chistes"):
         fallas.append("declara 'humor' pero no lista ningún chiste en guion_vivo.chistes")
 
+    # 02/01/2027: el GATE (R10) corta títulos de más de 70 caracteres; avisarlo antes de filmar (S073 perdió 11 min).
+    if len(meta.get("titulo") or "") > 70:
+        fallas.append(f"título de {len(meta['titulo'])} caracteres (máximo 70, R10)")
+
     # Segunda persona: al espectador se le habla.
     n2 = len(SEGUNDA.findall(t))
     medidas["segunda_persona"] = n2
