@@ -1,0 +1,86 @@
+{
+ "id": "S073",
+ "formato": "9:16",
+ "out_dir": "media/S073/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "Hay una flechita en tu auto que nació de una mojadura.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿La viste? Está en el tablero, pegada al dibujito del surtidor.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Te dice de qué lado está la tapa del tanque. ¡Nada más y nada menos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "Mil novecientos ochenta y seis. Llueve, y Jim Moylan trabaja en Ford.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "Frena en el surtidor con un auto de la empresa… ¡del lado equivocado!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Le toca mover el auto y cargar bajo el agua. ¿Te suena?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Vuelve a la oficina y, sin sacarse el abrigo, se pone a escribir.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "Pide una sola cosa: un símbolo que muestre el lado de la tapa.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "La entrega y se olvida por completo. ¡Pero alguien la leyó!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Y en los modelos ochenta y nueve, la flecha ya estaba en algunos Ford.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "¿Se hizo famoso? No. Parece que nunca pidió ningún reconocimiento.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "Su nombre se conoció más de treinta años después… ¡por un podcast!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s13",
+   "text": "Todo por una mojadura. Sin mirar: ¿de qué lado está la tapa de tu auto?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

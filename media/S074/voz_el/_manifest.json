@@ -1,0 +1,60 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2027-01-02",
+ "frases": {
+  "s01": {
+   "text": "La otra fila va más rápido. ¡Y la matemática te da la razón!",
+   "generation_id": "9YEjy4THNqK9hBGnQ5pR"
+  },
+  "s02": {
+   "text": "¿Mala suerte? ¿Una maldición del súper? No: es una cuenta.",
+   "generation_id": "WJryPqgBAX4sZwLhiewi"
+  },
+  "s03": {
+   "text": "Hay tres cajas parecidas. Elegís una. ¡Ya está, te la jugaste!",
+   "generation_id": "M79F1tlb9XJyStDPvf4J"
+  },
+  "s04": {
+   "text": "¿Que justo sea la más rápida? Una chance de tres.",
+   "generation_id": "IdEESxl7a24zZR0NtJt5"
+  },
+  "s05": {
+   "text": "O sea: dos de cada tres veces, otra fila te gana. ¡Y vos mirando!",
+   "generation_id": "3vvD6ekzek3Lm3Tkf308"
+  },
+  "s06": {
+   "text": "Pero en la ruta pasa algo más raro. ¡Ahí te engañan los ojos!",
+   "generation_id": "GNXVi1sRBmoQGmQmmcnh"
+  },
+  "s07": {
+   "text": "Resulta que ciento veinte estudiantes miraron un video de tránsito.",
+   "generation_id": "UH3fBmgGI8mnbzJge3Ad"
+  },
+  "s08": {
+   "text": "¡El setenta por ciento dijo que el carril de al lado iba más rápido!",
+   "generation_id": "BEIUCxFxSrMO55dLNyST"
+  },
+  "s09": {
+   "text": "¿Y la verdad? ¡Iba un poquito más lento!",
+   "generation_id": "46osZzs2GBxMqFX3iyHU"
+  },
+  "s10": {
+   "text": "Vos pasás a muchos en un ratito. Y a vos te pasan despacito, de a uno.",
+   "generation_id": "iKYbBspmKQUieave1VSp"
+  },
+  "s11": {
+   "text": "Y ahí está la trampa: el que dejás atrás se vuelve invisible.",
+   "generation_id": "rVBjtdJgQRYPWSX3rcmd"
+  },
+  "s12": {
+   "text": "¿El truco? Una sola fila para todas las cajas, como en el banco.",
+   "generation_id": "WDABovg4jwjhrw4dEVAK"
+  },
+  "s13": {
+   "text": "Ahí nadie elige mal. Y vos, ¿te cambiás de fila o te quedás?",
+   "generation_id": "vcG6jxE6jbwTzmwsOPzA"
+  }
+ }
+}

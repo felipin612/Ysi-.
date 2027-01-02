@@ -1,0 +1,60 @@
+{
+ "motor": "elevenlabs-conector",
+ "nota": "Frases generadas con el conector de ElevenLabs (plan Creator). Las bajó voz_conector.yml; tts.py las usa si el texto coincide.",
+ "modelo": "eleven_multilingual_v2",
+ "creado": "2027-01-02",
+ "frases": {
+  "s01": {
+   "text": "Hay una flechita en tu auto que nació de una mojadura.",
+   "generation_id": "tjLnrK4F3FZku04zCbz1"
+  },
+  "s02": {
+   "text": "¿La viste? Está en el tablero, pegada al dibujito del surtidor.",
+   "generation_id": "KiWnmqHHd3J5AHDZizyr"
+  },
+  "s03": {
+   "text": "Te dice de qué lado está la tapa del tanque. ¡Nada más y nada menos!",
+   "generation_id": "Y0BEvuygK6UFBtdZAXRv"
+  },
+  "s04": {
+   "text": "Mil novecientos ochenta y seis. Llueve, y Jim Moylan trabaja en Ford.",
+   "generation_id": "OdDuEVjrQCepUftIUjg2"
+  },
+  "s05": {
+   "text": "Frena en el surtidor con un auto de la empresa… ¡del lado equivocado!",
+   "generation_id": "bkfoCWbQNX1o39hiLtwu"
+  },
+  "s06": {
+   "text": "Le toca mover el auto y cargar bajo el agua. ¿Te suena?",
+   "generation_id": "cBkW3eqFPP175AEQ8tbM"
+  },
+  "s07": {
+   "text": "Vuelve a la oficina y, sin sacarse el abrigo, se pone a escribir.",
+   "generation_id": "VWIftMQjhaqslBJVGumn"
+  },
+  "s08": {
+   "text": "Pide una sola cosa: un símbolo que muestre el lado de la tapa.",
+   "generation_id": "dxFZDhDKoPQViThGfNKV"
+  },
+  "s09": {
+   "text": "La entrega y se olvida por completo. ¡Pero alguien la leyó!",
+   "generation_id": "XMBg3CGYZD9dnks5pT5a"
+  },
+  "s10": {
+   "text": "Y en los modelos ochenta y nueve, la flecha ya estaba en algunos Ford.",
+   "generation_id": "q9XVR9J9c85h5qsfUEQy"
+  },
+  "s11": {
+   "text": "¿Se hizo famoso? No. Parece que nunca pidió ningún reconocimiento.",
+   "generation_id": "d2WG8xOWBRgXnrexNaTe"
+  },
+  "s12": {
+   "text": "Su nombre se conoció más de treinta años después… ¡por un podcast!",
+   "generation_id": "yMePpTjOU8z8CLyHVJbz"
+  },
+  "s13": {
+   "text": "Todo por una mojadura. Sin mirar: ¿de qué lado está la tapa de tu auto?",
+   "generation_id": "x2nzxSOqu5ge1t1Xzlxb"
+  }
+ }
+}

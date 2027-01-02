@@ -1,0 +1,86 @@
+{
+ "id": "S074",
+ "formato": "9:16",
+ "out_dir": "media/S074/voz",
+ "items": [
+  {
+   "name": "s01",
+   "text": "La otra fila va más rápido. ¡Y la matemática te da la razón!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s02",
+   "text": "¿Mala suerte? ¿Una maldición del súper? No: es una cuenta.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s03",
+   "text": "Hay tres cajas parecidas. Elegís una. ¡Ya está, te la jugaste!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s04",
+   "text": "¿Que justo sea la más rápida? Una chance de tres.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s05",
+   "text": "O sea: dos de cada tres veces, otra fila te gana. ¡Y vos mirando!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s06",
+   "text": "Pero en la ruta pasa algo más raro. ¡Ahí te engañan los ojos!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s07",
+   "text": "Resulta que ciento veinte estudiantes miraron un video de tránsito.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s08",
+   "text": "¡El setenta por ciento dijo que el carril de al lado iba más rápido!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s09",
+   "text": "¿Y la verdad? ¡Iba un poquito más lento!",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s10",
+   "text": "Vos pasás a muchos en un ratito. Y a vos te pasan despacito, de a uno.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s11",
+   "text": "Y ahí está la trampa: el que dejás atrás se vuelve invisible.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s12",
+   "text": "¿El truco? Una sola fila para todas las cajas, como en el banco.",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  },
+  {
+   "name": "s13",
+   "text": "Ahí nadie elige mal. Y vos, ¿te cambiás de fila o te quedás?",
+   "voz": "narrador",
+   "exaggeration": 0.7
+  }
+ ],
+ "done": false
+}

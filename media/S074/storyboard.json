@@ -1,0 +1,233 @@
+{
+ "id": "S074",
+ "tema": "stickman",
+ "escenario": "interior",
+ "categoria": "C",
+ "idea": "I117",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "motor": "motor2d",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2027-01-02",
+  "notas": "Páginas abiertas el 02/01/2027. Probabilidad: Bill Hammack (engineerguy, 2004) 'one in three' y 'two in three'; lo repite Quartz (2018). Vale si las tres filas son parecidas: por eso 'tres cajas parecidas'. Tránsito: Redelmeier y Tibshirani, artículo de Chance (2000) sobre su estudio de Nature (1999): 120 estudiantes de manejo, 4 minutos de video de Toronto; 70 % dijo que el otro carril iba más rápido y en promedio iba apenas más lento. 'Pasás a muchos en un ratito / te pasan de a poco': mismo artículo. 'Invisibles': comunicado de la Universidad de Toronto (ScienceDaily, 1999). LÍMITE: Bostrom (Plus, 2000) sostiene que el carril de al lado de verdad suele ir más rápido, porque en el lento hay más autos; va en la descripción. Fila única: Hammack y Mental Floss (bancos, aeropuertos). El '3 veces más rápida' es un ejemplo de cálculo, no una medición: no se dice."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "La otra fila va más rápido. ¡Y la matemática te da la *razón*!",
+   "dibujo": {
+    "tipo": "filas_carrera",
+    "en": 0.08,
+    "tam": 1.05
+   },
+   "texto": "¡Tenías *razón*!",
+   "fuente": "Bill Hammack, 2004"
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "pose": "duda",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Mala suerte? ¿Una maldición del *súper*? No: es una cuenta.",
+   "dibujo": {
+    "tipo": "carrito_maldito",
+    "en": 0.08,
+    "tam": 1
+   },
+   "texto": "¿Una *maldición*?"
+  },
+  {
+   "id": "s03",
+   "tipo": "texto",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Hay tres cajas parecidas. Elegís *una*. ¡Ya está, te la jugaste!",
+   "dibujo": {
+    "tipo": "tres_cajas",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Tres cajas,",
+    "*una* elegida"
+   ],
+   "fuente": "Bill Hammack, 2004"
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Que justo sea la más rápida? Una chance de *tres*.",
+   "dibujo": {
+    "tipo": "ruleta_tercio",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "La tuya:",
+    "*1 de 3*"
+   ],
+   "fuente": "Bill Hammack, 2004"
+  },
+  {
+   "id": "s05",
+   "tipo": "texto",
+   "pose": "triste",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "O sea: dos de cada tres veces, otra fila te *gana*. ¡Y vos mirando!",
+   "dibujo": {
+    "tipo": "podio_filas",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Otra te gana:",
+    "*2 de 3*"
+   ],
+   "fuente": "Bill Hammack, 2004"
+  },
+  {
+   "id": "s06",
+   "tipo": "personaje",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "ciudad",
+   "narracion": "Pero en la ruta pasa algo más raro. ¡Ahí te engañan los *ojos*!",
+   "dibujo": {
+    "tipo": "ojos_ruta",
+    "en": 0.08,
+    "tam": 1
+   }
+  },
+  {
+   "id": "s07",
+   "tipo": "texto",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Resulta que ciento veinte estudiantes miraron un video de *tránsito*.",
+   "dibujo": {
+    "tipo": "tele_transito",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "120 personas,",
+    "un *video*"
+   ],
+   "fuente": "Redelmeier y Tibshirani, Chance, 2000"
+  },
+  {
+   "id": "s08",
+   "tipo": "numero",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¡El setenta por ciento dijo que el carril de al lado iba más *rápido*!",
+   "dibujo": {
+    "tipo": "dedo_carril",
+    "en": 0.08,
+    "tam": 0.8
+   },
+   "valor": 70,
+   "sufijo": " %",
+   "etiqueta": "«el otro va más rápido»",
+   "fuente": "Redelmeier y Tibshirani, Chance, 2000"
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Y la verdad? ¡Iba un poquito más *lento*!",
+   "dibujo": {
+    "tipo": "auto_tortuga",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Iba más",
+    "*lento*"
+   ],
+   "fuente": "Redelmeier y Tibshirani, Chance, 2000"
+  },
+  {
+   "id": "s10",
+   "tipo": "texto",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Vos pasás a muchos en un ratito. Y a vos te pasan *despacito*, de a uno.",
+   "dibujo": {
+    "tipo": "autos_pasan",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Pasás rápido,",
+    "te pasan *lento*"
+   ],
+   "fuente": "Redelmeier y Tibshirani, Chance, 2000"
+  },
+  {
+   "id": "s11",
+   "tipo": "personaje",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Y ahí está la trampa: el que dejás atrás se vuelve *invisible*.",
+   "dibujo": {
+    "tipo": "auto_fantasma",
+    "en": 0.08,
+    "tam": 1
+   },
+   "fuente": "Univ. de Toronto, 1999"
+  },
+  {
+   "id": "s12",
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿El truco? Una sola fila para todas las *cajas*, como en el banco.",
+   "dibujo": {
+    "tipo": "fila_unica",
+    "en": 0.08,
+    "tam": 0.78
+   },
+   "lineas": [
+    "Una fila",
+    "para *todas*"
+   ],
+   "fuente": "Bill Hammack, 2004"
+  },
+  {
+   "id": "s13",
+   "tipo": "cierre",
+   "pose": "señala",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Ahí nadie elige mal. Y vos, ¿te cambiás de *fila* o te quedás?",
+   "dibujo": {
+    "tipo": "filas_carrera",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "texto": "¿Te *cambiás*?"
+  }
+ ]
+}

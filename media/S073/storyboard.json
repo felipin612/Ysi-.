@@ -1,0 +1,233 @@
+{
+ "id": "S073",
+ "tema": "noche",
+ "escenario": "interior",
+ "categoria": "D",
+ "idea": "I108",
+ "formato": "9:16",
+ "estilo_visual": "cine",
+ "motor": "motor2d",
+ "verificado": true,
+ "emocion": 0.7,
+ "estilo_ilustraciones": "sticker",
+ "verificacion": {
+  "por": "verificador",
+  "fecha": "2027-01-02",
+  "notas": "Páginas abiertas el 02/01/2027: Ford (30/12/2024), The Autopian (26/12/2025, cita el podcast Every Little Thing de 2018), The Drive (05/01/2026, con texto del memo), Motor.es (31/12/2025) y CarPro (07/01/2026). Coinciden: 1986, Jim Moylan, empleado de Ford, auto de la empresa, se equivocó de lado. Lluvia: Autopian y Motor.es. Abrigo: cita directa de Moylan. 'La entregué y me olvidé por completo': cita directa. Modelos 1989: Motor.es (Escort y Mercury Tracer) y CarPro ('algunos Ford'). No se dice 'el primer auto del mundo': Autopian muestra que los Mercedes W123 (1975-1986) ya tenían una luz de reserva con forma de flecha hacia el lado de la tapa. Reconocimiento: The Drive, citando al WSJ, 'aparentemente nunca pidió'. Nombre conocido por un podcast de 2018 (The Drive y Autopian): 32 años. 'Casi todos los autos': Motor.es. La manguera del dibujito no indica nada según los comentarios de Autopian: sin fuente firme, no se dice."
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "tipo": "gancho",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Hay una flechita en tu auto que nació de una *mojadura*.",
+   "dibujo": {
+    "tipo": "flecha_surtidor",
+    "en": 0.08,
+    "tam": 1.05
+   },
+   "texto": "Nació de una *mojadura*",
+   "fuente": "The Autopian, 2025"
+  },
+  {
+   "id": "s02",
+   "tipo": "pregunta",
+   "pose": "duda",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿La viste? Está en el tablero, pegada al dibujito del *surtidor*.",
+   "dibujo": {
+    "tipo": "tablero_flecha",
+    "en": 0.08,
+    "tam": 1
+   },
+   "texto": "¿La *viste*?",
+   "fuente": "Motor.es, 2025"
+  },
+  {
+   "id": "s03",
+   "tipo": "texto",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Te dice de qué lado está la tapa del *tanque*. ¡Nada más y nada menos!",
+   "dibujo": {
+    "tipo": "auto_tapa",
+    "en": 0.08,
+    "tam": 1.15
+   },
+   "lineas": [
+    "Señala",
+    "la *tapa*"
+   ],
+   "fuente": "Ford, 2024"
+  },
+  {
+   "id": "s04",
+   "tipo": "texto",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Mil novecientos ochenta y seis. Llueve, y Jim Moylan trabaja en *Ford*.",
+   "dibujo": {
+    "tipo": "auto_lluvia",
+    "en": 0.08,
+    "tam": 1.1
+   },
+   "lineas": [
+    "1986:",
+    "*llueve*"
+   ],
+   "fuente": "The Autopian, 2025"
+  },
+  {
+   "id": "s05",
+   "tipo": "personaje",
+   "pose": "susto",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Frena en el surtidor con un auto de la empresa… ¡del lado *equivocado*!",
+   "dibujo": {
+    "tipo": "surtidor_lejos",
+    "en": 0.08,
+    "tam": 1
+   },
+   "fuente": "The Autopian, 2025"
+  },
+  {
+   "id": "s06",
+   "tipo": "texto",
+   "pose": "triste",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Le toca mover el auto y cargar bajo el *agua*. ¿Te suena?",
+   "dibujo": {
+    "tipo": "nube_empapa",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Otra vez,",
+    "bajo el *agua*"
+   ],
+   "fuente": "Motor.es, 2025"
+  },
+  {
+   "id": "s07",
+   "tipo": "texto",
+   "pose": "corre",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Vuelve a la oficina y, sin sacarse el *abrigo*, se pone a escribir.",
+   "dibujo": {
+    "tipo": "memo_escribe",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Sin sacarse",
+    "el *abrigo*"
+   ],
+   "fuente": "The Autopian, 2025"
+  },
+  {
+   "id": "s08",
+   "tipo": "personaje",
+   "pose": "explica",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Pide una sola cosa: un símbolo que muestre el *lado* de la tapa.",
+   "dibujo": {
+    "tipo": "memo_dibujo",
+    "en": 0.08,
+    "tam": 1
+   },
+   "fuente": "The Drive, 2026"
+  },
+  {
+   "id": "s09",
+   "tipo": "texto",
+   "pose": "festejo",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "La entrega y se *olvida* por completo. ¡Pero alguien la leyó!",
+   "dibujo": {
+    "tipo": "memo_buzon",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "La entrega",
+    "y se *olvida*"
+   ],
+   "fuente": "The Autopian, 2025"
+  },
+  {
+   "id": "s10",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Y en los modelos *ochenta y nueve*, la flecha ya estaba en algunos Ford.",
+   "dibujo": {
+    "tipo": "auto_estrena",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Modelos",
+    "*1989*"
+   ],
+   "fuente": "CarPro, 2026"
+  },
+  {
+   "id": "s11",
+   "tipo": "pregunta",
+   "pose": "piensa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "¿Se hizo famoso? No. Parece que nunca pidió ningún *reconocimiento*.",
+   "dibujo": {
+    "tipo": "medalla_vacia",
+    "en": 0.08,
+    "tam": 1
+   },
+   "texto": "¿Y la *medalla*?",
+   "fuente": "The Drive, 2026"
+  },
+  {
+   "id": "s12",
+   "tipo": "texto",
+   "pose": "sorpresa",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Su nombre se conoció más de treinta años después… ¡por un *podcast*!",
+   "dibujo": {
+    "tipo": "microfono_podcast",
+    "en": 0.08,
+    "tam": 1
+   },
+   "lineas": [
+    "Más de 30 años",
+    "*después*"
+   ],
+   "fuente": "The Drive, 2026"
+  },
+  {
+   "id": "s13",
+   "tipo": "cierre",
+   "pose": "señala",
+   "iconos": [],
+   "escenario": "interior",
+   "narracion": "Todo por una *mojadura*. Sin mirar: ¿de qué lado está la tapa de tu auto?",
+   "dibujo": {
+    "tipo": "flecha_surtidor",
+    "en": 0.08,
+    "tam": 0.95
+   },
+   "texto": "¿De qué *lado*?"
+  }
+ ]
+}

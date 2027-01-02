@@ -1,0 +1,134 @@
+{
+ "id": "S073",
+ "idea": "I108",
+ "categoria": "D",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "La flechita del surtidor en tu tablero nació de un error bajo la lluvia",
+ "descripcion": "Al lado del dibujito del surtidor, en el tablero, casi todos los autos tienen una flecha: señala de qué lado está la tapa del tanque. La propuso Jim Moylan, empleado de Ford, en 1986, después de frenar del lado equivocado con un auto de la empresa, un día de lluvia. Escribió la propuesta sin sacarse el abrigo, la entregó y se olvidó. En los modelos 1989 ya estaba en algunos Ford.\n\nLÍMITES: no fue la primera señal de este tipo. Los Mercedes W123 (1975-1986) ya tenían una luz de reserva con forma de flecha hacia el lado de la tapa. No todos los autos traen la flecha.\n\nFuentes:\n- Ford (2024). https://www.at.ford.com/us/en/home/news-media/news/2024/12/video-meet-the-man-gas-cap.html\n- The Autopian (2025). https://www.theautopian.com/rip-the-guy-who-put-the-little-arrow-on-your-fuel-gauge-though-i-think-there-was-an-earlier-one/\n- The Drive (2026). https://www.thedrive.com/news/the-moylan-arrow-is-one-of-fords-best-contributions-to-car-design\n- Motor.es (2025). https://www.motor.es/noticias/fallece-inventor-flecha-gasolina-2025111836.html\n- CarPro (2026). https://www.carpro.com/blog/quick-shifts-rip-ford-inventor-of-the-moylan-arrow\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #autos #curiosidades #inventos #datoscuriosos",
+ "etiquetas": [
+  "flecha del tablero",
+  "flechita del surtidor",
+  "tablero del auto",
+  "autos",
+  "inventos",
+  "Jim Moylan",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "Un empleado se mojó cargando nafta en 1986. Por eso tu tablero tiene una flechita ⛽ Sin mirar: ¿de qué lado está la tapa de tu auto? #autos #inventos #curiosidades #datoscuriosos",
+ "miniatura": {
+  "idea": "La flechita del tablero, enorme, bajo la lluvia",
+  "texto": "¡Mirá la *flecha*!",
+  "composicion": "titular",
+  "protagonista": "auto",
+  "pose": "sorpresa",
+  "expresion": "sorpresa",
+  "paleta": "alerta",
+  "patron": "liso",
+  "imagen": "portadas/S073",
+  "referencias": [
+   "The Autopian (abierta el 02/01): mezcla el retrato con el medidor → se toma el primer plano del medidor, dibujado por nosotros",
+   "The Drive (abierta el 02/01): foto del tablero con la flecha chica → se agranda la flecha para que se lea en el celular",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "Hay una flechita en tu auto que nació de una mojadura.",
+  "tipo": "afirmación sorprendente",
+  "alternativas": [
+   "¿Sabés para qué está la flechita del surtidor?",
+   "Un hombre se mojó en 1986 y por eso no te equivocás de surtidor.",
+   "Tu tablero te está soplando la respuesta."
+  ],
+  "evaluacion": [
+   {
+    "texto": "Hay una flechita en tu auto que nació de una mojadura.",
+    "frena": 4,
+    "curiosidad": 5,
+    "sorpresa": 5,
+    "necesidad": 4
+   },
+   {
+    "texto": "¿Sabés para qué está la flechita del surtidor?",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Un hombre se mojó en 1986 y por eso no te equivocás de surtidor.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "Tu tablero te está soplando la respuesta.",
+    "frena": 3,
+    "curiosidad": 4,
+    "sorpresa": 3,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "Afirma (C007) y cambia 'para qué sirve' por un origen absurdo: la mojadura abre la historia y la cierra."
+ },
+ "guion_vivo": {
+  "tono": "amigo copiloto que te cuenta un chisme del tablero",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "reaccion",
+   "humor",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "pegada al dibujito del surtidor"
+  ],
+  "chistes": [
+   "¡Nada más y nada menos!",
+   "¿Te suena?"
+  ],
+  "giro": "La entrega y se olvida por completo. ¡Pero alguien la leyó!",
+  "remate": "Todo por una mojadura",
+  "curva": "mojadura → ¿la viste? → para qué → 1986 → lado equivocado → agua → abrigo → un símbolo → se olvida → 1989 → sin medalla → podcast → ¿de qué lado?"
+ },
+ "remate_alternativas": [
+  "El invento más chico del auto.",
+  "La próxima lluvia, gracias Jim."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "misterio de objeto → historia de una persona → desenlace tardío",
+  "preguntas_abiertas": [
+   "¿La viste?",
+   "¿Se hizo famoso?"
+  ],
+  "revelaciones": [
+   "Te dice de qué lado está la tapa",
+   "Su nombre se conoció más de treinta años después"
+  ],
+  "dato_mas_fuerte_escena": 12,
+  "interrupcion": "s09: la entrega y se olvida, cuando se espera que insista"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve a la 'mojadura' de la primera frase"
+ },
+ "compartible": {
+  "tipo": "util",
+  "motivo": "se comprueba en el próximo viaje en auto",
+  "a_quien": "el que siempre frena del lado equivocado"
+ },
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "pendiente",
+  "voz": "pendiente",
+  "visual_narracion": "pendiente",
+  "recursos": "pendiente",
+  "ritmo": "pendiente",
+  "profesional": "pendiente",
+  "ganas_de_compartir": "pendiente"
+ }
+}

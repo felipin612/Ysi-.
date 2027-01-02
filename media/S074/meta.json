@@ -1,0 +1,135 @@
+{
+ "id": "S074",
+ "idea": "I117",
+ "categoria": "C",
+ "largo_relacionado": null,
+ "motor": "motor2d",
+ "titulo": "¿Por qué la otra fila siempre avanza más rápido?",
+ "descripcion": "Si hay tres cajas parecidas, la tuya tiene una chance de tres de ser la más rápida: dos de cada tres veces, otra fila gana. En la ruta se suma un engaño: en un estudio de Toronto, el 70 % de 120 estudiantes creyó que el carril de al lado iba más rápido, y en el video iba apenas más lento. Pasás a muchos autos en poco tiempo y te pasan de a poco; además, los que dejás atrás ya no los ves.\n\nLÍMITES: la cuenta supone tres filas parecidas. El filósofo Nick Bostrom propone otra explicación: en el carril lento hay más autos, así que es más probable que estés ahí y que el de al lado de verdad vaya más rápido.\n\nFuentes:\n- Bill Hammack, Engineer Guy (2004). https://engineerguy.com/comm/4022.htm\n- Redelmeier y Tibshirani, Chance (2000), sobre su estudio de Nature (1999). https://people.brandeis.edu/~moshep/Projects/DoTheyReallyMoveFaster/133.redelmeier.pdf\n- Universidad de Toronto, vía ScienceDaily (1999). https://www.sciencedaily.com/releases/1999/08/990830184718.htm\n- Nick Bostrom, Plus (2000). https://plus.maths.org/content/cars-next-lane-really-do-go-faster\n- Quartz (2018). https://qz.com/1452655/math-explains-why-you-never-choose-the-fastest-line\n\nNarración con voz sintética. ¿Y SI...? · Preguntas que te hacen pensar.\n\n#shorts #matematica #supermercado #curiosidades #datoscuriosos",
+ "etiquetas": [
+  "la otra fila avanza más rápido",
+  "filas del súper",
+  "matemática",
+  "probabilidad",
+  "tránsito",
+  "psicología",
+  "datos curiosos"
+ ],
+ "categoria_youtube": "27",
+ "leyenda": "No es mala suerte: la matemática explica por qué la otra fila te gana 🛒 ¿Sos de los que se cambian o de los que se quedan? #matematica #supermercado #curiosidades #datoscuriosos",
+ "miniatura": {
+  "idea": "Vos clavado en la fila mientras la de al lado vuela",
+  "texto": "Siempre *la otra*",
+  "composicion": "diagonal",
+  "protagonista": "reloj",
+  "pose": "susto",
+  "expresion": "susto",
+  "paleta": "sol",
+  "patron": "puntos",
+  "imagen": "portadas/S074",
+  "referencias": [
+   "Mental Floss y Quartz (abiertas el 02/01): foto genérica de gente en la caja → se busca una sola persona y una emoción",
+   "Plus (abierta el 02/01): foto de tránsito con dos carriles → se toma el contraste entre lo quieto y lo rápido",
+   "vidIQ, estudio de miniaturas (julio 2026): protagonista único, texto corto y contraste alto"
+  ]
+ },
+ "gancho": {
+  "elegido": "La otra fila va más rápido. ¡Y la matemática te da la razón!",
+  "tipo": "afirmación que da la razón al espectador",
+  "alternativas": [
+   "¿Por qué la otra fila siempre va más rápido?",
+   "Dos de cada tres veces, elegiste la fila equivocada.",
+   "No tenés mala suerte en el súper: tenés matemática."
+  ],
+  "evaluacion": [
+   {
+    "texto": "La otra fila va más rápido. ¡Y la matemática te da la razón!",
+    "frena": 5,
+    "curiosidad": 5,
+    "sorpresa": 4,
+    "necesidad": 5
+   },
+   {
+    "texto": "¿Por qué la otra fila siempre va más rápido?",
+    "frena": 3,
+    "curiosidad": 5,
+    "sorpresa": 3,
+    "necesidad": 4
+   },
+   {
+    "texto": "Dos de cada tres veces, elegiste la fila equivocada.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   },
+   {
+    "texto": "No tenés mala suerte en el súper: tenés matemática.",
+    "frena": 4,
+    "curiosidad": 4,
+    "sorpresa": 4,
+    "necesidad": 4
+   }
+  ],
+  "mejora": "Afirma (C007) y le da la razón a una queja que todos tuvieron; la prueba llega enseguida."
+ },
+ "guion_vivo": {
+  "tono": "amigo que te defiende en la fila del súper",
+  "herramientas": [
+   "segunda_persona",
+   "comparacion",
+   "escalada",
+   "humor",
+   "reaccion",
+   "giro",
+   "remate"
+  ],
+  "comparaciones": [
+   "como en el banco"
+  ],
+  "chistes": [
+   "¿Una maldición del súper?",
+   "¡Y vos mirando!"
+  ],
+  "giro": "¿Y la verdad? ¡Iba un poquito más lento!",
+  "remate": "Ahí nadie elige mal",
+  "curva": "te da la razón → ¿maldición? → tres cajas → 1 de 3 → te ganan → la ruta → 120 → 70 % → ¡más lento! → despacito → invisible → una sola fila → ¿te cambiás?"
+ },
+ "remate_alternativas": [
+  "No es mala suerte: es aritmética.",
+  "La fila perfecta es una sola."
+ ],
+ "demo": false,
+ "retencion": {
+  "estructura": "queja común → cuenta simple → giro con experimento → solución",
+  "preguntas_abiertas": [
+   "¿Mala suerte?",
+   "¿Y la verdad?"
+  ],
+  "revelaciones": [
+   "dos de cada tres veces otra fila te gana",
+   "el otro carril iba más lento"
+  ],
+  "dato_mas_fuerte_escena": 9,
+  "interrupcion": "s09: en la ruta la razón se da vuelta, el otro carril iba más lento"
+ },
+ "loop": {
+  "aplica": true,
+  "como": "el cierre vuelve a la 'fila' de la primera frase"
+ },
+ "compartible": {
+  "tipo": "identificacion",
+  "motivo": "todos eligieron la caja lenta alguna vez",
+  "a_quien": "el que se cambia de fila tres veces"
+ },
+ "primera_frase": "afirma",
+ "control_calidad": {
+  "miniatura": "pendiente",
+  "voz": "pendiente",
+  "visual_narracion": "pendiente",
+  "recursos": "pendiente",
+  "ritmo": "pendiente",
+  "profesional": "pendiente",
+  "ganas_de_compartir": "pendiente"
+ }
+}

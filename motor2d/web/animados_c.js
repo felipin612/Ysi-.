@@ -182,3 +182,4 @@ function concorde_sombra() {
   return { g, ancho: 540, update(tl) { a.position.y = 60 + 12 * sen(tl * 3); a.rotation.z = 0.06 + 0.02 * sen(tl * 2); so.position.x = 12 * sen(tl * 1.6); li.forEach((o, i) => { const q = (tl * 1.8 + i / 3) % 1; o.position.set(160 - 520 * q, [170, -30, -96][i], 0.1); o.material.opacity = sen(q * PI); }); } };
 }
 Object.assign(ANIMADOS_C, { luna_tapa_sol, luna_lejos, luna_cayendo, luna_orbita, punto_l1, lunar_sol, sombra_tierra, tierra_fria, marea_luna, concorde_sombra });
+export { rr, flecha, nube };

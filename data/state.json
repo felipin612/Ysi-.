@@ -1,11 +1,11 @@
 {
- "actualizado": "2027-01-01T20:01:02-03:00",
+ "actualizado": "2027-01-02T08:02:07-03:00",
  "trabajadores": {
   "director": {
-   "estado": "completado",
-   "tarea": "Informe diario 01/01 enviado con 2 Shorts adjuntos; L010 pendiente de subida 02/01",
-   "progreso": 100,
-   "ultima_actividad": "2027-01-01T20:01:02-03:00",
+   "estado": "trabajando",
+   "tarea": "Ciclo 02/01: L010 y S056 subidos; Shorts del 04/01",
+   "progreso": 30,
+   "ultima_actividad": "2027-01-02T08:02:07-03:00",
    "errores": [],
    "pendientes": []
   },
