@@ -1,11 +1,11 @@
 {
- "actualizado": "2027-01-02T08:40:56-03:00",
+ "actualizado": "2027-01-02T08:42:57-03:00",
  "trabajadores": {
   "director": {
-   "estado": "trabajando",
-   "tarea": "Ciclo 02/01: L010 y S056 subidos; Shorts del 04/01",
-   "progreso": 30,
-   "ultima_actividad": "2027-01-02T08:02:07-03:00",
+   "estado": "completado",
+   "tarea": "02/01: L010 y S056 en YouTube, S073 y S074 programados (04/01), L011 con guion y voz; ElevenLabs 36.340 de 124.532; motor 2D permanente (Shorts y largos)",
+   "progreso": 100,
+   "ultima_actividad": "2027-01-02T08:42:57-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -19,41 +19,41 @@
   },
   "temas": {
    "estado": "completado",
-   "tarea": "S071 (D), S072 (B) y L011 (memoria, C); I110 descartada por repetida; I113-I116 al banco",
+   "tarea": "S073 (D), S074 (C); L012 = I120 (trabajo y dinero); I117-I120 al banco",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:53-03:00",
+   "ultima_actividad": "2027-01-02T08:42:55-03:00",
    "errores": [],
    "pendientes": []
   },
   "guionista": {
    "estado": "completado",
-   "tarea": "S071 y S072 GUION OK; L010 a 9:52; borrador de L011",
+   "tarea": "S073, S074 y L011 GUION OK",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:54-03:00",
+   "ultima_actividad": "2027-01-02T08:42:56-03:00",
    "errores": [],
    "pendientes": []
   },
   "verificador": {
    "estado": "completado",
-   "tarea": "S071, S072 y L011 con fuentes abiertas y límites anotados",
+   "tarea": "S073 y S074 con 11 páginas abiertas; L011: corregido el segundo grupo de Loftus",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:54-03:00",
+   "ultima_actividad": "2027-01-02T08:42:56-03:00",
    "errores": [],
    "pendientes": []
   },
   "creativo": {
    "estado": "completado",
-   "tarea": "S071 flat, S072 neon; L010 con un tema por capítulo",
+   "tarea": "S073 noche, S074 stickman; L011 con un tema por capítulo",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:54-03:00",
+   "ultima_actividad": "2027-01-02T08:42:56-03:00",
    "errores": [],
    "pendientes": []
   },
   "animacion": {
    "estado": "completado",
-   "tarea": "motor2d en 16:9 para largos y 31 dibujos animados nuevos",
+   "tarea": "38 dibujos animados nuevos (24 de Shorts, 14 de L011); listas y barras más grandes en 16:9",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:54-03:00",
+   "ultima_actividad": "2027-01-02T08:42:56-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -83,17 +83,17 @@
   },
   "miniaturas": {
    "estado": "completado",
-   "tarea": "Portada S074 (primer cuadro del video)",
+   "tarea": "Portadas de S073 y S074; faltan las de L011 (03/01, tope diario de imágenes)",
    "progreso": 100,
-   "ultima_actividad": "2027-01-02T08:40:45-03:00",
+   "ultima_actividad": "2027-01-02T08:42:56-03:00",
    "errores": [],
    "pendientes": []
   },
   "youtube": {
    "estado": "completado",
-   "tarea": "S065 salió 12:30 (q4QxAvLBDCY) y S047 el 31/12; S048 programado 18:00. L010 (04/01) se sube por Composio el 02/01 a la mañana",
+   "tarea": "L010 (04/01 18:00) y S056 (04/01 12:30) subidos, procesados y con miniatura",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T15:16:10-03:00",
+   "ultima_actividad": "2027-01-02T08:42:57-03:00",
    "errores": [],
    "pendientes": []
   },
@@ -180,9 +180,9 @@
   },
   "publicacion": {
    "estado": "completado",
-   "tarea": "S071 y S072 programados en IG/TT para el 03/01",
+   "tarea": "S073 y S074 programados en IG y TikTok para el 04/01",
    "progreso": 100,
-   "ultima_actividad": "2027-01-01T09:35:55-03:00",
+   "ultima_actividad": "2027-01-02T08:42:57-03:00",
    "errores": [],
    "pendientes": []
   }

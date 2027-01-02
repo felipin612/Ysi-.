@@ -29,3 +29,12 @@
 {"t": "2027-01-02T08:40:45-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portada S074 (primer cuadro del video)"]}
 {"t": "2027-01-02T08:40:45-03:00", "trabajador": "calidad", "accion": "set", "datos": ["trabajando", "Control de calidad S074", "50"]}
 {"t": "2027-01-02T08:40:56-03:00", "trabajador": "calidad", "accion": "set", "datos": ["completado", "S074: GATE PASS"]}
+{"t": "2027-01-02T08:42:56-03:00", "trabajador": "temas", "accion": "set", "datos": ["completado", "S073 (D), S074 (C); L012 = I120 (trabajo y dinero); I117-I120 al banco", "100"]}
+{"t": "2027-01-02T08:42:56-03:00", "trabajador": "guionista", "accion": "set", "datos": ["completado", "S073, S074 y L011 GUION OK", "100"]}
+{"t": "2027-01-02T08:42:56-03:00", "trabajador": "verificador", "accion": "set", "datos": ["completado", "S073 y S074 con 11 páginas abiertas; L011: corregido el segundo grupo de Loftus", "100"]}
+{"t": "2027-01-02T08:42:56-03:00", "trabajador": "creativo", "accion": "set", "datos": ["completado", "S073 noche, S074 stickman; L011 con un tema por capítulo", "100"]}
+{"t": "2027-01-02T08:42:56-03:00", "trabajador": "animacion", "accion": "set", "datos": ["completado", "38 dibujos animados nuevos (24 de Shorts, 14 de L011); listas y barras más grandes en 16:9", "100"]}
+{"t": "2027-01-02T08:42:57-03:00", "trabajador": "miniaturas", "accion": "set", "datos": ["completado", "Portadas de S073 y S074; faltan las de L011 (03/01, tope diario de imágenes)", "100"]}
+{"t": "2027-01-02T08:42:57-03:00", "trabajador": "youtube", "accion": "set", "datos": ["completado", "L010 (04/01 18:00) y S056 (04/01 12:30) subidos, procesados y con miniatura", "100"]}
+{"t": "2027-01-02T08:42:57-03:00", "trabajador": "publicacion", "accion": "set", "datos": ["completado", "S073 y S074 programados en IG y TikTok para el 04/01", "100"]}
+{"t": "2027-01-02T08:42:57-03:00", "trabajador": "director", "accion": "set", "datos": ["completado", "02/01: L010 y S056 en YouTube, S073 y S074 programados (04/01), L011 con guion y voz; ElevenLabs 36.340 de 124.532; motor 2D permanente (Shorts y largos)", "100"]}

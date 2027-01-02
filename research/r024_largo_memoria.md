@@ -34,3 +34,7 @@ Ganchos candidatos: (a) «Vas a recordar algo que nunca pasó, y va a ser en est
 ## Estado (01/01)
 Borrador completo en `media/L011/storyboard.json`: 78 escenas, unos 6.200 caracteres, 7:10 estimados. Falta: `meta.json` (ganchos evaluados, descripción con fuentes y capítulos), `GUION OK`, dibujos propios que pide el storyboard (`cabeza_recuerdo, vidrio_roto, choque_autos, choque_suave, tele_cohete, hoja_escribe, disco_repite, pez_crece, nene_perdido, rompecabezas, tres_cuadros, olla_recuerdo, rata_recuerdo, cemento_huella`, van en `motor2d/web/animados_c.js`), portada, voz de Luca (unos 4.500 créditos según la relación de L010) y pedido el 04/01.
 Otra fuente abierta: Loftus 1997, https://web-archive.southampton.ac.uk/cogprints.org/597/1/199802007.html (3 historias verdaderas y 1 falsa; 24 personas; 25 % al final).
+
+
+## Estado (02/01)
+Guion cerrado (GUION OK), `meta.json` con MINIATURA OK, 14 dibujos en `motor2d/web/animados_d.js`, 78 tomas de Luca en `voz_el` (423 s; unos 7:30 montado). Corregido: los vidrios rotos son de un segundo grupo de estudiantes, no de los mismos 45. FALTA el 03/01: 2 imágenes de portada (16:9 y 9:16, `portadas/L011`; idea: foto instantánea que cambia), mirarlas, subir el pedido, y reemplazar la línea CAPITULOS de la descripción con los tiempos reales antes de subirlo a YouTube.
