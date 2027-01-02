@@ -61,4 +61,7 @@ M0145 · metodo · miniaturas · Render de miniaturas en la nube sin Actions
 M0256 · metodo · miniaturas · Portadas: 2 imágenes por pieza, 9:16 y 16:9
    gpt-image-2.5-sunburst respeta aspect_ratio en model_parameters. Pedir un tercio vacío para el texto (arriba en 9:16, a la izquierda en 16:9). Unos 190 créditos por imagen según el estimado. No hace falta redibujar fondos.
    fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
+M0260 · metodo · miniaturas · Portada 9:16: si el texto tapa la cara, bajar la imagen
+   convert <v>.jpg -virtual-pixel edge -distort SRT '0,0 1 0 0,230' extiende el fondo liso hacia arriba sin pagar otra imagen. Texto de 2 palabras = 2 renglones.
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
 

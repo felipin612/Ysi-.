@@ -2,6 +2,14 @@
 
 # Errores y correcciones (lo que salió mal y cómo no repetirlo)
 
+M0258 · error · productora · GATE FAIL por R10 después de filmar: título de 71 caracteres
+   qué: Producir S073 (P070)
+   falló: GATE FAIL por R10 después de filmar: título de 71 caracteres
+   causa: guion_check no miraba el largo del título
+   solución: Título acortado y pedido reenviado; guion_check.py ahora falla con más de 70
+   la próxima: Todo lo que el GATE puede rechazar por texto se controla antes de subir el pedido
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
+
 M0253 · error · productora · faster-whisper: open() got an unexpected keyword argument metadata_errors
    qué: Voz de P068 en Actions
    falló: faster-whisper: open() got an unexpected keyword argument metadata_errors

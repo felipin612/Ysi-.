@@ -76,6 +76,9 @@ M0236 · metodo · youtube · Composio: los datos y 4 subidas entran en el cupo 
 M0254 · metodo · youtube · Composio YouTube: subir antes de las 08:00
    A las 07:55 ART entraron datos, 2 cambios de hora y 2 subidas; a las 09:35 el cupo diario de subidas (compartido) estaba agotado. Las subidas van primero, el largo antes que los Shorts.
    fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
+M0259 · metodo · youtube · Composio con cupo justo: repetir el PUT status cada 8 s
+   02/01 07:53: las 2 subidas entraron a la primera; programar L010 necesitó 9 repeticiones y S056 3. Las lecturas también entran con reintentos (hasta 14, cada 4 s). Windsor update_video_thumbnail usa image_url.
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
 
 ## Archivo (reemplazadas, archivadas, vencidas)
 - M0012 [reemplazada → M0081] 3 largos por semana con 48 h de anticipación

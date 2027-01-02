@@ -124,3 +124,6 @@ Se mandan como orden cuando haya lugar (máximo 2 órdenes abiertas). Ninguna es
 ## Actualización de los puntos 1, 9 y 11 (01/01/2027)
 - C001 cerró sin medir. El punto 11 (objeto a la vista) ya se está produciendo de hecho: S068 (birome), S071 (ventanilla) y S072 (billetes). Medirlo cuando haya 5 publicados en YouTube con 48 h.
 - El punto 9 sigue dentro de C007: desde el 22/12, 15 de 16 Shorts que afirman pasaron de 900 vistas en YouTube; los 3 que preguntan, ninguno.
+
+## Para Gerencia, de Producción (02/01/2027)
+- **Costo de voz:** desde el 01/01 ElevenLabs cobra 1 crédito por carácter; en diciembre salía cerca de la mitad. Medido hoy: 2 Shorts 1.622, largo L011 6.201, 4 imágenes 761. Con 2 Shorts por día, 2 largos por semana y portadas para todo, el mes ronda 125.000 créditos contra 124.532 de cupo y 112.000 de tope propio. No compramos nada: hace falta decidir qué se recorta si no alcanza. Opciones: una imagen por Short en vez de dos (ahorra unos 11.000 por mes) o largos más cerca de 6:00. Uso del ciclo al 02/01: 36.340; se renueva el 13/01.

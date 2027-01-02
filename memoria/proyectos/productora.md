@@ -80,6 +80,12 @@ M0229 · conocimiento · productora [HIPÓTESIS] · t013: 36-42 s y cierre corto
 M0248 · conocimiento · productora · Origen del lenguaje del mate
    La lista famosa salió en 'El Fogonazo', sección de humor del diario Entre Ríos (Paraná, c. 1930-31), y pasó a almanaques y a Saubidet (1943). Fuente: Amaro Villanueva. Tomó algunos elementos tradicionales.
    fuente: ciclo Producción 31/12 · registrada 2026-12-31T08:22
+M0257 · conocimiento · productora · ElevenLabs: desde el 01/01/2027 un carácter cuesta 1 crédito
+   En diciembre costaba cerca de la mitad. Hoy: Short ≈ 810 créditos de voz y 380 de portada; largo de 7:30 ≈ 6.200. Dos Shorts por día y 2 largos por semana con portadas ≈ 125.000 por mes: queda justo en el cupo (124.532; tope propio 112.000).
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
+M0261 · conocimiento · productora · Flechita del surtidor: no decir 'el primero del mundo'
+   Jim Moylan (Ford, 1986) la propuso; modelos 1989. Los Mercedes W123 ya tenían una luz de reserva con forma de flecha hacia la tapa (The Autopian).
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
 
 ## decision
 M0152 · decision · productora [HIPÓTESIS] · t009: ganchos con pregunta o creencia falsa, dato fuerte antes del s15
@@ -183,6 +189,13 @@ M0253 · error · productora · faster-whisper: open() got an unexpected keyword
    solución: av==18.1.1 en requirements.txt y workflows
    la próxima: Al fijar una versión, comprobar que acepte el Python del runner (3.11): la 19.1.0 pide 3.12 y costó 2 corridas más
    fuente: ciclo Producción 01/01/2027 · registrada 2027-01-01T09:36
+M0258 · error · productora · GATE FAIL por R10 después de filmar: título de 71 caracteres
+   qué: Producir S073 (P070)
+   falló: GATE FAIL por R10 después de filmar: título de 71 caracteres
+   causa: guion_check no miraba el largo del título
+   solución: Título acortado y pedido reenviado; guion_check.py ahora falla con más de 70
+   la próxima: Todo lo que el GATE puede rechazar por texto se controla antes de subir el pedido
+   fuente: ciclo Producción 02/01/2027 · registrada 2027-01-02T08:23
 
 ## metodo
 M0085 · metodo · productora · Cupo de Buffer: 10 programados por canal
